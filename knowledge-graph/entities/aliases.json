@@ -28534,6 +28534,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "independent-live-verification": {
+   "name": "Independent live verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-self-grading": {
+   "name": "agent self-grading",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "momentic": {
+   "name": "Momentic",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kun-chen": {
+   "name": "Kun Chen",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kun-chen-s-experiment": {
+   "name": "Kun Chen's experiment",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chroma-s-context-rot-study": {
+   "name": "Chroma's Context Rot study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "momentic-s-verifier-mo": {
+   "name": "Momentic's verifier Mo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "desperation-vector": {
+   "name": "desperation vector",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-qa-agent": {
+   "name": "independent QA agent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mo": {
+   "name": "Mo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jeff-an": {
+   "name": "Jeff An",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "defects-caught": {
+   "name": "defects caught",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40459,6 +40531,36 @@
    "string": 0.765,
    "cosine": 0.751,
    "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Independent live verification",
+   "b": "independent verification",
+   "b_id": "independent-verification",
+   "string": 0.906,
+   "cosine": 0.897,
+   "note": "independent-live-verification-beats-agent-self-grading",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Chroma's Context Rot study",
+   "b": "Chroma's context-rot report",
+   "b_id": "chroma-s-context-rot-report",
+   "string": 0.83,
+   "cosine": 0.935,
+   "note": "independent-live-verification-beats-agent-self-grading",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "independent QA agent",
+   "b": "independent agents",
+   "b_id": "independent-agents",
+   "string": 0.88,
+   "cosine": 0.873,
+   "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

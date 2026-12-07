@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1074,
+ "completion_tokens": 871,
+ "reasoning_tokens": 670,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.2,
+ "completion_tokens_all": 871,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Momentic",
+   "relation": "uses",
+   "target": "independent QA agent",
+   "verdict": "supported",
+   "reason": "Quote says Momentic separates writer agent from an independent QA agent."
+  },
+  {
+   "id": 1,
+   "source": "Mo",
+   "relation": "improves_on",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Mo found 3-5x more bugs than Codex, indicating better performance."
+  },
+  {
+   "id": 2,
+   "source": "Claude Sonnet 4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports Claude Sonnet 4's accuracy falling."
+  },
+  {
+   "id": 3,
+   "source": "Context Rot",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is reported for Claude Sonnet 4, not for Context Rot."
+  },
+  {
+   "id": 4,
+   "source": "Kun Chen's experiment",
+   "relation": "proposed_by",
+   "target": "Kun Chen",
+   "verdict": "supported",
+   "reason": "Quote attributes the experiment to Kun Chen."
+  }
+ ]
+}

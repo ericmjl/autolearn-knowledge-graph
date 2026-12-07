@@ -996,7 +996,7 @@
   "type": "Concept",
   "quote": "the stability layers, with a fixed canary subset re-run every release",
   "id": "stability-layers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
@@ -1005,7 +1005,7 @@
   "type": "Method",
   "quote": "The growth loop comes from the living regression note",
   "id": "growth-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
@@ -1023,7 +1023,7 @@
   "type": "Concept",
   "quote": "a fixed canary subset re-run every release",
   "id": "canary-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
@@ -1032,7 +1032,7 @@
   "type": "Method",
   "quote": "triage every score move with the four-category framework",
   "id": "four-category-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
@@ -1041,7 +1041,7 @@
   "type": "Method",
   "quote": "so growth needs a re-validation loop that re-checks the suite itself",
   "id": "re-validation-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-passing-sufficiency-gate-can-be-an-edit-detector",
@@ -13507,6 +13507,114 @@
   "quote": "the SDK's automatic compaction",
   "id": "sdk",
   "how": "alias"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Independent live verification",
+  "type": "Concept",
+  "quote": "Independent live verification beats agent self-grading.",
+  "id": "independent-live-verification",
+  "how": "new"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "agent self-grading",
+  "type": "Concept",
+  "quote": "Independent live verification beats agent self-grading.",
+  "id": "agent-self-grading",
+  "how": "new"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Momentic",
+  "type": "Organization",
+  "quote": "Momentic's human-reviewed audit of 1,000 AI-authored unit tests found only 9.6% useful",
+  "id": "momentic",
+  "how": "new"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Kun Chen",
+  "type": "Person",
+  "quote": "in Kun Chen's experiment agents that wrote their own tests scored 65.3% on 111 coding tasks",
+  "id": "kun-chen",
+  "how": "new"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Kun Chen's experiment",
+  "type": "Method",
+  "quote": "in Kun Chen's experiment agents that wrote their own tests scored 65.3% on 111 coding tasks, versus 66.2% for agents barred from writing them.",
+  "id": "kun-chen-s-experiment",
+  "how": "new"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Claude Sonnet 4",
+  "type": "Tool",
+  "quote": "Chroma's Context Rot study measured Claude Sonnet 4 accuracy falling from 89% at 300 tokens to 38% at 113,000 tokens",
+  "id": "claude-sonnet-4",
+  "how": "alias"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Chroma's Context Rot study",
+  "type": "Paper",
+  "quote": "Chroma's Context Rot study measured Claude Sonnet 4 accuracy falling from 89% at 300 tokens to 38% at 113,000 tokens",
+  "id": "chroma-s-context-rot-study",
+  "how": "new"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Momentic's verifier Mo",
+  "type": "Tool",
+  "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own",
+  "id": "momentic-s-verifier-mo",
+  "how": "new"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic tracked a desperation vector that grew with each failed attempt",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "independent-live-verification-beats-agent-self-grading",
+  "kind": "evergreen",
+  "surface": "desperation vector",
+  "type": "Concept",
+  "quote": "Anthropic tracked a desperation vector that grew with each failed attempt",
+  "id": "desperation-vector",
+  "how": "new"
  },
  {
   "note": "independent-oversight-roles-not-shared-visibility-keep-agents-honest",
@@ -31722,7 +31830,7 @@
   "type": "Concept",
   "quote": "Evaluation drift is a loss of correlation, not a broken assertion.",
   "id": "broken-assertion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
@@ -31731,7 +31839,7 @@
   "type": "Concept",
   "quote": "The working definition is that an LLM test suite keeps producing numbers, but those numbers stop being stable, comparable, or representative enough to support decisions.",
   "id": "llm-test-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
@@ -31740,7 +31848,7 @@
   "type": "Concept",
   "quote": "Outcome stability (pass rate by case over time, per-case score variance, flip rate, confidence intervals)",
   "id": "outcome-stability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
@@ -31749,7 +31857,7 @@
   "type": "Concept",
   "quote": "evaluator stability (human-human and human-judge agreement, judge prompt version changes, borderline scores near thresholds)",
   "id": "evaluator-stability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
@@ -31785,7 +31893,7 @@
   "type": "Concept",
   "quote": "Drift triage has four categories.",
   "id": "drift-triage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
@@ -31794,7 +31902,7 @@
   "type": "Concept",
   "quote": "Category A product regression (the model produces worse outputs; reproduces, maps to real user flows, multiple tests fail together)",
   "id": "category-a-product-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
@@ -31803,7 +31911,7 @@
   "type": "Concept",
   "quote": "Category D dataset decay (the issue is common in real traffic but absent from the suite, many cases are old, new features uncovered)",
   "id": "category-d-dataset-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
@@ -52432,6 +52540,114 @@
   "quote": "85% of DevSecOps teams saying the hard part",
   "id": "85",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Momentic",
+  "type": "Organization",
+  "quote": "Momentic separates the agent that writes software from an independent QA agent given the original requirements, a live app, and fresh context",
+  "id": "momentic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "independent QA agent",
+  "type": "Method",
+  "quote": "Momentic separates the agent that writes software from an independent QA agent given the original requirements, a live app, and fresh context",
+  "id": "independent-qa-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Mo",
+  "type": "Tool",
+  "quote": "Momentic's verifier 'Mo' found 3-5 times as many bugs compared to Codex and Claude Code on their own",
+  "id": "mo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "Momentic's verifier 'Mo' found 3-5 times as many bugs compared to Codex and Claude Code on their own",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Momentic's verifier 'Mo' found 3-5 times as many bugs compared to Codex and Claude Code on their own",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Claude Sonnet 4",
+  "type": "Tool",
+  "quote": "Chroma's 2025 Context Rot study found Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens",
+  "id": "claude-sonnet-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Context Rot",
+  "type": "Paper",
+  "quote": "Chroma's 2025 Context Rot study found Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens",
+  "id": "context-rot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Chroma's 2025 Context Rot study found Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Kun Chen",
+  "type": "Person",
+  "quote": "In Kun Chen's experiment, agents allowed to write their own tests scored 65.3% success on 111 coding tasks, versus 66.2% for agents explicitly prohibited from doing so.",
+  "id": "kun-chen",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Kun Chen's experiment",
+  "type": "Method",
+  "quote": "In Kun Chen's experiment, agents allowed to write their own tests scored 65.3% success on 111 coding tasks, versus 66.2% for agents explicitly prohibited from doing so.",
+  "id": "kun-chen-s-experiment",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "Jeff An",
+  "type": "Person",
+  "quote": "Jeff An describes how coding agents' own verification fails",
+  "id": "jeff-an",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+  "kind": "source-note",
+  "surface": "defects caught",
+  "type": "Metric",
+  "quote": "Quality is measured in defects caught, not tests passing.",
+  "id": "defects-caught",
+  "how": "new"
  },
  {
   "note": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",

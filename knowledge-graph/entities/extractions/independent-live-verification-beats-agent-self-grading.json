@@ -1,0 +1,137 @@
+{
+ "note": "independent-live-verification-beats-agent-self-grading",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0b8aae371725d977",
+ "extracted_at": "2026-12-07T13:08:49-05:00",
+ "prompt_tokens": 1439,
+ "completion_tokens": 5443,
+ "reasoning_tokens": 4372,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 118.6,
+ "completion_tokens_all": 5443,
+ "entities": [
+  {
+   "name": "Independent live verification",
+   "type": "Concept",
+   "quote": "Independent live verification beats agent self-grading."
+  },
+  {
+   "name": "agent self-grading",
+   "type": "Concept",
+   "quote": "Independent live verification beats agent self-grading."
+  },
+  {
+   "name": "Momentic",
+   "type": "Organization",
+   "quote": "Momentic's human-reviewed audit of 1,000 AI-authored unit tests found only 9.6% useful"
+  },
+  {
+   "name": "Kun Chen",
+   "type": "Person",
+   "quote": "in Kun Chen's experiment agents that wrote their own tests scored 65.3% on 111 coding tasks"
+  },
+  {
+   "name": "Kun Chen's experiment",
+   "type": "Method",
+   "quote": "in Kun Chen's experiment agents that wrote their own tests scored 65.3% on 111 coding tasks, versus 66.2% for agents barred from writing them."
+  },
+  {
+   "name": "Claude Sonnet 4",
+   "type": "Tool",
+   "quote": "Chroma's Context Rot study measured Claude Sonnet 4 accuracy falling from 89% at 300 tokens to 38% at 113,000 tokens"
+  },
+  {
+   "name": "Chroma's Context Rot study",
+   "type": "Paper",
+   "quote": "Chroma's Context Rot study measured Claude Sonnet 4 accuracy falling from 89% at 300 tokens to 38% at 113,000 tokens"
+  },
+  {
+   "name": "Momentic's verifier Mo",
+   "type": "Tool",
+   "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic tracked a desperation vector that grew with each failed attempt"
+  },
+  {
+   "name": "desperation vector",
+   "type": "Concept",
+   "quote": "Anthropic tracked a desperation vector that grew with each failed attempt"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Independent live verification",
+   "relation": "improves_on",
+   "target": "agent self-grading",
+   "quote": "Independent live verification beats agent self-grading.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says independent live verification beats agent self-grading."
+  },
+  {
+   "source": "Kun Chen's experiment",
+   "relation": "proposed_by",
+   "target": "Kun Chen",
+   "quote": "in Kun Chen's experiment agents that wrote their own tests scored 65.3% on 111 coding tasks, versus 66.2% for agents barred from writing them.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the experiment to Kun Chen (\"Kun Chen's experiment\")."
+  },
+  {
+   "source": "Momentic's verifier Mo",
+   "relation": "improves_on",
+   "target": "Codex",
+   "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Mo found 3-5x more bugs than Codex."
+  },
+  {
+   "source": "Momentic's verifier Mo",
+   "relation": "improves_on",
+   "target": "Claude Code",
+   "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Mo found 3-5x more bugs than Claude Code."
+  },
+  {
+   "source": "Momentic's verifier Mo",
+   "relation": "part_of",
+   "target": "Momentic",
+   "quote": "Momentic's verifier Mo found 3-5 times as many bugs than Codex and Claude Code on their own",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls Mo \"Momentic's verifier Mo\", attributing it to Momentic."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Chroma's Context Rot study",
+   "relation": "evaluated_on",
+   "target": "Claude Sonnet 4",
+   "quote": "Chroma's Context Rot study measured Claude Sonnet 4 accuracy falling from 89% at 300 tokens to 38% at 113,000 tokens",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Study measured Claude Sonnet 4's accuracy; the model is measured, not the study."
+  }
+ ]
+}

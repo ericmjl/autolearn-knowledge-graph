@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "121d7e4b614151e7",
+ "extracted_at": "2026-12-07T13:08:15-05:00",
+ "prompt_tokens": 1706,
+ "completion_tokens": 3524,
+ "reasoning_tokens": 2439,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 85.0,
+ "completion_tokens_all": 3524,
+ "entities": [
+  {
+   "name": "Momentic",
+   "type": "Organization",
+   "quote": "Momentic separates the agent that writes software from an independent QA agent given the original requirements, a live app, and fresh context"
+  },
+  {
+   "name": "independent QA agent",
+   "type": "Method",
+   "quote": "Momentic separates the agent that writes software from an independent QA agent given the original requirements, a live app, and fresh context"
+  },
+  {
+   "name": "Mo",
+   "type": "Tool",
+   "quote": "Momentic's verifier 'Mo' found 3-5 times as many bugs compared to Codex and Claude Code on their own"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Momentic's verifier 'Mo' found 3-5 times as many bugs compared to Codex and Claude Code on their own"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Momentic's verifier 'Mo' found 3-5 times as many bugs compared to Codex and Claude Code on their own"
+  },
+  {
+   "name": "Claude Sonnet 4",
+   "type": "Tool",
+   "quote": "Chroma's 2025 Context Rot study found Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens"
+  },
+  {
+   "name": "Context Rot",
+   "type": "Paper",
+   "quote": "Chroma's 2025 Context Rot study found Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Chroma's 2025 Context Rot study found Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens"
+  },
+  {
+   "name": "Kun Chen",
+   "type": "Person",
+   "quote": "In Kun Chen's experiment, agents allowed to write their own tests scored 65.3% success on 111 coding tasks, versus 66.2% for agents explicitly prohibited from doing so."
+  },
+  {
+   "name": "Kun Chen's experiment",
+   "type": "Method",
+   "quote": "In Kun Chen's experiment, agents allowed to write their own tests scored 65.3% success on 111 coding tasks, versus 66.2% for agents explicitly prohibited from doing so."
+  },
+  {
+   "name": "Jeff An",
+   "type": "Person",
+   "quote": "Jeff An describes how coding agents' own verification fails"
+  },
+  {
+   "name": "defects caught",
+   "type": "Metric",
+   "quote": "Quality is measured in defects caught, not tests passing."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Momentic",
+   "relation": "uses",
+   "target": "independent QA agent",
+   "quote": "Momentic separates the agent that writes software from an independent QA agent given the original requirements, a live app, and fresh context",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Momentic separates writer agent from an independent QA agent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Mo",
+   "relation": "improves_on",
+   "target": "Codex",
+   "quote": "Momentic's verifier 'Mo' found 3-5 times as many bugs compared to Codex and Claude Code on their own",
+   "verifier": "supported",
+   "verifier_reason": "Mo found 3-5x more bugs than Codex, indicating better performance."
+  },
+  {
+   "source": "Claude Sonnet 4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Chroma's 2025 Context Rot study found Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports Claude Sonnet 4's accuracy falling."
+  },
+  {
+   "source": "Kun Chen's experiment",
+   "relation": "proposed_by",
+   "target": "Kun Chen",
+   "quote": "In Kun Chen's experiment, agents allowed to write their own tests scored 65.3% success on 111 coding tasks, versus 66.2% for agents explicitly prohibited from doing so.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the experiment to Kun Chen."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Context Rot",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Chroma's 2025 Context Rot study found Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is reported for Claude Sonnet 4, not for Context Rot."
+  }
+ ]
+}

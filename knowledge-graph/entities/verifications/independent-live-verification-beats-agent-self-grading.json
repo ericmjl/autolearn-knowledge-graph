@@ -1,0 +1,62 @@
+{
+ "note": "independent-live-verification-beats-agent-self-grading",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1103,
+ "completion_tokens": 1183,
+ "reasoning_tokens": 921,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.1,
+ "completion_tokens_all": 1183,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Independent live verification",
+   "relation": "improves_on",
+   "target": "agent self-grading",
+   "verdict": "supported",
+   "reason": "Quote explicitly says independent live verification beats agent self-grading."
+  },
+  {
+   "id": 1,
+   "source": "Chroma's Context Rot study",
+   "relation": "evaluated_on",
+   "target": "Claude Sonnet 4",
+   "verdict": "wrong_direction",
+   "reason": "Study measured Claude Sonnet 4's accuracy; the model is measured, not the study."
+  },
+  {
+   "id": 2,
+   "source": "Kun Chen's experiment",
+   "relation": "proposed_by",
+   "target": "Kun Chen",
+   "verdict": "supported",
+   "reason": "Quote attributes the experiment to Kun Chen (\"Kun Chen's experiment\")."
+  },
+  {
+   "id": 3,
+   "source": "Momentic's verifier Mo",
+   "relation": "improves_on",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote says Mo found 3-5x more bugs than Codex."
+  },
+  {
+   "id": 4,
+   "source": "Momentic's verifier Mo",
+   "relation": "improves_on",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote says Mo found 3-5x more bugs than Claude Code."
+  },
+  {
+   "id": 5,
+   "source": "Momentic's verifier Mo",
+   "relation": "part_of",
+   "target": "Momentic",
+   "verdict": "supported",
+   "reason": "Quote calls Mo \"Momentic's verifier Mo\", attributing it to Momentic."
+  }
+ ]
+}

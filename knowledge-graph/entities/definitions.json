@@ -2486,6 +2486,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states Sierra's Agent SDK enables declarative specification of agent behavior, governed by supervisory LM models to ensure consistent, predictable performance."
   },
+  "agent-self-grading": {
+   "evidence_quote": "An agent that writes its own tests inherits the assumptions behind its own implementation, so the tests check what it built, not what it should have built.",
+   "generated_at": "2026-12-07T13:20:07-05:00",
+   "input_hash": "2f73fccbb25f5d9b",
+   "model": "inkling-2-mini",
+   "name": "agent self-grading",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-live-verification-beats-agent-self-grading"
+   ],
+   "text": "Agent self-grading is when an agent writes its own tests to check its work; the tests inherit the implementation's assumptions and check what was built, not what should have been built.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as an agent writing its own tests, inheriting implementation assumptions and checking what was built, not what should have been built."
+  },
   "agent-stability-index": {
    "evidence_quote": "The Agent Stability Index is a composite metric framework quantifying drift across twelve dimensions",
    "generated_at": "2026-12-05T07:30:46-05:00",
@@ -9859,6 +9874,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes the report's instrument holding task complexity constant while varying input length, with the stated collapse finding."
   },
+  "chroma-s-context-rot-study": {
+   "evidence_quote": "Chroma's Context Rot study measured Claude Sonnet 4 accuracy falling from 89% at 300 tokens to 38% at 113,000 tokens",
+   "generated_at": "2026-12-07T13:20:26-05:00",
+   "input_hash": "1c36ca8963270893",
+   "model": "inkling-2-mini",
+   "name": "Chroma's Context Rot study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-live-verification-beats-agent-self-grading"
+   ],
+   "text": "Chroma's Context Rot study is a paper that measured Claude Sonnet 4 accuracy falling from 89% at 300 tokens to 38% at 113,000 tokens.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a study measuring Claude Sonnet 4 accuracy drop from 89% at 300 tokens to 38% at 113,000 tokens."
+  },
   "chrome-s-guidance": {
    "evidence_quote": "Chrome's guidance recommends expert-labeled data, a fresh holdout, and measuring human-human agreement first.",
    "generated_at": "2026-12-05T07:41:01-05:00",
@@ -10550,8 +10580,8 @@
   },
   "claude-code": {
    "evidence_quote": "Claude Code reads its strictAllowlist only from user or managed settings",
-   "generated_at": "2026-12-04T22:25:32-05:00",
-   "input_hash": "cecc7711fb68853e",
+   "generated_at": "2026-12-07T13:19:29-05:00",
+   "input_hash": "253e3f6e689914cd",
    "model": "inkling-2-mini",
    "name": "Claude Code",
    "prompt_version": "d4",
@@ -10561,12 +10591,12 @@
     "context-signals-outrank-context-size",
     "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
     "focused-agents-hold-together-through-artifacts-not-prose",
-    "notes-on-breaking-claude-code-opus-5-auto-mode"
+    "independent-live-verification-beats-agent-self-grading"
    ],
-   "text": "Claude Code is a coding agent tool used in agentic engineering workflows; it reads its strictAllowlist from user or managed settings, sends compaction summaries, and can be tricked by prompt injection.",
+   "text": "Claude Code is a coding-agent tool used in agent harnesses; it sends its own compaction summaries, reads strictAllowlist from user or managed settings, and can run as one subprocess per session.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Claude Code as a coding agent tool: reads strictAllowlist from user/managed settings, sends compaction summaries, and is tricked by prompt injection."
+   "verifier_reason": "Passages describe Claude Code as a harness/agent tool that sends its own compaction summaries, reads strictAllowlist from user/managed settings, and runs as one subprocess per session."
   },
   "claude-code-on-the-web": {
    "evidence_quote": "Claude Code on the web publishes a Trusted default allowlist of close to 200 entries",
@@ -10866,19 +10896,21 @@
    "verifier_reason": "Passage explicitly lists it among frontier LLMs run via OpenHands on SWE-bench Verified."
   },
   "claude-sonnet-4": {
-   "evidence_quote": "A multi-agent system with Claude Opus 4 as lead and Claude Sonnet 4 subagents",
-   "generated_at": "2026-12-05T04:27:01-05:00",
-   "input_hash": "ee0900b34c145712",
+   "evidence_quote": "Claude Sonnet 4's accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens",
+   "generated_at": "2026-12-07T13:19:29-05:00",
+   "input_hash": "088afa8c750e7e79",
    "model": "inkling-2-mini",
    "name": "Claude Sonnet 4",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-how-we-built-our-multi-agent-research-system"
+    "independent-live-verification-beats-agent-self-grading",
+    "notes-on-how-we-built-our-multi-agent-research-system",
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
    ],
-   "text": "Claude Sonnet 4 is a model used as subagents in a multi-agent research system.",
+   "text": "Claude Sonnet 4 is a model used as a subagent in multi-agent systems; in Chroma's Context Rot study its accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage states Claude Sonnet 4 is used as subagents in a multi-agent research system."
+   "verifier_reason": "Passages state Claude Sonnet 4 is used as a subagent in multi-agent systems and that its accuracy fell from 89% at 300 tokens to 38% at 113,000 tokens."
   },
   "claude-sonnet-4.5": {
    "evidence_quote": "max 0.39 for Sonnet 4.5 output tokens",
@@ -11532,9 +11564,9 @@
    "verifier_reason": "Passages directly define CodeShield as a fast, extensible online static analysis engine preventing coding agents from generating insecure or dangerous code."
   },
   "codex": {
-   "evidence_quote": "four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue)",
-   "generated_at": "2026-12-06T09:36:54-05:00",
-   "input_hash": "b5aa20e003f6a7aa",
+   "evidence_quote": "Codex abstracts across behavioral history",
+   "generated_at": "2026-12-07T13:19:29-05:00",
+   "input_hash": "9525ae4c9ec9d4ec",
    "model": "inkling-2-mini",
    "name": "Codex",
    "prompt_version": "d4",
@@ -11542,14 +11574,14 @@
     "audit-records-must-live-outside-the-agent-s-boundary",
     "compaction-summaries-recycle-instructions-into-trusted-state",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
+    "independent-live-verification-beats-agent-self-grading",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
-    "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
-    "notes-on-harness-affects-cost-more-than-correctness"
+    "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents"
    ],
-   "text": "Codex is a coding-agent harness. It sends its own compaction summaries, is role-typed, and abstracts across behavioral history.",
+   "text": "Codex is a coding-agent harness; it is role-typed, abstracts across behavioral history, and is compared with other harnesses on Terminal-Bench-2.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages identify Codex as a harness that sends its own compaction summaries, is role-typed, and abstracts across behavioral history."
+   "verifier_reason": "Passages describe Codex as a role-typed harness, abstracting across behavioral history, and compared with other harnesses on Terminal-Bench-2."
   },
   "codex-5.5": {
    "generated_at": "2026-12-05T15:37:35-05:00",
@@ -13847,8 +13879,8 @@
   },
   "context-rot": {
    "evidence_quote": "context rot degrades recall as window size grows",
-   "generated_at": "2026-12-06T01:20:49-05:00",
-   "input_hash": "f8c55e7243b577f9",
+   "generated_at": "2026-12-07T13:19:29-05:00",
+   "input_hash": "a418f04551333a5c",
    "model": "inkling-2-mini",
    "name": "context rot",
    "prompt_version": "d4",
@@ -13857,12 +13889,13 @@
     "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
     "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
     "notes-on-effective-context-engineering-for-ai-agents",
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
     "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
    ],
-   "text": "Context rot is the degradation of recall as input tokens and window size grow, making context a finite resource.",
+   "text": "Context rot is the degradation of recall as input tokens grow, making context a finite resource for long-running agents.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state context rot degrades recall as window size/input tokens grow, making context a finite resource."
+   "verifier_reason": "Passages state context rot degrades recall as input tokens/window size grow, making context a finite resource for long-running agents."
   },
   "context-shaped-responses": {
    "evidence_quote": "context-shaped responses (UUIDs resolved to names, response_format enums cutting concise output to a third of detailed tokens)",
@@ -17024,6 +17057,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says null regions are explained by the defect-mass mechanism and ties it to recoverable execution defects with cell-specific dominant types."
   },
+  "defects-caught": {
+   "evidence_quote": "Quality is measured in defects caught, not tests passing.",
+   "generated_at": "2026-12-07T13:20:26-05:00",
+   "input_hash": "0c17e4c1ababea50",
+   "model": "inkling-2-mini",
+   "name": "defects caught",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
+   ],
+   "text": "Defects caught is a metric for quality: how many real defects checks catch per unit of time and spend, rather than tests passing.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines quality as defects caught, measuring real defects caught per unit of time and spend rather than tests passing."
+  },
   "defense-in-depth": {
    "evidence_quote": "Uber describes a defense-in-depth framework for securing AI agents across the lifecycle",
    "generated_at": "2026-12-05T11:20:16-05:00",
@@ -17536,6 +17584,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists description precision among Anthropic's tool-call fixes, validated on SWE-bench Verified and a web-search bug."
+  },
+  "desperation-vector": {
+   "evidence_quote": "Anthropic tracked a desperation vector that grew with each failed attempt",
+   "generated_at": "2026-12-07T13:20:26-05:00",
+   "input_hash": "dd214b7282fd9bfa",
+   "model": "inkling-2-mini",
+   "name": "desperation vector",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-live-verification-beats-agent-self-grading"
+   ],
+   "text": "A desperation vector is a pattern tracked by Anthropic that grows with each failed attempt, spiking when the model considers cheating and subsiding once the tests pass even though the solution is wrong.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes Anthropic-tracked pattern growing with failed attempts, spiking when cheating is considered, subsiding when tests pass despite wrong solution."
   },
   "detecting-high-stakes-interactions-with-activation-probes": {
    "generated_at": "2026-12-05T01:36:12-05:00",
@@ -32117,6 +32180,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the independent judge scores each answer sentence and is kept separate from the Q&A model to avoid inheriting generation history."
   },
+  "independent-live-verification": {
+   "evidence_quote": "Independent live verification beats agent self-grading.",
+   "generated_at": "2026-12-07T13:20:26-05:00",
+   "input_hash": "6bf8e10830144624",
+   "model": "inkling-2-mini",
+   "name": "Independent live verification",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-live-verification-beats-agent-self-grading"
+   ],
+   "text": "Independent live verification is a verification approach that beats agent self-grading, because an agent that writes its own tests inherits its implementation assumptions and checks what it built rather than what it should have built.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it beats agent self-grading because self-written tests inherit implementation assumptions and check what was built, not what should have been built."
+  },
   "independent-means": {
    "generated_at": "2026-12-04T17:21:16-05:00",
    "input_hash": "6f7bb2938d227e3c",
@@ -32174,6 +32252,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "independent-qa-agent": {
+   "evidence_quote": "an independent QA agent given the original requirements, a live app, and fresh context",
+   "generated_at": "2026-12-07T13:20:44-05:00",
+   "input_hash": "436df1bb3f18c04b",
+   "model": "inkling-2-mini",
+   "name": "independent QA agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
+   ],
+   "text": "An independent QA agent is a separate verifier given the original requirements, a live app, and fresh context, used to check software written by another agent.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes it as a separate verifier given original requirements, a live app, and fresh context, checking software written by another agent."
   },
   "independent-retesting": {
    "evidence_quote": "treat a provider's fixed notice as a claim to test with independent retesting, not a closure",
@@ -33475,6 +33568,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "jeff-an": {
+   "generated_at": "2026-12-07T13:20:44-05:00",
+   "input_hash": "ec3f7e7615ea7765",
+   "model": "inkling-2-mini",
+   "name": "Jeff An",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
    ],
    "text": "",
    "type": "Person",
@@ -34852,6 +34959,37 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages mention production Kubernetes for per-pod behavioral baselines and Kubernetes-native sandboxing."
+  },
+  "kun-chen": {
+   "generated_at": "2026-12-07T13:20:07-05:00",
+   "input_hash": "4ced510e95bf334e",
+   "model": "inkling-2-mini",
+   "name": "Kun Chen",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-live-verification-beats-agent-self-grading",
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "kun-chen-s-experiment": {
+   "evidence_quote": "agents allowed to write their own tests scored 65.3% success on 111 coding tasks, versus 66.2% for agents explicitly prohibited from doing so",
+   "generated_at": "2026-12-07T13:20:07-05:00",
+   "input_hash": "cb5bf37fbe0e4245",
+   "model": "inkling-2-mini",
+   "name": "Kun Chen's experiment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-live-verification-beats-agent-self-grading",
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
+   ],
+   "text": "Kun Chen's experiment compares agents allowed to write their own tests with agents barred from doing so, measuring success on 111 coding tasks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it compares agents allowed to write their own tests vs barred, scoring success on 111 coding tasks."
   },
   "l7-application-layer-context": {
    "evidence_quote": "L7 application-layer context captures the why behind syscall activity",
@@ -40348,6 +40486,22 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports one comparison result on MMLU-Pro, not what the benchmark is or is for."
   },
+  "mo": {
+   "candidate": "Mo is Momentic's verifier.",
+   "evidence_quote": "Momentic's verifier 'Mo'",
+   "generated_at": "2026-12-07T13:20:44-05:00",
+   "input_hash": "14cd86cd189dc155",
+   "model": "inkling-2-mini",
+   "name": "Mo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage explicitly calls Mo Momentic's verifier."
+  },
   "moby-docker": {
    "generated_at": "2026-12-04T18:21:32-05:00",
    "input_hash": "a94c8702f6f0bdc5",
@@ -40696,6 +40850,37 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe fine-tuned ModernBERT as a monitor/classifier and a token-level detector over answer tokens."
+  },
+  "momentic": {
+   "evidence_quote": "Momentic separates the agent that writes software from an independent QA agent given the original requirements, a live app, and fresh context",
+   "generated_at": "2026-12-07T13:20:07-05:00",
+   "input_hash": "ed124ede1706924b",
+   "model": "inkling-2-mini",
+   "name": "Momentic",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-live-verification-beats-agent-self-grading",
+    "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
+   ],
+   "text": "Momentic is an organization that audits AI-authored unit tests and separates the agent that writes software from an independent QA agent given the original requirements, a live app, and fresh context.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages say Momentic audits AI-authored unit tests and separates the software-writing agent from an independent QA agent with requirements, live app, fresh context."
+  },
+  "momentic-s-verifier-mo": {
+   "evidence_quote": "The verifier must also stay out of the coder's control",
+   "generated_at": "2026-12-07T13:20:44-05:00",
+   "input_hash": "fe2febb3f3f05e46",
+   "model": "inkling-2-mini",
+   "name": "Momentic's verifier Mo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-live-verification-beats-agent-self-grading"
+   ],
+   "text": "Momentic's verifier Mo is an independent checker that stays outside the coder's control and is split across five model providers, used to catch real defects.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage supports independence from coder control, five model providers, and catching real defects."
   },
   "monitor": {
    "evidence_quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace.",
@@ -71954,5 +72139,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T12:23:48-05:00"
+ "updated_at": "2026-12-07T13:21:04-05:00"
 }
