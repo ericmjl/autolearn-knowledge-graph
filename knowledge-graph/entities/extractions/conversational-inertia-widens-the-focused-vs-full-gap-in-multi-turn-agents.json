@@ -1,0 +1,103 @@
+{
+ "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e367a184af269748",
+ "extracted_at": "2026-12-07T09:09:19-05:00",
+ "prompt_tokens": 1465,
+ "completion_tokens": 4579,
+ "reasoning_tokens": 3807,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.1,
+ "completion_tokens_all": 4579,
+ "entities": [
+  {
+   "name": "Conversational inertia",
+   "type": "Concept",
+   "quote": "longer context does not just add information, it amplifies conversational inertia"
+  },
+  {
+   "name": "focused-vs-full gap",
+   "type": "Concept",
+   "quote": "That is the same failure class the focused-vs-full gap note measures"
+  },
+  {
+   "name": "Clip-context management",
+   "type": "Method",
+   "quote": "Clip-context management makes the correction at inference time"
+  },
+  {
+   "name": "Context Preference Learning",
+   "type": "Method",
+   "quote": "Context Preference Learning pushes the same lever at training time"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "to 68.9% on Qwen3-8B"
+  },
+  {
+   "name": "sliding windows",
+   "type": "Method",
+   "quote": "against 64.9% for sliding windows"
+  },
+  {
+   "name": "diagonal inertia",
+   "type": "Concept",
+   "quote": "cuts diagonal inertia by 11% on Qwen3-8B"
+  },
+  {
+   "name": "DPO-based LoRA fine-tuning",
+   "type": "Method",
+   "quote": "a DPO-based LoRA fine-tuning on short-versus-long preference pairs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Clip-context management",
+   "relation": "improves_on",
+   "target": "sliding windows",
+   "quote": "Clip-context management makes the correction at inference time: periodically clearing history to a short retention window, the method lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context, and it stays KV-cache compatible.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states method lifts average to 68.9% vs 64.9% for sliding windows."
+  },
+  {
+   "source": "Context Preference Learning",
+   "relation": "uses",
+   "target": "DPO-based LoRA fine-tuning",
+   "quote": "Context Preference Learning pushes the same lever at training time: a DPO-based LoRA fine-tuning on short-versus-long preference pairs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Context Preference Learning is a DPO-based LoRA fine-tuning.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Context Preference Learning",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "quote": "Context Preference Learning pushes the same lever at training time: a DPO-based LoRA fine-tuning on short-versus-long preference pairs, touching only 0.4% of parameters, cuts diagonal inertia by 11% on Qwen3-8B",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote reports inertia reduction on Qwen3-8B; that is evaluation, not use."
+  },
+  {
+   "source": "Clip-context management",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "quote": "Clip-context management makes the correction at inference time: periodically clearing history to a short retention window, the method lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context, and it stays KV-cache compatible.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote reports 68.9% on Qwen3-8B; that is evaluation, not use."
+  }
+ ]
+}

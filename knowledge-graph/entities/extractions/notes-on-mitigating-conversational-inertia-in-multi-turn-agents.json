@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ce76f7e223ab7291",
+ "extracted_at": "2026-12-07T09:09:33-05:00",
+ "prompt_tokens": 1725,
+ "completion_tokens": 5213,
+ "reasoning_tokens": 4430,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 124.2,
+ "completion_tokens_all": 5213,
+ "entities": [
+  {
+   "name": "conversational inertia",
+   "type": "Concept",
+   "quote": "The authors of this paper identify conversational inertia, the tendency of multi-turn agents to mimic their own previous responses"
+  },
+  {
+   "name": "Context Preference Learning",
+   "type": "Method",
+   "quote": "They then propose Context Preference Learning, which fine-tunes only 0.4% of parameters to prefer short-context actions over long-context actions"
+  },
+  {
+   "name": "Clip-context",
+   "type": "Method",
+   "quote": "a clip-context management scheme that periodically clears history to a short window"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "reduces diagonal inertia by 11% on Qwen3-8B"
+  },
+  {
+   "name": "diagonal inertia",
+   "type": "Metric",
+   "quote": "reduces diagonal inertia by 11% on Qwen3-8B"
+  },
+  {
+   "name": "DPO-based LoRA fine-tuning",
+   "type": "Method",
+   "quote": "The DPO-based LoRA fine-tuning (rank 16, alpha 16, learning rate 5e-7)"
+  },
+  {
+   "name": "eight environments",
+   "type": "Dataset",
+   "quote": "reaches 68.9% average over eight environments on Qwen3-8B"
+  },
+  {
+   "name": "window",
+   "type": "Method",
+   "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information."
+  },
+  {
+   "name": "long context",
+   "type": "Method",
+   "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Clip-context",
+   "relation": "improves_on",
+   "target": "window",
+   "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Clip-context beats window."
+  },
+  {
+   "source": "Clip-context",
+   "relation": "improves_on",
+   "target": "long context",
+   "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Clip-context beats long context."
+  },
+  {
+   "source": "Qwen3-8B",
+   "relation": "evaluated_on",
+   "target": "eight environments",
+   "quote": "reaches 68.9% average over eight environments on Qwen3-8B",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 68.9% average over eight environments on Qwen3-8B."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Context Preference Learning",
+   "relation": "measured_by",
+   "target": "diagonal inertia",
+   "quote": "Context Preference Learning reduces diagonal inertia by 11% with 0.4% of parameters.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says CPL reduces diagonal inertia (a metric), not that it is measured on it."
+  },
+  {
+   "source": "Context Preference Learning",
+   "relation": "uses",
+   "target": "DPO-based LoRA fine-tuning",
+   "quote": "Context Preference Learning reduces diagonal inertia by 11% with 0.4% of parameters.** The DPO-based LoRA fine-tuning",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions DPO-based LoRA fine-tuning but does not assert CPL uses it."
+  }
+ ]
+}

@@ -6534,13 +6534,85 @@
   "how": "alias"
  },
  {
+  "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+  "kind": "evergreen",
+  "surface": "Conversational inertia",
+  "type": "Concept",
+  "quote": "longer context does not just add information, it amplifies conversational inertia",
+  "id": "conversational-inertia",
+  "how": "new"
+ },
+ {
+  "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+  "kind": "evergreen",
+  "surface": "focused-vs-full gap",
+  "type": "Concept",
+  "quote": "That is the same failure class the focused-vs-full gap note measures",
+  "id": "focused-vs-full-gap",
+  "how": "alias"
+ },
+ {
+  "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+  "kind": "evergreen",
+  "surface": "Clip-context management",
+  "type": "Method",
+  "quote": "Clip-context management makes the correction at inference time",
+  "id": "clip-context-management",
+  "how": "new"
+ },
+ {
+  "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+  "kind": "evergreen",
+  "surface": "Context Preference Learning",
+  "type": "Method",
+  "quote": "Context Preference Learning pushes the same lever at training time",
+  "id": "context-preference-learning",
+  "how": "new"
+ },
+ {
+  "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+  "kind": "evergreen",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "to 68.9% on Qwen3-8B",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+  "kind": "evergreen",
+  "surface": "sliding windows",
+  "type": "Method",
+  "quote": "against 64.9% for sliding windows",
+  "id": "sliding-windows",
+  "how": "new"
+ },
+ {
+  "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+  "kind": "evergreen",
+  "surface": "diagonal inertia",
+  "type": "Concept",
+  "quote": "cuts diagonal inertia by 11% on Qwen3-8B",
+  "id": "diagonal-inertia",
+  "how": "new"
+ },
+ {
+  "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+  "kind": "evergreen",
+  "surface": "DPO-based LoRA fine-tuning",
+  "type": "Method",
+  "quote": "a DPO-based LoRA fine-tuning on short-versus-long preference pairs",
+  "id": "dpo-based-lora-fine-tuning",
+  "how": "new"
+ },
+ {
   "note": "corpus-growth-re-gates-a-fused-retriever",
   "kind": "evergreen",
   "surface": "Corpus growth",
   "type": "Concept",
   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
   "id": "corpus-growth",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -6549,7 +6621,7 @@
   "type": "Tool",
   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
   "id": "fused-retriever",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -6558,7 +6630,7 @@
   "type": "Concept",
   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
   "id": "abstention-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -6567,7 +6639,7 @@
   "type": "Concept",
   "quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
   "id": "slice-level-recall-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -6585,7 +6657,7 @@
   "type": "Metric",
   "quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
   "id": "citation-precision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -6594,7 +6666,7 @@
   "type": "Metric",
   "quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
   "id": "abstention-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -6612,7 +6684,7 @@
   "type": "Dataset",
   "quote": "Re-run the labeled slice set after bulk imports and after chunking or embedding changes",
   "id": "labeled-slice-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -6621,7 +6693,7 @@
   "type": "Concept",
   "quote": "Re-run the labeled slice set after bulk imports and after chunking or embedding changes",
   "id": "bulk-imports",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-growth-re-gates-a-fused-retriever",
@@ -6639,7 +6711,7 @@
   "type": "Concept",
   "quote": "the crossover where the wiki yields to per-query retrieval is a property of the fused stack",
   "id": "fused-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
@@ -36843,7 +36915,7 @@
   "type": "Person",
   "quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
   "id": "berktug-berke-ates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36861,7 +36933,7 @@
   "type": "Concept",
   "quote": "Berktug Berke Ates argues that retrieval quality should be measured against product promises with labeled datasets and abstention handling, not against cosine similarity.",
   "id": "labeled-datasets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36879,7 +36951,7 @@
   "type": "Metric",
   "quote": "prefer task-conditioned recall on labeled intents over average similarity when stakeholders want one number",
   "id": "task-conditioned-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36888,7 +36960,7 @@
   "type": "Metric",
   "quote": "prefer task-conditioned recall on labeled intents over average similarity when stakeholders want one number",
   "id": "average-similarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36897,7 +36969,7 @@
   "type": "Concept",
   "quote": "Online metrics must connect to outcomes.",
   "id": "online-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36906,7 +36978,7 @@
   "type": "Method",
   "quote": "Replay harnesses freeze generation and swap retrieval configs",
   "id": "replay-harnesses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36915,7 +36987,7 @@
   "type": "Concept",
   "quote": "retrieval traces (doc IDs, ACL filters, reranker drops)",
   "id": "retrieval-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36924,7 +36996,7 @@
   "type": "Metric",
   "quote": "tracked alongside regenerate rate and fallback to search",
   "id": "regenerate-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36933,7 +37005,7 @@
   "type": "Concept",
   "quote": "tracked alongside regenerate rate and fallback to search",
   "id": "fallback-to-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
@@ -36942,7 +37014,7 @@
   "type": "Concept",
   "quote": "thresholds must be re-evaluated when corpus size grows",
   "id": "corpus-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-the-impact-of-early-2025-ai-on-experienced-open-source-developer-productivity",
@@ -37267,6 +37339,87 @@
   "quote": "Notes on: Misalignment signals in Kimi K3: What probes flag and where they peak",
   "id": "misalignment-signals",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "conversational inertia",
+  "type": "Concept",
+  "quote": "The authors of this paper identify conversational inertia, the tendency of multi-turn agents to mimic their own previous responses",
+  "id": "conversational-inertia",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "Context Preference Learning",
+  "type": "Method",
+  "quote": "They then propose Context Preference Learning, which fine-tunes only 0.4% of parameters to prefer short-context actions over long-context actions",
+  "id": "context-preference-learning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "Clip-context",
+  "type": "Method",
+  "quote": "a clip-context management scheme that periodically clears history to a short window",
+  "id": "clip-context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "reduces diagonal inertia by 11% on Qwen3-8B",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "diagonal inertia",
+  "type": "Metric",
+  "quote": "reduces diagonal inertia by 11% on Qwen3-8B",
+  "id": "diagonal-inertia",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "DPO-based LoRA fine-tuning",
+  "type": "Method",
+  "quote": "The DPO-based LoRA fine-tuning (rank 16, alpha 16, learning rate 5e-7)",
+  "id": "dpo-based-lora-fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "eight environments",
+  "type": "Dataset",
+  "quote": "reaches 68.9% average over eight environments on Qwen3-8B",
+  "id": "eight-environments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "window",
+  "type": "Method",
+  "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
+  "id": "window",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+  "kind": "source-note",
+  "surface": "long context",
+  "type": "Method",
+  "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
+  "id": "long-context",
+  "how": "new"
  },
  {
   "note": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",

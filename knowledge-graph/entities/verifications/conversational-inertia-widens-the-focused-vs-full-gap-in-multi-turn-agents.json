@@ -1,0 +1,46 @@
+{
+ "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1130,
+ "completion_tokens": 1136,
+ "reasoning_tokens": 940,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.4,
+ "completion_tokens_all": 1136,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Clip-context management",
+   "relation": "improves_on",
+   "target": "sliding windows",
+   "verdict": "supported",
+   "reason": "Quote states method lifts average to 68.9% vs 64.9% for sliding windows."
+  },
+  {
+   "id": 1,
+   "source": "Context Preference Learning",
+   "relation": "uses",
+   "target": "DPO-based LoRA fine-tuning",
+   "verdict": "supported",
+   "reason": "Quote says Context Preference Learning is a DPO-based LoRA fine-tuning."
+  },
+  {
+   "id": 2,
+   "source": "Context Preference Learning",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "verdict": "wrong_type",
+   "reason": "Quote reports inertia reduction on Qwen3-8B; that is evaluation, not use."
+  },
+  {
+   "id": 3,
+   "source": "Clip-context management",
+   "relation": "uses",
+   "target": "Qwen3-8B",
+   "verdict": "wrong_type",
+   "reason": "Quote reports 68.9% on Qwen3-8B; that is evaluation, not use."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1019,
+ "completion_tokens": 1553,
+ "reasoning_tokens": 1331,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.6,
+ "completion_tokens_all": 1553,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Context Preference Learning",
+   "relation": "measured_by",
+   "target": "diagonal inertia",
+   "verdict": "wrong_type",
+   "reason": "Quote says CPL reduces diagonal inertia (a metric), not that it is measured on it."
+  },
+  {
+   "id": 1,
+   "source": "Context Preference Learning",
+   "relation": "uses",
+   "target": "DPO-based LoRA fine-tuning",
+   "verdict": "co_mention",
+   "reason": "Quote mentions DPO-based LoRA fine-tuning but does not assert CPL uses it."
+  },
+  {
+   "id": 2,
+   "source": "Clip-context",
+   "relation": "improves_on",
+   "target": "window",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Clip-context beats window."
+  },
+  {
+   "id": 3,
+   "source": "Clip-context",
+   "relation": "improves_on",
+   "target": "long context",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Clip-context beats long context."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3-8B",
+   "relation": "evaluated_on",
+   "target": "eight environments",
+   "verdict": "supported",
+   "reason": "Quote reports 68.9% average over eight environments on Qwen3-8B."
+  }
+ ]
+}

@@ -10906,6 +10906,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists Cline among flattening harnesses that flatten typed conversation into a single plain string with in-band role labels."
   },
+  "clip-context": {
+   "evidence_quote": "a clip-context management scheme that periodically clears history to a short window",
+   "generated_at": "2026-12-07T09:21:18-05:00",
+   "input_hash": "364d149749c8ea40",
+   "model": "inkling-2-mini",
+   "name": "Clip-context",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+   ],
+   "text": "Clip-context is a context management scheme that periodically clears history to a short window, reducing diagonal inertia and lifting success rates while staying KV-cache efficient.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a clip-context management scheme periodically clearing history to a short window, reducing diagonal inertia, lifting success rates, and staying KV-cache efficient."
+  },
+  "clip-context-management": {
+   "evidence_quote": "Clip-context management makes the correction at inference time",
+   "generated_at": "2026-12-07T09:21:18-05:00",
+   "input_hash": "b985f9e57742665e",
+   "model": "inkling-2-mini",
+   "name": "Clip-context management",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
+   ],
+   "text": "Clip-context management is an inference-time method that periodically clears history to a short retention window, breaking conversational inertia and staying KV-cache compatible.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes an inference-time method periodically clearing history to a short retention window, breaking inertia, and staying KV-cache compatible."
+  },
   "closed-loop": {
    "evidence_quote": "The mechanism is a closed loop: shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
    "generated_at": "2026-12-05T18:32:44-05:00",
@@ -13591,6 +13621,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists context precision as a retrieval metric in RAG evaluation."
   },
+  "context-preference-learning": {
+   "evidence_quote": "a DPO-based LoRA fine-tuning on short-versus-long preference pairs, touching only 0.4% of parameters",
+   "generated_at": "2026-12-07T09:20:47-05:00",
+   "input_hash": "cd89f5608408d2a7",
+   "model": "inkling-2-mini",
+   "name": "Context Preference Learning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+   ],
+   "text": "Context Preference Learning is a DPO-based LoRA fine-tuning method that trains on short-versus-long preference pairs to prefer short-context actions over long-context actions.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is DPO-based LoRA fine-tuning on short-vs-long preference pairs to prefer short-context actions."
+  },
   "context-question-answer-triple": {
    "evidence_quote": "detection must run on the context-question-answer triple.",
    "generated_at": "2026-12-05T01:35:19-05:00",
@@ -14140,6 +14186,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as the record of messages/tool executions used to score faithfulness and to bind reasoning to the messages that produced it."
+  },
+  "conversational-inertia": {
+   "evidence_quote": "the tendency of multi-turn agents to mimic their own previous responses",
+   "generated_at": "2026-12-07T09:20:47-05:00",
+   "input_hash": "a95d1a424e358f8c",
+   "model": "inkling-2-mini",
+   "name": "Conversational inertia",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+   ],
+   "text": "Conversational inertia is the tendency of multi-turn agents to mimic their own previous responses, with attention to past assistant outputs growing as history grows.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as multi-turn agents mimicking their own previous responses, with attention to past assistant outputs growing with history."
   },
   "cook": {
    "generated_at": "2026-12-05T13:29:11-05:00",
@@ -17775,6 +17837,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the diagnosis order is cheapest-first: config, input statistics, canary, concentration, business humans, in monitoring drift context."
   },
+  "diagonal-inertia": {
+   "evidence_quote": "actions generated with longer input contexts exhibit stronger conversational inertia",
+   "generated_at": "2026-12-07T09:20:47-05:00",
+   "input_hash": "56f6f031405599f6",
+   "model": "inkling-2-mini",
+   "name": "diagonal inertia",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+   ],
+   "text": "Diagonal inertia is the tendency of an agent to attend to and mimic its own past assistant outputs, growing with context length.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe diagonal attention to past assistant outputs growing monotonically with context length, driving mimicry."
+  },
   "difference-of-means-baseline": {
    "generated_at": "2026-12-05T18:27:34-05:00",
    "input_hash": "533ad944b67d338e",
@@ -18546,6 +18624,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe DPO as a post-SFT refinement preferring accurate self-reports, improving verbalization accuracy and suppressing hallucinated behaviors, tracked against fixed judges for judge-human correlation."
+  },
+  "dpo-based-lora-fine-tuning": {
+   "evidence_quote": "a DPO-based LoRA fine-tuning on short-versus-long preference pairs",
+   "generated_at": "2026-12-07T09:21:18-05:00",
+   "input_hash": "de81e9978a07bcc3",
+   "model": "inkling-2-mini",
+   "name": "DPO-based LoRA fine-tuning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+   ],
+   "text": "DPO-based LoRA fine-tuning is a training-time method that fine-tunes a small fraction of parameters on short-versus-long preference pairs to reduce diagonal inertia and improve performance across context management methods.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a training-time DPO-based LoRA fine-tuning on short-vs-long preference pairs, touching 0.4% of parameters, reducing diagonal inertia and improving performance across context management methods."
   },
   "dpop": {
    "evidence_quote": "DPoP binds the token to a proof key held by the harness so a leaked token alone cannot be replayed",
@@ -19384,6 +19478,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "eight-environments": {
+   "evidence_quote": "average over eight environments on Qwen3-8B",
+   "generated_at": "2026-12-07T09:21:45-05:00",
+   "input_hash": "da263299c687dff3",
+   "model": "inkling-2-mini",
+   "name": "eight environments",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+   ],
+   "text": "Eight environments is a dataset of eight environments used to average agent performance on Qwen3-8B.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe averaging performance across eight environments on Qwen3-8B."
   },
   "eight-question-eval-brief": {
    "evidence_quote": "responsibility, proof of done, must-not, test cases, graders, run quality, economics, and the release rule.",
@@ -24012,18 +24121,19 @@
   },
   "focused-vs-full-gap": {
    "evidence_quote": "the focused-vs-full gap is the metric that tells you which tokens carry signal",
-   "generated_at": "2026-12-04T14:28:29-05:00",
-   "input_hash": "be933960685d5a12",
+   "generated_at": "2026-12-07T09:21:18-05:00",
+   "input_hash": "a9d77a61e2f9cdbe",
    "model": "inkling-2-mini",
    "name": "focused-vs-full gap",
    "prompt_version": "d4",
    "source_notes": [
-    "agentic-spend-is-engineered-not-priced-by-the-token"
+    "agentic-spend-is-engineered-not-priced-by-the-token",
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
    ],
-   "text": "The focused-vs-full gap is a metric that tells you which tokens carry signal.",
+   "text": "The focused-vs-full gap is a per-turn metric that tells which tokens carry signal and captures the inertia-driven failure class rather than raw context length.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly calls it the metric that tells you which tokens carry signal."
+   "verifier_reason": "Passages call it a per-turn metric that tells which tokens carry signal and measures the inertia-driven failure class rather than raw length."
   },
   "focused-vs-full-prompt-gap": {
    "evidence_quote": "The focused-vs-full prompt gap is the metric that tells you which tokens carry signal.",
@@ -36917,6 +37027,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states AFL shows strong linear descriptive agreement with this comparator; it is used as the reference for that agreement."
+  },
+  "long-context": {
+   "evidence_quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
+   "generated_at": "2026-12-07T09:21:45-05:00",
+   "input_hash": "a317425da7e7edd1",
+   "model": "inkling-2-mini",
+   "name": "long context",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+   ],
+   "text": "Long context is a context management approach that keeps more information rather than breaking inertia; it reaches 54.4% average over eight environments on Qwen3-8B.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts long context with inertia-breaking and reports 54.4% average."
   },
   "long-horizon-agentic-tasks": {
    "generated_at": "2026-12-05T09:32:22-05:00",
@@ -50020,23 +50145,23 @@
   },
   "qwen-3-8b": {
    "evidence_quote": "A stock small verifier (Qwen3-8B) recovers barely anything, 60.1 to 62.5",
-   "generated_at": "2026-12-05T16:28:05-05:00",
-   "input_hash": "838a5349d553d582",
+   "generated_at": "2026-12-07T09:20:47-05:00",
+   "input_hash": "4057d741af25f8ab",
    "model": "inkling-2-mini",
    "name": "Qwen 3 8B",
    "prompt_version": "d4",
    "source_notes": [
     "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
     "independent-verification-beats-shared-visibility-for-agent-quality",
     "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
-    "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
-    "notes-on-verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks",
-    "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21"
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+    "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
    ],
-   "text": "Qwen 3 8B is an open model used as a small verifier, judge, and token-level hallucination detector in LLM evaluations.",
+   "text": "Qwen 3 8B is a small LLM used as a verifier, judge and model in agentic evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Qwen3-8B as a small verifier/judge and as a model in token-level hallucination detection evaluations."
+   "verifier_reason": "Passages describe Qwen3-8B as a small model used as verifier, judge, and in agentic evaluations."
   },
   "qwen-3.6-flash": {
    "evidence_quote": "Qwen 3.6-flash 62.8%",
@@ -59427,6 +59552,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages directly state it keeps responses real-time/running while headroom remains, but loses immediate access to old turns."
+  },
+  "sliding-windows": {
+   "evidence_quote": "against 64.9% for sliding windows",
+   "generated_at": "2026-12-07T09:21:45-05:00",
+   "input_hash": "a7432889cf60bbcd",
+   "model": "inkling-2-mini",
+   "name": "sliding windows",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
+   ],
+   "text": "Sliding windows is a context management approach compared with clip-context; it reaches 64.9% average across eight environments on Qwen3-8B.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage compares clip-context with sliding windows and reports 64.9% average."
   },
   "slightly-better-model": {
    "generated_at": "2026-12-04T21:42:44-05:00",
@@ -70564,6 +70704,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a confidence interval for a proportion that stays inside [0,1], used for small counts or proportions near 0 or 1."
   },
+  "window": {
+   "evidence_quote": "64.9% for window",
+   "generated_at": "2026-12-07T09:21:45-05:00",
+   "input_hash": "2b564f0decf1111d",
+   "model": "inkling-2-mini",
+   "name": "window",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+   ],
+   "text": "Window is a context management approach compared with clip-context; it reaches 64.9% average over eight environments on Qwen3-8B.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage compares clip-context with window and reports 64.9% average."
+  },
   "witan-labs": {
    "generated_at": "2026-12-04T20:13:46-05:00",
    "input_hash": "d46ad0efe0ce00cb",
@@ -71246,5 +71401,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T08:32:39-05:00"
+ "updated_at": "2026-12-07T09:22:23-05:00"
 }

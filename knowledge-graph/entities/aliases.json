@@ -28257,6 +28257,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "conversational-inertia": {
+   "name": "Conversational inertia",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clip-context-management": {
+   "name": "Clip-context management",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-preference-learning": {
+   "name": "Context Preference Learning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sliding-windows": {
+   "name": "sliding windows",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diagonal-inertia": {
+   "name": "diagonal inertia",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dpo-based-lora-fine-tuning": {
+   "name": "DPO-based LoRA fine-tuning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clip-context": {
+   "name": "Clip-context",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eight-environments": {
+   "name": "eight environments",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "window": {
+   "name": "window",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-context": {
+   "name": "long context",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40002,6 +40062,36 @@
    "string": 0.867,
    "cosine": 0.832,
    "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Clip-context management",
+   "b": "context management",
+   "b_id": "context-management",
+   "string": 0.878,
+   "cosine": 0.835,
+   "note": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Clip-context",
+   "b": "active context",
+   "b_id": "active-context",
+   "string": 0.769,
+   "cosine": 0.774,
+   "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "long context",
+   "b": "Clip-context",
+   "b_id": "clip-context",
+   "string": 0.75,
+   "cosine": 0.759,
+   "note": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
