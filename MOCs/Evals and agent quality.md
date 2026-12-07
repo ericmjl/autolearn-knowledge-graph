@@ -150,6 +150,7 @@
 - [[notes-on-your-coding-agent-shouldn-t-grade-its-own-homework|Your coding agent shouldn't grade its own homework]]
 - [[notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale|Eval Set Drift: How to Know When Your Golden Set Went Stale]]
 - [[notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent|GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.]]
+- [[notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co|Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co]]
 
 ## Notes
 
@@ -318,6 +319,7 @@
 - [[a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth|A living regression dataset needs scheduled re-validation, not just growth]]
 - [[independent-live-verification-beats-agent-self-grading|Independent live verification beats agent self-grading]]
 - [[per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh|Per-slice MMD turns a stale-set trigger into a sized refresh]]
+- [[a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see|A shadow set surfaces drift the green gold set cannot see]]
 
 ## Open questions
 
