@@ -20155,6 +20155,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth.md"
+    },
+    {
+      "id": "fresh-context",
+      "type": "Concept",
+      "label": "Fresh Context",
+      "created_at": "2026-12-07T18:06:40.863029Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
+        "independent-live-verification-beats-agent-self-grading",
+        "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
+        "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+        "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
+        "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
+        "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+        "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide"
+      ]
+    },
+    {
+      "id": "raw-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "type": "RawArticle",
+      "label": "Your coding agent shouldn't grade its own homework",
+      "title": "Your coding agent shouldn't grade its own homework",
+      "url": "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+      "hash_sha256": "f3b30f7098c46aba",
+      "fetched_at": "2026-12-07T18:01:43Z",
+      "fetch_status": "ok",
+      "domain": "stackoverflow.blog",
+      "path": "raw/your-coding-agent-shouldn-t-grade-its-own-homework.md",
+      "created_at": "2026-12-07T18:06:40Z"
+    },
+    {
+      "id": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "type": "SourceNote",
+      "label": "Notes on: Your coding agent shouldn't grade its own homework",
+      "title": "Notes on: Your coding agent shouldn't grade its own homework",
+      "raw": "your-coding-agent-shouldn-t-grade-its-own-homework",
+      "url": "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+      "created_at": "2026-12-07T18:02:29Z",
+      "updated_at": "2026-12-07T18:02:29Z",
+      "path": "source-notes/notes-on-your-coding-agent-shouldn-t-grade-its-own-homework.md"
+    },
+    {
+      "id": "independent-live-verification-beats-agent-self-grading",
+      "type": "EvergreenNote",
+      "label": "Independent live verification beats agent self-grading",
+      "title": "Independent live verification beats agent self-grading",
+      "slug": "independent-live-verification-beats-agent-self-grading",
+      "inputs": [
+        "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+        "independent-oversight-roles-not-shared-visibility-keep-agents-honest"
+      ],
+      "provenance_urls": [
+        "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-07T18:05:39Z",
+      "updated_at": "2026-12-07T18:05:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/independent-live-verification-beats-agent-self-grading.md"
     }
   ],
   "edges": [
@@ -31134,6 +31199,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "raw-your-coding-agent-shouldn-t-grade-its-own-homework"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
       "target": "raw-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem"
     },
@@ -33586,6 +33656,16 @@
       "target": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
       "why": "Note A builds on Note B's interaction-level/false-success point and adds a new mechanism and scope: independent artifact verification, attestation questions, and judge abstain/reversed-label checks.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "independent-oversight-roles-not-shared-visibility-keep-agents-honest"
     },
     {
       "type": "SYNTHESIZES",
@@ -36266,6 +36346,118 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-80-problem-in-agentic-coding",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-live-verification-beats-agent-self-grading",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

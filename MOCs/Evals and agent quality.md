@@ -147,6 +147,7 @@
 - [[notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each|When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co]]
 - [[notes-on-how-reward-hacking-detection-works-in-ari|How reward hacking detection works in Ari]]
 - [[notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless|How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless]]
+- [[notes-on-your-coding-agent-shouldn-t-grade-its-own-homework|Your coding agent shouldn't grade its own homework]]
 
 ## Notes
 
@@ -313,6 +314,7 @@
 - [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]
 - [[in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy|In-the-wild calibration benchmarks make reward-hacking monitors trustworthy]]
 - [[a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth|A living regression dataset needs scheduled re-validation, not just growth]]
+- [[independent-live-verification-beats-agent-self-grading|Independent live verification beats agent self-grading]]
 
 ## Open questions
 

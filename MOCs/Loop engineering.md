@@ -105,6 +105,7 @@
 - [[notes-on-closing-the-loop-production-drift-detection-for-llm-evals|Closing the Loop: Production Drift Detection for LLM Evals]]
 - [[notes-on-mitigating-conversational-inertia-in-multi-turn-agents|Mitigating Conversational Inertia in Multi-Turn Agents]]
 - [[notes-on-how-reward-hacking-detection-works-in-ari|How reward hacking detection works in Ari]]
+- [[notes-on-your-coding-agent-shouldn-t-grade-its-own-homework|Your coding agent shouldn't grade its own homework]]
 
 ## Notes
 
@@ -201,6 +202,7 @@
 - [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Production judges drift silently, so detection and recalibration run on evidence]]
 - [[conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents|Conversational inertia widens the focused-vs-full gap in multi-turn agents]]
 - [[in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy|In-the-wild calibration benchmarks make reward-hacking monitors trustworthy]]
+- [[independent-live-verification-beats-agent-self-grading|Independent live verification beats agent self-grading]]
 
 ## Open questions
 
