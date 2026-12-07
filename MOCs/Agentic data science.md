@@ -7,6 +7,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-use-coding-agents-to-write-marimo-notebooks|Use coding agents to write Marimo notebooks]]
 - [[notes-on-agent-assisted-data-science-with-marimo-notebooks|Agent-assisted data science with marimo notebooks]]
 - [[notes-on-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub|Dataset freshness monitoring in the Federal Regulatory Data Hub]]
+- [[notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption|Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption]]
 
 ## Notes
 

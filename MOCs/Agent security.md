@@ -69,6 +69,7 @@
 - [[notes-on-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the|Brief independent investigation of agents’ behavior, reasoning and collaboration in the OpenAI / Hugging Face hacking incident]]
 - [[notes-on-probe-monitors-reading-activations-not-the-scratchpad|Probe monitors: reading activations, not the scratchpad]]
 - [[notes-on-agent-memory-poisoning-provenance-can-t-buy-truth|Agent memory poisoning: provenance can't buy truth]]
+- [[notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption|Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption]]
 
 ## Notes
 
@@ -136,6 +137,7 @@
 - [[reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log|Reconstruction decodes the attacker's own channels, not the raw log]]
 - [[sealed-harnesses-leave-harness-choice-as-a-hidden-confound|Sealed harnesses leave harness choice as a hidden confound]]
 - [[a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface|A blind check needs the conclusion absent from its reachable surface]]
+- [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]
 
 ## Open questions
 

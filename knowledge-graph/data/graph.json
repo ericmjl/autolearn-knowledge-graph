@@ -19826,6 +19826,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree.md"
+    },
+    {
+      "id": "raw-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+      "type": "RawArticle",
+      "label": "Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+      "title": "Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+      "url": "https://www.remio.ai/post/anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryp",
+      "hash_sha256": "a8ad2e1c7c4d423e",
+      "fetched_at": "2026-12-07T12:03:44Z",
+      "fetch_status": "ok",
+      "domain": "www.remio.ai",
+      "path": "raw/anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption.md",
+      "created_at": "2026-12-07T12:14:23Z"
+    },
+    {
+      "id": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+      "type": "SourceNote",
+      "label": "Notes on: Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+      "title": "Notes on: Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption",
+      "raw": "anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+      "url": "https://www.remio.ai/post/anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryp",
+      "created_at": "2026-12-07T12:04:27Z",
+      "updated_at": "2026-12-07T12:04:27Z",
+      "path": "source-notes/notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption.md"
+    },
+    {
+      "id": "context-binding-closes-replay-not-the-evidence-gap",
+      "type": "EvergreenNote",
+      "label": "Context binding closes replay, not the evidence gap",
+      "title": "Context binding closes replay, not the evidence gap",
+      "slug": "context-binding-closes-replay-not-the-evidence-gap",
+      "inputs": [
+        "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+        "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles"
+      ],
+      "provenance_urls": [
+        "https://www.remio.ai/post/anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryp",
+        "https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-07T12:13:04Z",
+      "updated_at": "2026-12-07T12:13:04Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/context-binding-closes-replay-not-the-evidence-gap.md"
     }
   ],
   "edges": [
@@ -28855,6 +28904,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -29058,6 +29114,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july-2026-incident",
       "target": "raw-anatomy-of-a-frontier-lab-agent-intrusion-a-technical-timeline-of-the-july-2026-incident"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+      "target": "raw-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
     },
     {
       "type": "SUMMARIZES",
@@ -31639,6 +31700,16 @@
       "target": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
       "why": "A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "context-binding-closes-replay-not-the-evidence-gap",
+      "target": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "context-binding-closes-replay-not-the-evidence-gap",
+      "target": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles"
     },
     {
       "type": "SYNTHESIZES",
@@ -35626,8 +35697,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
-      "target": "eval-set",
+      "source": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
+      "target": "agent-trajectories",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -308,6 +308,7 @@
 - [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Production judges drift silently, so detection and recalibration run on evidence]]
 - [[trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs|Trace-level evaluation is the only check that catches lucky-correct agent runs]]
 - [[a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree|A written signal hierarchy keeps evals honest when signals disagree]]
+- [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]
 
 ## Open questions
 
