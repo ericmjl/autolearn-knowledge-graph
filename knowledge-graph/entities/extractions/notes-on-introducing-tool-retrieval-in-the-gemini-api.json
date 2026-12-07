@@ -1,0 +1,99 @@
+{
+ "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "31c5a8c5088ae612",
+ "extracted_at": "2026-12-07T11:10:13-05:00",
+ "prompt_tokens": 1815,
+ "completion_tokens": 3715,
+ "reasoning_tokens": 3066,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 211.3,
+ "completion_tokens_all": 15715,
+ "entities": [
+  {
+   "name": "Tool Retrieval",
+   "type": "Method",
+   "quote": "Google ships Tool Retrieval in the Gemini Interactions API."
+  },
+  {
+   "name": "Gemini Interactions API",
+   "type": "Tool",
+   "quote": "Google ships Tool Retrieval in the Gemini Interactions API."
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google ships Tool Retrieval in the Gemini Interactions API."
+  },
+  {
+   "name": "tool_search",
+   "type": "Tool",
+   "quote": "To turn on Tool Retrieval, the request adds a tool_search tool and sets defer_loading: true on the tools to hold back."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Tool Retrieval works with remote MCP servers in the Gemini API."
+  },
+  {
+   "name": "prefix caching",
+   "type": "Concept",
+   "quote": "Tool Retrieval plays well with prefix caching: deferred schemas stay out of the start of the prompt and the schemas the model loads are added later in the conversation, so the cached prefix stays the same from turn to turn."
+  },
+  {
+   "name": "client-side retrieval",
+   "type": "Method",
+   "quote": "It runs in one request (search, load, call), plays well with prefix caching and remote MCP servers, and supports client-side retrieval for own registries, per-user permission filters, and mid-conversation tool injection."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Tool Retrieval",
+   "relation": "part_of",
+   "target": "Gemini Interactions API",
+   "quote": "Google ships Tool Retrieval in the Gemini Interactions API.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Tool Retrieval is shipped in the Gemini Interactions API, indicating it is part of that API."
+  },
+  {
+   "source": "Tool Retrieval",
+   "relation": "proposed_by",
+   "target": "Google",
+   "quote": "Google ships Tool Retrieval in the Gemini Interactions API.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Google ships Tool Retrieval, indicating Google introduced/released it."
+  },
+  {
+   "source": "Tool Retrieval",
+   "relation": "uses",
+   "target": "tool_search",
+   "quote": "To turn on Tool Retrieval, the request adds a tool_search tool and sets defer_loading: true on the tools to hold back.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says enabling Tool Retrieval adds a tool_search tool, so it uses tool_search.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Tool Retrieval",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "Tool Retrieval works with remote MCP servers in the Gemini API.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Tool Retrieval works with remote MCP servers, indicating it uses MCP.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

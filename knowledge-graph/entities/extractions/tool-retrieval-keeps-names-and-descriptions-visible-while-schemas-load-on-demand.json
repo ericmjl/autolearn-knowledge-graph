@@ -1,0 +1,132 @@
+{
+ "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3d6181d8ea7a4b08",
+ "extracted_at": "2026-12-07T11:08:27-05:00",
+ "prompt_tokens": 1561,
+ "completion_tokens": 5307,
+ "reasoning_tokens": 4388,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 108.2,
+ "completion_tokens_all": 5307,
+ "entities": [
+  {
+   "name": "Tool retrieval",
+   "type": "Method",
+   "quote": "Google's Tool Retrieval in the Gemini Interactions API holds the full library on standby"
+  },
+  {
+   "name": "Gemini Interactions API",
+   "type": "Tool",
+   "quote": "Google's Tool Retrieval in the Gemini Interactions API holds the full library on standby"
+  },
+  {
+   "name": "Tool Search Tool",
+   "type": "Tool",
+   "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google's Tool Retrieval in the Gemini Interactions API holds the full library on standby"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters"
+  },
+  {
+   "name": "discovery",
+   "type": "Concept",
+   "quote": "tool design splits into discovery, execution, and invocation"
+  },
+  {
+   "name": "execution",
+   "type": "Concept",
+   "quote": "the discovery half losing accuracy as the catalog grows while execution and invocation stay intact"
+  },
+  {
+   "name": "tool design",
+   "type": "Concept",
+   "quote": "tool design splits into discovery, execution, and invocation"
+  },
+  {
+   "name": "cached prefix",
+   "type": "Concept",
+   "quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn"
+  },
+  {
+   "name": "deferred schemas",
+   "type": "Concept",
+   "quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn"
+  },
+  {
+   "name": "wrong tool selection",
+   "type": "Concept",
+   "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Tool retrieval",
+   "relation": "proposed_by",
+   "target": "Google",
+   "quote": "Google's Tool Retrieval in the Gemini Interactions API holds the full library on standby",
+   "verifier": "supported",
+   "verifier_reason": "\"Google's Tool Retrieval\" attributes it to Google."
+  },
+  {
+   "source": "Tool Search Tool",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters",
+   "verifier": "supported",
+   "verifier_reason": "\"Anthropic's Tool Search Tool\" attributes it to Anthropic."
+  },
+  {
+   "source": "discovery",
+   "relation": "part_of",
+   "target": "tool design",
+   "quote": "tool design splits into discovery, execution, and invocation",
+   "verifier": "supported",
+   "verifier_reason": "Tool design splits into discovery, execution, and invocation."
+  },
+  {
+   "source": "discovery",
+   "relation": "contrasts_with",
+   "target": "execution",
+   "quote": "the discovery half losing accuracy as the catalog grows while execution and invocation stay intact",
+   "verifier": "supported",
+   "verifier_reason": "Discovery loses accuracy while execution stays intact."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Tool retrieval",
+   "relation": "uses",
+   "target": "Gemini Interactions API",
+   "quote": "Google's Tool Retrieval in the Gemini Interactions API holds the full library on standby",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote places Tool Retrieval in the API; does not say it uses it."
+  },
+  {
+   "source": "cached prefix",
+   "relation": "depends_on",
+   "target": "deferred schemas",
+   "quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links deferred schemas to prefix stability, not a work dependency."
+  }
+ ]
+}

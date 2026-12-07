@@ -28408,6 +28408,60 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "tool-retrieval": {
+   "name": "Tool Retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemini-interactions-api": {
+   "name": "Gemini Interactions API",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool_search": {
+   "name": "tool_search",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefix-caching": {
+   "name": "prefix caching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "client-side-retrieval": {
+   "name": "client-side retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "execution": {
+   "name": "execution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cached-prefix": {
+   "name": "cached prefix",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deferred-schemas": {
+   "name": "deferred schemas",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wrong-tool-selection": {
+   "name": "wrong tool selection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40273,6 +40327,46 @@
    "string": 0.774,
    "cosine": 0.725,
    "note": "notes-on-how-reward-hacking-detection-works-in-ari",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Tool Retrieval",
+   "b": "retrieval",
+   "b_id": "retrieval",
+   "string": 0.783,
+   "cosine": 0.848,
+   "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool_search",
+   "b": "Tool Search Tool",
+   "b_id": "tool-search-tool",
+   "string": 0.741,
+   "cosine": 0.954,
+   "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "client-side retrieval",
+   "b": "dense retrieval",
+   "b_id": "dense-retrieval",
+   "string": 0.778,
+   "cosine": 0.723,
+   "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "execution",
+   "b": "selection",
+   "b_id": "selection",
+   "string": 0.778,
+   "cosine": 0.706,
+   "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1040,
+ "completion_tokens": 1580,
+ "reasoning_tokens": 1330,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.4,
+ "completion_tokens_all": 1580,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tool retrieval",
+   "relation": "uses",
+   "target": "Gemini Interactions API",
+   "verdict": "co_mention",
+   "reason": "Quote places Tool Retrieval in the API; does not say it uses it."
+  },
+  {
+   "id": 1,
+   "source": "Tool retrieval",
+   "relation": "proposed_by",
+   "target": "Google",
+   "verdict": "supported",
+   "reason": "\"Google's Tool Retrieval\" attributes it to Google."
+  },
+  {
+   "id": 2,
+   "source": "Tool Search Tool",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "\"Anthropic's Tool Search Tool\" attributes it to Anthropic."
+  },
+  {
+   "id": 3,
+   "source": "discovery",
+   "relation": "part_of",
+   "target": "tool design",
+   "verdict": "supported",
+   "reason": "Tool design splits into discovery, execution, and invocation."
+  },
+  {
+   "id": 4,
+   "source": "discovery",
+   "relation": "contrasts_with",
+   "target": "execution",
+   "verdict": "supported",
+   "reason": "Discovery loses accuracy while execution stays intact."
+  },
+  {
+   "id": 5,
+   "source": "cached prefix",
+   "relation": "depends_on",
+   "target": "deferred schemas",
+   "verdict": "co_mention",
+   "reason": "Quote links deferred schemas to prefix stability, not a work dependency."
+  }
+ ]
+}

@@ -13272,7 +13272,7 @@
   "type": "Concept",
   "quote": "Calibrating a reward-hacking monitor on in-the-wild traces beats calibration on synthetic ones",
   "id": "in-the-wild-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
@@ -13281,7 +13281,7 @@
   "type": "Method",
   "quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
   "id": "prompt-iteration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
@@ -13290,7 +13290,7 @@
   "type": "Concept",
   "quote": "prompt iteration runs on a small train split (84 positives, 716 negatives) at high reasoning",
   "id": "train-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
@@ -13299,7 +13299,7 @@
   "type": "Tool",
   "quote": "In the Applied Compute monitor, the calibration set grows from traces the run itself flags",
   "id": "applied-compute-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
@@ -13308,7 +13308,7 @@
   "type": "Concept",
   "quote": "Ari investigations into flagged traces",
   "id": "flagged-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
@@ -13326,7 +13326,7 @@
   "type": "Metric",
   "quote": "the confidence score stops meaning anything",
   "id": "confidence-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
@@ -13344,7 +13344,7 @@
   "type": "Tool",
   "quote": "0.866 for Luna High",
   "id": "luna-high",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
@@ -13362,7 +13362,7 @@
   "type": "Concept",
   "quote": "human-reviewed ambiguous positives and hard negatives from recall-optimized companion monitors",
   "id": "hard-negatives",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
@@ -31083,7 +31083,7 @@
   "type": "Organization",
   "quote": "Applied Compute describe how the reward-hacking monitors in their AC2 training platform work.",
   "id": "applied-compute",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
@@ -31092,7 +31092,7 @@
   "type": "Tool",
   "quote": "Applied Compute describe how the reward-hacking monitors in their AC2 training platform work.",
   "id": "ac2-training-platform",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
@@ -31101,7 +31101,7 @@
   "type": "Concept",
   "quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace.",
   "id": "monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
@@ -31119,7 +31119,7 @@
   "type": "Tool",
   "quote": "Above a threshold (set for 2% false-positive rate), their research agent Ari launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run.",
   "id": "ari",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
@@ -31128,7 +31128,7 @@
   "type": "Tool",
   "quote": "Above a threshold (set for 2% false-positive rate), their research agent Ari launches an investigation, notifies the run owner on Slack, and can fix the task environment or stop the run.",
   "id": "slack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
@@ -31137,7 +31137,7 @@
   "type": "Dataset",
   "quote": "Monitors are calibrated on an internal benchmark of 278 positives and 2110 negatives built from human-reviewed Ari investigation traces and recall-optimized companion monitors, rather than on synthetic or instruction-induced trajectories.",
   "id": "internal-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
@@ -31146,7 +31146,7 @@
   "type": "Metric",
   "quote": "the monitor optimizes partial AUROC over FPR <= 10%, and the threshold is set for FPR 2%",
   "id": "partial-auroc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-reward-hacking-detection-works-in-ari",
@@ -33343,6 +33343,69 @@
   "quote": "Gemini 3.8 Flash recall 0.593",
   "id": "recall",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+  "kind": "source-note",
+  "surface": "Tool Retrieval",
+  "type": "Method",
+  "quote": "Google ships Tool Retrieval in the Gemini Interactions API.",
+  "id": "tool-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+  "kind": "source-note",
+  "surface": "Gemini Interactions API",
+  "type": "Tool",
+  "quote": "Google ships Tool Retrieval in the Gemini Interactions API.",
+  "id": "gemini-interactions-api",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Google ships Tool Retrieval in the Gemini Interactions API.",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+  "kind": "source-note",
+  "surface": "tool_search",
+  "type": "Tool",
+  "quote": "To turn on Tool Retrieval, the request adds a tool_search tool and sets defer_loading: true on the tools to hold back.",
+  "id": "tool_search",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Tool Retrieval works with remote MCP servers in the Gemini API.",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+  "kind": "source-note",
+  "surface": "prefix caching",
+  "type": "Concept",
+  "quote": "Tool Retrieval plays well with prefix caching: deferred schemas stay out of the start of the prompt and the schemas the model loads are added later in the conversation, so the cached prefix stays the same from turn to turn.",
+  "id": "prefix-caching",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+  "kind": "source-note",
+  "surface": "client-side retrieval",
+  "type": "Method",
+  "quote": "It runs in one request (search, load, call), plays well with prefix caching and remote MCP servers, and supports client-side retrieval for own registries, per-user permission filters, and mid-conversation tool injection.",
+  "id": "client-side-retrieval",
+  "how": "new"
  },
  {
   "note": "notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors",
@@ -63484,6 +63547,105 @@
   "quote": "accuracy-only scoring hides whether an agent grasps a tool's purpose",
   "id": "accuracy-only-scoring",
   "how": "alias"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "Tool retrieval",
+  "type": "Method",
+  "quote": "Google's Tool Retrieval in the Gemini Interactions API holds the full library on standby",
+  "id": "tool-retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "Gemini Interactions API",
+  "type": "Tool",
+  "quote": "Google's Tool Retrieval in the Gemini Interactions API holds the full library on standby",
+  "id": "gemini-interactions-api",
+  "how": "alias"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "Tool Search Tool",
+  "type": "Tool",
+  "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters",
+  "id": "tool-search-tool",
+  "how": "alias"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Google's Tool Retrieval in the Gemini Interactions API holds the full library on standby",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "discovery",
+  "type": "Concept",
+  "quote": "tool design splits into discovery, execution, and invocation",
+  "id": "discovery",
+  "how": "alias"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "execution",
+  "type": "Concept",
+  "quote": "the discovery half losing accuracy as the catalog grows while execution and invocation stay intact",
+  "id": "execution",
+  "how": "new"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "tool design",
+  "type": "Concept",
+  "quote": "tool design splits into discovery, execution, and invocation",
+  "id": "tool-design",
+  "how": "alias"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "cached prefix",
+  "type": "Concept",
+  "quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn",
+  "id": "cached-prefix",
+  "how": "new"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "deferred schemas",
+  "type": "Concept",
+  "quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn",
+  "id": "deferred-schemas",
+  "how": "new"
+ },
+ {
+  "note": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+  "kind": "evergreen",
+  "surface": "wrong tool selection",
+  "type": "Concept",
+  "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters",
+  "id": "wrong-tool-selection",
+  "how": "new"
  },
  {
   "note": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",

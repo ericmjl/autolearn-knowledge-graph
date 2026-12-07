@@ -8235,6 +8235,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes a microarchitectural covert channel where one process evicts selected cache data and another times reloads, with fast/slow reads carrying bits."
   },
+  "cached-prefix": {
+   "evidence_quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn",
+   "generated_at": "2026-12-07T11:21:05-05:00",
+   "input_hash": "e512b4304279e395",
+   "model": "inkling-2-mini",
+   "name": "cached prefix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+   ],
+   "text": "A cached prefix is the stable start of the prompt that stays the same from turn to turn when deferred schemas stay out of it; schemas the model loads are billed as input for the rest of the conversation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states deferred schemas stay out of the prompt start, keeping the cached prefix stable turn to turn, and loaded schemas are billed as input for the rest of the conversation."
+  },
   "calendar-re-checks": {
    "evidence_quote": "Calendar re-checks freeze a baseline that silently stops being the right baseline",
    "generated_at": "2026-12-04T16:34:59-05:00",
@@ -10949,6 +10964,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "client-side-retrieval": {
+   "evidence_quote": "supports client-side retrieval for own registries, per-user permission filters, and mid-conversation tool injection",
+   "generated_at": "2026-12-07T11:21:05-05:00",
+   "input_hash": "1b9c491247d1ded6",
+   "model": "inkling-2-mini",
+   "name": "client-side retrieval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-introducing-tool-retrieval-in-the-gemini-api"
+   ],
+   "text": "Client-side retrieval is a retrieval mode supported by Tool Retrieval for own registries, per-user permission filters, and mid-conversation tool injection.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Tool Retrieval supports client-side retrieval for own registries, per-user permission filters, and mid-conversation tool injection."
   },
   "cline": {
    "evidence_quote": "five flattening harnesses (pi, opencode, Cline, Aider, OpenHands)",
@@ -16996,6 +17026,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports latency/critical-path and inference-time doubling claims, not what deferred compression is."
   },
+  "deferred-schemas": {
+   "evidence_quote": "Deferred schemas stay out of the start of the prompt, so the cached prefix stays the same from turn to turn",
+   "generated_at": "2026-12-07T11:21:38-05:00",
+   "input_hash": "6b46b34ea222312d",
+   "model": "inkling-2-mini",
+   "name": "deferred schemas",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+   ],
+   "text": "Deferred schemas are tool parameter schemas held out of the start of the prompt and loaded on demand, keeping the cached prefix stable while loaded schemas are billed as input for the rest of the conversation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they stay out of the prompt start, keep cached prefix stable, and are billed as input once loaded."
+  },
   "deferred-tool-loading": {
    "evidence_quote": "deferred tool loading keeps the always-loaded surface small",
    "generated_at": "2026-12-05T01:36:12-05:00",
@@ -18200,18 +18245,19 @@
   },
   "discovery": {
    "evidence_quote": "discovery (a command surfaces the solution in context)",
-   "generated_at": "2026-12-04T21:33:55-05:00",
-   "input_hash": "b0a16b96c76f4a95",
+   "generated_at": "2026-12-07T11:20:29-05:00",
+   "input_hash": "89700616483b04af",
    "model": "inkling-2-mini",
    "name": "discovery",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity"
+    "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
    ],
-   "text": "Discovery is a metric that measures whether a command surfaces the solution in context.",
+   "text": "Discovery is a metric for whether a command surfaces the solution in context during exploration, distinct from interaction, where the agent reads or executes it.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly defines discovery as a metric where a command surfaces the solution in context."
+   "verifier_reason": "Passage defines discovery as a metric where a command surfaces the solution in context, distinct from interaction where the agent reads or executes it."
   },
   "discriminability": {
    "evidence_quote": "discriminability and self-preference screen what the judge can tell apart",
@@ -21643,6 +21689,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states example-based tests have the agent make up its own succeeding examples from internal logic, reversed by property-based tests."
+  },
+  "execution": {
+   "evidence_quote": "the discovery half losing accuracy as the catalog grows while execution and invocation stay intact",
+   "generated_at": "2026-12-07T11:21:38-05:00",
+   "input_hash": "1df33fbd80cfb797",
+   "model": "inkling-2-mini",
+   "name": "execution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+   ],
+   "text": "Execution is one of the three layers of tool design alongside discovery and invocation; in the cited result it stays intact as the catalog grows.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states tool design splits into discovery, execution, invocation, and execution stays intact as catalog grows."
   },
   "execution-feedback": {
    "evidence_quote": "Execution feedback guides harness rewrites",
@@ -26042,6 +26103,22 @@
    "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "gemini-interactions-api": {
+   "evidence_quote": "Google ships Tool Retrieval in the Gemini Interactions API.",
+   "generated_at": "2026-12-07T11:20:29-05:00",
+   "input_hash": "6aa44f94d11ce22a",
+   "model": "inkling-2-mini",
+   "name": "Gemini Interactions API",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+   ],
+   "text": "Gemini Interactions API is Google's API that ships Tool Retrieval: it keeps the full tool library on standby, loads parameter schemas only when a task needs them, cuts input tokens and latency, and keeps tool-selection accuracy as the candidate list grows.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Google's Gemini Interactions API shipping Tool Retrieval: full library on standby, schemas loaded on demand, cutting tokens/latency and preserving tool-selection accuracy."
   },
   "gemini-robotics-er-1.6": {
    "evidence_quote": "Gemini Robotics ER-1.6 in the Gemini family",
@@ -47607,6 +47684,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says suffix KV reuse prototype cut prefill compute by 4-15% per request."
   },
+  "prefix-caching": {
+   "evidence_quote": "the cached prefix stays the same from turn to turn",
+   "generated_at": "2026-12-07T11:21:38-05:00",
+   "input_hash": "ce6e7d0a7a3822ed",
+   "model": "inkling-2-mini",
+   "name": "prefix caching",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-introducing-tool-retrieval-in-the-gemini-api"
+   ],
+   "text": "Prefix caching is the reuse of a cached prompt prefix across turns; deferred schemas keep it intact because they stay out of the start of the prompt.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes cached prefix staying the same turn to turn because deferred schemas stay out of the prompt start."
+  },
   "prefix-level-scoring": {
    "evidence_quote": "Prefix-level scoring is at least as informative as prompt-only scoring",
    "generated_at": "2026-12-05T08:39:22-05:00",
@@ -54455,19 +54547,20 @@
   },
   "reward-hacking-monitor": {
    "evidence_quote": "A reward-hacking monitor is only as trustworthy as its weakest stratified slice",
-   "generated_at": "2026-12-05T23:27:17-05:00",
-   "input_hash": "c06cc64d35b81471",
+   "generated_at": "2026-12-07T11:20:29-05:00",
+   "input_hash": "b679f5f05fffb421",
    "model": "inkling-2-mini",
    "name": "reward-hacking monitor",
    "prompt_version": "d4",
    "source_notes": [
+    "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
     "prepare-the-reward-hacking-monitor-before-the-update-not-after",
     "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors"
    ],
-   "text": "A reward-hacking monitor is a check for reward hacking that is strongest when prepared before the model changes and must be validated per source, category, and transcript format rather than by one pooled AUROC.",
+   "text": "A reward-hacking monitor is a calibration and validation component for reward hacking: it is strongest when prepared before the model changes, and it must be validated per source, category and transcript format rather than by one pooled AUROC.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is a check strongest when prepared before model changes and must be validated per source, category, and transcript format rather than pooled AUROC."
+   "verifier_reason": "Passages describe calibration/validation of the monitor, strongest when prepared before model changes, validated per source/category/transcript format rather than pooled AUROC."
   },
   "reward-hacking-scenarios": {
    "generated_at": "2026-12-04T22:38:46-05:00",
@@ -65913,19 +66006,20 @@
    "verifier_reason": "Passage says tool descriptions are loaded into the agent's context, steer behavior, and are prompt-engineered to improve performance."
   },
   "tool-design": {
-   "evidence_quote": "Start with tool design as prompt engineering under version control",
-   "generated_at": "2026-12-06T02:42:12-05:00",
-   "input_hash": "13e7045d848b8215",
+   "evidence_quote": "tool design splits into discovery, execution, and invocation",
+   "generated_at": "2026-12-07T11:21:05-05:00",
+   "input_hash": "053716b45081741c",
    "model": "inkling-2-mini",
    "name": "tool design",
    "prompt_version": "d4",
    "source_notes": [
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
     "well-crafted-tool-interfaces-rival-model-choice"
    ],
-   "text": "Tool design is the practice of shaping tool interfaces as prompt engineering under version control, with one tool per decision, intern-facing descriptions, schema-enforced arguments, and first-call selection evals.",
+   "text": "Tool design is the practice of structuring tools across discovery, execution, and invocation, treated as prompt engineering under version control with one tool per decision, clear descriptions, schema-enforced arguments, and selection evals.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly defines tool design as prompt engineering under version control with one tool per decision, intern-facing descriptions, schema-enforced arguments, and first-call selection evals."
+   "verifier_reason": "Passages state tool design splits into discovery, execution, invocation and is prompt engineering under version control with one tool per decision, descriptions, schema-enforced arguments, and selection evals."
   },
   "tool-error-rate": {
    "evidence_quote": "while tool-error rate stays flat at 2.6-3.2%",
@@ -66124,6 +66218,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists it among three distinct bugs/failure modes, matching the definition."
   },
+  "tool-retrieval": {
+   "evidence_quote": "the model keeps the full tool library on standby and loads parameter schemas only when the current task needs them",
+   "generated_at": "2026-12-07T11:21:05-05:00",
+   "input_hash": "6de2d646d4e44b6d",
+   "model": "inkling-2-mini",
+   "name": "Tool Retrieval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+   ],
+   "text": "Tool Retrieval is a method that keeps a large tool library visible by name and description while loading parameter schemas only when a task needs them, cutting input tokens and latency and preserving tool-selection accuracy as the candidate list grows.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe keeping the library visible by name/description while schemas load on demand, cutting tokens/latency and preserving selection accuracy as the list grows."
+  },
   "tool-schema-versions": {
    "generated_at": "2026-12-05T09:36:04-05:00",
    "input_hash": "6e061119159b3203",
@@ -66139,20 +66249,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tool-search-tool": {
-   "evidence_quote": "on-demand discovery of tool definitions, with defer_loading",
-   "generated_at": "2026-12-06T01:23:28-05:00",
-   "input_hash": "4fad75a11daa58f9",
+   "evidence_quote": "Tool Search Tool (on-demand discovery of tool definitions, with defer_loading)",
+   "generated_at": "2026-12-07T11:20:29-05:00",
+   "input_hash": "63a4ba69cf818697",
    "model": "inkling-2-mini",
    "name": "Tool Search Tool",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-introducing-advanced-tool-use-for-claude",
-    "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation"
+    "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
    ],
-   "text": "Tool Search Tool is a technique for on-demand discovery of tool definitions with defer_loading; it keeps only the search tool and a few relevant tools in context, cutting token use and improving MCP evaluation accuracy.",
+   "text": "Tool Search Tool is an on-demand discovery mechanism for tool definitions that defers loading, keeping only the search tool and a few relevant tools in context, cutting token use and improving MCP evaluation accuracy.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe on-demand discovery with defer_loading, keeping few tools in context, cutting tokens and improving MCP accuracy."
+   "verifier_reason": "Passages describe on-demand discovery of tool definitions with defer_loading, keeping only search tool and few relevant tools in context, cutting tokens and improving MCP accuracy."
   },
   "tool-selection": {
    "evidence_quote": "Tool Selection from 12% to 67.9% on VAKRA",
@@ -66231,6 +66342,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe sample calls showing usage patterns schemas cannot express, improving complex parameter handling."
+  },
+  "tool_search": {
+   "evidence_quote": "the request adds a tool_search tool and sets defer_loading: true on the tools to hold back",
+   "generated_at": "2026-12-07T11:21:38-05:00",
+   "input_hash": "ecb076e1eea5dfe8",
+   "model": "inkling-2-mini",
+   "name": "tool_search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-introducing-tool-retrieval-in-the-gemini-api"
+   ],
+   "text": "tool_search is a tool added to a request to turn on Tool Retrieval, holding back parameter schemas while names and descriptions stay visible.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the request adds a tool_search tool to turn on Tool Retrieval; names/descriptions stay visible while schemas stay out."
   },
   "toolparameteraccuracyevaluator": {
    "generated_at": "2026-12-05T03:30:58-05:00",
@@ -71248,6 +71374,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines wrong-reason failures as verdicts right for the wrong reason, distinct from wrong labels."
   },
+  "wrong-tool-selection": {
+   "evidence_quote": "the common failure mode is wrong tool selection before parameters",
+   "generated_at": "2026-12-07T11:22:03-05:00",
+   "input_hash": "701da2d5bf91528e",
+   "model": "inkling-2-mini",
+   "name": "wrong tool selection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+   ],
+   "text": "Wrong tool selection is a failure mode in tool discovery, where the wrong tool is chosen before parameters are set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies wrong tool selection before parameters as the common failure mode in tool discovery."
+  },
   "xbench": {
    "generated_at": "2026-12-05T16:42:45-05:00",
    "input_hash": "bb954d56c950f1f3",
@@ -71628,5 +71769,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T10:21:12-05:00"
+ "updated_at": "2026-12-07T11:22:10-05:00"
 }

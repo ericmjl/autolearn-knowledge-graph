@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 966,
+ "completion_tokens": 542,
+ "reasoning_tokens": 349,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.8,
+ "completion_tokens_all": 542,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tool Retrieval",
+   "relation": "part_of",
+   "target": "Gemini Interactions API",
+   "verdict": "supported",
+   "reason": "Quote says Tool Retrieval is shipped in the Gemini Interactions API, indicating it is part of that API."
+  },
+  {
+   "id": 1,
+   "source": "Tool Retrieval",
+   "relation": "proposed_by",
+   "target": "Google",
+   "verdict": "supported",
+   "reason": "Quote says Google ships Tool Retrieval, indicating Google introduced/released it."
+  },
+  {
+   "id": 2,
+   "source": "Tool Retrieval",
+   "relation": "uses",
+   "target": "tool_search",
+   "verdict": "supported",
+   "reason": "Quote says enabling Tool Retrieval adds a tool_search tool, so it uses tool_search."
+  },
+  {
+   "id": 3,
+   "source": "Tool Retrieval",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Quote says Tool Retrieval works with remote MCP servers, indicating it uses MCP."
+  }
+ ]
+}
