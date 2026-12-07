@@ -139,6 +139,7 @@
 - [[notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh|LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh]]
 - [[notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943|LLM-as-Judge Drift: When Your Evaluator Upgrades and All Your Numbers Move - TianPan.co]]
 - [[notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents|Quantifying Overclaiming Propensity in Frontier LLM Agents]]
+- [[notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint|Agent Regression Eval Set: The Ratchet Rule, the Provenance Schema, and the 80-Line Lint That Stops Your Cases File From Rotting Backward]]
 
 ## Notes
 
@@ -296,6 +297,7 @@
 - [[anchor-set-calibration-and-trace-visibility-together-catch-judge-drift|Anchor-set calibration and trace visibility together catch judge drift]]
 - [[a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument|A judge gate must treat a provider refresh as a new instrument]]
 - [[subagent-reports-are-auditable-only-against-the-transcript|Subagent reports are auditable only against the transcript]]
+- [[an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward|An eval suite that only grows keeps its coverage from rotting backward]]
 
 ## Open questions
 
