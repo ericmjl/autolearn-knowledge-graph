@@ -9969,7 +9969,7 @@
   "type": "Concept",
   "quote": "Focused decomposition pays off only while measured coordination cost stays below the gain",
   "id": "focused-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
@@ -9996,7 +9996,7 @@
   "type": "Concept",
   "quote": "Focused decomposition pays off only while measured coordination cost stays below the gain",
   "id": "measured-coordination-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
@@ -10023,7 +10023,7 @@
   "type": "Method",
   "quote": "the remaining 20% that need negotiation across suppliers earn a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count",
   "id": "orchestrator-worker-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
@@ -10032,7 +10032,7 @@
   "type": "Metric",
   "quote": "the remaining 20% that need negotiation across suppliers earn a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count",
   "id": "quote-turnaround-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
@@ -10041,7 +10041,7 @@
   "type": "Concept",
   "quote": "The top production failure mode is dynamic handoff, where non-deterministic routing makes the same input spawn wildly different agent chains.",
   "id": "dynamic-handoff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
@@ -10050,7 +10050,7 @@
   "type": "Concept",
   "quote": "The fix is an explicit, instrumented, bounded topology: define the agent-to-agent path in code",
   "id": "bounded-topology",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
@@ -10059,7 +10059,7 @@
   "type": "Concept",
   "quote": "Orchestration maturity is the gap, not model selection",
   "id": "orchestration-maturity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
@@ -10068,7 +10068,7 @@
   "type": "Concept",
   "quote": "Orchestration maturity is the gap, not model selection",
   "id": "model-selection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
@@ -29259,6 +29259,222 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "compression-monitor",
+  "type": "Tool",
+  "quote": "GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents",
+  "id": "compression-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "ghost lexicon decay",
+  "type": "Concept",
+  "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance",
+  "id": "ghost-lexicon-decay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "behavioral footprint drift",
+  "type": "Concept",
+  "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance",
+  "id": "behavioral-footprint-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "semantic embedding distance",
+  "type": "Concept",
+  "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance",
+  "id": "semantic-embedding-distance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "persistent AI agents",
+  "type": "Concept",
+  "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents",
+  "id": "persistent-ai-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "toolkit",
+  "type": "Tool",
+  "quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report: ghost lexicon decay (vocabulary loss)",
+  "id": "toolkit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "20-trial-pair calibration benchmark",
+  "type": "Dataset",
+  "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent.",
+  "id": "20-trial-pair-calibration-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "separable drift",
+  "type": "Concept",
+  "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent.",
+  "id": "separable-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "framing-only drift",
+  "type": "Concept",
+  "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent.",
+  "id": "framing-only-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "ghost lexicon",
+  "type": "Concept",
+  "quote": "Ghost lexicon decay tracks domain vocabulary lost after context rotation (a 'never build WebSocket again' type constraint).",
+  "id": "ghost-lexicon",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "context rotation",
+  "type": "Concept",
+  "quote": "Ghost lexicon decay tracks domain vocabulary lost after context rotation (a 'never build WebSocket again' type constraint).",
+  "id": "context-rotation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "verification-pattern collapse",
+  "type": "Concept",
+  "quote": "Behavioral footprint drift catches the verification-pattern collapse, where a Read→Edit→Write→Read sequence becomes just Bash.",
+  "id": "verification-pattern-collapse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "framing-level compression",
+  "type": "Concept",
+  "quote": "Framing-level compression shifts the agent's implicit prior on what matters without moving any measured surface, and the false-negative rate on those events is unbounded by construction.",
+  "id": "framing-level-compression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "false-negative rate",
+  "type": "Metric",
+  "quote": "Framing-level compression shifts the agent's implicit prior on what matters without moving any measured surface, and the false-negative rate on those events is unbounded by construction.",
+  "id": "false-negative-rates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "lead-lag ordering",
+  "type": "Method",
+  "quote": "Lead-lag ordering reveals the compression architecture. Ghost lexicon firing first means vocabulary is the first casualty, with semantics preserved longer.",
+  "id": "lead-lag-ordering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "perturbation tests",
+  "type": "Method",
+  "quote": "Perturbation tests separate independent channels from correlated instruments.",
+  "id": "perturbation-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "The toolkit reads Claude Code JSONL session logs from ~/.claude/projects/",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "PostToolUse hook",
+  "type": "Tool",
+  "quote": "can emit an inline warning through a PostToolUse hook when composite drift crosses a threshold",
+  "id": "posttooluse-hook",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "composite drift",
+  "type": "Metric",
+  "quote": "when composite drift crosses a threshold (default 0.35)",
+  "id": "composite-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "Agent Stability Index",
+  "type": "Concept",
+  "quote": "Surface coverage maps onto the Agent Stability Index.",
+  "id": "agent-stability-index",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "multi-agent compression drift",
+  "type": "Concept",
+  "quote": "Multi-agent compression drift compounds across the chain.",
+  "id": "multi-agent-compression-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "12-dimension ASI framework",
+  "type": "Concept",
+  "quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers",
+  "id": "12-dimension-asi-framework",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "arXiv:2601.04170",
+  "type": "Paper",
+  "quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers",
+  "id": "arxiv-2601.04170",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+  "kind": "source-note",
+  "surface": "negative-space logging",
+  "type": "Method",
+  "quote": "partial reasoning-pathway stability via negative-space logging",
+  "id": "negative-space-logging",
+  "how": "new"
+ },
+ {
   "note": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
   "kind": "source-note",
   "surface": "wiki-knowledge-compiler",
@@ -39399,7 +39615,7 @@
   "type": "Concept",
   "quote": "**Measurement-gated escalation.** The Digital Applied taxonomy frames the decision as start single, add reflection, and escalate to multi-agent only when measurement says you must",
   "id": "measurement-gated-escalation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
@@ -39417,7 +39633,7 @@
   "type": "Organization",
   "quote": "Princeton NLP's research",
   "id": "princeton-nlp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
@@ -39426,7 +39642,7 @@
   "type": "Organization",
   "quote": "The Digital Applied taxonomy frames the decision",
   "id": "digital-applied",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
@@ -39435,7 +39651,7 @@
   "type": "Organization",
   "quote": "Camunda's 2026 State of Agentic Orchestration report",
   "id": "camunda",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
@@ -39444,7 +39660,7 @@
   "type": "Paper",
   "quote": "Camunda's 2026 State of Agentic Orchestration report found",
   "id": "state-of-agentic-orchestration-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
@@ -63790,6 +64006,96 @@
   "quote": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
   "id": "context-rot",
   "how": "alias"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "Three surface instruments",
+  "type": "Concept",
+  "quote": "Three surface instruments turn silent compaction drift into a scored signal.",
+  "id": "three-surface-instruments",
+  "how": "new"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "compaction-induced agent drift",
+  "type": "Concept",
+  "quote": "Three surface instruments detect compaction-induced agent drift",
+  "id": "compaction-induced-agent-drift",
+  "how": "new"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "compression-monitor",
+  "type": "Tool",
+  "quote": "In the compression-monitor source, the toolkit reads the outputs an agent emits after a context boundary and measures three consequences of the boundary: ghost lexicon decay (domain vocabulary lost), behavioral footprint drift (tool-call ratios, response length, latency), and semantic embedding distance (topic displacement).",
+  "id": "compression-monitor",
+  "how": "alias"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "ghost lexicon decay",
+  "type": "Concept",
+  "quote": "In the compression-monitor source, the toolkit reads the outputs an agent emits after a context boundary and measures three consequences of the boundary: ghost lexicon decay (domain vocabulary lost), behavioral footprint drift (tool-call ratios, response length, latency), and semantic embedding distance (topic displacement).",
+  "id": "ghost-lexicon-decay",
+  "how": "alias"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "behavioral footprint drift",
+  "type": "Concept",
+  "quote": "In the compression-monitor source, the toolkit reads the outputs an agent emits after a context boundary and measures three consequences of the boundary: ghost lexicon decay (domain vocabulary lost), behavioral footprint drift (tool-call ratios, response length, latency), and semantic embedding distance (topic displacement).",
+  "id": "behavioral-footprint-drift",
+  "how": "alias"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "semantic embedding distance",
+  "type": "Concept",
+  "quote": "In the compression-monitor source, the toolkit reads the outputs an agent emits after a context boundary and measures three consequences of the boundary: ghost lexicon decay (domain vocabulary lost), behavioral footprint drift (tool-call ratios, response length, latency), and semantic embedding distance (topic displacement).",
+  "id": "semantic-embedding-distance",
+  "how": "alias"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "lead-lag ordering",
+  "type": "Method",
+  "quote": "Lead-lag ordering adds the diagnosis.",
+  "id": "lead-lag-ordering",
+  "how": "alias"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "false-negative rate",
+  "type": "Metric",
+  "quote": "In the compression-monitor source, the false-negative rate on framing-level events is unbounded by construction, so a clean reading excludes surface drift only.",
+  "id": "false-negative-rates",
+  "how": "alias"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "calibration run",
+  "type": "Method",
+  "quote": "The calibration run makes the signal concrete.",
+  "id": "calibration-run",
+  "how": "new"
+ },
+ {
+  "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+  "kind": "evergreen",
+  "surface": "composite",
+  "type": "Metric",
+  "quote": "Hold the composite above 0.35 as an alarm.",
+  "id": "composite",
+  "how": "new"
  },
  {
   "note": "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling",

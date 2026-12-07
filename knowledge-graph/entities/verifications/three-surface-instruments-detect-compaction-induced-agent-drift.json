@@ -1,0 +1,70 @@
+{
+ "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1371,
+ "completion_tokens": 700,
+ "reasoning_tokens": 392,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 700,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "ghost lexicon decay",
+   "verdict": "co_mention",
+   "reason": "Toolkit measures ghost lexicon decay as a consequence; it is not used by the monitor."
+  },
+  {
+   "id": 1,
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "behavioral footprint drift",
+   "verdict": "co_mention",
+   "reason": "Behavioral footprint drift is measured as a consequence, not used by the monitor."
+  },
+  {
+   "id": 2,
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "semantic embedding distance",
+   "verdict": "co_mention",
+   "reason": "Semantic embedding distance is measured as a consequence, not used by the monitor."
+  },
+  {
+   "id": 3,
+   "source": "ghost lexicon decay",
+   "relation": "part_of",
+   "target": "Three surface instruments",
+   "verdict": "supported",
+   "reason": "Ghost lexicon decay is listed as one of the three surface instruments/consequences."
+  },
+  {
+   "id": 4,
+   "source": "behavioral footprint drift",
+   "relation": "part_of",
+   "target": "Three surface instruments",
+   "verdict": "supported",
+   "reason": "Behavioral footprint drift is listed as one of the three surface instruments/consequences."
+  },
+  {
+   "id": 5,
+   "source": "semantic embedding distance",
+   "relation": "part_of",
+   "target": "Three surface instruments",
+   "verdict": "supported",
+   "reason": "Semantic embedding distance is listed as one of the three surface instruments/consequences."
+  },
+  {
+   "id": 6,
+   "source": "compression-monitor",
+   "relation": "measured_by",
+   "target": "false-negative rate",
+   "verdict": "co_mention",
+   "reason": "False-negative rate is mentioned as unbounded, not as a measure of the monitor."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1785,
+ "completion_tokens": 2512,
+ "reasoning_tokens": 1830,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.8,
+ "completion_tokens_all": 2512,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "ghost lexicon decay",
+   "verdict": "supported",
+   "reason": "Toolkit is described as a three-instrument toolkit including ghost lexicon decay."
+  },
+  {
+   "id": 1,
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "behavioral footprint drift",
+   "verdict": "supported",
+   "reason": "Behavioral footprint drift is listed as one of the three instruments."
+  },
+  {
+   "id": 2,
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "persistent AI agents",
+   "verdict": "co_mention",
+   "reason": "Persistent AI agents are the object of detection, not something the toolkit uses."
+  },
+  {
+   "id": 3,
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "ghost lexicon decay",
+   "verdict": "supported",
+   "reason": "Toolkit tracks ghost lexicon decay as a surface signal."
+  },
+  {
+   "id": 4,
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "behavioral footprint drift",
+   "verdict": "supported",
+   "reason": "Behavioral footprint drift is listed among tracked signals."
+  },
+  {
+   "id": 5,
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "semantic embedding distance",
+   "verdict": "supported",
+   "reason": "Semantic embedding distance is listed among tracked signals."
+  },
+  {
+   "id": 6,
+   "source": "separable drift",
+   "relation": "evaluated_on",
+   "target": "20-trial-pair calibration benchmark",
+   "verdict": "supported",
+   "reason": "Separable drift was tested on the 20-trial-pair calibration benchmark."
+  },
+  {
+   "id": 7,
+   "source": "framing-only drift",
+   "relation": "evaluated_on",
+   "target": "20-trial-pair calibration benchmark",
+   "verdict": "supported",
+   "reason": "Framing-only drift was evaluated on the same benchmark."
+  },
+  {
+   "id": 8,
+   "source": "separable drift",
+   "relation": "contrasts_with",
+   "target": "framing-only drift",
+   "verdict": "supported",
+   "reason": "The two drifts are set against each other with contrasting outcomes."
+  },
+  {
+   "id": 9,
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "ghost lexicon",
+   "verdict": "supported",
+   "reason": "Toolkit measures ghost lexicon decay among three signals."
+  },
+  {
+   "id": 10,
+   "source": "ghost lexicon",
+   "relation": "depends_on",
+   "target": "context rotation",
+   "verdict": "co_mention",
+   "reason": "Quote links ghost lexicon decay to vocabulary lost after context rotation, not a dependency."
+  },
+  {
+   "id": 11,
+   "source": "behavioral footprint drift",
+   "relation": "uses",
+   "target": "verification-pattern collapse",
+   "verdict": "wrong_type",
+   "reason": "Drift catches/detects verification-pattern collapse, not uses it."
+  },
+  {
+   "id": 12,
+   "source": "framing-level compression",
+   "relation": "measured_by",
+   "target": "false-negative rate",
+   "verdict": "supported",
+   "reason": "False-negative rate is reported for framing-level compression events."
+  },
+  {
+   "id": 13,
+   "source": "lead-lag ordering",
+   "relation": "uses",
+   "target": "ghost lexicon",
+   "verdict": "co_mention",
+   "reason": "Both appear but quote only links ghost lexicon firing to vocabulary loss."
+  },
+  {
+   "id": 14,
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Toolkit reads Claude Code JSONL session logs."
+  },
+  {
+   "id": 15,
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "PostToolUse hook",
+   "verdict": "supported",
+   "reason": "Toolkit emits warnings through a PostToolUse hook."
+  },
+  {
+   "id": 16,
+   "source": "toolkit",
+   "relation": "measured_by",
+   "target": "composite drift",
+   "verdict": "wrong_type",
+   "reason": "Composite drift is a trigger threshold, not a measure of the toolkit."
+  }
+ ]
+}

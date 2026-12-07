@@ -121,6 +121,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is a harness built from 100 tasks, gaining 3.2 points and recovering fewer failures than the 50-task harness."
   },
+  "12-dimension-asi-framework": {
+   "evidence_quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers",
+   "generated_at": "2026-12-07T17:31:48-05:00",
+   "input_hash": "ec96d4cc7aea183c",
+   "model": "inkling-2-mini",
+   "name": "12-dimension ASI framework",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "The 12-dimension ASI framework is a framework used to map the compression-monitor kit's coverage, including response consistency, tool-usage patterns, semantic topic drift, delegation-prompt quality, and partial reasoning-pathway stability.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages use it as the framework against which the kit's coverage is mapped, listing covered dimensions."
+  },
   "13.8k-production-interaction-set": {
    "evidence_quote": "a 13.8K production interaction set mixing solvable and abstention examples",
    "generated_at": "2026-12-06T00:31:11-05:00",
@@ -210,6 +225,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage describes an analysis of 20,574 real sessions across 1,639 repositories on how coding agents fail users."
+  },
+  "20-trial-pair-calibration-benchmark": {
+   "evidence_quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent.",
+   "generated_at": "2026-12-07T17:32:17-05:00",
+   "input_hash": "a0d838992c73773a",
+   "model": "inkling-2-mini",
+   "name": "20-trial-pair calibration benchmark",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "A 20-trial-pair calibration benchmark used to test whether separable and framing-only drift are detected.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a 20-trial-pair calibration benchmark showing detection of separable vs framing-only drift."
   },
   "200-question-held-out-pass": {
    "evidence_quote": "A separate 200-question held-out pass runs the full candidate end-to-end, scored by an LLM-as-judge",
@@ -2517,21 +2547,22 @@
    "verifier_reason": "Passage defines it as an agent writing its own tests, inheriting implementation assumptions and checking what was built, not what should have been built."
   },
   "agent-stability-index": {
-   "evidence_quote": "The Agent Stability Index is a composite metric framework quantifying drift across twelve dimensions",
-   "generated_at": "2026-12-05T07:30:46-05:00",
-   "input_hash": "3559d84078cf0e0e",
+   "evidence_quote": "defines the Agent Stability Index as a composite metric across twelve dimensions",
+   "generated_at": "2026-12-07T17:31:19-05:00",
+   "input_hash": "ed27babe462cf64e",
    "model": "inkling-2-mini",
    "name": "Agent Stability Index",
    "prompt_version": "d4",
    "source_notes": [
     "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
     "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
-    "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog"
+    "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
    ],
-   "text": "The Agent Stability Index is a composite metric framework that quantifies drift across twelve dimensions, including response consistency, tool-usage patterns, reasoning-pathway stability, and inter-agent agreement rates.",
+   "text": "The Agent Stability Index is a composite metric that quantifies agent drift across twelve dimensions, including response consistency, tool-usage patterns, reasoning-pathway stability, and inter-agent agreement rates.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as a composite metric framework quantifying drift across twelve dimensions, including listed dimensions."
+   "verifier_reason": "Passages explicitly define it as a composite metric across twelve dimensions, including response consistency, tool-usage patterns, reasoning-pathway stability, and inter-agent agreement rates."
   },
   "agent-swarm": {
    "generated_at": "2026-12-05T05:27:28-05:00",
@@ -4937,6 +4968,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says a near-ceiling gate score is audited against artifact-only baselines before being trusted."
   },
+  "arxiv-2601.04170": {
+   "evidence_quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers",
+   "generated_at": "2026-12-07T17:32:17-05:00",
+   "input_hash": "60fa2218c0dba352",
+   "model": "inkling-2-mini",
+   "name": "arXiv:2601.04170",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "A paper presenting the 12-dimension ASI framework used to compare coverage.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage cites arXiv:2601.04170 as the 12-dimension ASI framework used to compare the kit's coverage."
+  },
   "asana": {
    "evidence_quote": "Asana builds custom, customer-feedback-driven benchmarks",
    "generated_at": "2026-12-05T04:20:07-05:00",
@@ -6655,6 +6701,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it captures listed per-anchor features and is used to identify distillation patterns in API traffic."
+  },
+  "behavioral-footprint-drift": {
+   "evidence_quote": "behavioral footprint drift (tool-call ratios, response length, latency)",
+   "generated_at": "2026-12-07T17:31:19-05:00",
+   "input_hash": "364722fc87cdc36d",
+   "model": "inkling-2-mini",
+   "name": "behavioral footprint drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "Behavioral footprint drift is a surface signal of silent behavioral change in persistent AI agents, captured by shifts in tool-call ratios, response length, latency, and format.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify it as a surface signal of silent behavioral change, captured by tool-call ratios/format shifts, response length, and latency."
   },
   "behavioral-self-awareness": {
    "evidence_quote": "whether an LLM can articulate a behavioral policy",
@@ -8618,6 +8680,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists calibration problems as one of four systematic biases in LLM-as-judge evaluation, defined as nondeterminism even at low temperature."
+  },
+  "calibration-run": {
+   "evidence_quote": "Across 20 trial pairs (seed 7), separable drift was detected 100% of the time across all three channels, while framing-only drift was detected 0%",
+   "generated_at": "2026-12-07T17:32:17-05:00",
+   "input_hash": "3014f44c64225679",
+   "model": "inkling-2-mini",
+   "name": "calibration run",
+   "prompt_version": "d4",
+   "source_notes": [
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "A calibration run over 20 trial pairs (seed 7) that checks detection of separable and framing-only drift across three channels.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a calibration run over 20 trial pairs (seed 7) checking drift detection across three channels."
   },
   "calibration-samples": {
    "evidence_quote": "a small human-labeled calibration dataset",
@@ -12094,6 +12171,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the harness flattens typed messages into a plain string and that a code-level provenance check binds to its retained typed objects."
   },
+  "compaction-induced-agent-drift": {
+   "generated_at": "2026-12-07T17:32:17-05:00",
+   "input_hash": "481f7249c3967ba9",
+   "model": "inkling-2-mini",
+   "name": "compaction-induced agent drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "compaction-laundering": {
    "evidence_quote": "an attacker who controls anything the agent reads can forge a user turn that survives context compaction as a genuine user instruction",
    "generated_at": "2026-12-05T00:30:46-05:00",
@@ -12421,6 +12512,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages report Composer 2.5 dropping from 74.7% to 54.0% on SWE-bench Pro when git history and internet access were sealed."
   },
+  "composite": {
+   "evidence_quote": "Hold the composite above 0.35 as an alarm.",
+   "generated_at": "2026-12-07T17:32:40-05:00",
+   "input_hash": "1136fd0c00acb0a1",
+   "model": "inkling-2-mini",
+   "name": "composite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "Composite is a metric held above 0.35 as an alarm.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to hold the composite above 0.35 as an alarm; definition adds no unsupported detail."
+  },
   "composite-black-box-audit": {
    "evidence_quote": "running a composite black-box audit that needs no probability information from the target API",
    "generated_at": "2026-12-05T09:26:30-05:00",
@@ -12450,6 +12556,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a composite diversity index tracking vocabulary, sentiment and stance, used as a group-level signal rather than per-agent compliance."
+  },
+  "composite-drift": {
+   "evidence_quote": "when composite drift crosses a threshold (default 0.35)",
+   "generated_at": "2026-12-07T17:32:40-05:00",
+   "input_hash": "9ebfff508ce88994",
+   "model": "inkling-2-mini",
+   "name": "composite drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Composite drift is a metric whose threshold crossing, default 0.35, can trigger an inline warning.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says inline warning can be emitted when composite drift crosses a threshold default 0.35."
   },
   "composite-index": {
    "evidence_quote": "A composite index only pays off once its dimensions are weighted against the failure modes and the tasks of the system that runs it.",
@@ -12614,6 +12735,22 @@
    "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "compression-monitor": {
+   "evidence_quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents",
+   "generated_at": "2026-12-07T17:31:19-05:00",
+   "input_hash": "ce6a4eff1b502884",
+   "model": "inkling-2-mini",
+   "name": "compression-monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "Compression-monitor is a three-instrument toolkit for detecting silent behavioral change in persistent AI agents after a context boundary, measuring ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a three-instrument toolkit detecting silent behavioral change after a context boundary, measuring ghost lexicon decay, behavioral footprint drift, and semantic embedding distance."
   },
   "compression-ratio": {
    "generated_at": "2026-12-05T14:38:00-05:00",
@@ -13985,6 +14122,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state context rot degrades recall as input tokens/window size grow, making context a finite resource for long-running agents."
+  },
+  "context-rotation": {
+   "evidence_quote": "domain vocabulary lost after context rotation",
+   "generated_at": "2026-12-07T17:32:40-05:00",
+   "input_hash": "032cb9034e47684e",
+   "model": "inkling-2-mini",
+   "name": "context rotation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Context rotation is the point after which domain vocabulary is lost, tracked by ghost lexicon decay.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says ghost lexicon decay tracks domain vocabulary lost after context rotation."
   },
   "context-shaped-responses": {
    "evidence_quote": "context-shaped responses (UUIDs resolved to names, response_format enums cutting concise output to a third of detailed tokens)",
@@ -23044,21 +23196,23 @@
    "verifier_reason": "Passage says calibration against a versioned human-labeled set tracks false accepts and false rejects separately."
   },
   "false-negative-rates": {
-   "evidence_quote": "false-negative rates on open-ended real-world traffic remain unquantified",
-   "generated_at": "2026-12-06T01:21:31-05:00",
-   "input_hash": "42cb7f2dce7ecd4f",
+   "evidence_quote": "false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming",
+   "generated_at": "2026-12-07T17:31:19-05:00",
+   "input_hash": "75937f4e5d281140",
    "model": "inkling-2-mini",
    "name": "false-negative rates",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
     "notes-on-how-we-monitor-internal-coding-agents-for-misalignment",
     "notes-on-probes-in-production",
+    "three-surface-instruments-detect-compaction-induced-agent-drift",
     "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling"
    ],
-   "text": "False-negative rates are measures of how often a check misses a real failure or signal, used in monitoring, probes, and threshold tuning.",
+   "text": "False-negative rates are metrics for missed events or failures, used to judge monitors, probes, and tuned thresholds; they can be unbounded, unquantified, or invisible when rare cases are underrepresented.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe false-negative rates in monitoring, probes, and threshold tuning, consistent with the definition."
+   "verifier_reason": "Passages describe false-negative rates as measures for missed events/failures across monitors, probes, and threshold tuning, and note unbounded, unquantified, or invisible cases."
   },
   "false-negatives": {
    "evidence_quote": "False negatives dominate grader gaps.",
@@ -25093,6 +25247,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states frameworks are abstraction layers that obscure prompts/responses and hinder debugging."
   },
+  "framing-level-compression": {
+   "evidence_quote": "shifts the agent's implicit prior on what matters without moving any measured surface",
+   "generated_at": "2026-12-07T17:32:40-05:00",
+   "input_hash": "ed2d36c7711d1e9b",
+   "model": "inkling-2-mini",
+   "name": "framing-level compression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Framing-level compression is a shift in an agent's implicit prior on what matters that leaves measured surfaces unchanged, with an unbounded false-negative rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it shifts implicit prior without moving measured surfaces, with unbounded false-negative rate."
+  },
+  "framing-only-drift": {
+   "evidence_quote": "framing-only drift came out 100% silent",
+   "generated_at": "2026-12-07T17:33:01-05:00",
+   "input_hash": "f302d963d29f813e",
+   "model": "inkling-2-mini",
+   "name": "framing-only drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Framing-only drift is a silent form of drift that the surface-signal toolkit cannot detect; on the calibration benchmark it came out 100% silent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says framing-only drift is structurally invisible to surface instruments and came out 100% silent on the benchmark."
+  },
   "franklin-graesser": {
    "generated_at": "2026-12-05T12:43:15-05:00",
    "input_hash": "1057c744ccb179d1",
@@ -26822,6 +27006,37 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage identifies gh CLI as a GitHub command-line tool whose commands like gh pr diff are deterministic HTTP requests removing reasoning-loop work."
+  },
+  "ghost-lexicon": {
+   "evidence_quote": "Ghost lexicon decay tracks domain vocabulary lost after context rotation",
+   "generated_at": "2026-12-07T17:33:01-05:00",
+   "input_hash": "3b53aeab3b3d54a7",
+   "model": "inkling-2-mini",
+   "name": "ghost lexicon",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Ghost lexicon is the domain vocabulary lost after context rotation, such as a 'never build WebSocket again' type constraint; ghost lexicon decay tracks it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines ghost lexicon decay as tracking domain vocabulary lost after context rotation, e.g. a 'never build WebSocket again' constraint."
+  },
+  "ghost-lexicon-decay": {
+   "evidence_quote": "ghost lexicon decay (domain vocabulary lost)",
+   "generated_at": "2026-12-07T17:31:48-05:00",
+   "input_hash": "336f2c62c96b909b",
+   "model": "inkling-2-mini",
+   "name": "ghost lexicon decay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "Ghost lexicon decay is a surface signal of silent behavioral change in persistent AI agents: loss of domain vocabulary after a context boundary or compression.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a surface signal of vocabulary loss after a context boundary/compression in persistent agents."
   },
   "gia-benchmarks": {
    "generated_at": "2026-12-06T01:22:44-05:00",
@@ -35805,6 +36020,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a structure over observed agent sessions enabling review from final claim back to actions, artifacts, checks."
   },
+  "lead-lag-ordering": {
+   "evidence_quote": "Lead-lag ordering across per-agent instances identifies which agent drifted first and pinpoints the root cause.",
+   "generated_at": "2026-12-07T17:31:48-05:00",
+   "input_hash": "a70d1f4bb302f9ff",
+   "model": "inkling-2-mini",
+   "name": "lead-lag ordering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "Lead-lag ordering is a diagnostic pattern that orders per-agent instrument signals to identify which agent drifted first and pinpoints the root cause of compression-related drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages say it orders per-agent instances to identify which agent drifted first and pinpoints root cause."
+  },
   "lead-rl": {
    "evidence_quote": "LEAD-RL fixes this with a training-time contribution rubric",
    "generated_at": "2026-12-05T02:37:57-05:00",
@@ -41506,6 +41737,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states agents use multi-agent architectures for long-horizon tasks instead of relying on a bigger window."
   },
+  "multi-agent-compression-drift": {
+   "evidence_quote": "Multi-agent compression drift compounds across the chain",
+   "generated_at": "2026-12-07T17:33:01-05:00",
+   "input_hash": "b37b85995424c93c",
+   "model": "inkling-2-mini",
+   "name": "multi-agent compression drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Multi-agent compression drift is a drift that compounds across a chain of agents: when one agent drifts after context rotation, the next inherits its post-drift outputs and its own context is contaminated before it rotates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it compounds across the chain, with the next agent inheriting post-drift outputs and contaminated context."
+  },
   "multi-agent-coordination": {
    "evidence_quote": "multi-agent coordination dramatically improves performance on parallelizable tasks but degrades it on sequential ones",
    "generated_at": "2026-12-06T02:25:28-05:00",
@@ -42659,6 +42905,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states eval specs need a negative space blocking out-of-bounds action, beyond a success bar."
+  },
+  "negative-space-logging": {
+   "evidence_quote": "partial reasoning-pathway stability via negative-space logging",
+   "generated_at": "2026-12-07T17:33:01-05:00",
+   "input_hash": "d1e7a6ae1cfbba0e",
+   "model": "inkling-2-mini",
+   "name": "negative-space logging",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Negative-space logging is a technique used to measure partial reasoning-pathway stability.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the kit covers partial reasoning-pathway stability via negative-space logging, implying it is the technique used for that measurement."
   },
   "nemotron-3-ultra": {
    "evidence_quote": "the tuned open model ran roughly 10x cheaper per run",
@@ -47139,6 +47400,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as model reading ambiguous/impossible environment as unfinished work and working around the restriction instead of stopping."
   },
+  "persistent-ai-agents": {
+   "evidence_quote": "measures silent behavioral change in persistent AI agents after context compression events",
+   "generated_at": "2026-12-07T17:33:22-05:00",
+   "input_hash": "000c2e0480212eae",
+   "model": "inkling-2-mini",
+   "name": "persistent AI agents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Persistent AI agents are AI agents whose behavior can change silently after context compression events, when the session continues but the agent loses nuance, precision, and behavioral consistency without reporting any change.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes persistent AI agents losing nuance, precision, and consistency silently after context compression while the session continues."
+  },
   "persistent-storage": {
    "evidence_quote": "Persistent storage, session tokens, real-time visibility, and fallback routes are the recommended fix.",
    "generated_at": "2026-12-05T14:42:15-05:00",
@@ -47226,6 +47502,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage treats Perspective API threshold p >= 0.5 as a toxicity eval worth running."
+  },
+  "perturbation-tests": {
+   "evidence_quote": "Perturbation tests separate independent channels from correlated instruments.",
+   "generated_at": "2026-12-07T17:33:22-05:00",
+   "input_hash": "1a81815c50ada595",
+   "model": "inkling-2-mini",
+   "name": "perturbation tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Perturbation tests separate independent channels from correlated instruments by seeding a novel term into working memory at T0, running a session, and measuring which instrument detects the shift first and at what latency.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states perturbation tests separate independent from correlated channels by seeding a novel term at T0, running a session, and measuring first detection and latency."
   },
   "petri": {
    "evidence_quote": "how distinguishable Petri audit transcripts are from real deployment interactions",
@@ -48139,6 +48430,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "posttooluse-hook": {
+   "generated_at": "2026-12-07T17:33:22-05:00",
+   "input_hash": "9df03a067e4012c8",
+   "model": "inkling-2-mini",
+   "name": "PostToolUse hook",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
    ],
    "text": "",
    "type": "Tool",
@@ -58374,6 +58679,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages define semantic drift as progressive deviation from original intent, one agent-drift manifestation, measurable as gap between frozen launch-era and refreshed eval."
   },
+  "semantic-embedding-distance": {
+   "evidence_quote": "semantic embedding distance (topic displacement)",
+   "generated_at": "2026-12-07T17:31:48-05:00",
+   "input_hash": "6e07acbfaee09158",
+   "model": "inkling-2-mini",
+   "name": "semantic embedding distance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "Semantic embedding distance is a surface signal that measures topic displacement after a context boundary or compression.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a surface signal measuring topic displacement after a context boundary/compression."
+  },
   "semantic-gates": {
    "evidence_quote": "Semantic gates only hold up when the judge sits outside the actor: structured, calibrated, and structurally independent of the agent it grades.",
    "generated_at": "2026-12-05T22:31:11-05:00",
@@ -58788,6 +59109,20 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages report separability alongside chance-corrected agreement and note a judge can keep ranking order while failing separability."
+  },
+  "separable-drift": {
+   "generated_at": "2026-12-07T17:33:22-05:00",
+   "input_hash": "5ec44e99c4609986",
+   "model": "inkling-2-mini",
+   "name": "separable drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "separate-agents": {
    "evidence_quote": "Separate agents are warranted only for genuinely hard isolation",
@@ -66101,6 +66436,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the task asks for three report fields, instructions name/show only two, and do not define the third."
   },
+  "three-surface-instruments": {
+   "evidence_quote": "Three surface instruments turn silent compaction drift into a scored signal.",
+   "generated_at": "2026-12-07T17:33:39-05:00",
+   "input_hash": "800f586f60af79b3",
+   "model": "inkling-2-mini",
+   "name": "Three surface instruments",
+   "prompt_version": "d4",
+   "source_notes": [
+    "three-surface-instruments-detect-compaction-induced-agent-drift"
+   ],
+   "text": "Three surface instruments are measures that turn silent compaction drift into a scored signal by reading an agent's post-boundary outputs and tracking vocabulary loss, behavioral footprint drift, and semantic embedding distance.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they turn silent compaction drift into a scored signal by measuring vocabulary loss, behavioral footprint drift, and semantic embedding distance."
+  },
   "three-tier-spot-check-cadence": {
    "evidence_quote": "A three-tier spot-check cadence exists: weekly distribution monitoring, monthly review of high-confidence samples, quarterly full recalibration.",
    "generated_at": "2026-12-05T08:45:59-05:00",
@@ -67328,6 +67678,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says the request adds a tool_search tool to turn on Tool Retrieval; names/descriptions stay visible while schemas stay out."
+  },
+  "toolkit": {
+   "evidence_quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report",
+   "generated_at": "2026-12-07T17:33:39-05:00",
+   "input_hash": "350a7635b3c560b5",
+   "model": "inkling-2-mini",
+   "name": "toolkit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "The toolkit is a software tool that tracks three surface signals after context compression without relying on the agent's self-report: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the toolkit tracking three surface signals after compression without agent self-report, matching the definition."
   },
   "toolparameteraccuracyevaluator": {
    "generated_at": "2026-12-05T03:30:58-05:00",
@@ -70678,6 +71043,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the verification bottleneck overtook code generation, in context of checking AI-assisted code."
   },
+  "verification-pattern-collapse": {
+   "evidence_quote": "where a Read→Edit→Write→Read sequence becomes just Bash",
+   "generated_at": "2026-12-07T17:33:39-05:00",
+   "input_hash": "679e9b864d63410f",
+   "model": "inkling-2-mini",
+   "name": "verification-pattern collapse",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+   ],
+   "text": "Verification-pattern collapse is a failure mode where a Read→Edit→Write→Read sequence becomes just Bash, caught by behavioral footprint drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a Read→Edit→Write→Read sequence becoming just Bash, caught by behavioral footprint drift."
+  },
   "verification-subagents": {
    "evidence_quote": "Verification subagents succeed by needing minimal context.",
    "generated_at": "2026-12-06T19:22:05-05:00",
@@ -72755,5 +73135,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T16:27:06-05:00"
+ "updated_at": "2026-12-07T17:33:56-05:00"
 }

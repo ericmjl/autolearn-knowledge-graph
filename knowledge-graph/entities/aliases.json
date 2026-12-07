@@ -28846,6 +28846,156 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "compression-monitor": {
+   "name": "compression-monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ghost-lexicon-decay": {
+   "name": "ghost lexicon decay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-footprint-drift": {
+   "name": "behavioral footprint drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-embedding-distance": {
+   "name": "semantic embedding distance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "persistent-ai-agents": {
+   "name": "persistent AI agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toolkit": {
+   "name": "toolkit",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "20-trial-pair-calibration-benchmark": {
+   "name": "20-trial-pair calibration benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "separable-drift": {
+   "name": "separable drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "framing-only-drift": {
+   "name": "framing-only drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ghost-lexicon": {
+   "name": "ghost lexicon",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-rotation": {
+   "name": "context rotation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verification-pattern-collapse": {
+   "name": "verification-pattern collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "framing-level-compression": {
+   "name": "framing-level compression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lead-lag-ordering": {
+   "name": "lead-lag ordering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "perturbation-tests": {
+   "name": "perturbation tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "posttooluse-hook": {
+   "name": "PostToolUse hook",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "composite-drift": {
+   "name": "composite drift",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-compression-drift": {
+   "name": "multi-agent compression drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "12-dimension-asi-framework": {
+   "name": "12-dimension ASI framework",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arxiv-2601.04170": {
+   "name": "arXiv:2601.04170",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "negative-space-logging": {
+   "name": "negative-space logging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-surface-instruments": {
+   "name": "Three surface instruments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-induced-agent-drift": {
+   "name": "compaction-induced agent drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-run": {
+   "name": "calibration run",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "composite": {
+   "name": "composite",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40931,6 +41081,96 @@
    "string": 0.882,
    "cosine": 0.887,
    "note": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "behavioral footprint drift",
+   "b": "behavior drift",
+   "b_id": "behavior-drift",
+   "string": 0.762,
+   "cosine": 0.9,
+   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "persistent AI agents",
+   "b": "Persistent storage",
+   "b_id": "persistent-storage",
+   "string": 0.774,
+   "cosine": 0.757,
+   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ghost lexicon",
+   "b": "ghost lexicon decay",
+   "b_id": "ghost-lexicon-decay",
+   "string": 0.812,
+   "cosine": 0.884,
+   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context rotation",
+   "b": "Context isolation",
+   "b_id": "context-isolation",
+   "string": 0.848,
+   "cosine": 0.731,
+   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "perturbation tests",
+   "b": "permutation test",
+   "b_id": "permutation-test",
+   "string": 0.848,
+   "cosine": 0.802,
+   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "composite drift",
+   "b": "composite diversity",
+   "b_id": "composite-diversity",
+   "string": 0.824,
+   "cosine": 0.754,
+   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "negative-space logging",
+   "b": "negative space",
+   "b_id": "negative-space",
+   "string": 0.778,
+   "cosine": 0.874,
+   "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration run",
+   "b": "calibration",
+   "b_id": "calibration",
+   "string": 0.846,
+   "cosine": 0.898,
+   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "composite",
+   "b": "composite score",
+   "b_id": "composite-score",
+   "string": 0.75,
+   "cosine": 0.844,
+   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

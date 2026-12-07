@@ -1,0 +1,310 @@
+{
+ "note": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "07fbd0ac4d1e1587",
+ "extracted_at": "2026-12-07T17:20:19-05:00",
+ "seconds": 650.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 28425,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "compression-monitor",
+   "type": "Tool",
+   "quote": "GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents"
+  },
+  {
+   "name": "ghost lexicon decay",
+   "type": "Concept",
+   "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance"
+  },
+  {
+   "name": "behavioral footprint drift",
+   "type": "Concept",
+   "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance"
+  },
+  {
+   "name": "semantic embedding distance",
+   "type": "Concept",
+   "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance"
+  },
+  {
+   "name": "persistent AI agents",
+   "type": "Concept",
+   "quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents"
+  },
+  {
+   "name": "toolkit",
+   "type": "Tool",
+   "quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report: ghost lexicon decay (vocabulary loss)"
+  },
+  {
+   "name": "20-trial-pair calibration benchmark",
+   "type": "Dataset",
+   "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent."
+  },
+  {
+   "name": "separable drift",
+   "type": "Concept",
+   "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent."
+  },
+  {
+   "name": "framing-only drift",
+   "type": "Concept",
+   "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent."
+  },
+  {
+   "name": "ghost lexicon",
+   "type": "Concept",
+   "quote": "Ghost lexicon decay tracks domain vocabulary lost after context rotation (a 'never build WebSocket again' type constraint)."
+  },
+  {
+   "name": "context rotation",
+   "type": "Concept",
+   "quote": "Ghost lexicon decay tracks domain vocabulary lost after context rotation (a 'never build WebSocket again' type constraint)."
+  },
+  {
+   "name": "verification-pattern collapse",
+   "type": "Concept",
+   "quote": "Behavioral footprint drift catches the verification-pattern collapse, where a Read→Edit→Write→Read sequence becomes just Bash."
+  },
+  {
+   "name": "framing-level compression",
+   "type": "Concept",
+   "quote": "Framing-level compression shifts the agent's implicit prior on what matters without moving any measured surface, and the false-negative rate on those events is unbounded by construction."
+  },
+  {
+   "name": "false-negative rate",
+   "type": "Metric",
+   "quote": "Framing-level compression shifts the agent's implicit prior on what matters without moving any measured surface, and the false-negative rate on those events is unbounded by construction."
+  },
+  {
+   "name": "lead-lag ordering",
+   "type": "Method",
+   "quote": "Lead-lag ordering reveals the compression architecture. Ghost lexicon firing first means vocabulary is the first casualty, with semantics preserved longer."
+  },
+  {
+   "name": "perturbation tests",
+   "type": "Method",
+   "quote": "Perturbation tests separate independent channels from correlated instruments."
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "The toolkit reads Claude Code JSONL session logs from ~/.claude/projects/"
+  },
+  {
+   "name": "PostToolUse hook",
+   "type": "Tool",
+   "quote": "can emit an inline warning through a PostToolUse hook when composite drift crosses a threshold"
+  },
+  {
+   "name": "composite drift",
+   "type": "Metric",
+   "quote": "when composite drift crosses a threshold (default 0.35)"
+  },
+  {
+   "name": "Agent Stability Index",
+   "type": "Concept",
+   "quote": "Surface coverage maps onto the Agent Stability Index."
+  },
+  {
+   "name": "multi-agent compression drift",
+   "type": "Concept",
+   "quote": "Multi-agent compression drift compounds across the chain."
+  },
+  {
+   "name": "12-dimension ASI framework",
+   "type": "Concept",
+   "quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers"
+  },
+  {
+   "name": "arXiv:2601.04170",
+   "type": "Paper",
+   "quote": "Against the 12-dimension ASI framework (arXiv:2601.04170), the kit covers"
+  },
+  {
+   "name": "negative-space logging",
+   "type": "Method",
+   "quote": "partial reasoning-pathway stability via negative-space logging"
+  }
+ ],
+ "relations": [
+  {
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "ghost lexicon decay",
+   "quote": "compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay",
+   "verifier": "supported",
+   "verifier_reason": "Toolkit is described as a three-instrument toolkit including ghost lexicon decay.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "behavioral footprint drift",
+   "quote": "compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift",
+   "verifier": "supported",
+   "verifier_reason": "Behavioral footprint drift is listed as one of the three instruments.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "ghost lexicon decay",
+   "quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report: ghost lexicon decay (vocabulary loss)",
+   "verifier": "supported",
+   "verifier_reason": "Toolkit tracks ghost lexicon decay as a surface signal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "behavioral footprint drift",
+   "quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report: ghost lexicon decay (vocabulary loss), behavioral footprint drift (tool-call and format shifts)",
+   "verifier": "supported",
+   "verifier_reason": "Behavioral footprint drift is listed among tracked signals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "semantic embedding distance",
+   "quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report: ghost lexicon decay (vocabulary loss), behavioral footprint drift (tool-call and format shifts), and semantic embedding distance (topic displacement)",
+   "verifier": "supported",
+   "verifier_reason": "Semantic embedding distance is listed among tracked signals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "separable drift",
+   "relation": "evaluated_on",
+   "target": "20-trial-pair calibration benchmark",
+   "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected",
+   "verifier": "supported",
+   "verifier_reason": "Separable drift was tested on the 20-trial-pair calibration benchmark."
+  },
+  {
+   "source": "framing-only drift",
+   "relation": "evaluated_on",
+   "target": "20-trial-pair calibration benchmark",
+   "quote": "On a 20-trial-pair calibration benchmark, separable drift came out 100% detected, while framing-only drift came out 100% silent",
+   "verifier": "supported",
+   "verifier_reason": "Framing-only drift was evaluated on the same benchmark."
+  },
+  {
+   "source": "separable drift",
+   "relation": "contrasts_with",
+   "target": "framing-only drift",
+   "quote": "separable drift came out 100% detected, while framing-only drift came out 100% silent",
+   "verifier": "supported",
+   "verifier_reason": "The two drifts are set against each other with contrasting outcomes."
+  },
+  {
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "ghost lexicon",
+   "quote": "The toolkit measures three signals that do not depend on self-report: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
+   "verifier": "supported",
+   "verifier_reason": "Toolkit measures ghost lexicon decay among three signals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "framing-level compression",
+   "relation": "measured_by",
+   "target": "false-negative rate",
+   "quote": "Framing-level compression shifts the agent's implicit prior on what matters without moving any measured surface, and the false-negative rate on those events is unbounded by construction.",
+   "verifier": "supported",
+   "verifier_reason": "False-negative rate is reported for framing-level compression events."
+  },
+  {
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "The toolkit reads Claude Code JSONL session logs from ~/.claude/projects/, auto-detects compaction boundaries, and can emit an inline warning through a PostToolUse hook when composite drift crosses a threshold (default 0.35), such as ghost_decay=0.71, tool_shift=0.50, semantic_drift=0.54.",
+   "verifier": "supported",
+   "verifier_reason": "Toolkit reads Claude Code JSONL session logs.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "toolkit",
+   "relation": "uses",
+   "target": "PostToolUse hook",
+   "quote": "The toolkit reads Claude Code JSONL session logs from ~/.claude/projects/, auto-detects compaction boundaries, and can emit an inline warning through a PostToolUse hook when composite drift crosses a threshold (default 0.35), such as ghost_decay=0.71, tool_shift=0.50, semantic_drift=0.54.",
+   "verifier": "supported",
+   "verifier_reason": "Toolkit emits warnings through a PostToolUse hook.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "compression-monitor",
+    "relation": "uses",
+    "target": "semantic embedding distance",
+    "quote": "compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: semantic embedding distance"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 20
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "compression-monitor",
+   "relation": "uses",
+   "target": "persistent AI agents",
+   "quote": "compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents",
+   "verifier": "co_mention",
+   "verifier_reason": "Persistent AI agents are the object of detection, not something the toolkit uses."
+  },
+  {
+   "source": "ghost lexicon",
+   "relation": "depends_on",
+   "target": "context rotation",
+   "quote": "Ghost lexicon decay tracks domain vocabulary lost after context rotation (a 'never build WebSocket again' type constraint).",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links ghost lexicon decay to vocabulary lost after context rotation, not a dependency."
+  },
+  {
+   "source": "behavioral footprint drift",
+   "relation": "uses",
+   "target": "verification-pattern collapse",
+   "quote": "Behavioral footprint drift catches the verification-pattern collapse, where a Read→Edit→Write→Read sequence becomes just Bash.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Drift catches/detects verification-pattern collapse, not uses it."
+  },
+  {
+   "source": "lead-lag ordering",
+   "relation": "uses",
+   "target": "ghost lexicon",
+   "quote": "Lead-lag ordering reveals the compression architecture. Ghost lexicon firing first means vocabulary is the first casualty, with semantics preserved longer.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear but quote only links ghost lexicon firing to vocabulary loss."
+  },
+  {
+   "source": "toolkit",
+   "relation": "measured_by",
+   "target": "composite drift",
+   "quote": "The toolkit reads Claude Code JSONL session logs from ~/.claude/projects/, auto-detects compaction boundaries, and can emit an inline warning through a PostToolUse hook when composite drift crosses a threshold (default 0.35), such as ghost_decay=0.71, tool_shift=0.50, semantic_drift=0.54.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Composite drift is a trigger threshold, not a measure of the toolkit."
+  }
+ ]
+}
