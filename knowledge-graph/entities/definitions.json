@@ -410,6 +410,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "45-saturation-line": {
+   "evidence_quote": "Coordination pays only below the 45% saturation line.",
+   "generated_at": "2026-12-07T15:23:53-05:00",
+   "input_hash": "96fd072e5dea3f6e",
+   "model": "inkling-2-mini",
+   "name": "45% saturation line",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line"
+   ],
+   "text": "The 45% saturation line is the threshold below which coordination pays and above which inter-agent communication and conflict-resolution overhead outweighs the gains.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states coordination pays below the line and overhead outweighs gains above it."
+  },
   "47-drop-off": {
    "evidence_quote": "a 47% drop-off in debugging skills",
    "generated_at": "2026-12-04T13:28:51-05:00",
@@ -7659,6 +7674,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists graduated levels with exact thresholds and verification types matching the definition."
   },
+  "boss-agent": {
+   "evidence_quote": "a boss agent relaying free-text messages",
+   "generated_at": "2026-12-07T15:23:53-05:00",
+   "input_hash": "22347a793f34f3cd",
+   "model": "inkling-2-mini",
+   "name": "boss agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "A boss agent is an orchestration pattern that relays free-text messages between agents, contrasted with a thin router.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts a boss agent relaying free-text messages with a thin router."
+  },
   "bots": {
    "generated_at": "2026-12-05T12:40:48-05:00",
    "input_hash": "d1f36742d60086f9",
@@ -9262,23 +9292,38 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it can misclassify and propagate errors through every worker despite spec-compliant workers."
   },
+  "central-router": {
+   "generated_at": "2026-12-07T15:23:53-05:00",
+   "input_hash": "8416a2d66476f38e",
+   "model": "inkling-2-mini",
+   "name": "central router",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "centralized-coordination": {
    "evidence_quote": "centralized coordination improves genuinely parallel tasks by over 80 percent",
-   "generated_at": "2026-12-06T00:25:36-05:00",
-   "input_hash": "d301df67e1453b7e",
+   "generated_at": "2026-12-07T15:22:52-05:00",
+   "input_hash": "01b14237d37118b1",
    "model": "inkling-2-mini",
    "name": "centralized coordination",
    "prompt_version": "d4",
    "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
     "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
     "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
     "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
    ],
-   "text": "Centralized coordination is a multi-agent coordination pattern in which an orchestrator coordinates agents; it improves genuinely parallel tasks by over 80 percent.",
+   "text": "Centralized coordination is a multi-agent architecture in which an orchestrator coordinates agents; it improves parallelizable tasks by over 80% over a single agent and contains errors to 4.4x, versus 17.2x for independent agents.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe centralized coordination with an orchestrator and report over 80% gains on genuinely parallel tasks."
+   "verifier_reason": "Passages describe centralized coordination as an orchestrator-based multi-agent setup improving parallelizable tasks >80% over single agent and containing errors to 4.4x vs 17.2x independent."
   },
   "centralized-governance": {
    "evidence_quote": "centralized governance via private registries and a gateway architecture",
@@ -9707,6 +9752,20 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages use Chatbot Arena subsets to test judges and human-agreement/coverage, consistent with a benchmark/dataset for evaluating LLM judges."
+  },
+  "chatdev": {
+   "generated_at": "2026-12-07T15:24:10-05:00",
+   "input_hash": "1c05cc56915d97be",
+   "model": "inkling-2-mini",
+   "name": "ChatDev",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "cheap-classifier": {
    "evidence_quote": "a cheap classifier should route most traffic to standard single-hop RAG",
@@ -14430,19 +14489,38 @@
    "verifier_reason": "Passage states MAS collaboration is formalized as a cooperative game decomposing system utility into principled contribution scores."
   },
   "coordination": {
-   "evidence_quote": "every extra agent multiplies routing, state management, and control-flow overhead",
-   "generated_at": "2026-12-05T05:28:53-05:00",
-   "input_hash": "197bdef828ece48e",
+   "candidate": "Coordination is the routing, state management and control-flow overhead that multi-agent graphs bottleneck on; it is capped at three or four agents with a central router.",
+   "evidence_quote": "Multi-agent graphs bottleneck at coordination, not at decomposition",
+   "generated_at": "2026-12-07T15:23:18-05:00",
+   "input_hash": "d36d25faf1091ad0",
    "model": "inkling-2-mini",
    "name": "coordination",
    "prompt_version": "d4",
    "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition"
    ],
-   "text": "Coordination is the bottleneck in multi-agent graphs, where routing, state management and control-flow overhead grow as the number of agents and tools increases.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passage says multi-agent graphs bottleneck at coordination, with routing, state management and control-flow overhead growing as agents and tools increase."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support the overhead/bottleneck part, but the 3-4 agent central-router cap is a recommendation, not a property of coordination."
+  },
+  "coordination-breakdowns": {
+   "candidate": "Coordination breakdowns are the largest single failure category in multi-agent execution traces, at 36.9%, within failure rates of 41% to 86.7%.",
+   "evidence_quote": "with coordination breakdowns at 36.9% the largest single category",
+   "generated_at": "2026-12-07T15:23:18-05:00",
+   "input_hash": "55c015f946151189",
+   "model": "inkling-2-mini",
+   "name": "coordination breakdowns",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line",
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages only report the 36.9% share and failure-rate range, not what coordination breakdowns are."
   },
   "coordination-drift": {
    "evidence_quote": "Coordination drift is the slow divergence of two or more agents' working models of a shared task as work passes between them",
@@ -19285,6 +19363,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages say DVTS exploration depends on verifier signal accuracy and scores 55.76, matching the baseline."
   },
+  "dylan": {
+   "generated_at": "2026-12-07T15:24:10-05:00",
+   "input_hash": "8332448a4465d4b9",
+   "model": "inkling-2-mini",
+   "name": "DyLAN",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "dynamic-delegation": {
    "evidence_quote": "Dynamic delegation moves the routing decision inside the agent",
    "generated_at": "2026-12-05T07:35:03-05:00",
@@ -20528,6 +20620,21 @@
    "type": "Organization",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "error-amplification": {
+   "evidence_quote": "Architecture determines error amplification. Independent agents amplify errors 17.2x; centralized coordination contains amplification to 4.4x.",
+   "generated_at": "2026-12-07T15:24:10-05:00",
+   "input_hash": "ba4c9d349d404d1d",
+   "model": "inkling-2-mini",
+   "name": "error amplification",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "Error amplification is the increase in errors determined by architecture; independent agents amplify errors 17.2x, while centralized coordination contains amplification to 4.4x.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states architecture determines error amplification and gives the 17.2x/4.4x figures."
   },
   "error-analysis": {
    "evidence_quote": "Production failures become offline test cases through error analysis",
@@ -22643,6 +22750,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage uses failure modes per failed trace to contrast how Gemini-3-Flash, Kimi-K2, and GPT-OSS-120B failed."
+  },
+  "failure-rates": {
+   "evidence_quote": "1,642 execution traces across seven frameworks show failure rates from 41% to 86.7%, with coordination breakdowns at 36.9% the largest single category.",
+   "generated_at": "2026-12-07T15:24:10-05:00",
+   "input_hash": "289be7d2576a9693",
+   "model": "inkling-2-mini",
+   "name": "failure rates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line"
+   ],
+   "text": "Failure rates are the share of execution traces that fail across seven frameworks; in the cited traces they range from 41% to 86.7%, with coordination breakdowns the largest single category at 36.9%.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives failure rates across seven frameworks, 41%-86.7%, with coordination breakdowns 36.9%."
   },
   "failure-side-lists": {
    "evidence_quote": "Unattended failures need outcome-side checks, not failure-side lists.",
@@ -27493,8 +27615,8 @@
   },
   "google-research": {
    "evidence_quote": "Google Research ran a controlled evaluation of 180 agent configurations",
-   "generated_at": "2026-12-06T00:26:00-05:00",
-   "input_hash": "c321e8f8125252e8",
+   "generated_at": "2026-12-07T15:22:52-05:00",
+   "input_hash": "ffb8f9a7f5afb921",
    "model": "inkling-2-mini",
    "name": "Google Research",
    "prompt_version": "d4",
@@ -27502,12 +27624,13 @@
     "checkable-goals-replace-imperative-steps-for-agents",
     "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
     "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
     "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
    ],
-   "text": "Google Research is an organization that studies agent systems and retrieval-augmented generation, including controlled evaluations of agent configurations and arguments that context sufficiency, not relevance, should be measured in RAG.",
+   "text": "Google Research is an organization that ran a controlled evaluation of 180 agent configurations across five architectures and four benchmarks, and built an LLM-based autorater that classifies query-context pairs as sufficient or insufficient in RAG.",
    "type": "Organization",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Google Research running controlled agent-configuration evaluations and arguing context sufficiency, not relevance, should be measured in RAG."
+   "verifier_reason": "Passages state Google Research ran a 180-configuration evaluation across five architectures and four benchmarks and built an LLM-based autorater classifying query-context pairs as sufficient/insufficient."
   },
   "google-research-scaling-study": {
    "evidence_quote": "the task-level evidence is that parallelizable structured domains such as Finance Agent reach +80.8% with centralized coordination",
@@ -32152,19 +32275,20 @@
   },
   "independent-agents": {
    "evidence_quote": "Independent agents amplify errors 17.2x vs 4.4x for centralized coordination",
-   "generated_at": "2026-12-06T00:28:49-05:00",
-   "input_hash": "3409ceb537c12b98",
+   "generated_at": "2026-12-07T15:22:52-05:00",
+   "input_hash": "ee4098d0620e0e67",
    "model": "inkling-2-mini",
    "name": "independent agents",
    "prompt_version": "d4",
    "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
     "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays"
    ],
-   "text": "Independent agents are a multi-agent arrangement that amplifies errors relative to centralized coordination, with 17x error amplification reported against over 80 percent gains from centralized coordination on genuinely parallel tasks.",
+   "text": "Independent agents are a multi-agent setup in which agents work without centralized coordination; they amplify errors 17.2x, versus 4.4x for centralized coordination.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe independent agents as a multi-agent arrangement with reported 17x error amplification vs >80% centralized gains on parallel tasks."
+   "verifier_reason": "Passages contrast independent agents with centralized coordination and report 17.2x error amplification vs 4.4x for centralized coordination."
   },
   "independent-checks": {
    "evidence_quote": "Independent checks (tests, linters, policy scanners) at the seam, never the model's status report",
@@ -38392,6 +38516,21 @@
    "verdict": "wrong",
    "verifier_reason": "Passage says the gate rewards marginal coverage, defined as a new claim, resolved contradiction, better authority, or freshness, not that marginal coverage is the reward."
   },
+  "mark-laursen": {
+   "evidence_quote": "Mark Laursen's synthesis of multi-agent research",
+   "generated_at": "2026-12-07T15:24:28-05:00",
+   "input_hash": "32b9ef6f1db17076",
+   "model": "inkling-2-mini",
+   "name": "Mark Laursen",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "Mark Laursen is a person whose synthesis of multi-agent research summarizes findings on multi-agent performance, failure rates, and coordination.",
+   "type": "Person",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies Mark Laursen and his synthesis of multi-agent research summarizing performance, failure, and coordination findings."
+  },
   "mas": {
    "evidence_quote": "single-agent (SAS) versus multi-agent (MAS) LLM systems",
    "generated_at": "2026-12-05T12:44:59-05:00",
@@ -38422,6 +38561,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state MAST converts unstructured execution logs into structured failure vectors, sorting failures into 14 patterns across three categories."
+  },
+  "mast-study": {
+   "evidence_quote": "The MAST study analyzed 1,642 execution traces across seven major frameworks",
+   "generated_at": "2026-12-07T15:24:28-05:00",
+   "input_hash": "bf9ada319fd69a9b",
+   "model": "inkling-2-mini",
+   "name": "MAST study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "The MAST study is a paper that analyzed 1,642 execution traces across seven major frameworks and measured multi-agent failure rates.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the MAST study analyzed 1,642 execution traces across seven frameworks and found failure rates."
   },
   "master-guided-loop": {
    "evidence_quote": "through a master-guided loop with pre-registered paired statistical tests",
@@ -39583,20 +39737,22 @@
    "verifier_reason": "Passage routes exact ID or clause questions to metadata/lexical search."
   },
   "metagpt": {
-   "evidence_quote": "Evaluating MetaGPT on HumanEval and MBPP",
-   "generated_at": "2026-12-04T21:27:48-05:00",
-   "input_hash": "839cd87a48084d7a",
+   "candidate": "MetaGPT is a tool evaluated on HumanEval and MBPP; its structured handoffs scored 3.9/4.",
+   "evidence_quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
+   "generated_at": "2026-12-07T15:23:18-05:00",
+   "input_hash": "02857b276ac5f3c3",
    "model": "inkling-2-mini",
    "name": "MetaGPT",
    "prompt_version": "d4",
    "source_notes": [
     "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger",
-    "notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms"
+    "notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms",
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
    ],
-   "text": "MetaGPT is an LLM-based multi-agent system evaluated on HumanEval and MBPP.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages identify MetaGPT as an LLM-based multi-agent system evaluated on HumanEval and MBPP."
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages only report evaluation scores and handoff results, not what MetaGPT is or does."
   },
   "metering": {
    "evidence_quote": "The mechanism is metering, not cleverness.",
@@ -45531,6 +45687,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage links it to parallel execution adding barriers, duplicate work, race conditions, worsening latency and cost."
+  },
+  "parallelizable-domains": {
+   "evidence_quote": "Parallelizable domains like research and financial analysis gain up to 80.9% over single-agent baselines",
+   "generated_at": "2026-12-07T15:24:28-05:00",
+   "input_hash": "1f9af147eec7e837",
+   "model": "inkling-2-mini",
+   "name": "parallelizable domains",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line"
+   ],
+   "text": "Parallelizable domains are task types, such as research and financial analysis, that gain up to 80.9% over single-agent baselines.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes parallelizable domains like research and financial analysis gaining up to 80.9% over single-agent baselines."
   },
   "parallelizable-tasks": {
    "evidence_quote": "multi-agent coordination dramatically improves performance on parallelizable tasks but degrades it on sequential ones",
@@ -58575,18 +58746,19 @@
   },
   "sequential-reasoning": {
    "evidence_quote": "On tasks requiring strict sequential reasoning (like planning in PlanCraft), every multi-agent variant tested degraded performance by 39-70%",
-   "generated_at": "2026-12-05T14:43:18-05:00",
-   "input_hash": "db1955ab25252582",
+   "generated_at": "2026-12-07T15:23:18-05:00",
+   "input_hash": "657f3eb80c911f01",
    "model": "inkling-2-mini",
    "name": "sequential reasoning",
    "prompt_version": "d4",
    "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line",
     "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work"
    ],
-   "text": "Sequential reasoning is the strict reasoning required by tasks such as planning in PlanCraft, where every multi-agent variant tested degraded performance by 39-70%.",
+   "text": "Sequential reasoning is the kind of task where multi-agent variants degrade performance by 39-70%, because communication overhead fragments the reasoning process.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states strict sequential reasoning is required by tasks like planning in PlanCraft, with 39-70% degradation."
+   "verifier_reason": "Passages define it as tasks requiring strict sequential reasoning where multi-agent variants degrade 39-70% due to communication overhead fragmenting reasoning."
   },
   "sequential-reasoning-performance": {
    "evidence_quote": "multi-agent setups degrade sequential-reasoning performance by 39 to 70 percent versus a single agent",
@@ -59751,19 +59923,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "single-agent-baseline": {
-   "evidence_quote": "first measure the single-agent baseline and the task's decomposition shape",
-   "generated_at": "2026-12-05T05:36:15-05:00",
-   "input_hash": "b4092b4411979ed8",
+   "evidence_quote": "first measure the single-agent baseline",
+   "generated_at": "2026-12-07T15:23:53-05:00",
+   "input_hash": "e62aea421b7fc9e3",
    "model": "inkling-2-mini",
    "name": "single-agent baseline",
    "prompt_version": "d4",
    "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition"
    ],
-   "text": "The single-agent baseline is the reference measured before adding coordination, alongside the task's decomposition shape, before trusting a multi-agent layout.",
+   "text": "The single-agent baseline is the single-agent result that is measured first before adding coordination.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says measure the single-agent baseline and decomposition shape before adding coordination and before trusting a multi-agent layout."
+   "verifier_reason": "Passages say to measure the single-agent baseline first, before adding coordination."
   },
   "single-agent-baseline-performance": {
    "evidence_quote": "single-agent baseline performance emerges as the most robust predictor of whether coordination helps or hurts",
@@ -59779,6 +59952,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says single-agent baseline performance is the most robust predictor of whether coordination helps or hurts."
+  },
+  "single-agent-saturation-line": {
+   "evidence_quote": "Coordination yields diminishing or negative returns above the ~45% single-agent saturation line.",
+   "generated_at": "2026-12-07T15:24:28-05:00",
+   "input_hash": "37b0b70605f9140b",
+   "model": "inkling-2-mini",
+   "name": "single-agent saturation line",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "The single-agent saturation line is the ~45% single-agent success threshold above which coordination yields diminishing or negative returns.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the ~45% single-agent saturation line as the threshold above which coordination yields diminishing or negative returns."
   },
   "single-answer-scoring": {
    "evidence_quote": "whole-task evaluation over single-answer scoring",
@@ -63050,6 +63238,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states structured friction recovers trust and lists the roles that cut silent agreement and stalling."
   },
+  "structured-handoffs": {
+   "evidence_quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
+   "generated_at": "2026-12-07T15:24:46-05:00",
+   "input_hash": "38b635ae2faf8efb",
+   "model": "inkling-2-mini",
+   "name": "structured handoffs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "Structured handoffs are structured intermediate outputs passed between phases in a multi-agent system; MetaGPT's scored 3.9/4 versus ChatDev's unstructured 2.1/4.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines them as structured intermediate outputs between phases and supports the MetaGPT/ChatDev scores."
+  },
   "structured-logging": {
    "evidence_quote": "structured logging of every transition",
    "generated_at": "2026-12-04T20:23:36-05:00",
@@ -64634,6 +64837,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes short-lived, task-scoped, tool-boundary-enforced credentials minted at dispatch, expiring with the task, bound to a harness-held proof key, unreplayable and never received by the model."
   },
+  "task-shape": {
+   "evidence_quote": "the boundary is set by the task shape and the measured baseline, not by a default agent count",
+   "generated_at": "2026-12-07T15:24:46-05:00",
+   "input_hash": "90695c6c8a2d1c65",
+   "model": "inkling-2-mini",
+   "name": "task shape",
+   "prompt_version": "d4",
+   "source_notes": [
+    "coordination-pays-only-below-the-45-saturation-line"
+   ],
+   "text": "Task shape is a property of a task that, together with the measured baseline, sets the boundary for splitting work, rather than a default agent count.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states task shape and measured baseline set the splitting boundary, not default agent count."
+  },
   "task-shaped-tools": {
    "evidence_quote": "Build few task-shaped tools instead of endpoint-shaped ones.",
    "generated_at": "2026-12-05T01:44:49-05:00",
@@ -65399,6 +65617,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "thin-router": {
+   "evidence_quote": "Orchestration should be a thin router that classifies, selects the graph, and steps back",
+   "generated_at": "2026-12-07T15:24:46-05:00",
+   "input_hash": "f24f912ea7d4497c",
+   "model": "inkling-2-mini",
+   "name": "thin router",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark"
+   ],
+   "text": "A thin router is an orchestration pattern that classifies, selects the graph, and steps back, communicating through a context bus with defined schemas instead of a boss agent relaying free-text messages.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the thin router's classification, graph selection, stepping back, and context-bus communication."
+  },
   "think-act-verify-cycle": {
    "evidence_quote": "The inner loop runs one step as a tight think-act-verify cycle, returning a status, evidence, and a next hint.",
    "generated_at": "2026-12-06T14:46:08-05:00",
@@ -66099,22 +66332,23 @@
    "verifier_reason": "Passages list token control as a cost lever using caching, bounded loops, context pruning, and capped retries."
   },
   "token-cost": {
-   "evidence_quote": "Agents systematically underestimate their own token cost before execution",
-   "generated_at": "2026-12-05T20:26:58-05:00",
-   "input_hash": "5388f20d648bda28",
+   "evidence_quote": "agents underestimate their own token cost before execution, with correlations below 0.4",
+   "generated_at": "2026-12-07T15:22:52-05:00",
+   "input_hash": "0974ebc02e659b08",
    "model": "inkling-2-mini",
    "name": "token cost",
    "prompt_version": "d4",
    "source_notes": [
     "agentic-workflows-trade-latency-and-cost-for-performance",
     "agents-underestimate-their-own-token-cost-before-execution",
+    "coordination-pays-only-below-the-45-saturation-line",
     "notes-on-agentic-coding-is-a-trap-lars-faye",
     "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
    ],
-   "text": "Token cost is the token-spending side of agentic workflows: it fluctuates and rises, is often underestimated by agents before execution, and varies widely across runs of the same task.",
+   "text": "Token cost is the token expenditure of agentic workflows; it fluctuates and rises while employee costs stay fixed, agents underestimate it before execution, and runs on the same task can differ up to 30x in total tokens.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state token costs fluctuate and rise, are underestimated by agents before execution, and vary widely across runs of the same task."
+   "verifier_reason": "Passages state token costs fluctuate and rise while employee costs stay fixed, agents underestimate them before execution, and same-task runs differ up to 30x in total tokens."
   },
   "token-count-agreement": {
    "generated_at": "2026-12-07T07:36:34-05:00",
@@ -72323,5 +72557,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T14:22:14-05:00"
+ "updated_at": "2026-12-07T15:25:09-05:00"
 }

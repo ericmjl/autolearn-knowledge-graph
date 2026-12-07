@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 969,
+ "completion_tokens": 640,
+ "reasoning_tokens": 514,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.9,
+ "completion_tokens_all": 640,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MetaGPT",
+   "relation": "contrasts_with",
+   "target": "ChatDev",
+   "verdict": "supported",
+   "reason": "Quote sets MetaGPT and ChatDev against each other with scores."
+  },
+  {
+   "id": 1,
+   "source": "MetaGPT",
+   "relation": "uses",
+   "target": "structured handoffs",
+   "verdict": "co_mention",
+   "reason": "Quote mentions MetaGPT's structured handoffs but does not assert usage."
+  },
+  {
+   "id": 2,
+   "source": "thin router",
+   "relation": "contrasts_with",
+   "target": "boss agent",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts thin router with boss agent."
+  }
+ ]
+}

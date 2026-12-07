@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5ef5c081cf4042fe",
+ "extracted_at": "2026-12-07T15:12:20-05:00",
+ "prompt_tokens": 1801,
+ "completion_tokens": 4291,
+ "reasoning_tokens": 3487,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 82.7,
+ "completion_tokens_all": 4291,
+ "entities": [
+  {
+   "name": "Mark Laursen",
+   "type": "Person",
+   "quote": "Mark Laursen's synthesis of multi-agent research"
+  },
+  {
+   "name": "Google Research",
+   "type": "Organization",
+   "quote": "the Google Research scaling study shows most multi-agent systems perform worse than a single agent"
+  },
+  {
+   "name": "MAST study",
+   "type": "Paper",
+   "quote": "The MAST study analyzed 1,642 execution traces across seven major frameworks"
+  },
+  {
+   "name": "DyLAN",
+   "type": "Method",
+   "quote": "DyLAN showed an optimized team of three agents beats a team of seven"
+  },
+  {
+   "name": "MetaGPT",
+   "type": "Tool",
+   "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4."
+  },
+  {
+   "name": "ChatDev",
+   "type": "Tool",
+   "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4."
+  },
+  {
+   "name": "coordination breakdowns",
+   "type": "Concept",
+   "quote": "coordination breakdowns at 36.9% the single largest category"
+  },
+  {
+   "name": "error amplification",
+   "type": "Concept",
+   "quote": "Architecture determines error amplification."
+  },
+  {
+   "name": "single-agent saturation line",
+   "type": "Concept",
+   "quote": "Coordination yields diminishing or negative returns above the ~45% single-agent saturation line."
+  },
+  {
+   "name": "structured handoffs",
+   "type": "Method",
+   "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4."
+  },
+  {
+   "name": "thin router",
+   "type": "Method",
+   "quote": "Orchestration should be a thin router that classifies, selects the graph, and steps back"
+  },
+  {
+   "name": "boss agent",
+   "type": "Concept",
+   "quote": "rather than a boss agent relaying free-text messages"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MetaGPT",
+   "relation": "contrasts_with",
+   "target": "ChatDev",
+   "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets MetaGPT and ChatDev against each other with scores."
+  },
+  {
+   "source": "thin router",
+   "relation": "contrasts_with",
+   "target": "boss agent",
+   "quote": "Orchestration should be a thin router that classifies, selects the graph, and steps back, communicating through a context bus with defined schemas rather than a boss agent relaying free-text messages",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts thin router with boss agent."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MetaGPT",
+   "relation": "uses",
+   "target": "structured handoffs",
+   "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions MetaGPT's structured handoffs but does not assert usage."
+  }
+ ]
+}

@@ -28678,6 +28678,96 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "45-saturation-line": {
+   "name": "45% saturation line",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coordination-breakdowns": {
+   "name": "coordination breakdowns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parallelizable-domains": {
+   "name": "parallelizable domains",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-rates": {
+   "name": "failure rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "central-router": {
+   "name": "central router",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-shape": {
+   "name": "task shape",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mark-laursen": {
+   "name": "Mark Laursen",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mast-study": {
+   "name": "MAST study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dylan": {
+   "name": "DyLAN",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chatdev": {
+   "name": "ChatDev",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-amplification": {
+   "name": "error amplification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-agent-saturation-line": {
+   "name": "single-agent saturation line",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-handoffs": {
+   "name": "structured handoffs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thin-router": {
+   "name": "thin router",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "boss-agent": {
+   "name": "boss agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -40683,6 +40773,56 @@
    "string": 0.75,
    "cosine": 0.768,
    "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "parallelizable domains",
+   "b": "parallelizable tasks",
+   "b_id": "parallelizable-tasks",
+   "string": 0.8,
+   "cosine": 0.827,
+   "note": "coordination-pays-only-below-the-45-saturation-line",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "failure rates",
+   "b": "production failure rate",
+   "b_id": "production-failure-rate",
+   "string": 0.686,
+   "cosine": 0.873,
+   "note": "coordination-pays-only-below-the-45-saturation-line",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task shape",
+   "b": "task-shaped tools",
+   "b_id": "task-shaped-tools",
+   "string": 0.769,
+   "cosine": 0.874,
+   "note": "coordination-pays-only-below-the-45-saturation-line",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "error amplification",
+   "b": "Cost amplification",
+   "b_id": "cost-amplification",
+   "string": 0.811,
+   "cosine": 0.84,
+   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "boss agent",
+   "b": "Bots",
+   "b_id": "bots",
+   "string": 0.75,
+   "cosine": 0.65,
+   "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

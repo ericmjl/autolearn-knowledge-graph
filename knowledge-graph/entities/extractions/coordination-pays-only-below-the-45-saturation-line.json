@@ -1,0 +1,129 @@
+{
+ "note": "coordination-pays-only-below-the-45-saturation-line",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f1564bafd0082ca8",
+ "extracted_at": "2026-12-07T15:12:18-05:00",
+ "prompt_tokens": 1390,
+ "completion_tokens": 4526,
+ "reasoning_tokens": 3691,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.5,
+ "completion_tokens_all": 4526,
+ "entities": [
+  {
+   "name": "45% saturation line",
+   "type": "Concept",
+   "quote": "Coordination pays only below the 45% saturation line."
+  },
+  {
+   "name": "coordination breakdowns",
+   "type": "Concept",
+   "quote": "with coordination breakdowns at 36.9% the largest single category"
+  },
+  {
+   "name": "independent agents",
+   "type": "Concept",
+   "quote": "Independent agents amplify errors 17.2x"
+  },
+  {
+   "name": "centralized coordination",
+   "type": "Concept",
+   "quote": "centralized coordination contains them to 4.4x"
+  },
+  {
+   "name": "parallelizable domains",
+   "type": "Concept",
+   "quote": "Parallelizable domains like research and financial analysis gain up to 80.9% over single-agent baselines"
+  },
+  {
+   "name": "sequential reasoning",
+   "type": "Concept",
+   "quote": "while sequential reasoning degrades 39-70%"
+  },
+  {
+   "name": "single-agent baseline",
+   "type": "Concept",
+   "quote": "Measure the single-agent baseline first"
+  },
+  {
+   "name": "failure rates",
+   "type": "Metric",
+   "quote": "show failure rates from 41% to 86.7%"
+  },
+  {
+   "name": "token costs",
+   "type": "Metric",
+   "quote": "cutting token costs 52.9-67.8%"
+  },
+  {
+   "name": "central router",
+   "type": "Tool",
+   "quote": "cap coordination at three or four agents with a central router"
+  },
+  {
+   "name": "coordination",
+   "type": "Concept",
+   "quote": "cap coordination at three or four agents with a central router"
+  },
+  {
+   "name": "task shape",
+   "type": "Concept",
+   "quote": "the boundary is set by the task shape and the measured baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "independent agents",
+   "relation": "contrasts_with",
+   "target": "centralized coordination",
+   "quote": "Independent agents amplify errors 17.2x, centralized coordination contains them to 4.4x.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets independent agents vs centralized coordination against each other on error amplification."
+  },
+  {
+   "source": "parallelizable domains",
+   "relation": "improves_on",
+   "target": "single-agent baseline",
+   "quote": "Parallelizable domains like research and financial analysis gain up to 80.9% over single-agent baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote says parallelizable domains gain up to 80.9% over single-agent baselines."
+  },
+  {
+   "source": "parallelizable domains",
+   "relation": "contrasts_with",
+   "target": "sequential reasoning",
+   "quote": "Parallelizable domains like research and financial analysis gain up to 80.9% over single-agent baselines, while sequential reasoning degrades 39-70%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts parallelizable domains gaining with sequential reasoning degrading."
+  },
+  {
+   "source": "coordination breakdowns",
+   "relation": "part_of",
+   "target": "failure rates",
+   "quote": "show failure rates from 41% to 86.7%, with coordination breakdowns at 36.9% the largest single category",
+   "verifier": "supported",
+   "verifier_reason": "Coordination breakdowns are named as the largest single category within failure rates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "central router",
+   "relation": "part_of",
+   "target": "coordination",
+   "quote": "cap coordination at three or four agents with a central router",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says coordination is capped with a central router, implying use, not part_of."
+  }
+ ]
+}

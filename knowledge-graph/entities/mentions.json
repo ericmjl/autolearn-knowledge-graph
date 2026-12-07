@@ -6678,6 +6678,114 @@
   "how": "alias"
  },
  {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "45% saturation line",
+  "type": "Concept",
+  "quote": "Coordination pays only below the 45% saturation line.",
+  "id": "45-saturation-line",
+  "how": "new"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "coordination breakdowns",
+  "type": "Concept",
+  "quote": "with coordination breakdowns at 36.9% the largest single category",
+  "id": "coordination-breakdowns",
+  "how": "new"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "independent agents",
+  "type": "Concept",
+  "quote": "Independent agents amplify errors 17.2x",
+  "id": "independent-agents",
+  "how": "alias"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "centralized coordination",
+  "type": "Concept",
+  "quote": "centralized coordination contains them to 4.4x",
+  "id": "centralized-coordination",
+  "how": "alias"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "parallelizable domains",
+  "type": "Concept",
+  "quote": "Parallelizable domains like research and financial analysis gain up to 80.9% over single-agent baselines",
+  "id": "parallelizable-domains",
+  "how": "new"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "sequential reasoning",
+  "type": "Concept",
+  "quote": "while sequential reasoning degrades 39-70%",
+  "id": "sequential-reasoning",
+  "how": "alias"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "single-agent baseline",
+  "type": "Concept",
+  "quote": "Measure the single-agent baseline first",
+  "id": "single-agent-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "failure rates",
+  "type": "Metric",
+  "quote": "show failure rates from 41% to 86.7%",
+  "id": "failure-rates",
+  "how": "new"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "token costs",
+  "type": "Metric",
+  "quote": "cutting token costs 52.9-67.8%",
+  "id": "token-cost",
+  "how": "alias"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "central router",
+  "type": "Tool",
+  "quote": "cap coordination at three or four agents with a central router",
+  "id": "central-router",
+  "how": "new"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "coordination",
+  "type": "Concept",
+  "quote": "cap coordination at three or four agents with a central router",
+  "id": "coordination",
+  "how": "alias"
+ },
+ {
+  "note": "coordination-pays-only-below-the-45-saturation-line",
+  "kind": "evergreen",
+  "surface": "task shape",
+  "type": "Concept",
+  "quote": "the boundary is set by the task shape and the measured baseline",
+  "id": "task-shape",
+  "how": "new"
+ },
+ {
   "note": "corpus-growth-re-gates-a-fused-retriever",
   "kind": "evergreen",
   "surface": "Corpus growth",
@@ -27510,7 +27618,7 @@
   "type": "Method",
   "quote": "Maximum Mean Discrepancy compares two distributions of sentence embeddings without assuming either is Gaussian.",
   "id": "maximum-mean-discrepancy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27519,7 +27627,7 @@
   "type": "Concept",
   "quote": "Maximum Mean Discrepancy over sentence embeddings",
   "id": "sentence-embeddings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27528,7 +27636,7 @@
   "type": "Method",
   "quote": "A permutation test on MMD² gives a p-value",
   "id": "permutation-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27537,7 +27645,7 @@
   "type": "Metric",
   "quote": "A permutation test on MMD² gives a p-value",
   "id": "p-value",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27546,7 +27654,7 @@
   "type": "Concept",
   "quote": "Run the detector on two random splits of the golden set to get the noise floor",
   "id": "noise-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27555,7 +27663,7 @@
   "type": "Concept",
   "quote": "the detector should run per intent slice",
   "id": "per-intent-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27564,7 +27672,7 @@
   "type": "Concept",
   "quote": "Keep the archived slice and re-run it quarterly as a regression canary.",
   "id": "regression-canary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27573,7 +27681,7 @@
   "type": "Concept",
   "quote": "a versioned baseline that is run alongside the current set",
   "id": "versioned-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27582,7 +27690,7 @@
   "type": "Concept",
   "quote": "a versioned baseline that is run alongside the current set",
   "id": "current-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -27591,7 +27699,7 @@
   "type": "Concept",
   "quote": "Domain shift moves the product surface",
   "id": "domain-shift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -51975,6 +52083,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "Mark Laursen",
+  "type": "Person",
+  "quote": "Mark Laursen's synthesis of multi-agent research",
+  "id": "mark-laursen",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "Google Research",
+  "type": "Organization",
+  "quote": "the Google Research scaling study shows most multi-agent systems perform worse than a single agent",
+  "id": "google-research",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "MAST study",
+  "type": "Paper",
+  "quote": "The MAST study analyzed 1,642 execution traces across seven major frameworks",
+  "id": "mast-study",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "DyLAN",
+  "type": "Method",
+  "quote": "DyLAN showed an optimized team of three agents beats a team of seven",
+  "id": "dylan",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "MetaGPT",
+  "type": "Tool",
+  "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
+  "id": "metagpt",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "ChatDev",
+  "type": "Tool",
+  "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
+  "id": "chatdev",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "coordination breakdowns",
+  "type": "Concept",
+  "quote": "coordination breakdowns at 36.9% the single largest category",
+  "id": "coordination-breakdowns",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "error amplification",
+  "type": "Concept",
+  "quote": "Architecture determines error amplification.",
+  "id": "error-amplification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "single-agent saturation line",
+  "type": "Concept",
+  "quote": "Coordination yields diminishing or negative returns above the ~45% single-agent saturation line.",
+  "id": "single-agent-saturation-line",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "structured handoffs",
+  "type": "Method",
+  "quote": "MetaGPT's structured handoffs scored 3.9/4 vs ChatDev's unstructured 2.1/4.",
+  "id": "structured-handoffs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "thin router",
+  "type": "Method",
+  "quote": "Orchestration should be a thin router that classifies, selects the graph, and steps back",
+  "id": "thin-router",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+  "kind": "source-note",
+  "surface": "boss agent",
+  "type": "Concept",
+  "quote": "rather than a boss agent relaying free-text messages",
+  "id": "boss-agent",
+  "how": "new"
+ },
+ {
   "note": "notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search",
   "kind": "source-note",
   "surface": "AB-MCTS",
@@ -54843,7 +55059,7 @@
   "type": "Method",
   "quote": "MMD is the diagnosis.",
   "id": "mmd",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",
@@ -54888,7 +55104,7 @@
   "type": "Method",
   "quote": "the refresh protocol keeps it measuring the live workload it names",
   "id": "refresh-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh",

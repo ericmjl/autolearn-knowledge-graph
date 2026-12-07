@@ -1,0 +1,54 @@
+{
+ "note": "coordination-pays-only-below-the-45-saturation-line",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1027,
+ "completion_tokens": 706,
+ "reasoning_tokens": 487,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 706,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "independent agents",
+   "relation": "contrasts_with",
+   "target": "centralized coordination",
+   "verdict": "supported",
+   "reason": "Quote sets independent agents vs centralized coordination against each other on error amplification."
+  },
+  {
+   "id": 1,
+   "source": "parallelizable domains",
+   "relation": "improves_on",
+   "target": "single-agent baseline",
+   "verdict": "supported",
+   "reason": "Quote says parallelizable domains gain up to 80.9% over single-agent baselines."
+  },
+  {
+   "id": 2,
+   "source": "parallelizable domains",
+   "relation": "contrasts_with",
+   "target": "sequential reasoning",
+   "verdict": "supported",
+   "reason": "Quote contrasts parallelizable domains gaining with sequential reasoning degrading."
+  },
+  {
+   "id": 3,
+   "source": "coordination breakdowns",
+   "relation": "part_of",
+   "target": "failure rates",
+   "verdict": "supported",
+   "reason": "Coordination breakdowns are named as the largest single category within failure rates."
+  },
+  {
+   "id": 4,
+   "source": "central router",
+   "relation": "part_of",
+   "target": "coordination",
+   "verdict": "wrong_type",
+   "reason": "Quote says coordination is capped with a central router, implying use, not part_of."
+  }
+ ]
+}
