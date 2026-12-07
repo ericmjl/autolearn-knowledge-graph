@@ -2372,6 +2372,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-02-18"
  },
+ "why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark": {
+  "title": "Why Your Multi-Agent AI System Keeps Failing (And What the Research Actually Says) — Mark Laursen",
+  "url": "https://marklaursen.com/blog/why-your-multi-agent-ai-system-keeps-failing",
+  "authors": "Mark Laursen",
+  "publication": "Mark Laursen",
+  "date": "2026-04-03"
+ },
  "wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search": {
   "title": "Wider or Deeper? Scaling LLM Inference-Time Compute with Adaptive Branching Tree Search",
   "url": "https://arxiv.org/html/2503.04412v1",
