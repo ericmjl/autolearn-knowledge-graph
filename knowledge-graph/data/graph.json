@@ -19389,6 +19389,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/held-constant-model-gains-from-harness-configuration-not-from-model-choice.md"
+    },
+    {
+      "id": "raw-context-language-models",
+      "type": "RawArticle",
+      "label": "Context Language Models",
+      "title": "Context Language Models",
+      "url": "https://arxiv.org/html/2609.37725",
+      "hash_sha256": "a7adda8b3611d8ef",
+      "fetched_at": "2026-12-07T02:02:28Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/context-language-models.md",
+      "created_at": "2026-12-07T02:03:46Z"
+    },
+    {
+      "id": "notes-on-context-language-models",
+      "type": "SourceNote",
+      "label": "Notes on: Context Language Models",
+      "title": "Notes on: Context Language Models",
+      "raw": "context-language-models",
+      "url": "https://arxiv.org/html/2609.37725",
+      "created_at": "2026-12-07T02:03:17Z",
+      "updated_at": "2026-12-07T02:03:17Z",
+      "path": "source-notes/notes-on-context-language-models.md"
     }
   ],
   "edges": [
@@ -28152,6 +28176,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -28530,6 +28589,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
       "target": "raw-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-context-language-models",
+      "target": "raw-context-language-models"
     },
     {
       "type": "SUMMARIZES",
@@ -34798,36 +34862,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
-      "target": "tool-selection",
+      "source": "notes-on-context-language-models",
+      "target": "context-management",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

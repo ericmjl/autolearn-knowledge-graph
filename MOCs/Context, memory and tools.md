@@ -37,6 +37,7 @@
 - [[notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents|AutoCompact: Learning When to Compact Context in Long-Horizon Coding Agents]]
 - [[notes-on-harness-affects-cost-more-than-correctness|Harness affects cost more than correctness]]
 - [[notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of|Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability]]
+- [[notes-on-context-language-models|Context Language Models]]
 
 ## Notes
 
