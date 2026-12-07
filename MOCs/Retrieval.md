@@ -49,6 +49,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 
 - [[notes-on-one-shot-dominance-knowledge-poisoning-attack-on-retrieval-augmented-generation-systems|One Shot Dominance: Knowledge Poisoning Attack on Retrieval-Augmented Generation Systems]]
 - [[notes-on-measuring-retrieval-quality-without-vanity-metrics|Measuring Retrieval Quality Without Vanity Metrics]]
+- [[notes-on-introducing-tool-retrieval-in-the-gemini-api|Introducing Tool Retrieval in the Gemini API]]
 
 ## Notes
 
@@ -90,6 +91,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops|Answer stability plus a calibrated margin stops wasteful retrieval loops]]
 - [[sufficiency-gates-bound-multi-hop-retrieval-loops|Sufficiency gates bound multi-hop retrieval loops]]
 - [[corpus-growth-re-gates-a-fused-retriever|Corpus growth re-gates a fused retriever]]
+- [[tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand|Tool retrieval keeps names and descriptions visible while schemas load on demand]]
 
 ## See also
 

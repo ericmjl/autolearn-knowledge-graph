@@ -20060,6 +20060,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy.md"
+    },
+    {
+      "id": "raw-introducing-tool-retrieval-in-the-gemini-api",
+      "type": "RawArticle",
+      "label": "Introducing Tool Retrieval in the Gemini API",
+      "title": "Introducing Tool Retrieval in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "hash_sha256": "2f7cdc70ddb75925",
+      "fetched_at": "2026-12-07T16:01:47Z",
+      "fetch_status": "ok",
+      "domain": "blog.google",
+      "path": "raw/introducing-tool-retrieval-in-the-gemini-api.md",
+      "created_at": "2026-12-07T16:06:28Z"
+    },
+    {
+      "id": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "type": "SourceNote",
+      "label": "Notes on: Introducing Tool Retrieval in the Gemini API",
+      "title": "Notes on: Introducing Tool Retrieval in the Gemini API",
+      "raw": "introducing-tool-retrieval-in-the-gemini-api",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+      "created_at": "2026-12-07T16:02:34Z",
+      "updated_at": "2026-12-07T16:02:34Z",
+      "path": "source-notes/notes-on-introducing-tool-retrieval-in-the-gemini-api.md"
+    },
+    {
+      "id": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "type": "EvergreenNote",
+      "label": "Tool retrieval keeps names and descriptions visible while schemas load on demand",
+      "title": "Tool retrieval keeps names and descriptions visible while schemas load on demand",
+      "slug": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "inputs": [
+        "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+        "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation"
+      ],
+      "provenance_urls": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-07T16:05:20Z",
+      "updated_at": "2026-12-07T16:05:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand.md"
     }
   ],
   "edges": [
@@ -29243,6 +29290,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -30056,6 +30117,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
       "target": "raw-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "raw-introducing-tool-retrieval-in-the-gemini-api"
     },
     {
       "type": "SUMMARIZES",
@@ -35672,6 +35738,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "notes-on-introducing-tool-retrieval-in-the-gemini-api"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",
       "target": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents"
     },
@@ -36074,15 +36150,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
-      "target": "chain-of-thought",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "token-counts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
-      "target": "tool-calls",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "tool-design",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "wrong-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

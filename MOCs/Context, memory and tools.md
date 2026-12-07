@@ -39,6 +39,7 @@
 - [[notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of|Towards Reliable Context Compression for Long-Horizon Agents: An Empirical Study of Execution Instability]]
 - [[notes-on-context-language-models|Context Language Models]]
 - [[notes-on-mitigating-conversational-inertia-in-multi-turn-agents|Mitigating Conversational Inertia in Multi-Turn Agents]]
+- [[notes-on-introducing-tool-retrieval-in-the-gemini-api|Introducing Tool Retrieval in the Gemini API]]
 
 ## Notes
 
