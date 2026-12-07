@@ -204,6 +204,7 @@
 - [[in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy|In-the-wild calibration benchmarks make reward-hacking monitors trustworthy]]
 - [[independent-live-verification-beats-agent-self-grading|Independent live verification beats agent self-grading]]
 - [[per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh|Per-slice MMD turns a stale-set trigger into a sized refresh]]
+- [[three-surface-instruments-detect-compaction-induced-agent-drift|Three surface instruments detect compaction-induced agent drift]]
 
 ## Open questions
 

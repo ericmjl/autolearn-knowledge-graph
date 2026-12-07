@@ -149,6 +149,7 @@
 - [[notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless|How to Detect Evaluation Drift in LLM Test Suites Before Your Scores Become Meaningless]]
 - [[notes-on-your-coding-agent-shouldn-t-grade-its-own-homework|Your coding agent shouldn't grade its own homework]]
 - [[notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale|Eval Set Drift: How to Know When Your Golden Set Went Stale]]
+- [[notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent|GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.]]
 
 ## Notes
 

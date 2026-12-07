@@ -20420,6 +20420,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain.md"
+    },
+    {
+      "id": "raw-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+      "type": "RawArticle",
+      "label": "GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
+      "title": "GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
+      "url": "https://github.com/agent-morrow/compression-monitor",
+      "hash_sha256": "3dc4d00fef898e07",
+      "fetched_at": "2026-12-07T22:02:02Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent.md",
+      "created_at": "2026-12-07T22:08:56Z"
+    },
+    {
+      "id": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
+      "title": "Notes on: GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.",
+      "raw": "github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+      "url": "https://github.com/agent-morrow/compression-monitor",
+      "created_at": "2026-12-07T22:02:58Z",
+      "updated_at": "2026-12-07T22:02:58Z",
+      "path": "source-notes/notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent.md"
+    },
+    {
+      "id": "three-surface-instruments-detect-compaction-induced-agent-drift",
+      "type": "EvergreenNote",
+      "label": "Three surface instruments detect compaction-induced agent drift",
+      "title": "Three surface instruments detect compaction-induced agent drift",
+      "slug": "three-surface-instruments-detect-compaction-induced-agent-drift",
+      "inputs": [
+        "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+        "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide"
+      ],
+      "provenance_urls": [
+        "https://github.com/agent-morrow/compression-monitor",
+        "https://langwatch.ai/research/finding-the-optimal-context-window",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-07T22:07:57Z",
+      "updated_at": "2026-12-07T22:07:57Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/three-surface-instruments-detect-compaction-induced-agent-drift.md"
     }
   ],
   "edges": [
@@ -29834,6 +29883,244 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-goals-how-to-define-and-test-success",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-engineering-for-self-improvement",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "agentic-orchestration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-performance-drift-in-agent-systems",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-reward-hacking-in-reinforcement-learning",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "checkable-goals-replace-imperative-steps-for-agents",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "coordination-pays-only-below-the-45-saturation-line",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
+      "target": "coordination-helps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -30437,6 +30724,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
       "target": "raw-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+      "target": "raw-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
     },
     {
       "type": "SUMMARIZES",
@@ -36204,6 +36496,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "three-surface-instruments-detect-compaction-induced-agent-drift",
+      "target": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "three-surface-instruments-detect-compaction-induced-agent-drift",
+      "target": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling",
       "target": "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow"
     },
@@ -36755,239 +37057,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-goals-how-to-define-and-test-success",
-      "target": "agent-count",
+      "source": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
-      "target": "coordination-helps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-engineering-for-self-improvement",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "coordination-helps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "agentic-orchestration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-performance-drift-in-agent-systems",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-reward-hacking-in-reinforcement-learning",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
-      "target": "coordination-helps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
-      "target": "coordination-helps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
-      "target": "coordination-helps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "checkable-goals-replace-imperative-steps-for-agents",
-      "target": "coordination-helps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "coordination-pays-only-below-the-45-saturation-line",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
-      "target": "coordination-helps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
-      "target": "coordination-helps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval",
-      "target": "model-capability",
+      "source": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+      "target": "multi-agent-coordination",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

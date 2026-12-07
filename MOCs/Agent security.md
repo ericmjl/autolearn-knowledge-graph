@@ -138,6 +138,7 @@
 - [[sealed-harnesses-leave-harness-choice-as-a-hidden-confound|Sealed harnesses leave harness choice as a hidden confound]]
 - [[a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface|A blind check needs the conclusion absent from its reachable surface]]
 - [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]
+- [[three-surface-instruments-detect-compaction-induced-agent-drift|Three surface instruments detect compaction-induced agent drift]]
 
 ## Open questions
 
