@@ -142,6 +142,7 @@
 - [[notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint|Agent Regression Eval Set: The Ratchet Rule, the Provenance Schema, and the 80-Line Lint That Stops Your Cases File From Rotting Backward]]
 - [[notes-on-an-empty-prompt-is-not-a-blind-review|An Empty Prompt Is Not a Blind Review]]
 - [[notes-on-closing-the-loop-production-drift-detection-for-llm-evals|Closing the Loop: Production Drift Detection for LLM Evals]]
+- [[notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability|Eval Overfitting in AI Agents: How the Fix-and-Retest Trap Kills Reliability]]
 
 ## Notes
 

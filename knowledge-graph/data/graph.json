@@ -19650,6 +19650,48 @@
       "created_at": "2026-12-07T08:01:56Z",
       "updated_at": "2026-12-07T08:01:56Z",
       "path": "source-notes/notes-on-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub.md"
+    },
+    {
+      "id": "agent-evals",
+      "type": "Concept",
+      "label": "Agent Evals",
+      "created_at": "2026-12-07T09:02:24.911701Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-agent-evaluation-readiness-checklist",
+        "notes-on-demystifying-evals-for-ai-agents",
+        "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+        "notes-on-how-to-build-agent-evals-from-traces",
+        "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
+        "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
+        "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+        "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest"
+      ]
+    },
+    {
+      "id": "raw-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "type": "RawArticle",
+      "label": "Eval Overfitting in AI Agents: How the Fix-and-Retest Trap Kills Reliability",
+      "title": "Eval Overfitting in AI Agents: How the Fix-and-Retest Trap Kills Reliability",
+      "url": "https://traversaal.ai/blog/eval-overfitting-agents-fix-and-retest-trap",
+      "hash_sha256": "f91d4fc6ad8572bb",
+      "fetched_at": "2026-12-07T09:01:45Z",
+      "fetch_status": "ok",
+      "domain": "traversaal.ai",
+      "path": "raw/eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability.md",
+      "created_at": "2026-12-07T09:02:24Z"
+    },
+    {
+      "id": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "type": "SourceNote",
+      "label": "Notes on: Eval Overfitting in AI Agents: How the Fix-and-Retest Trap Kills Reliability",
+      "title": "Notes on: Eval Overfitting in AI Agents: How the Fix-and-Retest Trap Kills Reliability",
+      "raw": "eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "url": "https://traversaal.ai/blog/eval-overfitting-agents-fix-and-retest-trap",
+      "created_at": "2026-12-07T09:02:14Z",
+      "updated_at": "2026-12-07T09:02:14Z",
+      "path": "source-notes/notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability.md"
     }
   ],
   "edges": [
@@ -29032,6 +29074,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "raw-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust",
       "target": "raw-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust"
     },
@@ -35234,6 +35281,69 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evaluation-readiness-checklist",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-demystifying-evals-for-ai-agents",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-agent-evals-from-traces",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
