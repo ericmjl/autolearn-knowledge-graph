@@ -118,6 +118,13 @@
   "publication": "Braintrust",
   "date": "2026-06-21"
  },
+ "agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint": {
+  "title": "Agent Regression Eval Set: The Ratchet Rule, the Provenance Schema, and the 80-Line Lint That Stops Your Cases File From Rotting Backward",
+  "url": "https://fde10x.com/t/agent-regression-eval-set",
+  "authors": "",
+  "publication": "PIAS",
+  "date": "2026-04-27"
+ },
  "agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof": {
   "title": "Agent runtime budget: one ceiling, retries included | Len P. van der Hof",
   "url": "https://lenvanderhof.com/en/blog/agent-runtime-budget/",
@@ -530,6 +537,13 @@
   "authors": "",
   "publication": "Claude Cookbook",
   "date": "2025-06-27"
+ },
+ "context-language-models": {
+  "title": "Context Language Models",
+  "url": "https://arxiv.org/html/2609.37725",
+  "authors": "Rulin Shao Affiliation University",
+  "publication": "arXiv",
+  "date": "2026-03-17"
  },
  "context-rot-how-increasing-input-tokens-impacts-llm-performance": {
   "title": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
@@ -1391,6 +1405,13 @@
   "authors": "Matthew Diakonov",
   "publication": "Mk0R",
   "date": "2026-05-12"
+ },
+ "multi-agent-coordination-patterns-five-approaches-and-when-to-use-them": {
+  "title": "Multi-agent coordination patterns: Five approaches and when to use them",
+  "url": "https://claude.com/blog/multi-agent-coordination-patterns",
+  "authors": "",
+  "publication": "Anthropic",
+  "date": "2026-04-10"
  },
  "multi-agent-handoff-patterns-that-actually-work": {
   "title": "Multi-Agent Handoff Patterns That Actually Work",
