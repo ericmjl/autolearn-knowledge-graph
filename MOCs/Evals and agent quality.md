@@ -152,6 +152,7 @@
 - [[notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent|GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.]]
 - [[notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co|Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co]]
 - [[notes-on-turn-production-ai-agent-failures-into-regression-tests|Turn Production AI Agent Failures Into Regression Tests]]
+- [[notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted|Drift detection is the production eval — offline suites only catch what you predicted]]
 
 ## Notes
 
@@ -322,6 +323,7 @@
 - [[per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh|Per-slice MMD turns a stale-set trigger into a sized refresh]]
 - [[a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see|A shadow set surfaces drift the green gold set cannot see]]
 - [[promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement|Promoting production failures needs frozen evidence and reviewer agreement]]
+- [[production-drift-detection-inverts-the-eval-budget|Production drift detection inverts the eval budget]]
 
 ## Open questions
 

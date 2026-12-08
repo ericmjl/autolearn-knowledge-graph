@@ -20753,6 +20753,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix.md"
+    },
+    {
+      "id": "raw-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+      "type": "RawArticle",
+      "label": "Drift detection is the production eval \u2014 offline suites only catch what you predicted",
+      "title": "Drift detection is the production eval \u2014 offline suites only catch what you predicted",
+      "url": "https://madhavrao.in/garden/drift-is-the-production-eval.html",
+      "hash_sha256": "a47ded264e9a2964",
+      "fetched_at": "2026-12-08T05:01:36Z",
+      "fetch_status": "ok",
+      "domain": "madhavrao.in",
+      "path": "raw/drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted.md",
+      "created_at": "2026-12-08T05:10:21Z"
+    },
+    {
+      "id": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+      "type": "SourceNote",
+      "label": "Notes on: Drift detection is the production eval \u2014 offline suites only catch what you predicted",
+      "title": "Notes on: Drift detection is the production eval \u2014 offline suites only catch what you predicted",
+      "raw": "drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+      "url": "https://madhavrao.in/garden/drift-is-the-production-eval.html",
+      "created_at": "2026-12-08T05:02:12Z",
+      "updated_at": "2026-12-08T05:02:12Z",
+      "path": "source-notes/notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted.md"
+    },
+    {
+      "id": "production-drift-detection-inverts-the-eval-budget",
+      "type": "EvergreenNote",
+      "label": "Production drift detection inverts the eval budget",
+      "title": "Production drift detection inverts the eval budget",
+      "slug": "production-drift-detection-inverts-the-eval-budget",
+      "inputs": [
+        "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+        "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human",
+        "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces"
+      ],
+      "provenance_urls": [
+        "https://madhavrao.in/garden/drift-is-the-production-eval.html",
+        "https://iris-eval.com/blog/self-calibrating-eval",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2401.07339",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-08T05:09:15Z",
+      "updated_at": "2026-12-08T05:09:15Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/production-drift-detection-inverts-the-eval-budget.md"
     }
   ],
   "edges": [
@@ -30580,6 +30645,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-calling",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-calling",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -31088,6 +31167,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
       "target": "raw-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+      "target": "raw-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted"
     },
     {
       "type": "SUMMARIZES",
@@ -35711,6 +35795,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "production-drift-detection-inverts-the-eval-budget",
+      "target": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "production-drift-detection-inverts-the-eval-budget",
+      "target": "static-eval-thresholds-decay-self-calibrating-eval-recommends-adjustments-for-human"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "production-drift-detection-inverts-the-eval-budget",
+      "target": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "production-failures-not-synthetic-prompts-build-the-living-regression-dataset",
       "target": "notes-on-ai-agent-regression-testing-from-production-failures"
     },
@@ -37596,15 +37695,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-calling",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tool-calling",
-      "target": "input-tokens",
+      "source": "production-drift-detection-inverts-the-eval-budget",
+      "target": "token-counts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
