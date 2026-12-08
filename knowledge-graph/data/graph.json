@@ -20818,6 +20818,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/production-drift-detection-inverts-the-eval-budget.md"
+    },
+    {
+      "id": "raw-context-compaction-in-agent-frameworks",
+      "type": "RawArticle",
+      "label": "Context compaction in agent frameworks",
+      "title": "Context compaction in agent frameworks",
+      "url": "https://crabtalk.ai/blog/context-compaction",
+      "hash_sha256": "0f95ea7c178e724c",
+      "fetched_at": "2026-12-08T06:01:44Z",
+      "fetch_status": "ok",
+      "domain": "crabtalk.ai",
+      "path": "raw/context-compaction-in-agent-frameworks.md",
+      "created_at": "2026-12-08T06:02:46Z"
+    },
+    {
+      "id": "notes-on-context-compaction-in-agent-frameworks",
+      "type": "SourceNote",
+      "label": "Notes on: Context compaction in agent frameworks",
+      "title": "Notes on: Context compaction in agent frameworks",
+      "raw": "context-compaction-in-agent-frameworks",
+      "url": "https://crabtalk.ai/blog/context-compaction",
+      "created_at": "2026-12-08T06:02:35Z",
+      "updated_at": "2026-12-08T06:02:35Z",
+      "path": "source-notes/notes-on-context-compaction-in-agent-frameworks.md"
     }
   ],
   "edges": [
@@ -30659,6 +30683,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "production-drift-detection-inverts-the-eval-budget",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -31057,6 +31088,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-confidence-thresholds-for-model-escalation-routing",
       "target": "raw-confidence-thresholds-for-model-escalation-routing"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-context-compaction-in-agent-frameworks",
+      "target": "raw-context-compaction-in-agent-frameworks"
     },
     {
       "type": "SUMMARIZES",
@@ -37695,8 +37731,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "production-drift-detection-inverts-the-eval-budget",
-      "target": "token-counts",
+      "source": "notes-on-context-compaction-in-agent-frameworks",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-in-agent-frameworks",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-in-agent-frameworks",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

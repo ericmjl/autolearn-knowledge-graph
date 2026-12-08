@@ -43,6 +43,7 @@
 - [[notes-on-pre-warm-sandboxes-openai-api|Pre-warm sandboxes | OpenAI API]]
 - [[notes-on-managing-context-compaction|Managing Context & Compaction]]
 - [[notes-on-tool-calling|Tool calling]]
+- [[notes-on-context-compaction-in-agent-frameworks|Context compaction in agent frameworks]]
 
 ## Notes
 

@@ -50,6 +50,7 @@
 - [[notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them|Multi-agent coordination patterns: Five approaches and when to use them]]
 - [[notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark|Why Your Multi-Agent AI System Keeps Failing (And What the Research Actually Says) — Mark Laursen]]
 - [[notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue|Multi-Agent Systems: When Coordination Helps, When It Hurts, and When It Goes Rogue | IdeaBosque.com]]
+- [[notes-on-context-compaction-in-agent-frameworks|Context compaction in agent frameworks]]
 
 ## Notes
 
