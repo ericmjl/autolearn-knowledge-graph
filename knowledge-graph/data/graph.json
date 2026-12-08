@@ -21418,6 +21418,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline.md"
+    },
+    {
+      "id": "raw-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+      "type": "RawArticle",
+      "label": "Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size",
+      "title": "Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size",
+      "url": "https://huggingface.co/papers/2606.02646",
+      "hash_sha256": "d084b44754b489f7",
+      "fetched_at": "2026-12-08T15:03:37Z",
+      "fetch_status": "ok",
+      "domain": "huggingface.co",
+      "path": "raw/paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective.md",
+      "created_at": "2026-12-08T15:10:45Z"
+    },
+    {
+      "id": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+      "type": "SourceNote",
+      "label": "Notes on: Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size",
+      "title": "Notes on: Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size",
+      "raw": "paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+      "url": "https://huggingface.co/papers/2606.02646",
+      "created_at": "2026-12-08T15:08:18Z",
+      "updated_at": "2026-12-08T15:08:18Z",
+      "path": "source-notes/notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective.md"
+    },
+    {
+      "id": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+      "type": "EvergreenNote",
+      "label": "Independent evidence, not agent count, sets the multi-agent ceiling",
+      "title": "Independent evidence, not agent count, sets the multi-agent ceiling",
+      "slug": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+      "inputs": [
+        "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+        "specialized-agents-fail-through-coordination-not-capability"
+      ],
+      "provenance_urls": [
+        "https://huggingface.co/papers/2606.02646",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-08T15:09:34Z",
+      "updated_at": "2026-12-08T15:09:34Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/independent-evidence-not-agent-count-sets-the-multi-agent-ceiling.md"
     }
   ],
   "edges": [
@@ -31441,6 +31488,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32639,6 +32693,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-oversight-wikipedia",
       "target": "raw-oversight-wikipedia"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+      "target": "raw-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
     },
     {
       "type": "SUMMARIZES",
@@ -35971,6 +36030,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+      "target": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+      "target": "specialized-agents-fail-through-coordination-not-capability"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "independent-live-verification-beats-agent-self-grading",
       "target": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework"
     },
@@ -38777,8 +38846,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
-      "target": "routing",
+      "source": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+      "target": "agent-count",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

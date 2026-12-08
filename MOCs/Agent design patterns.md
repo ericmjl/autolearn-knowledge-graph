@@ -52,6 +52,7 @@
 - [[notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue|Multi-Agent Systems: When Coordination Helps, When It Hurts, and When It Goes Rogue | IdeaBosque.com]]
 - [[notes-on-context-compaction-in-agent-frameworks|Context compaction in agent frameworks]]
 - [[notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not|Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.]]
+- [[notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective|Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size]]
 
 ## Notes
 
@@ -82,6 +83,7 @@
 - [[multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single|Multi-agent wins when context pollution, parallelism, or specialization constrains a single agent]]
 - [[coordination-pays-only-below-the-45-saturation-line|Coordination pays only below the 45% saturation line]]
 - [[focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain|Focused decomposition pays off only while measured coordination stays below the gain]]
+- [[independent-evidence-not-agent-count-sets-the-multi-agent-ceiling|Independent evidence, not agent count, sets the multi-agent ceiling]]
 
 ## Open questions
 
