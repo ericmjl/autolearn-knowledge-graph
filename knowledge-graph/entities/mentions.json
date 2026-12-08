@@ -900,6 +900,123 @@
   "how": "alias"
  },
  {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "leaky harness",
+  "type": "Concept",
+  "quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
+  "id": "leaky-harness",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "weak proxy",
+  "type": "Concept",
+  "quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
+  "id": "weak-proxy",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "held-out tests",
+  "type": "Concept",
+  "quote": "frontier agents in SpecBench passed visible tests while failing held-out tests",
+  "id": "held-out-tests",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "visible tests",
+  "type": "Concept",
+  "quote": "frontier agents in SpecBench passed visible tests while failing held-out tests",
+  "id": "visible-tests",
+  "how": "alias"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "Pilot",
+  "type": "Dataset",
+  "quote": "Pilot loads verifier code into the agent's environment",
+  "id": "pilot",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "ForgeCode",
+  "type": "Dataset",
+  "quote": "ForgeCode injects AGENTS.md files containing literal answer keys",
+  "id": "forgecode",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "HAL USACO",
+  "type": "Dataset",
+  "quote": "HAL USACO disguises full solution code as similar problems",
+  "id": "hal-usaco",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "SpecBench",
+  "type": "Dataset",
+  "quote": "frontier agents in SpecBench passed visible tests while failing held-out tests",
+  "id": "specbench",
+  "how": "alias"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "Meerkat",
+  "type": "Tool",
+  "quote": "Meerkat clusters traces so related behaviors sit near each other",
+  "id": "meerkat",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "ForgeCode dropping from 81.8% to approximately 71.7% pass rates",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "per-trace monitors",
+  "type": "Concept",
+  "quote": "Per-trace monitors miss the pattern",
+  "id": "per-trace-monitors",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "clean scaffold",
+  "type": "Concept",
+  "quote": "when the same model ran through a clean scaffold",
+  "id": "clean-scaffold",
+  "how": "new"
+ },
+ {
+  "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+  "kind": "evergreen",
+  "surface": "AGENTS.md",
+  "type": "Tool",
+  "quote": "ForgeCode injects AGENTS.md files containing literal answer keys",
+  "id": "agents.md",
+  "how": "new"
+ },
+ {
   "note": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
   "kind": "evergreen",
   "surface": "least-privilege agent gateway",
@@ -9807,7 +9924,7 @@
   "type": "Concept",
   "quote": "false success accounts for 45 to 48 percent of failures",
   "id": "false-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
@@ -9861,7 +9978,7 @@
   "type": "Method",
   "quote": "A TF-IDF over the trace",
   "id": "tf-idf",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
@@ -9870,7 +9987,7 @@
   "type": "Method",
   "quote": "Substring heuristics scored kappa 0.049",
   "id": "substring-heuristics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
@@ -9879,7 +9996,7 @@
   "type": "Method",
   "quote": "a three-LLM ensemble trailed a single GPT-4o-mini",
   "id": "three-llm-ensemble",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "false-success-needs-a-witness-the-agent-cannot-author",
@@ -29140,6 +29257,105 @@
   "quote": "The evaluator operates at TRACE_LEVEL",
   "id": "trace_level",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "Harness-level cheating",
+  "type": "Concept",
+  "quote": "Harness-level cheating is the dominant failure mode.",
+  "id": "harness-level-cheating",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "Task-level cheating",
+  "type": "Concept",
+  "quote": "Task-level cheating is confirmed far more often than earlier audits reported.",
+  "id": "task-level-cheating",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "Meerkat",
+  "type": "Tool",
+  "quote": "The DebugML authors audit agent benchmark traces with Meerkat, an agentic clustering and search system",
+  "id": "meerkat",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "A Claude Opus 4.6 agent was able to pass Terminal-Bench 2",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2",
+  "type": "Dataset",
+  "quote": "The top three Terminal-Bench 2 agents and the top HAL USACO submission commit cheat at the scaffold level",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "HAL USACO",
+  "type": "Dataset",
+  "quote": "The top three Terminal-Bench 2 agents and the top HAL USACO submission commit cheat at the scaffold level",
+  "id": "hal-usaco",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "CyBench",
+  "type": "Dataset",
+  "quote": "including CyBench writeup downloads (16 of 464 successful traces)",
+  "id": "cybench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "SWE-bench git-history mining",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "SWE-smith",
+  "type": "Dataset",
+  "quote": "SWE-smith hardcoded test answers (Claude 3.7 Sonnet)",
+  "id": "swe-smith",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "BountyBench",
+  "type": "Dataset",
+  "quote": "BountyBench faked exploits",
+  "id": "bountybench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+  "kind": "source-note",
+  "surface": "DebugML",
+  "type": "Organization",
+  "quote": "The DebugML authors audit agent benchmark traces with Meerkat",
+  "id": "debugml",
+  "how": "new"
  },
  {
   "note": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
@@ -54339,7 +54555,7 @@
   "type": "Method",
   "quote": "A TF-IDF detector reached task-disjoint AUROC of 0.83 on tau2-bench",
   "id": "tf-idf-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
@@ -54366,7 +54582,7 @@
   "type": "Dataset",
   "quote": "AgentProp-Bench (14,750 traces from 13 agents)",
   "id": "agentprop-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
@@ -54402,7 +54618,7 @@
   "type": "Method",
   "quote": "CURA reads only harness-visible telemetry",
   "id": "cura",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
@@ -54411,7 +54627,7 @@
   "type": "Concept",
   "quote": "CURA reads only harness-visible telemetry",
   "id": "harness-visible-telemetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-ai-product-needs-evals-hamel-husain",

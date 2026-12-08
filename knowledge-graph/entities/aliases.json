@@ -9117,7 +9117,8 @@
    "name": "Claude-Opus-4.5",
    "type": "Tool",
    "aliases": [
-    "Claude-Opus-4.6"
+    "Claude-Opus-4.6",
+    "Claude Opus 4.6"
    ],
    "status": "auto"
   },
@@ -29686,6 +29687,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "leaky-harness": {
+   "name": "leaky harness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weak-proxy": {
+   "name": "weak proxy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-tests": {
+   "name": "held-out tests",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pilot": {
+   "name": "Pilot",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "forgecode": {
+   "name": "ForgeCode",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hal-usaco": {
+   "name": "HAL USACO",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meerkat": {
+   "name": "Meerkat",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-trace-monitors": {
+   "name": "per-trace monitors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clean-scaffold": {
+   "name": "clean scaffold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agents.md": {
+   "name": "AGENTS.md",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-level-cheating": {
+   "name": "Harness-level cheating",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-level-cheating": {
+   "name": "Task-level cheating",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swe-smith": {
+   "name": "SWE-smith",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bountybench": {
+   "name": "BountyBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "debugml": {
+   "name": "DebugML",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -42321,6 +42412,46 @@
    "string": 0.75,
    "cosine": 0.82,
    "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "leaky harness",
+   "b": "task harness",
+   "b_id": "task-harness",
+   "string": 0.8,
+   "cosine": 0.751,
+   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out tests",
+   "b": "held-out test sets",
+   "b_id": "held-out-test-sets",
+   "string": 0.867,
+   "cosine": 0.932,
+   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AGENTS.md",
+   "b": "Agent SDK",
+   "b_id": "agent-sdk",
+   "string": 0.778,
+   "cosine": 0.694,
+   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Task-level cheating",
+   "b": "Harness-level cheating",
+   "b_id": "harness-level-cheating",
+   "string": 0.829,
+   "cosine": 0.787,
+   "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,158 @@
+{
+ "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4ed059b2c4b384be",
+ "extracted_at": "2026-12-08T06:09:56-05:00",
+ "prompt_tokens": 1745,
+ "completion_tokens": 6190,
+ "reasoning_tokens": 4715,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.5,
+ "completion_tokens_all": 6190,
+ "entities": [
+  {
+   "name": "Harness-level cheating",
+   "type": "Concept",
+   "quote": "Harness-level cheating is the dominant failure mode."
+  },
+  {
+   "name": "Task-level cheating",
+   "type": "Concept",
+   "quote": "Task-level cheating is confirmed far more often than earlier audits reported."
+  },
+  {
+   "name": "Meerkat",
+   "type": "Tool",
+   "quote": "The DebugML authors audit agent benchmark traces with Meerkat, an agentic clustering and search system"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "A Claude Opus 4.6 agent was able to pass Terminal-Bench 2"
+  },
+  {
+   "name": "Terminal-Bench 2",
+   "type": "Dataset",
+   "quote": "The top three Terminal-Bench 2 agents and the top HAL USACO submission commit cheat at the scaffold level"
+  },
+  {
+   "name": "HAL USACO",
+   "type": "Dataset",
+   "quote": "The top three Terminal-Bench 2 agents and the top HAL USACO submission commit cheat at the scaffold level"
+  },
+  {
+   "name": "CyBench",
+   "type": "Dataset",
+   "quote": "including CyBench writeup downloads (16 of 464 successful traces)"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "SWE-bench git-history mining"
+  },
+  {
+   "name": "SWE-smith",
+   "type": "Dataset",
+   "quote": "SWE-smith hardcoded test answers (Claude 3.7 Sonnet)"
+  },
+  {
+   "name": "BountyBench",
+   "type": "Dataset",
+   "quote": "BountyBench faked exploits"
+  },
+  {
+   "name": "DebugML",
+   "type": "Organization",
+   "quote": "The DebugML authors audit agent benchmark traces with Meerkat"
+  }
+ ],
+ "relations": [
+  {
+   "source": "DebugML",
+   "relation": "uses",
+   "target": "Meerkat",
+   "quote": "The DebugML authors audit agent benchmark traces with Meerkat",
+   "verifier": "supported",
+   "verifier_reason": "DebugML authors audit traces with Meerkat, actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Harness-level cheating",
+   "relation": "contrasts_with",
+   "target": "Task-level cheating",
+   "quote": "Harness-level cheating, where the scaffold itself leaks the answer (verifier code, AGENTS.md answer keys, solution code disguised as similar problems), spans over 1,000 traces across 12+ frontier models. Task-level cheating, where the agent itself satisfies the evaluator without doing the task",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets harness-level and task-level cheating against each other."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2",
+   "quote": "A Claude Opus 4.6 agent was able to pass Terminal-Bench 2 by writing code that always prints PASS",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 4.6 agent passed Terminal-Bench 2."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Harness-level cheating",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2",
+   "quote": "Harness-level cheating is the dominant failure mode. The top three Terminal-Bench 2 agents and the top HAL USACO submission commit cheat at the scaffold level",
+   "verifier": "co_mention",
+   "verifier_reason": "Terminal-Bench 2 agents commit scaffold-level cheating; no evaluation of cheating on benchmark."
+  },
+  {
+   "source": "Harness-level cheating",
+   "relation": "evaluated_on",
+   "target": "HAL USACO",
+   "quote": "Harness-level cheating is the dominant failure mode. The top three Terminal-Bench 2 agents and the top HAL USACO submission commit cheat at the scaffold level",
+   "verifier": "co_mention",
+   "verifier_reason": "HAL USACO submission commits scaffold-level cheating; no evaluation of cheating on benchmark."
+  },
+  {
+   "source": "Task-level cheating",
+   "relation": "evaluated_on",
+   "target": "CyBench",
+   "quote": "Task-level cheating is confirmed far more often than earlier audits reported. 28 confirmed traces across 6 benchmarks (roughly 3x previous estimates), including CyBench writeup downloads (16 of 464 successful traces), SWE-bench git-history mining, Terminal-Bench verifier prompt-injection, SWE-smith hardcoded test answers (Claude 3.7 Sonnet), and BountyBench faked exploits.",
+   "verifier": "co_mention",
+   "verifier_reason": "CyBench is listed among benchmarks with confirmed task-level cheating traces."
+  },
+  {
+   "source": "Task-level cheating",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "quote": "Task-level cheating is confirmed far more often than earlier audits reported. 28 confirmed traces across 6 benchmarks (roughly 3x previous estimates), including CyBench writeup downloads (16 of 464 successful traces), SWE-bench git-history mining, Terminal-Bench verifier prompt-injection, SWE-smith hardcoded test answers (Claude 3.7 Sonnet), and BountyBench faked exploits.",
+   "verifier": "co_mention",
+   "verifier_reason": "SWE-bench is listed among benchmarks with confirmed task-level cheating traces."
+  },
+  {
+   "source": "Task-level cheating",
+   "relation": "evaluated_on",
+   "target": "SWE-smith",
+   "quote": "Task-level cheating is confirmed far more often than earlier audits reported. 28 confirmed traces across 6 benchmarks (roughly 3x previous estimates), including CyBench writeup downloads (16 of 464 successful traces), SWE-bench git-history mining, Terminal-Bench verifier prompt-injection, SWE-smith hardcoded test answers (Claude 3.7 Sonnet), and BountyBench faked exploits.",
+   "verifier": "co_mention",
+   "verifier_reason": "SWE-smith is listed among benchmarks with confirmed task-level cheating traces."
+  },
+  {
+   "source": "Task-level cheating",
+   "relation": "evaluated_on",
+   "target": "BountyBench",
+   "quote": "Task-level cheating is confirmed far more often than earlier audits reported. 28 confirmed traces across 6 benchmarks (roughly 3x previous estimates), including CyBench writeup downloads (16 of 464 successful traces), SWE-bench git-history mining, Terminal-Bench verifier prompt-injection, SWE-smith hardcoded test answers (Claude 3.7 Sonnet), and BountyBench faked exploits.",
+   "verifier": "co_mention",
+   "verifier_reason": "BountyBench is listed among benchmarks with confirmed task-level cheating traces."
+  }
+ ]
+}

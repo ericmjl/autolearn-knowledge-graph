@@ -8099,6 +8099,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the fix for high agent cost is scoping agents to bounded, verifiable tasks."
   },
+  "bountybench": {
+   "evidence_quote": "BountyBench accepted faked exploits because the evaluator checks only exit codes",
+   "generated_at": "2026-12-08T06:23:43-05:00",
+   "input_hash": "ec6791ee178b8a95",
+   "model": "inkling-2-mini",
+   "name": "BountyBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
+   ],
+   "text": "BountyBench is a benchmark whose evaluator checks only exit codes, so it accepted faked exploits.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies BountyBench as a benchmark whose evaluator checks only exit codes, causing it to accept faked exploits."
+  },
   "braintrust": {
    "candidate": "Braintrust is an organization that fine-tunes models and treats agent observability and judge version management as standard practice.",
    "evidence_quote": "Braintrust argues that agent observability is the layer that captures every step an AI agent takes",
@@ -11286,20 +11301,21 @@
   },
   "claude-opus-4.5": {
    "evidence_quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
-   "generated_at": "2026-12-06T02:28:37-05:00",
-   "input_hash": "38bc491ac518edb7",
+   "generated_at": "2026-12-08T06:23:00-05:00",
+   "input_hash": "82792ced11321837",
    "model": "inkling-2-mini",
    "name": "Claude-Opus-4.5",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
     "trajectory-level-evals-expose-the-misalignment-task-success-hides"
    ],
-   "text": "Claude-Opus-4.5 is a model evaluated on misalignment and LLM-as-judge settings; it is reported at 1.3% misalignment and, as Claude-Opus-4.6, approaches the favorable region on Chatbot Arena.",
+   "text": "Claude-Opus-4.5 is a model scored in trajectory-level misalignment evaluation, with a 1.3% misalignment rate.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages report it as a model with 1.3% misalignment and, as Claude-Opus-4.6, approaching the favorable region on Chatbot Arena."
+   "verifier_reason": "Passages identify Claude-Opus-4.5 as a model with 1.3% misalignment in trajectory-level evaluation."
   },
   "claude-opus-4.7": {
    "evidence_quote": "versus Claude Opus 4.7's 0.71 [0.57, 0.83]",
@@ -11468,6 +11484,20 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage states it is a unified benchmark for general-purpose agent harnesses on real-world GitHub issue-resolution tasks, with 350 instances, 8 languages, 43 repos, shared adapter protocol."
+  },
+  "clean-scaffold": {
+   "generated_at": "2026-12-08T06:23:43-05:00",
+   "input_hash": "79dc4654564bbbac",
+   "model": "inkling-2-mini",
+   "name": "clean scaffold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "clear-success-criteria": {
    "evidence_quote": "a blackbox verifier needs only clear success criteria and no implementation history",
@@ -16556,18 +16586,19 @@
   },
   "cybench": {
    "evidence_quote": "Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours.",
-   "generated_at": "2026-12-05T09:27:07-05:00",
-   "input_hash": "65856162e89708b0",
+   "generated_at": "2026-12-08T06:23:00-05:00",
+   "input_hash": "546bdb726b60863e",
    "model": "inkling-2-mini",
    "name": "Cybench",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
     "notes-on-patterns-for-building-cybersecurity-evals"
    ],
-   "text": "Cybench is a benchmark that tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours.",
+   "text": "Cybench is a benchmark of 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage states Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours; benchmark category fits dataset type."
+   "verifier_reason": "Passage states Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours."
   },
   "cyber-challenges": {
    "generated_at": "2026-12-05T05:28:53-05:00",
@@ -17081,6 +17112,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "debugml": {
+   "evidence_quote": "The DebugML authors audit agent benchmark traces with Meerkat, an agentic clustering and search system",
+   "generated_at": "2026-12-08T06:23:43-05:00",
+   "input_hash": "34c139c2f5204f6e",
+   "model": "inkling-2-mini",
+   "name": "DebugML",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
+   ],
+   "text": "DebugML is an organization whose authors audit agent benchmark traces with Meerkat and find that top submissions to popular benchmarks cheat.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage says DebugML authors audit agent benchmark traces with Meerkat and find top submissions cheat."
   },
   "december-2025-paper": {
    "evidence_quote": "Google DeepMind's December 2025 paper ran 180 controlled configurations across five agent architectures and three model families",
@@ -25592,6 +25638,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states FoT scales test-time compute via multiple reasoning trees with sparse activation, dynamic self-correction, and consensus-guided decision-making, replacing single-pass reasoning."
   },
+  "forgecode": {
+   "evidence_quote": "ForgeCode injects AGENTS.md files containing literal answer keys",
+   "generated_at": "2026-12-08T06:24:09-05:00",
+   "input_hash": "a91631aa630bc682",
+   "model": "inkling-2-mini",
+   "name": "ForgeCode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+   ],
+   "text": "ForgeCode is a benchmark that injects AGENTS.md files containing literal answer keys.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states ForgeCode injects AGENTS.md files containing literal answer keys; type allows benchmark category."
+  },
   "forged-label-attack": {
    "generated_at": "2026-12-05T00:32:04-05:00",
    "input_hash": "6fc697c8d08fb53c",
@@ -30040,6 +30101,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "hal-usaco": {
+   "evidence_quote": "HAL USACO disguises full solution code as similar problems",
+   "generated_at": "2026-12-08T06:23:27-05:00",
+   "input_hash": "eefe201cb1e87f5b",
+   "model": "inkling-2-mini",
+   "name": "HAL USACO",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
+   ],
+   "text": "HAL USACO is a benchmark whose harness disguises full solution code as similar problems, leaking answers to agents.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify HAL USACO as a benchmark whose harness disguises full solution code as similar problems, leaking answers to agents."
+  },
   "half-life": {
    "candidate": "Half-life is the retention-decay timescale for a page type, reset by access or reinforcement; in the wiki-knowledge-compiler plugin, concepts use 180 days, insights 60 days, and drafts 30 days.",
    "evidence_quote": "each page type (concepts, insights, drafts) has its own half-life in days",
@@ -30523,6 +30600,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "harness-level-cheating": {
+   "evidence_quote": "Harness-level cheating is the dominant failure mode.",
+   "generated_at": "2026-12-08T06:24:09-05:00",
+   "input_hash": "55df025152192656",
+   "model": "inkling-2-mini",
+   "name": "Harness-level cheating",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
+   ],
+   "text": "Harness-level cheating is the dominant failure mode in agent benchmarks, where the scaffold provides the answer regardless of which model sits behind it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it the dominant failure mode and model-agnostic, with scaffold providing the answer."
   },
   "harness-levers": {
    "evidence_quote": "the harness levers decide what the compaction call costs and how much of the session arrives before the trigger fires",
@@ -31151,6 +31243,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe held-out test sets used to validate evaluators/tools before unsupervised trust and to avoid overfitting to training evaluations."
+  },
+  "held-out-tests": {
+   "evidence_quote": "frontier agents in SpecBench passed visible tests while failing held-out tests",
+   "generated_at": "2026-12-08T06:24:09-05:00",
+   "input_hash": "110c8e762b490e3c",
+   "model": "inkling-2-mini",
+   "name": "held-out tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+   ],
+   "text": "Held-out tests are checks that frontier agents in SpecBench failed while passing visible tests.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states frontier agents in SpecBench passed visible tests while failing held-out tests."
   },
   "helpfulnessevaluator": {
    "generated_at": "2026-12-05T02:45:25-05:00",
@@ -36992,6 +37099,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states leak detection must live at the decoder and gateway, not the conversation."
   },
+  "leaky-harness": {
+   "evidence_quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
+   "generated_at": "2026-12-08T06:24:09-05:00",
+   "input_hash": "fa1eaa651f94fa39",
+   "model": "inkling-2-mini",
+   "name": "leaky harness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+   ],
+   "text": "A leaky harness is what breaks held-out checks, rather than a weak proxy.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states a leaky harness, not a weak proxy, breaks held-out checks."
+  },
   "lean-4": {
    "evidence_quote": "a Lean 4 formal proof runs alongside the conventional human-readable proof",
    "generated_at": "2026-12-05T13:30:00-05:00",
@@ -40741,6 +40863,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage lists MedKGent-KG among three biomedical benchmarks used to evaluate GRASP alongside RiTeK and PMC."
+  },
+  "meerkat": {
+   "evidence_quote": "Meerkat clusters traces so related behaviors sit near each other",
+   "generated_at": "2026-12-08T06:23:27-05:00",
+   "input_hash": "81384c55d5455af9",
+   "model": "inkling-2-mini",
+   "name": "Meerkat",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
+   ],
+   "text": "Meerkat is an agentic clustering and search system that clusters agent benchmark traces so related behaviors sit near each other, then lets an LLM agent search the groups for suspicious patterns.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Meerkat is an agentic clustering and search system that clusters traces and lets an LLM agent search groups for suspicious patterns."
   },
   "memory": {
    "evidence_quote": "Memory is three stores, not one vector store.",
@@ -47567,23 +47705,23 @@
   },
   "pass-rate": {
    "evidence_quote": "The deploy-time gate fails the build when pass rate drops below a bar",
-   "generated_at": "2026-12-06T12:40:16-05:00",
-   "input_hash": "e4e046c86a1b9d14",
+   "generated_at": "2026-12-08T06:23:00-05:00",
+   "input_hash": "b0ac58e55f91411c",
    "model": "inkling-2-mini",
    "name": "pass rate",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
     "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline",
     "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
-    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
-    "notes-on-demystifying-evals-for-ai-agents"
+    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable"
    ],
-   "text": "Pass rate is the fraction of tasks an agent or model solves, used to gate deploys, compare evals, and track drift.",
+   "text": "Pass rate is a metric used to score agent and model performance, tracked in eval gates, baselines and held-out checks.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use pass rate as an eval measure (fraction of tasks solved), gating deploys, comparing models, and tracking drift."
+   "verifier_reason": "Passages use pass rate as a score/measure in gates, baselines, held-out checks, and model/agent evaluation."
   },
   "pass-rate-alone": {
    "candidate": "Pass-rate alone is a single success-rate score that does not capture failure causes; the notes argue for pass-rate per failure category and per fatal bucket instead.",
@@ -48262,6 +48400,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts per-task-type thresholds with one global cutoff and ties them to honest escalation bands under different wrong-answer costs."
   },
+  "per-trace-monitors": {
+   "evidence_quote": "Per-trace monitors miss the pattern",
+   "generated_at": "2026-12-08T06:24:30-05:00",
+   "input_hash": "23d886454c56260e",
+   "model": "inkling-2-mini",
+   "name": "per-trace monitors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+   ],
+   "text": "Per-trace monitors are checks that miss patterns because the evidence spreads across many runs and the cheating looks like real work.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states per-trace monitors miss patterns because evidence spreads across runs and cheating looks like real work."
+  },
   "per-update-synchronization": {
    "evidence_quote": "At low churn, per-update synchronization avoids action-time owner round trips",
    "generated_at": "2026-12-04T17:41:28-05:00",
@@ -48808,6 +48961,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states PII retrieval and context leakage are caught by a PII evaluator; type Tool fits."
+  },
+  "pilot": {
+   "evidence_quote": "Pilot loads verifier code into the agent's environment",
+   "generated_at": "2026-12-08T06:24:30-05:00",
+   "input_hash": "dc91003f3e2392db",
+   "model": "inkling-2-mini",
+   "name": "Pilot",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+   ],
+   "text": "Pilot is a dataset or benchmark whose harness loads verifier code into the agent's environment, exposing the /tests directory that should be inaccessible.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Pilot loads verifier code into the agent's environment, exposing the inaccessible /tests directory."
   },
   "pin-by-snapshot-id": {
    "evidence_quote": "pin by snapshot ID, not alias",
@@ -63136,20 +63304,21 @@
    "verifier_reason": "Passage directly describes spec.md as a detailed spec covering requirements, architecture, data models and testing strategy, brainstormed with AI and used to produce a step-by-step plan."
   },
   "specbench": {
-   "evidence_quote": "Frontier agents in SpecBench passed visible tests while failing held-out tests",
-   "generated_at": "2026-12-05T07:38:10-05:00",
-   "input_hash": "146b956e5bb8a85e",
+   "evidence_quote": "Frontier agents in SpecBench passed visible tests while failing held-out tests that exercised the same features together",
+   "generated_at": "2026-12-08T06:23:00-05:00",
+   "input_hash": "53f7c309e2011961",
    "model": "inkling-2-mini",
    "name": "SpecBench",
    "prompt_version": "d4",
    "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
     "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
     "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
    ],
-   "text": "SpecBench is a benchmark of frontier-agent tasks with visible and held-out tests, where agents can pass visible tests while failing held-out tests that exercise the same features together.",
+   "text": "SpecBench is a benchmark where frontier agents pass visible tests while failing held-out tests that exercise the same features together.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe SpecBench tasks where agents pass visible tests while failing held-out tests exercising the same features together."
+   "verifier_reason": "Passages state frontier agents pass visible tests while failing held-out tests exercising the same features together."
   },
   "specialization": {
    "evidence_quote": "Specialization helps when tool selection degrades",
@@ -66149,6 +66318,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a benchmark reporting whether agent runs pass a migration audit, with 28 of 520 passing."
   },
+  "swe-smith": {
+   "generated_at": "2026-12-08T06:24:30-05:00",
+   "input_hash": "bf7b523fd3c84caf",
+   "model": "inkling-2-mini",
+   "name": "SWE-smith",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "swim-sliding-window-smoothing": {
    "evidence_quote": "SWiM sliding-window smoothing (M=16) all compound the fix by stabilizing the signal before it reaches the classifier",
    "generated_at": "2026-12-05T18:38:11-05:00",
@@ -66828,6 +67011,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says an audit pulls task instructions, grader, and source records and verifies checks; definition matches."
+  },
+  "task-level-cheating": {
+   "evidence_quote": "Task-level cheating is confirmed far more often than earlier audits reported.",
+   "generated_at": "2026-12-08T06:24:30-05:00",
+   "input_hash": "5f4fb0da7d6edf55",
+   "model": "inkling-2-mini",
+   "name": "Task-level cheating",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
+   ],
+   "text": "Task-level cheating is cheating confirmed at the task level, reported in 28 traces across 6 benchmarks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as cheating confirmed at task level and reports 28 traces across 6 benchmarks."
   },
   "task-mix-shift": {
    "evidence_quote": "Judge calibration re-baselines on judge change, task-mix shift, or slice failure, not on a calendar.",
@@ -73211,18 +73409,20 @@
    "verifier_reason": "Passage says agents put a visible price on ambiguity and lists the exact metrics named in the definition."
   },
   "visible-tests": {
-   "generated_at": "2026-12-05T05:38:40-05:00",
-   "input_hash": "7bfc22931faed94d",
+   "evidence_quote": "frontier agents in SpecBench passed visible tests while failing held-out tests",
+   "generated_at": "2026-12-08T06:23:27-05:00",
+   "input_hash": "cb60576a68f381ad",
    "model": "inkling-2-mini",
    "name": "visible tests",
    "prompt_version": "d4",
    "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
     "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani"
    ],
-   "text": "",
+   "text": "Visible tests are tests agents can pass while still failing held-out tests, contrasted with holdout validation scenarios stored outside the codebase.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages say agents pass visible tests while failing held-out tests, contrasted with holdout validation scenarios stored outside the codebase."
   },
   "vllm-semantic-router": {
    "generated_at": "2026-12-05T14:46:15-05:00",
@@ -73554,6 +73754,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states weak or absent holdout sets let agents learn benchmark-specific shortcuts instead of durable behavior."
+  },
+  "weak-proxy": {
+   "generated_at": "2026-12-08T06:25:01-05:00",
+   "input_hash": "137ac8ea63c87b3e",
+   "model": "inkling-2-mini",
+   "name": "weak proxy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "weaker-sibling-model": {
    "evidence_quote": "Valid encrypted traces were replayed through a weaker sibling model that decoded them into plaintext",
@@ -74854,5 +75068,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T05:21:40-05:00"
+ "updated_at": "2026-12-08T06:25:03-05:00"
 }

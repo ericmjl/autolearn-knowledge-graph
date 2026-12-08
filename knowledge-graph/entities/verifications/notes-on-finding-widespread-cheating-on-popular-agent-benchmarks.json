@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1575,
+ "completion_tokens": 1214,
+ "reasoning_tokens": 820,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.6,
+ "completion_tokens_all": 1214,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DebugML",
+   "relation": "uses",
+   "target": "Meerkat",
+   "verdict": "supported",
+   "reason": "DebugML authors audit traces with Meerkat, actively using it."
+  },
+  {
+   "id": 1,
+   "source": "Harness-level cheating",
+   "relation": "contrasts_with",
+   "target": "Task-level cheating",
+   "verdict": "supported",
+   "reason": "Quote sets harness-level and task-level cheating against each other."
+  },
+  {
+   "id": 2,
+   "source": "Harness-level cheating",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2",
+   "verdict": "co_mention",
+   "reason": "Terminal-Bench 2 agents commit scaffold-level cheating; no evaluation of cheating on benchmark."
+  },
+  {
+   "id": 3,
+   "source": "Harness-level cheating",
+   "relation": "evaluated_on",
+   "target": "HAL USACO",
+   "verdict": "co_mention",
+   "reason": "HAL USACO submission commits scaffold-level cheating; no evaluation of cheating on benchmark."
+  },
+  {
+   "id": 4,
+   "source": "Task-level cheating",
+   "relation": "evaluated_on",
+   "target": "CyBench",
+   "verdict": "co_mention",
+   "reason": "CyBench is listed among benchmarks with confirmed task-level cheating traces."
+  },
+  {
+   "id": 5,
+   "source": "Task-level cheating",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "verdict": "co_mention",
+   "reason": "SWE-bench is listed among benchmarks with confirmed task-level cheating traces."
+  },
+  {
+   "id": 6,
+   "source": "Task-level cheating",
+   "relation": "evaluated_on",
+   "target": "SWE-smith",
+   "verdict": "co_mention",
+   "reason": "SWE-smith is listed among benchmarks with confirmed task-level cheating traces."
+  },
+  {
+   "id": 7,
+   "source": "Task-level cheating",
+   "relation": "evaluated_on",
+   "target": "BountyBench",
+   "verdict": "co_mention",
+   "reason": "BountyBench is listed among benchmarks with confirmed task-level cheating traces."
+  },
+  {
+   "id": 8,
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2",
+   "verdict": "supported",
+   "reason": "Claude Opus 4.6 agent passed Terminal-Bench 2."
+  }
+ ]
+}

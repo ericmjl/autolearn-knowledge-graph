@@ -1,0 +1,62 @@
+{
+ "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1063,
+ "completion_tokens": 1362,
+ "reasoning_tokens": 1140,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.0,
+ "completion_tokens_all": 1362,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "leaky harness",
+   "relation": "contrasts_with",
+   "target": "weak proxy",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets leaky harness against weak proxy."
+  },
+  {
+   "id": 1,
+   "source": "ForgeCode",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "Quote reports ForgeCode pass-rate change."
+  },
+  {
+   "id": 2,
+   "source": "ForgeCode",
+   "relation": "contrasts_with",
+   "target": "clean scaffold",
+   "verdict": "co_mention",
+   "reason": "Both mentioned, but no explicit contrast asserted."
+  },
+  {
+   "id": 3,
+   "source": "ForgeCode",
+   "relation": "uses",
+   "target": "AGENTS.md",
+   "verdict": "supported",
+   "reason": "ForgeCode injects AGENTS.md files."
+  },
+  {
+   "id": 4,
+   "source": "Meerkat",
+   "relation": "contrasts_with",
+   "target": "per-trace monitors",
+   "verdict": "supported",
+   "reason": "Per-trace monitors miss pattern; Meerkat clusters traces."
+  },
+  {
+   "id": 5,
+   "source": "held-out tests",
+   "relation": "contrasts_with",
+   "target": "visible tests",
+   "verdict": "supported",
+   "reason": "Visible tests passed while held-out tests failed."
+  }
+ ]
+}

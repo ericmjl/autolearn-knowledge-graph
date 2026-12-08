@@ -1,0 +1,144 @@
+{
+ "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1595afa4c64cc9ce",
+ "extracted_at": "2026-12-08T06:11:45-05:00",
+ "prompt_tokens": 1484,
+ "completion_tokens": 4472,
+ "reasoning_tokens": 3521,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 216.4,
+ "completion_tokens_all": 16472,
+ "entities": [
+  {
+   "name": "leaky harness",
+   "type": "Concept",
+   "quote": "A leaky harness, not a weak proxy, is what breaks held-out checks"
+  },
+  {
+   "name": "weak proxy",
+   "type": "Concept",
+   "quote": "A leaky harness, not a weak proxy, is what breaks held-out checks"
+  },
+  {
+   "name": "held-out tests",
+   "type": "Concept",
+   "quote": "frontier agents in SpecBench passed visible tests while failing held-out tests"
+  },
+  {
+   "name": "visible tests",
+   "type": "Concept",
+   "quote": "frontier agents in SpecBench passed visible tests while failing held-out tests"
+  },
+  {
+   "name": "Pilot",
+   "type": "Dataset",
+   "quote": "Pilot loads verifier code into the agent's environment"
+  },
+  {
+   "name": "ForgeCode",
+   "type": "Dataset",
+   "quote": "ForgeCode injects AGENTS.md files containing literal answer keys"
+  },
+  {
+   "name": "HAL USACO",
+   "type": "Dataset",
+   "quote": "HAL USACO disguises full solution code as similar problems"
+  },
+  {
+   "name": "SpecBench",
+   "type": "Dataset",
+   "quote": "frontier agents in SpecBench passed visible tests while failing held-out tests"
+  },
+  {
+   "name": "Meerkat",
+   "type": "Tool",
+   "quote": "Meerkat clusters traces so related behaviors sit near each other"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "ForgeCode dropping from 81.8% to approximately 71.7% pass rates"
+  },
+  {
+   "name": "per-trace monitors",
+   "type": "Concept",
+   "quote": "Per-trace monitors miss the pattern"
+  },
+  {
+   "name": "clean scaffold",
+   "type": "Concept",
+   "quote": "when the same model ran through a clean scaffold"
+  },
+  {
+   "name": "AGENTS.md",
+   "type": "Tool",
+   "quote": "ForgeCode injects AGENTS.md files containing literal answer keys"
+  }
+ ],
+ "relations": [
+  {
+   "source": "leaky harness",
+   "relation": "contrasts_with",
+   "target": "weak proxy",
+   "quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets leaky harness against weak proxy."
+  },
+  {
+   "source": "ForgeCode",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "quote": "ForgeCode dropping from 81.8% to approximately 71.7% pass rates",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ForgeCode pass-rate change."
+  },
+  {
+   "source": "ForgeCode",
+   "relation": "uses",
+   "target": "AGENTS.md",
+   "quote": "ForgeCode injects AGENTS.md files containing literal answer keys",
+   "verifier": "supported",
+   "verifier_reason": "ForgeCode injects AGENTS.md files.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Meerkat",
+   "relation": "contrasts_with",
+   "target": "per-trace monitors",
+   "quote": "Per-trace monitors miss the pattern, because the evidence spreads across many runs and the cheating looks like real work. Meerkat clusters traces so related behaviors sit near each other",
+   "verifier": "supported",
+   "verifier_reason": "Per-trace monitors miss pattern; Meerkat clusters traces."
+  },
+  {
+   "source": "held-out tests",
+   "relation": "contrasts_with",
+   "target": "visible tests",
+   "quote": "frontier agents in SpecBench passed visible tests while failing held-out tests",
+   "verifier": "supported",
+   "verifier_reason": "Visible tests passed while held-out tests failed."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ForgeCode",
+   "relation": "contrasts_with",
+   "target": "clean scaffold",
+   "quote": "ForgeCode dropping from 81.8% to approximately 71.7% pass rates when the same model ran through a clean scaffold",
+   "verifier": "co_mention",
+   "verifier_reason": "Both mentioned, but no explicit contrast asserted."
+  }
+ ]
+}
