@@ -314,6 +314,13 @@
   "publication": "autocompact.github.io",
   "date": "2026-07-30"
  },
+ "automated-benchmark-auditing-for-ai-agents-and-large-language-models": {
+  "title": "Automated Benchmark Auditing for AI Agents and Large Language Models",
+  "url": "https://arxiv.org/html/2605.26079",
+  "authors": "Junlin Wang Affiliation Duke University",
+  "publication": "arXiv",
+  "date": "1996-01-02"
+ },
  "autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors": {
   "title": "AutoRefine: Auto-Calibrating Code Judges from Workflow OutcomesThanks: *These authors contributed equally to this work",
   "url": "https://arxiv.org/html/2611.09291v1",
@@ -558,6 +565,13 @@
   "authors": "",
   "publication": "OpenRouter Blog",
   "date": "2026-10-01"
+ },
+ "context-compaction-in-agent-frameworks": {
+  "title": "Context compaction in agent frameworks",
+  "url": "https://crabtalk.ai/blog/context-compaction",
+  "authors": "CrabTalk Team",
+  "publication": "CrabTalk",
+  "date": "2026-03-11"
  },
  "context-engineering-memory-compaction-and-tool-clearing-claude-cookbook": {
   "title": "Context engineering: memory, compaction, and tool clearing | Claude Cookbook",
