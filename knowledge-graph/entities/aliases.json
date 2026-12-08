@@ -29843,6 +29843,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "n-gram-detector": {
+   "name": "n-gram detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jaccard-word-set-detector": {
+   "name": "Jaccard word-set detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-based-retrieval": {
+   "name": "embedding-based retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "microsoft-phi-1": {
+   "name": "Microsoft Phi-1",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "redpajama-data-1t": {
+   "name": "RedPajama-Data-1T",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "starcoder-data": {
+   "name": "StarCoder-Data",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evasive-augmentation-learning": {
+   "name": "Evasive Augmentation Learning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rewritten-benchmark-prompt": {
+   "name": "Rewritten benchmark prompt",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "surface-form-check": {
+   "name": "Surface-form check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "substring-matching": {
+   "name": "Substring matching",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-near-duplicate-search": {
+   "name": "Embedding near-duplicate search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "n-gram-recall": {
+   "name": "N-gram recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jaccard-word-set-check": {
+   "name": "Jaccard word-set check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "yang-et-al.": {
+   "name": "Yang et al.",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decontamination": {
+   "name": "Decontamination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -42598,6 +42688,26 @@
    "string": 0.839,
    "cosine": 0.725,
    "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Jaccard word-set check",
+   "b": "Jaccard word-set detector",
+   "b_id": "jaccard-word-set-detector",
+   "string": 0.809,
+   "cosine": 0.897,
+   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Decontamination",
+   "b": "Contamination",
+   "b_id": "contamination",
+   "string": 0.929,
+   "cosine": 0.766,
+   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

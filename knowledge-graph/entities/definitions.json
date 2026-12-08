@@ -17455,6 +17455,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a method for multi-hop retrieval using decomposition rather than one chunk as sufficient premise, restoring accuracy lost by per-chunk filtering."
   },
+  "decontamination": {
+   "evidence_quote": "decontamination lives on both sides",
+   "generated_at": "2026-12-08T08:24:08-05:00",
+   "input_hash": "a438561814d6dc4b",
+   "model": "inkling-2-mini",
+   "name": "Decontamination",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "Decontamination is the effort to keep benchmark material from leaking, applied on both sides: sealing the harness and rewriting the task set so it cannot be replayed from its source.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says decontamination lives on both sides: harness sealing and task-set rewrite so it cannot be replayed."
+  },
   "decoupled-evidence": {
    "evidence_quote": "decoupled evidence, such as premise-agnostic robustness auditors, recovers substantial oracle headroom",
    "generated_at": "2026-12-05T14:38:40-05:00",
@@ -20783,6 +20798,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages report EM alongside F1 for answer scoring in multi-hop retrieval/RAG experiments."
   },
+  "embedding-based-retrieval": {
+   "evidence_quote": "Embedding-based retrieval replaces n-grams in code.",
+   "generated_at": "2026-12-08T08:24:40-05:00",
+   "input_hash": "64c649140291f044",
+   "model": "inkling-2-mini",
+   "name": "embedding-based retrieval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases"
+   ],
+   "text": "Embedding-based retrieval is a method that replaces n-gram matching in code, capturing logic similarities between coding functions that n-gram overlap misses.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it replaces n-grams in code and captures logic similarities n-gram overlap misses."
+  },
   "embedding-drift": {
    "evidence_quote": "embedding drift moves retrieval semantics invisibly",
    "generated_at": "2026-12-05T02:43:08-05:00",
@@ -20812,6 +20842,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as delay between source update and indexed embedding, one of four freshness dimensions."
+  },
+  "embedding-near-duplicate-search": {
+   "evidence_quote": "substring matching plus word-set or embedding near-duplicate search",
+   "generated_at": "2026-12-08T08:24:40-05:00",
+   "input_hash": "a88706cedf2201a6",
+   "model": "inkling-2-mini",
+   "name": "Embedding near-duplicate search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "Embedding near-duplicate search is a method used to compare rewritten tasks against the original, alongside substring matching and word-set search.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says rewritten tasks are checked against originals using substring matching plus word-set or embedding near-duplicate search."
   },
   "embeddings": {
    "evidence_quote": "embeddings are approximation engines that collapse small but critical distinctions between entities",
@@ -22382,6 +22427,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage lists evaluator variance increasing, same output scored 0.6, 0.8, 0.5, as a drift detection signal."
+  },
+  "evasive-augmentation-learning": {
+   "evidence_quote": "Evasive Augmentation Learning achieved measurable benchmark score gains while remaining undetected by standard filters.",
+   "generated_at": "2026-12-08T08:24:40-05:00",
+   "input_hash": "50b3588346275572",
+   "model": "inkling-2-mini",
+   "name": "Evasive Augmentation Learning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases"
+   ],
+   "text": "Evasive Augmentation Learning is an adversarial augmentation method that achieves measurable benchmark score gains while remaining undetected by standard filters.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it adversarial augmentation and notes measurable benchmark gains while undetected by standard filters."
   },
   "event-driven-handoffs": {
    "evidence_quote": "event-driven handoffs remain limited by debugging complexity",
@@ -35054,6 +35114,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes cross-language Jaccard overlap for evolved harnesses, moderate at concept level and near-none at implementation level."
   },
+  "jaccard-word-set-check": {
+   "evidence_quote": "An order-insensitive Jaccard word-set check",
+   "generated_at": "2026-12-08T08:24:40-05:00",
+   "input_hash": "9866bce22692629e",
+   "model": "inkling-2-mini",
+   "name": "Jaccard word-set check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "A Jaccard word-set check is an order-insensitive method for comparing word sets.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes an order-insensitive Jaccard word-set check used to compare pairs."
+  },
+  "jaccard-word-set-detector": {
+   "evidence_quote": "an order-insensitive Jaccard word-set detector reached 100% recall on exact, reorder, and synonym pairs",
+   "generated_at": "2026-12-08T08:25:04-05:00",
+   "input_hash": "f16575c324e633a2",
+   "model": "inkling-2-mini",
+   "name": "Jaccard word-set detector",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases"
+   ],
+   "text": "An order-insensitive Jaccard word-set detector is a method that compares word sets to detect benchmark leaks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as an order-insensitive Jaccard word-set detector used in the benchmark-leak experiment, reaching high recall on exact/reorder/synonym pairs."
+  },
   "jailbreaking": {
    "evidence_quote": "jailbreaking, which is injecting prompts to make the LLM do something embarrassing",
    "generated_at": "2026-12-05T13:34:25-05:00",
@@ -41530,6 +41620,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says Microsoft AI Red Team updated its agentic AI failure taxonomy after red team engagements against deployed agentic systems."
   },
+  "microsoft-phi-1": {
+   "generated_at": "2026-12-08T08:25:04-05:00",
+   "input_hash": "5fe9ad36c27b5f84",
+   "model": "inkling-2-mini",
+   "name": "Microsoft Phi-1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "microvm-fleet": {
    "evidence_quote": "whether a microVM fleet actually holds sub-second cold starts",
    "generated_at": "2026-12-04T13:24:09-05:00",
@@ -43690,6 +43794,36 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "n-gram-detector": {
+   "evidence_quote": "the standard n-gram overlap filter catches paraphrased benchmark leaks",
+   "generated_at": "2026-12-08T08:25:04-05:00",
+   "input_hash": "60b6f92475ddff7c",
+   "model": "inkling-2-mini",
+   "name": "n-gram detector",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases"
+   ],
+   "text": "The n-gram detector is a standard n-gram overlap filter used to catch benchmark leaks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it the standard n-gram overlap filter tested for catching paraphrased benchmark leaks."
+  },
+  "n-gram-recall": {
+   "evidence_quote": "N-gram recall held at 100% for exact copies but dropped to 0% on reorders",
+   "generated_at": "2026-12-08T08:25:04-05:00",
+   "input_hash": "d8d1319aae1825f7",
+   "model": "inkling-2-mini",
+   "name": "N-gram recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "N-gram recall is a metric for how well n-gram matching catches leaked benchmark items.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports N-gram recall for exact copies, reorders, synonym substitutions, and heavy variants, i.e. how well n-gram matching catches leaks."
   },
   "naive-attacks": {
    "evidence_quote": "Naive attacks optimized for general security corpora achieved 0% retrieval",
@@ -54960,10 +55094,9 @@
    "verifier_reason": "Passages define recalibration as re-aligning a judge after model/prompt/product change or drift, with a caveat about in-sample scores."
   },
   "recall": {
-   "candidate": "Recall is a metric used to score how much relevant material a system finds or keeps, and it gates merges, calibrates judges, and guides compaction.",
    "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
-   "generated_at": "2026-12-07T08:30:02-05:00",
-   "input_hash": "344fbeaf372d26a5",
+   "generated_at": "2026-12-08T08:24:08-05:00",
+   "input_hash": "f7a1854ce2207230",
    "model": "inkling-2-mini",
    "name": "recall",
    "prompt_version": "d4",
@@ -54971,14 +55104,14 @@
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "corpus-growth-re-gates-a-fused-retriever",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
     "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
-    "notes-on-effective-context-engineering-for-ai-agents",
-    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
+    "notes-on-effective-context-engineering-for-ai-agents"
    ],
-   "text": "",
+   "text": "Recall is a metric for measuring how much of the relevant material a system captures, used to gate merges, judge performance, detector performance, and compaction.",
    "type": "Metric",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages support recall as a scoring metric gating merges and guiding compaction, but never say it calibrates judges."
+   "verdict": "supported",
+   "verifier_reason": "Passages use recall as a score/number gating merges, judging, detection, and compaction; relevant-material capture is directly implied."
   },
   "recall-5": {
    "generated_at": "2026-12-06T04:28:20-05:00",
@@ -55250,6 +55383,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe Redis as hierarchical state storage in real time preserving fidelity and preventing multi-agent failures."
+  },
+  "redpajama-data-1t": {
+   "evidence_quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
+   "generated_at": "2026-12-08T08:24:08-05:00",
+   "input_hash": "17448b3ee867711c",
+   "model": "inkling-2-mini",
+   "name": "RedPajama-Data-1T",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "RedPajama-Data-1T is a pretraining corpus that contained 8-18% HumanEval-overlapping content that simple string matching missed.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a pretraining corpus with 8-18% HumanEval-overlapping content missed by simple string matching."
   },
   "redundancy": {
    "evidence_quote": "Redundancy yields fault tolerance and self-recovery.",
@@ -57539,6 +57688,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage directly lists the benchmark's harder design, prompts, domains, completions, scoring, and ties subset."
+  },
+  "rewritten-benchmark-prompt": {
+   "evidence_quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task",
+   "generated_at": "2026-12-08T08:25:25-05:00",
+   "input_hash": "671128d740c63649",
+   "model": "inkling-2-mini",
+   "name": "Rewritten benchmark prompt",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "A rewritten benchmark prompt is a benchmark prompt rewritten so that it can pass a surface-form check while still leaking the task, so it must be verified at the content level.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it can pass a surface-form check while still leaking the task and needs content-level verification."
   },
   "rh-detect": {
    "evidence_quote": "RH-Detect harmonizes reward-hacking-relevant subsets from eleven public datasets (92,761 rows, six behavior categories) into a common schema",
@@ -64412,6 +64576,22 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports a specific finding about GPT-4 code generation rates, not what the study is."
   },
+  "starcoder-data": {
+   "evidence_quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
+   "generated_at": "2026-12-08T08:24:08-05:00",
+   "input_hash": "3d4d6fb13dc48a8e",
+   "model": "inkling-2-mini",
+   "name": "StarCoder-Data",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "StarCoder-Data is a pretraining corpus that contained 8-18% HumanEval-overlapping content that simple string matching missed.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a pretraining corpus with 8-18% HumanEval-overlapping content missed by simple string matching."
+  },
   "starharness": {
    "evidence_quote": "StarHarness evolves a frozen model's harness (prompts, tools, skills, MCP providers, subagents, loop config)",
    "generated_at": "2026-12-06T00:30:35-05:00",
@@ -65869,6 +66049,21 @@
    "verdict": "unsupported",
    "verifier_reason": "Passages support a simple automated judging method scoring poorly vs human annotation, but do not say it fails to detect false success."
   },
+  "substring-matching": {
+   "evidence_quote": "Check every rewritten task against the original with substring matching",
+   "generated_at": "2026-12-08T08:25:25-05:00",
+   "input_hash": "0236608a0080f3a3",
+   "model": "inkling-2-mini",
+   "name": "Substring matching",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "Substring matching is a first-pass check used to compare a rewritten task against the original; an n-gram-clean result is a floor, not a certificate.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses substring matching to compare rewritten tasks against originals and treats n-gram-clean results as a first-pass floor, not a certificate."
+  },
   "success-rate": {
    "evidence_quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite",
    "generated_at": "2026-12-06T09:39:56-05:00",
@@ -66285,6 +66480,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines SURE-RAG as set-level evidence sufficiency in RAG, aggregating local support into Supported/Refuted/Insufficient."
+  },
+  "surface-form-check": {
+   "evidence_quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task",
+   "generated_at": "2026-12-08T08:25:25-05:00",
+   "input_hash": "4daada04d5ba8eef",
+   "model": "inkling-2-mini",
+   "name": "Surface-form check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "A surface-form check is a check that a rewritten benchmark prompt can pass while still leaking the task, so it cannot certify the rewrite.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a rewritten prompt can pass a surface-form check while still leaking the task, so it cannot certify the rewrite."
   },
   "survey-on-large-language-model-based-autonomous-agents": {
    "generated_at": "2026-12-04T19:42:28-05:00",
@@ -74932,6 +75142,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe XSTest as a benchmark scored against human labels for request screening/harm classification."
   },
+  "yang-et-al.": {
+   "generated_at": "2026-12-08T08:25:25-05:00",
+   "input_hash": "9f7d7f4a05885196",
+   "model": "inkling-2-mini",
+   "name": "Yang et al.",
+   "prompt_version": "d4",
+   "source_notes": [
+    "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "yoonho-lee": {
    "generated_at": "2026-12-05T08:48:01-05:00",
    "input_hash": "7164de2959267e5e",
@@ -75262,5 +75486,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T07:22:13-05:00"
+ "updated_at": "2026-12-08T08:25:48-05:00"
 }

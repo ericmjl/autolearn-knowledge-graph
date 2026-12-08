@@ -22986,6 +22986,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+  "kind": "source-note",
+  "surface": "n-gram detector",
+  "type": "Method",
+  "quote": "the n-gram detector caught 100% of exact duplicates",
+  "id": "n-gram-detector",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+  "kind": "source-note",
+  "surface": "Jaccard word-set detector",
+  "type": "Method",
+  "quote": "an order-insensitive Jaccard word-set detector reached 100% recall on exact, reorder, and synonym pairs",
+  "id": "jaccard-word-set-detector",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+  "kind": "source-note",
+  "surface": "embedding-based retrieval",
+  "type": "Method",
+  "quote": "Microsoft Phi-1 developers switched to embedding-based retrieval for exactly this reason.",
+  "id": "embedding-based-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+  "kind": "source-note",
+  "surface": "Microsoft Phi-1",
+  "type": "Tool",
+  "quote": "Microsoft Phi-1 switched to embedding-based retrieval because n-gram overlap cannot capture logic similarity between coding functions.",
+  "id": "microsoft-phi-1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+  "kind": "source-note",
+  "surface": "RedPajama-Data-1T",
+  "type": "Dataset",
+  "quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
+  "id": "redpajama-data-1t",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+  "kind": "source-note",
+  "surface": "StarCoder-Data",
+  "type": "Dataset",
+  "quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
+  "id": "starcoder-data",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+  "kind": "source-note",
+  "surface": "Evasive Augmentation Learning",
+  "type": "Method",
+  "quote": "Evasive Augmentation Learning achieved measurable benchmark score gains while remaining undetected by standard filters.",
+  "id": "evasive-augmentation-learning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+  "kind": "source-note",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "an order-insensitive Jaccard word-set detector reached 100% recall on exact, reorder, and synonym pairs",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
   "kind": "source-note",
   "surface": "JitVul",
@@ -49857,7 +49929,7 @@
   "type": "Concept",
   "quote": "an LLM judge is a versioned dependency, not neutral infrastructure",
   "id": "neutral-infrastructure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
@@ -49866,7 +49938,7 @@
   "type": "Method",
   "quote": "Judge changes need a migration protocol, not a swap.",
   "id": "migration-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
@@ -49875,7 +49947,7 @@
   "type": "Concept",
   "quote": "A frozen anchor set of fifty to a few hundred stable outputs spans the full quality range",
   "id": "frozen-anchor-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
@@ -49902,7 +49974,7 @@
   "type": "Concept",
   "quote": "In pairwise comparisons, simply swapping presentation order can move accuracy by more than ten points.",
   "id": "pairwise-comparisons",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
@@ -49929,7 +50001,7 @@
   "type": "Concept",
   "quote": "Calibration is a recurring cadence against human labels, not a launch checklist.",
   "id": "launch-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
@@ -57264,7 +57336,7 @@
   "type": "Concept",
   "quote": "The LLM judge is a versioned dependency, not a neutral oracle",
   "id": "neutral-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
@@ -57282,7 +57354,7 @@
   "type": "Method",
   "quote": "a judge-migration protocol re-scores the whole anchor set with old and new judges",
   "id": "judge-migration-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
@@ -57291,7 +57363,7 @@
   "type": "Concept",
   "quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
   "id": "calibration-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
@@ -57300,7 +57372,7 @@
   "type": "Dataset",
   "quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
   "id": "human-labeled-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
@@ -57309,7 +57381,7 @@
   "type": "Concept",
   "quote": "the production gate is not only a three-number check, it is a pinned three-number check with a frozen anchor set",
   "id": "production-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
@@ -57318,7 +57390,7 @@
   "type": "Concept",
   "quote": "The mechanism is an exchange-rate discipline. When the judge changes, the new ruler grades differently",
   "id": "exchange-rate-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
@@ -65608,6 +65680,105 @@
   "quote": "Standard benchmarks like FreshQA, HotPotQA, and MuSiQue all hide many insufficient-context instances.",
   "id": "freshqa",
   "how": "alias"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Rewritten benchmark prompt",
+  "type": "Concept",
+  "quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task",
+  "id": "rewritten-benchmark-prompt",
+  "how": "new"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Surface-form check",
+  "type": "Concept",
+  "quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task",
+  "id": "surface-form-check",
+  "how": "new"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Substring matching",
+  "type": "Method",
+  "quote": "Check every rewritten task against the original with substring matching plus word-set or embedding near-duplicate search",
+  "id": "substring-matching",
+  "how": "new"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Embedding near-duplicate search",
+  "type": "Method",
+  "quote": "Check every rewritten task against the original with substring matching plus word-set or embedding near-duplicate search",
+  "id": "embedding-near-duplicate-search",
+  "how": "new"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "N-gram recall",
+  "type": "Metric",
+  "quote": "N-gram recall held at 100% for exact copies but dropped to 0% on reorders, 25-38.3% on synonym substitutions (mean ~32%), and 0% on heavy reorder-plus-synonym variants",
+  "id": "n-gram-recall",
+  "how": "new"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Jaccard word-set check",
+  "type": "Method",
+  "quote": "An order-insensitive Jaccard word-set check reached 100% on exact, reorder and synonym pairs but fell to 50-73.3% (mean ~64%) on heavy variants.",
+  "id": "jaccard-word-set-check",
+  "how": "new"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "Yang et al. reported that a 13B-parameter model trained on rephrased benchmark items scored on par with GPT-4",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "RedPajama-Data-1T",
+  "type": "Dataset",
+  "quote": "8-18% of HumanEval-overlapping content hid in RedPajama-Data-1T and StarCoder-Data past simple string matching",
+  "id": "redpajama-data-1t",
+  "how": "alias"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "StarCoder-Data",
+  "type": "Dataset",
+  "quote": "8-18% of HumanEval-overlapping content hid in RedPajama-Data-1T and StarCoder-Data past simple string matching",
+  "id": "starcoder-data",
+  "how": "alias"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Yang et al.",
+  "type": "Person",
+  "quote": "Yang et al. reported that a 13B-parameter model trained on rephrased benchmark items scored on par with GPT-4",
+  "id": "yang-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Decontamination",
+  "type": "Concept",
+  "quote": "decontamination lives on both sides",
+  "id": "decontamination",
+  "how": "new"
  },
  {
   "note": "surveys-overstate-ai-productivity-because-they-measure-speed-not-value",

@@ -1,0 +1,126 @@
+{
+ "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c5211682e9988466",
+ "extracted_at": "2026-12-08T08:12:34-05:00",
+ "prompt_tokens": 1454,
+ "completion_tokens": 10875,
+ "reasoning_tokens": 9796,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 205.3,
+ "completion_tokens_all": 10875,
+ "entities": [
+  {
+   "name": "Rewritten benchmark prompt",
+   "type": "Concept",
+   "quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task"
+  },
+  {
+   "name": "Surface-form check",
+   "type": "Concept",
+   "quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task"
+  },
+  {
+   "name": "Substring matching",
+   "type": "Method",
+   "quote": "Check every rewritten task against the original with substring matching plus word-set or embedding near-duplicate search"
+  },
+  {
+   "name": "Embedding near-duplicate search",
+   "type": "Method",
+   "quote": "Check every rewritten task against the original with substring matching plus word-set or embedding near-duplicate search"
+  },
+  {
+   "name": "N-gram recall",
+   "type": "Metric",
+   "quote": "N-gram recall held at 100% for exact copies but dropped to 0% on reorders, 25-38.3% on synonym substitutions (mean ~32%), and 0% on heavy reorder-plus-synonym variants"
+  },
+  {
+   "name": "Jaccard word-set check",
+   "type": "Method",
+   "quote": "An order-insensitive Jaccard word-set check reached 100% on exact, reorder and synonym pairs but fell to 50-73.3% (mean ~64%) on heavy variants."
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "Yang et al. reported that a 13B-parameter model trained on rephrased benchmark items scored on par with GPT-4"
+  },
+  {
+   "name": "RedPajama-Data-1T",
+   "type": "Dataset",
+   "quote": "8-18% of HumanEval-overlapping content hid in RedPajama-Data-1T and StarCoder-Data past simple string matching"
+  },
+  {
+   "name": "StarCoder-Data",
+   "type": "Dataset",
+   "quote": "8-18% of HumanEval-overlapping content hid in RedPajama-Data-1T and StarCoder-Data past simple string matching"
+  },
+  {
+   "name": "Yang et al.",
+   "type": "Person",
+   "quote": "Yang et al. reported that a 13B-parameter model trained on rephrased benchmark items scored on par with GPT-4"
+  },
+  {
+   "name": "Decontamination",
+   "type": "Concept",
+   "quote": "decontamination lives on both sides"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Jaccard word-set check",
+   "relation": "improves_on",
+   "target": "N-gram recall",
+   "quote": "N-gram recall held at 100% for exact copies but dropped to 0% on reorders, 25-38.3% on synonym substitutions (mean ~32%), and 0% on heavy reorder-plus-synonym variants, with zero false positives on unrelated pairs, so the misses were real and not threshold noise. An order-insensitive Jaccard word-set check reached 100% on exact, reorder and synonym pairs but fell to 50-73.3% (mean ~64%) on heavy variants.",
+   "verifier": "supported",
+   "verifier_reason": "Jaccard reaches 100% where N-gram drops, and 50-73.3% vs 0% on heavy variants."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "HumanEval",
+    "type": "Dataset",
+    "quote": "8-18% of HumanEval-overlapping content hid in RedPajama-Data-1T and StarCoder-Data past simple string matching"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Rewritten benchmark prompt",
+   "relation": "contrasts_with",
+   "target": "Surface-form check",
+   "quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only says prompt can pass the check; no contrast asserted."
+  },
+  {
+   "source": "Rewritten benchmark prompt",
+   "relation": "contrasts_with",
+   "target": "Substring matching",
+   "quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task, so a rewrite has to be verified at the content level, not by substring matching alone.",
+   "verifier": "co_mention",
+   "verifier_reason": "Substring matching is contrasted with content-level verification, not with the rewritten prompt."
+  },
+  {
+   "source": "Substring matching",
+   "relation": "uses",
+   "target": "Embedding near-duplicate search",
+   "quote": "Check every rewritten task against the original with substring matching plus word-set or embedding near-duplicate search",
+   "verifier": "co_mention",
+   "verifier_reason": "Substring matching is listed alongside embedding near-duplicate search as separate check methods."
+  }
+ ]
+}

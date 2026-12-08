@@ -1,0 +1,46 @@
+{
+ "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1093,
+ "completion_tokens": 1232,
+ "reasoning_tokens": 1039,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.1,
+ "completion_tokens_all": 1232,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Rewritten benchmark prompt",
+   "relation": "contrasts_with",
+   "target": "Surface-form check",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only says prompt can pass the check; no contrast asserted."
+  },
+  {
+   "id": 1,
+   "source": "Rewritten benchmark prompt",
+   "relation": "contrasts_with",
+   "target": "Substring matching",
+   "verdict": "co_mention",
+   "reason": "Substring matching is contrasted with content-level verification, not with the rewritten prompt."
+  },
+  {
+   "id": 2,
+   "source": "Substring matching",
+   "relation": "uses",
+   "target": "Embedding near-duplicate search",
+   "verdict": "co_mention",
+   "reason": "Substring matching is listed alongside embedding near-duplicate search as separate check methods."
+  },
+  {
+   "id": 3,
+   "source": "Jaccard word-set check",
+   "relation": "improves_on",
+   "target": "N-gram recall",
+   "verdict": "supported",
+   "reason": "Jaccard reaches 100% where N-gram drops, and 50-73.3% vs 0% on heavy variants."
+  }
+ ]
+}

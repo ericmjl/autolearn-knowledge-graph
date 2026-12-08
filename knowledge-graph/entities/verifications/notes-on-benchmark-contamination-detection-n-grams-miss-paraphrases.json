@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1010,
+ "completion_tokens": 680,
+ "reasoning_tokens": 534,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.9,
+ "completion_tokens_all": 680,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Jaccard word-set detector",
+   "relation": "improves_on",
+   "target": "n-gram detector",
+   "verdict": "supported",
+   "reason": "Quote contrasts n-gram's poor recall with Jaccard's 100% recall, asserting improvement."
+  },
+  {
+   "id": 1,
+   "source": "Microsoft Phi-1",
+   "relation": "uses",
+   "target": "embedding-based retrieval",
+   "verdict": "supported",
+   "reason": "Developers switched to embedding-based retrieval, indicating Phi-1 uses it."
+  },
+  {
+   "id": 2,
+   "source": "Jaccard word-set detector",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote states the detector reached 100% recall, i.e., scored by recall."
+  }
+ ]
+}
