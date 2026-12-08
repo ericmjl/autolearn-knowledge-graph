@@ -1,0 +1,155 @@
+{
+ "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a95f28badfec9092",
+ "extracted_at": "2026-12-08T09:18:30-05:00",
+ "prompt_tokens": 1552,
+ "completion_tokens": 7846,
+ "reasoning_tokens": 6874,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 295.4,
+ "completion_tokens_all": 19846,
+ "entities": [
+  {
+   "name": "vendor refresh",
+   "type": "Concept",
+   "quote": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline"
+  },
+  {
+   "name": "new baseline",
+   "type": "Concept",
+   "quote": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline"
+  },
+  {
+   "name": "frozen set",
+   "type": "Concept",
+   "quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation."
+  },
+  {
+   "name": "paired re-test",
+   "type": "Method",
+   "quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation."
+  },
+  {
+   "name": "judge",
+   "type": "Tool",
+   "quote": "the judge is a new instrument on every vendor refresh"
+  },
+  {
+   "name": "pinning discipline",
+   "type": "Concept",
+   "quote": "The pinning discipline comes from the sampled gate note: the judge is a new instrument on every vendor refresh"
+  },
+  {
+   "name": "rubric recalibration",
+   "type": "Method",
+   "quote": "a judge conflict pauses the decision and sends it back for rubric recalibration before anything ships"
+  },
+  {
+   "name": "release rule",
+   "type": "Concept",
+   "quote": "The release rule is registered before any number moves"
+  },
+  {
+   "name": "critical failures",
+   "type": "Metric",
+   "quote": "a stable average with rising critical failures stops automated use in those contexts"
+  },
+  {
+   "name": "average quality",
+   "type": "Metric",
+   "quote": "The triage reads average quality and critical failures separately"
+  },
+  {
+   "name": "rollback trigger",
+   "type": "Concept",
+   "quote": "The release rule is registered before any number moves, naming the smallest meaningful difference, the maximum critical failures, and the rollback trigger."
+  }
+ ],
+ "relations": [
+  {
+   "source": "vendor refresh",
+   "relation": "contrasts_with",
+   "target": "new baseline",
+   "quote": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts vendor refresh with \"not a new baseline.\""
+  },
+  {
+   "source": "paired re-test",
+   "relation": "uses",
+   "target": "frozen set",
+   "quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the paired re-test is \"on the frozen set.\"",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "release rule",
+   "relation": "uses",
+   "target": "rollback trigger",
+   "quote": "The release rule is registered before any number moves, naming the smallest meaningful difference, the maximum critical failures, and the rollback trigger.",
+   "verifier": "supported",
+   "verifier_reason": "Release rule names \"the rollback trigger\" as part of it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "average quality",
+   "relation": "contrasts_with",
+   "target": "critical failures",
+   "quote": "The triage reads average quality and critical failures separately",
+   "verifier": "supported",
+   "verifier_reason": "Triage reads average quality and critical failures separately."
+  },
+  {
+   "source": "vendor refresh",
+   "relation": "uses",
+   "target": "judge",
+   "quote": "the judge is a new instrument on every vendor refresh",
+   "verifier": "supported",
+   "verifier_reason": "Judge is a new instrument on every vendor refresh.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "pinning discipline",
+   "relation": "depends_on",
+   "target": "judge",
+   "quote": "The pinning discipline comes from the sampled gate note: the judge is a new instrument on every vendor refresh",
+   "verifier": "co_mention",
+   "verifier_reason": "Judge is mentioned, but no dependency of pinning discipline on judge is asserted."
+  },
+  {
+   "source": "judge",
+   "relation": "uses",
+   "target": "rubric recalibration",
+   "quote": "a judge conflict pauses the decision and sends it back for rubric recalibration before anything ships",
+   "verifier": "co_mention",
+   "verifier_reason": "Judge conflict is sent back for rubric recalibration; judge does not use it."
+  },
+  {
+   "source": "release rule",
+   "relation": "uses",
+   "target": "critical failures",
+   "quote": "The release rule is registered before any number moves, naming the smallest meaningful difference, the maximum critical failures, and the rollback trigger.",
+   "verifier": "supported",
+   "verifier_reason": "Release rule names \"the maximum critical failures\" as part of it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

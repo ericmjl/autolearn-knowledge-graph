@@ -6196,6 +6196,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state average pass rate is an aggregate that hides differences between an always-passing agent and one passing once in three."
   },
+  "average-quality": {
+   "evidence_quote": "The triage reads average quality and critical failures separately",
+   "generated_at": "2026-12-08T09:29:41-05:00",
+   "input_hash": "a8f3747079e75a16",
+   "model": "inkling-2-mini",
+   "name": "average quality",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "Average quality is the mean score used to judge an AI call or model version, read separately from critical failures.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe average quality as a pooled/mean score for an AI call or version, read separately from critical failures."
+  },
   "average-relevance": {
    "evidence_quote": "average relevance fell 3%",
    "generated_at": "2026-12-04T16:33:24-05:00",
@@ -16087,6 +16103,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states Harvey LAB criterion C-233 expects $0 accrual while spreadsheet records $8M, and reporting recorded amount fails as written."
+  },
+  "critical-failures": {
+   "evidence_quote": "Decide on average quality and critical failures separately.",
+   "generated_at": "2026-12-08T09:29:41-05:00",
+   "input_hash": "9f656d59a6cfcb04",
+   "model": "inkling-2-mini",
+   "name": "critical failures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "Critical failures are the failures tracked separately from average quality when deciding whether an AI call or model version has drifted.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe critical failures as tracked separately from average quality when deciding drift after an upgrade."
   },
   "critical-path-cost": {
    "evidence_quote": "reducing critical-path cost from 323.30 to 244.22 steps per question",
@@ -26868,6 +26900,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states promoting a production failure into the regression suite takes two gates, with the frozen, reproducible case as the first."
   },
+  "frozen-set": {
+   "evidence_quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation.",
+   "generated_at": "2026-12-08T09:30:00-05:00",
+   "input_hash": "ee49ac52fee1b141",
+   "model": "inkling-2-mini",
+   "name": "frozen set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
+   ],
+   "text": "A frozen set is the task set used for a paired re-test rather than a fresh evaluation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the frozen set is used for a paired re-test rather than a fresh evaluation."
+  },
   "frozen-subset": {
    "evidence_quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
    "generated_at": "2026-12-06T13:43:28-05:00",
@@ -35393,23 +35440,23 @@
   },
   "judge": {
    "evidence_quote": "with judges calibrated against human labels",
-   "generated_at": "2026-12-07T06:19:01-05:00",
-   "input_hash": "452768c84bcd1104",
+   "generated_at": "2026-12-08T09:29:41-05:00",
+   "input_hash": "ff7e4f5521b2dfa1",
    "model": "inkling-2-mini",
    "name": "judge",
    "prompt_version": "d4",
    "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "notes-on-1-introduction",
     "notes-on-analyzing-ai-model-behavior-in-production",
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
-    "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
-    "notes-on-verification-as-an-architectural-layer-for-llm-agents"
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
    ],
-   "text": "A judge is an evaluation component that scores outputs or selects candidates using traces, proxy signals, or rubrics, and is calibrated against human labels.",
+   "text": "A judge is an evaluation component that scores or selects candidates from traces, proxy signals, or rubrics, and is calibrated and tracked against human labels.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe the judge as an evaluation component that scores outputs, selects candidates via traces/proxy signals, runs on rubrics, and is calibrated against human labels."
+   "verifier_reason": "Passages describe the judge as selecting candidates via traces/proxy signals, scoring, and being calibrated/tracked against human labels."
   },
   "judge-bench": {
    "evidence_quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement",
@@ -41740,6 +41787,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines milestone boundaries as approvals, external mutations, incident handoffs where state is rebuilt from durable typed checkpoints plus selected source events."
   },
+  "miller": {
+   "candidate": "Miller is a person who argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
+   "evidence_quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
+   "generated_at": "2026-12-08T09:30:00-05:00",
+   "input_hash": "ebd8fc9d7a7f725d",
+   "model": "inkling-2-mini",
+   "name": "Miller",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports what Miller argues for, not what kind of person or role he is."
+  },
   "mimo-v2.5": {
    "generated_at": "2026-12-04T19:37:28-05:00",
    "input_hash": "c1f4703a7a836b36",
@@ -42774,6 +42837,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "model-version-drift": {
+   "evidence_quote": "A single before/after comparison cannot establish model-version drift.",
+   "generated_at": "2026-12-08T09:30:00-05:00",
+   "input_hash": "a8d2f6723c20c82c",
+   "model": "inkling-2-mini",
+   "name": "model-version drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "Model-version drift is what a single before/after comparison cannot establish.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a single before/after comparison cannot establish model-version drift, matching the definition."
   },
   "modelresponse": {
    "evidence_quote": "each returns a ModelResponse holding the compaction part",
@@ -44530,6 +44608,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "new-baseline": {
+   "generated_at": "2026-12-08T09:30:00-05:00",
+   "input_hash": "ac3b7c65e510378f",
+   "model": "inkling-2-mini",
+   "name": "new baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "nightly-run": {
    "evidence_quote": "keep unstable cases in the nightly run",
    "generated_at": "2026-12-05T15:40:39-05:00",
@@ -44544,6 +44636,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states unstable cases stay in nightly run and cases promote to PR slice once steady."
+  },
+  "nist": {
+   "evidence_quote": "NIST treats changes over time, fine-tuning, drift, and decay as risks needing continuing monitoring",
+   "generated_at": "2026-12-08T09:30:26-05:00",
+   "input_hash": "aeebf56d33f98b70",
+   "model": "inkling-2-mini",
+   "name": "NIST",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "NIST is an organization that treats changes over time, fine-tuning, drift, and decay as risks needing continuing monitoring.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states NIST treats changes over time, fine-tuning, drift, and decay as risks needing continuing monitoring."
   },
   "nist-sp-800-53": {
    "evidence_quote": "and NIST SP 800-53 compliance mapping",
@@ -46631,6 +46738,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states outcome grading rewards what the agent achieves, not how it gets there."
   },
+  "outcome-level-drift": {
+   "evidence_quote": "it identifies outcome-level drift and its limits, not the vendor's internal cause",
+   "generated_at": "2026-12-08T09:30:26-05:00",
+   "input_hash": "acbaf1f1e239f0ee",
+   "model": "inkling-2-mini",
+   "name": "outcome-level drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "Outcome-level drift is the level at which the audit stops: whether the distribution of outcomes on the workflow's tasks changed, where, and whether it crosses a defensible use threshold, without proving the vendor's internal cause.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the method stops at outcome-level drift, identifying outcome changes and limits, not the vendor's internal cause."
+  },
   "outcome-level-evals": {
    "evidence_quote": "Outcome-level evals can only flag whether the task finished",
    "generated_at": "2026-12-06T02:40:16-05:00",
@@ -47339,6 +47461,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines them as judge-prompt comparisons on same traces tested with McNemar's test via discordant pairs."
   },
+  "paired-re-test": {
+   "evidence_quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation.",
+   "generated_at": "2026-12-08T09:30:26-05:00",
+   "input_hash": "f3d5f588af252be6",
+   "model": "inkling-2-mini",
+   "name": "paired re-test",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
+   ],
+   "text": "A paired re-test is an audit on a frozen set, not a fresh evaluation: repeat calls per task, summarize each task as a majority pass or rate, and compare the same tasks before and after, treating the task as the analytical unit.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a frozen-set audit with repeated calls, majority/rate summaries, before-after comparison, task as unit."
+  },
   "paired-regret": {
    "candidate": "Paired regret is the analysis method that ranks criteria by paired directional regret.",
    "evidence_quote": "rank criteria by paired directional regret",
@@ -47384,6 +47521,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it separates real deltas from noise, matching the definition."
+  },
+  "paired-task-level-differences": {
+   "evidence_quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
+   "generated_at": "2026-12-08T09:30:26-05:00",
+   "input_hash": "fd4862308deb425a",
+   "model": "inkling-2-mini",
+   "name": "paired task-level differences",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "Paired task-level differences are the task-level comparisons used for paired inference, with answers resampled and tasks sized around power and the smallest meaningful difference.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage supports resampling answers, paired inference on task-level differences, and sizing around power and smallest meaningful difference."
   },
   "paired-trials": {
    "evidence_quote": "the fix is paired trials and fresh state-bound receipts on the exact tree",
@@ -49365,6 +49517,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe pinning constraints, model identifiers, rubrics, decoding settings and order policies fixed or re-injected."
+  },
+  "pinning-discipline": {
+   "evidence_quote": "the judge is a new instrument on every vendor refresh",
+   "generated_at": "2026-12-08T09:30:49-05:00",
+   "input_hash": "f3c841a0859bc36d",
+   "model": "inkling-2-mini",
+   "name": "pinning discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
+   ],
+   "text": "Pinning discipline is the practice of treating the judge as a new instrument on every vendor refresh and re-checking it weekly on the same traces; it leaves the release rule open.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the judge is a new instrument on each vendor refresh, is re-checked weekly on same traces, and leaves the release rule open."
   },
   "pipeline-validation": {
    "evidence_quote": "feature/schema drift is best caught by pipeline validation",
@@ -56077,6 +56244,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state release gates are binary, block promotion, consume statistical consistency and calibrated judgment, and need Pass^k and cost per successful task rather than one green run."
   },
+  "release-rule": {
+   "evidence_quote": "The release rule is registered before any number moves",
+   "generated_at": "2026-12-08T09:30:49-05:00",
+   "input_hash": "14ae653ca400afc0",
+   "model": "inkling-2-mini",
+   "name": "release rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
+   ],
+   "text": "A release rule is a pre-registered standard that names the smallest meaningful difference, the maximum critical failures, and the rollback trigger before any number moves.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the release rule is registered before any number moves and names smallest meaningful difference, maximum critical failures, and rollback trigger."
+  },
   "relevance": {
    "evidence_quote": "Relevance measures whether a passage matches the query",
    "generated_at": "2026-12-06T08:20:02-05:00",
@@ -58152,6 +58334,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states summaries of quality, cost, and latency tradeoffs per model configuration feed production-test recommendations per call type."
   },
+  "rollback-trigger": {
+   "generated_at": "2026-12-08T09:30:49-05:00",
+   "input_hash": "1ac9032d2d974889",
+   "model": "inkling-2-mini",
+   "name": "rollback trigger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "rolling-stratified-sample": {
    "evidence_quote": "rolling representative cases whose stratified allocation floors rare but consequential strata",
    "generated_at": "2026-12-04T15:32:49-05:00",
@@ -58514,6 +58710,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe a judge whose prompt/criteria are calibrated against workflow outcomes, scored by Scott's chance-corrected pi."
+  },
+  "rubric-recalibration": {
+   "evidence_quote": "a judge conflict pauses the decision and sends it back for rubric recalibration before anything ships",
+   "generated_at": "2026-12-08T09:30:49-05:00",
+   "input_hash": "98ebcd9491922729",
+   "model": "inkling-2-mini",
+   "name": "rubric recalibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
+   ],
+   "text": "Rubric recalibration is the step that sends a decision back for recalibration of the rubric when a judge conflict occurs, before anything ships.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a judge conflict pauses the decision and sends it back for rubric recalibration before anything ships."
   },
   "rubric-rewording": {
    "evidence_quote": "no rubric rewording helped across months of attempts",
@@ -63185,6 +63396,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states locally hosted, fine-tuned guardrail models executed in parallel with in-memory vector search instead of large general-purpose LLMs, reducing latency and inference cost."
   },
+  "smallest-meaningful-difference": {
+   "evidence_quote": "sizing tasks around power and the smallest meaningful difference",
+   "generated_at": "2026-12-08T09:31:05-05:00",
+   "input_hash": "e48051faa91e17b4",
+   "model": "inkling-2-mini",
+   "name": "smallest meaningful difference",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "The smallest meaningful difference is a measure used to size tasks around power and to define the release rule before seeing a new result.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages say tasks are sized around power and the smallest meaningful difference, and it is defined before seeing the new result."
+  },
   "sme-refinement": {
    "evidence_quote": "SME refinement pushes an LLM judge's accuracy from 70% to 94%",
    "generated_at": "2026-12-05T08:43:17-05:00",
@@ -67490,6 +67716,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes short-lived, task-scoped, tool-boundary-enforced credentials minted at dispatch, expiring with the task, bound to a harness-held proof key, unreplayable and never received by the model."
+  },
+  "task-set": {
+   "evidence_quote": "freeze a task set that mirrors the workflow",
+   "generated_at": "2026-12-08T09:31:05-05:00",
+   "input_hash": "b16572fa6032f33b",
+   "model": "inkling-2-mini",
+   "name": "task set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "A task set is a frozen set of tasks drawn from real work that mirrors the workflow, used to compare the same tasks before and after an AI call.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a frozen task set drawn from real work/mirroring the workflow, compared before and after an AI call."
   },
   "task-shape": {
    "evidence_quote": "the boundary is set by the task shape and the measured baseline, not by a default agent count",
@@ -73031,6 +73272,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only states that vendor lock-in is a real risk; it does not say what vendor lock-in is."
   },
+  "vendor-refresh": {
+   "evidence_quote": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline",
+   "generated_at": "2026-12-08T09:31:05-05:00",
+   "input_hash": "7ae6e4db28c2485b",
+   "model": "inkling-2-mini",
+   "name": "vendor refresh",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
+   ],
+   "text": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states verbatim that a vendor refresh is a pre-registered re-audit trigger, not a new baseline."
+  },
   "vendor-s-headline": {
    "generated_at": "2026-12-04T16:11:59-05:00",
    "input_hash": "dc2713f2f63a84b3",
@@ -73597,6 +73853,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists it as an engineering practice of versioning/binding prompts with model and tool-schema versions."
+  },
+  "version-number": {
+   "evidence_quote": "The version number is a trigger for review, not evidence of drift.",
+   "generated_at": "2026-12-08T09:31:05-05:00",
+   "input_hash": "0780c176063d1b44",
+   "model": "inkling-2-mini",
+   "name": "version number",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "A version number is a trigger for review, not evidence of drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states verbatim that the version number is a trigger for review, not evidence of drift."
   },
   "versioned-baseline": {
    "evidence_quote": "a versioned baseline that is run alongside the current set",
@@ -74333,6 +74604,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "wejot-drift-audit-guide": {
+   "evidence_quote": "treats an AI call after a vendor upgrade as an experiment: freeze a task set that mirrors the workflow",
+   "generated_at": "2026-12-08T09:31:21-05:00",
+   "input_hash": "cd220c2106811759",
+   "model": "inkling-2-mini",
+   "name": "WeJot drift audit guide",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "WeJot drift audit guide is a method for checking AI calls after a vendor upgrade: it freezes a workflow-mirroring task set, repeats calls on each task, compares the same tasks before and after, and judges average quality and critical failures separately.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the guide treats post-upgrade AI calls as experiments: frozen workflow-mirroring tasks, repeated calls, before/after comparison, separate average quality and critical-failure decisions."
   },
   "wen-et-al.": {
    "evidence_quote": "Wen et al. (2024) documented U-Sophistry: RLHF improves human approval without correctness",
@@ -75486,5 +75772,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T08:25:48-05:00"
+ "updated_at": "2026-12-08T09:31:27-05:00"
 }

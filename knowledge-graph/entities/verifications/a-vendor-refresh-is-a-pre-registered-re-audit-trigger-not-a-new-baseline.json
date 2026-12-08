@@ -1,0 +1,78 @@
+{
+ "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1096,
+ "completion_tokens": 997,
+ "reasoning_tokens": 674,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.8,
+ "completion_tokens_all": 997,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "vendor refresh",
+   "relation": "contrasts_with",
+   "target": "new baseline",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts vendor refresh with \"not a new baseline.\""
+  },
+  {
+   "id": 1,
+   "source": "paired re-test",
+   "relation": "uses",
+   "target": "frozen set",
+   "verdict": "supported",
+   "reason": "Quote says the paired re-test is \"on the frozen set.\""
+  },
+  {
+   "id": 2,
+   "source": "pinning discipline",
+   "relation": "depends_on",
+   "target": "judge",
+   "verdict": "co_mention",
+   "reason": "Judge is mentioned, but no dependency of pinning discipline on judge is asserted."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "uses",
+   "target": "rubric recalibration",
+   "verdict": "co_mention",
+   "reason": "Judge conflict is sent back for rubric recalibration; judge does not use it."
+  },
+  {
+   "id": 4,
+   "source": "release rule",
+   "relation": "uses",
+   "target": "critical failures",
+   "verdict": "supported",
+   "reason": "Release rule names \"the maximum critical failures\" as part of it."
+  },
+  {
+   "id": 5,
+   "source": "release rule",
+   "relation": "uses",
+   "target": "rollback trigger",
+   "verdict": "supported",
+   "reason": "Release rule names \"the rollback trigger\" as part of it."
+  },
+  {
+   "id": 6,
+   "source": "average quality",
+   "relation": "contrasts_with",
+   "target": "critical failures",
+   "verdict": "supported",
+   "reason": "Triage reads average quality and critical failures separately."
+  },
+  {
+   "id": 7,
+   "source": "vendor refresh",
+   "relation": "uses",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Judge is a new instrument on every vendor refresh."
+  }
+ ]
+}

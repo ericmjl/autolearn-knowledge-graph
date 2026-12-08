@@ -1,0 +1,130 @@
+{
+ "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f706d9c6cd2b218e",
+ "extracted_at": "2026-12-08T09:15:32-05:00",
+ "prompt_tokens": 1726,
+ "completion_tokens": 6293,
+ "reasoning_tokens": 5429,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.0,
+ "completion_tokens_all": 6293,
+ "entities": [
+  {
+   "name": "WeJot drift audit guide",
+   "type": "Method",
+   "quote": "The WeJot drift audit guide treats an AI call after a vendor upgrade as an experiment: freeze a task set that mirrors the workflow"
+  },
+  {
+   "name": "task set",
+   "type": "Concept",
+   "quote": "The WeJot drift audit guide treats an AI call after a vendor upgrade as an experiment: freeze a task set that mirrors the workflow"
+  },
+  {
+   "name": "paired task-level differences",
+   "type": "Method",
+   "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference."
+  },
+  {
+   "name": "Miller",
+   "type": "Person",
+   "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference."
+  },
+  {
+   "name": "smallest meaningful difference",
+   "type": "Metric",
+   "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference."
+  },
+  {
+   "name": "average quality",
+   "type": "Concept",
+   "quote": "Decide on average quality and critical failures separately."
+  },
+  {
+   "name": "critical failures",
+   "type": "Concept",
+   "quote": "Decide on average quality and critical failures separately."
+  },
+  {
+   "name": "NIST",
+   "type": "Organization",
+   "quote": "NIST treats changes over time, fine-tuning, drift, and decay as risks needing continuing monitoring"
+  },
+  {
+   "name": "outcome-level drift",
+   "type": "Concept",
+   "quote": "The method stops at outcome-level drift."
+  },
+  {
+   "name": "version number",
+   "type": "Concept",
+   "quote": "The version number is a trigger for review, not evidence of drift."
+  },
+  {
+   "name": "model-version drift",
+   "type": "Concept",
+   "quote": "A single before/after comparison cannot establish model-version drift."
+  },
+  {
+   "name": "Biderman et al.",
+   "type": "Paper",
+   "quote": "Biderman et al. document how sensitive results are to evaluation setup, even prompt whitespace"
+  }
+ ],
+ "relations": [
+  {
+   "source": "WeJot drift audit guide",
+   "relation": "uses",
+   "target": "task set",
+   "quote": "The WeJot drift audit guide treats an AI call after a vendor upgrade as an experiment: freeze a task set that mirrors the workflow",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the guide freezes a task set mirroring the workflow.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "paired task-level differences",
+   "relation": "proposed_by",
+   "target": "Miller",
+   "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
+   "verifier": "supported",
+   "verifier_reason": "Miller argues for inference on paired task-level differences."
+  },
+  {
+   "source": "average quality",
+   "relation": "contrasts_with",
+   "target": "critical failures",
+   "quote": "Decide on average quality and critical failures separately.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says decide average quality and critical failures separately."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [
+  {
+   "source": "paired task-level differences",
+   "relation": "proposed_by",
+   "target": "Miller"
+  }
+ ],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Miller",
+   "relation": "uses",
+   "target": "smallest meaningful difference",
+   "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
+   "verifier": "supported",
+   "verifier_reason": "Miller argues for sizing tasks around power and the smallest meaningful difference.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

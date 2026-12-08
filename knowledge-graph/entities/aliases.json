@@ -29933,6 +29933,126 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "vendor-refresh": {
+   "name": "vendor refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "new-baseline": {
+   "name": "new baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-set": {
+   "name": "frozen set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-re-test": {
+   "name": "paired re-test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinning-discipline": {
+   "name": "pinning discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric-recalibration": {
+   "name": "rubric recalibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "release-rule": {
+   "name": "release rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critical-failures": {
+   "name": "critical failures",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-quality": {
+   "name": "average quality",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rollback-trigger": {
+   "name": "rollback trigger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wejot-drift-audit-guide": {
+   "name": "WeJot drift audit guide",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-set": {
+   "name": "task set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-task-level-differences": {
+   "name": "paired task-level differences",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "miller": {
+   "name": "Miller",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smallest-meaningful-difference": {
+   "name": "smallest meaningful difference",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nist": {
+   "name": "NIST",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-level-drift": {
+   "name": "outcome-level drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "version-number": {
+   "name": "version number",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-version-drift": {
+   "name": "model-version drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "biderman-et-al.": {
+   "name": "Biderman et al.",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -42708,6 +42828,86 @@
    "string": 0.929,
    "cosine": 0.766,
    "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "new baseline",
+   "b": "re-baseline",
+   "b_id": "re-baseline",
+   "string": 0.87,
+   "cosine": 0.87,
+   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen set",
+   "b": "frozen subset",
+   "b_id": "frozen-subset",
+   "string": 0.87,
+   "cosine": 0.868,
+   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rubric recalibration",
+   "b": "recalibration",
+   "b_id": "recalibration",
+   "string": 0.788,
+   "cosine": 0.887,
+   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "release rule",
+   "b": "Release gate",
+   "b_id": "release-gate",
+   "string": 0.75,
+   "cosine": 0.804,
+   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task set",
+   "b": "task suite",
+   "b_id": "task-suite",
+   "string": 0.778,
+   "cosine": 0.842,
+   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "outcome-level drift",
+   "b": "outcome-level evals",
+   "b_id": "outcome-level-evals",
+   "string": 0.757,
+   "cosine": 0.814,
+   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model-version drift",
+   "b": "harness version drift",
+   "b_id": "harness-version-drift",
+   "string": 0.75,
+   "cosine": 0.817,
+   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Biderman et al.",
+   "b": "Norman et al.",
+   "b_id": "norman-et-al.",
+   "string": 0.786,
+   "cosine": 0.774,
+   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

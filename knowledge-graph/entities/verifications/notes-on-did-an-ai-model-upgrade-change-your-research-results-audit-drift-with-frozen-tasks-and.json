@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 981,
+ "completion_tokens": 661,
+ "reasoning_tokens": 504,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.6,
+ "completion_tokens_all": 661,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "WeJot drift audit guide",
+   "relation": "uses",
+   "target": "task set",
+   "verdict": "supported",
+   "reason": "Quote says the guide freezes a task set mirroring the workflow."
+  },
+  {
+   "id": 1,
+   "source": "paired task-level differences",
+   "relation": "proposed_by",
+   "target": "Miller",
+   "verdict": "supported",
+   "reason": "Miller argues for inference on paired task-level differences."
+  },
+  {
+   "id": 2,
+   "source": "Miller",
+   "relation": "uses",
+   "target": "smallest meaningful difference",
+   "verdict": "supported",
+   "reason": "Miller argues for sizing tasks around power and the smallest meaningful difference."
+  },
+  {
+   "id": 3,
+   "source": "average quality",
+   "relation": "contrasts_with",
+   "target": "critical failures",
+   "verdict": "supported",
+   "reason": "Quote says decide average quality and critical failures separately."
+  }
+ ]
+}

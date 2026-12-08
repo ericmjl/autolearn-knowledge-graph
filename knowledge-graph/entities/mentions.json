@@ -1512,6 +1512,105 @@
   "how": "alias"
  },
  {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "vendor refresh",
+  "type": "Concept",
+  "quote": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline",
+  "id": "vendor-refresh",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "new baseline",
+  "type": "Concept",
+  "quote": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline",
+  "id": "new-baseline",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "frozen set",
+  "type": "Concept",
+  "quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation.",
+  "id": "frozen-set",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "paired re-test",
+  "type": "Method",
+  "quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation.",
+  "id": "paired-re-test",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Tool",
+  "quote": "the judge is a new instrument on every vendor refresh",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "pinning discipline",
+  "type": "Concept",
+  "quote": "The pinning discipline comes from the sampled gate note: the judge is a new instrument on every vendor refresh",
+  "id": "pinning-discipline",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "rubric recalibration",
+  "type": "Method",
+  "quote": "a judge conflict pauses the decision and sends it back for rubric recalibration before anything ships",
+  "id": "rubric-recalibration",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "release rule",
+  "type": "Concept",
+  "quote": "The release rule is registered before any number moves",
+  "id": "release-rule",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "critical failures",
+  "type": "Metric",
+  "quote": "a stable average with rising critical failures stops automated use in those contexts",
+  "id": "critical-failures",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "average quality",
+  "type": "Metric",
+  "quote": "The triage reads average quality and critical failures separately",
+  "id": "average-quality",
+  "how": "new"
+ },
+ {
+  "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+  "kind": "evergreen",
+  "surface": "rollback trigger",
+  "type": "Concept",
+  "quote": "The release rule is registered before any number moves, naming the smallest meaningful difference, the maximum critical failures, and the rollback trigger.",
+  "id": "rollback-trigger",
+  "how": "new"
+ },
+ {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
   "kind": "evergreen",
   "surface": "written signal hierarchy",
@@ -22992,7 +23091,7 @@
   "type": "Method",
   "quote": "the n-gram detector caught 100% of exact duplicates",
   "id": "n-gram-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
@@ -23001,7 +23100,7 @@
   "type": "Method",
   "quote": "an order-insensitive Jaccard word-set detector reached 100% recall on exact, reorder, and synonym pairs",
   "id": "jaccard-word-set-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
@@ -23010,7 +23109,7 @@
   "type": "Method",
   "quote": "Microsoft Phi-1 developers switched to embedding-based retrieval for exactly this reason.",
   "id": "embedding-based-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
@@ -23019,7 +23118,7 @@
   "type": "Tool",
   "quote": "Microsoft Phi-1 switched to embedding-based retrieval because n-gram overlap cannot capture logic similarity between coding functions.",
   "id": "microsoft-phi-1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
@@ -23028,7 +23127,7 @@
   "type": "Dataset",
   "quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
   "id": "redpajama-data-1t",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
@@ -23037,7 +23136,7 @@
   "type": "Dataset",
   "quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
   "id": "starcoder-data",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
@@ -23046,7 +23145,7 @@
   "type": "Method",
   "quote": "Evasive Augmentation Learning achieved measurable benchmark score gains while remaining undetected by standard filters.",
   "id": "evasive-augmentation-learning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
@@ -27907,6 +28006,114 @@
   "quote": "On APERTUS and LLAMA the early-warning rate of both frozen and adapted probes is above one half",
   "id": "early-warning-rate",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "WeJot drift audit guide",
+  "type": "Method",
+  "quote": "The WeJot drift audit guide treats an AI call after a vendor upgrade as an experiment: freeze a task set that mirrors the workflow",
+  "id": "wejot-drift-audit-guide",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "task set",
+  "type": "Concept",
+  "quote": "The WeJot drift audit guide treats an AI call after a vendor upgrade as an experiment: freeze a task set that mirrors the workflow",
+  "id": "task-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "paired task-level differences",
+  "type": "Method",
+  "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
+  "id": "paired-task-level-differences",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "Miller",
+  "type": "Person",
+  "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
+  "id": "miller",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "smallest meaningful difference",
+  "type": "Metric",
+  "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
+  "id": "smallest-meaningful-difference",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "average quality",
+  "type": "Concept",
+  "quote": "Decide on average quality and critical failures separately.",
+  "id": "average-quality",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "critical failures",
+  "type": "Concept",
+  "quote": "Decide on average quality and critical failures separately.",
+  "id": "critical-failures",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "NIST",
+  "type": "Organization",
+  "quote": "NIST treats changes over time, fine-tuning, drift, and decay as risks needing continuing monitoring",
+  "id": "nist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "outcome-level drift",
+  "type": "Concept",
+  "quote": "The method stops at outcome-level drift.",
+  "id": "outcome-level-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "version number",
+  "type": "Concept",
+  "quote": "The version number is a trigger for review, not evidence of drift.",
+  "id": "version-number",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "model-version drift",
+  "type": "Concept",
+  "quote": "A single before/after comparison cannot establish model-version drift.",
+  "id": "model-version-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+  "kind": "source-note",
+  "surface": "Biderman et al.",
+  "type": "Paper",
+  "quote": "Biderman et al. document how sensitive results are to evaluation setup, even prompt whitespace",
+  "id": "biderman-et-al.",
+  "how": "new"
  },
  {
   "note": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
@@ -65688,7 +65895,7 @@
   "type": "Concept",
   "quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task",
   "id": "rewritten-benchmark-prompt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
@@ -65697,7 +65904,7 @@
   "type": "Concept",
   "quote": "A rewritten benchmark prompt can pass a surface-form check and still leak the task",
   "id": "surface-form-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
@@ -65706,7 +65913,7 @@
   "type": "Method",
   "quote": "Check every rewritten task against the original with substring matching plus word-set or embedding near-duplicate search",
   "id": "substring-matching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
@@ -65715,7 +65922,7 @@
   "type": "Method",
   "quote": "Check every rewritten task against the original with substring matching plus word-set or embedding near-duplicate search",
   "id": "embedding-near-duplicate-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
@@ -65724,7 +65931,7 @@
   "type": "Metric",
   "quote": "N-gram recall held at 100% for exact copies but dropped to 0% on reorders, 25-38.3% on synonym substitutions (mean ~32%), and 0% on heavy reorder-plus-synonym variants",
   "id": "n-gram-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
@@ -65733,7 +65940,7 @@
   "type": "Method",
   "quote": "An order-insensitive Jaccard word-set check reached 100% on exact, reorder and synonym pairs but fell to 50-73.3% (mean ~64%) on heavy variants.",
   "id": "jaccard-word-set-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
@@ -65769,7 +65976,7 @@
   "type": "Person",
   "quote": "Yang et al. reported that a 13B-parameter model trained on rephrased benchmark items scored on par with GPT-4",
   "id": "yang-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
@@ -65778,7 +65985,7 @@
   "type": "Concept",
   "quote": "decontamination lives on both sides",
   "id": "decontamination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "surveys-overstate-ai-productivity-because-they-measure-speed-not-value",
