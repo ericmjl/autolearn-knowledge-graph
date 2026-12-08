@@ -2218,6 +2218,13 @@
   "publication": "Karim Bhalwani",
   "date": "2026-03-01"
  },
+ "the-enterprise-guide-to-securing-coding-agents": {
+  "title": "The enterprise guide to securing coding agents",
+  "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+  "authors": "",
+  "publication": "Anthropic",
+  "date": "2026-11-23"
+ },
  "the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want": {
   "title": "The Eval Automation Trap: When Your Pipeline Drifts Away From What Users Actually Want - TianPan.co",
   "url": "https://tianpan.co/blog/2026/05/02/eval-automation-trap-pipeline-drift-human-judgment",
