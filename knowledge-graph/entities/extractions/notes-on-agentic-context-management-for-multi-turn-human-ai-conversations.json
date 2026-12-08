@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "77a5e32d91f19cc6",
+ "extracted_at": "2026-12-08T04:11:26-05:00",
+ "prompt_tokens": 1757,
+ "completion_tokens": 4281,
+ "reasoning_tokens": 2786,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.4,
+ "completion_tokens_all": 4281,
+ "entities": [
+  {
+   "name": "Context pollution",
+   "type": "Concept",
+   "quote": "Context pollution anchors later turns on early misreads. The model's own earlier outputs stay in context and anchor later turns, so an early misreading of the user's intent can persist after the user corrects it."
+  },
+  {
+   "name": "Assistant omission",
+   "type": "Method",
+   "quote": "Assistant omission (AO) removes that pollution by dropping every assistant message, but it fails when the interaction is referential"
+  },
+  {
+   "name": "Agentic Conversation Context Curation",
+   "type": "Method",
+   "quote": "The authors propose Agentic Conversation Context Curation (AC3), a training-free method in which a separate analyzer consolidates the task specification from the user's messages alone"
+  },
+  {
+   "name": "Lost in Conversation",
+   "type": "Dataset",
+   "quote": "On Lost in Conversation, where AO is an oracle by construction, AC3 closes 55-84% of the gap between full context and AO on three of four tasks and exceeds AO on the fourth."
+  },
+  {
+   "name": "WildChat",
+   "type": "Dataset",
+   "quote": "On real WildChat conversations, a GPT-5-mini judge prefers AC3's next turn over both full context and AO in every configuration of the main table; CollabLLM results are mixed."
+  },
+  {
+   "name": "tau2-bench",
+   "type": "Dataset",
+   "quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model; AC3 does not collapse, though it falls slightly behind full context."
+  },
+  {
+   "name": "GPT-5-mini",
+   "type": "Tool",
+   "quote": "On real WildChat conversations, a GPT-5-mini judge prefers AC3's next turn over both full context and AO in every configuration of the main table; CollabLLM results are mixed."
+  },
+  {
+   "name": "Reset",
+   "type": "Method",
+   "quote": "Reset is not span-selective. Detector studies show that Reset removes injected pollution but is not span-selective; the gain comes from rebuilding the specification."
+  },
+  {
+   "name": "Faithful history summaries",
+   "type": "Method",
+   "quote": "Faithful history summaries do not reproduce AC3's gain. An LLM that faithfully summarizes the history does not reproduce the gain even with more compute."
+  }
+ ],
+ "relations": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agentic Conversation Context Curation",
+    "relation": "improves_on",
+    "target": "Assistant omission",
+    "quote": "AC3 closes 55-84% of the gap between full context and AO on three of four tasks and exceeds AO on the fourth."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agentic Conversation Context Curation",
+    "relation": "evaluated_on",
+    "target": "Lost in Conversation",
+    "quote": "On Lost in Conversation, where AO is an oracle by construction, AC3 closes 55-84% of the gap between full context and AO on three of four tasks and exceeds AO on the fourth."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agentic Conversation Context Curation",
+    "relation": "evaluated_on",
+    "target": "WildChat",
+    "quote": "On real WildChat conversations, a GPT-5-mini judge prefers AC3's next turn over both full context and AO in every configuration of the main table; CollabLLM results are mixed."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Agentic Conversation Context Curation",
+    "relation": "evaluated_on",
+    "target": "tau2-bench",
+    "quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model; AC3 does not collapse, though it falls slightly behind full context."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Assistant omission",
+    "relation": "evaluated_on",
+    "target": "Lost in Conversation",
+    "quote": "On Lost in Conversation, where AO is an oracle by construction, AC3 closes 55-84% of the gap between full context and AO on three of four tasks and exceeds AO on the fourth."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Assistant omission",
+    "relation": "evaluated_on",
+    "target": "tau2-bench",
+    "quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model; AC3 does not collapse, though it falls slightly behind full context."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Assistant omission",
+    "relation": "contrasts_with",
+    "target": "Agentic Conversation Context Curation",
+    "quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model; AC3 does not collapse, though it falls slightly behind full context."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Faithful history summaries",
+    "relation": "contrasts_with",
+    "target": "Agentic Conversation Context Curation",
+    "quote": "Faithful history summaries do not reproduce AC3's gain. An LLM that faithfully summarizes the history does not reproduce the gain even with more compute."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

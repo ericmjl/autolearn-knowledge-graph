@@ -1,0 +1,152 @@
+{
+ "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "21120eb80bbe3b00",
+ "extracted_at": "2026-12-08T04:11:55-05:00",
+ "prompt_tokens": 1466,
+ "completion_tokens": 6184,
+ "reasoning_tokens": 5120,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 142.7,
+ "completion_tokens_all": 6184,
+ "entities": [
+  {
+   "name": "rebuild method",
+   "type": "Method",
+   "quote": "the rebuild method closes 55-84% of the gap"
+  },
+  {
+   "name": "raw context clearing",
+   "type": "Method",
+   "quote": "Raw context clearing clears too much"
+  },
+  {
+   "name": "assistant omission",
+   "type": "Method",
+   "quote": "assistant omission collapses to 0%"
+  },
+  {
+   "name": "faithful summarizer",
+   "type": "Method",
+   "quote": "a faithful summarizer over the same history"
+  },
+  {
+   "name": "clip-context management",
+   "type": "Method",
+   "quote": "clip-context management lifts the average"
+  },
+  {
+   "name": "sliding windows",
+   "type": "Method",
+   "quote": "64.9% for sliding windows"
+  },
+  {
+   "name": "long context",
+   "type": "Method",
+   "quote": "54.4% for long context"
+  },
+  {
+   "name": "Lost in Conversation",
+   "type": "Dataset",
+   "quote": "On Lost in Conversation"
+  },
+  {
+   "name": "tau2-bench",
+   "type": "Dataset",
+   "quote": "In stateful tool use, tau2-bench"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "68.9% on Qwen3-8B"
+  },
+  {
+   "name": "referential load",
+   "type": "Concept",
+   "quote": "by referential load"
+  },
+  {
+   "name": "window size",
+   "type": "Concept",
+   "quote": "not by window size"
+  }
+ ],
+ "relations": [
+  {
+   "source": "rebuild method",
+   "relation": "evaluated_on",
+   "target": "Lost in Conversation",
+   "quote": "On Lost in Conversation, the rebuild method closes 55-84% of the gap between full context and assistant omission on three of four tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places rebuild method results on Lost in Conversation."
+  },
+  {
+   "source": "rebuild method",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "In stateful tool use, tau2-bench, assistant omission collapses to 0% on every model, while the rebuild method does not collapse",
+   "verifier": "supported",
+   "verifier_reason": "Quote situates rebuild method performance within tau2-bench stateful tool use."
+  },
+  {
+   "source": "rebuild method",
+   "relation": "improves_on",
+   "target": "assistant omission",
+   "quote": "the rebuild method closes 55-84% of the gap between full context and assistant omission on three of four tasks and exceeds assistant omission on the fourth",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rebuild method closes gap and exceeds assistant omission."
+  },
+  {
+   "source": "rebuild method",
+   "relation": "contrasts_with",
+   "target": "faithful summarizer",
+   "quote": "the rebuild method closes 55-84% of the gap between full context and assistant omission on three of four tasks and exceeds assistant omission on the fourth; a faithful summarizer over the same history does not reproduce the gain even with more compute",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets rebuild method against faithful summarizer, which fails to reproduce gain."
+  },
+  {
+   "source": "clip-context management",
+   "relation": "improves_on",
+   "target": "sliding windows",
+   "quote": "clip-context management lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows",
+   "verifier": "supported",
+   "verifier_reason": "68.9% vs 64.9% for sliding windows shows improvement."
+  },
+  {
+   "source": "clip-context management",
+   "relation": "improves_on",
+   "target": "long context",
+   "quote": "clip-context management lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context",
+   "verifier": "supported",
+   "verifier_reason": "68.9% vs 54.4% for long context shows improvement."
+  },
+  {
+   "source": "assistant omission",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "In stateful tool use, tau2-bench, assistant omission collapses to 0% on every model",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports assistant omission collapse on tau2-bench."
+  },
+  {
+   "source": "referential load",
+   "relation": "contrasts_with",
+   "target": "window size",
+   "quote": "Set the retention strategy by referential load, not by window size",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts referential load with window size as retention basis."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

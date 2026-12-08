@@ -1,0 +1,78 @@
+{
+ "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1234,
+ "completion_tokens": 672,
+ "reasoning_tokens": 343,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.9,
+ "completion_tokens_all": 672,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "rebuild method",
+   "relation": "evaluated_on",
+   "target": "Lost in Conversation",
+   "verdict": "supported",
+   "reason": "Quote explicitly places rebuild method results on Lost in Conversation."
+  },
+  {
+   "id": 1,
+   "source": "rebuild method",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "verdict": "supported",
+   "reason": "Quote situates rebuild method performance within tau2-bench stateful tool use."
+  },
+  {
+   "id": 2,
+   "source": "rebuild method",
+   "relation": "improves_on",
+   "target": "assistant omission",
+   "verdict": "supported",
+   "reason": "Quote says rebuild method closes gap and exceeds assistant omission."
+  },
+  {
+   "id": 3,
+   "source": "rebuild method",
+   "relation": "contrasts_with",
+   "target": "faithful summarizer",
+   "verdict": "supported",
+   "reason": "Quote sets rebuild method against faithful summarizer, which fails to reproduce gain."
+  },
+  {
+   "id": 4,
+   "source": "clip-context management",
+   "relation": "improves_on",
+   "target": "sliding windows",
+   "verdict": "supported",
+   "reason": "68.9% vs 64.9% for sliding windows shows improvement."
+  },
+  {
+   "id": 5,
+   "source": "clip-context management",
+   "relation": "improves_on",
+   "target": "long context",
+   "verdict": "supported",
+   "reason": "68.9% vs 54.4% for long context shows improvement."
+  },
+  {
+   "id": 6,
+   "source": "assistant omission",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "verdict": "supported",
+   "reason": "Quote reports assistant omission collapse on tau2-bench."
+  },
+  {
+   "id": 7,
+   "source": "referential load",
+   "relation": "contrasts_with",
+   "target": "window size",
+   "verdict": "supported",
+   "reason": "Quote contrasts referential load with window size as retention basis."
+  }
+ ]
+}

@@ -14122,7 +14122,9 @@
   "tau-2-bench": {
    "name": "tau^2-bench",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "tau2-bench"
+   ],
    "status": "auto"
   },
   "simulatorarena": {
@@ -29576,6 +29578,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "assistant-omission": {
+   "name": "Assistant omission",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-conversation-context-curation": {
+   "name": "Agentic Conversation Context Curation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lost-in-conversation": {
+   "name": "Lost in Conversation",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reset": {
+   "name": "Reset",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "faithful-history-summaries": {
+   "name": "Faithful history summaries",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rebuild-method": {
+   "name": "rebuild method",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-context-clearing": {
+   "name": "raw context clearing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "faithful-summarizer": {
+   "name": "faithful summarizer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "referential-load": {
+   "name": "referential load",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "window-size": {
+   "name": "window size",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -42151,6 +42213,36 @@
    "string": 0.865,
    "cosine": 0.781,
    "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Reset",
+   "b": "EST",
+   "b_id": "est",
+   "string": 0.75,
+   "cosine": 0.69,
+   "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "faithful summarizer",
+   "b": "Faithful history summaries",
+   "b_id": "faithful-history-summaries",
+   "string": 0.773,
+   "cosine": 0.838,
+   "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "window size",
+   "b": "window",
+   "b_id": "window",
+   "string": 0.706,
+   "cosine": 0.861,
+   "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

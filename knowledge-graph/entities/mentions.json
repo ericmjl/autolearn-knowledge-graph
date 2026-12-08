@@ -8682,7 +8682,7 @@
   "type": "Concept",
   "quote": "A judge calibration report is only as honest as the two slices it ships.",
   "id": "calibration-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
@@ -8691,7 +8691,7 @@
   "type": "Concept",
   "quote": "The disagreement-enriched cut concentrates labels where the failure mode lives",
   "id": "disagreement-enriched-cut",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
@@ -8700,7 +8700,7 @@
   "type": "Concept",
   "quote": "the uniform random spot-check measures the judge on typical traffic",
   "id": "uniform-random-spot-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
@@ -8727,7 +8727,7 @@
   "type": "Concept",
   "quote": "the deployed judge's Grade-Hallucination mechanism over-flags 77.1% of human-faithful cases",
   "id": "grade-hallucination-mechanism",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
@@ -8736,7 +8736,7 @@
   "type": "Tool",
   "quote": "reweighting the Qwen-raw 84.3% faithful rate to 90.6%",
   "id": "qwen-raw",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
@@ -8745,7 +8745,7 @@
   "type": "Concept",
   "quote": "A third slice, the 382-question active-sampled adjudication, answers the head-to-head question",
   "id": "active-sampled-adjudication",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
@@ -8754,7 +8754,7 @@
   "type": "Concept",
   "quote": "the natural-distribution holdout cannot certify what it cannot see",
   "id": "natural-distribution-holdout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
@@ -8763,7 +8763,7 @@
   "type": "Concept",
   "quote": "abstention share stays the canary for that gap",
   "id": "abstention-share",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change",
@@ -19539,6 +19539,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "Context pollution",
+  "type": "Concept",
+  "quote": "Context pollution anchors later turns on early misreads. The model's own earlier outputs stay in context and anchor later turns, so an early misreading of the user's intent can persist after the user corrects it.",
+  "id": "context-pollution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "Assistant omission",
+  "type": "Method",
+  "quote": "Assistant omission (AO) removes that pollution by dropping every assistant message, but it fails when the interaction is referential",
+  "id": "assistant-omission",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "Agentic Conversation Context Curation",
+  "type": "Method",
+  "quote": "The authors propose Agentic Conversation Context Curation (AC3), a training-free method in which a separate analyzer consolidates the task specification from the user's messages alone",
+  "id": "agentic-conversation-context-curation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "Lost in Conversation",
+  "type": "Dataset",
+  "quote": "On Lost in Conversation, where AO is an oracle by construction, AC3 closes 55-84% of the gap between full context and AO on three of four tasks and exceeds AO on the fourth.",
+  "id": "lost-in-conversation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "WildChat",
+  "type": "Dataset",
+  "quote": "On real WildChat conversations, a GPT-5-mini judge prefers AC3's next turn over both full context and AO in every configuration of the main table; CollabLLM results are mixed.",
+  "id": "wildchat",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "tau2-bench",
+  "type": "Dataset",
+  "quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model; AC3 does not collapse, though it falls slightly behind full context.",
+  "id": "tau-2-bench",
+  "how": "auto-merge string=0.95 cos=0.94"
+ },
+ {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "GPT-5-mini",
+  "type": "Tool",
+  "quote": "On real WildChat conversations, a GPT-5-mini judge prefers AC3's next turn over both full context and AO in every configuration of the main table; CollabLLM results are mixed.",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "Reset",
+  "type": "Method",
+  "quote": "Reset is not span-selective. Detector studies show that Reset removes injected pollution but is not span-selective; the gain comes from rebuilding the specification.",
+  "id": "reset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+  "kind": "source-note",
+  "surface": "Faithful history summaries",
+  "type": "Method",
+  "quote": "Faithful history summaries do not reproduce AC3's gain. An LLM that faithfully summarizes the history does not reproduce the gain even with more compute.",
+  "id": "faithful-history-summaries",
+  "how": "new"
+ },
+ {
   "note": "notes-on-agentic-misalignment-in-summer-2026",
   "kind": "source-note",
   "surface": "Anthropic",
@@ -21840,7 +21921,7 @@
   "type": "Tool",
   "quote": "versus Claude Opus 4.7's 0.71 [0.57, 0.83]",
   "id": "claude-opus-4.7",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -21849,7 +21930,7 @@
   "type": "Tool",
   "quote": "Pairing the production gpt-4o-mini with gpt-5.4-mini dropped kappa to 0.57",
   "id": "gpt-5-mini",
-  "how": "auto-merge string=0.91 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -21858,7 +21939,7 @@
   "type": "Concept",
   "quote": "almost all via a single mechanism they call Grade-Hallucination",
   "id": "grade-hallucination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -21876,7 +21957,7 @@
   "type": "Dataset",
   "quote": "flags 25.5% of BIRD-financial's expert-authored gold SQLs",
   "id": "bird-financial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -21885,7 +21966,7 @@
   "type": "Tool",
   "quote": "four-stage text-to-SQL pipeline (SynCA)",
   "id": "synca",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -21894,7 +21975,7 @@
   "type": "Method",
   "quote": "add 3-strong unanimity routing for high-stakes runs",
   "id": "unanimity-routing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -21903,7 +21984,7 @@
   "type": "Dataset",
   "quote": "on a disagreement-enriched 234-question set",
   "id": "234-question-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -21912,7 +21993,7 @@
   "type": "Dataset",
   "quote": "on a uniform-random 200-question spot-check",
   "id": "200-question-spot-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -21921,7 +22002,7 @@
   "type": "Method",
   "quote": "A four-variant sweep on gpt-4o-mini",
   "id": "four-variant-sweep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
@@ -63781,6 +63862,114 @@
   "quote": "reach 0.96 pooled AUROC",
   "id": "pooled-auroc",
   "how": "alias"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "rebuild method",
+  "type": "Method",
+  "quote": "the rebuild method closes 55-84% of the gap",
+  "id": "rebuild-method",
+  "how": "new"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "raw context clearing",
+  "type": "Method",
+  "quote": "Raw context clearing clears too much",
+  "id": "raw-context-clearing",
+  "how": "new"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "assistant omission",
+  "type": "Method",
+  "quote": "assistant omission collapses to 0%",
+  "id": "assistant-omission",
+  "how": "alias"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "faithful summarizer",
+  "type": "Method",
+  "quote": "a faithful summarizer over the same history",
+  "id": "faithful-summarizer",
+  "how": "new"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "clip-context management",
+  "type": "Method",
+  "quote": "clip-context management lifts the average",
+  "id": "clip-context-management",
+  "how": "alias"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "sliding windows",
+  "type": "Method",
+  "quote": "64.9% for sliding windows",
+  "id": "sliding-windows",
+  "how": "alias"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "long context",
+  "type": "Method",
+  "quote": "54.4% for long context",
+  "id": "long-context",
+  "how": "alias"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "Lost in Conversation",
+  "type": "Dataset",
+  "quote": "On Lost in Conversation",
+  "id": "lost-in-conversation",
+  "how": "alias"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "tau2-bench",
+  "type": "Dataset",
+  "quote": "In stateful tool use, tau2-bench",
+  "id": "tau-2-bench",
+  "how": "alias"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "68.9% on Qwen3-8B",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "referential load",
+  "type": "Concept",
+  "quote": "by referential load",
+  "id": "referential-load",
+  "how": "new"
+ },
+ {
+  "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+  "kind": "evergreen",
+  "surface": "window size",
+  "type": "Concept",
+  "quote": "not by window size",
+  "id": "window-size",
+  "how": "new"
  },
  {
   "note": "specialized-agents-fail-through-coordination-not-capability",

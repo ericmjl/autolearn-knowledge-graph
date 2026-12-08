@@ -2821,6 +2821,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes ACE's three components maintaining a bullet-point playbook, merging structured entries to prevent context collapse and brevity bias."
   },
+  "agentic-conversation-context-curation": {
+   "evidence_quote": "a training-free method in which a separate analyzer consolidates the task specification from the user's messages alone",
+   "generated_at": "2026-12-08T04:23:37-05:00",
+   "input_hash": "36db7d05189d4f19",
+   "model": "inkling-2-mini",
+   "name": "Agentic Conversation Context Curation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations"
+   ],
+   "text": "Agentic Conversation Context Curation (AC3) is a training-free method in which a separate analyzer consolidates the task specification from the user's messages, audits the assistant's prior outputs against it, and edits the context by appending the analysis or discarding the assistant side and rebuilding from the specification.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines AC3 as a training-free method with a separate analyzer consolidating spec, auditing outputs, and editing context."
+  },
   "agentic-cost": {
    "evidence_quote": "Cache reads dominate agentic cost across phases and rounds.",
    "generated_at": "2026-12-05T04:24:03-05:00",
@@ -5149,6 +5164,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages define ASR as attack success rate and use it to compare attacks/defenses on RAG systems."
+  },
+  "assistant-omission": {
+   "evidence_quote": "Assistant omission (AO) removes that pollution by dropping every assistant message, but it fails when the interaction is referential",
+   "generated_at": "2026-12-08T04:22:44-05:00",
+   "input_hash": "3c2ebf770039047f",
+   "model": "inkling-2-mini",
+   "name": "Assistant omission",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
+   ],
+   "text": "Assistant omission (AO) is a context-management method that drops every assistant message to remove earlier outputs from context; it fails on referential interactions and collapses to 0% in stateful tool use.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state AO drops every assistant message, fails on referential interactions, and collapses to 0% in stateful tool use."
   },
   "astra-model": {
    "generated_at": "2026-12-05T12:40:05-05:00",
@@ -11558,19 +11589,20 @@
    "verifier_reason": "Passage describes a clip-context management scheme periodically clearing history to a short window, reducing diagonal inertia, lifting success rates, and staying KV-cache efficient."
   },
   "clip-context-management": {
-   "evidence_quote": "Clip-context management makes the correction at inference time",
-   "generated_at": "2026-12-07T09:21:18-05:00",
-   "input_hash": "b985f9e57742665e",
+   "evidence_quote": "Clip-context management makes the correction at inference time: periodically clearing history to a short retention window",
+   "generated_at": "2026-12-08T04:22:44-05:00",
+   "input_hash": "5ca376d5616b59ca",
    "model": "inkling-2-mini",
    "name": "Clip-context management",
    "prompt_version": "d4",
    "source_notes": [
-    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "Clip-context management is an inference-time method that periodically clears history to a short retention window, breaking conversational inertia and staying KV-cache compatible.",
+   "text": "Clip-context management is an inference-time context-management method that periodically clears history to a short retention window, lifting average performance across eight environments on Qwen3-8B while staying KV-cache compatible.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage describes an inference-time method periodically clearing history to a short retention window, breaking inertia, and staying KV-cache compatible."
+   "verifier_reason": "Passages state it is an inference-time method clearing history to a short retention window, lifting average performance on Qwen3-8B and staying KV-cache compatible."
   },
   "closed-loop": {
    "evidence_quote": "The mechanism is a closed loop: shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
@@ -14395,19 +14427,20 @@
    "verifier_reason": "Passage states clearing, compaction, and memory divide context management by failure mode."
   },
   "context-pollution": {
-   "evidence_quote": "a subtask generates high-volume, mostly irrelevant context",
-   "generated_at": "2026-12-06T19:21:29-05:00",
-   "input_hash": "e24d5e34c9299f66",
+   "evidence_quote": "Context pollution anchors later turns on early misreads.",
+   "generated_at": "2026-12-08T04:23:11-05:00",
+   "input_hash": "dc933679560899c0",
    "model": "inkling-2-mini",
    "name": "Context pollution",
    "prompt_version": "d4",
    "source_notes": [
-    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single"
+    "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations"
    ],
-   "text": "Context pollution is the buildup of high-volume, mostly irrelevant context in a subtask that makes context isolation useful.",
+   "text": "Context pollution is a failure mode where irrelevant or stale context accumulates and anchors later turns, so an early misreading of the user's intent can persist even after correction. It is one of the constraints under which multi-agent systems outperform single agents.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage links context isolation to subtasks generating high-volume, mostly irrelevant context."
+   "verifier_reason": "Passages define it as anchoring later turns via retained earlier outputs/irrelevant context and list it as a binding constraint for multi-agent gains."
   },
   "context-precision": {
    "evidence_quote": "retrieval metrics (context precision, recall)",
@@ -23612,6 +23645,37 @@
    "verdict": "supported",
    "verifier_reason": "Passages show FaithEval as a benchmark scored by RAG systems, with MADAM-RAG improving up to 15.80% over the concatenated-prompt baseline."
   },
+  "faithful-history-summaries": {
+   "evidence_quote": "An LLM that faithfully summarizes the history does not reproduce the gain even with more compute.",
+   "generated_at": "2026-12-08T04:23:37-05:00",
+   "input_hash": "bae5d283eccb832b",
+   "model": "inkling-2-mini",
+   "name": "Faithful history summaries",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations"
+   ],
+   "text": "Faithful history summaries are an LLM-based approach that summarizes the history; they do not reproduce AC3's gain even with more compute.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says an LLM that faithfully summarizes the history does not reproduce AC3's gain even with more compute."
+  },
+  "faithful-summarizer": {
+   "candidate": "A faithful summarizer is an LLM that summarizes the same history; it does not reproduce the rebuild method's gain even with more compute.",
+   "evidence_quote": "a faithful summarizer over the same history",
+   "generated_at": "2026-12-08T04:23:37-05:00",
+   "input_hash": "8971f22b2aaa1175",
+   "model": "inkling-2-mini",
+   "name": "faithful summarizer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage only says a faithful summarizer over the same history fails to reproduce the gain; it does not say it is an LLM."
+  },
   "faithfulness": {
    "evidence_quote": "scoring the answer against the exact documents retrieved for it",
    "generated_at": "2026-12-04T18:32:15-05:00",
@@ -28887,21 +28951,22 @@
    "verifier_reason": "Passages compare GPT-5 on token cost, routing accuracy (RouterArena), and deep-research trajectories."
   },
   "gpt-5-mini": {
-   "evidence_quote": "GPT-5-mini in every language",
-   "generated_at": "2026-12-08T03:22:26-05:00",
-   "input_hash": "3fafd922144f3061",
+   "evidence_quote": "a GPT-5-mini judge prefers AC3's next turn over both full context and AO in every configuration of the main table",
+   "generated_at": "2026-12-08T04:22:44-05:00",
+   "input_hash": "a3e78bd080174809",
    "model": "inkling-2-mini",
    "name": "GPT-5-mini",
    "prompt_version": "d4",
    "source_notes": [
     "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
     "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
     "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models"
    ],
-   "text": "GPT-5-mini is a model used in harness-evolution and judge-pairing experiments; it is a null region across languages and pairing it with gpt-4o-mini dropped kappa to 0.57.",
+   "text": "GPT-5-mini is a model used in agentic-engineering evaluations, appearing as a harness, a judge, and one of the models in a language-model grid.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5-mini as null region across languages and pairing with gpt-4o-mini dropping kappa to 0.57."
+   "verifier_reason": "Passages describe GPT-5-mini as a harness, a judge, and a model in a language-model grid within agentic-engineering evaluations."
   },
   "gpt-5-nano": {
    "evidence_quote": "GPT-5 Nano trails at pooled AUROC 0.817 with a 0.353 false-positive rate",
@@ -38752,18 +38817,19 @@
   },
   "long-context": {
    "evidence_quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
-   "generated_at": "2026-12-07T09:21:45-05:00",
-   "input_hash": "a317425da7e7edd1",
+   "generated_at": "2026-12-08T04:23:11-05:00",
+   "input_hash": "6031e10626256211",
    "model": "inkling-2-mini",
    "name": "long context",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents"
+    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "Long context is a context management approach that keeps more information rather than breaking inertia; it reaches 54.4% average over eight environments on Qwen3-8B.",
+   "text": "Long context is a context-management approach that keeps more information in the input, but longer contexts exhibit stronger conversational inertia and score lower than clip-context.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage contrasts long context with inertia-breaking and reports 54.4% average."
+   "verifier_reason": "Passages contrast longer input contexts with stronger inertia and lower scores (54.4%) versus clip-context (68.9%)."
   },
   "long-horizon-agentic-tasks": {
    "generated_at": "2026-12-05T09:32:22-05:00",
@@ -39025,6 +39091,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states lossiness is a spectrum: clearing lossless while re-callable, compaction lossy and prompt-controlled, memory lossless on saved content but judgment-dependent."
+  },
+  "lost-in-conversation": {
+   "evidence_quote": "On Lost in Conversation, where AO is an oracle by construction",
+   "generated_at": "2026-12-08T04:23:11-05:00",
+   "input_hash": "7b03ba0a6d5ffdf9",
+   "model": "inkling-2-mini",
+   "name": "Lost in Conversation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
+   ],
+   "text": "Lost in Conversation is a dataset used to measure how close context-management methods get to full context versus assistant omission, where assistant omission is an oracle by construction.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages use it as the benchmark where full-context vs assistant-omission gaps are measured, with AO an oracle by construction."
   },
   "lost-in-handoff": {
    "evidence_quote": "Lost-in-handoff causes are free-form chat history instead of a typed payload",
@@ -53562,6 +53644,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe raw agreement as a judge-validation measure that overstates reliability and chance-corrected discriminative ability relative to Cohen's kappa."
   },
+  "raw-context-clearing": {
+   "evidence_quote": "clearing every assistant message breaks the pollution but also deletes drafts, decisions, and tool-call results that later turns refer back to",
+   "generated_at": "2026-12-08T04:24:06-05:00",
+   "input_hash": "2482498d92a0a696",
+   "model": "inkling-2-mini",
+   "name": "raw context clearing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
+   ],
+   "text": "Raw context clearing is a method that clears every assistant message from the trace; it removes pollution but also deletes drafts, decisions, and tool-call results that later turns refer back to.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it clears every assistant message, breaks pollution, and deletes drafts/decisions/tool-call results later turns need."
+  },
   "raw-conversation-logging": {
    "generated_at": "2026-12-05T04:34:57-05:00",
    "input_hash": "df4fa2b84f8b02cb",
@@ -54407,6 +54504,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says resample the set for rare failures, tune on the rebalanced data, then validate on an untouched holdout."
   },
+  "rebuild-method": {
+   "evidence_quote": "the rebuild method closes 55-84% of the gap between full context and assistant omission",
+   "generated_at": "2026-12-08T04:24:06-05:00",
+   "input_hash": "297e7e48290ff8e9",
+   "model": "inkling-2-mini",
+   "name": "rebuild method",
+   "prompt_version": "d4",
+   "source_notes": [
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
+   ],
+   "text": "The rebuild method is a technique that rebuilds context from the trace and closes much of the gap between full context and assistant omission, including in stateful tool use.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says rebuild method closes 55-84% of gap and does not collapse in stateful tool use, consistent with rebuilding context."
+  },
   "recalibrated-judge": {
    "evidence_quote": "rebalancing the training set for failures, rewriting the judge's prompt against chance-corrected agreement, and selecting the final prompt on an untouched validation split",
    "generated_at": "2026-12-05T20:40:40-05:00",
@@ -54898,6 +55010,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as lacking reference-patch evidence, with failures invisible to judge, teacher, and engineers."
+  },
+  "referential-load": {
+   "evidence_quote": "Set the retention strategy by referential load, not by window size.",
+   "generated_at": "2026-12-08T04:24:06-05:00",
+   "input_hash": "940c873046b67030",
+   "model": "inkling-2-mini",
+   "name": "referential load",
+   "prompt_version": "d4",
+   "source_notes": [
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
+   ],
+   "text": "Referential load is the property of a trace used to set the retention strategy, rather than window size.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly says set retention strategy by referential load, not window size."
   },
   "reflexion": {
    "evidence_quote": "Reflexion stores lessons learned as long-term memory.",
@@ -56038,6 +56165,21 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "reset": {
+   "evidence_quote": "Reset removes injected pollution but is not span-selective; the gain comes from rebuilding the specification.",
+   "generated_at": "2026-12-08T04:24:06-05:00",
+   "input_hash": "4a34765b3109aaad",
+   "model": "inkling-2-mini",
+   "name": "Reset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations"
+   ],
+   "text": "Reset is a context-management method that removes injected pollution but is not span-selective; its gain comes from rebuilding the specification.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Reset removes injected pollution, is not span-selective, and gains by rebuilding the specification."
   },
   "residual": {
    "evidence_quote": "decomposes the score gap between a baseline and the evolved harness into overfitting, test-time scaling, and a residual",
@@ -62337,18 +62479,19 @@
   },
   "sliding-windows": {
    "evidence_quote": "against 64.9% for sliding windows",
-   "generated_at": "2026-12-07T09:21:45-05:00",
-   "input_hash": "a7432889cf60bbcd",
+   "generated_at": "2026-12-08T04:23:11-05:00",
+   "input_hash": "031407b07bb77fc2",
    "model": "inkling-2-mini",
    "name": "sliding windows",
    "prompt_version": "d4",
    "source_notes": [
-    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
+    "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "Sliding windows is a context management approach compared with clip-context; it reaches 64.9% average across eight environments on Qwen3-8B.",
+   "text": "Sliding windows are a context-management method that retains a window of history; on Qwen3-8B they reach 64.9% average across eight environments, below clip-context.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage compares clip-context with sliding windows and reports 64.9% average."
+   "verifier_reason": "Passages report sliding windows at 64.9% average on Qwen3-8B across eight environments, below clip-context's 68.9%."
   },
   "slightly-better-model": {
    "generated_at": "2026-12-04T21:42:44-05:00",
@@ -66880,19 +67023,21 @@
    "verifier_reason": "Passages define tau per model as the budget share in use at the first compaction call."
   },
   "tau-2-bench": {
-   "evidence_quote": "on the tau^2-bench and SimulatorArena",
-   "generated_at": "2026-12-05T03:30:00-05:00",
-   "input_hash": "353959c727f4150c",
+   "evidence_quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model",
+   "generated_at": "2026-12-08T04:22:44-05:00",
+   "input_hash": "1f5e8bb05c862d84",
    "model": "inkling-2-mini",
    "name": "tau^2-bench",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented"
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+    "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "tau^2-bench is a benchmark on which task-oriented agents are evaluated.",
+   "text": "tau^2-bench is a benchmark for stateful tool use, used to test whether context-management methods collapse and to audit task-oriented agent gates.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage places task-oriented agents on tau^2-bench alongside SimulatorArena, indicating it is a benchmark/evaluation setting."
+   "verifier_reason": "Passages identify tau2-bench as a stateful tool-use benchmark used to test context-management collapse and to audit task-oriented agent gates."
   },
   "tau-2-domains": {
    "generated_at": "2026-12-04T15:44:07-05:00",
@@ -73767,18 +73912,19 @@
   },
   "wildchat": {
    "evidence_quote": "real user prompts from vulnerable WildChat",
-   "generated_at": "2026-12-04T22:40:15-05:00",
-   "input_hash": "5182ad4c555e4749",
+   "generated_at": "2026-12-08T04:23:37-05:00",
+   "input_hash": "d8ab75adcaa65f62",
    "model": "inkling-2-mini",
    "name": "WildChat",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
     "notes-on-measuring-and-improving-coding-audit-realism-with-deployment-resources"
    ],
-   "text": "WildChat is a dataset of real user prompts, including vulnerable prompts used to give auditors realistic user inputs.",
+   "text": "WildChat is a dataset of real user conversations and prompts.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage describes real user prompts from vulnerable WildChat given to auditors as realistic user inputs."
+   "verifier_reason": "Passages describe real WildChat conversations and real user prompts from vulnerable WildChat, matching a dataset of real user conversations/prompts."
   },
   "wildguardtest": {
    "evidence_quote": "Jev scored 82.5% F2 across 1,681 WildGuardTest exchanges",
@@ -73844,6 +73990,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage compares clip-context with window and reports 64.9% average."
+  },
+  "window-size": {
+   "generated_at": "2026-12-08T04:24:36-05:00",
+   "input_hash": "a78f32705a056a00",
+   "model": "inkling-2-mini",
+   "name": "window size",
+   "prompt_version": "d4",
+   "source_notes": [
+    "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "witan-labs": {
    "generated_at": "2026-12-04T20:13:46-05:00",
@@ -74585,5 +74745,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T03:24:36-05:00"
+ "updated_at": "2026-12-08T04:24:39-05:00"
 }
