@@ -7,7 +7,7 @@ inputs: ["notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly
 provenance_urls: ["https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://xint.io/blog/compaction-smuggling-reasoning-traces"]
 refutation_status: "untested"
 answers_questions: ["What concrete mitigations do providers and clients adopt after replayable encrypted reasoning traces are shown to cross models and sessions?", "What server-side or client-side fixes do providers ship after shared-key reasoning block decryption is demonstrated?"]
-links: [{"to": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions", "rel": "extends", "why": "A builds on B’s replay/trust-gap mechanism and adds the compaction-smuggling channel and operational details."}]
+links: [{"to": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions", "rel": "extends", "why": "A builds on B’s replay/trust-gap mechanism and adds the compaction-smuggling channel and operational details."}, {"to": "context-binding-closes-replay-not-the-evidence-gap", "rel": "extends", "why": "Note B builds on the replay-fix claim in Note A and adds a new bypass mechanism (compaction smuggling) and wider weakness-class scope."}]
 ---
 
 # Vendor reasoning-trace fixes leave the weakness class open
@@ -32,3 +32,4 @@ The takeaway from the Xint disclosure: any server-side step that reads decrypted
 ## How it relates
 
 - Extends [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]: A builds on B’s replay/trust-gap mechanism and adds the compaction-smuggling channel and operational details.
+- Extends [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]: Note B builds on the replay-fix claim in Note A and adds a new bypass mechanism (compaction smuggling) and wider weakness-class scope.

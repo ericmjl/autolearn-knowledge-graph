@@ -7,6 +7,7 @@ inputs: ["notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-tr
 provenance_urls: ["https://www.remio.ai/post/anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryp", "https://nsfocusglobal.com/ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen-via-cross-model-replay/", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What server-side fixes did providers ship for portable encrypted reasoning blocks, and what do logs shared before the fix look like?"]
+links: [{"to": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions", "rel": "extends", "why": "Note A builds on Note B's replay/shared-key flaw by adding the context-binding remediation, its limits, and the signals needed to test whether the fix holds."}, {"to": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles", "rel": "extends", "why": "Note A builds on Note B’s replay/fix concern and adds the context-binding mechanism, its limits, and the evidence needed to test whether the fix holds."}, {"to": "provider-patches-close-the-path-the-application-owns-the-state-boundary", "rel": "extends", "why": "A builds on B’s patch-closes-the-path point by adding the evidence-gap/historical-archive and independent-retesting conditions."}, {"to": "server-side-binding-controls-close-replayable-encrypted-reasoning", "rel": "extends", "why": "Note A builds on Note B's binding/fingerprinting account and adds a new scope/limit: binding closes replay but not the evidence gap, with historical archives and independent retesting still unresolved."}]
 ---
 
 # Context binding closes replay, not the evidence gap
@@ -28,3 +29,10 @@ For builders, the response is operational: inventory which systems retain comple
 ## What this builds on
 
 - [[shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]]
+
+## How it relates
+
+- Extends [[encrypted-reasoning-traces-replay-as-trusted-state-across-sessions|Encrypted reasoning traces replay as trusted state across sessions]]: Note A builds on Note B's replay/shared-key flaw by adding the context-binding remediation, its limits, and the signals needed to test whether the fix holds.
+- Extends [[shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles|Shared-key reasoning blocks turn weak siblings into decryption oracles]]: Note A builds on Note B’s replay/fix concern and adds the context-binding mechanism, its limits, and the evidence needed to test whether the fix holds.
+- Extends [[provider-patches-close-the-path-the-application-owns-the-state-boundary|Provider patches close the path, the application owns the state boundary]]: A builds on B’s patch-closes-the-path point by adding the evidence-gap/historical-archive and independent-retesting conditions.
+- Extends [[server-side-binding-controls-close-replayable-encrypted-reasoning|Binding and fingerprinting together close replayable reasoning attacks]]: Note A builds on Note B's binding/fingerprinting account and adds a new scope/limit: binding closes replay but not the evidence gap, with historical archives and independent retesting still unresolved.

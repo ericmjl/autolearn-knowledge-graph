@@ -7,6 +7,7 @@ inputs: ["notes-on-mitigating-conversational-inertia-in-multi-turn-agents", "the
 provenance_urls: ["https://arxiv.org/html/2602.03664v2", "https://www.trychroma.com/research/context-rot", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["Does the focused-vs-full prompt gap measurement hold up for multi-turn agentic conversations, where the 'full' input is a growing trace rather than a static document?"]
+links: [{"to": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal", "rel": "extends", "why": "Note A builds on the focused-vs-full gap metric from Note B by adding a multi-turn mechanism (conversational inertia) and new interventions."}]
 ---
 
 # Conversational inertia widens the focused-vs-full gap in multi-turn agents
@@ -26,3 +27,7 @@ Context Preference Learning pushes the same lever at training time: a DPO-based 
 ## What this builds on
 
 - [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]]
+
+## How it relates
+
+- Extends [[the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal|The focused-vs-full prompt gap is the metric that tells you which tokens carry signal]]: Note A builds on the focused-vs-full gap metric from Note B by adding a multi-turn mechanism (conversational inertia) and new interventions.

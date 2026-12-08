@@ -7,7 +7,7 @@ inputs: ["notes-on-reasoning-models-openai-api", "vendor-reasoning-trace-fixes-l
 provenance_urls: ["https://developers.openai.com/api/docs/guides/reasoning", "https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html", "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/", "https://simonwillison.net/2026/Sep/17/compaction-summaries/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent", "https://xint.io/blog/compaction-smuggling-reasoning-traces"]
 refutation_status: "untested"
 answers_questions: ["How do vendors design compaction endpoints to avoid becoming a decryption oracle for encrypted reasoning traces?"]
-links: [{"to": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open", "rel": "extends", "why": "Note A builds on Note B’s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model."}]
+links: [{"to": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open", "rel": "extends", "why": "Note A builds on Note B’s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model."}, {"to": "context-binding-closes-replay-not-the-evidence-gap", "rel": "extends", "why": "B builds on A’s point that binding/fixes close replay but not the underlying gap, adding the mechanism and scope: per-call boundary checks do not establish a class-level invariant, and compaction/server-side steps can re-enter the same weakness."}]
 ---
 
 # Reasoning safeguards are per-call boundary checks, not class-level invariants
@@ -33,3 +33,4 @@ Treat every encrypted reasoning or compaction item as portable ciphertext, test 
 ## How it relates
 
 - Extends [[vendor-reasoning-trace-fixes-leave-the-weakness-class-open|Vendor reasoning-trace fixes leave the weakness class open]]: Note A builds on Note B’s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model.
+- Extends [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]: B builds on A’s point that binding/fixes close replay but not the underlying gap, adding the mechanism and scope: per-call boundary checks do not establish a class-level invariant, and compaction/server-side steps can re-enter the same weakness.

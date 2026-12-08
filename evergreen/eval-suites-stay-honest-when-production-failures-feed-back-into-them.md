@@ -7,6 +7,7 @@ inputs: ["notes-on-agent-observability-the-complete-guide-for-2026-articles-brai
 provenance_urls: ["https://www.braintrust.dev/articles/agent-observability-complete-guide-2026", "https://www.mercor.com/blog/mercor-model-routing-eval-problem/", "https://arxiv.org/abs/2407.01502", "https://blog.anthropic.com/building-effective-agents", "https://www.honeyhive.ai/learn/online-vs-offline-evaluation", "https://arize.com/resources/agent-evals-from-traces/"]
 refutation_status: "untested"
 answers_questions: ["When the eval suite drives routing, how do you keep the suite itself honest as the workload drifts?", "What sampling strategies does production judge-drift monitoring actually use, and which trace signals catch it early?", "How does the failure taxonomy from eval error analysis stay current as agent products evolve?"]
+links: [{"to": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see", "rel": "supports", "why": "B independently evidences A’s claim that fixed/gold sets miss live drift."}]
 ---
 
 # Eval suites stay honest when production failures feed back into them
@@ -30,3 +31,7 @@ Start with a small offline set before launch, add online scoring on a sample of 
 ## What this builds on
 
 - [[eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier|Eval-driven model routing keeps agents on the cost-accuracy frontier]]
+
+## How it relates
+
+- Supports [[a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see|A shadow set surfaces drift the green gold set cannot see]]: B independently evidences A’s claim that fixed/gold sets miss live drift.

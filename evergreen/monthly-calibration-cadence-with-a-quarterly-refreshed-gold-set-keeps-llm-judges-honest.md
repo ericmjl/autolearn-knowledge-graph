@@ -5,9 +5,13 @@ created_at: "2026-11-25T11:01:49Z"
 updated_at: "2026-12-07T07:05:04Z"
 inputs: ["notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost", "claim-level-judges-need-repeated-re-validation-not-one-time-calibration", "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co", "notes-on-closing-the-loop-production-drift-detection-for-llm-evals", "eval-suites-stay-honest-when-production-failures-feed-back-into-them", "judges-need-recalibration-when-their-model-prompt-or-product-changes"]
 provenance_urls: ["https://futureagi.com/blog/llm-as-judge-best-practices-2026/", "https://arxiv.org/html/2606.19544v1", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model", "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression", "https://aitechconnect.in/tips/production-drift-detection-llm-evals", "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026", "https://www.mercor.com/blog/mercor-model-routing-eval-problem/", "https://arxiv.org/abs/2407.01502", "https://blog.anthropic.com/building-effective-agents", "https://www.honeyhive.ai/learn/online-vs-offline-evaluation", "https://arize.com/resources/agent-evals-from-traces/", "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4"]
-refutation_status: "untested"
+refutation_status: "mixed"
 answers_questions: ["How often should claim-level faithfulness judges be re-validated, and what does the literature say about re-validation cadence?", "How often must a calibrated LLM judge be re-checked in production, and what does the cheapest reliable re-check cadence look like?", "How do teams detect when a production agent's judge prompt or model has drifted, and what should trigger a re-calibration?"]
 links: [{"to": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration", "rel": "contradicts", "why": "A explicitly rejects Cohen's kappa for agreement, while B prescribes Cohen's kappa for chance-correction."}]
+status: "disputed"
+status_reason: "A keeps the gold set stable for regression deltas, while B refreshes the golden set every two to four weeks."
+status_at: "2026-12-08T08:41:44Z"
+disputed_with: ["a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"]
 ---
 
 # Production judges drift silently, so detection and recalibration run on evidence

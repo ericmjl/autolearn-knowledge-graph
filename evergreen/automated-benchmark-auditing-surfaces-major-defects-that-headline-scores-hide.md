@@ -7,6 +7,7 @@ inputs: ["notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language
 provenance_urls: ["https://arxiv.org/html/2605.26079", "https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How do audit/grading errors in benchmarks propagate into production agent evaluations, and does auditing infrastructure catch new tasks automatically?"]
+links: [{"to": "audit-benchmark-instructions-and-graders-before-trusting-scores", "rel": "extends", "why": "Note A explicitly builds on Note B by automating the file-by-file instructions/grader audit and adding runtime evidence."}, {"to": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits", "rel": "supports", "why": "A provides independent audit evidence for B’s claim that headline scores hide major defects."}, {"to": "a-public-headline-earns-trust-only-inside-your-own-gated-harness", "rel": "supports", "why": "Note A gives independent evidence that headline scores hide major defects, supporting Note B's claim that a public headline is not a verdict."}]
 ---
 
 # Automated benchmark auditing surfaces major defects that headline scores hide
@@ -22,3 +23,9 @@ Automated benchmark auditing surfaces far more major defects than headline score
 ## What this builds on
 
 - [[audit-benchmark-instructions-and-graders-before-trusting-scores|Audit benchmark instructions and graders before trusting scores]]
+
+## How it relates
+
+- Extends [[audit-benchmark-instructions-and-graders-before-trusting-scores|Audit benchmark instructions and graders before trusting scores]]: Note A explicitly builds on Note B by automating the file-by-file instructions/grader audit and adding runtime evidence.
+- Supports [[public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits|Public eval headlines hide reliability, grader noise, and single-shot limits]]: A provides independent audit evidence for B’s claim that headline scores hide major defects.
+- Supports [[a-public-headline-earns-trust-only-inside-your-own-gated-harness|A public headline earns trust only inside your own gated harness]]: Note A gives independent evidence that headline scores hide major defects, supporting Note B's claim that a public headline is not a verdict.

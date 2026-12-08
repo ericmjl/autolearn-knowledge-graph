@@ -5,9 +5,13 @@ created_at: "2026-12-01T05:02:22Z"
 updated_at: "2026-12-01T05:02:22Z"
 inputs: ["notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via", "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors"]
 provenance_urls: ["https://arxiv.org/html/2611.37159v1", "https://arxiv.org/html/2610.10947v1", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
-refutation_status: "untested"
+refutation_status: "mixed"
 answers_questions: ["How should reward-hacking monitors be validated on multi-turn tool-use traces with only ~43 examples?"]
 links: [{"to": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors", "rel": "extends", "why": "Note A builds on Note B’s stratified-validation requirement and adds a pre-update, fixed-monitor preparation path plus an earlier behavioral tripwire."}]
+status: "disputed"
+status_reason: "A says synthetic-trained/proactive monitors inherit a distribution gap and answer the wrong question, while B says pre-update preparation is the strongest/right posture."
+status_at: "2026-12-08T08:41:44Z"
+disputed_with: ["synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"]
 ---
 
 # Prepare the reward-hacking monitor before the update, not after

@@ -7,6 +7,7 @@ inputs: ["notes-on-how-to-detect-evaluation-drift-in-llm-test-suites-before-your
 provenance_urls: ["https://aitestingreviews.com/how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless/", "https://www.arthur.ai/column/regression-test-datasets-ai-agents-production-failures", "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How fast should a living regression dataset rotate its cases so it catches failures as production behavior shifts, without becoming stale the same way?"]
+links: [{"to": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest", "rel": "supports", "why": "A independently gives evidence for B’s claim that refresh/audit cadence keeps the golden set honest."}, {"to": "eval-suites-stay-honest-when-production-failures-feed-back-into-them", "rel": "extends", "why": "A builds on B’s feedback loop by adding drift, stability metrics, and scheduled re-validation beyond growth alone."}, {"to": "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation", "rel": "supports", "why": "Both notes independently argue that scheduled re-validation/re-baseline is required because the world drifts, rather than a one-time check."}, {"to": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest", "rel": "supports", "why": "Both notes independently argue that scheduled re-checking/meta-evaluation is required to keep the evaluation honest, rather than relying on growth or automation alone."}, {"to": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes", "rel": "extends", "why": "A builds on the canary/drift idea and adds a broader scheduled re-validation and growth-loop framework."}]
 ---
 
 # A living regression dataset needs scheduled re-validation, not just growth
@@ -28,3 +29,11 @@ Wire the canary into the release gate, give each case an age and a review record
 ## What this builds on
 
 - [[production-failures-not-synthetic-prompts-build-the-living-regression-dataset|Production failures, not synthetic prompts, build the living regression dataset]]
+
+## How it relates
+
+- Supports [[monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest|Production judges drift silently, so detection and recalibration run on evidence]]: A independently gives evidence for B’s claim that refresh/audit cadence keeps the golden set honest.
+- Extends [[eval-suites-stay-honest-when-production-failures-feed-back-into-them|Eval suites stay honest when production failures feed back into them]]: A builds on B’s feedback loop by adding drift, stability metrics, and scheduled re-validation beyond growth alone.
+- Supports [[eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation|Eval baselines need a re-baseline cadence matched to the domain, not a one-time validation]]: Both notes independently argue that scheduled re-validation/re-baseline is required because the world drifts, rather than a one-time check.
+- Supports [[meta-evaluation-on-the-evaluator-keeps-automated-judges-honest|Meta-evaluation on the evaluator keeps automated judges honest]]: Both notes independently argue that scheduled re-checking/meta-evaluation is required to keep the evaluation honest, rather than relying on growth or automation alone.
+- Extends [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes|A frozen canary settles model drift apart from input drift in minutes]]: A builds on the canary/drift idea and adds a broader scheduled re-validation and growth-loop framework.
