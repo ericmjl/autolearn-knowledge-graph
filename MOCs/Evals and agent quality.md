@@ -160,6 +160,7 @@
 - [[notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co|The LLM Judge Is a Versioned Dependency, Not Neutral Infrastructure - TianPan.co]]
 - [[notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and|Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base]]
 - [[notes-on-calibrating-your-llm-judge-before-it-gates-anything|Calibrating your LLM judge before it gates anything]]
+- [[notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai|Automated Regression Testing for Custom LLMs in 2026 | Divinci AI]]
 
 ## Notes
 

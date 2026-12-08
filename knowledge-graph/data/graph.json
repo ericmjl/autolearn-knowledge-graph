@@ -21661,6 +21661,30 @@
       "created_at": "2026-12-08T19:01:56Z",
       "updated_at": "2026-12-08T19:01:56Z",
       "path": "source-notes/notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing.md"
+    },
+    {
+      "id": "raw-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
+      "type": "RawArticle",
+      "label": "Automated Regression Testing for Custom LLMs in 2026 | Divinci AI",
+      "title": "Automated Regression Testing for Custom LLMs in 2026 | Divinci AI",
+      "url": "https://divinci.ai/blog/automated-regression-testing-for-custom-llms-in-2026/",
+      "hash_sha256": "da7306b9f1389741",
+      "fetched_at": "2026-12-08T20:02:45Z",
+      "fetch_status": "ok",
+      "domain": "divinci.ai",
+      "path": "raw/automated-regression-testing-for-custom-llms-in-2026-divinci-ai.md",
+      "created_at": "2026-12-08T20:04:16Z"
+    },
+    {
+      "id": "notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
+      "type": "SourceNote",
+      "label": "Notes on: Automated Regression Testing for Custom LLMs in 2026 | Divinci AI",
+      "title": "Notes on: Automated Regression Testing for Custom LLMs in 2026 | Divinci AI",
+      "raw": "automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
+      "url": "https://divinci.ai/blog/automated-regression-testing-for-custom-llms-in-2026/",
+      "created_at": "2026-12-08T20:03:36Z",
+      "updated_at": "2026-12-08T20:03:36Z",
+      "path": "source-notes/notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai.md"
     }
   ],
   "edges": [
@@ -31810,6 +31834,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32048,6 +32100,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
       "target": "raw-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai",
+      "target": "raw-automated-regression-testing-for-custom-llms-in-2026-divinci-ai"
     },
     {
       "type": "SUMMARIZES",
@@ -39213,34 +39270,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
-      "target": "feedback-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
