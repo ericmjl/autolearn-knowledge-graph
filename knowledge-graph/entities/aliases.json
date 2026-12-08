@@ -4535,7 +4535,9 @@
   "docker": {
    "name": "Docker",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Docker Agent"
+   ],
    "status": "auto"
   },
   "chain-of-thought-probability-ranking": {
@@ -29108,6 +29110,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "compaction_threshold": {
+   "name": "compaction_threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction_model": {
+   "name": "compaction_model",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "max_tool_result_tokens": {
+   "name": "max_tool_result_tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "max_old_tool_call_tokens": {
+   "name": "max_old_tool_call_tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-gauge": {
+   "name": "context gauge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-header": {
+   "name": "/context header",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-figure": {
+   "name": "/cost figure",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-task-threshold": {
+   "name": "per-task threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-levers": {
+   "name": "harness levers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-discontinuity": {
+   "name": "compaction discontinuity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "session-cost-tracking": {
+   "name": "Session cost tracking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -41393,6 +41461,76 @@
    "string": 0.737,
    "cosine": 0.865,
    "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction_threshold",
+   "b": "Escalation thresholds",
+   "b_id": "escalation-thresholds",
+   "string": 0.75,
+   "cosine": 0.794,
+   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction_model",
+   "b": "Compaction",
+   "b_id": "compaction",
+   "string": 0.769,
+   "cosine": 0.861,
+   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context gauge",
+   "b": "context API",
+   "b_id": "context-api",
+   "string": 0.75,
+   "cosine": 0.808,
+   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "/context header",
+   "b": "context hygiene",
+   "b_id": "context-hygiene",
+   "string": 0.759,
+   "cosine": 0.713,
+   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-task threshold",
+   "b": "Per-task-type thresholds",
+   "b_id": "per-task-type-thresholds",
+   "string": 0.878,
+   "cosine": 0.925,
+   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness levers",
+   "b": "HarnessEvolve",
+   "b_id": "harnessevolve",
+   "string": 0.769,
+   "cosine": 0.754,
+   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction discontinuity",
+   "b": "operational continuity",
+   "b_id": "operational-continuity",
+   "string": 0.783,
+   "cosine": 0.661,
+   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

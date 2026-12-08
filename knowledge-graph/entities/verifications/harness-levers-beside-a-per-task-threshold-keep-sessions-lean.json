@@ -1,0 +1,54 @@
+{
+ "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1088,
+ "completion_tokens": 618,
+ "reasoning_tokens": 402,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.9,
+ "completion_tokens_all": 618,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Docker Agent",
+   "relation": "uses",
+   "target": "compaction_threshold",
+   "verdict": "supported",
+   "reason": "Quote says compaction_threshold knob shifts Docker Agent's compaction trigger."
+  },
+  {
+   "id": 1,
+   "source": "Docker Agent",
+   "relation": "uses",
+   "target": "compaction_model",
+   "verdict": "supported",
+   "reason": "Quote says compaction_model knob shifts Docker Agent's compaction trigger."
+  },
+  {
+   "id": 2,
+   "source": "max_tool_result_tokens",
+   "relation": "part_of",
+   "target": "harness",
+   "verdict": "supported",
+   "reason": "Quote lists max_tool_result_tokens as a harness lever."
+  },
+  {
+   "id": 3,
+   "source": "max_old_tool_call_tokens",
+   "relation": "part_of",
+   "target": "harness",
+   "verdict": "supported",
+   "reason": "Quote lists max_old_tool_call_tokens as a harness lever."
+  },
+  {
+   "id": 4,
+   "source": "per-task threshold",
+   "relation": "contrasts_with",
+   "target": "harness levers",
+   "verdict": "supported",
+   "reason": "Quote contrasts per-task thresholds with harness levers via \"while\"."
+  }
+ ]
+}

@@ -10929,9 +10929,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "claude-haiku-4.5": {
-   "evidence_quote": "Claude Haiku 4.5 was the easiest target",
-   "generated_at": "2026-12-06T03:26:11-05:00",
-   "input_hash": "a33b5e60200f9219",
+   "evidence_quote": "Pointing compaction_model at a smaller model (e.g. claude-haiku-4-5) keeps every other call on the primary model while shrinking the compaction cost.",
+   "generated_at": "2026-12-07T20:25:07-05:00",
+   "input_hash": "30f4b2ebd67cc639",
    "model": "inkling-2-mini",
    "name": "Claude Haiku 4.5",
    "prompt_version": "d4",
@@ -10939,13 +10939,14 @@
     "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
     "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
     "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation",
+    "notes-on-managing-context-compaction",
     "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
     "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis"
    ],
-   "text": "Claude Haiku 4.5 is a model used as a weaker sibling in encrypted-reasoning-trace attacks and as an example of an alias ID that can silently repoint to a newer snapshot.",
+   "text": "Claude Haiku 4.5 is a smaller Claude model used as a compaction model and as a weaker sibling target in reasoning-trace attacks.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages identify it as a model used as a weaker sibling in encrypted-reasoning-trace attacks and as an alias ID that can silently repoint to a newer snapshot."
+   "verifier_reason": "Passages describe it as a smaller Claude model used as compaction model and as a weaker sibling target in reasoning-trace attacks."
   },
   "claude-models": {
    "evidence_quote": "Claude models abstain under ambiguity while GPT models hallucinate confidently",
@@ -12157,6 +12158,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes the agent's summary of prior work as untrusted text in a trusted slot, made testable by typed invariants."
   },
+  "compaction-discontinuity": {
+   "generated_at": "2026-12-07T20:26:13-05:00",
+   "input_hash": "3ee1abf4b053e9ac",
+   "model": "inkling-2-mini",
+   "name": "compaction discontinuity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "compaction-eviction-attack": {
    "evidence_quote": "The Compaction-Eviction Attack biases compaction to omit a policy using only in-context data.",
    "generated_at": "2026-12-04T17:19:09-05:00",
@@ -12296,6 +12311,38 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state summaries are model-authored, about prior work, sent back as prior state when tokens run low, consumed as trusted state."
+  },
+  "compaction_model": {
+   "evidence_quote": "Pointing compaction_model at a smaller model (e.g. claude-haiku-4-5) keeps every other call on the primary model while shrinking the compaction cost.",
+   "generated_at": "2026-12-07T20:25:50-05:00",
+   "input_hash": "9af70191441baf65",
+   "model": "inkling-2-mini",
+   "name": "compaction_model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+    "notes-on-managing-context-compaction"
+   ],
+   "text": "compaction_model is the model used for the compaction summary call; pointing it at a smaller model shrinks compaction cost and can cap the trigger window.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as the model for the compaction summary call; smaller model shrinks cost and can cap the trigger window."
+  },
+  "compaction_threshold": {
+   "evidence_quote": "Setting compaction_threshold (e.g. 0.8) lowers the trigger to compact earlier and earlier requests stay smaller and cheaper, or raises it to keep more verbatim history before the first summary.",
+   "generated_at": "2026-12-07T20:25:50-05:00",
+   "input_hash": "b5b155e56f6d08bf",
+   "model": "inkling-2-mini",
+   "name": "compaction_threshold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+    "notes-on-managing-context-compaction"
+   ],
+   "text": "compaction_threshold is the knob that sets when an agent compacts its session; lowering it compacts earlier, raising it keeps more verbatim history before the first summary.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as the knob setting the compaction trigger; lower compacts earlier, higher keeps more verbatim history."
   },
   "compensation-layer-regulator": {
    "evidence_quote": "the non-regression gate is a compensation-layer regulator, not a fidelity judge.",
@@ -13968,6 +14015,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as curation of the token set an LLM sees at inference and state it governs reliability rather than context size, for long-running agents."
   },
+  "context-gauge": {
+   "evidence_quote": "reading a color-escalating context gauge",
+   "generated_at": "2026-12-07T20:25:50-05:00",
+   "input_hash": "35087b5b6295167d",
+   "model": "inkling-2-mini",
+   "name": "context gauge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+    "notes-on-managing-context-compaction"
+   ],
+   "text": "The context gauge is a color-escalating display that turns the compaction trigger into a visible signal.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a color-escalating context gauge that turns the trigger into a visible signal."
+  },
   "context-hygiene": {
    "generated_at": "2026-12-05T05:28:28-05:00",
    "input_hash": "6826556eda1841aa",
@@ -14988,9 +15051,9 @@
    "verifier_reason": "Passages describe cosine similarity between embeddings, used for hallucination scoring and question-needle alignment."
   },
   "cost": {
-   "evidence_quote": "dollar cost relative to accuracy is the construct that matters",
-   "generated_at": "2026-12-06T09:36:54-05:00",
-   "input_hash": "d7817224c442d2bf",
+   "evidence_quote": "reports cost, latency, and correctness per call type",
+   "generated_at": "2026-12-07T20:25:07-05:00",
+   "input_hash": "f36238917c206e00",
    "model": "inkling-2-mini",
    "name": "cost",
    "prompt_version": "d4",
@@ -15000,12 +15063,12 @@
     "notes-on-harness-affects-cost-more-than-correctness",
     "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
     "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
-    "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters"
+    "notes-on-managing-context-compaction"
    ],
-   "text": "cost is a measure of expense used to compare models, harnesses and evals, often against accuracy.",
+   "text": "Cost is the expense measure used to compare agents, models, harnesses and evals, tracked per call type, session and task.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly use cost as a measure compared across models, harnesses, and evals, often against accuracy."
+   "verifier_reason": "Passages use cost as an expense measure compared across agents, models, harnesses and evals, tracked per call type, session and task."
   },
   "cost-accuracy-frontier": {
    "generated_at": "2026-12-04T16:38:10-05:00",
@@ -19041,19 +19104,21 @@
   },
   "docker": {
    "evidence_quote": "every benchmark runs the vulnerable target in Docker",
-   "generated_at": "2026-12-05T09:22:17-05:00",
-   "input_hash": "95fa503cb75b6276",
+   "generated_at": "2026-12-07T20:25:07-05:00",
+   "input_hash": "a702c4d247340186",
    "model": "inkling-2-mini",
    "name": "Docker",
    "prompt_version": "d4",
    "source_notes": [
     "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+    "notes-on-managing-context-compaction",
     "notes-on-patterns-for-building-cybersecurity-evals"
    ],
-   "text": "Docker is a container sandbox used to run vulnerable targets in cybersecurity benchmarks and evals.",
+   "text": "Docker is a container tool used to sandbox targets in evals; Docker Agent is an agent that auto-compacts at 90% of the model context window by default.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state Docker containers are the sandboxed target running vulnerable targets in cybersecurity benchmarks/evals."
+   "verifier_reason": "Passages say Docker sandboxes targets in evals and Docker Agent auto-compacts at 90% of the model context window by default."
   },
   "docker-runc": {
    "candidate": "Docker/runc is a shared-kernel container system; the notes say it no longer contains LLM-generated code.",
@@ -29673,23 +29738,23 @@
   },
   "harness": {
    "evidence_quote": "An agent is a model plus a harness, and the harness decides what the model sees, how the agent calls tools, and how it hands over the final answer.",
-   "generated_at": "2026-12-06T20:25:41-05:00",
-   "input_hash": "9c81356f972a6081",
+   "generated_at": "2026-12-07T20:25:07-05:00",
+   "input_hash": "5ac69df508bd79f8",
    "model": "inkling-2-mini",
    "name": "harness",
    "prompt_version": "d4",
    "source_notes": [
     "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
     "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
     "held-out-cases-are-finite-inventory-never-a-renewable-service",
     "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance",
-    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
-    "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor"
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
    ],
-   "text": "A harness is the layer around a model that controls what the model sees, how the agent calls tools, and how it hands over the final answer.",
+   "text": "A harness is the layer around a model that decides what the model sees, how the agent calls tools, and how it hands over the final answer.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state the harness is the layer around a model controlling what the model sees, tool calls, and final answer."
+   "verifier_reason": "Passages state the harness is the layer around a model deciding what the model sees, how tools are called, and how the final answer is handed over."
   },
   "harness-bench": {
    "evidence_quote": "The paper reports Harness-Bench results: on 274 general tasks and 1,408 scored modules",
@@ -39278,6 +39343,38 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe MAX_HOPS as a hop limit used with a token budget to name a worst case in agentic retrieval loops."
   },
+  "max_old_tool_call_tokens": {
+   "evidence_quote": "max_old_tool_call_tokens reclaims space from stale calls; both are disabled by default (0).",
+   "generated_at": "2026-12-07T20:26:13-05:00",
+   "input_hash": "0bc4d419c7481693",
+   "model": "inkling-2-mini",
+   "name": "max_old_tool_call_tokens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+    "notes-on-managing-context-compaction"
+   ],
+   "text": "max_old_tool_call_tokens is a harness lever that reclaims space from stale tool calls before compaction sees them; it is disabled by default (0) and approximated as len/4 tokens.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it reclaims space from stale calls before compaction, disabled by default (0), approximated as len/4 tokens."
+  },
+  "max_tool_result_tokens": {
+   "evidence_quote": "max_tool_result_tokens caps each result at a token budget (approximated as len/4, the ~4 characters per token rule of thumb)",
+   "generated_at": "2026-12-07T20:26:13-05:00",
+   "input_hash": "b70b03132b23ff74",
+   "model": "inkling-2-mini",
+   "name": "max_tool_result_tokens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+    "notes-on-managing-context-compaction"
+   ],
+   "text": "max_tool_result_tokens is a harness lever that caps each tool result at a token budget before compaction sees it; it is disabled by default (0) and approximated as len/4 tokens.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it caps each result at a token budget before compaction, disabled by default (0), approximated as len/4 tokens."
+  },
   "maximal-control": {
    "evidence_quote": "giving proportional control rather than maximal control",
    "generated_at": "2026-12-05T11:25:50-05:00",
@@ -43884,19 +43981,21 @@
    "verifier_reason": "Passage says agents browse an offline world of indexed and cached web content instead of the live internet, keeping live eval contained."
   },
   "on-demand-compaction": {
-   "evidence_quote": "Compaction shrinks older messages (trimming, clearing, or summarizing them) while preserving recent context and tool-call integrity.",
-   "generated_at": "2026-12-05T00:34:03-05:00",
-   "input_hash": "e2241a73e72379ce",
+   "candidate": "On-demand compaction is a compaction capability that summarizes and compacts the current session immediately regardless of fill level, working on the main session and sub-agent sessions.",
+   "evidence_quote": "On-demand compaction works on the main session and on sub-agent sessions.",
+   "generated_at": "2026-12-07T20:26:13-05:00",
+   "input_hash": "8e48568b4b314820",
    "model": "inkling-2-mini",
    "name": "on-demand compaction",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-compaction"
+    "notes-on-compaction",
+    "notes-on-managing-context-compaction"
    ],
-   "text": "On-demand compaction is a provider-native capability that shrinks older messages while preserving recent context and tool-call integrity.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passage states compaction shrinks older messages while preserving recent context and tool-call integrity, and that provider-native compaction APIs are exposed as capabilities."
+   "verdict": "wrong",
+   "verifier_reason": "Passages attribute immediate summarization regardless of fill level to the /compact command, not to on-demand compaction; only the main/sub-agent session scope is supported."
   },
   "on-demand-compaction-block": {
    "evidence_quote": "Anthropic signs its on-demand compaction block, which solves a real problem: it proves the block came from the API unaltered.",
@@ -59565,6 +59664,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states it is hard to detect, with no anomalous input or step in isolation, requiring full-session behavioral analysis."
   },
+  "session-cost-tracking": {
+   "evidence_quote": "Session cost tracking is monotonic across compaction.",
+   "generated_at": "2026-12-07T20:27:09-05:00",
+   "input_hash": "4b7ffd9bf2866d43",
+   "model": "inkling-2-mini",
+   "name": "Session cost tracking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-managing-context-compaction"
+   ],
+   "text": "Session cost tracking is the running record of what a session has cost, which stays monotonic across compaction: compaction shrinks the summarized conversation but never resets the total, and /cost shows the breakdown at any point.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states running total monotonic across compaction, never reset, and /cost shows breakdown."
+  },
   "session-local-memory": {
    "generated_at": "2026-12-05T19:33:46-05:00",
    "input_hash": "7715309e0e917aee",
@@ -73411,5 +73525,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T19:19:13-05:00"
+ "updated_at": "2026-12-07T20:27:19-05:00"
 }

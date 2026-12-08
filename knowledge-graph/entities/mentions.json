@@ -12636,6 +12636,114 @@
   "how": "alias"
  },
  {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "Docker Agent",
+  "type": "Tool",
+  "quote": "Docker Agent auto-compacts at 90% of the model window by default",
+  "id": "docker",
+  "how": "alias"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "compaction_threshold",
+  "type": "Concept",
+  "quote": "the compaction_threshold and compaction_model knobs shift the trigger",
+  "id": "compaction_threshold",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "compaction_model",
+  "type": "Concept",
+  "quote": "the compaction_threshold and compaction_model knobs shift the trigger",
+  "id": "compaction_model",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "max_tool_result_tokens",
+  "type": "Concept",
+  "quote": "max_tool_result_tokens and max_old_tool_call_tokens cap oversized tool results",
+  "id": "max_tool_result_tokens",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "max_old_tool_call_tokens",
+  "type": "Concept",
+  "quote": "max_tool_result_tokens and max_old_tool_call_tokens cap oversized tool results",
+  "id": "max_old_tool_call_tokens",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "harness",
+  "type": "Concept",
+  "quote": "The harness described there fills in the levers that threshold tuning does not touch",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "context gauge",
+  "type": "Concept",
+  "quote": "the context gauge and the /context header turn the trigger into a visible signal",
+  "id": "context-gauge",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "/context header",
+  "type": "Concept",
+  "quote": "the context gauge and the /context header turn the trigger into a visible signal",
+  "id": "context-header",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "/cost figure",
+  "type": "Metric",
+  "quote": "the running /cost figure is the honest accounting of what a summarized window actually bought",
+  "id": "cost-figure",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "per-task threshold",
+  "type": "Concept",
+  "quote": "per-task thresholds decide when to compact, while the harness levers decide what the compaction call costs",
+  "id": "per-task-threshold",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "harness levers",
+  "type": "Concept",
+  "quote": "per-task thresholds decide when to compact, while the harness levers decide what the compaction call costs",
+  "id": "harness-levers",
+  "how": "new"
+ },
+ {
+  "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+  "kind": "evergreen",
+  "surface": "compaction discontinuity",
+  "type": "Concept",
+  "quote": "because the harm concentrates at the compaction discontinuity",
+  "id": "compaction-discontinuity",
+  "how": "new"
+ },
+ {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
   "kind": "evergreen",
   "surface": "GPT-OSS-120B",
@@ -37908,6 +38016,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "Docker Agent",
+  "type": "Tool",
+  "quote": "Docker Agent auto-compacts at 90% of the model context window by default.",
+  "id": "docker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "Compaction",
+  "type": "Concept",
+  "quote": "Compaction is the most expensive call in a session and can be routed to a cheaper model.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "compaction_model",
+  "type": "Concept",
+  "quote": "Pointing compaction_model at a smaller model (e.g. claude-haiku-4-5) keeps every other call on the primary model while shrinking the compaction cost.",
+  "id": "compaction_model",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "claude-haiku-4-5",
+  "type": "Tool",
+  "quote": "Pointing compaction_model at a smaller model (e.g. claude-haiku-4-5) keeps every other call on the primary model while shrinking the compaction cost.",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "On-demand compaction",
+  "type": "Method",
+  "quote": "On-demand compaction works on the main session and on sub-agent sessions.",
+  "id": "on-demand-compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "/compact",
+  "type": "Tool",
+  "quote": "The /compact command summarizes and compacts the current session immediately regardless of fill level.",
+  "id": "compact",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "/cost",
+  "type": "Tool",
+  "quote": "/cost shows the breakdown at any point.",
+  "id": "cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "Session cost tracking",
+  "type": "Concept",
+  "quote": "Session cost tracking is monotonic across compaction.",
+  "id": "session-cost-tracking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "context gauge",
+  "type": "Concept",
+  "quote": "reading a color-escalating context gauge",
+  "id": "context-gauge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "compaction_threshold",
+  "type": "Concept",
+  "quote": "Setting compaction_threshold (e.g. 0.8) lowers the trigger to compact earlier and earlier requests stay smaller and cheaper, or raises it to keep more verbatim history before the first summary.",
+  "id": "compaction_threshold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "max_tool_result_tokens",
+  "type": "Concept",
+  "quote": "max_tool_result_tokens caps each result at a token budget (approximated as len/4, the ~4 characters per token rule of thumb)",
+  "id": "max_tool_result_tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-context-compaction",
+  "kind": "source-note",
+  "surface": "max_old_tool_call_tokens",
+  "type": "Concept",
+  "quote": "max_old_tool_call_tokens reclaims space from stale calls; both are disabled by default (0).",
+  "id": "max_old_tool_call_tokens",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk",
   "kind": "source-note",
   "surface": "RAG",
@@ -41964,7 +42180,7 @@
   "type": "Method",
   "quote": "OpenAI's pre-warm environments guide describes preparing an agent workspace",
   "id": "pre-warm-environments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pre-warm-sandboxes-openai-api",
@@ -41982,7 +42198,7 @@
   "type": "Concept",
   "quote": "An Idempotency-Key header lets a retry return the original environment's ID with its current state",
   "id": "environment-s-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pre-warm-sandboxes-openai-api",
@@ -41991,7 +42207,7 @@
   "type": "Concept",
   "quote": "at idle shutdown the environment can enter suspended with a checkpoint retained 7 days",
   "id": "checkpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pre-warm-sandboxes-openai-api",
@@ -42000,7 +42216,7 @@
   "type": "Concept",
   "quote": "sharing one environment across up to 128 sessions trades workspace isolation for reuse",
   "id": "workspace-isolation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via",
@@ -55968,7 +56184,7 @@
   "type": "Concept",
   "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
   "id": "pre-warming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
@@ -55995,7 +56211,7 @@
   "type": "Tool",
   "quote": "Pre-warm sandboxes | OpenAI API",
   "id": "openai-api",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
@@ -56004,7 +56220,7 @@
   "type": "Concept",
   "quote": "the idle price is a 5-minute unattached expiry, not a standing pool",
   "id": "5-minute-unattached-expiry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
@@ -56013,7 +56229,7 @@
   "type": "Concept",
   "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
   "id": "predictable-arrivals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prepare-the-reward-hacking-monitor-before-the-update-not-after",

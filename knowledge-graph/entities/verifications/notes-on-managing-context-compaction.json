@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-managing-context-compaction",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1047,
+ "completion_tokens": 906,
+ "reasoning_tokens": 727,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.3,
+ "completion_tokens_all": 906,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Docker Agent",
+   "relation": "uses",
+   "target": "Compaction",
+   "verdict": "supported",
+   "reason": "Docker Agent triggers compaction, actively using it."
+  },
+  {
+   "id": 1,
+   "source": "compaction_model",
+   "relation": "uses",
+   "target": "claude-haiku-4-5",
+   "verdict": "supported",
+   "reason": "compaction_model is pointed at claude-haiku-4-5."
+  },
+  {
+   "id": 2,
+   "source": "/compact",
+   "relation": "part_of",
+   "target": "On-demand compaction",
+   "verdict": "co_mention",
+   "reason": "Both mentioned; quote does not assert /compact is a component of on-demand compaction."
+  },
+  {
+   "id": 3,
+   "source": "Session cost tracking",
+   "relation": "uses",
+   "target": "/cost",
+   "verdict": "co_mention",
+   "reason": "/cost shows the breakdown; quote does not say session cost tracking uses /cost."
+  }
+ ]
+}

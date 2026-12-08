@@ -1,0 +1,132 @@
+{
+ "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "54625f5d067d06c4",
+ "extracted_at": "2026-12-07T20:13:00-05:00",
+ "prompt_tokens": 1363,
+ "completion_tokens": 4598,
+ "reasoning_tokens": 3624,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 303.5,
+ "completion_tokens_all": 16598,
+ "entities": [
+  {
+   "name": "Docker Agent",
+   "type": "Tool",
+   "quote": "Docker Agent auto-compacts at 90% of the model window by default"
+  },
+  {
+   "name": "compaction_threshold",
+   "type": "Concept",
+   "quote": "the compaction_threshold and compaction_model knobs shift the trigger"
+  },
+  {
+   "name": "compaction_model",
+   "type": "Concept",
+   "quote": "the compaction_threshold and compaction_model knobs shift the trigger"
+  },
+  {
+   "name": "max_tool_result_tokens",
+   "type": "Concept",
+   "quote": "max_tool_result_tokens and max_old_tool_call_tokens cap oversized tool results"
+  },
+  {
+   "name": "max_old_tool_call_tokens",
+   "type": "Concept",
+   "quote": "max_tool_result_tokens and max_old_tool_call_tokens cap oversized tool results"
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "The harness described there fills in the levers that threshold tuning does not touch"
+  },
+  {
+   "name": "context gauge",
+   "type": "Concept",
+   "quote": "the context gauge and the /context header turn the trigger into a visible signal"
+  },
+  {
+   "name": "/context header",
+   "type": "Concept",
+   "quote": "the context gauge and the /context header turn the trigger into a visible signal"
+  },
+  {
+   "name": "/cost figure",
+   "type": "Metric",
+   "quote": "the running /cost figure is the honest accounting of what a summarized window actually bought"
+  },
+  {
+   "name": "per-task threshold",
+   "type": "Concept",
+   "quote": "per-task thresholds decide when to compact, while the harness levers decide what the compaction call costs"
+  },
+  {
+   "name": "harness levers",
+   "type": "Concept",
+   "quote": "per-task thresholds decide when to compact, while the harness levers decide what the compaction call costs"
+  },
+  {
+   "name": "compaction discontinuity",
+   "type": "Concept",
+   "quote": "because the harm concentrates at the compaction discontinuity"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Docker Agent",
+   "relation": "uses",
+   "target": "compaction_threshold",
+   "quote": "Docker Agent auto-compacts at 90% of the model window by default, and the compaction_threshold and compaction_model knobs shift the trigger",
+   "verifier": "supported",
+   "verifier_reason": "Quote says compaction_threshold knob shifts Docker Agent's compaction trigger.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Docker Agent",
+   "relation": "uses",
+   "target": "compaction_model",
+   "quote": "Docker Agent auto-compacts at 90% of the model window by default, and the compaction_threshold and compaction_model knobs shift the trigger",
+   "verifier": "supported",
+   "verifier_reason": "Quote says compaction_model knob shifts Docker Agent's compaction trigger.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "max_tool_result_tokens",
+   "relation": "part_of",
+   "target": "harness",
+   "quote": "The harness described there fills in the levers that threshold tuning does not touch: max_tool_result_tokens and max_old_tool_call_tokens cap oversized tool results",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists max_tool_result_tokens as a harness lever."
+  },
+  {
+   "source": "max_old_tool_call_tokens",
+   "relation": "part_of",
+   "target": "harness",
+   "quote": "The harness described there fills in the levers that threshold tuning does not touch: max_tool_result_tokens and max_old_tool_call_tokens cap oversized tool results",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists max_old_tool_call_tokens as a harness lever."
+  },
+  {
+   "source": "per-task threshold",
+   "relation": "contrasts_with",
+   "target": "harness levers",
+   "quote": "per-task thresholds decide when to compact, while the harness levers decide what the compaction call costs",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts per-task thresholds with harness levers via \"while\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
