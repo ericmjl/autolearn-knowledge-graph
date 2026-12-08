@@ -818,6 +818,13 @@
   "publication": "Strands Agents",
   "date": "2026-10-16"
  },
+ "finding-widespread-cheating-on-popular-agent-benchmarks": {
+  "title": "Finding Widespread Cheating on Popular Agent Benchmarks",
+  "url": "https://debugml.github.io/cheating-agents/",
+  "authors": "Eric Wong",
+  "publication": "DebugML",
+  "date": "2026-04-10"
+ },
  "fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow": {
   "title": "Fix LLM Judge Consistency for Engineers: MVVP + MLflow | MLflow",
   "url": "https://mlflow.org/articles/judge-consistency-llm/",
