@@ -9040,7 +9040,9 @@
   "gpt-5-mini": {
    "name": "GPT-5-mini",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "gpt-5.4-mini"
+   ],
    "status": "auto"
   },
   "distillation": {
@@ -29478,6 +29480,102 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "calibration-report": {
+   "name": "calibration report",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "disagreement-enriched-cut": {
+   "name": "disagreement-enriched cut",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uniform-random-spot-check": {
+   "name": "uniform random spot-check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grade-hallucination-mechanism": {
+   "name": "Grade-Hallucination mechanism",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen-raw": {
+   "name": "Qwen-raw",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "active-sampled-adjudication": {
+   "name": "active-sampled adjudication",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "natural-distribution-holdout": {
+   "name": "natural-distribution holdout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstention-share": {
+   "name": "abstention share",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-opus-4.7": {
+   "name": "Claude Opus 4.7",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grade-hallucination": {
+   "name": "Grade-Hallucination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bird-financial": {
+   "name": "BIRD-financial",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synca": {
+   "name": "SynCA",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unanimity-routing": {
+   "name": "unanimity routing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "234-question-set": {
+   "name": "234-question set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "200-question-spot-check": {
+   "name": "200-question spot-check",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-variant-sweep": {
+   "name": "four-variant sweep",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -42013,6 +42111,46 @@
    "string": 0.774,
    "cosine": 0.84,
    "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration report",
+   "b": "validation reports",
+   "b_id": "validation-reports",
+   "string": 0.857,
+   "cosine": 0.771,
+   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "abstention share",
+   "b": "Abstention rate",
+   "b_id": "abstention-rate",
+   "string": 0.839,
+   "cosine": 0.857,
+   "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Claude Opus 4.7",
+   "b": "Claude-Opus-4.5",
+   "b_id": "claude-opus-4.5",
+   "string": 0.933,
+   "cosine": 0.919,
+   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Grade-Hallucination",
+   "b": "pure hallucination",
+   "b_id": "pure-hallucination",
+   "string": 0.865,
+   "cosine": 0.781,
+   "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

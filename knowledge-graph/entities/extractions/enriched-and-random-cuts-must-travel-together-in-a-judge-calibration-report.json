@@ -1,0 +1,118 @@
+{
+ "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7f6caa27a6ca061e",
+ "extracted_at": "2026-12-08T03:10:39-05:00",
+ "prompt_tokens": 1450,
+ "completion_tokens": 4077,
+ "reasoning_tokens": 3164,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.9,
+ "completion_tokens_all": 4077,
+ "entities": [
+  {
+   "name": "calibration report",
+   "type": "Concept",
+   "quote": "A judge calibration report is only as honest as the two slices it ships."
+  },
+  {
+   "name": "disagreement-enriched cut",
+   "type": "Concept",
+   "quote": "The disagreement-enriched cut concentrates labels where the failure mode lives"
+  },
+  {
+   "name": "uniform random spot-check",
+   "type": "Concept",
+   "quote": "the uniform random spot-check measures the judge on typical traffic"
+  },
+  {
+   "name": "gpt-4o-mini",
+   "type": "Tool",
+   "quote": "the same deployed gpt-4o-mini judge reads kappa 0.04"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "reads kappa 0.04 on the 234-case enriched set and 0.42 on the 200-question random spot-check"
+  },
+  {
+   "name": "Grade-Hallucination mechanism",
+   "type": "Concept",
+   "quote": "the deployed judge's Grade-Hallucination mechanism over-flags 77.1% of human-faithful cases"
+  },
+  {
+   "name": "Qwen-raw",
+   "type": "Tool",
+   "quote": "reweighting the Qwen-raw 84.3% faithful rate to 90.6%"
+  },
+  {
+   "name": "active-sampled adjudication",
+   "type": "Concept",
+   "quote": "A third slice, the 382-question active-sampled adjudication, answers the head-to-head question"
+  },
+  {
+   "name": "natural-distribution holdout",
+   "type": "Concept",
+   "quote": "the natural-distribution holdout cannot certify what it cannot see"
+  },
+  {
+   "name": "abstention share",
+   "type": "Concept",
+   "quote": "abstention share stays the canary for that gap"
+  }
+ ],
+ "relations": [
+  {
+   "source": "disagreement-enriched cut",
+   "relation": "part_of",
+   "target": "calibration report",
+   "quote": "A judge calibration report is only as honest as the two slices it ships. The disagreement-enriched cut concentrates labels where the failure mode lives",
+   "verifier": "supported",
+   "verifier_reason": "Report ships two slices; disagreement-enriched cut is one."
+  },
+  {
+   "source": "uniform random spot-check",
+   "relation": "part_of",
+   "target": "calibration report",
+   "quote": "A judge calibration report is only as honest as the two slices it ships. The disagreement-enriched cut concentrates labels where the failure mode lives, and the uniform random spot-check measures the judge on typical traffic",
+   "verifier": "supported",
+   "verifier_reason": "Report ships two slices; uniform random spot-check is one."
+  },
+  {
+   "source": "disagreement-enriched cut",
+   "relation": "contrasts_with",
+   "target": "uniform random spot-check",
+   "quote": "The disagreement-enriched cut concentrates labels where the failure mode lives, and the uniform random spot-check measures the judge on typical traffic",
+   "verifier": "supported",
+   "verifier_reason": "Two slices set against failure-mode vs typical-traffic purposes."
+  },
+  {
+   "source": "gpt-4o-mini",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "the same deployed gpt-4o-mini judge reads kappa 0.04 on the 234-case enriched set and 0.42 on the 200-question random spot-check",
+   "verifier": "supported",
+   "verifier_reason": "Judge is scored/read by kappa on two sets."
+  },
+  {
+   "source": "calibration report",
+   "relation": "contrasts_with",
+   "target": "natural-distribution holdout",
+   "quote": "a calibration report must cover the full sampling loop, enriched for diagnosis, random for the population estimate, active for adjudication, and a separate validation split for selection, because the natural-distribution holdout cannot certify what it cannot see",
+   "verifier": "supported",
+   "verifier_reason": "Report's full loop is set against holdout's inability to certify."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

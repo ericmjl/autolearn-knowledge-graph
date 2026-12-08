@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1412,
+ "completion_tokens": 1791,
+ "reasoning_tokens": 1360,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.4,
+ "completion_tokens_all": 1791,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gpt-4o-mini",
+   "relation": "evaluated_on",
+   "target": "234-question set",
+   "verdict": "supported",
+   "reason": "Quote explicitly evaluates the judge on the 234-question set."
+  },
+  {
+   "id": 1,
+   "source": "gpt-4o-mini",
+   "relation": "evaluated_on",
+   "target": "200-question spot-check",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports agreement on the 200-question spot-check."
+  },
+  {
+   "id": 2,
+   "source": "gpt-4o-mini",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote states gpt-4o-mini reached kappa 0.04."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3.6-27B",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote states Qwen3.6-27B reached kappa 0.72."
+  },
+  {
+   "id": 4,
+   "source": "Claude Opus 4.7",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote reports Claude Opus 4.7's kappa as 0.71."
+  },
+  {
+   "id": 5,
+   "source": "gpt-5.4-mini",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote reports gpt-5.4-mini alone at kappa 0.63."
+  },
+  {
+   "id": 6,
+   "source": "unanimity routing",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote states unanimity routing reached kappa 0.79."
+  },
+  {
+   "id": 7,
+   "source": "gpt-4o-mini",
+   "relation": "contrasts_with",
+   "target": "gpt-5.4-mini",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts pairing with gpt-5.4-mini alone, not the two models directly."
+  },
+  {
+   "id": 8,
+   "source": "four-variant sweep",
+   "relation": "uses",
+   "target": "gpt-4o-mini",
+   "verdict": "wrong_type",
+   "reason": "Quote says sweep was on gpt-4o-mini, i.e. evaluated_on, not uses."
+  },
+  {
+   "id": 9,
+   "source": "Qwen3.6-27B",
+   "relation": "improves_on",
+   "target": "Claude Opus 4.7",
+   "verdict": "supported",
+   "reason": "Quote compares 0.72 versus 0.71, showing improvement."
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dc0eb9b6a4a7f072",
+ "extracted_at": "2026-12-08T03:11:18-05:00",
+ "prompt_tokens": 2032,
+ "completion_tokens": 7264,
+ "reasoning_tokens": 5777,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.2,
+ "completion_tokens_all": 7264,
+ "entities": [
+  {
+   "name": "gpt-4o-mini",
+   "type": "Tool",
+   "quote": "The deployed gpt-4o-mini judge agrees with two-author human gold at only Cohen's kappa 0.04"
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "type": "Tool",
+   "quote": "They replace it with a self-hosted Qwen3.6-27B judge"
+  },
+  {
+   "name": "Claude Opus 4.7",
+   "type": "Tool",
+   "quote": "versus Claude Opus 4.7's 0.71 [0.57, 0.83]"
+  },
+  {
+   "name": "gpt-5.4-mini",
+   "type": "Tool",
+   "quote": "Pairing the production gpt-4o-mini with gpt-5.4-mini dropped kappa to 0.57"
+  },
+  {
+   "name": "Grade-Hallucination",
+   "type": "Concept",
+   "quote": "almost all via a single mechanism they call Grade-Hallucination"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "Cohen's kappa 0.04"
+  },
+  {
+   "name": "BIRD-financial",
+   "type": "Dataset",
+   "quote": "flags 25.5% of BIRD-financial's expert-authored gold SQLs"
+  },
+  {
+   "name": "SynCA",
+   "type": "Tool",
+   "quote": "four-stage text-to-SQL pipeline (SynCA)"
+  },
+  {
+   "name": "unanimity routing",
+   "type": "Method",
+   "quote": "add 3-strong unanimity routing for high-stakes runs"
+  },
+  {
+   "name": "234-question set",
+   "type": "Dataset",
+   "quote": "on a disagreement-enriched 234-question set"
+  },
+  {
+   "name": "200-question spot-check",
+   "type": "Dataset",
+   "quote": "on a uniform-random 200-question spot-check"
+  },
+  {
+   "name": "four-variant sweep",
+   "type": "Method",
+   "quote": "A four-variant sweep on gpt-4o-mini"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gpt-4o-mini",
+   "relation": "evaluated_on",
+   "target": "234-question set",
+   "quote": "The deployed gpt-4o-mini judge agrees with two-author human gold at only Cohen's kappa 0.04 on a disagreement-enriched 234-question set",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly evaluates the judge on the 234-question set."
+  },
+  {
+   "source": "gpt-4o-mini",
+   "relation": "evaluated_on",
+   "target": "200-question spot-check",
+   "quote": "The deployed gpt-4o-mini judge agrees with two-author human gold at only Cohen's kappa 0.04 on a disagreement-enriched 234-question set and 0.42 on a uniform-random 200-question spot-check",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports agreement on the 200-question spot-check."
+  },
+  {
+   "source": "gpt-4o-mini",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "gpt-4o-mini reached kappa 0.04 [-0.02, 0.09]",
+   "verifier": "supported",
+   "verifier_reason": "Quote states gpt-4o-mini reached kappa 0.04."
+  },
+  {
+   "source": "Qwen3.6-27B",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "Qwen3.6-27B reached kappa 0.72 [0.59, 0.83]",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Qwen3.6-27B reached kappa 0.72."
+  },
+  {
+   "source": "Claude Opus 4.7",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "Qwen3.6-27B reached kappa 0.72 [0.59, 0.83] versus Claude Opus 4.7's 0.71 [0.57, 0.83]",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Claude Opus 4.7's kappa as 0.71."
+  },
+  {
+   "source": "gpt-5.4-mini",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "Pairing the production gpt-4o-mini with gpt-5.4-mini dropped kappa to 0.57 versus 0.63 for gpt-5.4-mini alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports gpt-5.4-mini alone at kappa 0.63."
+  },
+  {
+   "source": "unanimity routing",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "Unanimity routing over three strong judges reached kappa 0.79",
+   "verifier": "supported",
+   "verifier_reason": "Quote states unanimity routing reached kappa 0.79."
+  },
+  {
+   "source": "Qwen3.6-27B",
+   "relation": "improves_on",
+   "target": "Claude Opus 4.7",
+   "quote": "Qwen3.6-27B reached kappa 0.72 [0.59, 0.83] versus Claude Opus 4.7's 0.71 [0.57, 0.83]",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares 0.72 versus 0.71, showing improvement."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Qwen3.6-27B",
+    "relation": "improves_on",
+    "target": "gpt-4o-mini",
+    "quote": "A four-variant sweep on gpt-4o-mini flipped every variant from over-flagging to under-flagging and left the gap to Qwen's 0.72 open"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "gpt-4o-mini",
+   "relation": "contrasts_with",
+   "target": "gpt-5.4-mini",
+   "quote": "Pairing the production gpt-4o-mini with gpt-5.4-mini dropped kappa to 0.57 versus 0.63 for gpt-5.4-mini alone",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts pairing with gpt-5.4-mini alone, not the two models directly."
+  },
+  {
+   "source": "four-variant sweep",
+   "relation": "uses",
+   "target": "gpt-4o-mini",
+   "quote": "A four-variant sweep on gpt-4o-mini",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says sweep was on gpt-4o-mini, i.e. evaluated_on, not uses."
+  }
+ ]
+}

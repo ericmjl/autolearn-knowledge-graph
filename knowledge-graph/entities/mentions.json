@@ -4011,7 +4011,7 @@
   "type": "Concept",
   "quote": "Automated benchmark auditing surfaces far more major defects than headline scores reveal.",
   "id": "automated-benchmark-auditing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
@@ -4029,7 +4029,7 @@
   "type": "Concept",
   "quote": "emits structured findings (category, severity, evidence, suggested fix) across a uniform schema",
   "id": "uniform-schema",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
@@ -4038,7 +4038,7 @@
   "type": "Method",
   "quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode",
   "id": "trajectory-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
@@ -4047,7 +4047,7 @@
   "type": "Method",
   "quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode",
   "id": "static-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
@@ -4056,7 +4056,7 @@
   "type": "Concept",
   "quote": "Trajectory mode, which reads recorded agent runs",
   "id": "recorded-agent-runs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
@@ -4065,7 +4065,7 @@
   "type": "Concept",
   "quote": "exposes environment drift that static inspection misses",
   "id": "environment-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
@@ -4092,7 +4092,7 @@
   "type": "Dataset",
   "quote": "and Dabstep lifts 12.8 points",
   "id": "dabstep",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
@@ -4101,7 +4101,7 @@
   "type": "Method",
   "quote": "Filtering flagged tasks shifts leaderboard rankings",
   "id": "filtering-flagged-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
@@ -8674,6 +8674,96 @@
   "quote": "then replay that encrypted track into another model",
   "id": "encrypted-track",
   "how": "alias"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "calibration report",
+  "type": "Concept",
+  "quote": "A judge calibration report is only as honest as the two slices it ships.",
+  "id": "calibration-report",
+  "how": "new"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "disagreement-enriched cut",
+  "type": "Concept",
+  "quote": "The disagreement-enriched cut concentrates labels where the failure mode lives",
+  "id": "disagreement-enriched-cut",
+  "how": "new"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "uniform random spot-check",
+  "type": "Concept",
+  "quote": "the uniform random spot-check measures the judge on typical traffic",
+  "id": "uniform-random-spot-check",
+  "how": "new"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "gpt-4o-mini",
+  "type": "Tool",
+  "quote": "the same deployed gpt-4o-mini judge reads kappa 0.04",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "reads kappa 0.04 on the 234-case enriched set and 0.42 on the 200-question random spot-check",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "Grade-Hallucination mechanism",
+  "type": "Concept",
+  "quote": "the deployed judge's Grade-Hallucination mechanism over-flags 77.1% of human-faithful cases",
+  "id": "grade-hallucination-mechanism",
+  "how": "new"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "Qwen-raw",
+  "type": "Tool",
+  "quote": "reweighting the Qwen-raw 84.3% faithful rate to 90.6%",
+  "id": "qwen-raw",
+  "how": "new"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "active-sampled adjudication",
+  "type": "Concept",
+  "quote": "A third slice, the 382-question active-sampled adjudication, answers the head-to-head question",
+  "id": "active-sampled-adjudication",
+  "how": "new"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "natural-distribution holdout",
+  "type": "Concept",
+  "quote": "the natural-distribution holdout cannot certify what it cannot see",
+  "id": "natural-distribution-holdout",
+  "how": "new"
+ },
+ {
+  "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+  "kind": "evergreen",
+  "surface": "abstention share",
+  "type": "Concept",
+  "quote": "abstention share stays the canary for that gap",
+  "id": "abstention-share",
+  "how": "new"
  },
  {
   "note": "escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change",
@@ -21726,6 +21816,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "gpt-4o-mini",
+  "type": "Tool",
+  "quote": "The deployed gpt-4o-mini judge agrees with two-author human gold at only Cohen's kappa 0.04",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "Qwen3.6-27B",
+  "type": "Tool",
+  "quote": "They replace it with a self-hosted Qwen3.6-27B judge",
+  "id": "qwen3.8-27b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.7",
+  "type": "Tool",
+  "quote": "versus Claude Opus 4.7's 0.71 [0.57, 0.83]",
+  "id": "claude-opus-4.7",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "gpt-5.4-mini",
+  "type": "Tool",
+  "quote": "Pairing the production gpt-4o-mini with gpt-5.4-mini dropped kappa to 0.57",
+  "id": "gpt-5-mini",
+  "how": "auto-merge string=0.91 cos=0.93"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "Grade-Hallucination",
+  "type": "Concept",
+  "quote": "almost all via a single mechanism they call Grade-Hallucination",
+  "id": "grade-hallucination",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "Cohen's kappa 0.04",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "BIRD-financial",
+  "type": "Dataset",
+  "quote": "flags 25.5% of BIRD-financial's expert-authored gold SQLs",
+  "id": "bird-financial",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "SynCA",
+  "type": "Tool",
+  "quote": "four-stage text-to-SQL pipeline (SynCA)",
+  "id": "synca",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "unanimity routing",
+  "type": "Method",
+  "quote": "add 3-strong unanimity routing for high-stakes runs",
+  "id": "unanimity-routing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "234-question set",
+  "type": "Dataset",
+  "quote": "on a disagreement-enriched 234-question set",
+  "id": "234-question-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "200-question spot-check",
+  "type": "Dataset",
+  "quote": "on a uniform-random 200-question spot-check",
+  "id": "200-question-spot-check",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+  "kind": "source-note",
+  "surface": "four-variant sweep",
+  "type": "Method",
+  "quote": "A four-variant sweep on gpt-4o-mini",
+  "id": "four-variant-sweep",
+  "how": "new"
+ },
+ {
   "note": "notes-on-auto-router-for-llms-when-automatic-model-routing-pays-off",
   "kind": "source-note",
   "surface": "auto router",
@@ -21903,7 +22101,7 @@
   "type": "Tool",
   "quote": "The authors introduce Auto Benchmark Audit (ABA), an agentic framework that audits individual benchmark tasks across heterogeneous evaluation harnesses",
   "id": "auto-benchmark-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
@@ -21930,7 +22128,7 @@
   "type": "Method",
   "quote": "Against Terminal-Bench 2 maintainer PR #53 (21 issues across 18 tasks), the trajectory auditor recovers 14 strictly",
   "id": "trajectory-auditor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
@@ -21957,7 +22155,7 @@
   "type": "Dataset",
   "quote": "against BenchGuard gold sets it matches the Opus 4.6 baseline on ScienceAgentBench",
   "id": "benchguard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
@@ -21966,7 +22164,7 @@
   "type": "Dataset",
   "quote": "against BenchGuard gold sets it matches the Opus 4.6 baseline on ScienceAgentBench",
   "id": "scienceagentbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",

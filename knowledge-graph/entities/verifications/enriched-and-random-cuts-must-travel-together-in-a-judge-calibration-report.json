@@ -1,0 +1,54 @@
+{
+ "note": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1112,
+ "completion_tokens": 833,
+ "reasoning_tokens": 632,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 833,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "disagreement-enriched cut",
+   "relation": "part_of",
+   "target": "calibration report",
+   "verdict": "supported",
+   "reason": "Report ships two slices; disagreement-enriched cut is one."
+  },
+  {
+   "id": 1,
+   "source": "uniform random spot-check",
+   "relation": "part_of",
+   "target": "calibration report",
+   "verdict": "supported",
+   "reason": "Report ships two slices; uniform random spot-check is one."
+  },
+  {
+   "id": 2,
+   "source": "disagreement-enriched cut",
+   "relation": "contrasts_with",
+   "target": "uniform random spot-check",
+   "verdict": "supported",
+   "reason": "Two slices set against failure-mode vs typical-traffic purposes."
+  },
+  {
+   "id": 3,
+   "source": "gpt-4o-mini",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Judge is scored/read by kappa on two sets."
+  },
+  {
+   "id": 4,
+   "source": "calibration report",
+   "relation": "contrasts_with",
+   "target": "natural-distribution holdout",
+   "verdict": "supported",
+   "reason": "Report's full loop is set against holdout's inability to certify."
+  }
+ ]
+}

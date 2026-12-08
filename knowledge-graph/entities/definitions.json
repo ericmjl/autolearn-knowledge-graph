@@ -256,6 +256,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it runs the full candidate end-to-end, scored by LLM-as-judge, gating on regression/baseline loss/threshold breach."
   },
+  "200-question-spot-check": {
+   "evidence_quote": "on a uniform-random 200-question spot-check",
+   "generated_at": "2026-12-08T03:23:02-05:00",
+   "input_hash": "de3cf98097c294db",
+   "model": "inkling-2-mini",
+   "name": "200-question spot-check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+   ],
+   "text": "A uniform-random 200-question spot-check used to measure agreement between a judge and two-author human gold.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a uniform-random 200-question spot-check used to measure judge agreement with two-author human gold."
+  },
   "2017-ndss-paper": {
    "candidate": "The 2017 NDSS paper demonstrated a covert cache channel between two Amazon EC2 VMs fast enough to carry an SSH connection.",
    "evidence_quote": "A 2017 NDSS paper built a cache covert channel between two Amazon EC2 VMs fast enough to carry SSH",
@@ -332,6 +347,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes the workflow treating context and model choice as parallel, co-equal recommendations with the listed practices."
+  },
+  "234-question-set": {
+   "evidence_quote": "on a disagreement-enriched 234-question set",
+   "generated_at": "2026-12-08T03:23:02-05:00",
+   "input_hash": "77208d06de549f8f",
+   "model": "inkling-2-mini",
+   "name": "234-question set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+   ],
+   "text": "A disagreement-enriched 234-question set used to measure agreement between a judge and two-author human gold.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a disagreement-enriched 234-question set used to measure judge agreement with two-author human gold."
   },
   "246-real-issues": {
    "evidence_quote": "with 246 real issues assigned randomly to allow or disallow AI",
@@ -1062,6 +1092,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage calls abstention share the canary for missing evidence/inputs and the falsifier of the holdout's claim."
   },
+  "abstention-share": {
+   "evidence_quote": "abstention share stays the canary for that gap",
+   "generated_at": "2026-12-08T03:23:02-05:00",
+   "input_hash": "520c83dd785c6d22",
+   "model": "inkling-2-mini",
+   "name": "abstention share",
+   "prompt_version": "d4",
+   "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report"
+   ],
+   "text": "A canary for the gap between a held-out slice certifying the current distribution and failures the judge's view cannot reach.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says abstention share is the canary for the gap between a held-out slice certifying current distribution and unreachable failures."
+  },
   "abstention-thresholds": {
    "evidence_quote": "Corpus growth invalidates a fused retriever's abstention thresholds",
    "generated_at": "2026-12-07T08:30:33-05:00",
@@ -1628,6 +1673,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says traffic-derived cases remain after holdout sealing; Active pool is training target while Holdout measures real-world quality independently."
+  },
+  "active-sampled-adjudication": {
+   "evidence_quote": "the 382-question active-sampled adjudication, answers the head-to-head question",
+   "generated_at": "2026-12-08T03:23:02-05:00",
+   "input_hash": "d5be5f1f4045e810",
+   "model": "inkling-2-mini",
+   "name": "active-sampled adjudication",
+   "prompt_version": "d4",
+   "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report"
+   ],
+   "text": "A 382-question active-sampled adjudication slice that answers the head-to-head question.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a 382-question active-sampled adjudication slice answering the head-to-head question."
   },
   "actual-workflow": {
    "evidence_quote": "Evals must reflect the actual workflow, not a public benchmark.",
@@ -7439,6 +7499,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe BIRD as one of six execution-grounded benchmarks where TTHE reaches 48.7% mean execution accuracy vs 12.7% fixed baseline."
   },
+  "bird-financial": {
+   "evidence_quote": "flags 25.5% of BIRD-financial's expert-authored gold SQLs",
+   "generated_at": "2026-12-08T03:23:19-05:00",
+   "input_hash": "8370ca652c57ef30",
+   "model": "inkling-2-mini",
+   "name": "BIRD-financial",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+   ],
+   "text": "BIRD-financial is a dataset of expert-authored gold SQLs.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage refers to BIRD-financial's expert-authored gold SQLs, consistent with it being a dataset of such SQLs."
+  },
   "bisecting": {
    "evidence_quote": "Distinguish \"your diff broke this\" from \"this was already broken\" by bisecting against the base commit.",
    "generated_at": "2026-12-04T16:34:23-05:00",
@@ -8800,6 +8875,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists calibration problems as one of four systematic biases in LLM-as-judge evaluation, defined as nondeterminism even at low temperature."
+  },
+  "calibration-report": {
+   "evidence_quote": "A judge calibration report is only as honest as the two slices it ships.",
+   "generated_at": "2026-12-08T03:23:19-05:00",
+   "input_hash": "ea6ae1a7d6728484",
+   "model": "inkling-2-mini",
+   "name": "calibration report",
+   "prompt_version": "d4",
+   "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report"
+   ],
+   "text": "A judge calibration report is a report whose honesty depends on the two slices it ships: a disagreement-enriched cut and a uniform random spot-check.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a judge calibration report's honesty depends on the two slices it ships: enriched cut and random spot-check."
   },
   "calibration-run": {
    "evidence_quote": "Across 20 trial pairs (seed 7), separable drift was detected 100% of the time across all three channels, while framing-only drift was detected 0%",
@@ -11177,6 +11267,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages report it as a model with 1.3% misalignment and, as Claude-Opus-4.6, approaching the favorable region on Chatbot Arena."
+  },
+  "claude-opus-4.7": {
+   "evidence_quote": "versus Claude Opus 4.7's 0.71 [0.57, 0.83]",
+   "generated_at": "2026-12-08T03:23:19-05:00",
+   "input_hash": "31d21d25f25e1bd4",
+   "model": "inkling-2-mini",
+   "name": "Claude Opus 4.7",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+   ],
+   "text": "Claude Opus 4.7 is a closed-frontier model compared as a judge baseline, with kappa 0.71 on the 234-set and about 0.93 on the 200-question spot-check at about $30 per 1k questions.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage compares Claude Opus 4.7 as a judge baseline: kappa 0.71 on 234-set, about 0.93 on spot-check, about $30 per 1k questions."
   },
   "claude-opus-5": {
    "evidence_quote": "Claude Opus 5 reaches only 64.88 F1",
@@ -18934,6 +19039,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the disagreement-based WMV estimator tracks an oracle with perfect FPR/FNR knowledge within 0.5 points under drift; calibrated WMV matches an oracle without labels."
   },
+  "disagreement-enriched-cut": {
+   "evidence_quote": "The disagreement-enriched cut concentrates labels where the failure mode lives",
+   "generated_at": "2026-12-08T03:23:19-05:00",
+   "input_hash": "bde57a8aa2b8800e",
+   "model": "inkling-2-mini",
+   "name": "disagreement-enriched cut",
+   "prompt_version": "d4",
+   "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report"
+   ],
+   "text": "A disagreement-enriched cut is a slice of cases that concentrates labels where the failure mode lives.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says the disagreement-enriched cut concentrates labels where the failure mode lives."
+  },
   "disagreement-rate": {
    "evidence_quote": "a panel of judges whose rising disagreement rate flags a rubric that has become ambiguous before the score moves",
    "generated_at": "2026-12-04T16:40:04-05:00",
@@ -25661,6 +25781,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states four streams are traces, metrics, logs, and evaluations, collected rather than one."
   },
+  "four-variant-sweep": {
+   "candidate": "A four-variant sweep is a method that runs four variants on gpt-4o-mini; in the note it flipped every variant from over-flagging to under-flagging, with the no-preview variant best.",
+   "evidence_quote": "A four-variant sweep on gpt-4o-mini flipped every variant from over-flagging to under-flagging",
+   "generated_at": "2026-12-08T03:23:48-05:00",
+   "input_hash": "c0cf7e06e788f372",
+   "model": "inkling-2-mini",
+   "name": "four-variant sweep",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage identifies it as a sweep on gpt-4o-mini and reports the flip and best no-preview variant."
+  },
   "four-week-rollout": {
    "evidence_quote": "trace one agent, add p50/p95 cost and latency metrics, add sampled evaluation, then add behavioral alerts and redaction policy",
    "generated_at": "2026-12-04T20:18:06-05:00",
@@ -28710,24 +28846,25 @@
    "verifier_reason": "Passages show GPT-4o as an LLM used in benchmarks/studies of reasoning, agents, and vulnerability detection; retrieval is not explicitly shown but core definition is supported."
   },
   "gpt-4o-mini": {
-   "evidence_quote": "run one fast, cheap evaluator per dimension (gpt-4o-mini or claude-3-haiku)",
-   "generated_at": "2026-12-06T10:26:25-05:00",
-   "input_hash": "6535c66e588fab93",
+   "candidate": "GPT-4o-mini is a model used as an LLM judge and in ReAct agents; it is weaker than GPT-4o and can degrade sharply when a prompt is tuned for a stronger model.",
+   "evidence_quote": "GPT-4o outperforms GPT-4o-mini",
+   "generated_at": "2026-12-08T03:22:26-05:00",
+   "input_hash": "fe5f3220af028688",
    "model": "inkling-2-mini",
    "name": "GPT-4o-mini",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
     "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
-    "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
-    "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
-    "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
+    "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial"
    ],
-   "text": "GPT-4o-mini is a model used as a backbone for retrieval/reasoning systems and as a fast, cheap evaluator, and it is compared against GPT-4o and cheaper models.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages show it as a model used as backbone for retrieval/reasoning systems, as a fast cheap evaluator, and compared against GPT-4o and cheaper models."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support model/judge/ReAct use and weaker-than-GPT-4o, but the sharp-degradation claim is about GPT-3.5 Turbo, not GPT-4o-mini."
   },
   "gpt-5": {
    "evidence_quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0",
@@ -28750,21 +28887,21 @@
    "verifier_reason": "Passages compare GPT-5 on token cost, routing accuracy (RouterArena), and deep-research trajectories."
   },
   "gpt-5-mini": {
-   "candidate": "GPT-5-mini is a model in the language-model grid used for self-evolving harnesses; the notes treat it as a null region across languages.",
    "evidence_quote": "GPT-5-mini in every language",
-   "generated_at": "2026-12-05T08:32:14-05:00",
-   "input_hash": "c092b17986ffbbbb",
+   "generated_at": "2026-12-08T03:22:26-05:00",
+   "input_hash": "3fafd922144f3061",
    "model": "inkling-2-mini",
    "name": "GPT-5-mini",
    "prompt_version": "d4",
    "source_notes": [
     "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
     "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models"
    ],
-   "text": "",
+   "text": "GPT-5-mini is a model used in harness-evolution and judge-pairing experiments; it is a null region across languages and pairing it with gpt-4o-mini dropped kappa to 0.57.",
    "type": "Tool",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages place GPT-5-mini in the language-model grid for self-evolving harnesses and call it a null region across languages."
+   "verdict": "supported",
+   "verifier_reason": "Passages show GPT-5-mini as null region across languages and pairing with gpt-4o-mini dropping kappa to 0.57."
   },
   "gpt-5-nano": {
    "evidence_quote": "GPT-5 Nano trails at pooled AUROC 0.817 with a 0.353 false-positive rate",
@@ -29083,6 +29220,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage pairs graceful stop-and-handoff instead of abrupt kill with per-step token caps and per-run dollar caps."
+  },
+  "grade-hallucination": {
+   "evidence_quote": "almost all via a single mechanism they call Grade-Hallucination",
+   "generated_at": "2026-12-08T03:23:48-05:00",
+   "input_hash": "f75d66d1b15601c6",
+   "model": "inkling-2-mini",
+   "name": "Grade-Hallucination",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+   ],
+   "text": "Grade-Hallucination is the single mechanism behind almost all of the deployed judge's over-flagging of human-faithful cases.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says over-flagging is almost all via a single mechanism called Grade-Hallucination."
+  },
+  "grade-hallucination-mechanism": {
+   "evidence_quote": "the deployed judge's Grade-Hallucination mechanism over-flags 77.1% of human-faithful cases",
+   "generated_at": "2026-12-08T03:23:48-05:00",
+   "input_hash": "a677df78c2037b49",
+   "model": "inkling-2-mini",
+   "name": "Grade-Hallucination mechanism",
+   "prompt_version": "d4",
+   "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report"
+   ],
+   "text": "The Grade-Hallucination mechanism is the deployed judge's tendency to over-flag human-faithful cases, 77.1% in the enriched cut.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the mechanism over-flags 77.1% of human-faithful cases."
   },
   "grader": {
    "evidence_quote": "the grader turns outputs into scores",
@@ -35412,22 +35579,23 @@
   },
   "kappa": {
    "evidence_quote": "inter-annotator agreement at kappa >= 0.70",
-   "generated_at": "2026-12-05T07:25:39-05:00",
-   "input_hash": "b6e8319811291e1a",
+   "generated_at": "2026-12-08T03:22:26-05:00",
+   "input_hash": "67567d3ea8db5eb2",
    "model": "inkling-2-mini",
    "name": "kappa",
    "prompt_version": "d4",
    "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
     "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number",
     "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
     "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory",
-    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
-    "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
+    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
    ],
-   "text": "Kappa is a chance-corrected agreement measure used to calibrate LLM judges and size calibration sets, with kappa >= 0.70 for substantial agreement and kappa >= 0.80 for strong agreement.",
+   "text": "Kappa is a measure of agreement used to score judges against human gold or annotators, with thresholds such as kappa >= 0.70 for substantial agreement.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe kappa as chance-corrected agreement used to calibrate judges and size calibration sets, with 0.70/0.80 thresholds."
+   "verifier_reason": "Passages describe kappa as agreement measure for judges vs human gold/annotators, with kappa >= 0.70 as substantial-agreement threshold."
   },
   "kappa-decay": {
    "evidence_quote": "kappa decay under 0.05 between the same pinned judge snapshot run 30 days apart",
@@ -43467,6 +43635,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "natural-distribution-holdout": {
+   "evidence_quote": "the natural-distribution holdout cannot certify what it cannot see",
+   "generated_at": "2026-12-08T03:23:48-05:00",
+   "input_hash": "3c734ad2774c706e",
+   "model": "inkling-2-mini",
+   "name": "natural-distribution holdout",
+   "prompt_version": "d4",
+   "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report"
+   ],
+   "text": "A natural-distribution holdout is a held-out slice that certifies only the current distribution and misses failures the judge's view cannot reach.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a held-out slice certifies only the current distribution and misses unreachable failures."
   },
   "natural-hack-data": {
    "evidence_quote": "agents rarely hack when explicitly prohibited, and the observed hacks covered only fabrication and seed cherry-picking",
@@ -52530,6 +52713,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "qwen-raw": {
+   "generated_at": "2026-12-08T03:24:22-05:00",
+   "input_hash": "5d8033e4de655a9d",
+   "model": "inkling-2-mini",
+   "name": "Qwen-raw",
+   "prompt_version": "d4",
+   "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "qwen-variants": {
    "generated_at": "2026-12-06T00:33:58-05:00",
    "input_hash": "c26a70128240ac18",
@@ -52736,22 +52933,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen3.8-27b": {
-   "evidence_quote": "It averages 59.00% preference against matched direct generation with Qwen3-8B and 57.19% with Qwen3.8-27B",
-   "generated_at": "2026-12-05T14:31:28-05:00",
-   "input_hash": "73dd98b99712d903",
+   "evidence_quote": "57.19% with Qwen3.8-27B",
+   "generated_at": "2026-12-08T03:22:26-05:00",
+   "input_hash": "5767f1911d85bfb0",
    "model": "inkling-2-mini",
    "name": "Qwen3.8-27B",
    "prompt_version": "d4",
    "source_notes": [
     "a-fixed-verifier-goes-stale-as-the-harness-evolves",
     "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
     "notes-on-should-the-model-decide-when-to-compact-its-context",
     "notes-on-verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks"
    ],
-   "text": "Qwen3.8-27B is a model evaluated in verifier co-evolution and self-improvement experiments.",
+   "text": "Qwen3.8-27B is a model used in verifier co-evolution and serving experiments; it reaches 57.19% preference in UCoE and is associated with 4-15% prefill-compute reduction in SGLang.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Qwen3.8-27B evaluated in verifier co-evolution / self-improvement experiments (UCoE)."
+   "verifier_reason": "Passages show Qwen3.8-27B/Qwen3.6-27B in UCoE (57.19% preference) and SGLang prefill-compute reduction (4-15%)."
   },
   "qwen3.8-flash-next": {
    "evidence_quote": "the teacher weights (Qwen3.8-Flash-Next) stay fixed",
@@ -65870,6 +66068,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages use Syn-Ledger to measure harness-evolution gains and how much of a released gain survives shortcut removal or neutralization."
   },
+  "synca": {
+   "evidence_quote": "four-stage text-to-SQL pipeline (SynCA)",
+   "generated_at": "2026-12-08T03:24:22-05:00",
+   "input_hash": "209b042da9c476f5",
+   "model": "inkling-2-mini",
+   "name": "SynCA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+   ],
+   "text": "SynCA is a four-stage text-to-SQL pipeline that gates an analyst-assist tool.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states SynCA is a four-stage text-to-SQL pipeline gating an analyst-assist tool."
+  },
   "syntactic-correctness": {
    "evidence_quote": "syntactic correctness do not share a failure mode with the work and can run fully automated",
    "generated_at": "2026-12-04T19:12:20-05:00",
@@ -70688,6 +70901,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is the UN's internal oversight body that audits the organization."
   },
+  "unanimity-routing": {
+   "evidence_quote": "add 3-strong unanimity routing for high-stakes runs",
+   "generated_at": "2026-12-08T03:24:22-05:00",
+   "input_hash": "6ebd00abec1800b0",
+   "model": "inkling-2-mini",
+   "name": "unanimity routing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+   ],
+   "text": "Unanimity routing is a 3-strong routing pattern for high-stakes runs.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states 3-strong unanimity routing is added for high-stakes runs."
+  },
   "unattended-agent": {
    "evidence_quote": "Unattended agents fail silently - the loop terminates cleanly and reports success while producing nothing",
    "generated_at": "2026-12-05T14:36:24-05:00",
@@ -70842,6 +71070,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states uniform guardrails and static thresholds failed because agents differ in purpose, behavior, tools, and risk profile."
+  },
+  "uniform-random-spot-check": {
+   "evidence_quote": "the uniform random spot-check measures the judge on typical traffic",
+   "generated_at": "2026-12-08T03:24:22-05:00",
+   "input_hash": "2b801cbbc917eea9",
+   "model": "inkling-2-mini",
+   "name": "uniform random spot-check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report"
+   ],
+   "text": "A uniform random spot-check is a slice that measures the judge on typical traffic.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the uniform random spot-check measures the judge on typical traffic."
   },
   "uniform-reproducible-protocol": {
    "evidence_quote": "Tasks run under a uniform, reproducible protocol across harnesses.",
@@ -74342,5 +74585,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T02:20:10-05:00"
+ "updated_at": "2026-12-08T03:24:36-05:00"
 }
