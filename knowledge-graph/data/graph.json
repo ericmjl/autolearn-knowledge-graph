@@ -21308,6 +21308,60 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency.md"
+    },
+    {
+      "id": "raw-benchmark-contamination-detection-n-grams-miss-paraphrases",
+      "type": "RawArticle",
+      "label": "Benchmark Contamination Detection: N-grams Miss Paraphrases",
+      "title": "Benchmark Contamination Detection: N-grams Miss Paraphrases",
+      "url": "https://nexbytelab.com/ngram-dedup-paraphrase-benchmark-leak-detection/",
+      "hash_sha256": "09392975b0d80369",
+      "fetched_at": "2026-12-08T13:02:32Z",
+      "fetch_status": "ok",
+      "domain": "nexbytelab.com",
+      "path": "raw/benchmark-contamination-detection-n-grams-miss-paraphrases.md",
+      "created_at": "2026-12-08T13:08:58Z"
+    },
+    {
+      "id": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+      "type": "SourceNote",
+      "label": "Notes on: Benchmark Contamination Detection: N-grams Miss Paraphrases",
+      "title": "Notes on: Benchmark Contamination Detection: N-grams Miss Paraphrases",
+      "raw": "benchmark-contamination-detection-n-grams-miss-paraphrases",
+      "url": "https://nexbytelab.com/ngram-dedup-paraphrase-benchmark-leak-detection/",
+      "created_at": "2026-12-08T13:03:19Z",
+      "updated_at": "2026-12-08T13:03:19Z",
+      "path": "source-notes/notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases.md"
+    },
+    {
+      "id": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+      "type": "EvergreenNote",
+      "label": "Surface matching cannot certify a rewritten benchmark prompt",
+      "title": "Surface matching cannot certify a rewritten benchmark prompt",
+      "slug": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+      "inputs": [
+        "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+        "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model"
+      ],
+      "provenance_urls": [
+        "https://nexbytelab.com/ngram-dedup-paraphrase-benchmark-leak-detection/",
+        "https://arxiv.org/abs/2607.20911",
+        "https://arxiv.org/html/2606.12344v2",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-08T13:07:43Z",
+      "updated_at": "2026-12-08T13:07:43Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/surface-matching-cannot-certify-a-rewritten-benchmark-prompt.md"
     }
   ],
   "edges": [
@@ -31275,6 +31329,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -31543,6 +31653,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
       "target": "raw-bench-benchmarking-ai-agents-for-the-real-world"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+      "target": "raw-benchmark-contamination-detection-n-grams-miss-paraphrases"
     },
     {
       "type": "SUMMARIZES",
@@ -37896,6 +38011,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+      "target": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt",
+      "target": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "surveys-overstate-ai-productivity-because-they-measure-speed-not-value",
       "target": "notes-on-measuring-the-self-reported-impact-of-early-2026-ai-on-technical-worker-productivity"
     },
@@ -38578,62 +38703,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes",
-      "target": "eval-suite",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

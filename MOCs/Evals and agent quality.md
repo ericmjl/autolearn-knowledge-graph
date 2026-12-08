@@ -333,6 +333,7 @@
 - [[enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report|Enriched and random cuts must travel together in a judge calibration report]]
 - [[false-success-needs-a-witness-the-agent-cannot-author|False success needs a witness the agent cannot author]]
 - [[pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency|Pin, anchor, migrate and re-check the LLM judge as a versioned dependency]]
+- [[surface-matching-cannot-certify-a-rewritten-benchmark-prompt|Surface matching cannot certify a rewritten benchmark prompt]]
 
 ## Open questions
 
