@@ -21582,6 +21582,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery.md"
+    },
+    {
+      "id": "raw-calibrating-your-llm-judge-before-it-gates-anything",
+      "type": "RawArticle",
+      "label": "Calibrating your LLM judge before it gates anything",
+      "title": "Calibrating your LLM judge before it gates anything",
+      "url": "https://agentreliability.dev/k/calibrating-your-llm-judge",
+      "hash_sha256": "8796da425c5276d7",
+      "fetched_at": "2026-12-08T18:01:49Z",
+      "fetch_status": "ok",
+      "domain": "agentreliability.dev",
+      "path": "raw/calibrating-your-llm-judge-before-it-gates-anything.md",
+      "created_at": "2026-12-08T18:07:33Z"
+    },
+    {
+      "id": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+      "type": "SourceNote",
+      "label": "Notes on: Calibrating your LLM judge before it gates anything",
+      "title": "Notes on: Calibrating your LLM judge before it gates anything",
+      "raw": "calibrating-your-llm-judge-before-it-gates-anything",
+      "url": "https://agentreliability.dev/k/calibrating-your-llm-judge",
+      "created_at": "2026-12-08T18:02:21Z",
+      "updated_at": "2026-12-08T18:02:21Z",
+      "path": "source-notes/notes-on-calibrating-your-llm-judge-before-it-gates-anything.md"
+    },
+    {
+      "id": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "type": "EvergreenNote",
+      "label": "A calibrated judge gates only the decisions its measured precision supports",
+      "title": "A calibrated judge gates only the decisions its measured precision supports",
+      "slug": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "inputs": [
+        "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+        "an-llm-judge-advises-while-deterministic-checks-decide"
+      ],
+      "provenance_urls": [
+        "https://agentreliability.dev/k/calibrating-your-llm-judge",
+        "https://arxiv.org/abs/2609.02246",
+        "https://www.desplega.ai/blog/deep-dive-ai-agent-quality-gates",
+        "https://arxiv.org/html/2609.31937v1",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://sygentai.com/blog/2026-09-09-your-held-out-cases-get-spent-the-moment-the-agent-sees-them",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-08T18:06:26Z",
+      "updated_at": "2026-12-08T18:06:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports.md"
     }
   ],
   "edges": [
@@ -31661,6 +31714,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-advanced-tool-use-for-claude",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-calling",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-search-openai-api",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-search-openai-api",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-search-openai-api",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -31999,6 +32122,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
       "target": "raw-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+      "target": "raw-calibrating-your-llm-judge-before-it-gates-anything"
     },
     {
       "type": "SUMMARIZES",
@@ -33544,6 +33672,16 @@
       "type": "SYNTHESIZES",
       "source": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
       "target": "gates-automate-ending-the-run-but-semantics-need-an-external-check"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "target": "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "target": "an-llm-judge-advises-while-deterministic-checks-decide"
     },
     {
       "type": "SYNTHESIZES",
@@ -39039,76 +39177,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-introducing-advanced-tool-use-for-claude",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tool-calling",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tool-search-openai-api",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tool-search-openai-api",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tool-search-openai-api",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
