@@ -5707,7 +5707,9 @@
   "tokens": {
    "name": "tokens",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "token"
+   ],
    "status": "auto"
   },
   "coordination-drift": {
@@ -10521,7 +10523,9 @@
   "ci-cd": {
    "name": "CI/CD",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "CI/CD pipelines"
+   ],
    "status": "auto"
   },
   "supervised-evals": {
@@ -30519,6 +30523,168 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "runtime-check": {
+   "name": "runtime check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "server-managed-settings": {
+   "name": "server-managed settings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-inspection": {
+   "name": "static inspection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hardening-file": {
+   "name": "hardening file",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-week-pilot": {
+   "name": "two-week pilot",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "denial-logs": {
+   "name": "denial logs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mdm": {
+   "name": "MDM",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judgment-layer": {
+   "name": "judgment layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-boundary-layer": {
+   "name": "fixed boundary layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alignment-training": {
+   "name": "alignment training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-injection-probes": {
+   "name": "prompt injection probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-mode-classifier": {
+   "name": "auto mode classifier",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "egress-allowlisting": {
+   "name": "egress allowlisting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "managedsourcesbehavior": {
+   "name": "managedSourcesBehavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "status": {
+   "name": "/status",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "github-app-identities": {
+   "name": "GitHub App identities",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "credential-masking": {
+   "name": "credential masking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "github-app": {
+   "name": "GitHub App",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "managed-settings": {
+   "name": "managed settings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hooks": {
+   "name": "hooks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "onfailure": {
+   "name": "onFailure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "allowmanagedhooksonly": {
+   "name": "allowManagedHooksOnly",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "domain-allowlist": {
+   "name": "domain allowlist",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "github.com": {
+   "name": "github.com",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dns": {
+   "name": "DNS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exfiltration": {
+   "name": "exfiltration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "egress-filtering": {
+   "name": "egress filtering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -43594,6 +43760,66 @@
    "string": 0.85,
    "cosine": 0.789,
    "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "static inspection",
+   "b": "static selection",
+   "b_id": "static-selection",
+   "string": 0.848,
+   "cosine": 0.803,
+   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt injection probes",
+   "b": "Prompt-injection defenses",
+   "b_id": "prompt-injection-defenses",
+   "string": 0.783,
+   "cosine": 0.82,
+   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GitHub App",
+   "b": "GitHub MCP",
+   "b_id": "github-mcp",
+   "string": 0.8,
+   "cosine": 0.821,
+   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "managed settings",
+   "b": "server-managed settings",
+   "b_id": "server-managed-settings",
+   "string": 0.811,
+   "cosine": 0.89,
+   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "domain allowlist",
+   "b": "domain-level allow-lists",
+   "b_id": "domain-level-allow-lists",
+   "string": 0.821,
+   "cosine": 0.928,
+   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "egress filtering",
+   "b": "egress allowlisting",
+   "b_id": "egress-allowlisting",
+   "string": 0.686,
+   "cosine": 0.867,
+   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

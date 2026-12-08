@@ -1,0 +1,284 @@
+{
+ "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "7914973d22ca6421",
+ "extracted_at": "2026-12-08T17:21:39-05:00",
+ "seconds": 738.1,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 25042,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "judgment layer",
+   "type": "Concept",
+   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)"
+  },
+  {
+   "name": "fixed boundary layer",
+   "type": "Concept",
+   "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)"
+  },
+  {
+   "name": "alignment training",
+   "type": "Method",
+   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)"
+  },
+  {
+   "name": "prompt injection probes",
+   "type": "Method",
+   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)"
+  },
+  {
+   "name": "auto mode classifier",
+   "type": "Tool",
+   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)"
+  },
+  {
+   "name": "sandboxing",
+   "type": "Concept",
+   "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)"
+  },
+  {
+   "name": "egress allowlisting",
+   "type": "Concept",
+   "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)"
+  },
+  {
+   "name": "managedSourcesBehavior",
+   "type": "Concept",
+   "quote": "set managedSourcesBehavior to \"merge\" if needed"
+  },
+  {
+   "name": "/status",
+   "type": "Tool",
+   "quote": "confirm with /status which sources applied"
+  },
+  {
+   "name": "GitHub App identities",
+   "type": "Concept",
+   "quote": "per-agent GitHub App identities held outside the environment"
+  },
+  {
+   "name": "credential masking",
+   "type": "Concept",
+   "quote": "The guide adds per-agent GitHub App identities held outside the environment, credential masking, hooks that fail closed"
+  },
+  {
+   "name": "two-week pilot",
+   "type": "Method",
+   "quote": "a two-week pilot on a low-tier repository whose logs"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "By default Claude Code applies only the highest-ranked source"
+  },
+  {
+   "name": "GitHub Action",
+   "type": "Tool",
+   "quote": "Claude Code's GitHub Action runs as its own GitHub App"
+  },
+  {
+   "name": "GitHub App",
+   "type": "Tool",
+   "quote": "Claude Code's GitHub Action runs as its own GitHub App"
+  },
+  {
+   "name": "managed settings",
+   "type": "Concept",
+   "quote": "Managed settings reach a session via server-managed settings"
+  },
+  {
+   "name": "hooks",
+   "type": "Concept",
+   "quote": "the only hooks reaching the agent"
+  },
+  {
+   "name": "onFailure",
+   "type": "Concept",
+   "quote": "setting onFailure to block"
+  },
+  {
+   "name": "allowManagedHooksOnly",
+   "type": "Concept",
+   "quote": "using allowManagedHooksOnly"
+  },
+  {
+   "name": "sandbox",
+   "type": "Concept",
+   "quote": "strict sandbox"
+  },
+  {
+   "name": "CI/CD pipelines",
+   "type": "Concept",
+   "quote": "CI/CD pipelines should run the agent under its own identity"
+  },
+  {
+   "name": "domain allowlist",
+   "type": "Concept",
+   "quote": "A domain allowlist cannot tell your account from an attacker's."
+  },
+  {
+   "name": "github.com",
+   "type": "Tool",
+   "quote": "If github.com is allowed, the agent can push to a repository the attacker owns"
+  },
+  {
+   "name": "DNS",
+   "type": "Tool",
+   "quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up"
+  },
+  {
+   "name": "exfiltration",
+   "type": "Concept",
+   "quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up"
+  },
+  {
+   "name": "token",
+   "type": "Concept",
+   "quote": "once a token leaks an attacker can use it from anywhere"
+  },
+  {
+   "name": "egress filtering",
+   "type": "Concept",
+   "quote": "so egress filtering never sees the request"
+  }
+ ],
+ "relations": [
+  {
+   "source": "alignment training",
+   "relation": "part_of",
+   "target": "judgment layer",
+   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists alignment training as a component of the judgment layer."
+  },
+  {
+   "source": "prompt injection probes",
+   "relation": "part_of",
+   "target": "judgment layer",
+   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists prompt injection probes as a component of the judgment layer."
+  },
+  {
+   "source": "auto mode classifier",
+   "relation": "part_of",
+   "target": "judgment layer",
+   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists auto mode classifier as a component of the judgment layer."
+  },
+  {
+   "source": "sandboxing",
+   "relation": "part_of",
+   "target": "fixed boundary layer",
+   "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists sandboxing as a component of the fixed boundary layer."
+  },
+  {
+   "source": "egress allowlisting",
+   "relation": "part_of",
+   "target": "fixed boundary layer",
+   "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists egress allowlisting as a component of the fixed boundary layer."
+  },
+  {
+   "source": "GitHub Action",
+   "relation": "uses",
+   "target": "GitHub App",
+   "quote": "Claude Code's GitHub Action runs as its own GitHub App",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the GitHub Action runs as its own GitHub App.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "managed settings",
+   "quote": "Managed settings reach a session via server-managed settings, an MDM or OS-level policy, or a managed settings file, in that priority order. By default Claude Code applies only the highest-ranked source",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Code applies managed settings sources.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "managed settings",
+   "relation": "uses",
+   "target": "managedSourcesBehavior",
+   "quote": "The fix is to deliver managed settings by one route, or set managedSourcesBehavior to merge, and to run /status on a test machine to confirm which sources applied.",
+   "verifier": "supported",
+   "verifier_reason": "Quote recommends setting managedSourcesBehavior to merge for managed settings.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "hooks",
+   "relation": "uses",
+   "target": "onFailure",
+   "quote": "A failed hook must not let the call through. By default a hook that fails or times out lets the call through; the guide recommends setting onFailure to block",
+   "verifier": "supported",
+   "verifier_reason": "Quote recommends setting onFailure to block for hooks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "hooks",
+   "relation": "uses",
+   "target": "allowManagedHooksOnly",
+   "quote": "using allowManagedHooksOnly so the only hooks reaching the agent are ones the platform team put there",
+   "verifier": "supported",
+   "verifier_reason": "Quote says using allowManagedHooksOnly for hooks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DNS",
+   "relation": "part_of",
+   "target": "exfiltration",
+   "quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DNS is a second exfiltration route."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 30,
+  "relations": 14
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "GitHub Action",
+   "quote": "Claude Code's GitHub Action runs as its own GitHub App",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only describes Claude Code's GitHub Action, not Claude Code using it."
+  },
+  {
+   "source": "managed settings",
+   "relation": "depends_on",
+   "target": "/status",
+   "quote": "The fix is to deliver managed settings by one route, or set managedSourcesBehavior to merge, and to run /status on a test machine to confirm which sources applied.",
+   "verifier": "co_mention",
+   "verifier_reason": "/status is run to confirm sources, not a dependency of managed settings."
+  },
+  {
+   "source": "CI/CD pipelines",
+   "relation": "uses",
+   "target": "GitHub Action",
+   "quote": "CI/CD pipelines should run the agent under its own identity, one you can scope and revoke without touching any developer's account; for example, Claude Code's GitHub Action runs as its own GitHub App",
+   "verifier": "co_mention",
+   "verifier_reason": "GitHub Action is only an example of identity isolation, not a use by CI/CD pipelines."
+  }
+ ]
+}

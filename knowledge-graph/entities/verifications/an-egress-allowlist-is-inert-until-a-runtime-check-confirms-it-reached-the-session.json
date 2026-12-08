@@ -1,0 +1,62 @@
+{
+ "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1075,
+ "completion_tokens": 655,
+ "reasoning_tokens": 412,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.3,
+ "completion_tokens_all": 655,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "allowlist",
+   "relation": "depends_on",
+   "target": "runtime check",
+   "verdict": "supported",
+   "reason": "Allowlist is inert until runtime check confirms it; it needs the check."
+  },
+  {
+   "id": 1,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "server-managed settings",
+   "verdict": "supported",
+   "reason": "Quote says managed settings reach a Claude Code session through server-managed settings."
+  },
+  {
+   "id": 2,
+   "source": "runtime check",
+   "relation": "improves_on",
+   "target": "static inspection",
+   "verdict": "supported",
+   "reason": "Runtime check closes what static inspection cannot, i.e., improves on it."
+  },
+  {
+   "id": 3,
+   "source": "allowlist",
+   "relation": "depends_on",
+   "target": "per-agent credentials",
+   "verdict": "supported",
+   "reason": "Allowlist must run together with per-agent credentials."
+  },
+  {
+   "id": 4,
+   "source": "allowlist",
+   "relation": "depends_on",
+   "target": "hardening file",
+   "verdict": "supported",
+   "reason": "Allowlist must run together with a hardening file."
+  },
+  {
+   "id": 5,
+   "source": "two-week pilot",
+   "relation": "uses",
+   "target": "denial logs",
+   "verdict": "supported",
+   "reason": "Pilot treats denial logs as the evidence."
+  }
+ ]
+}

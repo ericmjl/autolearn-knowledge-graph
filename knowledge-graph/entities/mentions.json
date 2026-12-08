@@ -3339,6 +3339,96 @@
   "how": "alias"
  },
  {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "allowlist",
+  "type": "Concept",
+  "quote": "An egress allowlist is inert until a runtime check confirms it reached the session.",
+  "id": "allowlist",
+  "how": "alias"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "runtime check",
+  "type": "Concept",
+  "quote": "An egress allowlist is inert until a runtime check confirms it reached the session.",
+  "id": "runtime-check",
+  "how": "new"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Managed settings reach a Claude Code session through server-managed settings, an MDM or OS-level policy, and a managed settings file",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "server-managed settings",
+  "type": "Concept",
+  "quote": "Managed settings reach a Claude Code session through server-managed settings, an MDM or OS-level policy, and a managed settings file",
+  "id": "server-managed-settings",
+  "how": "new"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "static inspection",
+  "type": "Concept",
+  "quote": "the runtime check and the log review close what the static inspection cannot",
+  "id": "static-inspection",
+  "how": "new"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "per-agent credentials",
+  "type": "Concept",
+  "quote": "the allowlist answers where data can go, not what the agent could read, so it must run together with per-agent credentials and a hardening file verified to be read.",
+  "id": "per-agent-credentials",
+  "how": "alias"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "hardening file",
+  "type": "Concept",
+  "quote": "the allowlist answers where data can go, not what the agent could read, so it must run together with per-agent credentials and a hardening file verified to be read.",
+  "id": "hardening-file",
+  "how": "new"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "two-week pilot",
+  "type": "Method",
+  "quote": "the second check is a two-week pilot on a low-tier repository",
+  "id": "two-week-pilot",
+  "how": "new"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "denial logs",
+  "type": "Concept",
+  "quote": "treat the denial logs as the evidence, not the settings files",
+  "id": "denial-logs",
+  "how": "new"
+ },
+ {
+  "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+  "kind": "evergreen",
+  "surface": "MDM",
+  "type": "Concept",
+  "quote": "a MDM profile that turns on the sandbox leaves a managed settings file's egress allowlist silently inert",
+  "id": "mdm",
+  "how": "new"
+ },
+ {
   "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
   "kind": "evergreen",
   "surface": "eval suite",
@@ -48129,7 +48219,7 @@
   "type": "Tool",
   "quote": "Llama Guard 3 (8B) outperforms GPT-4 on safety classification",
   "id": "llama-guard-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
@@ -48165,7 +48255,7 @@
   "type": "Tool",
   "quote": "the Splunk 3B evaluator scores F1 0.95",
   "id": "splunk-3b-evaluator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
@@ -48174,7 +48264,7 @@
   "type": "Method",
   "quote": "SME-labeled test data, LoRA fine-tuning, validation against production traffic",
   "id": "lora-fine-tuning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
@@ -50632,6 +50722,249 @@
   "quote": "not pass/fail tests of instruction",
   "id": "pass-fail-tests",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "judgment layer",
+  "type": "Concept",
+  "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+  "id": "judgment-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "fixed boundary layer",
+  "type": "Concept",
+  "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
+  "id": "fixed-boundary-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "alignment training",
+  "type": "Method",
+  "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+  "id": "alignment-training",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "prompt injection probes",
+  "type": "Method",
+  "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+  "id": "prompt-injection-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "auto mode classifier",
+  "type": "Tool",
+  "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+  "id": "auto-mode-classifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "sandboxing",
+  "type": "Concept",
+  "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
+  "id": "sandboxing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "egress allowlisting",
+  "type": "Concept",
+  "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
+  "id": "egress-allowlisting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "managedSourcesBehavior",
+  "type": "Concept",
+  "quote": "set managedSourcesBehavior to \"merge\" if needed",
+  "id": "managedsourcesbehavior",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "/status",
+  "type": "Tool",
+  "quote": "confirm with /status which sources applied",
+  "id": "status",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "GitHub App identities",
+  "type": "Concept",
+  "quote": "per-agent GitHub App identities held outside the environment",
+  "id": "github-app-identities",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "credential masking",
+  "type": "Concept",
+  "quote": "The guide adds per-agent GitHub App identities held outside the environment, credential masking, hooks that fail closed",
+  "id": "credential-masking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "two-week pilot",
+  "type": "Method",
+  "quote": "a two-week pilot on a low-tier repository whose logs",
+  "id": "two-week-pilot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "By default Claude Code applies only the highest-ranked source",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "GitHub Action",
+  "type": "Tool",
+  "quote": "Claude Code's GitHub Action runs as its own GitHub App",
+  "id": "github-action",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "GitHub App",
+  "type": "Tool",
+  "quote": "Claude Code's GitHub Action runs as its own GitHub App",
+  "id": "github-app",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "managed settings",
+  "type": "Concept",
+  "quote": "Managed settings reach a session via server-managed settings",
+  "id": "managed-settings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "hooks",
+  "type": "Concept",
+  "quote": "the only hooks reaching the agent",
+  "id": "hooks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "onFailure",
+  "type": "Concept",
+  "quote": "setting onFailure to block",
+  "id": "onfailure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "allowManagedHooksOnly",
+  "type": "Concept",
+  "quote": "using allowManagedHooksOnly",
+  "id": "allowmanagedhooksonly",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "sandbox",
+  "type": "Concept",
+  "quote": "strict sandbox",
+  "id": "sandbox",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "CI/CD pipelines",
+  "type": "Concept",
+  "quote": "CI/CD pipelines should run the agent under its own identity",
+  "id": "ci-cd",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "domain allowlist",
+  "type": "Concept",
+  "quote": "A domain allowlist cannot tell your account from an attacker's.",
+  "id": "domain-allowlist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "github.com",
+  "type": "Tool",
+  "quote": "If github.com is allowed, the agent can push to a repository the attacker owns",
+  "id": "github.com",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "DNS",
+  "type": "Tool",
+  "quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up",
+  "id": "dns",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "exfiltration",
+  "type": "Concept",
+  "quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up",
+  "id": "exfiltration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "token",
+  "type": "Concept",
+  "quote": "once a token leaks an attacker can use it from anywhere",
+  "id": "tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+  "kind": "source-note",
+  "surface": "egress filtering",
+  "type": "Concept",
+  "quote": "so egress filtering never sees the request",
+  "id": "egress-filtering",
+  "how": "new"
  },
  {
   "note": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
@@ -64896,7 +65229,7 @@
   "type": "Tool",
   "quote": "Shadow mode routes all traffic through the new SLM while the incumbent stays authoritative",
   "id": "slm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
@@ -64923,7 +65256,7 @@
   "type": "Method",
   "quote": "keep 500+ SME-labeled real-traffic examples held out for the F1-gap check",
   "id": "f1-gap-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
@@ -64932,7 +65265,7 @@
   "type": "Method",
   "quote": "novel failure modes get caught by confidence thresholding",
   "id": "confidence-threshold",
-  "how": "auto-merge string=0.93 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
@@ -64950,7 +65283,7 @@
   "type": "Concept",
   "quote": "drift out of their trained envelope quietly",
   "id": "trained-envelope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
@@ -64959,7 +65292,7 @@
   "type": "Dataset",
   "quote": "Hold out 500+ SME-labeled examples from real production traffic",
   "id": "sme-labeled-examples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
@@ -64995,7 +65328,7 @@
   "type": "Method",
   "quote": "request-aware load balancing instead of naive round-robin that wastes 40-60% of GPU capacity",
   "id": "request-aware-load-balancing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles",

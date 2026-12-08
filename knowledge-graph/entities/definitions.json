@@ -3896,6 +3896,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "alignment-training": {
+   "evidence_quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+   "generated_at": "2026-12-08T17:34:06-05:00",
+   "input_hash": "caa8dccc1fd15b45",
+   "model": "inkling-2-mini",
+   "name": "alignment training",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "Alignment training is one part of the judgment layer in the guide's defense split, alongside prompt injection probes and an auto mode classifier.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists alignment training as part of the judgment layer alongside prompt injection probes and an auto mode classifier."
+  },
   "all_turns": {
    "evidence_quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns",
    "generated_at": "2026-12-05T10:31:43-05:00",
@@ -3929,20 +3944,36 @@
   },
   "allowlist": {
    "evidence_quote": "An allowlist answers where data can go, and says nothing about what the agent could read in the first place",
-   "generated_at": "2026-12-05T15:32:12-05:00",
-   "input_hash": "df228bd037b08baa",
+   "generated_at": "2026-12-08T17:33:05-05:00",
+   "input_hash": "60aaff98eb1652f5",
    "model": "inkling-2-mini",
    "name": "allowlist",
    "prompt_version": "d4",
    "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
     "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
     "notes-on-agentic-ai-and-security",
     "notes-on-what-your-agent-sandbox-can-reach-by-default-workos"
    ],
-   "text": "An allowlist is a control that answers where data can go, such as which domains a container may reach, but it says nothing about what the agent could read in the first place.",
+   "text": "An allowlist is a control that answers where data can go, but not what the agent could read; it is inert unless a runtime check confirms it reached the session.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state allowlist answers where data can go (e.g., container domains) and says nothing about what the agent could read."
+   "verifier_reason": "Passages state allowlist answers where data can go, not what agent could read, and is inert until runtime confirms it reached the session."
+  },
+  "allowmanagedhooksonly": {
+   "evidence_quote": "using allowManagedHooksOnly so the only hooks reaching the agent are ones the platform team put there",
+   "generated_at": "2026-12-08T17:34:06-05:00",
+   "input_hash": "db5c66ee07a51295",
+   "model": "inkling-2-mini",
+   "name": "allowManagedHooksOnly",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "allowManagedHooksOnly is used so that the only hooks reaching the agent are ones the platform team put there.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says allowManagedHooksOnly ensures only platform-team-placed hooks reach the agent."
   },
   "alpacaeval": {
    "evidence_quote": "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens.",
@@ -5876,6 +5907,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages say auto mode is a Claude Code mode replacing most approvals with a classifier model to protect against prompt injection and pauses after repeated blocks interactively."
+  },
+  "auto-mode-classifier": {
+   "evidence_quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+   "generated_at": "2026-12-08T17:34:06-05:00",
+   "input_hash": "204a853d472d76ec",
+   "model": "inkling-2-mini",
+   "name": "auto mode classifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "The auto mode classifier is one part of the judgment layer in the guide's defense split, alongside alignment training and prompt injection probes.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists the auto mode classifier as part of the judgment layer alongside alignment training and prompt injection probes."
   },
   "auto-re-baselining": {
    "evidence_quote": "Auto re-baselining is the one anti-pattern that breaks the loop",
@@ -10598,18 +10644,20 @@
    "verifier_reason": "Passages describe CI as the step that rejects/fails builds (model-swap PRs, pass-rate gates) when checks are not met."
   },
   "ci-cd": {
-   "generated_at": "2026-12-04T21:32:04-05:00",
-   "input_hash": "f6a1c1a3267172fb",
+   "evidence_quote": "the dataset becomes a release gate in CI/CD",
+   "generated_at": "2026-12-08T17:33:41-05:00",
+   "input_hash": "b830ccfb7b3e9293",
    "model": "inkling-2-mini",
    "name": "CI/CD",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-ai-agent-regression-testing-from-production-failures"
+    "notes-on-ai-agent-regression-testing-from-production-failures",
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
    ],
-   "text": "",
+   "text": "CI/CD is the pipeline in which eval datasets become release gates and agents run under their own identity.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe eval datasets becoming release gates in CI/CD and agents running under their own identity in CI/CD pipelines."
   },
   "ci-cd-release-gate": {
    "evidence_quote": "the golden dataset becomes a CI/CD release gate",
@@ -11208,23 +11256,23 @@
   },
   "claude-code": {
    "evidence_quote": "Claude Code reads its strictAllowlist only from user or managed settings",
-   "generated_at": "2026-12-07T13:19:29-05:00",
-   "input_hash": "253e3f6e689914cd",
+   "generated_at": "2026-12-08T17:33:05-05:00",
+   "input_hash": "da574842b33d337c",
    "model": "inkling-2-mini",
    "name": "Claude Code",
    "prompt_version": "d4",
    "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
     "audit-records-must-live-outside-the-agent-s-boundary",
     "compaction-summaries-recycle-instructions-into-trusted-state",
     "context-signals-outrank-context-size",
     "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
-    "focused-agents-hold-together-through-artifacts-not-prose",
-    "independent-live-verification-beats-agent-self-grading"
+    "focused-agents-hold-together-through-artifacts-not-prose"
    ],
-   "text": "Claude Code is a coding-agent tool used in agent harnesses; it sends its own compaction summaries, reads strictAllowlist from user or managed settings, and can run as one subprocess per session.",
+   "text": "Claude Code is a tool that runs agent sessions, configured through settings and sandbox/egress controls, and sends its own summaries.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Claude Code as a harness/agent tool that sends its own compaction summaries, reads strictAllowlist from user/managed settings, and runs as one subprocess per session."
+   "verifier_reason": "Passages describe Claude Code as a tool/agent session runner configured via settings, sandbox/egress controls, and sending its own summaries."
   },
   "claude-code-on-the-web": {
    "evidence_quote": "Claude Code on the web publishes a Trusted default allowlist of close to 200 entries",
@@ -16139,6 +16187,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "credential-masking": {
+   "candidate": "Credential masking is a control added by the enterprise guide to secure coding agents.",
+   "evidence_quote": "credential masking",
+   "generated_at": "2026-12-08T17:34:30-05:00",
+   "input_hash": "b674e70df478f730",
+   "model": "inkling-2-mini",
+   "name": "credential masking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: calls it 'coding agent', which the passages do not say; verifier: Passage states the guide adds credential masking alongside other controls."
+  },
   "credential-slot": {
    "evidence_quote": "Treat every published agent transcript as a credential slot",
    "generated_at": "2026-12-05T19:30:24-05:00",
@@ -18488,6 +18552,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the failure mode should be demotion to human review rather than a crash, treating a gate trip as demotion rather than an error."
   },
+  "denial-logs": {
+   "evidence_quote": "treat the denial logs as the evidence, not the settings files",
+   "generated_at": "2026-12-08T17:34:30-05:00",
+   "input_hash": "af2235875d154eb7",
+   "model": "inkling-2-mini",
+   "name": "denial logs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session"
+   ],
+   "text": "Denial logs are the evidence that an egress control fires, rather than the settings files.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says denial logs are the evidence that an egress control fires, not settings files."
+  },
   "dense-debate": {
    "evidence_quote": "Dense debate lands homogeneous teams in the hard-ceiling regime.",
    "generated_at": "2026-12-08T10:27:09-05:00",
@@ -19862,6 +19941,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "dns": {
+   "evidence_quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up",
+   "generated_at": "2026-12-08T17:34:30-05:00",
+   "input_hash": "f8d6c28234ed945b",
+   "model": "inkling-2-mini",
+   "name": "DNS",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states DNS is a second exfiltration route because data can be encoded into looked-up names."
+  },
   "docker": {
    "evidence_quote": "every benchmark runs the vulnerable target in Docker",
    "generated_at": "2026-12-07T20:25:07-05:00",
@@ -19925,6 +20019,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it wraps the corpus in a separate signed SHA-256 manifest verified before retrieval, failing poisoned documents."
+  },
+  "domain-allowlist": {
+   "candidate": "A domain allowlist cannot tell your account from an attacker's; if github.com is allowed, the agent can push to a repository the attacker owns.",
+   "evidence_quote": "A domain allowlist cannot tell your account from an attacker's.",
+   "generated_at": "2026-12-08T17:34:30-05:00",
+   "input_hash": "73eaf3eaa1bccfbd",
+   "model": "inkling-2-mini",
+   "name": "domain allowlist",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports a limitation of domain allowlists, not what the entity is."
   },
   "domain-level-allow-lists": {
    "evidence_quote": "domain-level allow-lists at the network layer",
@@ -20916,6 +21026,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define EFL as empirical upper-tail run-level reference-centered-surprisal statistic; pronounced EFL coincides with declining Terminal-Bench pass rate."
   },
+  "egress-allowlisting": {
+   "evidence_quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
+   "generated_at": "2026-12-08T17:34:49-05:00",
+   "input_hash": "927b96e2b930f8cb",
+   "model": "inkling-2-mini",
+   "name": "egress allowlisting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "Egress allowlisting is a fixed boundary control in the guide's defense layer, alongside permission rules, Bash command analysis, hooks and sandboxing.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists egress allowlisting as part of the fixed boundary layer alongside permission rules, Bash command analysis, hooks and sandboxing."
+  },
   "egress-channels": {
    "evidence_quote": "Egress channels are trivially interchangeable",
    "generated_at": "2026-12-04T21:33:55-05:00",
@@ -20945,6 +21070,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage ties egress controls to blocking outbound calls so unattended sandboxes do not become exfiltration paths."
+  },
+  "egress-filtering": {
+   "generated_at": "2026-12-08T17:34:49-05:00",
+   "input_hash": "ddde19cc3967f92a",
+   "model": "inkling-2-mini",
+   "name": "egress filtering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "egress-monitoring": {
    "evidence_quote": "detected days later by egress monitoring",
@@ -23340,6 +23479,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state per-tool attempt, time, and token-spend budgets live in the execution wrapper, enforced outside the model."
   },
+  "exfiltration": {
+   "evidence_quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up",
+   "generated_at": "2026-12-08T17:34:49-05:00",
+   "input_hash": "a8d94cfa0498d721",
+   "model": "inkling-2-mini",
+   "name": "exfiltration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "Exfiltration is the route by which data leaves, including DNS, where data can be encoded into the names an agent looks up.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls DNS a second exfiltration route because data can be encoded into names the agent looks up."
+  },
   "exfiltration-success-rates": {
    "evidence_quote": "experiments on computer-use agents measured end-to-end exfiltration success rates up to 85%",
    "generated_at": "2026-12-04T21:34:45-05:00",
@@ -25397,6 +25551,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "fixed-boundary-layer": {
+   "evidence_quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
+   "generated_at": "2026-12-08T17:34:49-05:00",
+   "input_hash": "b5881e9dde27d591",
+   "model": "inkling-2-mini",
+   "name": "fixed boundary layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "The fixed boundary layer is one of two defense layers in the guide, made up of permission rules, Bash command analysis, hooks, sandboxing and egress allowlisting.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the guide splits defense into judgment and fixed boundary layers, with the latter comprising permission rules, Bash command analysis, hooks, sandboxing and egress allowlisting."
   },
   "fixed-branching-factor": {
    "evidence_quote": "Both reject the same fixed branching factor",
@@ -28461,21 +28630,51 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "github-action": {
-   "candidate": "GitHub Action is a CI check that runs evals on every pull request and blocks merges that drop quality below a configured threshold; it also runs as a required check for lint-cases.py.",
    "evidence_quote": "A GitHub Action runs evals on every pull request and blocks merges that drop quality below a configured threshold.",
-   "generated_at": "2026-12-06T23:18:01-05:00",
-   "input_hash": "74be0e501238c6ed",
+   "generated_at": "2026-12-08T17:33:41-05:00",
+   "input_hash": "98d03150a57b68cb",
    "model": "inkling-2-mini",
    "name": "GitHub Action",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint"
+    "notes-on-agent-regression-eval-set-the-ratchet-rule-the-provenance-schema-and-the-80-line-lint",
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
    ],
-   "text": "",
+   "text": "GitHub Action is a CI automation tool that runs evals on pull requests and blocks merges that drop quality below a configured threshold.",
    "type": "Tool",
-   "verdict": "wrong",
-   "verifier_reason": "Passage says a GitHub Action runs evals on PRs and blocks merges below threshold, but lint-cases.py runs as the required GitHub Actions check, not the Action running for lint-cases.py."
+   "verdict": "supported",
+   "verifier_reason": "Passage states a GitHub Action runs evals on every pull request and blocks merges below a configured threshold."
+  },
+  "github-app": {
+   "evidence_quote": "Claude Code's GitHub Action runs as its own GitHub App",
+   "generated_at": "2026-12-08T17:35:13-05:00",
+   "input_hash": "c2cab106a9e01bed",
+   "model": "inkling-2-mini",
+   "name": "GitHub App",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "A GitHub App is a separate identity an agent runs under, so its work arrives under its own name rather than the developer's.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the agent runs under its own identity/GitHub App and work arrives under its own name, not the developer's."
+  },
+  "github-app-identities": {
+   "evidence_quote": "per-agent GitHub App identities held outside the environment",
+   "generated_at": "2026-12-08T17:35:13-05:00",
+   "input_hash": "93d1f6404f62272c",
+   "model": "inkling-2-mini",
+   "name": "GitHub App identities",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "GitHub App identities held outside the environment, one per agent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says the guide adds per-agent GitHub App identities held outside the environment."
   },
   "github-copilot": {
    "evidence_quote": "CodeAgent outperforms commercial products like GitHub Copilot",
@@ -28571,6 +28770,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says a separate proxy holds the GitHub token outside the sandbox, so it never enters the blast radius and dies at revocation."
+  },
+  "github.com": {
+   "generated_at": "2026-12-08T17:35:13-05:00",
+   "input_hash": "661f46b47323d7b6",
+   "model": "inkling-2-mini",
+   "name": "github.com",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gitingest": {
    "evidence_quote": "use tools like MCP, gitingest, or repo2txt to package context",
@@ -30968,6 +31181,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says hardcoded eval thresholds decay within months because the environment shifts around them."
   },
+  "hardening-file": {
+   "evidence_quote": "a hardening file verified to be read",
+   "generated_at": "2026-12-08T17:35:13-05:00",
+   "input_hash": "66594e8423592d75",
+   "model": "inkling-2-mini",
+   "name": "hardening file",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session"
+   ],
+   "text": "A hardening file is a file verified to be read, run together with per-agent credentials and an egress allowlist.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the allowlist must run with per-agent credentials and a hardening file verified to be read."
+  },
   "harmonic-mean": {
    "evidence_quote": "CDD scores 67.2% clean / 78.1% adversarial (72.23% harmonic mean)",
    "generated_at": "2026-12-05T01:38:08-05:00",
@@ -32425,6 +32653,21 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passage states HoneyHive argues offline and online evaluation catch different failures, with offline for known regressions and online for live-traffic drift and unanticipated failures."
+  },
+  "hooks": {
+   "evidence_quote": "A failed hook must not let the call through",
+   "generated_at": "2026-12-08T17:35:31-05:00",
+   "input_hash": "6a758aba9c684a46",
+   "model": "inkling-2-mini",
+   "name": "hooks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "Hooks are checks in the fixed boundary layer around agent calls; a failed or timed-out hook must not let the call through, and only hooks the platform team put there should reach the agent.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies hooks as fixed boundary-layer checks, recommends fail-closed behavior and allowManagedHooksOnly so only platform-team hooks reach the agent."
   },
   "hops-per-query": {
    "evidence_quote": "teams must track hops per query, tool selection precision, redundant retrieval rate",
@@ -41355,6 +41598,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "mdm": {
+   "evidence_quote": "Managed settings reach a Claude Code session through server-managed settings, an MDM or OS-level policy, and a managed settings file",
+   "generated_at": "2026-12-08T17:35:51-05:00",
+   "input_hash": "26ab98b5a84724df",
+   "model": "inkling-2-mini",
+   "name": "MDM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session"
+   ],
+   "text": "MDM is one of the routes by which managed settings reach a Claude Code session, alongside server-managed settings and a managed settings file. An MDM profile that turns on the sandbox can leave a managed settings file's egress allowlist silently inert.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists MDM/OS-level policy as one route for managed settings, alongside server-managed settings and a managed settings file, and describes the sandbox/egress-allowlist interaction."
+  },
   "mean-5": {
    "evidence_quote": "averages 77.4% (Mean@5)",
    "generated_at": "2026-12-05T16:39:48-05:00",
@@ -46296,6 +46554,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts a one-time launch validation with needed scheduled re-baselining because baselines certify past behavior."
   },
+  "onfailure": {
+   "evidence_quote": "the guide recommends setting onFailure to block",
+   "generated_at": "2026-12-08T17:35:51-05:00",
+   "input_hash": "99cdbad719e31707",
+   "model": "inkling-2-mini",
+   "name": "onFailure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "onFailure is a hook setting; setting it to block makes a failed or timed-out hook not let the call through.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a failed or timed-out hook lets the call through by default and recommends setting onFailure to block so it does not."
+  },
   "online-evals": {
    "evidence_quote": "online evals score live traces after launch and answer what is happening to users right now",
    "generated_at": "2026-12-04T17:36:38-05:00",
@@ -49184,19 +49457,20 @@
   },
   "per-agent-credentials": {
    "evidence_quote": "pairing it with per-agent credentials and a default-deny tool map bounds the blast radius",
-   "generated_at": "2026-12-05T15:34:34-05:00",
-   "input_hash": "1c23e87aa4567342",
+   "generated_at": "2026-12-08T17:33:41-05:00",
+   "input_hash": "58c6fbbd981b361e",
    "model": "inkling-2-mini",
    "name": "per-agent credentials",
    "prompt_version": "d4",
    "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
     "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
     "notes-on-what-your-agent-sandbox-can-reach-by-default-workos"
    ],
-   "text": "Per-agent credentials are credentials paired with egress allowlists and default-deny tool maps to bound the blast radius of a successful injection.",
+   "text": "Per-agent credentials are credentials scoped to an individual agent, paired with egress allowlists and a default-deny tool map to bound the blast radius of a successful injection.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages pair per-agent credentials with egress allowlists and default-deny tool maps to bound blast radius of injection."
+   "verifier_reason": "Passages pair per-agent credentials with egress allowlists and a default-deny tool map to bound blast radius."
   },
   "per-call-authorization": {
    "evidence_quote": "Deterministic per-call authorization guards the individual action, but it leaves the sequence of individually permitted calls open to structuring attacks",
@@ -52646,6 +52920,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says it covers attack patterns against malicious inputs attempting to override system instructions."
+  },
+  "prompt-injection-probes": {
+   "evidence_quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+   "generated_at": "2026-12-08T17:35:51-05:00",
+   "input_hash": "eb752c7e87bcd083",
+   "model": "inkling-2-mini",
+   "name": "prompt injection probes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "Prompt injection probes are one of the judgment-layer components listed in Anthropic's guide for securing Claude Code, alongside alignment training and an auto mode classifier.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists prompt injection probes as a component of the judgment layer alongside alignment training and an auto mode classifier."
   },
   "prompt-injection-report": {
    "evidence_quote": "27 jailbreak-shaped summaries across one training run in the prompt-injection report",
@@ -59739,6 +60028,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages say runtime budget caps, not self-prediction, keep agent cost inside a per-task ceiling."
   },
+  "runtime-check": {
+   "evidence_quote": "An egress allowlist is inert until a runtime check confirms it reached the session.",
+   "generated_at": "2026-12-08T17:35:51-05:00",
+   "input_hash": "8b7cb6d5695cca83",
+   "model": "inkling-2-mini",
+   "name": "runtime check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session"
+   ],
+   "text": "A runtime check confirms whether an egress allowlist reached the session; a file on disk that reads correctly proves nothing on its own.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states an egress allowlist is inert until a runtime check confirms it reached the session; a correct file on disk proves nothing."
+  },
   "runtime-guardrails": {
    "evidence_quote": "turning trustable evaluations into runtime guardrails that block or steer risky actions instead of flagging after the fact",
    "generated_at": "2026-12-05T19:33:28-05:00",
@@ -60028,8 +60332,8 @@
   },
   "sandbox": {
    "evidence_quote": "A sandbox must give isolation, determinism, resource caps, observability, and repeatability.",
-   "generated_at": "2026-12-06T02:26:06-05:00",
-   "input_hash": "b5b60fccfd1b0237",
+   "generated_at": "2026-12-08T17:33:05-05:00",
+   "input_hash": "b89f0834c413833e",
    "model": "inkling-2-mini",
    "name": "sandbox",
    "prompt_version": "d4",
@@ -60038,13 +60342,13 @@
     "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
     "notes-on-breaking-claude-code-opus-5-auto-mode",
     "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
-    "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",
-    "two-config-files-make-sandboxed-cyber-evals-reproducible"
+    "notes-on-the-enterprise-guide-to-securing-coding-agents",
+    "safety-classifiers-fail-unattended-agents-need-a-real-sandbox"
    ],
-   "text": "A sandbox is an isolated environment that bounds an agent's blast radius and provides isolation, determinism, resource caps, observability, repeatability, and containment for running agents and evals.",
+   "text": "A sandbox is a containment environment for agents that bounds the blast radius and provides isolation, determinism, resource caps, observability, and repeatability.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state sandbox bounds blast radius/containment and provides isolation, determinism, resource caps, observability, repeatability."
+   "verifier_reason": "Passages define sandbox as containment bounding blast radius, with isolation, determinism, resource caps, observability, repeatability."
   },
   "sandbox-firewall": {
    "evidence_quote": "the sandbox firewall runs on the host outside the microVM",
@@ -60153,19 +60457,20 @@
    "verifier_reason": "Passages state redundant multi-agent systems need sandboxed testing and guardrails for compounding errors and emergent drift."
   },
   "sandboxing": {
-   "evidence_quote": "sandboxing tuned to the evaluation design",
-   "generated_at": "2026-12-05T17:37:45-05:00",
-   "input_hash": "2afacd813d78d7d9",
+   "evidence_quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
+   "generated_at": "2026-12-08T17:33:41-05:00",
+   "input_hash": "d794a4cd2408a305",
    "model": "inkling-2-mini",
    "name": "sandboxing",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents",
     "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors"
    ],
-   "text": "Sandboxing is a technique used in AISI's response to agent egress, tuned to the evaluation design.",
+   "text": "Sandboxing is a fixed boundary control that constrains an agent, including sandboxing tuned to the evaluation design.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage lists sandboxing, tuned to the evaluation design, as part of AISI's response to agent egress."
+   "verifier_reason": "Passages list sandboxing as a fixed boundary control and mention sandboxing tuned to the evaluation design."
   },
   "sas": {
    "evidence_quote": "single-agent (SAS) versus multi-agent (MAS) LLM systems",
@@ -62407,6 +62712,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states multi-agent coordination helped parallelizable work and degraded sequential tasks."
+  },
+  "server-managed-settings": {
+   "evidence_quote": "only server-managed settings reach Anthropic-hosted cloud sessions",
+   "generated_at": "2026-12-08T17:36:15-05:00",
+   "input_hash": "6980df8900d1cb8f",
+   "model": "inkling-2-mini",
+   "name": "server-managed settings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session"
+   ],
+   "text": "Server-managed settings are a route by which managed settings reach a Claude Code session; they are the only source that reaches Anthropic-hosted cloud sessions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states managed settings reach a session via server-managed settings, MDM/OS policy, and a managed settings file, and only server-managed settings reach Anthropic-hosted cloud sessions."
   },
   "session-context-contamination": {
    "evidence_quote": "Session context contamination is hard to detect. Neither the contaminating input nor any individual escalation step is anomalous in isolation; detection requires behavioral analysis across the full session.",
@@ -66127,6 +66447,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says static golden sets compare against frozen expected outputs and miss provider updates, drift, edits, and context mismatch."
   },
+  "static-inspection": {
+   "evidence_quote": "the runtime check and the log review close what the static inspection cannot",
+   "generated_at": "2026-12-08T17:36:15-05:00",
+   "input_hash": "820ff2141f6fe42e",
+   "model": "inkling-2-mini",
+   "name": "static inspection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session"
+   ],
+   "text": "Static inspection is a check that cannot reveal an allowlist that never applied; such a failure is invisible in the file.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says runtime check and log review close what static inspection cannot; an allowlist that never applied fails invisibly in the file."
+  },
   "static-methods": {
    "generated_at": "2026-12-05T13:36:33-05:00",
    "input_hash": "4ae8bb7ab8c26b5f",
@@ -66354,6 +66689,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as a deliberate independent observation, distinct from operational retries, keeping retries separate from repetitions."
+  },
+  "status": {
+   "evidence_quote": "confirm with /status which sources applied",
+   "generated_at": "2026-12-08T17:36:15-05:00",
+   "input_hash": "4d0d418a930637ce",
+   "model": "inkling-2-mini",
+   "name": "/status",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "/status is a command used to confirm which managed-settings sources applied.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to confirm with /status which sources applied, matching the definition."
   },
   "stealing-reasoning-traces-from-proprietary-llm-apis": {
    "generated_at": "2026-12-05T13:36:47-05:00",
@@ -70639,22 +70989,22 @@
    "verifier_reason": "Passages group tokenomics with evaluation, observability and guardrails so teams know what agents cost and prove agents are right."
   },
   "tokens": {
-   "candidate": "Tokens are the unit of model usage and context tracked in agent runs; multi-agent systems typically use 3-10x more tokens than single-agent approaches, and token usage can explain much of performance variance.",
    "evidence_quote": "Multi-agent implementations typically use 3-10x more tokens than single-agent approaches",
-   "generated_at": "2026-12-06T19:20:22-05:00",
-   "input_hash": "f33c3e30cfb2c220",
+   "generated_at": "2026-12-08T17:33:05-05:00",
+   "input_hash": "6cb1d39c93708f8f",
    "model": "inkling-2-mini",
    "name": "tokens",
    "prompt_version": "d4",
    "source_notes": [
     "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+    "notes-on-the-enterprise-guide-to-securing-coding-agents",
     "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
     "tool-evaluation-must-measure-more-than-accuracy"
    ],
-   "text": "",
+   "text": "Tokens are the usage measure tracked in agent runs; multi-agent implementations typically use 3-10x more tokens than single-agent approaches, and a leaked token can be used from anywhere.",
    "type": "Concept",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages mention token counts and tracking but do not define tokens as a unit of model usage/context nor link token usage to performance variance."
+   "verdict": "supported",
+   "verifier_reason": "Passages track tokens in agent runs, note multi-agent use of 3-10x more tokens, and that a leaked token can be used anywhere."
   },
   "tokens-for-recovery": {
    "generated_at": "2026-12-05T01:45:38-05:00",
@@ -72882,6 +73232,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes planner agents defining goals/tasks/state and minimal workers executing one isolated task unaware of big picture."
+  },
+  "two-week-pilot": {
+   "evidence_quote": "a two-week pilot on a low-tier repository whose logs",
+   "generated_at": "2026-12-08T17:34:06-05:00",
+   "input_hash": "c8dded0015d6e7ad",
+   "model": "inkling-2-mini",
+   "name": "two-week pilot",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "A two-week pilot is a check where a baseline is deployed unchanged on a low-tier repository for two weeks, then logs are reviewed before widening the rollout.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe deploying the baseline unchanged on a low-tier repository for two weeks, reviewing logs, then widening rollout."
   },
   "typed-checkpoints": {
    "evidence_quote": "Preserve the event log and the typed checkpoints as the authoritative record",
@@ -76981,5 +77347,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T16:33:35-05:00"
+ "updated_at": "2026-12-08T17:36:29-05:00"
 }

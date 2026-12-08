@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+ "verifier_version": "v2",
+ "candidates": 14,
+ "prompt_tokens": 1423,
+ "completion_tokens": 1791,
+ "reasoning_tokens": 1244,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.9,
+ "completion_tokens_all": 1791,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "alignment training",
+   "relation": "part_of",
+   "target": "judgment layer",
+   "verdict": "supported",
+   "reason": "Quote lists alignment training as a component of the judgment layer."
+  },
+  {
+   "id": 1,
+   "source": "prompt injection probes",
+   "relation": "part_of",
+   "target": "judgment layer",
+   "verdict": "supported",
+   "reason": "Quote lists prompt injection probes as a component of the judgment layer."
+  },
+  {
+   "id": 2,
+   "source": "auto mode classifier",
+   "relation": "part_of",
+   "target": "judgment layer",
+   "verdict": "supported",
+   "reason": "Quote lists auto mode classifier as a component of the judgment layer."
+  },
+  {
+   "id": 3,
+   "source": "sandboxing",
+   "relation": "part_of",
+   "target": "fixed boundary layer",
+   "verdict": "supported",
+   "reason": "Quote lists sandboxing as a component of the fixed boundary layer."
+  },
+  {
+   "id": 4,
+   "source": "egress allowlisting",
+   "relation": "part_of",
+   "target": "fixed boundary layer",
+   "verdict": "supported",
+   "reason": "Quote lists egress allowlisting as a component of the fixed boundary layer."
+  },
+  {
+   "id": 5,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "GitHub Action",
+   "verdict": "co_mention",
+   "reason": "Quote only describes Claude Code's GitHub Action, not Claude Code using it."
+  },
+  {
+   "id": 6,
+   "source": "GitHub Action",
+   "relation": "uses",
+   "target": "GitHub App",
+   "verdict": "supported",
+   "reason": "Quote says the GitHub Action runs as its own GitHub App."
+  },
+  {
+   "id": 7,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "managed settings",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code applies managed settings sources."
+  },
+  {
+   "id": 8,
+   "source": "managed settings",
+   "relation": "uses",
+   "target": "managedSourcesBehavior",
+   "verdict": "supported",
+   "reason": "Quote recommends setting managedSourcesBehavior to merge for managed settings."
+  },
+  {
+   "id": 9,
+   "source": "managed settings",
+   "relation": "depends_on",
+   "target": "/status",
+   "verdict": "co_mention",
+   "reason": "/status is run to confirm sources, not a dependency of managed settings."
+  },
+  {
+   "id": 10,
+   "source": "hooks",
+   "relation": "uses",
+   "target": "onFailure",
+   "verdict": "supported",
+   "reason": "Quote recommends setting onFailure to block for hooks."
+  },
+  {
+   "id": 11,
+   "source": "hooks",
+   "relation": "uses",
+   "target": "allowManagedHooksOnly",
+   "verdict": "supported",
+   "reason": "Quote says using allowManagedHooksOnly for hooks."
+  },
+  {
+   "id": 12,
+   "source": "CI/CD pipelines",
+   "relation": "uses",
+   "target": "GitHub Action",
+   "verdict": "co_mention",
+   "reason": "GitHub Action is only an example of identity isolation, not a use by CI/CD pipelines."
+  },
+  {
+   "id": 13,
+   "source": "DNS",
+   "relation": "part_of",
+   "target": "exfiltration",
+   "verdict": "supported",
+   "reason": "Quote says DNS is a second exfiltration route."
+  }
+ ]
+}
