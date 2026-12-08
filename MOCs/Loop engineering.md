@@ -207,6 +207,7 @@
 - [[per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh|Per-slice MMD turns a stale-set trigger into a sized refresh]]
 - [[three-surface-instruments-detect-compaction-induced-agent-drift|Three surface instruments detect compaction-induced agent drift]]
 - [[pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup|Pre-warmed environments trade a 5-minute idle price for setup-free startup]]
+- [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]
 
 ## Open questions
 

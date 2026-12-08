@@ -140,6 +140,7 @@
 - [[a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface|A blind check needs the conclusion absent from its reachable surface]]
 - [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]
 - [[three-surface-instruments-detect-compaction-induced-agent-drift|Three surface instruments detect compaction-induced agent drift]]
+- [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]
 
 ## Open questions
 

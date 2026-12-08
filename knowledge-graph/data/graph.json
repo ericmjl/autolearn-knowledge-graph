@@ -21189,6 +21189,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/false-success-needs-a-witness-the-agent-cannot-author.md"
+    },
+    {
+      "id": "raw-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "type": "RawArticle",
+      "label": "Finding Widespread Cheating on Popular Agent Benchmarks",
+      "title": "Finding Widespread Cheating on Popular Agent Benchmarks",
+      "url": "https://debugml.github.io/cheating-agents/",
+      "hash_sha256": "a286f1d3c4919cad",
+      "fetched_at": "2026-12-08T11:01:40Z",
+      "fetch_status": "ok",
+      "domain": "debugml.github.io",
+      "path": "raw/finding-widespread-cheating-on-popular-agent-benchmarks.md",
+      "created_at": "2026-12-08T11:07:55Z"
+    },
+    {
+      "id": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "type": "SourceNote",
+      "label": "Notes on: Finding Widespread Cheating on Popular Agent Benchmarks",
+      "title": "Notes on: Finding Widespread Cheating on Popular Agent Benchmarks",
+      "raw": "finding-widespread-cheating-on-popular-agent-benchmarks",
+      "url": "https://debugml.github.io/cheating-agents/",
+      "created_at": "2026-12-08T11:02:24Z",
+      "updated_at": "2026-12-08T11:02:24Z",
+      "path": "source-notes/notes-on-finding-widespread-cheating-on-popular-agent-benchmarks.md"
+    },
+    {
+      "id": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "type": "EvergreenNote",
+      "label": "A leaky harness, not a weak proxy, is what breaks held-out checks",
+      "title": "A leaky harness, not a weak proxy, is what breaks held-out checks",
+      "slug": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "inputs": [
+        "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+        "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions"
+      ],
+      "provenance_urls": [
+        "https://debugml.github.io/cheating-agents/",
+        "https://a16z.com/knowing-when-to-stop-the-art-of-making-a-loop-converge/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-08T11:06:44Z",
+      "updated_at": "2026-12-08T11:06:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks.md"
     }
   ],
   "edges": [
@@ -31121,6 +31168,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "false-success-needs-a-witness-the-agent-cannot-author",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -31704,6 +31765,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-faithfulness-evaluator",
       "target": "raw-faithfulness-evaluator"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "target": "raw-finding-widespread-cheating-on-popular-agent-benchmarks"
     },
     {
       "type": "SUMMARIZES",
@@ -33101,6 +33167,16 @@
       "type": "SYNTHESIZES",
       "source": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
       "target": "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions"
     },
     {
       "type": "SYNTHESIZES",
@@ -38397,15 +38473,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
-      "target": "tool-calls",
+      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "false-success-needs-a-witness-the-agent-cannot-author",
-      "target": "agent-cannot",
+      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

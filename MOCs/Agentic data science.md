@@ -10,6 +10,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption|Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption]]
 - [[notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent|GitHub - agent-morrow/compression-monitor: Three-instrument toolkit for detecting silent behavioral change in persistent AI agents: ghost lexicon decay, behavioral footprint drift, and semantic embedding distance.]]
 - [[notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit|Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit]]
+- [[notes-on-finding-widespread-cheating-on-popular-agent-benchmarks|Finding Widespread Cheating on Popular Agent Benchmarks]]
 
 ## Notes
 

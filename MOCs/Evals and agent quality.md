@@ -156,6 +156,7 @@
 - [[notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models|Automated Benchmark Auditing for AI Agents and Large Language Models]]
 - [[notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline|Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline]]
 - [[notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not|Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.]]
+- [[notes-on-finding-widespread-cheating-on-popular-agent-benchmarks|Finding Widespread Cheating on Popular Agent Benchmarks]]
 
 ## Notes
 
