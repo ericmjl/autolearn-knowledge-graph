@@ -1,0 +1,62 @@
+{
+ "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1075,
+ "completion_tokens": 971,
+ "reasoning_tokens": 735,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.0,
+ "completion_tokens_all": 971,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Pinning",
+   "relation": "measured_by",
+   "target": "violation",
+   "verdict": "supported",
+   "reason": "Quote reports pinning restoring 0% violation, i.e. scored by violation."
+  },
+  {
+   "id": 1,
+   "source": "typed-hook policies",
+   "relation": "uses",
+   "target": "restricted DSL",
+   "verdict": "supported",
+   "reason": "Typed-hook policies are written in a restricted DSL."
+  },
+  {
+   "id": 2,
+   "source": "Pinning",
+   "relation": "contrasts_with",
+   "target": "naive pinning",
+   "verdict": "supported",
+   "reason": "Pinning is set against naive pinning via \"yet\"."
+  },
+  {
+   "id": 3,
+   "source": "provenance hardening",
+   "relation": "improves_on",
+   "target": "naive pinning",
+   "verdict": "supported",
+   "reason": "Provenance hardening halves residual versus naive pinning."
+  },
+  {
+   "id": 4,
+   "source": "host-side logs",
+   "relation": "part_of",
+   "target": "enforcement layer",
+   "verdict": "supported",
+   "reason": "Host-side logs are added as the enforcement layer."
+  },
+  {
+   "id": 5,
+   "source": "verified harness-side interface",
+   "relation": "contrasts_with",
+   "target": "prompt text",
+   "verdict": "supported",
+   "reason": "Interface is routed rather than prompt text."
+  }
+ ]
+}

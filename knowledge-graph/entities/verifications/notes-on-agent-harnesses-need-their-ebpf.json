@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-agent-harnesses-need-their-ebpf",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1380,
+ "completion_tokens": 2259,
+ "reasoning_tokens": 1777,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.4,
+ "completion_tokens_all": 2259,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ext",
+   "relation": "uses",
+   "target": "Z3",
+   "verdict": "supported",
+   "reason": "ext asks Z3 to check rule violations."
+  },
+  {
+   "id": 1,
+   "source": "ext",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "ext attaches to Claude Code via native hooks."
+  },
+  {
+   "id": 2,
+   "source": "ext",
+   "relation": "measured_by",
+   "target": "long-horizon success",
+   "verdict": "co_mention",
+   "reason": "quote reports Haiku's long-horizon success, not ext's."
+  },
+  {
+   "id": 3,
+   "source": "ext",
+   "relation": "measured_by",
+   "target": "multi-hop research QA",
+   "verdict": "co_mention",
+   "reason": "multi-hop QA success is reported for Haiku context, not ext."
+  },
+  {
+   "id": 4,
+   "source": "ext",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "co_mention",
+   "reason": "cost is mentioned as 1.30x, not as ext's measurement."
+  },
+  {
+   "id": 5,
+   "source": "ext",
+   "relation": "improves_on",
+   "target": "Sonnet 4.6",
+   "verdict": "supported",
+   "reason": "ext scored while vanilla Sonnet 4.6 aborted."
+  },
+  {
+   "id": 6,
+   "source": "Haiku",
+   "relation": "measured_by",
+   "target": "long-horizon success",
+   "verdict": "supported",
+   "reason": "Haiku's long-horizon success rose 92% to 100%."
+  },
+  {
+   "id": 7,
+   "source": "Haiku",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "co_mention",
+   "reason": "cost is mentioned but not as Haiku's measurement."
+  },
+  {
+   "id": 8,
+   "source": "Haiku",
+   "relation": "measured_by",
+   "target": "multi-hop research QA",
+   "verdict": "supported",
+   "reason": "full success on multi-hop research QA rose 33% to 53%."
+  },
+  {
+   "id": 9,
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "Opus coding solves",
+   "verdict": "supported",
+   "reason": "Opus coding solves improved 14/27 to 22/27."
+  },
+  {
+   "id": 10,
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "co_mention",
+   "reason": "cost is only noted as unchanged, not a measurement of Opus."
+  },
+  {
+   "id": 11,
+   "source": "Sonnet 4.6",
+   "relation": "contrasts_with",
+   "target": "ext",
+   "verdict": "supported",
+   "reason": "ext and vanilla Sonnet 4.6 are set against each other."
+  }
+ ]
+}

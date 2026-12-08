@@ -30685,6 +30685,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "ext": {
+   "name": "ext",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "z3": {
+   "name": "Z3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-horizon-success": {
+   "name": "long-horizon success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-hop-research-qa": {
+   "name": "multi-hop research QA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opus-coding-solves": {
+   "name": "Opus coding solves",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "z3-verifier": {
+   "name": "Z3 verifier",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "typed-hook-policies": {
+   "name": "typed-hook policies",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "restricted-dsl": {
+   "name": "restricted DSL",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-pinning": {
+   "name": "naive pinning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-hardening": {
+   "name": "provenance hardening",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "host-side-logs": {
+   "name": "host-side logs",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enforcement-layer": {
+   "name": "enforcement layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verified-harness-side-interface": {
+   "name": "verified harness-side interface",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-text": {
+   "name": "prompt text",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -43820,6 +43904,36 @@
    "string": 0.686,
    "cosine": 0.867,
    "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-hop research QA",
+   "b": "Multi-Hop QA",
+   "b_id": "multi-hop-qa",
+   "string": 0.75,
+   "cosine": 0.926,
+   "note": "notes-on-agent-harnesses-need-their-ebpf",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Z3 verifier",
+   "b": "4B verifier",
+   "b_id": "4b-verifier",
+   "string": 0.818,
+   "cosine": 0.787,
+   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance hardening",
+   "b": "provenance tracking",
+   "b_id": "provenance-tracking",
+   "string": 0.769,
+   "cosine": 0.821,
+   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

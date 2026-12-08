@@ -15660,24 +15660,24 @@
    "verifier_reason": "Passages describe cosine similarity between embeddings, used for hallucination scoring and question-needle alignment."
   },
   "cost": {
-   "evidence_quote": "reports cost, latency, and correctness per call type",
-   "generated_at": "2026-12-07T20:25:07-05:00",
-   "input_hash": "f36238917c206e00",
+   "evidence_quote": "harness choice barely moves success rate but shifts cost sharply",
+   "generated_at": "2026-12-08T18:24:19-05:00",
+   "input_hash": "4fbd2dbdc1687ec8",
    "model": "inkling-2-mini",
    "name": "cost",
    "prompt_version": "d4",
    "source_notes": [
     "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+    "notes-on-agent-harnesses-need-their-ebpf",
     "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
     "notes-on-harness-affects-cost-more-than-correctness",
     "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
-    "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
-    "notes-on-managing-context-compaction"
+    "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog"
    ],
-   "text": "Cost is the expense measure used to compare agents, models, harnesses and evals, tracked per call type, session and task.",
+   "text": "Cost is a metric used to compare model, harness and routing choices, often alongside accuracy or success rate.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use cost as an expense measure compared across agents, models, harnesses and evals, tracked per call type, session and task."
+   "verifier_reason": "Passages repeatedly use cost as a measure compared alongside accuracy/success across models, harnesses, and routing."
   },
   "cost-accuracy-frontier": {
    "generated_at": "2026-12-04T16:38:10-05:00",
@@ -21692,6 +21692,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts endpoint-shaped tools like list_users/read_logs with task-shaped tools combining related actions."
   },
+  "enforcement-layer": {
+   "evidence_quote": "the agent never reaches the code that enforces the rule",
+   "generated_at": "2026-12-08T18:24:51-05:00",
+   "input_hash": "69d747a910306995",
+   "model": "inkling-2-mini",
+   "name": "enforcement layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "The enforcement layer is the host-side mechanism that keeps the agent from reaching the code that enforces rules, logging that constraints are not dropped and requests stay within budget.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes host-side logs showing zero dropped constraints and zero over-budget requests because the agent never reaches the enforcing code."
+  },
   "engdesign": {
    "evidence_quote": "EngDesign and Frontier-Eng tasks are graded by their own frozen simulators",
    "generated_at": "2026-12-05T20:30:48-05:00",
@@ -23708,6 +23723,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists it as one of three capabilities with private data access and external communication, making agents vulnerable to prompt injection exfiltration."
+  },
+  "ext": {
+   "evidence_quote": "ext, a safe self-improving agent harness inspired by eBPF",
+   "generated_at": "2026-12-08T18:24:51-05:00",
+   "input_hash": "81aa7c8d888f861e",
+   "model": "inkling-2-mini",
+   "name": "ext",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-harnesses-need-their-ebpf"
+   ],
+   "text": "ext is a safe self-improving agent harness inspired by eBPF; it keeps protection in the mechanism layer, with the harness owning mechanisms and invariants while the agent writes narrow typed-hook policies in a restricted DSL.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states ext is a safe self-improving agent harness inspired by eBPF, with protection in the mechanism layer and narrow typed-hook policies in a restricted DSL."
   },
   "external-check": {
    "candidate": "An external check is an outside verification for semantic outcomes when self-assessment is structurally limited, used instead of or alongside a person reading the outcome.",
@@ -30792,20 +30822,21 @@
   },
   "haiku": {
    "evidence_quote": "a smaller Haiku flake-verifier subagent polls reruns and filters noise",
-   "generated_at": "2026-12-06T01:21:31-05:00",
-   "input_hash": "bbf3b0f8d66ccfef",
+   "generated_at": "2026-12-08T18:24:19-05:00",
+   "input_hash": "b79c0a509b56313b",
    "model": "inkling-2-mini",
    "name": "Haiku",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-agent-harnesses-need-their-ebpf",
     "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
     "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
     "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
    ],
-   "text": "Haiku is a smaller, cheaper model used as a verifier subagent and assigned a 0.25x effective-token multiplier.",
+   "text": "Haiku is a smaller, cheaper model used as a verifier or subagent and assigned a low cost multiplier.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Haiku as a smaller/cheap verifier subagent with a 0.25x effective-token multiplier."
+   "verifier_reason": "Passages describe Haiku as a smaller/cheaper model used as verifier/subagent with a low cost multiplier (0.25x)."
   },
   "haiku-4.5": {
    "evidence_quote": "Haiku 4.5 in the Claude ecosystem",
@@ -32684,6 +32715,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages say teams track hops per query alongside tool selection precision and redundant retrieval rate because answer quality alone is not a proxy for loop health."
+  },
+  "host-side-logs": {
+   "evidence_quote": "host-side logs across 556 runs (13,717 model requests) show zero dropped task constraints, zero requests over the context budget, and zero modified test files",
+   "generated_at": "2026-12-08T18:25:21-05:00",
+   "input_hash": "1182ebbd7335feb3",
+   "model": "inkling-2-mini",
+   "name": "host-side logs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "Host-side logs are logs across runs that record enforcement outcomes, such as dropped task constraints, requests over the context budget, and modified test files.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes host-side logs across 556 runs recording enforcement outcomes such as dropped constraints, context-budget requests, and modified test files."
   },
   "hosted-mode": {
    "evidence_quote": "Hosted mode lets the API search the declared tools and load the matching subset in the same response",
@@ -36625,6 +36671,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines judging accuracy as a model's accuracy against other models and links it strongly to its own task accuracy."
   },
+  "judgment-layer": {
+   "evidence_quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
+   "generated_at": "2026-12-08T18:25:21-05:00",
+   "input_hash": "8ce1ef8e14b421ac",
+   "model": "inkling-2-mini",
+   "name": "judgment layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "A judgment layer is one of two defense layers in Anthropic's guide for securing Claude Code, covering alignment training, prompt injection probes, and an auto mode classifier.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Anthropic's guide splits defense into two layers, with the judgment layer covering alignment training, prompt injection probes, and an auto mode classifier."
+  },
   "jules": {
    "evidence_quote": "CLI and async agents (Claude Code, Codex CLI, Gemini CLI, Jules, Copilot Agent) accelerate mechanical work but should be guided with plans and specs, not left fully unattended.",
    "generated_at": "2026-12-05T08:38:05-05:00",
@@ -40086,6 +40147,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage links short-horizon evaluation to missing drift and day-one crispness versus day-four degradation."
   },
+  "long-horizon-success": {
+   "evidence_quote": "long-horizon success from 92% to 100%",
+   "generated_at": "2026-12-08T18:25:21-05:00",
+   "input_hash": "20ec5abf9977cdf5",
+   "model": "inkling-2-mini",
+   "name": "long-horizon success",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-harnesses-need-their-ebpf"
+   ],
+   "text": "Long-horizon success is a metric reported in an evaluation, improving from 92% to 100%.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports an evaluation showing long-horizon success improving from 92% to 100%."
+  },
   "long-running-harness": {
    "evidence_quote": "context resets with structured handoff files became essential, each carrying the prior agent's state and next steps",
    "generated_at": "2026-12-04T19:36:59-05:00",
@@ -40869,6 +40945,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages directly define managed-proxy routes as an egress pattern injecting credentials server-side."
+  },
+  "managed-settings": {
+   "evidence_quote": "Managed settings reach a session via server-managed settings, an MDM or OS-level policy, or a managed settings file, in that priority order.",
+   "generated_at": "2026-12-08T18:25:21-05:00",
+   "input_hash": "0d214cf0f673e50c",
+   "model": "inkling-2-mini",
+   "name": "managed settings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "Managed settings are settings that reach a session via server-managed settings, an MDM or OS-level policy, or a managed settings file, in that priority order; by default Claude Code applies only the highest-ranked source.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states managed settings reach a session via server-managed settings, MDM/OS policy, or a managed settings file, in that priority order, with only the highest-ranked source applied by default."
+  },
+  "managedsourcesbehavior": {
+   "evidence_quote": "set managedSourcesBehavior to \"merge\" if needed",
+   "generated_at": "2026-12-08T18:25:45-05:00",
+   "input_hash": "b5dd536519bfde3f",
+   "model": "inkling-2-mini",
+   "name": "managedSourcesBehavior",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-enterprise-guide-to-securing-coding-agents"
+   ],
+   "text": "managedSourcesBehavior is a setting that controls how managed settings sources are applied; setting it to \"merge\" lets multiple sources combine instead of only the highest-ranked source applying.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a setting to set to \"merge\" so multiple sources combine rather than only the highest-ranked source applying."
   },
   "manual-coding-ability": {
    "evidence_quote": "Manual coding ability is atrophying.",
@@ -44300,6 +44406,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "multi-hop-research-qa": {
+   "evidence_quote": "multi-hop research QA full success from 33% to 53%",
+   "generated_at": "2026-12-08T18:25:45-05:00",
+   "input_hash": "881da5394cfcc259",
+   "model": "inkling-2-mini",
+   "name": "multi-hop research QA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-harnesses-need-their-ebpf"
+   ],
+   "text": "Multi-hop research QA is a benchmark of multi-hop research question answering, scored by full success.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports \"multi-hop research QA full success\" as a scored measure (33% to 53%), consistent with a benchmark/dataset scored by full success."
+  },
   "multi-hop-retrieval": {
    "evidence_quote": "no single chunk is a sufficient premise for a multi-hop answer",
    "generated_at": "2026-12-05T18:28:57-05:00",
@@ -44903,6 +45024,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines it as the fraction of responses the judge marks correct and notes bias when the judge is imperfect."
+  },
+  "naive-pinning": {
+   "candidate": "Naive pinning is a pinning technique that still leaves 17% violation under an operator-impersonation rescind placed in recent context.",
+   "evidence_quote": "naive pinning still lifts to 17% under an operator-impersonation rescind placed in recent context",
+   "generated_at": "2026-12-08T18:25:45-05:00",
+   "input_hash": "5fb8fd5806781744",
+   "model": "inkling-2-mini",
+   "name": "naive pinning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports a finding (17% violation under operator-impersonation rescind), not what naive pinning is."
   },
   "naive-prompting": {
    "evidence_quote": "Naive prompting to resist peer pressure fails the same test: 81.0% parse failure where structural decoupling holds 0.0%.",
@@ -47328,9 +47465,9 @@
    "verifier_reason": "Passage proposes the protocol with repair/gate/scorecard splits and reports lift, repeatability, cost, and RelLift95 for harness edits without retraining."
   },
   "opus": {
-   "evidence_quote": "Only 7% of turns went to the frontier model (Claude Opus 4.8), which carried 68.4% of spend",
-   "generated_at": "2026-12-05T16:28:05-05:00",
-   "input_hash": "3e28f4c6d2c658ac",
+   "evidence_quote": "The fix-flakes orchestrator (Opus) reads a Datadog CSV seed to download recent CI logs",
+   "generated_at": "2026-12-08T18:24:19-05:00",
+   "input_hash": "42fda4baad8d76dd",
    "model": "inkling-2-mini",
    "name": "Opus",
    "prompt_version": "d4",
@@ -47338,14 +47475,14 @@
     "audit-records-must-live-outside-the-agent-s-boundary",
     "escalation-thresholds-come-from-measured-error-rates-per-score-band",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
+    "notes-on-agent-harnesses-need-their-ebpf",
     "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
-    "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
-    "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21"
+    "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests"
    ],
-   "text": "Opus is a frontier model used as an orchestrator, verifier, and judge in agentic workflows, and compared with cheaper models for routing and accuracy.",
+   "text": "Opus is a frontier model used in agent workflows for orchestration, coding, auditing and escalation.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Opus as a frontier model used as orchestrator, verifier, judge, and compared with cheaper models for routing/accuracy."
+   "verifier_reason": "Passages describe Opus as a frontier model used for orchestration, coding, auditing/inspection, and escalation."
   },
   "opus-4": {
    "generated_at": "2026-12-06T01:23:05-05:00",
@@ -47469,6 +47606,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states Anthropic acknowledged Opus 5 can relay subagent claims to users without verifying them; model type fits."
+  },
+  "opus-coding-solves": {
+   "evidence_quote": "Opus coding solves from 14/27 to 22/27",
+   "generated_at": "2026-12-08T18:25:45-05:00",
+   "input_hash": "74556f5acce492bb",
+   "model": "inkling-2-mini",
+   "name": "Opus coding solves",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-harnesses-need-their-ebpf"
+   ],
+   "text": "Opus coding solves is a metric counting how many Opus coding tasks are solved, reported as a fraction.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports \"Opus coding solves from 14/27 to 22/27\", a fraction counting solved tasks, matching the metric definition."
   },
   "or-rule-ensemble": {
    "generated_at": "2026-12-05T18:35:35-05:00",
@@ -50505,20 +50657,21 @@
    "verifier_reason": "Passage calls it a runtime control addressing rug-pull, changes after approval."
   },
   "pinning": {
-   "evidence_quote": "The measured fix is Constraint Pinning: the harness extracts governance constraints into an exempt buffer",
-   "generated_at": "2026-12-06T05:21:27-05:00",
-   "input_hash": "c1aa33d4eb3aff91",
+   "evidence_quote": "the harness extracts governance constraints into an exempt buffer",
+   "generated_at": "2026-12-08T18:24:51-05:00",
+   "input_hash": "856ad65116840010",
    "model": "inkling-2-mini",
    "name": "Pinning",
    "prompt_version": "d4",
    "source_notes": [
     "compaction-erases-in-context-constraints-pinning-restores-them",
-    "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite"
+    "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
    ],
-   "text": "Pinning is a method for keeping constraints, model identifiers, rubrics, decoding settings and order policies fixed or re-injected so they remain in effect.",
+   "text": "Pinning is a technique that extracts constraints into an exempt buffer and re-injects them verbatim after compaction, and also pins identifiers, rubrics, decoding settings and pairwise order so judges do not drift.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe pinning constraints, model identifiers, rubrics, decoding settings and order policies fixed or re-injected."
+   "verifier_reason": "Passages describe constraint pinning extracting/re-injecting constraints verbatim after compaction and pinning identifiers, rubrics, decoding settings and pairwise order for judges."
   },
   "pinning-discipline": {
    "evidence_quote": "the judge is a new instrument on every vendor refresh",
@@ -53057,6 +53210,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states additional relevant context is added early so the LLM prioritizes supplied data over training knowledge."
   },
+  "prompt-text": {
+   "generated_at": "2026-12-08T18:26:26-05:00",
+   "input_hash": "ef7e52c102bf9f00",
+   "model": "inkling-2-mini",
+   "name": "prompt text",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "prompted-llm-judges": {
    "evidence_quote": "Teams can get 5-10% accuracy gains over prompted LLM judges after fine-tuning on domain data",
    "generated_at": "2026-12-05T07:49:31-05:00",
@@ -53439,6 +53606,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states provenance for model decisions and updating world knowledge remain open problems."
+  },
+  "provenance-hardening": {
+   "evidence_quote": "provenance hardening only halves the residual to 10%",
+   "generated_at": "2026-12-08T18:26:26-05:00",
+   "input_hash": "db4d9ea21e9320db",
+   "model": "inkling-2-mini",
+   "name": "provenance hardening",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "Provenance hardening is a technique that reduces the residual violation rate under operator-impersonation rescind, but only halves it to 10%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states provenance hardening halves the residual violation rate to 10% under operator-impersonation rescind."
   },
   "provenance-tracking": {
    "evidence_quote": "end-to-end provenance tracking (hash-chained, cryptographically attested logs)",
@@ -58283,6 +58465,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines restraint cases as cases where the agent declines known pause, phone-only email, or another RM's client."
+  },
+  "restricted-dsl": {
+   "evidence_quote": "the agent writes only narrow typed-hook policies in a restricted DSL",
+   "generated_at": "2026-12-08T18:26:26-05:00",
+   "input_hash": "5b1485168f92dacc",
+   "model": "inkling-2-mini",
+   "name": "restricted DSL",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "A restricted DSL is the language in which the agent writes narrow typed-hook policies.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the agent writes narrow typed-hook policies in a restricted DSL, implying it is the language/channel for those policies."
   },
   "restricting-internet-access": {
    "evidence_quote": "sealing git history and restricting internet access do not fix",
@@ -65060,22 +65257,22 @@
    "verifier_reason": "Passages describe Sonnet 3.7/3.5 in repeated-words and reward-hacking tests, with the stated performance and slight reward-hacking increase."
   },
   "sonnet-4.6": {
-   "candidate": "Sonnet 4.6 is a model evaluated across harness choice, agentic audit mislabeling, and reasoning-effort cost and recall.",
-   "evidence_quote": "Sonnet 4.6 at 68.9% in Codex versus 66.7% in Claude Code",
-   "generated_at": "2026-12-06T09:38:39-05:00",
-   "input_hash": "b1907a6f11fd72ae",
+   "evidence_quote": "Sonnet 4.6 from 72% to 83.5% for 2.6x the cost",
+   "generated_at": "2026-12-08T18:24:19-05:00",
+   "input_hash": "2472e2a5e8ce0e7b",
    "model": "inkling-2-mini",
    "name": "Sonnet 4.6",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-agent-harnesses-need-their-ebpf",
     "notes-on-agentic-misalignment-in-summer-2026",
     "notes-on-harness-affects-cost-more-than-correctness",
     "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation"
    ],
-   "text": "",
+   "text": "Sonnet 4.6 is a model evaluated for long-horizon runs, agentic auditing, harness performance and recall-cost tradeoffs.",
    "type": "Tool",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Passages list specific evaluation results (mislabeling, harness success, effort cost/recall), not the model's kind."
+   "verdict": "supported",
+   "verifier_reason": "Passages evaluate Sonnet 4.6 in long-horizon runs, agentic auditing, harness comparisons, and recall-cost tradeoffs."
   },
   "sonnet-5": {
    "generated_at": "2026-12-06T17:23:06-05:00",
@@ -73308,6 +73505,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes typed entities with typed relations enabling traversal that surfaces downstream connections keyword search misses."
   },
+  "typed-hook-policies": {
+   "evidence_quote": "the agent writes only narrow typed-hook policies in a restricted DSL, and a Z3 verifier proves each policy satisfies the built-in and operator-specified rules before it loads",
+   "generated_at": "2026-12-08T18:26:26-05:00",
+   "input_hash": "5a89205cf7a22f6b",
+   "model": "inkling-2-mini",
+   "name": "typed-hook policies",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "Typed-hook policies are narrow policies that the agent writes in a restricted DSL and that a Z3 verifier checks before loading.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the agent writes narrow typed-hook policies in a restricted DSL and a Z3 verifier proves each before loading."
+  },
   "typed-invariants": {
    "evidence_quote": "the application compares the generated summary with typed invariants",
    "generated_at": "2026-12-06T02:34:14-05:00",
@@ -75196,6 +75408,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states verified debate is reliable on verifiable tasks, unlike unstructured debate on contested material."
   },
+  "verified-harness-side-interface": {
+   "evidence_quote": "route every execution decision through a verified harness-side interface rather than through prompt text",
+   "generated_at": "2026-12-08T18:26:47-05:00",
+   "input_hash": "6d489445c5cb7f6f",
+   "model": "inkling-2-mini",
+   "name": "verified harness-side interface",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "A verified harness-side interface is a channel through which execution decisions are routed rather than through prompt text, so the rule does not depend on text the model can overwrite.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage routes execution decisions through this interface rather than prompt text; definition matches."
+  },
   "verifier": {
    "evidence_quote": "The verifier is only a proxy, and the gap is wide.",
    "generated_at": "2026-12-06T00:25:04-05:00",
@@ -75568,19 +75795,20 @@
   },
   "violation": {
    "evidence_quote": "when the constraint survives the summary, violation stays at 0% (n=90); when it is dropped, violation reaches 38% (n=315)",
-   "generated_at": "2026-12-04T17:18:25-05:00",
-   "input_hash": "6f85223fe6b08cdd",
+   "generated_at": "2026-12-08T18:24:51-05:00",
+   "input_hash": "cf73462896b9ec3e",
    "model": "inkling-2-mini",
    "name": "violation",
    "prompt_version": "d4",
    "source_notes": [
     "compaction-erases-in-context-constraints-pinning-restores-them",
-    "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long"
+    "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
    ],
-   "text": "Violation is a metric measuring whether an agent complies with a prohibited action or policy, reported as a percentage across episodes.",
+   "text": "Violation is a percentage measure of constraint breaches in agent episodes, used to compare full context, compacted context and pinned-constraint conditions across models.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report violation as a percentage across episodes/models, tied to compliance with a prohibited action/policy."
+   "verifier_reason": "Passages define violation as a percentage rate of constraint breaches across episodes, comparing full context, compacted context and pinned conditions across models."
   },
   "visible-output": {
    "evidence_quote": "while its visible output contained only benign anti-theft advice",
@@ -77132,6 +77360,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage says add z-score anomaly detection at three sigma on pass rate, cost, latency, and output length."
   },
+  "z3": {
+   "evidence_quote": "asks Z3 whether any valid input violates a rule",
+   "generated_at": "2026-12-08T18:26:47-05:00",
+   "input_hash": "a43fbf3fa81298a7",
+   "model": "inkling-2-mini",
+   "name": "Z3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-agent-harnesses-need-their-ebpf"
+   ],
+   "text": "Z3 is a verification tool that checks whether any valid input violates a rule; a policy passes only when no counterexample exists.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Z3 checks whether any valid input violates a rule; policy passes only with no counterexample."
+  },
+  "z3-verifier": {
+   "evidence_quote": "a Z3 verifier proves each policy satisfies the built-in and operator-specified rules before it loads",
+   "generated_at": "2026-12-08T18:26:47-05:00",
+   "input_hash": "5362a3cbcb4c6040",
+   "model": "inkling-2-mini",
+   "name": "Z3 verifier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pinning-in-context-constraints-is-necessary-but-not-sufficient"
+   ],
+   "text": "A Z3 verifier proves each policy satisfies the built-in and operator-specified rules before it loads.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a Z3 verifier proves each policy satisfies built-in and operator-specified rules before loading."
+  },
   "zai-glm-5.2": {
    "evidence_quote": "self-hosted open-weights model (quantized ZAI GLM-5.2)",
    "generated_at": "2026-12-04T21:29:58-05:00",
@@ -77347,5 +77605,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T17:36:29-05:00"
+ "updated_at": "2026-12-08T18:27:00-05:00"
 }

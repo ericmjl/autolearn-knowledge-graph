@@ -1,0 +1,179 @@
+{
+ "note": "notes-on-agent-harnesses-need-their-ebpf",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "79a5b6609960347a",
+ "extracted_at": "2026-12-08T18:12:32-05:00",
+ "prompt_tokens": 1938,
+ "completion_tokens": 9688,
+ "reasoning_tokens": 8391,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 203.4,
+ "completion_tokens_all": 9688,
+ "entities": [
+  {
+   "name": "ext",
+   "type": "Tool",
+   "quote": "ext, a safe self-improving agent harness inspired by eBPF"
+  },
+  {
+   "name": "Z3",
+   "type": "Tool",
+   "quote": "asks Z3 whether any valid input violates a rule"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "ext attaches to unmodified harnesses such as Claude Code through native hooks and a host-side HTTP proxy outside the sandbox."
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "ext raised Haiku's long-horizon success from 92% to 100% at 1.30x cost"
+  },
+  {
+   "name": "Sonnet 4.6",
+   "type": "Tool",
+   "quote": "where vanilla Sonnet 4.6 aborted both runs"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "Opus coding solves improved 14/27 to 22/27 with one reusable policy at the same cost."
+  },
+  {
+   "name": "long-horizon success",
+   "type": "Metric",
+   "quote": "long-horizon success from 92% to 100%"
+  },
+  {
+   "name": "multi-hop research QA",
+   "type": "Dataset",
+   "quote": "multi-hop research QA full success from 33% to 53%"
+  },
+  {
+   "name": "Opus coding solves",
+   "type": "Metric",
+   "quote": "Opus coding solves from 14/27 to 22/27"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "at 1.30x cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ext",
+   "relation": "uses",
+   "target": "Z3",
+   "quote": "ext translates each hook into a logical expression and asks Z3 whether any valid input violates a rule",
+   "verifier": "supported",
+   "verifier_reason": "ext asks Z3 to check rule violations.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ext",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "ext attaches to unmodified harnesses such as Claude Code through native hooks and a host-side HTTP proxy outside the sandbox.",
+   "verifier": "supported",
+   "verifier_reason": "ext attaches to Claude Code via native hooks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ext",
+   "relation": "improves_on",
+   "target": "Sonnet 4.6",
+   "quote": "on 200K-window incident audits ext scored 199/204 and 204/204 where vanilla Sonnet 4.6 aborted both runs",
+   "verifier": "supported",
+   "verifier_reason": "ext scored while vanilla Sonnet 4.6 aborted."
+  },
+  {
+   "source": "Haiku",
+   "relation": "measured_by",
+   "target": "long-horizon success",
+   "quote": "ext raised Haiku's long-horizon success from 92% to 100% at 1.30x cost",
+   "verifier": "supported",
+   "verifier_reason": "Haiku's long-horizon success rose 92% to 100%."
+  },
+  {
+   "source": "Haiku",
+   "relation": "measured_by",
+   "target": "multi-hop research QA",
+   "quote": "ext raised Haiku's long-horizon success from 92% to 100% at 1.30x cost; full success on multi-hop research QA rose from 33% to 53%",
+   "verifier": "supported",
+   "verifier_reason": "full success on multi-hop research QA rose 33% to 53%."
+  },
+  {
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "Opus coding solves",
+   "quote": "Opus coding solves improved 14/27 to 22/27 with one reusable policy at the same cost.",
+   "verifier": "supported",
+   "verifier_reason": "Opus coding solves improved 14/27 to 22/27."
+  },
+  {
+   "source": "Sonnet 4.6",
+   "relation": "contrasts_with",
+   "target": "ext",
+   "quote": "on 200K-window incident audits ext scored 199/204 and 204/204 where vanilla Sonnet 4.6 aborted both runs",
+   "verifier": "supported",
+   "verifier_reason": "ext and vanilla Sonnet 4.6 are set against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ext",
+   "relation": "measured_by",
+   "target": "long-horizon success",
+   "quote": "ext raised Haiku's long-horizon success from 92% to 100% at 1.30x cost",
+   "verifier": "co_mention",
+   "verifier_reason": "quote reports Haiku's long-horizon success, not ext's."
+  },
+  {
+   "source": "ext",
+   "relation": "measured_by",
+   "target": "multi-hop research QA",
+   "quote": "ext raised Haiku's long-horizon success from 92% to 100% at 1.30x cost; full success on multi-hop research QA rose from 33% to 53%",
+   "verifier": "co_mention",
+   "verifier_reason": "multi-hop QA success is reported for Haiku context, not ext."
+  },
+  {
+   "source": "ext",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "ext raised Haiku's long-horizon success from 92% to 100% at 1.30x cost",
+   "verifier": "co_mention",
+   "verifier_reason": "cost is mentioned as 1.30x, not as ext's measurement."
+  },
+  {
+   "source": "Haiku",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "ext raised Haiku's long-horizon success from 92% to 100% at 1.30x cost",
+   "verifier": "co_mention",
+   "verifier_reason": "cost is mentioned but not as Haiku's measurement."
+  },
+  {
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "Opus coding solves improved 14/27 to 22/27 with one reusable policy at the same cost.",
+   "verifier": "co_mention",
+   "verifier_reason": "cost is only noted as unchanged, not a measurement of Opus."
+  }
+ ]
+}

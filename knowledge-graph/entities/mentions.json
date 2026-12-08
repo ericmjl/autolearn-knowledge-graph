@@ -3354,7 +3354,7 @@
   "type": "Concept",
   "quote": "An egress allowlist is inert until a runtime check confirms it reached the session.",
   "id": "runtime-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
@@ -3372,7 +3372,7 @@
   "type": "Concept",
   "quote": "Managed settings reach a Claude Code session through server-managed settings, an MDM or OS-level policy, and a managed settings file",
   "id": "server-managed-settings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
@@ -3381,7 +3381,7 @@
   "type": "Concept",
   "quote": "the runtime check and the log review close what the static inspection cannot",
   "id": "static-inspection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
@@ -3399,7 +3399,7 @@
   "type": "Concept",
   "quote": "the allowlist answers where data can go, not what the agent could read, so it must run together with per-agent credentials and a hardening file verified to be read.",
   "id": "hardening-file",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
@@ -3408,7 +3408,7 @@
   "type": "Method",
   "quote": "the second check is a two-week pilot on a low-tier repository",
   "id": "two-week-pilot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
@@ -3417,7 +3417,7 @@
   "type": "Concept",
   "quote": "treat the denial logs as the evidence, not the settings files",
   "id": "denial-logs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
@@ -3426,7 +3426,7 @@
   "type": "Concept",
   "quote": "a MDM profile that turns on the sandbox leaves a managed settings file's egress allowlist silently inert",
   "id": "mdm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
@@ -19230,6 +19230,96 @@
   "type": "Tool",
   "quote": "Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards, 50+ partners)",
   "id": "json-rpc-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "ext",
+  "type": "Tool",
+  "quote": "ext, a safe self-improving agent harness inspired by eBPF",
+  "id": "ext",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "Z3",
+  "type": "Tool",
+  "quote": "asks Z3 whether any valid input violates a rule",
+  "id": "z3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "ext attaches to unmodified harnesses such as Claude Code through native hooks and a host-side HTTP proxy outside the sandbox.",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "Haiku",
+  "type": "Tool",
+  "quote": "ext raised Haiku's long-horizon success from 92% to 100% at 1.30x cost",
+  "id": "haiku",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "Sonnet 4.6",
+  "type": "Tool",
+  "quote": "where vanilla Sonnet 4.6 aborted both runs",
+  "id": "sonnet-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "Opus",
+  "type": "Tool",
+  "quote": "Opus coding solves improved 14/27 to 22/27 with one reusable policy at the same cost.",
+  "id": "opus",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "long-horizon success",
+  "type": "Metric",
+  "quote": "long-horizon success from 92% to 100%",
+  "id": "long-horizon-success",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "multi-hop research QA",
+  "type": "Dataset",
+  "quote": "multi-hop research QA full success from 33% to 53%",
+  "id": "multi-hop-research-qa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "Opus coding solves",
+  "type": "Metric",
+  "quote": "Opus coding solves from 14/27 to 22/27",
+  "id": "opus-coding-solves",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-harnesses-need-their-ebpf",
+  "kind": "source-note",
+  "surface": "cost",
+  "type": "Metric",
+  "quote": "at 1.30x cost",
+  "id": "cost",
   "how": "alias"
  },
  {
@@ -50730,7 +50820,7 @@
   "type": "Concept",
   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
   "id": "judgment-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50739,7 +50829,7 @@
   "type": "Concept",
   "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
   "id": "fixed-boundary-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50748,7 +50838,7 @@
   "type": "Method",
   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
   "id": "alignment-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50757,7 +50847,7 @@
   "type": "Method",
   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
   "id": "prompt-injection-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50766,7 +50856,7 @@
   "type": "Tool",
   "quote": "a judgment layer (alignment training, prompt injection probes, an auto mode classifier)",
   "id": "auto-mode-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50784,7 +50874,7 @@
   "type": "Concept",
   "quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
   "id": "egress-allowlisting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50793,7 +50883,7 @@
   "type": "Concept",
   "quote": "set managedSourcesBehavior to \"merge\" if needed",
   "id": "managedsourcesbehavior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50802,7 +50892,7 @@
   "type": "Tool",
   "quote": "confirm with /status which sources applied",
   "id": "status",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50811,7 +50901,7 @@
   "type": "Concept",
   "quote": "per-agent GitHub App identities held outside the environment",
   "id": "github-app-identities",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50820,7 +50910,7 @@
   "type": "Concept",
   "quote": "The guide adds per-agent GitHub App identities held outside the environment, credential masking, hooks that fail closed",
   "id": "credential-masking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50856,7 +50946,7 @@
   "type": "Tool",
   "quote": "Claude Code's GitHub Action runs as its own GitHub App",
   "id": "github-app",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50865,7 +50955,7 @@
   "type": "Concept",
   "quote": "Managed settings reach a session via server-managed settings",
   "id": "managed-settings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50874,7 +50964,7 @@
   "type": "Concept",
   "quote": "the only hooks reaching the agent",
   "id": "hooks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50883,7 +50973,7 @@
   "type": "Concept",
   "quote": "setting onFailure to block",
   "id": "onfailure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50892,7 +50982,7 @@
   "type": "Concept",
   "quote": "using allowManagedHooksOnly",
   "id": "allowmanagedhooksonly",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50919,7 +51009,7 @@
   "type": "Concept",
   "quote": "A domain allowlist cannot tell your account from an attacker's.",
   "id": "domain-allowlist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50928,7 +51018,7 @@
   "type": "Tool",
   "quote": "If github.com is allowed, the agent can push to a repository the attacker owns",
   "id": "github.com",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50937,7 +51027,7 @@
   "type": "Tool",
   "quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up",
   "id": "dns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50946,7 +51036,7 @@
   "type": "Concept",
   "quote": "DNS is a second exfiltration route because data can be encoded into the names an agent looks up",
   "id": "exfiltration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",
@@ -50964,7 +51054,7 @@
   "type": "Concept",
   "quote": "so egress filtering never sees the request",
   "id": "egress-filtering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
@@ -59020,6 +59110,105 @@
   "quote": "The mechanism is an exchange-rate discipline. When the judge changes, the new ruler grades differently",
   "id": "exchange-rate-discipline",
   "how": "alias"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "Pinning",
+  "type": "Method",
+  "quote": "Pinning in-context constraints restores them across compaction",
+  "id": "pinning",
+  "how": "alias"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "Z3 verifier",
+  "type": "Tool",
+  "quote": "a Z3 verifier proves each policy",
+  "id": "z3-verifier",
+  "how": "new"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "typed-hook policies",
+  "type": "Method",
+  "quote": "the agent writes only narrow typed-hook policies in a restricted DSL",
+  "id": "typed-hook-policies",
+  "how": "new"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "restricted DSL",
+  "type": "Tool",
+  "quote": "the agent writes only narrow typed-hook policies in a restricted DSL",
+  "id": "restricted-dsl",
+  "how": "new"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "naive pinning",
+  "type": "Method",
+  "quote": "yet naive pinning still lifts to 17%",
+  "id": "naive-pinning",
+  "how": "new"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "provenance hardening",
+  "type": "Method",
+  "quote": "provenance hardening only halves the residual to 10%",
+  "id": "provenance-hardening",
+  "how": "new"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "violation",
+  "type": "Metric",
+  "quote": "pinning restores 0% violation across all seven models",
+  "id": "violation",
+  "how": "alias"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "host-side logs",
+  "type": "Tool",
+  "quote": "host-side logs across 556 runs",
+  "id": "host-side-logs",
+  "how": "new"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "enforcement layer",
+  "type": "Concept",
+  "quote": "add the missing enforcement layer: host-side logs",
+  "id": "enforcement-layer",
+  "how": "new"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "verified harness-side interface",
+  "type": "Concept",
+  "quote": "route every execution decision through a verified harness-side interface rather than through prompt text",
+  "id": "verified-harness-side-interface",
+  "how": "new"
+ },
+ {
+  "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+  "kind": "evergreen",
+  "surface": "prompt text",
+  "type": "Concept",
+  "quote": "route every execution decision through a verified harness-side interface rather than through prompt text",
+  "id": "prompt-text",
+  "how": "new"
  },
  {
   "note": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
