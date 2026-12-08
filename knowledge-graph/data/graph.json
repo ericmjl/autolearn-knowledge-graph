@@ -20663,6 +20663,48 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement.md"
+    },
+    {
+      "id": "access-tokens",
+      "type": "Concept",
+      "label": "Access Tokens",
+      "created_at": "2026-12-08T03:02:41.587339Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
+        "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
+        "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
+        "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
+        "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+        "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808",
+        "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
+        "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher"
+      ]
+    },
+    {
+      "id": "raw-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "type": "RawArticle",
+      "label": "Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit",
+      "title": "Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit",
+      "url": "https://jamilxt.com/blog/stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "hash_sha256": "9abc2cd57c6f2fc1",
+      "fetched_at": "2026-12-08T03:01:44Z",
+      "fetch_status": "ok",
+      "domain": "jamilxt.com",
+      "path": "raw/stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit.md",
+      "created_at": "2026-12-08T03:02:41Z"
+    },
+    {
+      "id": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "type": "SourceNote",
+      "label": "Notes on: Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit",
+      "title": "Notes on: Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit",
+      "raw": "stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "url": "https://jamilxt.com/blog/stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "created_at": "2026-12-08T03:02:28Z",
+      "updated_at": "2026-12-08T03:02:28Z",
+      "path": "source-notes/notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit.md"
     }
   ],
   "edges": [
@@ -30406,6 +30448,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -31834,6 +31883,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from",
       "target": "raw-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "raw-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit"
     },
     {
       "type": "SUMMARIZES",
@@ -37402,8 +37456,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
-      "target": "agent-evals",
+      "source": "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
+      "target": "access-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
