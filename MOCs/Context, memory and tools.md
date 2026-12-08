@@ -44,6 +44,7 @@
 - [[notes-on-managing-context-compaction|Managing Context & Compaction]]
 - [[notes-on-tool-calling|Tool calling]]
 - [[notes-on-context-compaction-in-agent-frameworks|Context compaction in agent frameworks]]
+- [[notes-on-agentic-context-management-for-multi-turn-human-ai-conversations|Agentic Context Management for Multi-Turn Human-AI Conversations]]
 
 ## Notes
 
@@ -78,6 +79,7 @@
 - [[conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents|Conversational inertia widens the focused-vs-full gap in multi-turn agents]]
 - [[harness-levers-beside-a-per-task-threshold-keep-sessions-lean|Harness levers beside a per-task threshold keep sessions lean]]
 - [[stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix|Stability of the loaded tool set preserves the prompt cache prefix]]
+- [[spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses|Spec rebuilding survives stateful tool use where raw context clearing collapses]]
 
 ## Open questions
 

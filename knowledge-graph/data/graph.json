@@ -2317,6 +2317,11 @@
           "to": "harness-evolution-makes-the-harness-itself-the-optimization-target",
           "rel": "supports",
           "why": "Note B gives independent evidence that harness structure dominates raw model choice, supporting Note A\u2019s claim that the harness is the optimization target."
+        },
+        {
+          "to": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+          "rel": "supports",
+          "why": "B independently notes that public/headline scores hide reliability and grader noise, supporting A\u2019s claim that headline scores hide major defects."
         }
       ]
     },
@@ -4604,6 +4609,11 @@
           "to": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
           "rel": "extends",
           "why": "A builds on B\u2019s replay/trust-gap mechanism and adds the compaction-smuggling channel and operational details."
+        },
+        {
+          "to": "context-binding-closes-replay-not-the-evidence-gap",
+          "rel": "extends",
+          "why": "Note B builds on the replay-fix claim in Note A and adds a new bypass mechanism (compaction smuggling) and wider weakness-class scope."
         }
       ]
     },
@@ -6205,7 +6215,7 @@
       ],
       "created_at": "2026-11-25T11:01:49Z",
       "updated_at": "2026-12-07T07:05:04Z",
-      "refutation_status": "untested",
+      "refutation_status": "mixed",
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest.md",
@@ -6215,6 +6225,10 @@
           "rel": "contradicts",
           "why": "A explicitly rejects Cohen's kappa for agreement, while B prescribes Cohen's kappa for chance-correction."
         }
+      ],
+      "status": "disputed",
+      "disputed_with": [
+        "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
       ]
     },
     {
@@ -6647,6 +6661,11 @@
           "to": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
           "rel": "extends",
           "why": "A builds on B\u2019s calibration/re-calibration claim and adds the recurring per-change gate, drift loop, and acceptance-band mechanism."
+        },
+        {
+          "to": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+          "rel": "extends",
+          "why": "Note B builds on the judge-validation/frozen-calibration concern in Note A and adds a concrete mechanism and scope: pre-merge CI, post-deploy sampling, learning loop, and an acceptance band relative to human disagreement."
         }
       ]
     },
@@ -9245,7 +9264,14 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/eval-suites-stay-honest-when-production-failures-feed-back-into-them.md"
+      "path": "evergreen/eval-suites-stay-honest-when-production-failures-feed-back-into-them.md",
+      "links": [
+        {
+          "to": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+          "rel": "supports",
+          "why": "B independently evidences A\u2019s claim that fixed/gold sets miss live drift."
+        }
+      ]
     },
     {
       "id": "raw-introspection-adapters-training-llms-to-report-their-learned-behaviors",
@@ -11716,7 +11742,7 @@
       ],
       "created_at": "2026-12-01T05:02:22Z",
       "updated_at": "2026-12-01T05:02:22Z",
-      "refutation_status": "untested",
+      "refutation_status": "mixed",
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/prepare-the-reward-hacking-monitor-before-the-update-not-after.md",
@@ -11726,6 +11752,10 @@
           "rel": "extends",
           "why": "Note A builds on Note B\u2019s stratified-validation requirement and adds a pre-update, fixed-monitor preparation path plus an earlier behavioral tripwire."
         }
+      ],
+      "status": "disputed",
+      "disputed_with": [
+        "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"
       ]
     },
     {
@@ -13856,7 +13886,7 @@
       ],
       "created_at": "2026-12-02T21:02:09Z",
       "updated_at": "2026-12-02T21:02:09Z",
-      "refutation_status": "untested",
+      "refutation_status": "mixed",
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data.md",
@@ -13866,6 +13896,10 @@
           "rel": "contradicts",
           "why": "A says synthetic-trained monitors fail on in-the-wild hacking and that the proactive synthetic recipe inherits a distribution gap; B recommends preparing/freezing a synthetic-trained monitor before the update and reports strong on-policy localization."
         }
+      ],
+      "status": "disputed",
+      "disputed_with": [
+        "prepare-the-reward-hacking-monitor-before-the-update-not-after"
       ]
     },
     {
@@ -13958,6 +13992,11 @@
           "to": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
           "rel": "extends",
           "why": "Note A builds on Note B\u2019s attack-side observation by adding the per-call boundary-check/class-invariant framing and broader containment model."
+        },
+        {
+          "to": "context-binding-closes-replay-not-the-evidence-gap",
+          "rel": "extends",
+          "why": "B builds on A\u2019s point that binding/fixes close replay but not the underlying gap, adding the mechanism and scope: per-call boundary checks do not establish a class-level invariant, and compaction/server-side steps can re-enter the same weakness."
         }
       ]
     },
@@ -19825,7 +19864,34 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree.md"
+      "path": "evergreen/a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree.md",
+      "links": [
+        {
+          "to": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+          "rel": "extends",
+          "why": "Note A builds on Note B\u2019s anchor-set/trace-visibility control system and adds a written signal hierarchy, frozen-slice guardrail, and reconciliation/review rules."
+        },
+        {
+          "to": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+          "rel": "extends",
+          "why": "Note A builds on Note B's re-calibration trigger/workflow by adding a frozen calibration slice and a written hierarchy guardrail."
+        },
+        {
+          "to": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+          "rel": "supports",
+          "why": "Both notes independently evidence the same core point: judges need a frozen calibration baseline and ongoing re-measurement rather than a one-time launch check."
+        },
+        {
+          "to": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+          "rel": "extends",
+          "why": "Note A builds on Note B's trace/sampling detection idea by adding a written signal hierarchy and a frozen calibration slice as a first-class attribution metric."
+        },
+        {
+          "to": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+          "rel": "extends",
+          "why": "Note A builds on the judge/golden-set calibration concern in Note B and adds a new mechanism: a frozen calibration slice plus a written signal hierarchy."
+        }
+      ]
     },
     {
       "id": "raw-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
@@ -19874,7 +19940,29 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/context-binding-closes-replay-not-the-evidence-gap.md"
+      "path": "evergreen/context-binding-closes-replay-not-the-evidence-gap.md",
+      "links": [
+        {
+          "to": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
+          "rel": "extends",
+          "why": "Note A builds on Note B's replay/shared-key flaw by adding the context-binding remediation, its limits, and the signals needed to test whether the fix holds."
+        },
+        {
+          "to": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles",
+          "rel": "extends",
+          "why": "Note A builds on Note B\u2019s replay/fix concern and adds the context-binding mechanism, its limits, and the evidence needed to test whether the fix holds."
+        },
+        {
+          "to": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
+          "rel": "extends",
+          "why": "A builds on B\u2019s patch-closes-the-path point by adding the evidence-gap/historical-archive and independent-retesting conditions."
+        },
+        {
+          "to": "server-side-binding-controls-close-replayable-encrypted-reasoning",
+          "rel": "extends",
+          "why": "Note A builds on Note B's binding/fingerprinting account and adds a new scope/limit: binding closes replay but not the evidence gap, with historical archives and independent retesting still unresolved."
+        }
+      ]
     },
     {
       "id": "per-query-retrieval",
@@ -20006,7 +20094,14 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents.md"
+      "path": "evergreen/conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents.md",
+      "links": [
+        {
+          "to": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal",
+          "rel": "extends",
+          "why": "Note A builds on the focused-vs-full gap metric from Note B by adding a multi-turn mechanism (conversational inertia) and new interventions."
+        }
+      ]
     },
     {
       "id": "raw-how-reward-hacking-detection-works-in-ari",
@@ -20154,7 +20249,34 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth.md"
+      "path": "evergreen/a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth.md",
+      "links": [
+        {
+          "to": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+          "rel": "supports",
+          "why": "A independently gives evidence for B\u2019s claim that refresh/audit cadence keeps the golden set honest."
+        },
+        {
+          "to": "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
+          "rel": "extends",
+          "why": "A builds on B\u2019s feedback loop by adding drift, stability metrics, and scheduled re-validation beyond growth alone."
+        },
+        {
+          "to": "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+          "rel": "supports",
+          "why": "Both notes independently argue that scheduled re-validation/re-baseline is required because the world drifts, rather than a one-time check."
+        },
+        {
+          "to": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+          "rel": "supports",
+          "why": "Both notes independently argue that scheduled re-checking/meta-evaluation is required to keep the evaluation honest, rather than relying on growth or automation alone."
+        },
+        {
+          "to": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
+          "rel": "extends",
+          "why": "A builds on the canary/drift idea and adds a broader scheduled re-validation and growth-loop framework."
+        }
+      ]
     },
     {
       "id": "fresh-context",
@@ -20514,10 +20636,26 @@
       ],
       "created_at": "2026-12-07T23:05:02Z",
       "updated_at": "2026-12-07T23:05:02Z",
-      "refutation_status": "untested",
+      "refutation_status": "mixed",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see.md"
+      "path": "evergreen/a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see.md",
+      "links": [
+        {
+          "to": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+          "rel": "contradicts",
+          "why": "A keeps the gold set stable for regression deltas, while B refreshes the golden set every two to four weeks."
+        },
+        {
+          "to": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
+          "rel": "supports",
+          "why": "A\u2019s live-traffic shadow set and calendar-blindness argument independently evidence B\u2019s claim that calendar re-checks are inadequate and trigger-based re-audits are needed."
+        }
+      ],
+      "status": "disputed",
+      "disputed_with": [
+        "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+      ]
     },
     {
       "id": "raw-pre-warm-sandboxes-openai-api",
@@ -20889,7 +21027,24 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide.md"
+      "path": "evergreen/automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide.md",
+      "links": [
+        {
+          "to": "audit-benchmark-instructions-and-graders-before-trusting-scores",
+          "rel": "extends",
+          "why": "Note A explicitly builds on Note B by automating the file-by-file instructions/grader audit and adding runtime evidence."
+        },
+        {
+          "to": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
+          "rel": "supports",
+          "why": "A provides independent audit evidence for B\u2019s claim that headline scores hide major defects."
+        },
+        {
+          "to": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+          "rel": "supports",
+          "why": "Note A gives independent evidence that headline scores hide major defects, supporting Note B's claim that a public headline is not a verdict."
+        }
+      ]
     },
     {
       "id": "raw-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
@@ -20939,6 +21094,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report.md"
+    },
+    {
+      "id": "raw-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "type": "RawArticle",
+      "label": "Agentic Context Management for Multi-Turn Human-AI Conversations",
+      "title": "Agentic Context Management for Multi-Turn Human-AI Conversations",
+      "url": "https://arxiv.org/abs/2611.00518",
+      "hash_sha256": "c330ae3f61915f02",
+      "fetched_at": "2026-12-08T09:02:08Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/agentic-context-management-for-multi-turn-human-ai-conversations.md",
+      "created_at": "2026-12-08T09:09:22Z"
+    },
+    {
+      "id": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "type": "SourceNote",
+      "label": "Notes on: Agentic Context Management for Multi-Turn Human-AI Conversations",
+      "title": "Notes on: Agentic Context Management for Multi-Turn Human-AI Conversations",
+      "raw": "agentic-context-management-for-multi-turn-human-ai-conversations",
+      "url": "https://arxiv.org/abs/2611.00518",
+      "created_at": "2026-12-08T09:03:01Z",
+      "updated_at": "2026-12-08T09:03:01Z",
+      "path": "source-notes/notes-on-agentic-context-management-for-multi-turn-human-ai-conversations.md"
+    },
+    {
+      "id": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "type": "EvergreenNote",
+      "label": "Spec rebuilding survives stateful tool use where raw context clearing collapses",
+      "title": "Spec rebuilding survives stateful tool use where raw context clearing collapses",
+      "slug": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "inputs": [
+        "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+        "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2611.00518",
+        "https://arxiv.org/html/2602.03664v2",
+        "https://www.trychroma.com/research/context-rot",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-08T09:08:13Z",
+      "updated_at": "2026-12-08T09:08:13Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses.md"
     }
   ],
   "edges": [
@@ -30815,6 +31019,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -30938,6 +31149,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agentic-coding-is-a-trap-lars-faye",
       "target": "raw-agentic-coding-is-a-trap-lars-faye"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "target": "raw-agentic-context-management-for-multi-turn-human-ai-conversations"
     },
     {
       "type": "SUMMARIZES",
@@ -32814,6 +33030,41 @@
       "target": "production-failures-not-synthetic-prompts-build-the-living-regression-dataset"
     },
     {
+      "type": "CORROBORATES",
+      "source": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "target": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+      "why": "A independently gives evidence for B\u2019s claim that refresh/audit cadence keeps the golden set honest.",
+      "relation": "supports"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "target": "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
+      "why": "A builds on B\u2019s feedback loop by adding drift, stability metrics, and scheduled re-validation beyond growth alone.",
+      "relation": "extends"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "target": "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+      "why": "Both notes independently argue that scheduled re-validation/re-baseline is required because the world drifts, rather than a one-time check.",
+      "relation": "supports"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "target": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+      "why": "Both notes independently argue that scheduled re-checking/meta-evaluation is required to keep the evaluation honest, rather than relying on growth or automation alone.",
+      "relation": "supports"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
+      "target": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
+      "why": "A builds on the canary/drift idea and adds a broader scheduled re-validation and growth-loop framework.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "a-passing-sufficiency-gate-can-be-an-edit-detector",
       "target": "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to"
@@ -32875,6 +33126,20 @@
       "target": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them"
     },
     {
+      "type": "CONTRADICTS",
+      "source": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+      "target": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+      "why": "A keeps the gold set stable for regression deltas, while B refreshes the golden set every two to four weeks.",
+      "relation": "contradicts"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+      "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
+      "why": "A\u2019s live-traffic shadow set and calendar-blindness argument independently evidence B\u2019s claim that calendar re-checks are inadequate and trigger-based re-audits are needed.",
+      "relation": "supports"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
       "target": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
@@ -32888,6 +33153,41 @@
       "type": "SYNTHESIZES",
       "source": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
       "target": "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+      "target": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+      "why": "Note A builds on Note B\u2019s anchor-set/trace-visibility control system and adds a written signal hierarchy, frozen-slice guardrail, and reconciliation/review rules.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+      "target": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "why": "Note A builds on Note B's re-calibration trigger/workflow by adding a frozen calibration slice and a written hierarchy guardrail.",
+      "relation": "extends"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+      "target": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
+      "why": "Both notes independently evidence the same core point: judges need a frozen calibration baseline and ongoing re-measurement rather than a one-time launch check.",
+      "relation": "supports"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+      "target": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+      "why": "Note A builds on Note B's trace/sampling detection idea by adding a written signal hierarchy and a frozen calibration slice as a first-class attribution metric.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+      "target": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+      "why": "Note A builds on the judge/golden-set calibration concern in Note B and adds a new mechanism: a frozen calibration slice plus a written signal hierarchy.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -33302,6 +33602,27 @@
       "type": "SYNTHESIZES",
       "source": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
       "target": "audit-benchmark-instructions-and-graders-before-trusting-scores"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+      "target": "audit-benchmark-instructions-and-graders-before-trusting-scores",
+      "why": "Note A explicitly builds on Note B by automating the file-by-file instructions/grader audit and adding runtime evidence.",
+      "relation": "extends"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+      "target": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
+      "why": "A provides independent audit evidence for B\u2019s claim that headline scores hide major defects.",
+      "relation": "supports"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+      "target": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+      "why": "Note A gives independent evidence that headline scores hide major defects, supporting Note B's claim that a public headline is not a verdict.",
+      "relation": "supports"
     },
     {
       "type": "SYNTHESIZES",
@@ -33746,6 +34067,34 @@
       "target": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles"
     },
     {
+      "type": "EXTENDS",
+      "source": "context-binding-closes-replay-not-the-evidence-gap",
+      "target": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
+      "why": "Note A builds on Note B's replay/shared-key flaw by adding the context-binding remediation, its limits, and the signals needed to test whether the fix holds.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "context-binding-closes-replay-not-the-evidence-gap",
+      "target": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles",
+      "why": "Note A builds on Note B\u2019s replay/fix concern and adds the context-binding mechanism, its limits, and the evidence needed to test whether the fix holds.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "context-binding-closes-replay-not-the-evidence-gap",
+      "target": "provider-patches-close-the-path-the-application-owns-the-state-boundary",
+      "why": "A builds on B\u2019s patch-closes-the-path point by adding the evidence-gap/historical-archive and independent-retesting conditions.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "context-binding-closes-replay-not-the-evidence-gap",
+      "target": "server-side-binding-controls-close-replayable-encrypted-reasoning",
+      "why": "Note A builds on Note B's binding/fingerprinting account and adds a new scope/limit: binding closes replay but not the evidence gap, with historical archives and independent retesting still unresolved.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "context-packing-and-tailored-interfaces-rival-model-choice",
       "target": "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani"
@@ -33798,6 +34147,13 @@
       "type": "SYNTHESIZES",
       "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
       "target": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+      "target": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal",
+      "why": "Note A builds on the focused-vs-full gap metric from Note B by adding a multi-turn mechanism (conversational inertia) and new interventions.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -33921,6 +34277,13 @@
       "source": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
       "target": "harness-evolution-makes-the-harness-itself-the-optimization-target",
       "why": "Note B gives independent evidence that harness structure dominates raw model choice, supporting Note A\u2019s claim that the harness is the optimization target.",
+      "relation": "supports"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
+      "target": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+      "why": "B independently notes that public/headline scores hide reliability and grader noise, supporting A\u2019s claim that headline scores hide major defects.",
       "relation": "supports"
     },
     {
@@ -34267,6 +34630,13 @@
       "type": "SYNTHESIZES",
       "source": "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
       "target": "notes-on-how-to-build-agent-evals-from-traces"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
+      "target": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+      "why": "B independently evidences A\u2019s claim that fixed/gold sets miss live drift.",
+      "relation": "supports"
     },
     {
       "type": "SYNTHESIZES",
@@ -35306,6 +35676,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
+      "target": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+      "why": "Note B builds on the judge-validation/frozen-calibration concern in Note A and adds a concrete mechanism and scope: pre-merge CI, post-deploy sampling, learning loop, and an acceptance band relative to human disagreement.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "judges-need-recalibration-when-their-model-prompt-or-product-changes",
       "target": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial"
@@ -36282,6 +36659,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
+      "target": "context-binding-closes-replay-not-the-evidence-gap",
+      "why": "B builds on A\u2019s point that binding/fixes close replay but not the underlying gap, adding the mechanism and scope: per-call boundary checks do not establish a class-level invariant, and compaction/server-side steps can re-enter the same weakness.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures",
       "target": "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors"
@@ -37024,6 +37408,16 @@
       "target": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking",
       "why": "Note A builds on Note B\u2019s temporal-contrast trajectory-tracking idea and adds source stratification, false-positive rates, and post-training/representation re-verification.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
     },
     {
       "type": "SYNTHESIZES",
@@ -37772,6 +38166,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
+      "target": "context-binding-closes-replay-not-the-evidence-gap",
+      "why": "Note B builds on the replay-fix claim in Note A and adds a new bypass mechanism (compaction smuggling) and wider weakness-class scope.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "verify-the-artifact-with-a-checker-the-agent-cannot-edit",
       "target": "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai"
@@ -37886,8 +38287,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
-      "target": "routing",
+      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
