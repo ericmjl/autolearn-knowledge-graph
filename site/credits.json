@@ -377,6 +377,13 @@
   "publication": "Sierra",
   "date": "2026-10-26"
  },
+ "benchmark-contamination-detection-n-grams-miss-paraphrases": {
+  "title": "Benchmark Contamination Detection: N-grams Miss Paraphrases",
+  "url": "https://nexbytelab.com/ngram-dedup-paraphrase-benchmark-leak-detection/",
+  "authors": "NexByteLab, Srinivas Saripalli",
+  "publication": "NexByteLab",
+  "date": "2026-10-10"
+ },
  "benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code": {
   "title": "Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories",
   "url": "https://arxiv.org/html/2503.03586",
