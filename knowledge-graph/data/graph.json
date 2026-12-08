@@ -21515,6 +21515,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers.md"
+    },
+    {
+      "id": "tool-search",
+      "type": "Concept",
+      "label": "Tool Search",
+      "created_at": "2026-12-08T17:06:03.528886Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+        "notes-on-introducing-advanced-tool-use-for-claude",
+        "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+        "notes-on-tool-calling",
+        "notes-on-tool-search-openai-api",
+        "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+        "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+        "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+      ]
+    },
+    {
+      "id": "raw-tool-search-openai-api",
+      "type": "RawArticle",
+      "label": "Tool search | OpenAI API",
+      "title": "Tool search | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/tools-tool-search",
+      "hash_sha256": "b2ff8432547d4f70",
+      "fetched_at": "2026-12-08T17:01:38Z",
+      "fetch_status": "ok",
+      "domain": "developers.openai.com",
+      "path": "raw/tool-search-openai-api.md",
+      "created_at": "2026-12-08T17:06:03Z"
+    },
+    {
+      "id": "notes-on-tool-search-openai-api",
+      "type": "SourceNote",
+      "label": "Notes on: Tool search | OpenAI API",
+      "title": "Notes on: Tool search | OpenAI API",
+      "raw": "tool-search-openai-api",
+      "url": "https://developers.openai.com/api/docs/guides/tools-tool-search",
+      "created_at": "2026-12-08T17:01:56Z",
+      "updated_at": "2026-12-08T17:01:56Z",
+      "path": "source-notes/notes-on-tool-search-openai-api.md"
+    },
+    {
+      "id": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "type": "EvergreenNote",
+      "label": "Hosted mode for known inventories, client-executed for state-dependent discovery",
+      "title": "Hosted mode for known inventories, client-executed for state-dependent discovery",
+      "slug": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "inputs": [
+        "notes-on-tool-search-openai-api",
+        "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+      ],
+      "provenance_urls": [
+        "https://developers.openai.com/api/docs/guides/tools-tool-search",
+        "https://dev.meta.ai/docs/tool-search",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-08T17:05:18Z",
+      "updated_at": "2026-12-08T17:05:18Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery.md"
     }
   ],
   "edges": [
@@ -31566,6 +31633,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33174,6 +33269,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-tool-calling",
       "target": "raw-tool-calling"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-tool-search-openai-api",
+      "target": "raw-tool-search-openai-api"
     },
     {
       "type": "SUMMARIZES",
@@ -36047,6 +36147,16 @@
       "target": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
       "why": "Note A builds on Note B's split by adding the Meta-Harness/ACE-style mechanism and the final-evaluation holdout framing.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "target": "notes-on-tool-search-openai-api"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "target": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
     },
     {
       "type": "SYNTHESIZES",
@@ -38932,29 +39042,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
-      "target": "full-context",
+      "source": "notes-on-introducing-advanced-tool-use-for-claude",
+      "target": "tool-search",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
-      "target": "full-context",
+      "source": "notes-on-tool-calling",
+      "target": "tool-search",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
-      "target": "token-usage",
+      "source": "notes-on-tool-search-openai-api",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
-      "target": "total-tokens",
+      "source": "notes-on-tool-search-openai-api",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-search-openai-api",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "tool-search",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -46,6 +46,7 @@
 - [[notes-on-context-compaction-in-agent-frameworks|Context compaction in agent frameworks]]
 - [[notes-on-agentic-context-management-for-multi-turn-human-ai-conversations|Agentic Context Management for Multi-Turn Human-AI Conversations]]
 - [[notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory|Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory]]
+- [[notes-on-tool-search-openai-api|Tool search | OpenAI API]]
 
 ## Notes
 
@@ -82,6 +83,7 @@
 - [[stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix|Stability of the loaded tool set preserves the prompt cache prefix]]
 - [[spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses|Spec rebuilding survives stateful tool use where raw context clearing collapses]]
 - [[compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers|Compaction keeps stable state cached at both the serving and harness layers]]
+- [[hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery|Hosted mode for known inventories, client-executed for state-dependent discovery]]
 
 ## Open questions
 
