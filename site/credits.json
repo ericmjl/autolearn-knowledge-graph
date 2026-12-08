@@ -1392,6 +1392,13 @@
   "publication": "arXiv",
   "date": "2026-06-22"
  },
+ "managing-context-compaction": {
+  "title": "Managing Context & Compaction",
+  "url": "https://docs.docker.com/ai/docker-agent/guides/compaction",
+  "authors": "",
+  "publication": "Docker Documentation",
+  "date": "2026-08-05"
+ },
  "mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk": {
   "title": "Mastering RAG: 8 Failure Modes to Evaluate Before Going to Production | Splunk",
   "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html",
