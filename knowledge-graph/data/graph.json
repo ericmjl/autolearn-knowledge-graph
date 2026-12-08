@@ -20705,6 +20705,54 @@
       "created_at": "2026-12-08T03:02:28Z",
       "updated_at": "2026-12-08T03:02:28Z",
       "path": "source-notes/notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit.md"
+    },
+    {
+      "id": "raw-tool-calling",
+      "type": "RawArticle",
+      "label": "Tool calling",
+      "title": "Tool calling",
+      "url": "https://dev.meta.ai/docs/tool-search",
+      "hash_sha256": "f9ecef76eb6a4e2e",
+      "fetched_at": "2026-12-08T04:03:51Z",
+      "fetch_status": "ok",
+      "domain": "dev.meta.ai",
+      "path": "raw/tool-calling.md",
+      "created_at": "2026-12-08T04:09:31Z"
+    },
+    {
+      "id": "notes-on-tool-calling",
+      "type": "SourceNote",
+      "label": "Notes on: Tool calling",
+      "title": "Notes on: Tool calling",
+      "raw": "tool-calling",
+      "url": "https://dev.meta.ai/docs/tool-search",
+      "created_at": "2026-12-08T04:04:23Z",
+      "updated_at": "2026-12-08T04:04:23Z",
+      "path": "source-notes/notes-on-tool-calling.md"
+    },
+    {
+      "id": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+      "type": "EvergreenNote",
+      "label": "Stability of the loaded tool set preserves the prompt cache prefix",
+      "title": "Stability of the loaded tool set preserves the prompt cache prefix",
+      "slug": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+      "inputs": [
+        "notes-on-tool-calling",
+        "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+      ],
+      "provenance_urls": [
+        "https://dev.meta.ai/docs/tool-search",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-08T04:08:21Z",
+      "updated_at": "2026-12-08T04:08:21Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix.md"
     }
   ],
   "edges": [
@@ -30455,6 +30503,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32003,6 +32128,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
       "target": "raw-token-level-truth-real-time-hallucination-detection-for-production-llms"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-tool-calling",
+      "target": "raw-tool-calling"
     },
     {
       "type": "SUMMARIZES",
@@ -36634,6 +36764,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+      "target": "notes-on-tool-calling"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+      "target": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors",
       "target": "notes-on-agentic-ai-and-security"
     },
@@ -37456,78 +37596,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen",
-      "target": "access-tokens",
+      "source": "notes-on-tool-calling",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
-      "target": "access-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
-      "target": "access-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
-      "target": "access-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
-      "target": "agent-trajectories",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis-f48808",
-      "target": "access-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
-      "target": "access-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
-      "target": "access-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
-      "target": "access-tokens",
+      "source": "notes-on-tool-calling",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

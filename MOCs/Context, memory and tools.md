@@ -42,6 +42,7 @@
 - [[notes-on-introducing-tool-retrieval-in-the-gemini-api|Introducing Tool Retrieval in the Gemini API]]
 - [[notes-on-pre-warm-sandboxes-openai-api|Pre-warm sandboxes | OpenAI API]]
 - [[notes-on-managing-context-compaction|Managing Context & Compaction]]
+- [[notes-on-tool-calling|Tool calling]]
 
 ## Notes
 
@@ -75,6 +76,7 @@
 - [[compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone|Compaction timing depends on the agent's task phase, not on context length alone]]
 - [[conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents|Conversational inertia widens the focused-vs-full gap in multi-turn agents]]
 - [[harness-levers-beside-a-per-task-threshold-keep-sessions-lean|Harness levers beside a per-task threshold keep sessions lean]]
+- [[stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix|Stability of the loaded tool set preserves the prompt cache prefix]]
 
 ## Open questions
 
