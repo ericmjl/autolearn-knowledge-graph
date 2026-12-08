@@ -154,6 +154,7 @@
 - [[notes-on-turn-production-ai-agent-failures-into-regression-tests|Turn Production AI Agent Failures Into Regression Tests]]
 - [[notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted|Drift detection is the production eval — offline suites only catch what you predicted]]
 - [[notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models|Automated Benchmark Auditing for AI Agents and Large Language Models]]
+- [[notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline|Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline]]
 
 ## Notes
 
@@ -326,6 +327,7 @@
 - [[promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement|Promoting production failures needs frozen evidence and reviewer agreement]]
 - [[production-drift-detection-inverts-the-eval-budget|Production drift detection inverts the eval budget]]
 - [[automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide|Automated benchmark auditing surfaces major defects that headline scores hide]]
+- [[enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report|Enriched and random cuts must travel together in a judge calibration report]]
 
 ## Open questions
 

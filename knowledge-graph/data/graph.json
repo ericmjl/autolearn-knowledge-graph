@@ -20890,6 +20890,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide.md"
+    },
+    {
+      "id": "raw-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+      "type": "RawArticle",
+      "label": "Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline",
+      "title": "Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline",
+      "url": "https://arxiv.org/html/2609.30290",
+      "hash_sha256": "7bd7170452bb1b06",
+      "fetched_at": "2026-12-08T08:01:56Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline.md",
+      "created_at": "2026-12-08T08:09:12Z"
+    },
+    {
+      "id": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+      "type": "SourceNote",
+      "label": "Notes on: Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline",
+      "title": "Notes on: Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline",
+      "raw": "auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+      "url": "https://arxiv.org/html/2609.30290",
+      "created_at": "2026-12-08T08:02:43Z",
+      "updated_at": "2026-12-08T08:02:43Z",
+      "path": "source-notes/notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline.md"
+    },
+    {
+      "id": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+      "type": "EvergreenNote",
+      "label": "Enriched and random cuts must travel together in a judge calibration report",
+      "title": "Enriched and random cuts must travel together in a judge calibration report",
+      "slug": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+      "inputs": [
+        "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+        "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.30290",
+        "https://arxiv.org/html/2611.09291v1",
+        "https://mlflow.org/articles/llm-judge-calibration/",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-08T08:08:07Z",
+      "updated_at": "2026-12-08T08:08:07Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report.md"
     }
   ],
   "edges": [
@@ -30759,6 +30808,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -30972,6 +31028,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
       "target": "raw-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+      "target": "raw-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
     },
     {
       "type": "SUMMARIZES",
@@ -34054,6 +34115,16 @@
       "target": "compaction-summaries-recycle-instructions-into-trusted-state",
       "why": "A explicitly builds on B's trust-gap shape and adds a new scope: portability across models and users rather than one session.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+      "target": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+      "target": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures"
     },
     {
       "type": "SYNTHESIZES",
@@ -37815,8 +37886,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
-      "target": "agent-runs",
+      "source": "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
