@@ -84,6 +84,7 @@
 - [[spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses|Spec rebuilding survives stateful tool use where raw context clearing collapses]]
 - [[compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers|Compaction keeps stable state cached at both the serving and harness layers]]
 - [[hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery|Hosted mode for known inventories, client-executed for state-dependent discovery]]
+- [[pinning-in-context-constraints-is-necessary-but-not-sufficient|Pinning in-context constraints is necessary but not sufficient]]
 
 ## Open questions
 

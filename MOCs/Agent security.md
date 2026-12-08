@@ -144,6 +144,7 @@
 - [[three-surface-instruments-detect-compaction-induced-agent-drift|Three surface instruments detect compaction-induced agent drift]]
 - [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]
 - [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]
+- [[pinning-in-context-constraints-is-necessary-but-not-sufficient|Pinning in-context constraints is necessary but not sufficient]]
 
 ## Open questions
 

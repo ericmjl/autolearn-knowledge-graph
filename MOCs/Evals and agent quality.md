@@ -161,6 +161,7 @@
 - [[notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and|Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base]]
 - [[notes-on-calibrating-your-llm-judge-before-it-gates-anything|Calibrating your LLM judge before it gates anything]]
 - [[notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai|Automated Regression Testing for Custom LLMs in 2026 | Divinci AI]]
+- [[notes-on-agent-harnesses-need-their-ebpf|Agent Harnesses Need Their eBPF]]
 
 ## Notes
 

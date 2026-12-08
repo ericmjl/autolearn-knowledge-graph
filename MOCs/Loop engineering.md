@@ -110,6 +110,7 @@
 - [[notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and|Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base]]
 - [[notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing|The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing]]
 - [[notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk|SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk]]
+- [[notes-on-agent-harnesses-need-their-ebpf|Agent Harnesses Need Their eBPF]]
 
 ## Notes
 

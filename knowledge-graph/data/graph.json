@@ -21802,6 +21802,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session.md"
+    },
+    {
+      "id": "raw-agent-harnesses-need-their-ebpf",
+      "type": "RawArticle",
+      "label": "Agent Harnesses Need Their eBPF",
+      "title": "Agent Harnesses Need Their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "hash_sha256": "e64131ca2ef0a66e",
+      "fetched_at": "2026-12-08T23:02:38Z",
+      "fetch_status": "ok",
+      "domain": "ut-infraai.github.io",
+      "path": "raw/agent-harnesses-need-their-ebpf.md",
+      "created_at": "2026-12-08T23:08:58Z"
+    },
+    {
+      "id": "notes-on-agent-harnesses-need-their-ebpf",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Harnesses Need Their eBPF",
+      "title": "Notes on: Agent Harnesses Need Their eBPF",
+      "raw": "agent-harnesses-need-their-ebpf",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "created_at": "2026-12-08T23:04:19Z",
+      "updated_at": "2026-12-08T23:04:19Z",
+      "path": "source-notes/notes-on-agent-harnesses-need-their-ebpf.md"
+    },
+    {
+      "id": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "type": "EvergreenNote",
+      "label": "Pinning in-context constraints is necessary but not sufficient",
+      "title": "Pinning in-context constraints is necessary but not sufficient",
+      "slug": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "inputs": [
+        "notes-on-agent-harnesses-need-their-ebpf",
+        "compaction-erases-in-context-constraints-pinning-restores-them"
+      ],
+      "provenance_urls": [
+        "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "https://arxiv.org/html/2606.22528",
+        "https://www.truefoundry.com/blog/trueforge-context-compaction-explained",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://pydantic.dev/docs/ai/capabilities/compaction/"
+      ],
+      "created_at": "2026-12-08T23:07:53Z",
+      "updated_at": "2026-12-08T23:07:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/pinning-in-context-constraints-is-necessary-but-not-sufficient.md"
     }
   ],
   "edges": [
@@ -32035,6 +32085,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "exfiltration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32098,6 +32183,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
       "target": "raw-agent-handoff-protocols-4-patterns-for-multi-ai-systems"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-harnesses-need-their-ebpf",
+      "target": "raw-agent-harnesses-need-their-ebpf"
     },
     {
       "type": "SUMMARIZES",
@@ -37399,6 +37489,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "target": "notes-on-agent-harnesses-need-their-ebpf"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "target": "compaction-erases-in-context-constraints-pinning-restores-them"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
       "target": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings"
     },
@@ -39476,36 +39576,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "source": "notes-on-agent-harnesses-need-their-ebpf",
       "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
-      "target": "exfiltration",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
-      "target": "claude-code",
+      "source": "notes-on-agent-harnesses-need-their-ebpf",
+      "target": "guardrails",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
