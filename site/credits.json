@@ -2218,6 +2218,13 @@
   "publication": "LangChain Blog",
   "date": "2026-07-08"
  },
+ "turn-production-ai-agent-failures-into-regression-tests": {
+  "title": "Turn Production AI Agent Failures Into Regression Tests",
+  "url": "https://agnost.ai/blog/production-failures-regression-tests/",
+  "authors": "Agnost AI Team",
+  "publication": "Agnost AI",
+  "date": "2026-10-10"
+ },
  "types-of-multi-agent-system-failures-7-common-failures-splunk": {
   "title": "Types of Multi-Agent System Failures: 7 Common Failures | Splunk",
   "url": "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html",
