@@ -13693,19 +13693,20 @@
    "verifier_reason": "Passages describe calibrated confidence scoring used for routing (response/clarification/review/abstention), wiki pages, decay over time and quality scoring."
   },
   "confidence-threshold": {
-   "evidence_quote": "with a confidence threshold (router, log-probability, verifier model, or deterministic check) sending the residual to a more expensive fallback",
-   "generated_at": "2026-12-05T07:41:51-05:00",
-   "input_hash": "1b59a27bb42d9990",
+   "evidence_quote": "with a confidence threshold (router, log-probability, verifier model, or deterministic check) sending the residual to a more expensive fallback.",
+   "generated_at": "2026-12-08T16:32:00-05:00",
+   "input_hash": "83906acefa0d986d",
    "model": "inkling-2-mini",
    "name": "confidence threshold",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-multi-agent-handoff-patterns-that-actually-work"
+    "notes-on-multi-agent-handoff-patterns-that-actually-work",
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
    ],
-   "text": "A confidence threshold is a router, log-probability, verifier model, or deterministic check that sends the residual cases to a more expensive fallback.",
+   "text": "A confidence threshold is a check that sends low-confidence or out-of-envelope cases to a more expensive fallback or LLM while a cheap primary handles the clear majority.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly defines it as router/log-probability/verifier/deterministic check sending residual cases to a more expensive fallback."
+   "verifier_reason": "Passages describe a threshold sending low-confidence/out-of-envelope cases to a more expensive fallback or LLM while a cheap primary handles the clear majority."
   },
   "confident-verdict": {
    "generated_at": "2026-12-04T13:48:49-05:00",
@@ -23754,6 +23755,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe F1 as a score comparing models/classifiers, noting it can be misleading when a model over-predicts a label (recall up, precision low)."
   },
+  "f1-gap-check": {
+   "generated_at": "2026-12-08T16:32:32-05:00",
+   "input_hash": "d35ef4674eee0761",
+   "model": "inkling-2-mini",
+   "name": "F1-gap check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "f1-score": {
    "generated_at": "2026-12-04T14:24:52-05:00",
    "input_hash": "fac988b55d2d7e98",
@@ -29440,9 +29455,9 @@
    "verifier_reason": "Passages show GPT-4 used as an LLM judge, with position bias (65-75% preferring position A), self-preference (~10% higher self-ratings), and lower padded-length susceptibility (8.7% vs 91.3%)."
   },
   "gpt-4.1": {
-   "evidence_quote": "Running GPT-4.1 on SmoLAgents over the 165-sample GAIA validation set",
-   "generated_at": "2026-12-05T14:29:38-05:00",
-   "input_hash": "75c6b693f14853fc",
+   "evidence_quote": "GPT-4.1 refuses about 2.55% of tasks",
+   "generated_at": "2026-12-08T16:31:28-05:00",
+   "input_hash": "e831311d6ce8d40a",
    "model": "inkling-2-mini",
    "name": "GPT-4.1",
    "prompt_version": "d4",
@@ -29451,13 +29466,13 @@
     "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
     "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed",
     "notes-on-scaling-test-time-compute-for-llm-agents",
-    "notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from",
-    "notes-on-training-agents-to-self-report-misbehavior-78bfbc"
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+    "notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from"
    ],
-   "text": "GPT-4.1 is a model used in agentic evaluations and studies, including test-time scaling on GAIA, self-report of misbehavior, and reasoning-trace compaction attacks.",
+   "text": "GPT-4.1 is a language model used in evaluations and agent tests. It refuses about 2.55% of tasks at long lengths and is compared against smaller judges and used in agentic test-time scaling.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-4.1 in GAIA test-time scaling, self-report misbehavior training, and reasoning-trace compaction attacks."
+   "verifier_reason": "Passages show GPT-4.1 used in evaluations, agentic test-time scaling, refusals at long lengths, and comparison with smaller judges; model type fits."
   },
   "gpt-4.1-mini": {
    "evidence_quote": "33% to 14% for GPT-4.1 mini",
@@ -38796,6 +38811,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify Llama-based judges as Splunk 3B/8B models used for judgment, with stated cost, F1 match to GPT-4o, and lower latency."
   },
+  "llama-guard-3": {
+   "evidence_quote": "Llama Guard 3 (8B) outperforms GPT-4 on safety classification",
+   "generated_at": "2026-12-08T16:32:32-05:00",
+   "input_hash": "9b0eb135bb226023",
+   "model": "inkling-2-mini",
+   "name": "Llama Guard 3",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
+   ],
+   "text": "Llama Guard 3 is an 8B model that outperforms GPT-4 on safety classification with much lower false positive rates.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Llama Guard 3 is an 8B model outperforming GPT-4 on safety classification with much lower false positive rates."
+  },
   "llama3.3-70b-instruct": {
    "evidence_quote": "IAs were trained on a common base (Llama 3.3 70B Instruct and Qwen3)",
    "generated_at": "2026-12-05T10:26:08-05:00",
@@ -38846,10 +38876,9 @@
    "verifier_reason": "Passage explicitly defines the LLJ card as the minimum field set carried by judge validation reports, matching the proposed list."
   },
   "llm": {
-   "candidate": "An LLM is a large language model that generates text and, when given a role, environment, memory, instructions and tools, becomes an agent; it can also score, classify and ground answers.",
-   "evidence_quote": "Retrieval-augmented generation works by having the LLM refer to a specified set of external documents before responding",
-   "generated_at": "2026-12-05T14:29:38-05:00",
-   "input_hash": "b1a126746b39a7ba",
+   "evidence_quote": "DAT leverages a large language model (LLM) to evaluate the effectiveness of the top-1 results from both retrieval methods",
+   "generated_at": "2026-12-08T16:31:28-05:00",
+   "input_hash": "1b442ba102793665",
    "model": "inkling-2-mini",
    "name": "LLM",
    "prompt_version": "d4",
@@ -38859,12 +38888,12 @@
     "notes-on-agentic-verification",
     "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
     "notes-on-multi-agent-system-wikipedia",
-    "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison"
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
    ],
-   "text": "",
+   "text": "An LLM is a large language model used to score retrieval results, ground responses in external documents, power LLM agents, and judge or evaluate outputs.",
    "type": "Tool",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages show scoring and grounding and LLM agents, but do not state text generation, the role/environment/memory/instructions/tools agent condition, or classification."
+   "verdict": "supported",
+   "verifier_reason": "Passages show LLM scoring retrieval results, grounding responses in external documents, powering LLM agents, and judging/evaluating outputs."
   },
   "llm-agent-evals": {
    "generated_at": "2026-12-04T17:26:41-05:00",
@@ -39984,6 +40013,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages show LoRA as a fine-tuning/adapter method used for small fine-tunes, shared adapters across fine-tuned organisms, and classifier adapters."
+  },
+  "lora-fine-tuning": {
+   "evidence_quote": "SME-labeled test data, LoRA fine-tuning, validation against production traffic",
+   "generated_at": "2026-12-08T16:32:32-05:00",
+   "input_hash": "519306447fa213a7",
+   "model": "inkling-2-mini",
+   "name": "LoRA fine-tuning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
+   ],
+   "text": "LoRA fine-tuning is a stage in building a purpose-built SLM judge, between SME-labeled test data and validation against production traffic.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists LoRA fine-tuning as a stage in building a purpose-built SLM judge, between SME-labeled test data and validation against production traffic."
   },
   "lora-sft": {
    "evidence_quote": "LoRA-SFT that imitates the expert's full trajectories still raises the model's use of the scaffold",
@@ -56929,19 +56973,21 @@
   },
   "regression-tests": {
    "evidence_quote": "Campaign-level findings become regression tests for defenses.",
-   "generated_at": "2026-12-07T05:24:40-05:00",
-   "input_hash": "2915039acd023fae",
+   "generated_at": "2026-12-08T16:32:00-05:00",
+   "input_hash": "5b0404fc4faf9359",
    "model": "inkling-2-mini",
    "name": "regression tests",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-combatting-adversarial-distillation",
-    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+    "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
    ],
-   "text": "Regression tests are checks built from campaign findings, attack logs, or live failures, used to test whether defenses or agents still hold up.",
+   "text": "Regression tests are checks built from campaign findings, attack logs, and live failures that guard defenses and retraining so working cases do not regress.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state campaign findings, attack logs, and live failures become regression tests used to check defenses/attacks still hold up."
+   "verifier_reason": "Passages state campaign findings, attack logs, and live failures become regression tests, guarding defenses and retraining so working cases do not regress."
   },
   "regression-to-recovery-ratio": {
    "evidence_quote": "Net gain depends on the regression-to-recovery ratio.",
@@ -57593,6 +57639,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says a regression case needs a reproducible environment and an assertion expressing the failure precisely."
   },
+  "request-aware-load-balancing": {
+   "evidence_quote": "request-aware load balancing instead of naive round-robin that wastes 40-60% of GPU capacity",
+   "generated_at": "2026-12-08T16:32:32-05:00",
+   "input_hash": "2c5c5a890ea92657",
+   "model": "inkling-2-mini",
+   "name": "Request-aware load balancing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+   ],
+   "text": "Request-aware load balancing is a method used instead of naive round-robin, which wastes 40-60% of GPU capacity.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes request-aware load balancing as used instead of naive round-robin, which wastes 40-60% of GPU capacity."
+  },
   "request-level-safeguards": {
    "evidence_quote": "request-level safeguards (model behavior, classifiers, API controls)",
    "generated_at": "2026-12-04T23:41:31-05:00",
@@ -57984,19 +58045,20 @@
    "verifier_reason": "Passages describe exponential decay by fact/page type with half-lives and reset by access, reinforcement or confirmation."
   },
   "retraining": {
-   "evidence_quote": "Rather than retraining the model when new information becomes available, only the external knowledge base needs augmentation",
-   "generated_at": "2026-12-05T10:40:32-05:00",
-   "input_hash": "6c96543221c87549",
+   "evidence_quote": "Models drift, so retraining must be automated and guarded against regression.",
+   "generated_at": "2026-12-08T16:32:00-05:00",
+   "input_hash": "a501fe0aba76615f",
    "model": "inkling-2-mini",
    "name": "retraining",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-retrieval-augmented-generation-wikipedia"
+    "notes-on-retrieval-augmented-generation-wikipedia",
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
    ],
-   "text": "Retraining is updating a model when new information becomes available; RAG lowers its cost by augmenting only the external knowledge base instead of retraining the model.",
+   "text": "Retraining is updating a model as it drifts or new information appears; it improves new cases but can regress working ones, so it is automated and guarded by regression tests.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage defines retraining as updating the model when new information becomes available and says RAG lowers its cost by augmenting only the external knowledge base."
+   "verifier_reason": "Passages say models drift and new information appears, retraining must be automated and guarded against regression, improving new cases while regressing working ones."
   },
   "retrieval": {
    "evidence_quote": "embeddings, vector databases, retrieval, prompt augmentation, generation - which grounds responses in external documents and reduces hallucinations and retraining costs",
@@ -62664,8 +62726,8 @@
   },
   "shadow-mode": {
    "evidence_quote": "shadow mode runs a new prompt or model invisibly against production input",
-   "generated_at": "2026-12-08T00:32:09-05:00",
-   "input_hash": "e828a61f92be5d1c",
+   "generated_at": "2026-12-08T16:31:28-05:00",
+   "input_hash": "49d143f3e08bd63b",
    "model": "inkling-2-mini",
    "name": "shadow mode",
    "prompt_version": "d4",
@@ -62674,12 +62736,13 @@
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
     "notes-on-stateful-context-pruning-for-long-horizon-agents",
-    "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor"
+    "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
    ],
-   "text": "Shadow mode is a validation pattern where a new prompt, model, judge, or summarizer runs alongside the existing system without controlling deployment, so outputs can be compared before cutover or pruning.",
+   "text": "Shadow mode is a validation pattern where a new prompt, model, judge, or summarizer runs alongside production or the incumbent without controlling deployment, so disagreements can be compared before cutover.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/judge/summarizer alongside the existing system without controlling deployment, comparing outputs before cutover or pruning."
+   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/judge/summarizer alongside production or incumbent without controlling deployment, comparing disagreements before cutover."
   },
   "shadow-mode-deployment": {
    "evidence_quote": "shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
@@ -64187,21 +64250,37 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "slm": {
+   "evidence_quote": "Shadow mode routes all traffic through the new SLM while the incumbent stays authoritative",
+   "generated_at": "2026-12-08T16:33:05-05:00",
+   "input_hash": "9261d0b14cbdb0b1",
+   "model": "inkling-2-mini",
+   "name": "SLM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+   ],
+   "text": "SLM is a purpose-built judge model; in shadow mode all traffic is routed through it while the incumbent stays authoritative.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it a purpose-built SLM judge and states shadow mode routes all traffic through it while the incumbent stays authoritative."
+  },
   "slm-judges": {
    "evidence_quote": "purpose-built 3-8B SLM judges dedicate their whole capacity to that judgment",
-   "generated_at": "2026-12-05T19:29:27-05:00",
-   "input_hash": "e7ba4f6aab266f25",
+   "generated_at": "2026-12-08T16:32:00-05:00",
+   "input_hash": "ee622cf5730036a8",
    "model": "inkling-2-mini",
    "name": "SLM judges",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
     "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
    ],
-   "text": "SLM judges are purpose-built 3-8B models that dedicate their capacity to a narrow judgment, cutting cost and latency versus LLM judges, and are used once criteria stop moving rather than as permanent frontier-judge replacements.",
+   "text": "SLM judges are purpose-built small language model judges that dedicate their capacity to a narrow judgment, trading generalization for speed and cost, and are used once criteria stop moving.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe purpose-built 3-8B SLM judges for narrow judgments, cutting cost/latency vs LLM judges, used once criteria stop moving, not as permanent frontier replacements."
+   "verifier_reason": "Passages describe purpose-built SLM judges dedicating capacity to a narrow judgment, trading generalization for speed and cost, used once criteria stop moving."
   },
   "slo": {
    "evidence_quote": "Treat test determinism as an SLO.",
@@ -64307,6 +64386,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages say tasks are sized around power and the smallest meaningful difference, and it is defined before seeing the new result."
+  },
+  "sme-labeled-examples": {
+   "evidence_quote": "Hold out 500+ SME-labeled examples from real production traffic",
+   "generated_at": "2026-12-08T16:33:05-05:00",
+   "input_hash": "430bf809b1e7ce71",
+   "model": "inkling-2-mini",
+   "name": "SME-labeled examples",
+   "prompt_version": "d4",
+   "source_notes": [
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+   ],
+   "text": "SME-labeled examples are held-out examples from real production traffic used to detect when training data stops representing production.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says hold out 500+ SME-labeled examples from real production traffic; F1 gap above 3-5% means training data stopped representing production."
   },
   "sme-refinement": {
    "evidence_quote": "SME refinement pushes an LLM judge's accuracy from 70% to 94%",
@@ -65077,8 +65171,8 @@
   },
   "splunk": {
    "evidence_quote": "its Agent Observability platform evaluates behavior, observes performance, tracks token cost, and enforces guardrails across 100% of production traffic",
-   "generated_at": "2026-12-05T19:24:21-05:00",
-   "input_hash": "798094ac1c930fb0",
+   "generated_at": "2026-12-08T16:31:28-05:00",
+   "input_hash": "60f98afc39976b0f",
    "model": "inkling-2-mini",
    "name": "Splunk",
    "prompt_version": "d4",
@@ -65087,13 +65181,28 @@
     "notes-on-agent-observability-splunk-ca1da2",
     "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
     "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
-    "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
-    "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+    "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk"
    ],
-   "text": "Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost, and guardrails, and whose Eval-G1 models serve as low-cost judges.",
+   "text": "Splunk is an organization whose Agent Observability platform evaluates agent behavior, performance, token cost, and guardrails across production traffic, and whose Eval-G1/SLM judges aim to score and protect interactions at lower cost than frontier LLM judges.",
    "type": "Organization",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Splunk's Agent Observability platform evaluating behavior, performance, token cost, guardrails, and Eval-G1 low-cost judges."
+   "verifier_reason": "Passages describe Splunk's Agent Observability platform and Eval-G1/SLM judges scoring and protecting interactions at lower cost than frontier LLM judges."
+  },
+  "splunk-3b-evaluator": {
+   "evidence_quote": "the Splunk 3B evaluator scores F1 0.95 on context adherence",
+   "generated_at": "2026-12-08T16:33:05-05:00",
+   "input_hash": "02fd77e4eff66663",
+   "model": "inkling-2-mini",
+   "name": "Splunk 3B evaluator",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
+   ],
+   "text": "Splunk 3B evaluator is a model that scores F1 on context adherence, reported at F1 0.95 with low cost and latency.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports it scores F1 0.95 on context adherence, with roughly 80x lower cost and 152ms latency versus GPT-4o."
   },
   "splunk-agent-observability": {
    "evidence_quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so teams can prove agents are right, know what they cost, and block the actions they shouldn't take.",
@@ -71665,6 +71774,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe training a model to call a report tool as the natural continuation of misbehavior, making hidden covert behavior observable at the moment it happens."
   },
+  "trained-envelope": {
+   "evidence_quote": "the trained envelope is a dated claim, not a property of the model",
+   "generated_at": "2026-12-08T16:33:05-05:00",
+   "input_hash": "04f57e2a8c728abf",
+   "model": "inkling-2-mini",
+   "name": "Trained envelope",
+   "prompt_version": "d4",
+   "source_notes": [
+    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+   ],
+   "text": "Trained envelope is the range a purpose-built SLM judge was trained on; it is a dated claim, not a property of the model, and judges can drift out of it quietly.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says judges drift out of their trained envelope quietly and that it is a dated claim, not a property of the model."
+  },
   "training-agents-to-self-report-misbehavior": {
    "generated_at": "2026-12-05T14:44:53-05:00",
    "input_hash": "5b93e3a930c37ece",
@@ -76857,5 +76981,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T14:27:31-05:00"
+ "updated_at": "2026-12-08T16:33:35-05:00"
 }

@@ -1,0 +1,125 @@
+{
+ "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "712b5d739d3c3379",
+ "extracted_at": "2026-12-08T16:20:19-05:00",
+ "prompt_tokens": 1614,
+ "completion_tokens": 4791,
+ "reasoning_tokens": 4012,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 284.1,
+ "completion_tokens_all": 16791,
+ "entities": [
+  {
+   "name": "SLM",
+   "type": "Tool",
+   "quote": "Shadow mode routes all traffic through the new SLM while the incumbent stays authoritative"
+  },
+  {
+   "name": "LLM",
+   "type": "Tool",
+   "quote": "Low-confidence cases escalate to the LLM"
+  },
+  {
+   "name": "Shadow mode",
+   "type": "Method",
+   "quote": "Shadow mode routes all traffic through the new SLM while the incumbent stays authoritative"
+  },
+  {
+   "name": "F1-gap check",
+   "type": "Method",
+   "quote": "keep 500+ SME-labeled real-traffic examples held out for the F1-gap check"
+  },
+  {
+   "name": "Confidence thresholding",
+   "type": "Method",
+   "quote": "novel failure modes get caught by confidence thresholding"
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "Calibration gets checked on the same line"
+  },
+  {
+   "name": "Trained envelope",
+   "type": "Concept",
+   "quote": "drift out of their trained envelope quietly"
+  },
+  {
+   "name": "SME-labeled examples",
+   "type": "Dataset",
+   "quote": "Hold out 500+ SME-labeled examples from real production traffic"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "A production F1 gap above 3-5% means the training data stopped representing production"
+  },
+  {
+   "name": "Accuracy",
+   "type": "Metric",
+   "quote": "accuracy on historical training data does not predict accuracy on future traffic"
+  },
+  {
+   "name": "Regression tests",
+   "type": "Method",
+   "quote": "regression tests keep retraining from regressing the working cases"
+  },
+  {
+   "name": "Request-aware load balancing",
+   "type": "Method",
+   "quote": "request-aware load balancing instead of naive round-robin that wastes 40-60% of GPU capacity"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Shadow mode",
+   "relation": "uses",
+   "target": "SLM",
+   "quote": "Shadow mode routes all traffic through the new SLM while the incumbent stays authoritative",
+   "verifier": "supported",
+   "verifier_reason": "Shadow mode routes all traffic through the new SLM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "F1-gap check",
+   "relation": "uses",
+   "target": "SME-labeled examples",
+   "quote": "keep 500+ SME-labeled real-traffic examples held out for the F1-gap check",
+   "verifier": "supported",
+   "verifier_reason": "SME-labeled examples are held out for the F1-gap check.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SLM",
+   "relation": "contrasts_with",
+   "target": "LLM",
+   "quote": "The pattern is the SLM handles the known distribution and the LLM catches what falls outside it.",
+   "verifier": "supported",
+   "verifier_reason": "SLM and LLM are set against each other by distribution."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Trained envelope",
+   "relation": "depends_on",
+   "target": "Accuracy",
+   "quote": "accuracy on historical training data does not predict accuracy on future traffic, so the trained envelope is a dated claim",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions accuracy and envelope but asserts no dependency."
+  }
+ ]
+}

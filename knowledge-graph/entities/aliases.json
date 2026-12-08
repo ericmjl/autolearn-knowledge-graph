@@ -17168,7 +17168,9 @@
   "confidence-threshold": {
    "name": "confidence threshold",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Confidence thresholding"
+   ],
    "status": "auto"
   },
   "lost-in-handoff": {
@@ -30469,6 +30471,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "llama-guard-3": {
+   "name": "Llama Guard 3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "splunk-3b-evaluator": {
+   "name": "Splunk 3B evaluator",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lora-fine-tuning": {
+   "name": "LoRA fine-tuning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slm": {
+   "name": "SLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "f1-gap-check": {
+   "name": "F1-gap check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trained-envelope": {
+   "name": "Trained envelope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sme-labeled-examples": {
+   "name": "SME-labeled examples",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "request-aware-load-balancing": {
+   "name": "Request-aware load balancing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -43504,6 +43554,46 @@
    "string": 0.667,
    "cosine": 0.894,
    "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LoRA fine-tuning",
+   "b": "fine-tuning",
+   "b_id": "fine-tuning",
+   "string": 0.815,
+   "cosine": 0.851,
+   "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SLM",
+   "b": "LLM",
+   "b_id": "llm",
+   "string": 0.667,
+   "cosine": 0.87,
+   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Trained envelope",
+   "b": "AEAD envelopes",
+   "b_id": "aead-envelopes",
+   "string": 0.828,
+   "cosine": 0.718,
+   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SME-labeled examples",
+   "b": "human-labeled examples",
+   "b_id": "human-labeled-examples",
+   "string": 0.85,
+   "cosine": 0.789,
+   "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

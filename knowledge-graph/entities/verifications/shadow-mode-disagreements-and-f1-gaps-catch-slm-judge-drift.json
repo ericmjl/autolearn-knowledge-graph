@@ -1,0 +1,46 @@
+{
+ "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 966,
+ "completion_tokens": 561,
+ "reasoning_tokens": 398,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.8,
+ "completion_tokens_all": 561,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Shadow mode",
+   "relation": "uses",
+   "target": "SLM",
+   "verdict": "supported",
+   "reason": "Shadow mode routes all traffic through the new SLM."
+  },
+  {
+   "id": 1,
+   "source": "F1-gap check",
+   "relation": "uses",
+   "target": "SME-labeled examples",
+   "verdict": "supported",
+   "reason": "SME-labeled examples are held out for the F1-gap check."
+  },
+  {
+   "id": 2,
+   "source": "SLM",
+   "relation": "contrasts_with",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "SLM and LLM are set against each other by distribution."
+  },
+  {
+   "id": 3,
+   "source": "Trained envelope",
+   "relation": "depends_on",
+   "target": "Accuracy",
+   "verdict": "co_mention",
+   "reason": "Quote mentions accuracy and envelope but asserts no dependency."
+  }
+ ]
+}

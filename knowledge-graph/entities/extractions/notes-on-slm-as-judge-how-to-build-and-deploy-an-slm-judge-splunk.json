@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "166062e2821d7201",
+ "extracted_at": "2026-12-08T16:17:49-05:00",
+ "prompt_tokens": 1847,
+ "completion_tokens": 5311,
+ "reasoning_tokens": 4275,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.8,
+ "completion_tokens_all": 5311,
+ "entities": [
+  {
+   "name": "SLM judge",
+   "type": "Concept",
+   "quote": "building a purpose-built SLM judge is a four-stage job"
+  },
+  {
+   "name": "Splunk",
+   "type": "Organization",
+   "quote": "According to Splunk, building a purpose-built SLM judge"
+  },
+  {
+   "name": "Llama Guard 3",
+   "type": "Tool",
+   "quote": "Llama Guard 3 (8B) outperforms GPT-4 on safety classification"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "Llama Guard 3 (8B) outperforms GPT-4 on safety classification"
+  },
+  {
+   "name": "GPT-4.1",
+   "type": "Tool",
+   "quote": "the Splunk 3B evaluator scores F1 0.95 on context adherence against GPT-4.1's 0.96"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "about 125x cheaper than GPT-4o, with F1 0.95 against GPT-4o's 0.94"
+  },
+  {
+   "name": "Splunk 3B evaluator",
+   "type": "Tool",
+   "quote": "the Splunk 3B evaluator scores F1 0.95"
+  },
+  {
+   "name": "LoRA fine-tuning",
+   "type": "Method",
+   "quote": "SME-labeled test data, LoRA fine-tuning, validation against production traffic"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "the Splunk 3B evaluator scores F1 0.95"
+  },
+  {
+   "name": "retraining",
+   "type": "Method",
+   "quote": "Models drift, so retraining must be automated and guarded against regression"
+  },
+  {
+   "name": "regression tests",
+   "type": "Method",
+   "quote": "so regression tests are required"
+  },
+  {
+   "name": "LLM",
+   "type": "Tool",
+   "quote": "the LLM stays behind it for everything outside that envelope"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Llama Guard 3",
+   "relation": "improves_on",
+   "target": "GPT-4",
+   "quote": "Llama Guard 3 (8B) outperforms GPT-4 on safety classification with much lower false positive rates",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Llama Guard 3 outperforms GPT-4."
+  },
+  {
+   "source": "Splunk 3B evaluator",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "the Splunk 3B evaluator scores F1 0.95",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the evaluator scores F1 0.95."
+  },
+  {
+   "source": "LoRA fine-tuning",
+   "relation": "part_of",
+   "target": "SLM judge",
+   "quote": "building a purpose-built SLM judge is a four-stage job that trades generalization for speed and cost: SME-labeled test data, LoRA fine-tuning, validation against production traffic",
+   "verifier": "supported",
+   "verifier_reason": "LoRA fine-tuning is listed as a stage of building the SLM judge."
+  },
+  {
+   "source": "retraining",
+   "relation": "depends_on",
+   "target": "regression tests",
+   "quote": "retraining improves new cases while regressing working ones (catastrophic forgetting), so regression tests are required",
+   "verifier": "supported",
+   "verifier_reason": "Quote says regression tests are required for retraining."
+  },
+  {
+   "source": "Splunk 3B evaluator",
+   "relation": "contrasts_with",
+   "target": "GPT-4.1",
+   "quote": "the Splunk 3B evaluator scores F1 0.95 on context adherence against GPT-4.1's 0.96",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Splunk 3B against GPT-4.1 on F1."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "with F1 0.95 against GPT-4o's 0.94",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives GPT-4o's 0.94 in the F1 comparison."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "SLM judge",
+    "relation": "uses",
+    "target": "LLM",
+    "quote": "the SLM handles the known distribution at scale, and the LLM stays behind it for everything outside that envelope"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

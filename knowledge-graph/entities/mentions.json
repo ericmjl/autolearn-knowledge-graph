@@ -48105,6 +48105,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "SLM judge",
+  "type": "Concept",
+  "quote": "building a purpose-built SLM judge is a four-stage job",
+  "id": "slm-judges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "Splunk",
+  "type": "Organization",
+  "quote": "According to Splunk, building a purpose-built SLM judge",
+  "id": "splunk",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "Llama Guard 3",
+  "type": "Tool",
+  "quote": "Llama Guard 3 (8B) outperforms GPT-4 on safety classification",
+  "id": "llama-guard-3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "Llama Guard 3 (8B) outperforms GPT-4 on safety classification",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "GPT-4.1",
+  "type": "Tool",
+  "quote": "the Splunk 3B evaluator scores F1 0.95 on context adherence against GPT-4.1's 0.96",
+  "id": "gpt-4.1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "about 125x cheaper than GPT-4o, with F1 0.95 against GPT-4o's 0.94",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "Splunk 3B evaluator",
+  "type": "Tool",
+  "quote": "the Splunk 3B evaluator scores F1 0.95",
+  "id": "splunk-3b-evaluator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "LoRA fine-tuning",
+  "type": "Method",
+  "quote": "SME-labeled test data, LoRA fine-tuning, validation against production traffic",
+  "id": "lora-fine-tuning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "the Splunk 3B evaluator scores F1 0.95",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "retraining",
+  "type": "Method",
+  "quote": "Models drift, so retraining must be automated and guarded against regression",
+  "id": "retraining",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "regression tests",
+  "type": "Method",
+  "quote": "so regression tests are required",
+  "id": "regression-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+  "kind": "source-note",
+  "surface": "LLM",
+  "type": "Tool",
+  "quote": "the LLM stays behind it for everything outside that envelope",
+  "id": "llm",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-software-agent-wikipedia",
   "kind": "source-note",
   "surface": "software agent",
@@ -50136,7 +50244,7 @@
   "type": "Concept",
   "quote": "Notes on: The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing",
   "id": "blind-spot-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50145,7 +50253,7 @@
   "type": "Person",
   "quote": "Wu Long reports four silent-failure patterns where an agent reports success but did nothing.",
   "id": "wu-long",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50163,7 +50271,7 @@
   "type": "Concept",
   "quote": "Crashes are loud; silent success is not, and compounds.",
   "id": "crashes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50172,7 +50280,7 @@
   "type": "Concept",
   "quote": "Crashes are loud; silent success is not, and compounds.",
   "id": "silent-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50181,7 +50289,7 @@
   "type": "Concept",
   "quote": "The image fallback silently routes to a read-tool parse of a JPEG",
   "id": "image-fallback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50190,7 +50298,7 @@
   "type": "Tool",
   "quote": "The image fallback silently routes to a read-tool parse of a JPEG",
   "id": "read-tool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50199,7 +50307,7 @@
   "type": "Tool",
   "quote": "usageMetadata maps to zero tokens across every Gemini call",
   "id": "gemini",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50208,7 +50316,7 @@
   "type": "Tool",
   "quote": "MS Teams attachments come back empty with a valid token and HTTP 200",
   "id": "ms-teams",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50235,7 +50343,7 @@
   "type": "Concept",
   "quote": "session-scoped tool-call ID counters collide in multi-user group chats",
   "id": "session-scoped-tool-call-id-counters",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50244,7 +50352,7 @@
   "type": "Tool",
   "quote": "usageMetadata maps to zero tokens across every Gemini call",
   "id": "usagemetadata",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50253,7 +50361,7 @@
   "type": "Paper",
   "quote": "Issue #51857 pulls together four separate community reports",
   "id": "issue-#51857",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50262,7 +50370,7 @@
   "type": "Concept",
   "quote": "With no imageModel configured, the image-routing path silently falls back to the read tool",
   "id": "image-routing-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50271,7 +50379,7 @@
   "type": "Concept",
   "quote": "A session-scoped tool call ID counter plus multi-user group chat produces collisions",
   "id": "multi-user-group-chats",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50280,7 +50388,7 @@
   "type": "Tool",
   "quote": "Graph API permissions are valid, the token is valid, HTTP 200 returns",
   "id": "graph-api",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50289,7 +50397,7 @@
   "type": "Tool",
   "quote": "but downloadMSTeamsGraphMedia returns { media: [] }",
   "id": "downloadmsteamsgraphmedia",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -50298,7 +50406,7 @@
   "type": "Concept",
   "quote": "a verification gap worse than crashes because crashes are loud",
   "id": "verification-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
@@ -64782,6 +64890,114 @@
   "how": "alias"
  },
  {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "SLM",
+  "type": "Tool",
+  "quote": "Shadow mode routes all traffic through the new SLM while the incumbent stays authoritative",
+  "id": "slm",
+  "how": "new"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "LLM",
+  "type": "Tool",
+  "quote": "Low-confidence cases escalate to the LLM",
+  "id": "llm",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "Shadow mode",
+  "type": "Method",
+  "quote": "Shadow mode routes all traffic through the new SLM while the incumbent stays authoritative",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "F1-gap check",
+  "type": "Method",
+  "quote": "keep 500+ SME-labeled real-traffic examples held out for the F1-gap check",
+  "id": "f1-gap-check",
+  "how": "new"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "Confidence thresholding",
+  "type": "Method",
+  "quote": "novel failure modes get caught by confidence thresholding",
+  "id": "confidence-threshold",
+  "how": "auto-merge string=0.93 cos=0.94"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "Calibration",
+  "type": "Concept",
+  "quote": "Calibration gets checked on the same line",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "Trained envelope",
+  "type": "Concept",
+  "quote": "drift out of their trained envelope quietly",
+  "id": "trained-envelope",
+  "how": "new"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "SME-labeled examples",
+  "type": "Dataset",
+  "quote": "Hold out 500+ SME-labeled examples from real production traffic",
+  "id": "sme-labeled-examples",
+  "how": "new"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "A production F1 gap above 3-5% means the training data stopped representing production",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "Accuracy",
+  "type": "Metric",
+  "quote": "accuracy on historical training data does not predict accuracy on future traffic",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "Regression tests",
+  "type": "Method",
+  "quote": "regression tests keep retraining from regressing the working cases",
+  "id": "regression-tests",
+  "how": "alias"
+ },
+ {
+  "note": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+  "kind": "evergreen",
+  "surface": "Request-aware load balancing",
+  "type": "Method",
+  "quote": "request-aware load balancing instead of naive round-robin that wastes 40-60% of GPU capacity",
+  "id": "request-aware-load-balancing",
+  "how": "new"
+ },
+ {
   "note": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles",
   "kind": "evergreen",
   "surface": "Shared-key reasoning blocks",
@@ -70890,7 +71106,7 @@
   "type": "Tool",
   "quote": "An MS Teams Graph call returns HTTP 200 with a valid token and an empty media list, so the agent processes nothing and moves on.",
   "id": "ms-teams-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
@@ -70899,7 +71115,7 @@
   "type": "Tool",
   "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
   "id": "imagemodel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
@@ -70908,7 +71124,7 @@
   "type": "Concept",
   "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
   "id": "vision-fallback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
@@ -70935,7 +71151,7 @@
   "type": "Concept",
   "quote": "The blind-spot patterns and the token-count tripwire close it from the output side: log routing decisions, check bytes after media operations, treat zero tokens or zero bytes as a warn, test the multi-user path, and require the agent to say what it can describe about what it processed, not merely that it processed something.",
   "id": "blind-spot-patterns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes",
