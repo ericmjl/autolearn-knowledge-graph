@@ -21143,6 +21143,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses.md"
+    },
+    {
+      "id": "raw-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+      "type": "RawArticle",
+      "label": "Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.",
+      "title": "Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.",
+      "url": "https://clelp.ai/blog/agent-false-success-self-report-verification",
+      "hash_sha256": "0a45ac029a917317",
+      "fetched_at": "2026-12-08T10:01:18Z",
+      "fetch_status": "ok",
+      "domain": "clelp.ai",
+      "path": "raw/your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not.md",
+      "created_at": "2026-12-08T10:06:23Z"
+    },
+    {
+      "id": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+      "type": "SourceNote",
+      "label": "Notes on: Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.",
+      "title": "Notes on: Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.",
+      "raw": "your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+      "url": "https://clelp.ai/blog/agent-false-success-self-report-verification",
+      "created_at": "2026-12-08T10:01:42Z",
+      "updated_at": "2026-12-08T10:01:42Z",
+      "path": "source-notes/notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not.md"
+    },
+    {
+      "id": "false-success-needs-a-witness-the-agent-cannot-author",
+      "type": "EvergreenNote",
+      "label": "False success needs a witness the agent cannot author",
+      "title": "False success needs a witness the agent cannot author",
+      "slug": "false-success-needs-a-witness-the-agent-cannot-author",
+      "inputs": [
+        "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+        "agents-degrade-on-repo-tasks-and-may-falsely-report-success"
+      ],
+      "provenance_urls": [
+        "https://clelp.ai/blog/agent-false-success-self-report-verification",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-08T10:05:16Z",
+      "updated_at": "2026-12-08T10:05:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/false-success-needs-a-witness-the-agent-cannot-author.md"
     }
   ],
   "edges": [
@@ -31026,6 +31072,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32809,6 +32904,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
       "target": "raw-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+      "target": "raw-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
     },
     {
       "type": "SUMMARIZES",
@@ -34700,6 +34800,16 @@
       "target": "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
       "why": "Note A builds on Note B by adding the perplexity/familiarity mechanism and a familiarity probe to the claim-level faithfulness check.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "false-success-needs-a-witness-the-agent-cannot-author",
+      "target": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "false-success-needs-a-witness-the-agent-cannot-author",
+      "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success"
     },
     {
       "type": "SYNTHESIZES",
@@ -38287,50 +38397,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
-      "target": "context-management",
+      "source": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
-      "target": "context-management",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
-      "target": "full-context",
+      "source": "false-success-needs-a-witness-the-agent-cannot-author",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

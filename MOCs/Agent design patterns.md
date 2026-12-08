@@ -51,6 +51,7 @@
 - [[notes-on-why-your-multi-agent-ai-system-keeps-failing-and-what-the-research-actually-says-mark|Why Your Multi-Agent AI System Keeps Failing (And What the Research Actually Says) — Mark Laursen]]
 - [[notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue|Multi-Agent Systems: When Coordination Helps, When It Hurts, and When It Goes Rogue | IdeaBosque.com]]
 - [[notes-on-context-compaction-in-agent-frameworks|Context compaction in agent frameworks]]
+- [[notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not|Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.]]
 
 ## Notes
 
