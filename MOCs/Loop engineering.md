@@ -106,6 +106,7 @@
 - [[notes-on-mitigating-conversational-inertia-in-multi-turn-agents|Mitigating Conversational Inertia in Multi-Turn Agents]]
 - [[notes-on-how-reward-hacking-detection-works-in-ari|How reward hacking detection works in Ari]]
 - [[notes-on-your-coding-agent-shouldn-t-grade-its-own-homework|Your coding agent shouldn't grade its own homework]]
+- [[notes-on-pre-warm-sandboxes-openai-api|Pre-warm sandboxes | OpenAI API]]
 
 ## Notes
 
@@ -205,6 +206,7 @@
 - [[independent-live-verification-beats-agent-self-grading|Independent live verification beats agent self-grading]]
 - [[per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh|Per-slice MMD turns a stale-set trigger into a sized refresh]]
 - [[three-surface-instruments-detect-compaction-induced-agent-drift|Three surface instruments detect compaction-induced agent drift]]
+- [[pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup|Pre-warmed environments trade a 5-minute idle price for setup-free startup]]
 
 ## Open questions
 

@@ -20518,6 +20518,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see.md"
+    },
+    {
+      "id": "raw-pre-warm-sandboxes-openai-api",
+      "type": "RawArticle",
+      "label": "Pre-warm sandboxes | OpenAI API",
+      "title": "Pre-warm sandboxes | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed",
+      "hash_sha256": "ab34f7611a269771",
+      "fetched_at": "2026-12-08T00:01:20Z",
+      "fetch_status": "ok",
+      "domain": "developers.openai.com",
+      "path": "raw/pre-warm-sandboxes-openai-api.md",
+      "created_at": "2026-12-08T00:06:15Z"
+    },
+    {
+      "id": "notes-on-pre-warm-sandboxes-openai-api",
+      "type": "SourceNote",
+      "label": "Notes on: Pre-warm sandboxes | OpenAI API",
+      "title": "Notes on: Pre-warm sandboxes | OpenAI API",
+      "raw": "pre-warm-sandboxes-openai-api",
+      "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed",
+      "created_at": "2026-12-08T00:01:40Z",
+      "updated_at": "2026-12-08T00:01:40Z",
+      "path": "source-notes/notes-on-pre-warm-sandboxes-openai-api.md"
+    },
+    {
+      "id": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+      "type": "EvergreenNote",
+      "label": "Pre-warmed environments trade a 5-minute idle price for setup-free startup",
+      "title": "Pre-warmed environments trade a 5-minute idle price for setup-free startup",
+      "slug": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+      "inputs": [
+        "notes-on-pre-warm-sandboxes-openai-api",
+        "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+      ],
+      "provenance_urls": [
+        "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk"
+      ],
+      "created_at": "2026-12-08T00:05:18Z",
+      "updated_at": "2026-12-08T00:05:18Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup.md"
     }
   ],
   "edges": [
@@ -30184,6 +30230,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -31372,6 +31432,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-performance-drift-in-agent-systems",
       "target": "raw-performance-drift-in-agent-systems"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-pre-warm-sandboxes-openai-api",
+      "target": "raw-pre-warm-sandboxes-openai-api"
     },
     {
       "type": "SUMMARIZES",
@@ -35179,6 +35244,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+      "target": "notes-on-pre-warm-sandboxes-openai-api"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+      "target": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "prepare-the-reward-hacking-monitor-before-the-update-not-after",
       "target": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via"
     },
@@ -37132,20 +37207,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

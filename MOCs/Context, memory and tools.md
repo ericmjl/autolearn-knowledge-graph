@@ -40,6 +40,7 @@
 - [[notes-on-context-language-models|Context Language Models]]
 - [[notes-on-mitigating-conversational-inertia-in-multi-turn-agents|Mitigating Conversational Inertia in Multi-Turn Agents]]
 - [[notes-on-introducing-tool-retrieval-in-the-gemini-api|Introducing Tool Retrieval in the Gemini API]]
+- [[notes-on-pre-warm-sandboxes-openai-api|Pre-warm sandboxes | OpenAI API]]
 
 ## Notes
 
