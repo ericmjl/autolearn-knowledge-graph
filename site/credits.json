@@ -2001,6 +2001,13 @@
   "publication": "Xint Blog | Insights from Offensive Security Researchers",
   "date": "2026-10-26"
  },
+ "stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit": {
+  "title": "Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit",
+  "url": "https://jamilxt.com/blog/stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+  "authors": "Md Jamilur Rahman",
+  "publication": "Md Jamilur Rahman",
+  "date": "2026-08-14"
+ },
  "stealing-reasoning-traces-from-proprietary-llm-apis": {
   "title": "Stealing Reasoning Traces from Proprietary LLM APIs",
   "url": "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
@@ -2161,6 +2168,13 @@
   "authors": "Vllm Team, Vllm Semantic Router Team",
   "publication": "Vllm Project",
   "date": "2025-12-14"
+ },
+ "tool-calling": {
+  "title": "Tool calling",
+  "url": "https://dev.meta.ai/docs/tool-search",
+  "authors": "",
+  "publication": "dev.meta.ai",
+  "date": ""
  },
  "towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work": {
   "title": "Towards a science of scaling agent systems: When and why agent systems work",
