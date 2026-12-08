@@ -340,6 +340,7 @@
 - [[a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline|A vendor refresh is a pre-registered re-audit trigger, not a new baseline]]
 - [[a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports|A calibrated judge gates only the decisions its measured precision supports]]
 - [[shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift|Shadow-mode disagreements and F1 gaps catch SLM judge drift]]
+- [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]
 
 ## Open questions
 

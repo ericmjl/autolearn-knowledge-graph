@@ -21754,6 +21754,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift.md"
+    },
+    {
+      "id": "raw-the-enterprise-guide-to-securing-coding-agents",
+      "type": "RawArticle",
+      "label": "The enterprise guide to securing coding agents",
+      "title": "The enterprise guide to securing coding agents",
+      "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+      "hash_sha256": "b9b98462e08836df",
+      "fetched_at": "2026-12-08T22:01:53Z",
+      "fetch_status": "ok",
+      "domain": "claude.com",
+      "path": "raw/the-enterprise-guide-to-securing-coding-agents.md",
+      "created_at": "2026-12-08T22:08:51Z"
+    },
+    {
+      "id": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "type": "SourceNote",
+      "label": "Notes on: The enterprise guide to securing coding agents",
+      "title": "Notes on: The enterprise guide to securing coding agents",
+      "raw": "the-enterprise-guide-to-securing-coding-agents",
+      "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+      "created_at": "2026-12-08T22:02:43Z",
+      "updated_at": "2026-12-08T22:02:43Z",
+      "path": "source-notes/notes-on-the-enterprise-guide-to-securing-coding-agents.md"
+    },
+    {
+      "id": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "type": "EvergreenNote",
+      "label": "An egress allowlist is inert until a runtime check confirms it reached the session",
+      "title": "An egress allowlist is inert until a runtime check confirms it reached the session",
+      "slug": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "inputs": [
+        "notes-on-the-enterprise-guide-to-securing-coding-agents",
+        "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials"
+      ],
+      "provenance_urls": [
+        "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
+        "https://workos.com/blog/agent-sandbox-egress-defaults",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-08T22:07:30Z",
+      "updated_at": "2026-12-08T22:07:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session.md"
     }
   ],
   "edges": [
@@ -31931,6 +31979,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-language-models",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probes-in-production",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33517,6 +33621,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "raw-the-enterprise-guide-to-securing-coding-agents"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
       "target": "raw-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want"
     },
@@ -34442,6 +34551,16 @@
       "target": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets",
       "why": "Note A builds on Note B's sandbox/classifier lesson and adds a new condition and mechanism: ambiguous or impossible tasks invite persistence workarounds, so the eval spec must state scope up front.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "target": "notes-on-the-enterprise-guide-to-securing-coding-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "target": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials"
     },
     {
       "type": "SYNTHESIZES",
@@ -39357,57 +39476,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-language-models",
-      "target": "lower-cost",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-affects-cost-more-than-correctness",
-      "target": "lower-cost",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
-      "target": "lower-cost",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
-      "target": "lower-cost",
+      "source": "notes-on-the-enterprise-guide-to-securing-coding-agents",
+      "target": "exfiltration",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-probes-in-production",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
-      "target": "lower-cost",
+      "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

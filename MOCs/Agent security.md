@@ -72,6 +72,7 @@
 - [[notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption|Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption]]
 - [[notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit|Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit]]
 - [[notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing|The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing]]
+- [[notes-on-the-enterprise-guide-to-securing-coding-agents|The enterprise guide to securing coding agents]]
 
 ## Notes
 
@@ -142,6 +143,7 @@
 - [[context-binding-closes-replay-not-the-evidence-gap|Context binding closes replay, not the evidence gap]]
 - [[three-surface-instruments-detect-compaction-induced-agent-drift|Three surface instruments detect compaction-induced agent drift]]
 - [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]
+- [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]
 
 ## Open questions
 
