@@ -1,0 +1,153 @@
+{
+ "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f910d92012dd564c",
+ "extracted_at": "2026-12-08T05:08:58-05:00",
+ "prompt_tokens": 1897,
+ "completion_tokens": 5912,
+ "reasoning_tokens": 4821,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 144.5,
+ "completion_tokens_all": 5912,
+ "entities": [
+  {
+   "name": "false success",
+   "type": "Concept",
+   "quote": "false success accounted for 45 to 48 percent of failures"
+  },
+  {
+   "name": "TF-IDF detector",
+   "type": "Method",
+   "quote": "A TF-IDF detector reached task-disjoint AUROC of 0.83 on tau2-bench"
+  },
+  {
+   "name": "tau2-bench",
+   "type": "Dataset",
+   "quote": "Across 9,876 tau2-bench trajectories"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "1,879 AppWorld trajectories"
+  },
+  {
+   "name": "AgentProp-Bench",
+   "type": "Dataset",
+   "quote": "AgentProp-Bench (14,750 traces from 13 agents)"
+  },
+  {
+   "name": "substring heuristics",
+   "type": "Method",
+   "quote": "substring heuristics landed at Cohen's kappa 0.049"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "substring heuristics landed at Cohen's kappa 0.049"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "no configuration exceeded 0.65 AUROC on tau2-bench"
+  },
+  {
+   "name": "CURA",
+   "type": "Method",
+   "quote": "CURA reads only harness-visible telemetry"
+  },
+  {
+   "name": "harness-visible telemetry",
+   "type": "Concept",
+   "quote": "CURA reads only harness-visible telemetry"
+  }
+ ],
+ "relations": [
+  {
+   "source": "TF-IDF detector",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "A TF-IDF detector reached task-disjoint AUROC of 0.83 on tau2-bench and 0.95 on AppWorld",
+   "verifier": "supported",
+   "verifier_reason": "Quote states detector reached AUROC on tau2-bench."
+  },
+  {
+   "source": "TF-IDF detector",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "quote": "A TF-IDF detector reached task-disjoint AUROC of 0.83 on tau2-bench and 0.95 on AppWorld",
+   "verifier": "supported",
+   "verifier_reason": "Quote states detector reached AUROC on AppWorld."
+  },
+  {
+   "source": "TF-IDF detector",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "A TF-IDF detector reached task-disjoint AUROC of 0.83 on tau2-bench and 0.95 on AppWorld",
+   "verifier": "supported",
+   "verifier_reason": "Quote says detector reached AUROC, scored with that metric."
+  },
+  {
+   "source": "substring heuristics",
+   "relation": "evaluated_on",
+   "target": "AgentProp-Bench",
+   "quote": "AgentProp-Bench (14,750 traces from 13 agents) scored automated judging against human annotation: substring heuristics landed at Cohen's kappa 0.049",
+   "verifier": "supported",
+   "verifier_reason": "AgentProp-Bench scored substring heuristics against human annotation."
+  },
+  {
+   "source": "substring heuristics",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "substring heuristics landed at Cohen's kappa 0.049",
+   "verifier": "supported",
+   "verifier_reason": "Quote says substring heuristics landed at Cohen's kappa."
+  },
+  {
+   "source": "CURA",
+   "relation": "uses",
+   "target": "harness-visible telemetry",
+   "quote": "CURA reads only harness-visible telemetry",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CURA reads only harness-visible telemetry.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CURA",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "CURA's retrospective detector is promising but not proven.** The retrospective composite reaches 0.828 AUROC",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CURA's retrospective composite reaches 0.828 AUROC."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "false success",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "Across 9,876 tau2-bench trajectories (8 model families) and 1,879 AppWorld trajectories (4 families), false success accounted for 45 to 48 percent of failures",
+   "verifier": "co_mention",
+   "verifier_reason": "False success is mentioned across tau2-bench trajectories, not evaluated on it."
+  },
+  {
+   "source": "false success",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "quote": "Across 9,876 tau2-bench trajectories (8 model families) and 1,879 AppWorld trajectories (4 families), false success accounted for 45 to 48 percent of failures",
+   "verifier": "co_mention",
+   "verifier_reason": "False success is mentioned across AppWorld trajectories, not evaluated on it."
+  }
+ ]
+}

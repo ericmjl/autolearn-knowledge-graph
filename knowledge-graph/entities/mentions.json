@@ -9801,6 +9801,96 @@
   "how": "alias"
  },
  {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "false success",
+  "type": "Concept",
+  "quote": "false success accounts for 45 to 48 percent of failures",
+  "id": "false-success",
+  "how": "new"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "tau2-bench",
+  "type": "Dataset",
+  "quote": "Across 9,876 tau2-bench trajectories",
+  "id": "tau-2-bench",
+  "how": "alias"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "75.8 percent of AppWorld coding trajectories",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "no configuration beat 0.65 AUROC on tau2-bench",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "Substring heuristics scored kappa 0.049",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "LLM judges",
+  "type": "Method",
+  "quote": "LLM judges miss the failures that matter",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "TF-IDF",
+  "type": "Method",
+  "quote": "A TF-IDF over the trace",
+  "id": "tf-idf",
+  "how": "new"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "substring heuristics",
+  "type": "Method",
+  "quote": "Substring heuristics scored kappa 0.049",
+  "id": "substring-heuristics",
+  "how": "new"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "three-LLM ensemble",
+  "type": "Method",
+  "quote": "a three-LLM ensemble trailed a single GPT-4o-mini",
+  "id": "three-llm-ensemble",
+  "how": "new"
+ },
+ {
+  "note": "false-success-needs-a-witness-the-agent-cannot-author",
+  "kind": "evergreen",
+  "surface": "GPT-4o-mini",
+  "type": "Tool",
+  "quote": "a single GPT-4o-mini at 0.432 versus 0.567",
+  "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
   "note": "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
   "kind": "evergreen",
   "surface": "Qwen3.5-4B",
@@ -19554,7 +19644,7 @@
   "type": "Method",
   "quote": "Assistant omission (AO) removes that pollution by dropping every assistant message, but it fails when the interaction is referential",
   "id": "assistant-omission",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
@@ -19563,7 +19653,7 @@
   "type": "Method",
   "quote": "The authors propose Agentic Conversation Context Curation (AC3), a training-free method in which a separate analyzer consolidates the task specification from the user's messages alone",
   "id": "agentic-conversation-context-curation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
@@ -19572,7 +19662,7 @@
   "type": "Dataset",
   "quote": "On Lost in Conversation, where AO is an oracle by construction, AC3 closes 55-84% of the gap between full context and AO on three of four tasks and exceeds AO on the fourth.",
   "id": "lost-in-conversation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
@@ -19590,7 +19680,7 @@
   "type": "Dataset",
   "quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model; AC3 does not collapse, though it falls slightly behind full context.",
   "id": "tau-2-bench",
-  "how": "auto-merge string=0.95 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
@@ -19608,7 +19698,7 @@
   "type": "Method",
   "quote": "Reset is not span-selective. Detector studies show that Reset removes injected pollution but is not span-selective; the gain comes from rebuilding the specification.",
   "id": "reset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
@@ -19617,7 +19707,7 @@
   "type": "Method",
   "quote": "Faithful history summaries do not reproduce AC3's gain. An LLM that faithfully summarizes the history does not reproduce the gain even with more compute.",
   "id": "faithful-history-summaries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-misalignment-in-summer-2026",
@@ -54234,6 +54324,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "false success",
+  "type": "Concept",
+  "quote": "false success accounted for 45 to 48 percent of failures",
+  "id": "false-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "TF-IDF detector",
+  "type": "Method",
+  "quote": "A TF-IDF detector reached task-disjoint AUROC of 0.83 on tau2-bench",
+  "id": "tf-idf-detector",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "tau2-bench",
+  "type": "Dataset",
+  "quote": "Across 9,876 tau2-bench trajectories",
+  "id": "tau-2-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "1,879 AppWorld trajectories",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "AgentProp-Bench",
+  "type": "Dataset",
+  "quote": "AgentProp-Bench (14,750 traces from 13 agents)",
+  "id": "agentprop-bench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "substring heuristics",
+  "type": "Method",
+  "quote": "substring heuristics landed at Cohen's kappa 0.049",
+  "id": "substring-heuristics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "substring heuristics landed at Cohen's kappa 0.049",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "no configuration exceeded 0.65 AUROC on tau2-bench",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "CURA",
+  "type": "Method",
+  "quote": "CURA reads only harness-visible telemetry",
+  "id": "cura",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+  "kind": "source-note",
+  "surface": "harness-visible telemetry",
+  "type": "Concept",
+  "quote": "CURA reads only harness-visible telemetry",
+  "id": "harness-visible-telemetry",
+  "how": "new"
+ },
+ {
   "note": "notes-on-your-ai-product-needs-evals-hamel-husain",
   "kind": "source-note",
   "surface": "Hamel Husain",
@@ -63870,7 +64050,7 @@
   "type": "Method",
   "quote": "the rebuild method closes 55-84% of the gap",
   "id": "rebuild-method",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
@@ -63879,7 +64059,7 @@
   "type": "Method",
   "quote": "Raw context clearing clears too much",
   "id": "raw-context-clearing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
@@ -63897,7 +64077,7 @@
   "type": "Method",
   "quote": "a faithful summarizer over the same history",
   "id": "faithful-summarizer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
@@ -63960,7 +64140,7 @@
   "type": "Concept",
   "quote": "by referential load",
   "id": "referential-load",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
@@ -63969,7 +64149,7 @@
   "type": "Concept",
   "quote": "not by window size",
   "id": "window-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "specialized-agents-fail-through-coordination-not-capability",

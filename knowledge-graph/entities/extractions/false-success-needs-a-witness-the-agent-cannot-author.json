@@ -1,0 +1,151 @@
+{
+ "note": "false-success-needs-a-witness-the-agent-cannot-author",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a5bc4de6835a4b27",
+ "extracted_at": "2026-12-08T05:08:46-05:00",
+ "prompt_tokens": 1597,
+ "completion_tokens": 5540,
+ "reasoning_tokens": 4431,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.8,
+ "completion_tokens_all": 5540,
+ "entities": [
+  {
+   "name": "false success",
+   "type": "Concept",
+   "quote": "false success accounts for 45 to 48 percent of failures"
+  },
+  {
+   "name": "tau2-bench",
+   "type": "Dataset",
+   "quote": "Across 9,876 tau2-bench trajectories"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "75.8 percent of AppWorld coding trajectories"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "no configuration beat 0.65 AUROC on tau2-bench"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "Substring heuristics scored kappa 0.049"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Method",
+   "quote": "LLM judges miss the failures that matter"
+  },
+  {
+   "name": "TF-IDF",
+   "type": "Method",
+   "quote": "A TF-IDF over the trace"
+  },
+  {
+   "name": "substring heuristics",
+   "type": "Method",
+   "quote": "Substring heuristics scored kappa 0.049"
+  },
+  {
+   "name": "three-LLM ensemble",
+   "type": "Method",
+   "quote": "a three-LLM ensemble trailed a single GPT-4o-mini"
+  },
+  {
+   "name": "GPT-4o-mini",
+   "type": "Tool",
+   "quote": "a single GPT-4o-mini at 0.432 versus 0.567"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judges",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "LLM judges miss the failures that matter, because they grade the writing. Across 5 judges and 5 prompt strategies, no configuration beat 0.65 AUROC on tau2-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LLM judges' AUROC performance on tau2-bench."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "quote": "LLM judges miss the failures that matter, because they grade the writing. Across 5 judges and 5 prompt strategies, no configuration beat 0.65 AUROC on tau2-bench and none beat 0.54 on AppWorld API-call traces",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports no configuration beat 0.54 on AppWorld API-call traces."
+  },
+  {
+   "source": "TF-IDF",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "A TF-IDF over the trace, a bag of words with no understanding, hit 0.83 task-disjoint AUROC on tau2-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote states TF-IDF hit 0.83 AUROC on tau2-bench."
+  },
+  {
+   "source": "TF-IDF",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "quote": "A TF-IDF over the trace, a bag of words with no understanding, hit 0.83 task-disjoint AUROC on tau2-bench and 0.95 on AppWorld",
+   "verifier": "supported",
+   "verifier_reason": "Quote states TF-IDF hit 0.95 on AppWorld."
+  },
+  {
+   "source": "TF-IDF",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "A TF-IDF over the trace, a bag of words with no understanding, hit 0.83 task-disjoint AUROC on tau2-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote says TF-IDF hit task-disjoint AUROC."
+  },
+  {
+   "source": "substring heuristics",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "Substring heuristics scored kappa 0.049 against two human annotators' 0.835",
+   "verifier": "supported",
+   "verifier_reason": "Quote says substring heuristics scored kappa 0.049."
+  },
+  {
+   "source": "three-LLM ensemble",
+   "relation": "contrasts_with",
+   "target": "GPT-4o-mini",
+   "quote": "a three-LLM ensemble trailed a single GPT-4o-mini at 0.432 versus 0.567",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets three-LLM ensemble against single GPT-4o-mini."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "false success",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "quote": "Across 9,876 tau2-bench trajectories, false success accounts for 45 to 48 percent of failures",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote uses tau2-bench trajectories to describe false success, not test it."
+  },
+  {
+   "source": "AppWorld",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "no configuration beat 0.65 AUROC on tau2-bench and none beat 0.54 on AppWorld API-call traces",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions AppWorld and AUROC separately; does not measure AppWorld by AUROC."
+  }
+ ]
+}

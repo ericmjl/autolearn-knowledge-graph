@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1258,
+ "completion_tokens": 1042,
+ "reasoning_tokens": 684,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.7,
+ "completion_tokens_all": 1042,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "TF-IDF detector",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "verdict": "supported",
+   "reason": "Quote states detector reached AUROC on tau2-bench."
+  },
+  {
+   "id": 1,
+   "source": "TF-IDF detector",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Quote states detector reached AUROC on AppWorld."
+  },
+  {
+   "id": 2,
+   "source": "TF-IDF detector",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote says detector reached AUROC, scored with that metric."
+  },
+  {
+   "id": 3,
+   "source": "substring heuristics",
+   "relation": "evaluated_on",
+   "target": "AgentProp-Bench",
+   "verdict": "supported",
+   "reason": "AgentProp-Bench scored substring heuristics against human annotation."
+  },
+  {
+   "id": 4,
+   "source": "substring heuristics",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says substring heuristics landed at Cohen's kappa."
+  },
+  {
+   "id": 5,
+   "source": "CURA",
+   "relation": "uses",
+   "target": "harness-visible telemetry",
+   "verdict": "supported",
+   "reason": "Quote says CURA reads only harness-visible telemetry."
+  },
+  {
+   "id": 6,
+   "source": "CURA",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote says CURA's retrospective composite reaches 0.828 AUROC."
+  },
+  {
+   "id": 7,
+   "source": "false success",
+   "relation": "evaluated_on",
+   "target": "tau2-bench",
+   "verdict": "co_mention",
+   "reason": "False success is mentioned across tau2-bench trajectories, not evaluated on it."
+  },
+  {
+   "id": 8,
+   "source": "false success",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "co_mention",
+   "reason": "False success is mentioned across AppWorld trajectories, not evaluated on it."
+  }
+ ]
+}

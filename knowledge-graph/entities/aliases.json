@@ -29638,6 +29638,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "false-success": {
+   "name": "false success",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tf-idf": {
+   "name": "TF-IDF",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "substring-heuristics": {
+   "name": "substring heuristics",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-llm-ensemble": {
+   "name": "three-LLM ensemble",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tf-idf-detector": {
+   "name": "TF-IDF detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentprop-bench": {
+   "name": "AgentProp-Bench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cura": {
+   "name": "CURA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-visible-telemetry": {
+   "name": "harness-visible telemetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -42243,6 +42291,36 @@
    "string": 0.706,
    "cosine": 0.861,
    "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false success",
+   "b": "false success claims",
+   "b_id": "false-success-claims",
+   "string": 0.812,
+   "cosine": 0.917,
+   "note": "false-success-needs-a-witness-the-agent-cannot-author",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "TF-IDF",
+   "b": "IDF",
+   "b_id": "idf",
+   "string": 0.667,
+   "cosine": 0.866,
+   "note": "false-success-needs-a-witness-the-agent-cannot-author",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CURA",
+   "b": "CUGA",
+   "b_id": "cuga",
+   "string": 0.75,
+   "cosine": 0.82,
+   "note": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

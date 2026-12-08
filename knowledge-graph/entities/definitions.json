@@ -4801,20 +4801,22 @@
   },
   "appworld": {
    "evidence_quote": "a ReAct agent on AppWorld GPT-4.1 averages 77.4% (Mean@5)",
-   "generated_at": "2026-12-05T16:30:23-05:00",
-   "input_hash": "3426c4f710d5ed8f",
+   "generated_at": "2026-12-08T05:20:03-05:00",
+   "input_hash": "e351b4b99c0c79e3",
    "model": "inkling-2-mini",
    "name": "AppWorld",
    "prompt_version": "d4",
    "source_notes": [
     "agents-discover-solutions-but-rarely-act-on-them",
+    "false-success-needs-a-witness-the-agent-cannot-author",
     "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
-    "notes-on-your-agent-aced-the-task-will-it-do-it-again"
+    "notes-on-your-agent-aced-the-task-will-it-do-it-again",
+    "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
    ],
-   "text": "AppWorld is a benchmark used to evaluate agents, including reliability across runs and the gap between discovering a solution and interacting with it.",
+   "text": "AppWorld is a dataset/benchmark of agent tasks and trajectories used to measure discovery versus interaction, false success, and run consistency.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe AppWorld as a benchmark for agents, with discovery-interaction gap and run-to-run reliability (Mean@5, all-5-runs pass rate)."
+   "verifier_reason": "Passages use AppWorld for agent tasks/trajectories measuring discovery vs interaction, false success, and run consistency."
   },
   "appworld-test_normal": {
    "evidence_quote": "On AppWorld test_normal (168 tasks), same-task Pass^5 rose 53.0% to 69.0%",
@@ -5626,9 +5628,9 @@
    "verifier_reason": "Passages describe OpenAI's August fix tying reasoning blocks to their originating model, stopping cross-model replay, bypassed by compaction smuggling."
   },
   "auroc": {
-   "evidence_quote": "reaches a nominal AUC of 0.997",
-   "generated_at": "2026-12-05T00:23:54-05:00",
-   "input_hash": "4d3410a1b9a4ac70",
+   "evidence_quote": "scores 0.72 AUROC on confidence discrimination",
+   "generated_at": "2026-12-08T05:20:03-05:00",
+   "input_hash": "68958126979e161d",
    "model": "inkling-2-mini",
    "name": "AUROC",
    "prompt_version": "d4",
@@ -5636,14 +5638,14 @@
     "a-passing-sufficiency-gate-can-be-an-edit-detector",
     "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
     "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
+    "false-success-needs-a-witness-the-agent-cannot-author",
     "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers",
-    "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to",
-    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations"
+    "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to"
    ],
-   "text": "AUROC (AUC) is a metric used to score something, reported as a nominal score in evaluations.",
+   "text": "AUROC (AUC) is a metric used to score discrimination, reported as nominal AUC, confidence discrimination, task-disjoint AUROC, or mean AUROC.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly report AUC/AUROC as a score in evaluations, including nominal AUC and AUROC on discrimination tasks."
+   "verifier_reason": "Passages repeatedly report AUC/AUROC as a discrimination score (nominal AUC, confidence discrimination, task-disjoint AUROC, mean AUROC)."
   },
   "authchain": {
    "evidence_quote": "The paper presents AuthChain, a single-document poisoning attack against Retrieval-Augmented Generation systems.",
@@ -16359,6 +16361,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes cumulative input tokens as processed by a model and reduced by model-driven compaction."
   },
+  "cura": {
+   "evidence_quote": "CURA reads only harness-visible telemetry",
+   "generated_at": "2026-12-08T05:21:08-05:00",
+   "input_hash": "306ed3508ec630fa",
+   "model": "inkling-2-mini",
+   "name": "CURA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
+   ],
+   "text": "CURA is a retrospective detector that reads only harness-visible telemetry; its composite reaches 0.828 AUROC, though the margin over a trivial total-token baseline is not significant.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies CURA as a retrospective detector reading only harness-visible telemetry and reports its 0.828 AUROC with non-significant margin."
+  },
   "current-set": {
    "generated_at": "2026-12-07T14:21:12-05:00",
    "input_hash": "42269ece8771ab71",
@@ -24001,6 +24018,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines false revert as correct change abandoned because a flake fired."
   },
+  "false-success": {
+   "evidence_quote": "false success accounted for 45 to 48 percent of failures",
+   "generated_at": "2026-12-08T05:20:37-05:00",
+   "input_hash": "3df10d1e0b55b5fe",
+   "model": "inkling-2-mini",
+   "name": "false success",
+   "prompt_version": "d4",
+   "source_notes": [
+    "false-success-needs-a-witness-the-agent-cannot-author",
+    "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
+   ],
+   "text": "False success is a failure mode where an agent reports that it succeeded even though it did not, dominating failures when the agent is the only witness.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define false success as an agent reporting success despite failing, dominating failures when the agent is the only witness."
+  },
   "false-success-claims": {
    "evidence_quote": "False success claims stay invisible to outcome-level evals because the claim itself is unverified",
    "generated_at": "2026-12-06T02:31:36-05:00",
@@ -28910,25 +28943,24 @@
    "verifier_reason": "Passages show GPT-4o as an LLM used in benchmarks/studies of reasoning, agents, and vulnerability detection; retrieval is not explicitly shown but core definition is supported."
   },
   "gpt-4o-mini": {
-   "candidate": "GPT-4o-mini is a model used as an LLM judge and in ReAct agents; it is weaker than GPT-4o and can degrade sharply when a prompt is tuned for a stronger model.",
    "evidence_quote": "GPT-4o outperforms GPT-4o-mini",
-   "generated_at": "2026-12-08T03:22:26-05:00",
-   "input_hash": "fe5f3220af028688",
+   "generated_at": "2026-12-08T05:20:03-05:00",
+   "input_hash": "8a2ba3c9d729c8be",
    "model": "inkling-2-mini",
    "name": "GPT-4o-mini",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
     "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+    "false-success-needs-a-witness-the-agent-cannot-author",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
     "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
-    "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
-    "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial"
+    "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code"
    ],
-   "text": "",
+   "text": "GPT-4o-mini is a model used as an LLM judge and in pairwise vulnerability-detection and ReAct experiments, often compared with GPT-4o and GPT-3.5 Turbo.",
    "type": "Tool",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages support model/judge/ReAct use and weaker-than-GPT-4o, but the sharp-degradation claim is about GPT-3.5 Turbo, not GPT-4o-mini."
+   "verdict": "supported",
+   "verifier_reason": "Passages show it as an LLM judge and in pairwise vulnerability/ReAct experiments, compared with GPT-4o and GPT-3.5 Turbo."
   },
   "gpt-5": {
    "evidence_quote": "June 2026 RouterArena scores OrcaRouter at 75.5% against GPT-5 at 74.0",
@@ -30627,6 +30659,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes harness version drift as a contamination source that manufactures gains, looking like improvement."
+  },
+  "harness-visible-telemetry": {
+   "generated_at": "2026-12-08T05:21:08-05:00",
+   "input_hash": "28b0ec4d1e537ba5",
+   "model": "inkling-2-mini",
+   "name": "harness-visible telemetry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "harnessevolve": {
    "generated_at": "2026-12-06T03:25:41-05:00",
@@ -35644,23 +35690,23 @@
   },
   "kappa": {
    "evidence_quote": "inter-annotator agreement at kappa >= 0.70",
-   "generated_at": "2026-12-08T03:22:26-05:00",
-   "input_hash": "67567d3ea8db5eb2",
+   "generated_at": "2026-12-08T05:20:03-05:00",
+   "input_hash": "88f3cec5a64d4e80",
    "model": "inkling-2-mini",
    "name": "kappa",
    "prompt_version": "d4",
    "source_notes": [
     "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
+    "false-success-needs-a-witness-the-agent-cannot-author",
     "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number",
     "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
     "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
-    "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory",
-    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
+    "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory"
    ],
-   "text": "Kappa is a measure of agreement used to score judges against human gold or annotators, with thresholds such as kappa >= 0.70 for substantial agreement.",
+   "text": "kappa is a measure of agreement between annotators or judges, used to calibrate and gate LLM-as-judge selection.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe kappa as agreement measure for judges vs human gold/annotators, with kappa >= 0.70 as substantial-agreement threshold."
+   "verifier_reason": "Passages describe kappa as agreement between annotators/judges, used in calibration and selection gates."
   },
   "kappa-decay": {
    "evidence_quote": "kappa decay under 0.05 between the same pinned judge snapshot run 30 days apart",
@@ -65443,6 +65489,23 @@
    "verdict": "supported",
    "verifier_reason": "Passage states subsampling 1% of traffic hides rare and segment-correlated failures that matter."
   },
+  "substring-heuristics": {
+   "candidate": "Substring heuristics are a simple automated judging method that scores poorly against human annotation and fail to detect false success.",
+   "evidence_quote": "substring heuristics landed at Cohen's kappa 0.049",
+   "generated_at": "2026-12-08T05:20:37-05:00",
+   "input_hash": "c9e33e2444727d97",
+   "model": "inkling-2-mini",
+   "name": "substring heuristics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "false-success-needs-a-witness-the-agent-cannot-author",
+    "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support a simple automated judging method scoring poorly vs human annotation, but do not say it fails to detect false success."
+  },
   "success-rate": {
    "evidence_quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite",
    "generated_at": "2026-12-06T09:39:56-05:00",
@@ -67024,20 +67087,22 @@
   },
   "tau-2-bench": {
    "evidence_quote": "In stateful tool use (tau2-bench), AO collapses to 0% on every model",
-   "generated_at": "2026-12-08T04:22:44-05:00",
-   "input_hash": "1f5e8bb05c862d84",
+   "generated_at": "2026-12-08T05:20:37-05:00",
+   "input_hash": "df3747d19eff2c12",
    "model": "inkling-2-mini",
    "name": "tau^2-bench",
    "prompt_version": "d4",
    "source_notes": [
+    "false-success-needs-a-witness-the-agent-cannot-author",
     "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
     "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
+    "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
     "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "tau^2-bench is a benchmark for stateful tool use, used to test whether context-management methods collapse and to audit task-oriented agent gates.",
+   "text": "tau^2-bench is a benchmark of stateful tool-use trajectories used to evaluate agents and evaluation methods.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages identify tau2-bench as a stateful tool-use benchmark used to test context-management collapse and to audit task-oriented agent gates."
+   "verifier_reason": "Passages describe tau2-bench as a set of stateful tool-use trajectories used to evaluate agents and evaluation methods."
   },
   "tau-2-domains": {
    "generated_at": "2026-12-04T15:44:07-05:00",
@@ -67580,6 +67645,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "tf-idf": {
+   "evidence_quote": "A TF-IDF over the trace, a bag of words with no understanding",
+   "generated_at": "2026-12-08T05:21:08-05:00",
+   "input_hash": "6c0c1a64e6514fa0",
+   "model": "inkling-2-mini",
+   "name": "TF-IDF",
+   "prompt_version": "d4",
+   "source_notes": [
+    "false-success-needs-a-witness-the-agent-cannot-author"
+   ],
+   "text": "TF-IDF is a bag-of-words method over the trace with no understanding, used to recover false successes at much lower latency than judges.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes TF-IDF as a bag-of-words over the trace with no understanding, recovering false successes at much lower latency than judges."
+  },
+  "tf-idf-detector": {
+   "evidence_quote": "A TF-IDF detector reached task-disjoint AUROC of 0.83 on tau2-bench",
+   "generated_at": "2026-12-08T05:21:08-05:00",
+   "input_hash": "73b99bd6fe40b21d",
+   "model": "inkling-2-mini",
+   "name": "TF-IDF detector",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
+   ],
+   "text": "A TF-IDF detector is a trace-based method that beats judges by a wide margin, reaching 0.83 task-disjoint AUROC on tau2-bench and 0.95 on AppWorld.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a trace-based TF-IDF detector beating judges widely, with 0.83 tau2-bench and 0.95 AppWorld task-disjoint AUROC."
+  },
   "theagentcompany": {
    "generated_at": "2026-12-04T19:42:45-05:00",
    "input_hash": "7166cc5a674917d7",
@@ -67848,6 +67943,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the three-line budget breaks agent cost into runtime, review and ownership, with tokens only the runtime line."
+  },
+  "three-llm-ensemble": {
+   "generated_at": "2026-12-08T05:21:36-05:00",
+   "input_hash": "06e0976e83977d9b",
+   "model": "inkling-2-mini",
+   "name": "three-LLM ensemble",
+   "prompt_version": "d4",
+   "source_notes": [
+    "false-success-needs-a-witness-the-agent-cannot-author"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "three-part-detector": {
    "evidence_quote": "A three-part detector flags SILENT_FAILURE and UNDERSHOOTING.",
@@ -74745,5 +74854,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T04:24:39-05:00"
+ "updated_at": "2026-12-08T05:21:40-05:00"
 }
