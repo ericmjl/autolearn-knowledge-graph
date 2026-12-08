@@ -2253,6 +2253,13 @@
   "publication": "dev.meta.ai",
   "date": ""
  },
+ "tool-search-openai-api": {
+  "title": "Tool search | OpenAI API",
+  "url": "https://developers.openai.com/api/docs/guides/tools-tool-search",
+  "authors": "",
+  "publication": "developers.openai.com",
+  "date": ""
+ },
  "towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work": {
   "title": "Towards a science of scaling agent systems: When and why agent systems work",
   "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
