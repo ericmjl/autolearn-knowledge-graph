@@ -1679,6 +1679,13 @@
   "publication": "Wikipedia",
   "date": "2005-11-09"
  },
+ "paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective": {
+  "title": "Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size",
+  "url": "https://huggingface.co/papers/2606.02646",
+  "authors": "Blaž Bertalanič",
+  "publication": "Huggingface",
+  "date": "2026-09-30"
+ },
  "paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic": {
   "title": "Paper page - TRACE: A Unified Rollout Budget Allocation Framework for Efficient Agentic Reinforcement Learning",
   "url": "https://huggingface.co/papers/2606.11119",
