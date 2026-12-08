@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1013,
+ "completion_tokens": 737,
+ "reasoning_tokens": 504,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.3,
+ "completion_tokens_all": 737,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "image fallback",
+   "relation": "uses",
+   "target": "read-tool",
+   "verdict": "supported",
+   "reason": "Quote says image fallback routes to a read-tool parse."
+  },
+  {
+   "id": 1,
+   "source": "verification",
+   "relation": "part_of",
+   "target": "agent loop",
+   "verdict": "supported",
+   "reason": "Quote says build verification into the agent loop itself."
+  },
+  {
+   "id": 2,
+   "source": "Crashes",
+   "relation": "contrasts_with",
+   "target": "silent success",
+   "verdict": "supported",
+   "reason": "Quote contrasts loud crashes with silent success."
+  },
+  {
+   "id": 3,
+   "source": "OpenClaw",
+   "relation": "uses",
+   "target": "usageMetadata",
+   "verdict": "co_mention",
+   "reason": "Quote says usageMetadata never maps to OpenClaw fields; no use asserted."
+  },
+  {
+   "id": 4,
+   "source": "Graph API",
+   "relation": "contrasts_with",
+   "target": "downloadMSTeamsGraphMedia",
+   "verdict": "supported",
+   "reason": "Quote contrasts valid Graph API path with empty downloadMSTeamsGraphMedia result."
+  },
+  {
+   "id": 5,
+   "source": "verification gap",
+   "relation": "contrasts_with",
+   "target": "Crashes",
+   "verdict": "supported",
+   "reason": "Quote sets verification gap against crashes as worse."
+  }
+ ]
+}

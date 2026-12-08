@@ -1,0 +1,183 @@
+{
+ "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "d97fa2d8f5d218d9",
+ "extracted_at": "2026-12-08T14:13:30-05:00",
+ "seconds": 436.0,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8750,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Blind Spot Problem",
+   "type": "Concept",
+   "quote": "Notes on: The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing"
+  },
+  {
+   "name": "Wu Long",
+   "type": "Person",
+   "quote": "Wu Long reports four silent-failure patterns where an agent reports success but did nothing."
+  },
+  {
+   "name": "OpenClaw",
+   "type": "Tool",
+   "quote": "OpenClaw verifies that operations were attempted, not that they produced correct results"
+  },
+  {
+   "name": "Crashes",
+   "type": "Concept",
+   "quote": "Crashes are loud; silent success is not, and compounds."
+  },
+  {
+   "name": "silent success",
+   "type": "Concept",
+   "quote": "Crashes are loud; silent success is not, and compounds."
+  },
+  {
+   "name": "image fallback",
+   "type": "Concept",
+   "quote": "The image fallback silently routes to a read-tool parse of a JPEG"
+  },
+  {
+   "name": "read-tool",
+   "type": "Tool",
+   "quote": "The image fallback silently routes to a read-tool parse of a JPEG"
+  },
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "usageMetadata maps to zero tokens across every Gemini call"
+  },
+  {
+   "name": "MS Teams",
+   "type": "Tool",
+   "quote": "MS Teams attachments come back empty with a valid token and HTTP 200"
+  },
+  {
+   "name": "agent loop",
+   "type": "Concept",
+   "quote": "build verification into the agent loop itself"
+  },
+  {
+   "name": "verification",
+   "type": "Method",
+   "quote": "build verification into the agent loop itself"
+  },
+  {
+   "name": "session-scoped tool-call ID counters",
+   "type": "Concept",
+   "quote": "session-scoped tool-call ID counters collide in multi-user group chats"
+  },
+  {
+   "name": "usageMetadata",
+   "type": "Tool",
+   "quote": "usageMetadata maps to zero tokens across every Gemini call"
+  },
+  {
+   "name": "Issue #51857",
+   "type": "Paper",
+   "quote": "Issue #51857 pulls together four separate community reports"
+  },
+  {
+   "name": "image-routing path",
+   "type": "Concept",
+   "quote": "With no imageModel configured, the image-routing path silently falls back to the read tool"
+  },
+  {
+   "name": "multi-user group chats",
+   "type": "Concept",
+   "quote": "A session-scoped tool call ID counter plus multi-user group chat produces collisions"
+  },
+  {
+   "name": "Graph API",
+   "type": "Tool",
+   "quote": "Graph API permissions are valid, the token is valid, HTTP 200 returns"
+  },
+  {
+   "name": "downloadMSTeamsGraphMedia",
+   "type": "Tool",
+   "quote": "but downloadMSTeamsGraphMedia returns { media: [] }"
+  },
+  {
+   "name": "verification gap",
+   "type": "Concept",
+   "quote": "a verification gap worse than crashes because crashes are loud"
+  }
+ ],
+ "relations": [
+  {
+   "source": "image fallback",
+   "relation": "uses",
+   "target": "read-tool",
+   "quote": "The image fallback silently routes to a read-tool parse of a JPEG",
+   "verifier": "supported",
+   "verifier_reason": "Quote says image fallback routes to a read-tool parse.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "verification",
+   "relation": "part_of",
+   "target": "agent loop",
+   "quote": "build verification into the agent loop itself",
+   "verifier": "supported",
+   "verifier_reason": "Quote says build verification into the agent loop itself."
+  },
+  {
+   "source": "Crashes",
+   "relation": "contrasts_with",
+   "target": "silent success",
+   "quote": "Crashes are loud; silent success is not, and compounds.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts loud crashes with silent success."
+  },
+  {
+   "source": "Graph API",
+   "relation": "contrasts_with",
+   "target": "downloadMSTeamsGraphMedia",
+   "quote": "Graph API permissions are valid, the token is valid, HTTP 200 returns, but downloadMSTeamsGraphMedia returns { media: [] }",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts valid Graph API path with empty downloadMSTeamsGraphMedia result."
+  },
+  {
+   "source": "verification gap",
+   "relation": "contrasts_with",
+   "target": "Crashes",
+   "quote": "a verification gap worse than crashes because crashes are loud",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets verification gap against crashes as worse."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "image-routing path",
+    "relation": "uses",
+    "target": "read tool",
+    "quote": "the image-routing path silently falls back to the read tool"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 25,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenClaw",
+   "relation": "uses",
+   "target": "usageMetadata",
+   "quote": "usageMetadata never maps to OpenClaw's internal usage fields",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says usageMetadata never maps to OpenClaw fields; no use asserted."
+  }
+ ]
+}

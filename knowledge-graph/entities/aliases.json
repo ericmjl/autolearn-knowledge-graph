@@ -26270,18 +26270,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "token-check": {
-   "name": "token check",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
-  "artifact-check": {
-   "name": "artifact check",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
   "brownfield-agentic-engineering": {
    "name": "Brownfield agentic engineering",
    "type": "Concept",
@@ -30358,6 +30346,126 @@
   },
   "human-reference": {
    "name": "human reference",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-spot-problem": {
+   "name": "Blind Spot Problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wu-long": {
+   "name": "Wu Long",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "crashes": {
+   "name": "Crashes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-success": {
+   "name": "silent success",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "image-fallback": {
+   "name": "image fallback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "read-tool": {
+   "name": "read-tool",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemini": {
+   "name": "Gemini",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ms-teams": {
+   "name": "MS Teams",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "session-scoped-tool-call-id-counters": {
+   "name": "session-scoped tool-call ID counters",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "usagemetadata": {
+   "name": "usageMetadata",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "issue-#51857": {
+   "name": "Issue #51857",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "image-routing-path": {
+   "name": "image-routing path",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-user-group-chats": {
+   "name": "multi-user group chats",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "graph-api": {
+   "name": "Graph API",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "downloadmsteamsgraphmedia": {
+   "name": "downloadMSTeamsGraphMedia",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verification-gap": {
+   "name": "verification gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ms-teams-graph": {
+   "name": "MS Teams Graph",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "imagemodel": {
+   "name": "imageModel",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vision-fallback": {
+   "name": "vision fallback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-spot-patterns": {
+   "name": "blind-spot patterns",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -43356,6 +43464,46 @@
    "string": 0.811,
    "cosine": 0.905,
    "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "read-tool",
+   "b": "AI tools",
+   "b_id": "ai-tools",
+   "string": 0.75,
+   "cosine": 0.722,
+   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gemini",
+   "b": "Gemini CLI",
+   "b_id": "gemini-cli",
+   "string": 0.75,
+   "cosine": 0.818,
+   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verification gap",
+   "b": "Verification Trap",
+   "b_id": "verification-trap",
+   "string": 0.909,
+   "cosine": 0.815,
+   "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MS Teams Graph",
+   "b": "MS Teams",
+   "b_id": "ms-teams",
+   "string": 0.667,
+   "cosine": 0.894,
+   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

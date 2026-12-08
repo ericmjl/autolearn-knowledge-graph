@@ -78,7 +78,7 @@
   "type": "Method",
   "quote": "The protocol in the new source runs sample and audit (100 to 200 real graded items, stratified across the score range, humans grading blind with the same rubric)",
   "id": "sample-and-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
@@ -96,7 +96,7 @@
   "type": "Method",
   "quote": "reproducible gates stay on execution-based grading",
   "id": "execution-based-grading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
@@ -105,7 +105,7 @@
   "type": "Concept",
   "quote": "That note rules the deterministic layer as the decider and the judge as an advisor",
   "id": "deterministic-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
@@ -123,7 +123,7 @@
   "type": "Concept",
   "quote": "before letting a judge gate anything, write the promotion decision",
   "id": "promotion-decision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
@@ -132,7 +132,7 @@
   "type": "Concept",
   "quote": "the new source adds the precision ceiling that decides which decisions the judge gates at all",
   "id": "precision-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
@@ -150,7 +150,7 @@
   "type": "Concept",
   "quote": "everything else reporting as telemetry",
   "id": "telemetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
@@ -25107,7 +25107,7 @@
   "type": "Concept",
   "quote": "the expensive part is the 100-200 item human reference sample",
   "id": "human-reference-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
@@ -25116,7 +25116,7 @@
   "type": "Metric",
   "quote": "report standard errors",
   "id": "standard-errors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
@@ -25143,7 +25143,7 @@
   "type": "Concept",
   "quote": "Promotion is precision-bounded. The judge may gate only the decisions whose required precision its measured agreement supports",
   "id": "promotion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
@@ -25170,7 +25170,7 @@
   "type": "Concept",
   "quote": "Reasoning limit: check agreement separately on the hardest stratum; judges degrade there first",
   "id": "reasoning-limit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
@@ -25188,7 +25188,7 @@
   "type": "Concept",
   "quote": "measure agreement with a human reference",
   "id": "human-reference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory",
@@ -50130,6 +50130,177 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "Blind Spot Problem",
+  "type": "Concept",
+  "quote": "Notes on: The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing",
+  "id": "blind-spot-problem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "Wu Long",
+  "type": "Person",
+  "quote": "Wu Long reports four silent-failure patterns where an agent reports success but did nothing.",
+  "id": "wu-long",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "OpenClaw",
+  "type": "Tool",
+  "quote": "OpenClaw verifies that operations were attempted, not that they produced correct results",
+  "id": "openclaw",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "Crashes",
+  "type": "Concept",
+  "quote": "Crashes are loud; silent success is not, and compounds.",
+  "id": "crashes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "silent success",
+  "type": "Concept",
+  "quote": "Crashes are loud; silent success is not, and compounds.",
+  "id": "silent-success",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "image fallback",
+  "type": "Concept",
+  "quote": "The image fallback silently routes to a read-tool parse of a JPEG",
+  "id": "image-fallback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "read-tool",
+  "type": "Tool",
+  "quote": "The image fallback silently routes to a read-tool parse of a JPEG",
+  "id": "read-tool",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "usageMetadata maps to zero tokens across every Gemini call",
+  "id": "gemini",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "MS Teams",
+  "type": "Tool",
+  "quote": "MS Teams attachments come back empty with a valid token and HTTP 200",
+  "id": "ms-teams",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "agent loop",
+  "type": "Concept",
+  "quote": "build verification into the agent loop itself",
+  "id": "agent-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "verification",
+  "type": "Method",
+  "quote": "build verification into the agent loop itself",
+  "id": "verification",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "session-scoped tool-call ID counters",
+  "type": "Concept",
+  "quote": "session-scoped tool-call ID counters collide in multi-user group chats",
+  "id": "session-scoped-tool-call-id-counters",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "usageMetadata",
+  "type": "Tool",
+  "quote": "usageMetadata maps to zero tokens across every Gemini call",
+  "id": "usagemetadata",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "Issue #51857",
+  "type": "Paper",
+  "quote": "Issue #51857 pulls together four separate community reports",
+  "id": "issue-#51857",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "image-routing path",
+  "type": "Concept",
+  "quote": "With no imageModel configured, the image-routing path silently falls back to the read tool",
+  "id": "image-routing-path",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "multi-user group chats",
+  "type": "Concept",
+  "quote": "A session-scoped tool call ID counter plus multi-user group chat produces collisions",
+  "id": "multi-user-group-chats",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "Graph API",
+  "type": "Tool",
+  "quote": "Graph API permissions are valid, the token is valid, HTTP 200 returns",
+  "id": "graph-api",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "downloadMSTeamsGraphMedia",
+  "type": "Tool",
+  "quote": "but downloadMSTeamsGraphMedia returns { media: [] }",
+  "id": "downloadmsteamsgraphmedia",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+  "kind": "source-note",
+  "surface": "verification gap",
+  "type": "Concept",
+  "quote": "a verification gap worse than crashes because crashes are loud",
+  "id": "verification-gap",
+  "how": "new"
+ },
+ {
   "note": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
   "kind": "source-note",
   "surface": "Karim Bhalwani",
@@ -70688,38 +70859,83 @@
  {
   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
   "kind": "evergreen",
-  "surface": "Zero-effect success",
+  "surface": "zero-effect success",
   "type": "Concept",
-  "quote": "Zero-effect success hides behind HTTP 200, so token counts and content length are the first tripwires.",
+  "quote": "Zero-effect success hides behind HTTP 200, so token counts and content length trip it",
   "id": "zero-effect-success",
   "how": "alias"
  },
  {
   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
   "kind": "evergreen",
-  "surface": "output token count",
+  "surface": "Wu Long",
+  "type": "Person",
+  "quote": "In the blind-spot source, Wu Long dates the same failure from the attempt side: harnesses verify that operations were attempted, not that they produced correct results.",
+  "id": "wu-long",
+  "how": "alias"
+ },
+ {
+  "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+  "kind": "evergreen",
+  "surface": "Gemini",
+  "type": "Tool",
+  "quote": "Every Gemini call succeeds while usageMetadata never maps to the internal usage fields, so every call records 0 tokens and billing and audit logs are structurally wrong.",
+  "id": "gemini",
+  "how": "alias"
+ },
+ {
+  "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+  "kind": "evergreen",
+  "surface": "MS Teams Graph",
+  "type": "Tool",
+  "quote": "An MS Teams Graph call returns HTTP 200 with a valid token and an empty media list, so the agent processes nothing and moves on.",
+  "id": "ms-teams-graph",
+  "how": "new"
+ },
+ {
+  "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+  "kind": "evergreen",
+  "surface": "imageModel",
+  "type": "Tool",
+  "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
+  "id": "imagemodel",
+  "how": "new"
+ },
+ {
+  "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+  "kind": "evergreen",
+  "surface": "vision fallback",
+  "type": "Concept",
+  "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
+  "id": "vision-fallback",
+  "how": "new"
+ },
+ {
+  "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+  "kind": "evergreen",
+  "surface": "read-tool",
+  "type": "Tool",
+  "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
+  "id": "read-tool",
+  "how": "alias"
+ },
+ {
+  "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+  "kind": "evergreen",
+  "surface": "token counts",
   "type": "Metric",
-  "quote": "Log output token count as a metric on every response",
-  "id": "output-token-count",
+  "quote": "Zero-effect success hides behind HTTP 200, so token counts and content length trip it",
+  "id": "token-counts",
   "how": "alias"
  },
  {
   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
   "kind": "evergreen",
-  "surface": "token check",
-  "type": "Method",
-  "quote": "Run the cheap token check on every call",
-  "id": "token-check",
-  "how": "alias"
- },
- {
-  "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
-  "kind": "evergreen",
-  "surface": "artifact check",
-  "type": "Method",
-  "quote": "Then keep the artifact checks, because a non-empty response is not proof the work happened.",
-  "id": "artifact-check",
-  "how": "alias"
+  "surface": "blind-spot patterns",
+  "type": "Concept",
+  "quote": "The blind-spot patterns and the token-count tripwire close it from the output side: log routing decisions, check bytes after media operations, treat zero tokens or zero bytes as a warn, test the multi-user path, and require the agent to say what it can describe about what it processed, not merely that it processed something.",
+  "id": "blind-spot-patterns",
+  "how": "new"
  },
  {
   "note": "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes",

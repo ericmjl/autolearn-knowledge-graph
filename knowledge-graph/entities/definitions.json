@@ -2438,18 +2438,20 @@
    "verifier_reason": "Passage states agent-level failure budgets force escalation past systemic failure, with five cross-tool failures triggering human escalation/degradation and a dollar circuit breaker."
   },
   "agent-loop": {
-   "generated_at": "2026-12-06T00:31:11-05:00",
-   "input_hash": "39fd944b86019246",
+   "evidence_quote": "a unit-scope check inside the loop, a structural check at the task boundary, and a cohort check on significant changes",
+   "generated_at": "2026-12-08T14:24:39-05:00",
+   "input_hash": "ab5bd0d558efeb45",
    "model": "inkling-2-mini",
    "name": "agent loop",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
     "test-scopes-mirror-eval-layers"
    ],
-   "text": "",
+   "text": "An agent loop is the cycle in which an agent acts, and it benefits from layered checks: a unit-scope check inside the loop, a structural check at the task boundary, and a cohort check on significant changes.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages imply the agent loop is where checks live and describe layered checks: unit-scope inside the loop, structural at task boundary, cohort on significant changes."
   },
   "agent-memory-poisoning": {
    "evidence_quote": "agent-memory poisoning (AgentPoison, MINJA) plants corruption that persists between sessions across agent memory stores",
@@ -5106,21 +5108,6 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines artifact as concrete output (row, file, branch, work done) that checks and judges assert on rather than transcript."
-  },
-  "artifact-check": {
-   "evidence_quote": "keep the artifact checks, because a non-empty response is not proof the work happened",
-   "generated_at": "2026-12-06T03:29:01-05:00",
-   "input_hash": "b930cf257ac8ebf0",
-   "model": "inkling-2-mini",
-   "name": "artifact check",
-   "prompt_version": "d4",
-   "source_notes": [
-    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
-   ],
-   "text": "Artifact check is a pre-release check used because a non-empty response is not proof that the work happened.",
-   "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passage says run the artifact check before release because a non-empty response is not proof the work happened."
   },
   "artifact-level-checks": {
    "evidence_quote": "artifact-level checks need a behavioral, decoding-aware stage, not a regex over the log",
@@ -7903,6 +7890,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states blind scoring scores outputs, conflating authorship, style, and quality."
+  },
+  "blind-spot-patterns": {
+   "evidence_quote": "The blind-spot patterns and the token-count tripwire close it from the output side",
+   "generated_at": "2026-12-08T14:25:15-05:00",
+   "input_hash": "2f8e75fe1a3d6a7b",
+   "model": "inkling-2-mini",
+   "name": "blind-spot patterns",
+   "prompt_version": "d4",
+   "source_notes": [
+    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+   ],
+   "text": "Blind-spot patterns are silent failures where an agent reports success but did nothing; they are checked from the output side by logging routing, checking bytes, warning on zero tokens/bytes, testing multi-user paths, and requiring the agent to describe what it processed.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define them as silent success-but-nothing failures and list output-side checks."
+  },
+  "blind-spot-problem": {
+   "evidence_quote": "The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing",
+   "generated_at": "2026-12-08T14:25:48-05:00",
+   "input_hash": "55c75faf56ed1f77",
+   "model": "inkling-2-mini",
+   "name": "Blind Spot Problem",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "The Blind Spot Problem is the failure mode where an agent reports success but processes nothing.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage title directly defines it as when an agent reports success but processes nothing."
   },
   "blinded-human-calibration": {
    "evidence_quote": "blinded human calibration and per-criterion assessment keep the judge honest",
@@ -16060,6 +16077,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists Crafter among suites where harness-evolution gains are measured over the init harness."
   },
+  "crashes": {
+   "evidence_quote": "Crashes are loud; silent success is not, and compounds.",
+   "generated_at": "2026-12-08T14:25:48-05:00",
+   "input_hash": "313b9d180adc8d38",
+   "model": "inkling-2-mini",
+   "name": "Crashes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "Crashes are loud failures; silent success is not, and compounds.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states crashes are loud; silent success is not, and compounds."
+  },
   "create": {
    "candidate": "CREATE is a dataset; in harness-evolution results, its gains are mostly test-time scaling, with much of the gain from extra inference compute.",
    "evidence_quote": "CREATE gains are mostly test-time scaling.",
@@ -19966,6 +19998,22 @@
    "type": "Person",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "downloadmsteamsgraphmedia": {
+   "candidate": "downloadMSTeamsGraphMedia is a tool that returns media; in the notes it returns { media: [] } even when Graph API permissions, the token and HTTP 200 are valid.",
+   "evidence_quote": "downloadMSTeamsGraphMedia returns { media: [] }",
+   "generated_at": "2026-12-08T14:25:48-05:00",
+   "input_hash": "955784af21ebc768",
+   "model": "inkling-2-mini",
+   "name": "downloadMSTeamsGraphMedia",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage shows it returns { media: [] } despite valid permissions, token, and HTTP 200."
   },
   "downscoped-authorization": {
    "generated_at": "2026-12-05T23:30:06-05:00",
@@ -27735,6 +27783,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "gemini": {
+   "evidence_quote": "Every Gemini call succeeds while usageMetadata never maps to the internal usage fields, so every call records 0 tokens",
+   "generated_at": "2026-12-08T14:25:15-05:00",
+   "input_hash": "7c7493a1cf24e368",
+   "model": "inkling-2-mini",
+   "name": "Gemini",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+   ],
+   "text": "Gemini is a tool whose calls can succeed while usageMetadata records 0 tokens.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state every Gemini call succeeds while usageMetadata records 0 tokens."
+  },
   "gemini-1.5-pro": {
    "evidence_quote": "A prompted LLM autorater classifies sufficient vs. insufficient context",
    "generated_at": "2026-12-05T01:37:42-05:00",
@@ -29945,6 +30009,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines grading rules as checks behind benchmark scores and explains misread/missing checks can misjudge agents."
+  },
+  "graph-api": {
+   "generated_at": "2026-12-08T14:25:48-05:00",
+   "input_hash": "cb6777ad650eb70c",
+   "model": "inkling-2-mini",
+   "name": "Graph API",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "graph-based-visual-analytics": {
    "evidence_quote": "graph-based visual analytics to reconstruct what happened",
@@ -33687,6 +33765,51 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passages report what Igor Yakushev lays out and allocates, not what kind of person or role he is."
   },
+  "image-fallback": {
+   "evidence_quote": "The image fallback silently routes to a read-tool parse of a JPEG",
+   "generated_at": "2026-12-08T14:26:09-05:00",
+   "input_hash": "bd47247fd74238d2",
+   "model": "inkling-2-mini",
+   "name": "image fallback",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "The image fallback is a silent routing behavior that sends image inputs to a read-tool parse of a JPEG instead of a vision fallback.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it silently routes to a read-tool parse of a JPEG; null vision fallback context supports the contrast."
+  },
+  "image-routing-path": {
+   "evidence_quote": "With no imageModel configured, the image-routing path silently falls back to the read tool",
+   "generated_at": "2026-12-08T14:26:09-05:00",
+   "input_hash": "08ed552cb8b4efff",
+   "model": "inkling-2-mini",
+   "name": "image-routing path",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "The image-routing path is the route for image inputs; with no imageModel configured, it silently falls back to the read tool, which tries to parse a JPEG as text.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the route falls back to the read tool when no imageModel is configured, parsing JPEG as text."
+  },
+  "imagemodel": {
+   "evidence_quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
+   "generated_at": "2026-12-08T14:26:09-05:00",
+   "input_hash": "64118eebeb163f69",
+   "model": "inkling-2-mini",
+   "name": "imageModel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+   ],
+   "text": "imageModel is the image-handling setting; when it is null, image inputs are silently rerouted to a read-tool parse of a JPEG instead of the vision fallback.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a null imageModel reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback."
+  },
   "imitation": {
    "evidence_quote": "imitation transfers the expert's planning style without the competence to execute it",
    "generated_at": "2026-12-04T23:36:30-05:00",
@@ -35426,6 +35549,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states per-round isotonic calibration with locked threshold in AND-gate and that calibration reverses inflated raw margins."
+  },
+  "issue-#51857": {
+   "evidence_quote": "Issue #51857 pulls together four separate community reports",
+   "generated_at": "2026-12-08T14:26:09-05:00",
+   "input_hash": "c1945a8797af6363",
+   "model": "inkling-2-mini",
+   "name": "Issue #51857",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "Issue #51857 is a collection of four community reports about agents verifying that operations were attempted rather than correct, including silent image-handling fallbacks.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Issue #51857 pulls together four community reports on attempted-vs-correct verification, including silent image-handling fallback."
   },
   "it-bench": {
    "evidence_quote": "Diagnose Why Enterprise Agents Fail Using IT-Bench and MAST",
@@ -43563,6 +43701,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages report average attack success rates on MS-MARCO for poisoned-document attacks on retrieval-augmented generation systems."
   },
+  "ms-teams": {
+   "evidence_quote": "MS Teams attachments come back empty with a valid token and HTTP 200",
+   "generated_at": "2026-12-08T14:26:37-05:00",
+   "input_hash": "a3d564f608dbd34d",
+   "model": "inkling-2-mini",
+   "name": "MS Teams",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "MS Teams is a tool whose attachments can come back empty with a valid token and HTTP 200.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states MS Teams attachments come back empty with valid token and HTTP 200; definition adds nothing beyond that."
+  },
+  "ms-teams-graph": {
+   "evidence_quote": "An MS Teams Graph call returns HTTP 200 with a valid token and an empty media list",
+   "generated_at": "2026-12-08T14:26:37-05:00",
+   "input_hash": "f254ae703a10b0e2",
+   "model": "inkling-2-mini",
+   "name": "MS Teams Graph",
+   "prompt_version": "d4",
+   "source_notes": [
+    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+   ],
+   "text": "MS Teams Graph is a tool whose calls can return HTTP 200 with a valid token and an empty media list, leaving the agent to process nothing.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states MS Teams Graph calls return HTTP 200 with valid token and empty media list, leaving agent to process nothing."
+  },
   "mt-bench": {
    "evidence_quote": "MT-Bench could preserve rough ranking order while failing much harder on separability.",
    "generated_at": "2026-12-05T07:32:26-05:00",
@@ -44053,6 +44221,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multi-user-group-chats": {
+   "candidate": "Multi-user group chats are chat contexts where session-scoped tool call ID counters collide; they work in DMs but break in groups.",
+   "evidence_quote": "A session-scoped tool call ID counter plus multi-user group chat produces collisions",
+   "generated_at": "2026-12-08T14:26:37-05:00",
+   "input_hash": "edd2c27572aa87ae",
+   "model": "inkling-2-mini",
+   "name": "multi-user group chats",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "wrong",
+   "verifier_reason": "Passage says the counter works in DMs and breaks in groups, not that multi-user group chats work in DMs; misreads the subject."
   },
   "multihop": {
    "evidence_quote": "multihop from 19% to 52.8%",
@@ -46542,8 +46726,8 @@
   },
   "openclaw": {
    "evidence_quote": "OpenClaw leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task.",
-   "generated_at": "2026-12-04T23:24:38-05:00",
-   "input_hash": "31bfe05d8c244e69",
+   "generated_at": "2026-12-08T14:24:39-05:00",
+   "input_hash": "358b970fec445ffd",
    "model": "inkling-2-mini",
    "name": "OpenClaw",
    "prompt_version": "d4",
@@ -46551,12 +46735,13 @@
     "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
     "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
     "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
     "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change"
    ],
-   "text": "OpenClaw is an open-source agent framework/harness evaluated in coding-task benchmarks; it leads full-credit attainment at 27.1 with the lowest API cost at $0.153 per task.",
+   "text": "OpenClaw is an open-source agent harness used in coding-task and workflow benchmarks, where it is compared on full-credit attainment, mean score and API cost.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe OpenClaw as an open-source agent harness evaluated on coding tasks, leading full-credit attainment at 27.1 with lowest API cost."
+   "verifier_reason": "Passages describe OpenClaw as an open-source agent harness evaluated in coding-task and workflow benchmarks, compared on full-credit attainment, mean score and API cost."
   },
   "opencode": {
    "evidence_quote": "OpenCode leads mean score at 66.3",
@@ -47457,19 +47642,18 @@
   },
   "output-token-count": {
    "evidence_quote": "Output token count is the canary independent of HTTP status.",
-   "generated_at": "2026-12-06T03:28:34-05:00",
-   "input_hash": "478aa70ffe5f4633",
+   "generated_at": "2026-12-08T14:26:37-05:00",
+   "input_hash": "79759b9999b86d2b",
    "model": "inkling-2-mini",
    "name": "Output token count",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
-    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+    "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts"
    ],
-   "text": "Output token count is a metric logged on every response, independent of HTTP status, used to flag runs where tokens are spent but the response is empty or suspiciously small.",
+   "text": "Output token count is a metric that acts as a canary independent of HTTP status: a genuinely empty response has near-zero output tokens, while a response that looks empty but contains content burns tokens.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is a metric logged on every response, independent of HTTP status, used to flag runs with tokens spent but empty/suspiciously small responses."
+   "verifier_reason": "Passage states output token count is the canary independent of HTTP status, with near-zero tokens for genuinely empty responses and token burn for look-empty responses."
   },
   "output-validation": {
    "evidence_quote": "Output validation is the last line of defense because model output is untrusted.",
@@ -55374,6 +55558,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states read-only tools stay allowed while side-effecting tools become unrunnable in the tainted stage."
   },
+  "read-tool": {
+   "evidence_quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
+   "generated_at": "2026-12-08T14:25:15-05:00",
+   "input_hash": "c58fe625dd4965bc",
+   "model": "inkling-2-mini",
+   "name": "read-tool",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+   ],
+   "text": "A read-tool is a tool that parses a JPEG when image inputs are rerouted away from the vision fallback.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state image inputs are rerouted to a read-tool parse of a JPEG instead of the vision fallback."
+  },
   "read-write-labels": {
    "evidence_quote": "Read/write labels do not capture a tool's blast radius.",
    "generated_at": "2026-12-04T15:29:29-05:00",
@@ -62233,6 +62433,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as opaque reasoning and compaction items bound to user, tenant, session and workflow across listed operations."
   },
+  "session-scoped-tool-call-id-counters": {
+   "generated_at": "2026-12-08T14:27:01-05:00",
+   "input_hash": "da6c2fa68c353ca3",
+   "model": "inkling-2-mini",
+   "name": "session-scoped tool-call ID counters",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "set-level-sufficiency-gates": {
    "generated_at": "2026-12-05T22:31:33-05:00",
    "input_hash": "d849aa2da096921a",
@@ -63135,6 +63349,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states complex nested objects fail to serialize between agents, breaking handoffs invisibly."
+  },
+  "silent-success": {
+   "evidence_quote": "Crashes are loud; silent success is not, and compounds.",
+   "generated_at": "2026-12-08T14:27:01-05:00",
+   "input_hash": "c72cae5ef8d7ab14",
+   "model": "inkling-2-mini",
+   "name": "silent success",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "Silent success is a failure mode where an agent reports success without the operation producing correct results; unlike crashes, it is not loud and compounds.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts silent success with loud crashes, says it compounds, and context describes agents reporting success while processing nothing."
   },
   "simon-willison": {
    "candidate": "Simon Willison is a person who writes notes and reports on AI-agent risks, including the lethal trifecta, compaction-prompt subversion, and encrypted chain-of-thought blocks.",
@@ -70002,21 +70231,6 @@
    "verdict": "supported",
    "verifier_reason": "Passage states context truncation is the top failure mode and needs token budgeting; definition matches this."
   },
-  "token-check": {
-   "evidence_quote": "Run the cheap token check on every call",
-   "generated_at": "2026-12-06T03:31:16-05:00",
-   "input_hash": "15455569329ef58c",
-   "model": "inkling-2-mini",
-   "name": "token check",
-   "prompt_version": "d4",
-   "source_notes": [
-    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
-   ],
-   "text": "Token check is a cheap check run on every call, alongside artifact checks, to help verify that work happened.",
-   "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passage says run the cheap token check on every call alongside artifact checks to verify work happened."
-  },
   "token-consumption": {
    "evidence_quote": "measuring where tokens go, which models are efficient, and whether agents can predict their own cost",
    "generated_at": "2026-12-05T04:23:46-05:00",
@@ -70084,19 +70298,20 @@
   },
   "token-counts": {
    "evidence_quote": "Plain logging misses silent failures; instrument token counts as metrics.",
-   "generated_at": "2026-12-05T20:34:07-05:00",
-   "input_hash": "bbc5e2f17a52b2c1",
+   "generated_at": "2026-12-08T14:24:39-05:00",
+   "input_hash": "90562ff061754b6e",
    "model": "inkling-2-mini",
    "name": "token counts",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
-    "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling"
+    "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",
+    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
    ],
-   "text": "Token counts are metrics used to detect silent failures and undershooting, and to treat token count as a floor rather than a ceiling.",
+   "text": "Token counts are metrics for judging agent runs and retrieval scale: output tokens above zero show the model generated something, and the count is treated as a floor, not a ceiling.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages say instrument token counts as metrics for silent failure/undershooting and treat count as floor, not ceiling."
+   "verifier_reason": "Passages say token counts are instrumented as metrics; output tokens above zero show generation; count is a floor, not a ceiling, for retrieval scale."
   },
   "token-efficiency": {
    "evidence_quote": "Token efficiency comes from removing avoidable work, not from fitting more into a small window.",
@@ -73565,6 +73780,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes upstream web lookup as a common pattern among agents retrieving the known fix rather than deriving it."
   },
+  "usagemetadata": {
+   "generated_at": "2026-12-08T14:27:01-05:00",
+   "input_hash": "e413b87e0c28c5da",
+   "model": "inkling-2-mini",
+   "name": "usageMetadata",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "user-agent": {
    "evidence_quote": "software that is acting on behalf of a user",
    "generated_at": "2026-12-04T21:44:12-05:00",
@@ -74325,20 +74554,21 @@
   },
   "verification": {
    "evidence_quote": "Verification, not code-writing, is now the bottleneck.",
-   "generated_at": "2026-12-05T14:33:15-05:00",
-   "input_hash": "32d2c145e1b22dac",
+   "generated_at": "2026-12-08T14:24:39-05:00",
+   "input_hash": "c97d1a53b6ed5e2d",
    "model": "inkling-2-mini",
    "name": "verification",
    "prompt_version": "d4",
    "source_notes": [
     "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
     "notes-on-agentic-verification",
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
     "notes-on-verification-as-an-architectural-layer-for-llm-agents"
    ],
-   "text": "Verification is the checking that agent-written code or work is correct; it is now the bottleneck and must watch the interaction, not just the outcome.",
+   "text": "Verification is the checking that an agent's work is correct, treated as a bottleneck and architectural layer for LLM agents, watching the interaction rather than only the outcome.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state verification is the bottleneck, checking agent-written code correctness, and must watch interaction not outcome."
+   "verifier_reason": "Passages state verification is the bottleneck, an architectural layer for LLM agents, and must watch the interaction rather than only the outcome."
   },
   "verification-and-testing": {
    "evidence_quote": "making verification and testing a structural requirement rather than a courtesy",
@@ -74369,6 +74599,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says the verification bottleneck overtook code generation, in context of checking AI-assisted code."
+  },
+  "verification-gap": {
+   "evidence_quote": "a verification gap worse than crashes because crashes are loud",
+   "generated_at": "2026-12-08T14:27:01-05:00",
+   "input_hash": "b3948d565c03a768",
+   "model": "inkling-2-mini",
+   "name": "verification gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+   ],
+   "text": "A verification gap is the failure of agents to check that operations produced correct results, verifying only that operations were attempted; it is worse than crashes because crashes are loud.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states agents verify operations were attempted, not that they produced correct results, and calls this worse than loud crashes."
   },
   "verification-pattern-collapse": {
    "evidence_quote": "where a Read→Edit→Write→Read sequence becomes just Bash",
@@ -74907,6 +75152,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages say agents pass visible tests while failing held-out tests, contrasted with holdout validation scenarios stored outside the codebase."
+  },
+  "vision-fallback": {
+   "generated_at": "2026-12-08T14:27:22-05:00",
+   "input_hash": "49cfde6b5d9e07b8",
+   "model": "inkling-2-mini",
+   "name": "vision fallback",
+   "prompt_version": "d4",
+   "source_notes": [
+    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "vllm-semantic-router": {
    "generated_at": "2026-12-05T14:46:15-05:00",
@@ -76159,6 +76418,23 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies wrong tool selection before parameters as the common failure mode in tool discovery."
   },
+  "wu-long": {
+   "candidate": "Wu Long is a person who reports four silent-failure patterns where an agent reports success but did nothing.",
+   "evidence_quote": "Wu Long reports four silent-failure patterns where an agent reports success but did nothing.",
+   "generated_at": "2026-12-08T14:25:15-05:00",
+   "input_hash": "ed48fe2b74504426",
+   "model": "inkling-2-mini",
+   "name": "Wu Long",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+    "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports what Wu Long reported, not who he is or what he is."
+  },
   "xbench": {
    "generated_at": "2026-12-05T16:42:45-05:00",
    "input_hash": "bb954d56c950f1f3",
@@ -76428,19 +76704,19 @@
    "verifier_reason": "Passage states zero-effect detection does not share a failure mode with the work and can run fully automated."
   },
   "zero-effect-success": {
-   "evidence_quote": "An agent run can report success while producing nothing usable",
-   "generated_at": "2026-12-06T03:31:35-05:00",
-   "input_hash": "f38b800dc81a98b9",
+   "evidence_quote": "An agent run can report success while producing nothing usable: the call returns 200, tokens are spent, and the response is empty, whitespace, or an apology where a value belongs.",
+   "generated_at": "2026-12-08T14:27:22-05:00",
+   "input_hash": "379143feeed06e1d",
    "model": "inkling-2-mini",
    "name": "Zero-effect success",
    "prompt_version": "d4",
    "source_notes": [
     "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
    ],
-   "text": "Zero-effect success is a failure mode where an agent run reports success while producing nothing usable, even though the call returns HTTP 200 and tokens are spent.",
+   "text": "Zero-effect success is a failure mode where an agent run reports success behind HTTP 200, with tokens spent, while producing nothing usable: the response is empty, whitespace, or an apology where a value belongs.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly describes an agent run reporting success while producing nothing usable, with HTTP 200 and tokens spent."
+   "verifier_reason": "Passage directly defines it as an agent run reporting success behind HTTP 200 with tokens spent but no usable output."
   },
   "zero-shot-llm-monitors": {
    "generated_at": "2026-12-06T00:36:17-05:00",
@@ -76581,5 +76857,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T13:22:27-05:00"
+ "updated_at": "2026-12-08T14:27:31-05:00"
 }

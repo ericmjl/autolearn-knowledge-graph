@@ -3,60 +3,96 @@
  "kind": "evergreen",
  "prompt_version": "e3",
  "model": "inkling-2-mini",
- "mode": "chunked",
- "note_sha": "e0be4ef46b7af089",
- "extracted_at": "2026-12-06T02:22:09-05:00",
- "seconds": 525.9,
- "chunks": 2,
- "chunk_errors": [],
- "completion_tokens_all": 16624,
- "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "mode": "whole",
+ "note_sha": "fe6a1be39e5d7160",
+ "extracted_at": "2026-12-08T14:08:10-05:00",
+ "prompt_tokens": 1579,
+ "completion_tokens": 4553,
+ "reasoning_tokens": 3799,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.2,
+ "completion_tokens_all": 4553,
  "entities": [
   {
-   "name": "Zero-effect success",
+   "name": "zero-effect success",
    "type": "Concept",
-   "quote": "Zero-effect success hides behind HTTP 200, so token counts and content length are the first tripwires."
+   "quote": "Zero-effect success hides behind HTTP 200, so token counts and content length trip it"
   },
   {
-   "name": "output token count",
+   "name": "Wu Long",
+   "type": "Person",
+   "quote": "In the blind-spot source, Wu Long dates the same failure from the attempt side: harnesses verify that operations were attempted, not that they produced correct results."
+  },
+  {
+   "name": "Gemini",
+   "type": "Tool",
+   "quote": "Every Gemini call succeeds while usageMetadata never maps to the internal usage fields, so every call records 0 tokens and billing and audit logs are structurally wrong."
+  },
+  {
+   "name": "MS Teams Graph",
+   "type": "Tool",
+   "quote": "An MS Teams Graph call returns HTTP 200 with a valid token and an empty media list, so the agent processes nothing and moves on."
+  },
+  {
+   "name": "imageModel",
+   "type": "Tool",
+   "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback."
+  },
+  {
+   "name": "vision fallback",
+   "type": "Concept",
+   "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback."
+  },
+  {
+   "name": "read-tool",
+   "type": "Tool",
+   "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback."
+  },
+  {
+   "name": "token counts",
    "type": "Metric",
-   "quote": "Log output token count as a metric on every response"
+   "quote": "Zero-effect success hides behind HTTP 200, so token counts and content length trip it"
   },
   {
-   "name": "token check",
-   "type": "Method",
-   "quote": "Run the cheap token check on every call"
-  },
-  {
-   "name": "artifact check",
-   "type": "Method",
-   "quote": "Then keep the artifact checks, because a non-empty response is not proof the work happened."
+   "name": "blind-spot patterns",
+   "type": "Concept",
+   "quote": "The blind-spot patterns and the token-count tripwire close it from the output side: log routing decisions, check bytes after media operations, treat zero tokens or zero bytes as a warn, test the multi-user path, and require the agent to say what it can describe about what it processed, not merely that it processed something."
   }
  ],
  "relations": [
   {
-   "source": "Zero-effect success",
+   "source": "zero-effect success",
    "relation": "measured_by",
-   "target": "output token count",
-   "quote": "Log output token count as a metric on every response, flag runs where tokens are spent but the stripped response is empty or suspiciously small, and page on zero-effect success rather than only on crashes.",
+   "target": "token counts",
+   "quote": "Zero-effect success hides behind HTTP 200, so token counts and content length trip it",
    "verifier": "supported",
-   "verifier_reason": "Quote logs output token count as metric and flags zero-effect success from token spend."
-  },
-  {
-   "source": "token check",
-   "relation": "contrasts_with",
-   "target": "artifact check",
-   "quote": "The two are complementary layers, not substitutes: the token check answers whether the model produced anything at all on every call, the artifact check answers whether the work the model claims exists actually exists at release",
-   "verifier": "supported",
-   "verifier_reason": "Quote sets token check and artifact check against each other with distinct questions."
+   "verifier_reason": "Token counts are used to trip/detect zero-effect success."
   }
  ],
  "dropped": [],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 4,
-  "relations": 2
+  "entities": 9,
+  "relations": 3
  },
- "rejected_by_verifier": []
+ "rejected_by_verifier": [
+  {
+   "source": "imageModel",
+   "relation": "contrasts_with",
+   "target": "vision fallback",
+   "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
+   "verifier": "co_mention",
+   "verifier_reason": "Contrast is between read-tool parse and vision fallback, not imageModel."
+  },
+  {
+   "source": "imageModel",
+   "relation": "uses",
+   "target": "read-tool",
+   "quote": "A null imageModel silently reroutes image inputs to a read-tool parse of a JPEG instead of the vision fallback.",
+   "verifier": "co_mention",
+   "verifier_reason": "Null imageModel reroutes inputs to read-tool; it does not itself use it."
+  }
+ ]
 }
