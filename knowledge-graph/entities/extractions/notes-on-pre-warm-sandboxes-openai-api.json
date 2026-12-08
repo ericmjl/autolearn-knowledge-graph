@@ -1,0 +1,66 @@
+{
+ "note": "notes-on-pre-warm-sandboxes-openai-api",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "47b843126207b201",
+ "extracted_at": "2026-12-07T19:07:54-05:00",
+ "prompt_tokens": 1438,
+ "completion_tokens": 3859,
+ "reasoning_tokens": 3415,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.5,
+ "completion_tokens_all": 3859,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's pre-warm environments guide describes preparing an agent workspace"
+  },
+  {
+   "name": "pre-warm environments",
+   "type": "Method",
+   "quote": "OpenAI's pre-warm environments guide describes preparing an agent workspace"
+  },
+  {
+   "name": "Idempotency-Key",
+   "type": "Tool",
+   "quote": "An Idempotency-Key header lets a retry return the original environment's ID with its current state"
+  },
+  {
+   "name": "environment's ID",
+   "type": "Concept",
+   "quote": "An Idempotency-Key header lets a retry return the original environment's ID with its current state"
+  },
+  {
+   "name": "checkpoint",
+   "type": "Concept",
+   "quote": "at idle shutdown the environment can enter suspended with a checkpoint retained 7 days"
+  },
+  {
+   "name": "workspace isolation",
+   "type": "Concept",
+   "quote": "sharing one environment across up to 128 sessions trades workspace isolation for reuse"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 1
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Idempotency-Key",
+   "relation": "uses",
+   "target": "environment's ID",
+   "quote": "An Idempotency-Key header lets a retry return the original environment's ID with its current state",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says the header lets a retry return the ID; it does not say the key uses the ID."
+  }
+ ]
+}

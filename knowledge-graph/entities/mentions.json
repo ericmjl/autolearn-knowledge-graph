@@ -1311,7 +1311,7 @@
   "type": "Concept",
   "quote": "a shadow set rebuilt from live traffic surfaces the drift the green gold dashboard cannot see",
   "id": "shadow-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
@@ -1320,7 +1320,7 @@
   "type": "Concept",
   "quote": "The gold eval set is a calibration against a known distribution, not a ground truth",
   "id": "gold-eval-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
@@ -1356,7 +1356,7 @@
   "type": "Concept",
   "quote": "Calendar refreshing keeps both blind: the team that refreshes is the same team that built the set",
   "id": "calendar-refreshing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
@@ -1374,7 +1374,7 @@
   "type": "Method",
   "quote": "uniform sampling over-represents the common case and ignores the tail slices where real failures live",
   "id": "uniform-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
@@ -1383,7 +1383,7 @@
   "type": "Concept",
   "quote": "treat the gap between the two as the drift alarm",
   "id": "drift-alarm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
@@ -1392,7 +1392,7 @@
   "type": "Paper",
   "quote": "Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co",
   "id": "your-gold-eval-set-has-drifted",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -41949,6 +41949,60 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-pre-warm-sandboxes-openai-api",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's pre-warm environments guide describes preparing an agent workspace",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pre-warm-sandboxes-openai-api",
+  "kind": "source-note",
+  "surface": "pre-warm environments",
+  "type": "Method",
+  "quote": "OpenAI's pre-warm environments guide describes preparing an agent workspace",
+  "id": "pre-warm-environments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pre-warm-sandboxes-openai-api",
+  "kind": "source-note",
+  "surface": "Idempotency-Key",
+  "type": "Tool",
+  "quote": "An Idempotency-Key header lets a retry return the original environment's ID with its current state",
+  "id": "idempotency-key",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pre-warm-sandboxes-openai-api",
+  "kind": "source-note",
+  "surface": "environment's ID",
+  "type": "Concept",
+  "quote": "An Idempotency-Key header lets a retry return the original environment's ID with its current state",
+  "id": "environment-s-id",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pre-warm-sandboxes-openai-api",
+  "kind": "source-note",
+  "surface": "checkpoint",
+  "type": "Concept",
+  "quote": "at idle shutdown the environment can enter suspended with a checkpoint retained 7 days",
+  "id": "checkpoint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pre-warm-sandboxes-openai-api",
+  "kind": "source-note",
+  "surface": "workspace isolation",
+  "type": "Concept",
+  "quote": "sharing one environment across up to 128 sessions trades workspace isolation for reuse",
+  "id": "workspace-isolation",
+  "how": "new"
+ },
+ {
   "note": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via",
   "kind": "source-note",
   "surface": "RET",
@@ -53628,7 +53682,7 @@
   "type": "Concept",
   "quote": "A shadow set is rebuilt from recent production traffic.",
   "id": "recent-production-traffic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
@@ -53637,7 +53691,7 @@
   "type": "Concept",
   "quote": "Regression detection wants the set stable across releases",
   "id": "regression-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
@@ -53646,7 +53700,7 @@
   "type": "Concept",
   "quote": "while distribution coverage wants the set to evolve",
   "id": "distribution-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
@@ -53664,7 +53718,7 @@
   "type": "Paper",
   "quote": "Notes on: Your Gold Eval Set Has Drifted and Its Pass Rate Is the Reason You Can't See It - TianPan.co",
   "id": "your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
@@ -55906,6 +55960,60 @@
   "quote": "harness evolution is one half of a joint system",
   "id": "joint-system",
   "how": "alias"
+ },
+ {
+  "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+  "kind": "evergreen",
+  "surface": "pre-warming",
+  "type": "Concept",
+  "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
+  "id": "pre-warming",
+  "how": "new"
+ },
+ {
+  "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+  "kind": "evergreen",
+  "surface": "warm pool",
+  "type": "Concept",
+  "quote": "A warm pool sized wrong for the arrival pattern pays idle capacity for sessions that never arrive",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+  "kind": "evergreen",
+  "surface": "idempotency keys",
+  "type": "Concept",
+  "quote": "Retries are safe through idempotency keys: a same-key retry returns the original ID with its current state instead of creating a duplicate, and keys are retained 24 hours.",
+  "id": "idempotency-key",
+  "how": "alias"
+ },
+ {
+  "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+  "kind": "evergreen",
+  "surface": "OpenAI API",
+  "type": "Tool",
+  "quote": "Pre-warm sandboxes | OpenAI API",
+  "id": "openai-api",
+  "how": "new"
+ },
+ {
+  "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+  "kind": "evergreen",
+  "surface": "5-minute unattached expiry",
+  "type": "Concept",
+  "quote": "the idle price is a 5-minute unattached expiry, not a standing pool",
+  "id": "5-minute-unattached-expiry",
+  "how": "new"
+ },
+ {
+  "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+  "kind": "evergreen",
+  "surface": "predictable arrivals",
+  "type": "Concept",
+  "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
+  "id": "predictable-arrivals",
+  "how": "new"
  },
  {
   "note": "prepare-the-reward-hacking-monitor-before-the-update-not-after",

@@ -1,0 +1,38 @@
+{
+ "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 988,
+ "completion_tokens": 632,
+ "reasoning_tokens": 499,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 632,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pre-warming",
+   "relation": "contrasts_with",
+   "target": "warm pool",
+   "verdict": "supported",
+   "reason": "Quote sets warm pool and pre-warming against each other as distinct failure modes."
+  },
+  {
+   "id": 1,
+   "source": "pre-warming",
+   "relation": "uses",
+   "target": "idempotency keys",
+   "verdict": "supported",
+   "reason": "Quote ties pre-warming retries to idempotency keys for safety."
+  },
+  {
+   "id": 2,
+   "source": "pre-warming",
+   "relation": "depends_on",
+   "target": "predictable arrivals",
+   "verdict": "supported",
+   "reason": "Quote says predictable arrivals are required for pre-warming to work well."
+  }
+ ]
+}

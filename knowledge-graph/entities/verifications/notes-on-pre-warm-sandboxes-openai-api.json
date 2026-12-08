@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-pre-warm-sandboxes-openai-api",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 858,
+ "completion_tokens": 462,
+ "reasoning_tokens": 402,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 462,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Idempotency-Key",
+   "relation": "uses",
+   "target": "environment's ID",
+   "verdict": "co_mention",
+   "reason": "Quote says the header lets a retry return the ID; it does not say the key uses the ID."
+  }
+ ]
+}

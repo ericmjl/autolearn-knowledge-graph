@@ -1,0 +1,84 @@
+{
+ "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "56383c478b619251",
+ "extracted_at": "2026-12-07T19:07:50-05:00",
+ "prompt_tokens": 1512,
+ "completion_tokens": 4375,
+ "reasoning_tokens": 3814,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.8,
+ "completion_tokens_all": 4375,
+ "entities": [
+  {
+   "name": "pre-warming",
+   "type": "Concept",
+   "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path"
+  },
+  {
+   "name": "warm pool",
+   "type": "Concept",
+   "quote": "A warm pool sized wrong for the arrival pattern pays idle capacity for sessions that never arrive"
+  },
+  {
+   "name": "idempotency keys",
+   "type": "Concept",
+   "quote": "Retries are safe through idempotency keys: a same-key retry returns the original ID with its current state instead of creating a duplicate, and keys are retained 24 hours."
+  },
+  {
+   "name": "OpenAI API",
+   "type": "Tool",
+   "quote": "Pre-warm sandboxes | OpenAI API"
+  },
+  {
+   "name": "5-minute unattached expiry",
+   "type": "Concept",
+   "quote": "the idle price is a 5-minute unattached expiry, not a standing pool"
+  },
+  {
+   "name": "predictable arrivals",
+   "type": "Concept",
+   "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pre-warming",
+   "relation": "contrasts_with",
+   "target": "warm pool",
+   "quote": "A warm pool sized wrong for the arrival pattern pays idle capacity for sessions that never arrive; pre-warming timed wrong pays to re-create environments that expired before they attached.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets warm pool and pre-warming against each other as distinct failure modes."
+  },
+  {
+   "source": "pre-warming",
+   "relation": "uses",
+   "target": "idempotency keys",
+   "quote": "Pre-warming prices the same wait differently: the setup is free before attachment, including container usage, but the environment expires after 5 minutes unattached, and reattaching an expired environment is not possible. Retries are safe through idempotency keys",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties pre-warming retries to idempotency keys for safety.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pre-warming",
+   "relation": "depends_on",
+   "target": "predictable arrivals",
+   "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
+   "verifier": "supported",
+   "verifier_reason": "Quote says predictable arrivals are required for pre-warming to work well."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

@@ -561,6 +561,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as a unified 5-class model in token-level hallucination detection scoring only 21.7% F1."
   },
+  "5-minute-unattached-expiry": {
+   "evidence_quote": "the idle price is a 5-minute unattached expiry, not a standing pool",
+   "generated_at": "2026-12-07T19:18:13-05:00",
+   "input_hash": "a8b4557b74d08020",
+   "model": "inkling-2-mini",
+   "name": "5-minute unattached expiry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup"
+   ],
+   "text": "A 5-minute unattached expiry is the idle cost of pre-warmed environments: the environment expires after 5 minutes unattached rather than remaining a standing pool.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the idle price of pre-warmed environments: expiry after 5 minutes unattached rather than a standing pool."
+  },
   "5.6-sol": {
    "generated_at": "2026-12-05T16:35:57-05:00",
    "input_hash": "7162ba68c84afbeb",
@@ -9978,6 +9993,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage defines the fix as a checklist to confirm the conclusion artifact is absent or moved out of the reviewer's reachable path until review ends."
+  },
+  "checkpoint": {
+   "evidence_quote": "at idle shutdown the environment can enter suspended with a checkpoint retained 7 days",
+   "generated_at": "2026-12-07T19:18:13-05:00",
+   "input_hash": "b0a2b2f772dab778",
+   "model": "inkling-2-mini",
+   "name": "checkpoint",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-pre-warm-sandboxes-openai-api"
+   ],
+   "text": "A checkpoint is the retained state an environment can enter when it suspends at idle shutdown, kept for 7 days.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says at idle shutdown the environment can enter suspended with a checkpoint retained 7 days."
   },
   "cherrl": {
    "evidence_quote": "a controllable hacking environment that injects known biases into a dual-judge reward",
@@ -20786,6 +20816,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage treats environment realism as separate from scenario realism in audits."
+  },
+  "environment-s-id": {
+   "evidence_quote": "An Idempotency-Key header lets a retry return the original environment's ID with its current state",
+   "generated_at": "2026-12-07T19:18:46-05:00",
+   "input_hash": "da973e4817b21660",
+   "model": "inkling-2-mini",
+   "name": "environment's ID",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-pre-warm-sandboxes-openai-api"
+   ],
+   "text": "The environment's ID is the identifier returned by a retry with an Idempotency-Key header, along with the environment's current state.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states a retry with an Idempotency-Key returns the original environment's ID with its current state."
   },
   "environment-variables": {
    "evidence_quote": "environment variables are a poor fit because OWASP notes they are generally accessible to all processes and may end up in logs",
@@ -32027,19 +32072,21 @@
   },
   "idempotency-key": {
    "evidence_quote": "non-idempotent charges, sends, and increments need an idempotency key generated once per logical operation",
-   "generated_at": "2026-12-05T02:37:25-05:00",
-   "input_hash": "31de778b19707338",
+   "generated_at": "2026-12-07T19:18:13-05:00",
+   "input_hash": "1e20ec6d8a132fcb",
    "model": "inkling-2-mini",
    "name": "idempotency key",
    "prompt_version": "d4",
    "source_notes": [
     "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
-    "notes-on-naive-retries-are-quietly-wrecking-your-production-agent"
+    "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+    "notes-on-pre-warm-sandboxes-openai-api",
+    "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup"
    ],
-   "text": "An idempotency key is a guardrail generated once per logical operation for non-idempotent charges, sends, and increments.",
+   "text": "An idempotency key is a key generated once per logical operation so a retry returns the original result or environment ID with its current state instead of duplicating work.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state non-idempotent charges, sends, and increments need an idempotency key generated once per logical operation, a day-one guardrail."
+   "verifier_reason": "Passages state keys are generated once per logical operation and make same-key retries return the original result/ID with current state instead of duplicating work."
   },
   "identify-fix-verify-loop": {
    "evidence_quote": "The team built an identify-fix-verify loop",
@@ -44397,6 +44444,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify it as a framework-specific implementation for agent handoffs and note it raises MaxTurnsExceeded past max_turns."
   },
+  "openai-api": {
+   "generated_at": "2026-12-07T19:18:46-05:00",
+   "input_hash": "56f803fb6470f6a7",
+   "model": "inkling-2-mini",
+   "name": "OpenAI API",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "openai-compatible-api": {
    "evidence_quote": "through one OpenAI-compatible API",
    "generated_at": "2026-12-04T23:39:15-05:00",
@@ -48711,6 +48772,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the dense vector index is accessed with a pre-trained neural retriever."
   },
+  "pre-warm-environments": {
+   "evidence_quote": "preparing an agent workspace (packages, files, setup commands) before a session exists",
+   "generated_at": "2026-12-07T19:18:46-05:00",
+   "input_hash": "cebfd7d95509c873",
+   "model": "inkling-2-mini",
+   "name": "pre-warm environments",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-pre-warm-sandboxes-openai-api"
+   ],
+   "text": "Pre-warm environments is a method of preparing an agent workspace (packages, files, setup commands) before a session exists, so the user waits only for the conversation to start.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states preparing an agent workspace before a session exists so the user waits only for the conversation to start."
+  },
+  "pre-warming": {
+   "evidence_quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
+   "generated_at": "2026-12-07T19:18:46-05:00",
+   "input_hash": "c08d9a48c60a88b5",
+   "model": "inkling-2-mini",
+   "name": "pre-warming",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup"
+   ],
+   "text": "Pre-warming is a startup approach that is free when arrivals are predictable within the expiry window, but gaps beyond the 5-minute expiry turn the savings into re-creation work.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage matches the definition: free startup for predictable arrivals within expiry; gaps beyond 5-minute expiry cause re-creation work."
+  },
   "precision": {
    "evidence_quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
    "generated_at": "2026-12-05T04:15:40-05:00",
@@ -48775,6 +48866,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines workflows as LLMs orchestrated through predefined code paths, contrasted with agents dynamically directing their own processes."
+  },
+  "predictable-arrivals": {
+   "evidence_quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
+   "generated_at": "2026-12-07T19:19:01-05:00",
+   "input_hash": "e12031f0fd63d0a7",
+   "model": "inkling-2-mini",
+   "name": "predictable arrivals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup"
+   ],
+   "text": "Predictable arrivals are arrival patterns inside the expiry window that make pre-warming a free startup path.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states predictable arrivals inside the expiry window turn pre-warming into a free startup path."
   },
   "prediction-powered-inference": {
    "generated_at": "2026-12-05T04:34:09-05:00",
@@ -71841,19 +71947,20 @@
   },
   "warm-pools": {
    "evidence_quote": "Warm pools buy fast startup with idle sandbox capacity",
-   "generated_at": "2026-12-04T13:27:33-05:00",
-   "input_hash": "cff35cca9ced9a4a",
+   "generated_at": "2026-12-07T19:18:13-05:00",
+   "input_hash": "f0c20a0c5dd30b36",
    "model": "inkling-2-mini",
    "name": "warm pools",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-warm-sandbox-pool-openhands-docs",
+    "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
     "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
    ],
-   "text": "Warm pools are pre-initialized sandbox pools that keep dependencies installed and conversations late-bound, so users wait only for conversation start rather than boot or init.",
+   "text": "Warm pools are pools of pre-initialized sandboxes that remove boot and init from the wait, giving fast startup at the cost of idle sandbox capacity.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe pre-initialized sandbox pools with dependencies installed and late-bound conversations, so users wait only for conversation start."
+   "verifier_reason": "Passages describe pools of pre-initialized sandboxes that remove boot/init from the wait, giving fast startup at idle-capacity cost."
   },
   "warm-start": {
    "candidate": "A warm start is a sandbox startup path where users wait only for conversation start, not boot or init, unlike a cold start.",
@@ -72733,6 +72840,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports what the study found (eight harnesses, seven deleting traces), not what the study is."
   },
+  "workspace-isolation": {
+   "evidence_quote": "sharing one environment across up to 128 sessions trades workspace isolation for reuse",
+   "generated_at": "2026-12-07T19:19:01-05:00",
+   "input_hash": "7dfb067f8e718699",
+   "model": "inkling-2-mini",
+   "name": "workspace isolation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-pre-warm-sandboxes-openai-api"
+   ],
+   "text": "Workspace isolation is the separation of an agent workspace across sessions; sharing one environment across up to 128 sessions trades it for reuse.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage implies isolation is what is traded away when one environment is shared across up to 128 sessions."
+  },
   "worst-condition-lift": {
    "evidence_quote": "reported with mean held-out lift, worst-condition lift, repeatability, logged cost",
    "generated_at": "2026-12-04T23:44:00-05:00",
@@ -73289,5 +73411,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T18:21:00-05:00"
+ "updated_at": "2026-12-07T19:19:13-05:00"
 }

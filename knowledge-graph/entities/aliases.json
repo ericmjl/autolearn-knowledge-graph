@@ -3957,7 +3957,9 @@
   "warm-pools": {
    "name": "warm pools",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "warm pool"
+   ],
    "status": "auto"
   },
   "openhands": {
@@ -13779,7 +13781,8 @@
    "name": "idempotency key",
    "type": "Concept",
    "aliases": [
-    "idempotency keys"
+    "idempotency keys",
+    "Idempotency-Key"
    ],
    "status": "auto"
   },
@@ -29057,6 +29060,54 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "pre-warm-environments": {
+   "name": "pre-warm environments",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "environment-s-id": {
+   "name": "environment's ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "checkpoint": {
+   "name": "checkpoint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "workspace-isolation": {
+   "name": "workspace isolation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-warming": {
+   "name": "pre-warming",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-api": {
+   "name": "OpenAI API",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "5-minute-unattached-expiry": {
+   "name": "5-minute unattached expiry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "predictable-arrivals": {
+   "name": "predictable arrivals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -41312,6 +41363,36 @@
    "string": 0.55,
    "cosine": 0.895,
    "note": "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "checkpoint",
+   "b": "SFT checkpoint",
+   "b_id": "sft-checkpoint",
+   "string": 0.833,
+   "cosine": 0.766,
+   "note": "notes-on-pre-warm-sandboxes-openai-api",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-warming",
+   "b": "warming strategy",
+   "b_id": "warming-strategy",
+   "string": 0.778,
+   "cosine": 0.781,
+   "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OpenAI API",
+   "b": "OpenAI o1",
+   "b_id": "openai-o1",
+   "string": 0.737,
+   "cosine": 0.865,
+   "note": "pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
