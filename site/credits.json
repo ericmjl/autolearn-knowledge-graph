@@ -335,6 +335,13 @@
   "publication": "arXiv",
   "date": "1996-01-02"
  },
+ "automated-regression-testing-for-custom-llms-in-2026-divinci-ai": {
+  "title": "Automated Regression Testing for Custom LLMs in 2026 | Divinci AI",
+  "url": "https://divinci.ai/blog/automated-regression-testing-for-custom-llms-in-2026/",
+  "authors": "Mike Mooring",
+  "publication": "Divinci AI",
+  "date": "2026-05-26"
+ },
  "autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors": {
   "title": "AutoRefine: Auto-Calibrating Code Judges from Workflow OutcomesThanks: *These authors contributed equally to this work",
   "url": "https://arxiv.org/html/2611.09291v1",
@@ -2035,6 +2042,13 @@
   "authors": "",
   "publication": "AgentPatterns.ai",
   "date": "2026-03-28"
+ },
+ "slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk": {
+  "title": "SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk",
+  "url": "https://www.splunk.com/en_us/blog/learn/build-slm-judge.html",
+  "authors": "Pratik Bhavsar",
+  "publication": "Splunk",
+  "date": "2026-09-11"
  },
  "software-agent-wikipedia": {
   "title": "Software agent (Wikipedia)",
