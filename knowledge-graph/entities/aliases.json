@@ -29777,6 +29777,72 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "neutral-infrastructure": {
+   "name": "neutral infrastructure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "migration-protocol": {
+   "name": "migration protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-anchor-set": {
+   "name": "frozen anchor set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-comparisons": {
+   "name": "pairwise comparisons",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "launch-checklist": {
+   "name": "launch checklist",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "neutral-oracle": {
+   "name": "neutral oracle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-migration-protocol": {
+   "name": "judge-migration protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-cadence": {
+   "name": "calibration cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-labeled-set": {
+   "name": "human-labeled set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-gate": {
+   "name": "production gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exchange-rate-discipline": {
+   "name": "exchange-rate discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -42452,6 +42518,86 @@
    "string": 0.829,
    "cosine": 0.787,
    "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "neutral infrastructure",
+   "b": "eval infrastructure",
+   "b_id": "eval-infrastructure",
+   "string": 0.878,
+   "cosine": 0.724,
+   "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "migration protocol",
+   "b": "extraction protocol",
+   "b_id": "extraction-protocol",
+   "string": 0.811,
+   "cosine": 0.778,
+   "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen anchor set",
+   "b": "Frozen canary set",
+   "b_id": "frozen-canary-set",
+   "string": 0.824,
+   "cosine": 0.8,
+   "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pairwise comparisons",
+   "b": "paired comparison",
+   "b_id": "paired-comparison",
+   "string": 0.889,
+   "cosine": 0.873,
+   "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-migration protocol",
+   "b": "migration protocol",
+   "b_id": "migration-protocol",
+   "string": 0.857,
+   "cosine": 0.846,
+   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration cadence",
+   "b": "judge calibration cadence",
+   "b_id": "judge-calibration-cadence",
+   "string": 0.864,
+   "cosine": 0.918,
+   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-labeled set",
+   "b": "human-labeled examples",
+   "b_id": "human-labeled-examples",
+   "string": 0.789,
+   "cosine": 0.837,
+   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production gate",
+   "b": "production traces",
+   "b_id": "production-traces",
+   "string": 0.839,
+   "cosine": 0.725,
+   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

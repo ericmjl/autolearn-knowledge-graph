@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 963,
+ "completion_tokens": 1069,
+ "reasoning_tokens": 918,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.9,
+ "completion_tokens_all": 1069,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "neutral infrastructure",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts LLM judge with neutral infrastructure."
+  },
+  {
+   "id": 1,
+   "source": "migration protocol",
+   "relation": "uses",
+   "target": "frozen anchor set",
+   "verdict": "supported",
+   "reason": "Migration protocol context involves re-scoring the frozen anchor set."
+  },
+  {
+   "id": 2,
+   "source": "pairwise comparisons",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote ties pairwise comparisons to accuracy and its movement."
+  },
+  {
+   "id": 3,
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "launch checklist",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts calibration with a launch checklist."
+  }
+ ]
+}

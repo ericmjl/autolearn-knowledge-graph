@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e54b4d267ecd596a",
+ "extracted_at": "2026-12-08T07:09:45-05:00",
+ "prompt_tokens": 1715,
+ "completion_tokens": 4291,
+ "reasoning_tokens": 3470,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 255.6,
+ "completion_tokens_all": 16291,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "The author argues that an LLM judge is a versioned dependency, not neutral infrastructure."
+  },
+  {
+   "name": "neutral infrastructure",
+   "type": "Concept",
+   "quote": "an LLM judge is a versioned dependency, not neutral infrastructure"
+  },
+  {
+   "name": "migration protocol",
+   "type": "Method",
+   "quote": "Judge changes need a migration protocol, not a swap."
+  },
+  {
+   "name": "frozen anchor set",
+   "type": "Concept",
+   "quote": "A frozen anchor set of fifty to a few hundred stable outputs spans the full quality range"
+  },
+  {
+   "name": "human-labeled calibration set",
+   "type": "Dataset",
+   "quote": "re-run the judge against a human-labeled calibration set and measure agreement"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "re-run the judge against a human-labeled calibration set and measure agreement"
+  },
+  {
+   "name": "pairwise comparisons",
+   "type": "Concept",
+   "quote": "In pairwise comparisons, simply swapping presentation order can move accuracy by more than ten points."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "In pairwise comparisons, simply swapping presentation order can move accuracy by more than ten points."
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Calibration is a recurring cadence against human labels, not a launch checklist."
+  },
+  {
+   "name": "launch checklist",
+   "type": "Concept",
+   "quote": "Calibration is a recurring cadence against human labels, not a launch checklist."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "neutral infrastructure",
+   "quote": "an LLM judge is a versioned dependency, not neutral infrastructure",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts LLM judge with neutral infrastructure."
+  },
+  {
+   "source": "migration protocol",
+   "relation": "uses",
+   "target": "frozen anchor set",
+   "quote": "Judge changes need a migration protocol, not a swap.** Re-score the entire frozen anchor set with both the old judge and the new one.",
+   "verifier": "supported",
+   "verifier_reason": "Migration protocol context involves re-scoring the frozen anchor set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pairwise comparisons",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "In pairwise comparisons, simply swapping presentation order can move accuracy by more than ten points.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties pairwise comparisons to accuracy and its movement."
+  },
+  {
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "launch checklist",
+   "quote": "Calibration is a recurring cadence against human labels, not a launch checklist.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts calibration with a launch checklist."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM judge",
+    "relation": "depends_on",
+    "target": "human-labeled calibration set",
+    "quote": "On a fixed cadence, re-run the judge against a human-labeled calibration set and measure agreement."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM judge",
+    "relation": "measured_by",
+    "target": "agreement",
+    "quote": "re-run the judge against a human-labeled calibration set and measure agreement"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,106 @@
+{
+ "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1f174e3faa676dec",
+ "extracted_at": "2026-12-08T07:06:53-05:00",
+ "prompt_tokens": 1565,
+ "completion_tokens": 3024,
+ "reasoning_tokens": 2385,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 86.5,
+ "completion_tokens_all": 3024,
+ "entities": [
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "The LLM judge is a versioned dependency, not a neutral oracle"
+  },
+  {
+   "name": "neutral oracle",
+   "type": "Concept",
+   "quote": "The LLM judge is a versioned dependency, not a neutral oracle"
+  },
+  {
+   "name": "anchor set",
+   "type": "Concept",
+   "quote": "keep a frozen anchor set of about fifty to a few hundred outputs spanning the full quality range"
+  },
+  {
+   "name": "judge-migration protocol",
+   "type": "Method",
+   "quote": "a judge-migration protocol re-scores the whole anchor set with old and new judges"
+  },
+  {
+   "name": "calibration cadence",
+   "type": "Concept",
+   "quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule"
+  },
+  {
+   "name": "human-labeled set",
+   "type": "Dataset",
+   "quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule"
+  },
+  {
+   "name": "production gate",
+   "type": "Concept",
+   "quote": "the production gate is not only a three-number check, it is a pinned three-number check with a frozen anchor set"
+  },
+  {
+   "name": "exchange-rate discipline",
+   "type": "Concept",
+   "quote": "The mechanism is an exchange-rate discipline. When the judge changes, the new ruler grades differently"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "neutral oracle",
+   "quote": "The LLM judge is a versioned dependency, not a neutral oracle",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts LLM judge with neutral oracle."
+  },
+  {
+   "source": "judge-migration protocol",
+   "relation": "uses",
+   "target": "anchor set",
+   "quote": "a judge-migration protocol re-scores the whole anchor set with old and new judges",
+   "verifier": "supported",
+   "verifier_reason": "Protocol re-scores the whole anchor set with old and new judges.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "calibration cadence",
+   "relation": "uses",
+   "target": "human-labeled set",
+   "quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
+   "verifier": "supported",
+   "verifier_reason": "Cadence re-runs the judge against a human-labeled set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "production gate",
+   "relation": "uses",
+   "target": "anchor set",
+   "quote": "the production gate is not only a three-number check, it is a pinned three-number check with a frozen anchor set",
+   "verifier": "supported",
+   "verifier_reason": "Gate is described as a pinned check with a frozen anchor set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

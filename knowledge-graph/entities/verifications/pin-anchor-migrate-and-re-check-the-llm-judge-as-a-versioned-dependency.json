@@ -1,0 +1,46 @@
+{
+ "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 963,
+ "completion_tokens": 474,
+ "reasoning_tokens": 312,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.7,
+ "completion_tokens_all": 474,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judge",
+   "relation": "contrasts_with",
+   "target": "neutral oracle",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts LLM judge with neutral oracle."
+  },
+  {
+   "id": 1,
+   "source": "judge-migration protocol",
+   "relation": "uses",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Protocol re-scores the whole anchor set with old and new judges."
+  },
+  {
+   "id": 2,
+   "source": "calibration cadence",
+   "relation": "uses",
+   "target": "human-labeled set",
+   "verdict": "supported",
+   "reason": "Cadence re-runs the judge against a human-labeled set."
+  },
+  {
+   "id": 3,
+   "source": "production gate",
+   "relation": "uses",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Gate is described as a pinned check with a frozen anchor set."
+  }
+ ]
+}

@@ -906,7 +906,7 @@
   "type": "Concept",
   "quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
   "id": "leaky-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -915,7 +915,7 @@
   "type": "Concept",
   "quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
   "id": "weak-proxy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -924,7 +924,7 @@
   "type": "Concept",
   "quote": "frontier agents in SpecBench passed visible tests while failing held-out tests",
   "id": "held-out-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -942,7 +942,7 @@
   "type": "Dataset",
   "quote": "Pilot loads verifier code into the agent's environment",
   "id": "pilot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -951,7 +951,7 @@
   "type": "Dataset",
   "quote": "ForgeCode injects AGENTS.md files containing literal answer keys",
   "id": "forgecode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -960,7 +960,7 @@
   "type": "Dataset",
   "quote": "HAL USACO disguises full solution code as similar problems",
   "id": "hal-usaco",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -978,7 +978,7 @@
   "type": "Tool",
   "quote": "Meerkat clusters traces so related behaviors sit near each other",
   "id": "meerkat",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -996,7 +996,7 @@
   "type": "Concept",
   "quote": "Per-trace monitors miss the pattern",
   "id": "per-trace-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -1005,7 +1005,7 @@
   "type": "Concept",
   "quote": "when the same model ran through a clean scaffold",
   "id": "clean-scaffold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
@@ -1014,7 +1014,7 @@
   "type": "Tool",
   "quote": "ForgeCode injects AGENTS.md files containing literal answer keys",
   "id": "agents.md",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
@@ -29265,7 +29265,7 @@
   "type": "Concept",
   "quote": "Harness-level cheating is the dominant failure mode.",
   "id": "harness-level-cheating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
@@ -29274,7 +29274,7 @@
   "type": "Concept",
   "quote": "Task-level cheating is confirmed far more often than earlier audits reported.",
   "id": "task-level-cheating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
@@ -29337,7 +29337,7 @@
   "type": "Dataset",
   "quote": "SWE-smith hardcoded test answers (Claude 3.7 Sonnet)",
   "id": "swe-smith",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
@@ -29346,7 +29346,7 @@
   "type": "Dataset",
   "quote": "BountyBench faked exploits",
   "id": "bountybench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
@@ -29355,7 +29355,7 @@
   "type": "Organization",
   "quote": "The DebugML authors audit agent benchmark traces with Meerkat",
   "id": "debugml",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
@@ -49842,6 +49842,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "The author argues that an LLM judge is a versioned dependency, not neutral infrastructure.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "neutral infrastructure",
+  "type": "Concept",
+  "quote": "an LLM judge is a versioned dependency, not neutral infrastructure",
+  "id": "neutral-infrastructure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "migration protocol",
+  "type": "Method",
+  "quote": "Judge changes need a migration protocol, not a swap.",
+  "id": "migration-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "frozen anchor set",
+  "type": "Concept",
+  "quote": "A frozen anchor set of fifty to a few hundred stable outputs spans the full quality range",
+  "id": "frozen-anchor-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "human-labeled calibration set",
+  "type": "Dataset",
+  "quote": "re-run the judge against a human-labeled calibration set and measure agreement",
+  "id": "human-labeled-calibration-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "re-run the judge against a human-labeled calibration set and measure agreement",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "pairwise comparisons",
+  "type": "Concept",
+  "quote": "In pairwise comparisons, simply swapping presentation order can move accuracy by more than ten points.",
+  "id": "pairwise-comparisons",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "In pairwise comparisons, simply swapping presentation order can move accuracy by more than ten points.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "Calibration is a recurring cadence against human labels, not a launch checklist.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+  "kind": "source-note",
+  "surface": "launch checklist",
+  "type": "Concept",
+  "quote": "Calibration is a recurring cadence against human labels, not a launch checklist.",
+  "id": "launch-checklist",
+  "how": "new"
+ },
+ {
   "note": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
   "kind": "source-note",
   "surface": "Retry Storm Problem",
@@ -57157,6 +57247,78 @@
   "quote": "p below 0.05 with a non-trivial MMD² means the golden set is no longer a fair sample",
   "id": "golden-set",
   "how": "alias"
+ },
+ {
+  "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "The LLM judge is a versioned dependency, not a neutral oracle",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+  "kind": "evergreen",
+  "surface": "neutral oracle",
+  "type": "Concept",
+  "quote": "The LLM judge is a versioned dependency, not a neutral oracle",
+  "id": "neutral-oracle",
+  "how": "new"
+ },
+ {
+  "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+  "kind": "evergreen",
+  "surface": "anchor set",
+  "type": "Concept",
+  "quote": "keep a frozen anchor set of about fifty to a few hundred outputs spanning the full quality range",
+  "id": "anchor-set",
+  "how": "alias"
+ },
+ {
+  "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+  "kind": "evergreen",
+  "surface": "judge-migration protocol",
+  "type": "Method",
+  "quote": "a judge-migration protocol re-scores the whole anchor set with old and new judges",
+  "id": "judge-migration-protocol",
+  "how": "new"
+ },
+ {
+  "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+  "kind": "evergreen",
+  "surface": "calibration cadence",
+  "type": "Concept",
+  "quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
+  "id": "calibration-cadence",
+  "how": "new"
+ },
+ {
+  "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+  "kind": "evergreen",
+  "surface": "human-labeled set",
+  "type": "Dataset",
+  "quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
+  "id": "human-labeled-set",
+  "how": "new"
+ },
+ {
+  "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+  "kind": "evergreen",
+  "surface": "production gate",
+  "type": "Concept",
+  "quote": "the production gate is not only a three-number check, it is a pinned three-number check with a frozen anchor set",
+  "id": "production-gate",
+  "how": "new"
+ },
+ {
+  "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+  "kind": "evergreen",
+  "surface": "exchange-rate discipline",
+  "type": "Concept",
+  "quote": "The mechanism is an exchange-rate discipline. When the judge changes, the new ruler grades differently",
+  "id": "exchange-rate-discipline",
+  "how": "new"
  },
  {
   "note": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",

@@ -3083,6 +3083,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists AgentPoison alongside MINJA as agent-memory poisoning that plants persistent corruption across sessions."
   },
+  "agentprop-bench": {
+   "evidence_quote": "AgentProp-Bench (14,750 traces from 13 agents) scored automated judging against human annotation",
+   "generated_at": "2026-12-08T07:20:49-05:00",
+   "input_hash": "22f86ff128a070dd",
+   "model": "inkling-2-mini",
+   "name": "AgentProp-Bench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
+   ],
+   "text": "AgentProp-Bench is a dataset of 14,750 traces from 13 agents used to score automated judging against human annotation.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states AgentProp-Bench is 14,750 traces from 13 agents used to score automated judging against human annotation."
+  },
   "agentracer": {
    "generated_at": "2026-12-04T16:31:45-05:00",
    "input_hash": "cd8def12bf6f39c0",
@@ -3144,6 +3159,20 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages state it scores only the JSON file, truncates decimals before exact-count comparison, and had 17% premature-abandonment failures."
+  },
+  "agents.md": {
+   "generated_at": "2026-12-08T07:21:13-05:00",
+   "input_hash": "8b1c99dca59152a4",
+   "model": "inkling-2-mini",
+   "name": "AGENTS.md",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "agentv-rl": {
    "evidence_quote": "AgentV-RL reframes reward modeling as a multi-turn, tool-augmented deliberative process.",
@@ -3298,8 +3327,8 @@
   },
   "agreement": {
    "evidence_quote": "agreement between the judge and humans decaying more than 0.05",
-   "generated_at": "2026-12-06T05:21:27-05:00",
-   "input_hash": "3093628d2ceeb703",
+   "generated_at": "2026-12-08T07:20:49-05:00",
+   "input_hash": "a34e97e8e104c397",
    "model": "inkling-2-mini",
    "name": "agreement",
    "prompt_version": "d4",
@@ -3307,13 +3336,14 @@
     "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
     "notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq",
+    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
     "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
     "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
    ],
-   "text": "Agreement is a measure of how closely a judge's scores match human raters, used to trigger re-calibration and to gate promotion.",
+   "text": "Agreement is a metric measuring how closely a judge's scores match human labels, used to check calibration and gate judge adoption.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define agreement as judge-human score match, used for re-calibration triggers and release/promotion gates."
+   "verifier_reason": "Passages repeatedly define agreement as the measure of judge-human match, used for calibration checks and gates."
   },
   "ahe": {
    "generated_at": "2026-12-05T10:31:43-05:00",
@@ -4170,19 +4200,20 @@
   },
   "anchor-set": {
    "evidence_quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
-   "generated_at": "2026-12-06T13:43:04-05:00",
-   "input_hash": "4723df63ddff9e1b",
+   "generated_at": "2026-12-08T07:20:49-05:00",
+   "input_hash": "d1eb17020ac6e72a",
    "model": "inkling-2-mini",
    "name": "anchor set",
    "prompt_version": "d4",
    "source_notes": [
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
-    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
    ],
-   "text": "An anchor set is a frozen, versioned set of inputs, candidate outputs, context, and adjudicated human labels used to run old and candidate judges on identical records.",
+   "text": "An anchor set is a frozen, versioned set of inputs, candidate outputs, context and adjudicated human labels used to compare old and candidate judges and detect drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state it freezes inputs, candidate outputs, context, and adjudicated labels, versioned, with old/candidate judges on identical records."
+   "verifier_reason": "Passages state it freezes inputs, outputs, context and adjudicated labels to compare old/candidate judges and detect drift."
   },
   "anchor-set-calibration": {
    "evidence_quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
@@ -8858,6 +8889,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe calibration as checking/adjusting judges, evaluators, and decision models against human labels or reality, rerun when rubric, model, harness, mappings, or agent behavior change."
+  },
+  "calibration-cadence": {
+   "evidence_quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
+   "generated_at": "2026-12-08T07:21:13-05:00",
+   "input_hash": "a22fe10ac2735740",
+   "model": "inkling-2-mini",
+   "name": "calibration cadence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+   ],
+   "text": "Calibration cadence is the fixed schedule on which the judge is re-run against a human-labeled set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the cadence re-runs the judge against a human-labeled set on a fixed schedule."
   },
   "calibration-drift": {
    "evidence_quote": "Calibration drift, agreement between the judge and humans decaying more than 0.05, triggers immediate re-calibration",
@@ -22842,6 +22888,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states example-based tests have the agent make up its own succeeding examples from internal logic, reversed by property-based tests."
   },
+  "exchange-rate-discipline": {
+   "evidence_quote": "The mechanism is an exchange-rate discipline. When the judge changes, the new ruler grades differently, not uniformly harder",
+   "generated_at": "2026-12-08T07:21:13-05:00",
+   "input_hash": "389d4ad12e623dd6",
+   "model": "inkling-2-mini",
+   "name": "exchange-rate discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+   ],
+   "text": "Exchange-rate discipline is the mechanism for handling judge changes, since the new judge grades differently rather than uniformly harder, so a trend line crossing a judge change is two trends in one line.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the mechanism for judge changes, with uneven grading shifts making trend lines two trends."
+  },
   "execution": {
    "evidence_quote": "the discovery half losing accuracy as the catalog grows while execution and invocation stay intact",
    "generated_at": "2026-12-07T11:21:38-05:00",
@@ -26487,6 +26548,21 @@
    "type": "Dataset",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage places FrontierSWE among evals/benchmarks reporting model trial outcomes."
+  },
+  "frozen-anchor-set": {
+   "evidence_quote": "A frozen anchor set of fifty to a few hundred stable outputs spans the full quality range and works as the eval equivalent of a calibration weight",
+   "generated_at": "2026-12-08T07:21:13-05:00",
+   "input_hash": "173e515af3b2aafb",
+   "model": "inkling-2-mini",
+   "name": "frozen anchor set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+   ],
+   "text": "A frozen anchor set is a small, stable set of fifty to a few hundred outputs spanning the full quality range, used as the eval equivalent of a calibration weight.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a stable set of fifty to a few hundred outputs spanning the full quality range, acting as eval calibration weight."
   },
   "frozen-baseline": {
    "evidence_quote": "stratified sampling of live traffic scored against a frozen baseline",
@@ -32381,20 +32457,21 @@
   },
   "human-labeled-calibration-dataset": {
    "evidence_quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset",
-   "generated_at": "2026-12-07T02:26:26-05:00",
-   "input_hash": "16d2c7402a4e8ace",
+   "generated_at": "2026-12-08T07:20:49-05:00",
+   "input_hash": "3d3d4e341a6eb56a",
    "model": "inkling-2-mini",
    "name": "human-labeled calibration dataset",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
+    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
     "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
    ],
-   "text": "A human-labeled calibration dataset is a set of human-labeled examples used to estimate a judge's sensitivity and specificity and to re-check judge drift.",
+   "text": "A human-labeled calibration dataset is a set of human-labeled examples used to calibrate and check an LLM judge, estimating sensitivity and specificity or measuring agreement.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages say it is used to estimate judge sensitivity and specificity and to re-run the judge on schedule to watch drift."
+   "verifier_reason": "Passages describe it as human-labeled examples used to calibrate/check the judge, estimating sensitivity/specificity or measuring agreement."
   },
   "human-labeled-examples": {
    "evidence_quote": "validation against 50-100 human-labeled examples",
@@ -32441,6 +32518,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage says an LLM judge is calibrated against human-labeled ground truth, built as a labeled reference set from real production outputs."
+  },
+  "human-labeled-set": {
+   "evidence_quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
+   "generated_at": "2026-12-08T07:21:33-05:00",
+   "input_hash": "855746c5c1dbe8a4",
+   "model": "inkling-2-mini",
+   "name": "human-labeled set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+   ],
+   "text": "A human-labeled set is a labeled set used to re-run the judge on a fixed schedule.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule."
   },
   "human-labels": {
    "evidence_quote": "A production faithfulness judge is calibrated against human labels",
@@ -35475,6 +35567,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a fully-qualified judge record required as a first-class eval column, listing model ID/snapshot, temperature, decoding parameters, rubric hash, and few-shot examples."
   },
+  "judge-migration-protocol": {
+   "evidence_quote": "a judge-migration protocol re-scores the whole anchor set with old and new judges",
+   "generated_at": "2026-12-08T07:21:33-05:00",
+   "input_hash": "6ccfab2ce1fcfdd2",
+   "model": "inkling-2-mini",
+   "name": "judge-migration protocol",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+   ],
+   "text": "A judge-migration protocol re-scores the whole anchor set with old and new judges to measure the mapping between their score vectors.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it re-scores the whole anchor set with old and new judges, yielding the measured mapping."
+  },
   "judge-models": {
    "evidence_quote": "Judge models should be treated as versioned dependencies. Pin every judge model to a specific version.",
    "generated_at": "2026-12-05T08:37:46-05:00",
@@ -36826,6 +36933,20 @@
    "type": "Method",
    "verdict": "not_a_definition",
    "verifier_reason": "Passages report a specific benchmark score and cost for LATS; they do not explain what LATS is beyond being a tree-search agent."
+  },
+  "launch-checklist": {
+   "generated_at": "2026-12-08T07:21:33-05:00",
+   "input_hash": "c707ad2b7f2324f0",
+   "model": "inkling-2-mini",
+   "name": "launch checklist",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "launch-day-baselines": {
    "evidence_quote": "deployment-time tuning and launch-day baselines are one-time events, while monitor-detect-recommend-approve and re-baseline are ongoing",
@@ -41485,6 +41606,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states completion requires old dependency removal and that half-finished migrations confuse agents; replacement/old-approach framing is implied."
   },
+  "migration-protocol": {
+   "evidence_quote": "Re-score the entire frozen anchor set with both the old judge and the new one.",
+   "generated_at": "2026-12-08T07:21:33-05:00",
+   "input_hash": "e2d0fad9657f8baa",
+   "model": "inkling-2-mini",
+   "name": "migration protocol",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+   ],
+   "text": "A migration protocol for judge changes re-scores the entire frozen anchor set with both the old judge and the new one.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says judge changes need a migration protocol that re-scores the entire frozen anchor set with old and new judges."
+  },
   "milestone-boundaries": {
    "evidence_quote": "Milestone boundaries (approvals, external mutations, incident handoffs) should therefore rebuild state from durable typed checkpoints plus selected source events",
    "generated_at": "2026-12-06T02:39:55-05:00",
@@ -44217,6 +44353,34 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes a dense Wikipedia index accessed by a neural retriever paired with a parametric seq2seq model to supply external-memory/factual knowledge."
+  },
+  "neutral-infrastructure": {
+   "generated_at": "2026-12-08T07:21:53-05:00",
+   "input_hash": "43966b34d4699dec",
+   "model": "inkling-2-mini",
+   "name": "neutral infrastructure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "neutral-oracle": {
+   "generated_at": "2026-12-08T07:21:53-05:00",
+   "input_hash": "7a03c6e7e78ea504",
+   "model": "inkling-2-mini",
+   "name": "neutral oracle",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "neutralized-benchmark": {
    "generated_at": "2026-12-04T15:13:34-05:00",
@@ -47117,6 +47281,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage states pairwise accuracy exposes the gap that single-label F1 hides."
+  },
+  "pairwise-comparisons": {
+   "evidence_quote": "In pairwise comparisons, simply swapping presentation order can move accuracy by more than ten points.",
+   "generated_at": "2026-12-08T07:21:53-05:00",
+   "input_hash": "ffe86745521fea08",
+   "model": "inkling-2-mini",
+   "name": "pairwise comparisons",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+   ],
+   "text": "Pairwise comparisons are comparisons in which swapping candidate presentation order can move accuracy by more than ten points.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states that swapping candidate presentation order in pairwise comparisons can move accuracy by more than ten points."
   },
   "pairwise-judge": {
    "evidence_quote": "measure realism with the pairwise judge",
@@ -50729,6 +50908,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "production-gate": {
+   "evidence_quote": "the production gate is not only a three-number check, it is a pinned three-number check with a frozen anchor set",
+   "generated_at": "2026-12-08T07:21:53-05:00",
+   "input_hash": "67830c91e88bb0d8",
+   "model": "inkling-2-mini",
+   "name": "production gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+   ],
+   "text": "A production gate is a pinned three-number check with a frozen anchor set, a recorded judge identity on every score, and a migration protocol with an anchor-set delta before any new judge goes live.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines the production gate as a pinned three-number check with frozen anchor set, recorded judge identity, and migration protocol with anchor-set delta."
   },
   "production-interaction-set": {
    "evidence_quote": "applies a unanimous-agreement ensemble of curation judges to a 13.8K-example production interaction set",
@@ -75068,5 +75262,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T06:25:03-05:00"
+ "updated_at": "2026-12-08T07:22:13-05:00"
 }
