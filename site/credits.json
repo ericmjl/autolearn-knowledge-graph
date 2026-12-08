@@ -1665,6 +1665,13 @@
   "publication": "Metix AI",
   "date": "2026-06-02"
  },
+ "pre-warm-sandboxes-openai-api": {
+  "title": "Pre-warm sandboxes | OpenAI API",
+  "url": "https://developers.openai.com/api/docs/guides/agents-api/environments/prewarmed",
+  "authors": "",
+  "publication": "developers.openai.com",
+  "date": ""
+ },
  "proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via": {
   "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
   "url": "https://arxiv.org/html/2611.37159v1",
