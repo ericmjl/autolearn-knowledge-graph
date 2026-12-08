@@ -3191,6 +3191,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states sliding-window policy packs keep per-agent aggregate state to detect structuring."
   },
+  "agnost": {
+   "generated_at": "2026-12-07T21:26:34-05:00",
+   "input_hash": "c6ac804954e44be4",
+   "model": "inkling-2-mini",
+   "name": "Agnost",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "agnost-ai": {
+   "evidence_quote": "Agnost AI lays out the online-to-offline loop for agent evals",
+   "generated_at": "2026-12-07T21:26:34-05:00",
+   "input_hash": "894790dba322e1b2",
+   "model": "inkling-2-mini",
+   "name": "Agnost AI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests"
+   ],
+   "text": "Agnost AI is an organization that lays out the online-to-offline loop for agent evals.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Agnost AI lays out the online-to-offline loop for agent evals and describes that loop."
+  },
   "agreement": {
    "evidence_quote": "agreement between the judge and humans decaying more than 0.05",
    "generated_at": "2026-12-06T05:21:27-05:00",
@@ -9233,6 +9262,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it is a method where cheaper judges go first, stronger ones only when needed, with statistical guarantee of agreement with human raters."
   },
+  "case-file": {
+   "evidence_quote": "the case file holds the exact user request, the tool fixture with the retrieved policy version, the expected behavior, the failure type, and the regression split",
+   "generated_at": "2026-12-07T21:26:34-05:00",
+   "input_hash": "75d767ae4c25cbd8",
+   "model": "inkling-2-mini",
+   "name": "case file",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "A case file is a record that holds the exact user request, the tool fixture with the retrieved policy version, the expected behavior, the failure type, and the regression split.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists exactly the fields the definition says the case file holds."
+  },
   "case-passes": {
    "generated_at": "2026-12-04T13:42:59-05:00",
    "input_hash": "872bb4b27c03eaaf",
@@ -13253,6 +13297,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines confirmations as consecutive negative verdicts from a small judge; two route to the frontier model."
+  },
+  "confirmed-failures": {
+   "evidence_quote": "confirmed failures feed back into the offline dataset",
+   "generated_at": "2026-12-07T21:26:34-05:00",
+   "input_hash": "424d3b7d4f385c6f",
+   "model": "inkling-2-mini",
+   "name": "confirmed failures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "Confirmed failures are production failures that feed back into the offline dataset, where the offline run guards against the same failure.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says confirmed failures feed back into the offline dataset and the offline run guards against the same failure."
   },
   "conflict-detection-problem": {
    "evidence_quote": "MADAM-RAG attacks the conflict-detection problem, not the source-verification problem",
@@ -21418,6 +21477,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines the eval brief as eight questions before a wider autonomy boundary, listing responsibility, proof of done, must-not, test cases, graders, run quality, economics, release rule."
   },
+  "eval-case": {
+   "evidence_quote": "freeze it as an eval case with the expected behavior written down",
+   "generated_at": "2026-12-07T21:26:59-05:00",
+   "input_hash": "b6d0be8ddabdcc67",
+   "model": "inkling-2-mini",
+   "name": "eval case",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests"
+   ],
+   "text": "An eval case is a frozen production failure, saved with the exact evidence the agent had at the time and the expected behavior written down, that is replayed against a baseline and a candidate fix.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says production failures are saved with exact evidence, frozen as eval cases with expected behavior, and replayed against baseline and candidate fix."
+  },
   "eval-drift": {
    "generated_at": "2026-12-05T02:43:41-05:00",
    "input_hash": "780ec976c8aa2a7e",
@@ -22441,6 +22515,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports end-to-end exfiltration success rates for computer-use agents up to 85%."
+  },
+  "expected-behavior": {
+   "evidence_quote": "once human reviewers agree on the expected behavior",
+   "generated_at": "2026-12-07T21:26:59-05:00",
+   "input_hash": "152c518f2364bafa",
+   "model": "inkling-2-mini",
+   "name": "expected behavior",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests"
+   ],
+   "text": "Expected behavior is the behavior written down for a frozen eval case and agreed by human reviewers before the failure is added to the regression suite.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says expected behavior is written down for the frozen eval case and human reviewers agree on it before adding the failure to the regression suite."
   },
   "experiment": {
    "evidence_quote": "a procedure carried out in order to test a hypothesis",
@@ -24632,6 +24721,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "fixture-contract": {
+   "generated_at": "2026-12-07T21:27:20-05:00",
+   "input_hash": "86f11a1a29d9a977",
+   "model": "inkling-2-mini",
+   "name": "fixture contract",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "flagged-traces": {
    "evidence_quote": "Ari investigations into flagged traces",
    "generated_at": "2026-12-07T10:20:13-05:00",
@@ -26087,6 +26190,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages define it as re-scoring a fixed sample of prepared inputs with today's judge/config to catch drift."
+  },
+  "frozen-reproducible-case": {
+   "evidence_quote": "a frozen, reproducible case and reviewer agreement",
+   "generated_at": "2026-12-07T21:27:20-05:00",
+   "input_hash": "e7b9ede476ac86c1",
+   "model": "inkling-2-mini",
+   "name": "frozen, reproducible case",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "A frozen, reproducible case is the first of two gates for promoting a production failure into the regression suite.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states promoting a production failure into the regression suite takes two gates, with the frozen, reproducible case as the first."
   },
   "frozen-subset": {
    "evidence_quote": "A scheduled sentinel job re-runs the frozen subset even when no commit happened",
@@ -29910,6 +30028,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "harness-levers": {
+   "evidence_quote": "the harness levers decide what the compaction call costs and how much of the session arrives before the trigger fires",
+   "generated_at": "2026-12-07T21:27:20-05:00",
+   "input_hash": "a5b09ecd290d2a3e",
+   "model": "inkling-2-mini",
+   "name": "harness levers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean"
+   ],
+   "text": "Harness levers decide what a compaction call costs and how much of the session arrives before the trigger fires.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says harness levers decide what the compaction call costs and how much of the session arrives before the trigger fires."
+  },
   "harness-optimization": {
    "evidence_quote": "Harness optimization is gated by held-out evaluation, not by the checks the harness itself runs.",
    "generated_at": "2026-12-04T14:36:15-05:00",
@@ -30263,6 +30396,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage reports HealthBench self-praise scores on HealthBench, indicating it is used to report self-praise scores."
+  },
+  "healthy-controls": {
+   "evidence_quote": "healthy controls using the same tools and decision path",
+   "generated_at": "2026-12-07T21:27:20-05:00",
+   "input_hash": "ef028af3111bce17",
+   "model": "inkling-2-mini",
+   "name": "healthy controls",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests"
+   ],
+   "text": "Healthy controls are cases using the same tools and decision path, selected alongside incidents, similar failures and edge cases.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines healthy controls as cases using the same tools and decision path, selected alongside incidents, similar failures and edge cases."
   },
   "held-out-cases": {
    "evidence_quote": "Held-out cases are finite inventory, not a renewable service: every exposure spends one",
@@ -41277,6 +41425,37 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "mocked-replay": {
+   "evidence_quote": "Mocked replay must validate the query, not just return old answers.",
+   "generated_at": "2026-12-07T21:27:39-05:00",
+   "input_hash": "e9d46c8432dfa9a6",
+   "model": "inkling-2-mini",
+   "name": "mocked replay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests"
+   ],
+   "text": "Mocked replay is a technique for replaying saved failures with side-effecting tools mocked; it must validate the query, not just return old answers.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states mocked replay must validate the query, not just return old answers, in context of replaying saved failures with tools mocked."
+  },
+  "mocks": {
+   "candidate": "Mocks are test doubles for tools that validate the expected inputs and fail on unrecognized operations, so a candidate cannot pass behind a stale recorded answer.",
+   "evidence_quote": "Mocks validate the expected inputs and fail on unrecognized operations",
+   "generated_at": "2026-12-07T21:27:39-05:00",
+   "input_hash": "7c5c693a07459b0c",
+   "model": "inkling-2-mini",
+   "name": "Mocks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage supports validation/failure behavior, but does not say mocks are 'test doubles'; that specific category is not stated."
+  },
   "modal": {
    "evidence_quote": "Layer 3 managed platforms (Modal, Northflank, Daytona) trade control for velocity",
    "generated_at": "2026-12-05T04:31:57-05:00",
@@ -43874,6 +44053,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "offline-dataset": {
+   "evidence_quote": "confirmed failures feed back into the offline dataset",
+   "generated_at": "2026-12-07T21:27:39-05:00",
+   "input_hash": "551514d7e2f9169a",
+   "model": "inkling-2-mini",
+   "name": "offline dataset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "The offline dataset is where confirmed failures feed back in, so an offline run guards against the same failure after an online score drops or a user complains.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states confirmed failures feed back into the offline dataset and the offline run guards against the same failure after online score drop or complaint."
+  },
   "offline-evals": {
    "evidence_quote": "Offline evals run the app on a fixed set before release and answer whether a change broke known behavior",
    "generated_at": "2026-12-04T17:36:04-05:00",
@@ -44355,6 +44549,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states CodeShield runs online static analysis to stop insecure code from coding agents."
+  },
+  "online-to-offline-loop": {
+   "evidence_quote": "save each production failure with the exact evidence the agent had at the time",
+   "generated_at": "2026-12-07T21:27:39-05:00",
+   "input_hash": "3fa8abb5488915ad",
+   "model": "inkling-2-mini",
+   "name": "online-to-offline loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests"
+   ],
+   "text": "The online-to-offline loop for agent evals saves each production failure with the exact evidence the agent had, freezes it as an eval case, replays it against the baseline and a candidate fix, then adds the confirmed failure to the regression suite once human reviewers agree.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the loop: save failure with evidence, freeze as eval case, replay against baseline and candidate fix, add to regression suite after human agreement."
   },
   "onset": {
    "evidence_quote": "Many failures of language models begin at a specific token, the onset.",
@@ -47365,6 +47574,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as one boundary ceiling on tokens, money, wall-clock and tool calls drawn from by retries, fallbacks and sub-agents."
   },
+  "per-task-threshold": {
+   "evidence_quote": "per-task thresholds decide when to compact",
+   "generated_at": "2026-12-07T21:28:24-05:00",
+   "input_hash": "a66a812055990e13",
+   "model": "inkling-2-mini",
+   "name": "per-task threshold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean"
+   ],
+   "text": "A per-task threshold decides when to compact, while harness levers decide what the compaction call costs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states per-task thresholds decide when to compact, with harness levers deciding compaction call cost."
+  },
   "per-task-type-thresholds": {
    "evidence_quote": "Per-task-type thresholds, not one global cutoff",
    "generated_at": "2026-12-04T17:41:28-05:00",
@@ -49651,6 +49875,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists it as a drift-dashboard measure for candidates with similar offline scores, riding alongside the pass rate."
   },
+  "production-finding": {
+   "generated_at": "2026-12-07T21:28:24-05:00",
+   "input_hash": "314086eee4417ced",
+   "model": "inkling-2-mini",
+   "name": "production finding",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "production-interaction-set": {
    "evidence_quote": "applies a unanimous-agreement ensemble of curation judges to a 13.8K-example production interaction set",
    "generated_at": "2026-12-05T01:42:12-05:00",
@@ -50684,6 +50922,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state provenance authenticates the source/case origin without pricing truth; one passage notes cases carry provenance."
+  },
+  "provenance-and-redaction-record": {
+   "generated_at": "2026-12-07T21:28:24-05:00",
+   "input_hash": "761d1b676bd2b4ba",
+   "model": "inkling-2-mini",
+   "name": "provenance and redaction record",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "provenance-attestation": {
    "evidence_quote": "Provenance attestation hardens RAG against forged and invisible poison, but it cannot catch an insider who edits an existing document in place.",
@@ -54252,19 +54504,20 @@
    "verifier_reason": "Passage says keep archived slice and re-run it quarterly as a regression canary."
   },
   "regression-cases": {
-   "evidence_quote": "production failures get captured into regression cases",
-   "generated_at": "2026-12-05T00:34:58-05:00",
-   "input_hash": "8bd42886e64a9cf4",
+   "evidence_quote": "A regression case starts from the failing trace, not the transcript alone.",
+   "generated_at": "2026-12-07T21:26:08-05:00",
+   "input_hash": "e625fc160ee9062e",
    "model": "inkling-2-mini",
    "name": "regression cases",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests",
     "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent"
    ],
-   "text": "Regression cases are cases captured from production failures.",
+   "text": "A regression case is a captured production failure used to check behavior; it starts from the failing trace, not the transcript alone.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states production failures get captured into regression cases."
+   "verifier_reason": "Passages state production failures are captured into regression cases and that a case starts from the failing trace, not the transcript alone."
   },
   "regression-check": {
    "evidence_quote": "it stops measuring generalization and becomes at best a regression check",
@@ -54361,18 +54614,19 @@
   },
   "regression-set": {
    "evidence_quote": "Every change passes quality gates on a fixed regression set.",
-   "generated_at": "2026-12-05T17:37:26-05:00",
-   "input_hash": "c20635910945aca4",
+   "generated_at": "2026-12-07T21:26:08-05:00",
+   "input_hash": "24f017d544fc5806",
    "model": "inkling-2-mini",
    "name": "regression set",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-how-to-evaluate-an-ai-agent-before-production"
+    "notes-on-how-to-evaluate-an-ai-agent-before-production",
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests"
    ],
-   "text": "A regression set is a fixed set used for quality gates before every prompt, model, engine, tool, or retrieval change, and it only grows.",
+   "text": "A regression set is a fixed set of cases that changes pass quality gates against, and it grows as confirmed failures are added with provenance and redaction records.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says a fixed regression set gates every prompt/model/engine/tool/retrieval change and only grows."
+   "verifier_reason": "Passages say changes pass quality gates on a fixed regression set, which only grows as confirmed failures are added with provenance and redaction records."
   },
   "regression-set-refreshes": {
    "evidence_quote": "regression-set refreshes that preserve a hidden holdout",
@@ -55059,6 +55313,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as the boundary enabling same eval re-runs with different prompts/affordances to separate model vs harness weakness."
+  },
+  "reproducible-environment": {
+   "evidence_quote": "A regression case also needs a reproducible environment",
+   "generated_at": "2026-12-07T21:28:24-05:00",
+   "input_hash": "79e2cc8b57cd63e6",
+   "model": "inkling-2-mini",
+   "name": "reproducible environment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests"
+   ],
+   "text": "A reproducible environment is what a regression case needs, alongside an assertion that expresses the failure precisely.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a regression case needs a reproducible environment and an assertion expressing the failure precisely."
   },
   "request-level-safeguards": {
    "evidence_quote": "request-level safeguards (model behavior, classifiers, API controls)",
@@ -55913,6 +56182,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says review windows scale with page type, including pricing pages every 7 to 30 days and architecture principles every 6 to 18 months."
+  },
+  "reviewer-agreement": {
+   "evidence_quote": "reviewer agreement on the expected behavior before the candidate output is shown",
+   "generated_at": "2026-12-07T21:28:46-05:00",
+   "input_hash": "38109f8e219f1dc4",
+   "model": "inkling-2-mini",
+   "name": "reviewer agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "Reviewer agreement is agreement on the expected behavior before the candidate output is shown, used as a gate when promoting a production failure into the regression suite.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states reviewer agreement on expected behavior before candidate output is shown, one of two gates for promoting a production failure into the regression suite."
   },
   "reward-function": {
    "evidence_quote": "automatically check which are more successful via a reward function",
@@ -58355,18 +58639,19 @@
   },
   "selection": {
    "evidence_quote": "The binding constraint in agentic search is selection, not generation.",
-   "generated_at": "2026-12-05T16:40:52-05:00",
-   "input_hash": "0becf090ac378db1",
+   "generated_at": "2026-12-07T21:26:08-05:00",
+   "input_hash": "9c51cdc5470fb067",
    "model": "inkling-2-mini",
    "name": "selection",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-turn-production-ai-agent-failures-into-regression-tests",
     "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21"
    ],
-   "text": "Selection is the binding constraint in agentic search, not generation: correct answers are often present in the pool but not selected.",
+   "text": "Selection is the choice of cases or candidates: in agentic search it is the binding constraint rather than generation, and in regression-case building it covers incident, similar failures, edge cases, and healthy controls.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states selection, not generation, is the binding constraint; correct answers are present but not selected."
+   "verifier_reason": "Passages state selection is the binding constraint in agentic search and covers incident, similar failures, edge cases, and healthy controls."
   },
   "selection-regret": {
    "evidence_quote": "a 14-point selection regret between the judge and an oracle over the final candidate pool",
@@ -62616,6 +62901,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines stale-plan execution as arguments deriving from an earlier requirement, defeating freshness-only authorization."
+  },
+  "stale-recorded-answer": {
+   "generated_at": "2026-12-07T21:28:46-05:00",
+   "input_hash": "8b75e3f223ffeb7e",
+   "model": "inkling-2-mini",
+   "name": "stale recorded answer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "stale-retrieval-rate": {
    "evidence_quote": "stale retrieval rate (fraction of live queries returning a document whose embedding predates its latest update)",
@@ -73525,5 +73824,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T20:27:19-05:00"
+ "updated_at": "2026-12-07T21:29:05-05:00"
 }

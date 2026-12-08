@@ -12576,7 +12576,9 @@
   "regression-cases": {
    "name": "regression cases",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "regression case"
+   ],
    "status": "auto"
   },
   "wider-autonomy-boundary": {
@@ -29176,6 +29178,114 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "agnost-ai": {
+   "name": "Agnost AI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-to-offline-loop": {
+   "name": "online-to-offline loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reproducible-environment": {
+   "name": "reproducible environment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-case": {
+   "name": "eval case",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expected-behavior": {
+   "name": "expected behavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "healthy-controls": {
+   "name": "healthy controls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mocked-replay": {
+   "name": "mocked replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-reproducible-case": {
+   "name": "frozen, reproducible case",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reviewer-agreement": {
+   "name": "reviewer agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agnost": {
+   "name": "Agnost",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "case-file": {
+   "name": "case file",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mocks": {
+   "name": "Mocks",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-recorded-answer": {
+   "name": "stale recorded answer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confirmed-failures": {
+   "name": "confirmed failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-dataset": {
+   "name": "offline dataset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixture-contract": {
+   "name": "fixture contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-and-redaction-record": {
+   "name": "provenance and redaction record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-finding": {
+   "name": "production finding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -41531,6 +41641,76 @@
    "string": 0.783,
    "cosine": 0.661,
    "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reproducible environment",
+   "b": "replayable environment",
+   "b_id": "replayable-environment",
+   "string": 0.783,
+   "cosine": 0.808,
+   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "eval case",
+   "b": "eval set",
+   "b_id": "eval-set",
+   "string": 0.824,
+   "cosine": 0.823,
+   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "healthy controls",
+   "b": "quality controls",
+   "b_id": "quality-controls",
+   "string": 0.8,
+   "cosine": 0.828,
+   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reviewer agreement",
+   "b": "verifier agreement",
+   "b_id": "verifier-agreement",
+   "string": 0.778,
+   "cosine": 0.796,
+   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agnost",
+   "b": "Agnost AI",
+   "b_id": "agnost-ai",
+   "string": 0.8,
+   "cosine": 0.911,
+   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "offline dataset",
+   "b": "fixed dataset",
+   "b_id": "fixed-dataset",
+   "string": 0.786,
+   "cosine": 0.744,
+   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production finding",
+   "b": "production monitoring",
+   "b_id": "production-monitoring",
+   "string": 0.769,
+   "cosine": 0.812,
+   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

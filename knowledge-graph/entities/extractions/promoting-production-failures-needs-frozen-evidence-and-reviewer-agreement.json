@@ -1,0 +1,128 @@
+{
+ "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8c7a4a4ad848cd43",
+ "extracted_at": "2026-12-07T21:13:43-05:00",
+ "prompt_tokens": 1331,
+ "completion_tokens": 5850,
+ "reasoning_tokens": 5002,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 166.5,
+ "completion_tokens_all": 5850,
+ "entities": [
+  {
+   "name": "regression suite",
+   "type": "Concept",
+   "quote": "Promoting a production failure into the regression suite takes two gates"
+  },
+  {
+   "name": "frozen, reproducible case",
+   "type": "Concept",
+   "quote": "a frozen, reproducible case and reviewer agreement"
+  },
+  {
+   "name": "reviewer agreement",
+   "type": "Concept",
+   "quote": "reviewer agreement on the expected behavior before the candidate output is shown"
+  },
+  {
+   "name": "Agnost",
+   "type": "Organization",
+   "quote": "In the Agnost source, the case file holds the exact user request"
+  },
+  {
+   "name": "case file",
+   "type": "Concept",
+   "quote": "the case file holds the exact user request, the tool fixture with the retrieved policy version"
+  },
+  {
+   "name": "Mocks",
+   "type": "Tool",
+   "quote": "Mocks validate the expected inputs and fail on unrecognized operations"
+  },
+  {
+   "name": "stale recorded answer",
+   "type": "Concept",
+   "quote": "cannot pass behind a stale recorded answer"
+  },
+  {
+   "name": "confirmed failures",
+   "type": "Concept",
+   "quote": "confirmed failures feed back into the offline dataset"
+  },
+  {
+   "name": "offline dataset",
+   "type": "Dataset",
+   "quote": "confirmed failures feed back into the offline dataset"
+  },
+  {
+   "name": "fixture contract",
+   "type": "Concept",
+   "quote": "with the same fixture contract"
+  },
+  {
+   "name": "provenance and redaction record",
+   "type": "Concept",
+   "quote": "with its provenance and redaction record"
+  },
+  {
+   "name": "production finding",
+   "type": "Concept",
+   "quote": "linked to the production finding and to the pull request that introduced the fix"
+  }
+ ],
+ "relations": [
+  {
+   "source": "regression suite",
+   "relation": "depends_on",
+   "target": "frozen, reproducible case",
+   "quote": "Promoting a production failure into the regression suite takes two gates: a frozen, reproducible case and reviewer agreement on the expected behavior before the candidate output is shown.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists a frozen, reproducible case as a gate for entering the regression suite."
+  },
+  {
+   "source": "regression suite",
+   "relation": "depends_on",
+   "target": "reviewer agreement",
+   "quote": "Promoting a production failure into the regression suite takes two gates: a frozen, reproducible case and reviewer agreement on the expected behavior before the candidate output is shown.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists reviewer agreement as a gate for entering the regression suite."
+  },
+  {
+   "source": "case file",
+   "relation": "part_of",
+   "target": "Agnost",
+   "quote": "In the Agnost source, the case file holds the exact user request, the tool fixture with the retrieved policy version, the expected behavior, the failure type, and the regression split.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the case file inside the Agnost source."
+  },
+  {
+   "source": "Mocks",
+   "relation": "contrasts_with",
+   "target": "stale recorded answer",
+   "quote": "Mocks validate the expected inputs and fail on unrecognized operations, so a candidate that re-queries the tool cannot pass behind a stale recorded answer.",
+   "verifier": "supported",
+   "verifier_reason": "Mocks are set against stale recorded answers by failing unrecognized re-queries."
+  },
+  {
+   "source": "confirmed failures",
+   "relation": "part_of",
+   "target": "offline dataset",
+   "quote": "confirmed failures feed back into the offline dataset",
+   "verifier": "supported",
+   "verifier_reason": "Quote says confirmed failures feed back into the offline dataset."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

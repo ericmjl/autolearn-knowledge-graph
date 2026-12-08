@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "476244637ed58c64",
+ "extracted_at": "2026-12-07T21:12:59-05:00",
+ "prompt_tokens": 1645,
+ "completion_tokens": 3896,
+ "reasoning_tokens": 3109,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 123.1,
+ "completion_tokens_all": 3896,
+ "entities": [
+  {
+   "name": "Agnost AI",
+   "type": "Organization",
+   "quote": "Agnost AI lays out the online-to-offline loop for agent evals"
+  },
+  {
+   "name": "online-to-offline loop",
+   "type": "Concept",
+   "quote": "Agnost AI lays out the online-to-offline loop for agent evals"
+  },
+  {
+   "name": "regression case",
+   "type": "Concept",
+   "quote": "A regression case starts from the failing trace, not the transcript alone."
+  },
+  {
+   "name": "reproducible environment",
+   "type": "Concept",
+   "quote": "A regression case also needs a reproducible environment and an assertion that expresses the failure precisely."
+  },
+  {
+   "name": "eval case",
+   "type": "Concept",
+   "quote": "freeze it as an eval case with the expected behavior written down"
+  },
+  {
+   "name": "expected behavior",
+   "type": "Concept",
+   "quote": "freeze it as an eval case with the expected behavior written down"
+  },
+  {
+   "name": "selection",
+   "type": "Concept",
+   "quote": "Selection covers incident, similar failures, edge cases, and healthy controls."
+  },
+  {
+   "name": "healthy controls",
+   "type": "Concept",
+   "quote": "Selection covers incident, similar failures, edge cases, and healthy controls."
+  },
+  {
+   "name": "regression set",
+   "type": "Concept",
+   "quote": "add the case to the regression set with its provenance and redaction record"
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "add the case to the regression set with its provenance and redaction record"
+  },
+  {
+   "name": "mocked replay",
+   "type": "Method",
+   "quote": "Mocked replay must validate the query, not just return old answers."
+  }
+ ],
+ "relations": [
+  {
+   "source": "online-to-offline loop",
+   "relation": "proposed_by",
+   "target": "Agnost AI",
+   "quote": "Agnost AI lays out the online-to-offline loop for agent evals",
+   "verifier": "supported",
+   "verifier_reason": "Agnost AI lays out the loop, indicating introduction/proposal."
+  },
+  {
+   "source": "regression case",
+   "relation": "depends_on",
+   "target": "reproducible environment",
+   "quote": "A regression case also needs a reproducible environment and an assertion that expresses the failure precisely.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says a regression case needs a reproducible environment."
+  },
+  {
+   "source": "healthy controls",
+   "relation": "part_of",
+   "target": "selection",
+   "quote": "Selection covers incident, similar failures, edge cases, and healthy controls.",
+   "verifier": "supported",
+   "verifier_reason": "Selection covers healthy controls, placing them within selection."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "eval case",
+   "relation": "depends_on",
+   "target": "expected behavior",
+   "quote": "freeze it as an eval case with the expected behavior written down",
+   "verifier": "co_mention",
+   "verifier_reason": "Expected behavior is mentioned alongside the eval case, not as a dependency."
+  },
+  {
+   "source": "regression set",
+   "relation": "uses",
+   "target": "provenance",
+   "quote": "add the case to the regression set with its provenance and redaction record",
+   "verifier": "co_mention",
+   "verifier_reason": "Provenance is recorded with the case, not used by the regression set."
+  }
+ ]
+}

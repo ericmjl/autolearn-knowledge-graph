@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 984,
+ "completion_tokens": 760,
+ "reasoning_tokens": 559,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.9,
+ "completion_tokens_all": 760,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "online-to-offline loop",
+   "relation": "proposed_by",
+   "target": "Agnost AI",
+   "verdict": "supported",
+   "reason": "Agnost AI lays out the loop, indicating introduction/proposal."
+  },
+  {
+   "id": 1,
+   "source": "regression case",
+   "relation": "depends_on",
+   "target": "reproducible environment",
+   "verdict": "supported",
+   "reason": "Quote explicitly says a regression case needs a reproducible environment."
+  },
+  {
+   "id": 2,
+   "source": "eval case",
+   "relation": "depends_on",
+   "target": "expected behavior",
+   "verdict": "co_mention",
+   "reason": "Expected behavior is mentioned alongside the eval case, not as a dependency."
+  },
+  {
+   "id": 3,
+   "source": "healthy controls",
+   "relation": "part_of",
+   "target": "selection",
+   "verdict": "supported",
+   "reason": "Selection covers healthy controls, placing them within selection."
+  },
+  {
+   "id": 4,
+   "source": "regression set",
+   "relation": "uses",
+   "target": "provenance",
+   "verdict": "co_mention",
+   "reason": "Provenance is recorded with the case, not used by the regression set."
+  }
+ ]
+}

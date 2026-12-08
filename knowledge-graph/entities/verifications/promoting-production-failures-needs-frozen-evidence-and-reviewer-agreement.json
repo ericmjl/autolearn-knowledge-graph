@@ -1,0 +1,54 @@
+{
+ "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1053,
+ "completion_tokens": 1060,
+ "reasoning_tokens": 859,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.2,
+ "completion_tokens_all": 1060,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "regression suite",
+   "relation": "depends_on",
+   "target": "frozen, reproducible case",
+   "verdict": "supported",
+   "reason": "Quote lists a frozen, reproducible case as a gate for entering the regression suite."
+  },
+  {
+   "id": 1,
+   "source": "regression suite",
+   "relation": "depends_on",
+   "target": "reviewer agreement",
+   "verdict": "supported",
+   "reason": "Quote lists reviewer agreement as a gate for entering the regression suite."
+  },
+  {
+   "id": 2,
+   "source": "case file",
+   "relation": "part_of",
+   "target": "Agnost",
+   "verdict": "supported",
+   "reason": "Quote places the case file inside the Agnost source."
+  },
+  {
+   "id": 3,
+   "source": "Mocks",
+   "relation": "contrasts_with",
+   "target": "stale recorded answer",
+   "verdict": "supported",
+   "reason": "Mocks are set against stale recorded answers by failing unrecognized re-queries."
+  },
+  {
+   "id": 4,
+   "source": "confirmed failures",
+   "relation": "part_of",
+   "target": "offline dataset",
+   "verdict": "supported",
+   "reason": "Quote says confirmed failures feed back into the offline dataset."
+  }
+ ]
+}

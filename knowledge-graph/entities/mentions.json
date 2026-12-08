@@ -12651,7 +12651,7 @@
   "type": "Concept",
   "quote": "the compaction_threshold and compaction_model knobs shift the trigger",
   "id": "compaction_threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12660,7 +12660,7 @@
   "type": "Concept",
   "quote": "the compaction_threshold and compaction_model knobs shift the trigger",
   "id": "compaction_model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12669,7 +12669,7 @@
   "type": "Concept",
   "quote": "max_tool_result_tokens and max_old_tool_call_tokens cap oversized tool results",
   "id": "max_tool_result_tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12678,7 +12678,7 @@
   "type": "Concept",
   "quote": "max_tool_result_tokens and max_old_tool_call_tokens cap oversized tool results",
   "id": "max_old_tool_call_tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12696,7 +12696,7 @@
   "type": "Concept",
   "quote": "the context gauge and the /context header turn the trigger into a visible signal",
   "id": "context-gauge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12705,7 +12705,7 @@
   "type": "Concept",
   "quote": "the context gauge and the /context header turn the trigger into a visible signal",
   "id": "context-header",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12714,7 +12714,7 @@
   "type": "Metric",
   "quote": "the running /cost figure is the honest accounting of what a summarized window actually bought",
   "id": "cost-figure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12723,7 +12723,7 @@
   "type": "Concept",
   "quote": "per-task thresholds decide when to compact, while the harness levers decide what the compaction call costs",
   "id": "per-task-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12732,7 +12732,7 @@
   "type": "Concept",
   "quote": "per-task thresholds decide when to compact, while the harness levers decide what the compaction call costs",
   "id": "harness-levers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
@@ -12741,7 +12741,7 @@
   "type": "Concept",
   "quote": "because the harm concentrates at the compaction discontinuity",
   "id": "compaction-discontinuity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -38085,7 +38085,7 @@
   "type": "Concept",
   "quote": "Session cost tracking is monotonic across compaction.",
   "id": "session-cost-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-context-compaction",
@@ -50004,6 +50004,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "Agnost AI",
+  "type": "Organization",
+  "quote": "Agnost AI lays out the online-to-offline loop for agent evals",
+  "id": "agnost-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "online-to-offline loop",
+  "type": "Concept",
+  "quote": "Agnost AI lays out the online-to-offline loop for agent evals",
+  "id": "online-to-offline-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "regression case",
+  "type": "Concept",
+  "quote": "A regression case starts from the failing trace, not the transcript alone.",
+  "id": "regression-cases",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "reproducible environment",
+  "type": "Concept",
+  "quote": "A regression case also needs a reproducible environment and an assertion that expresses the failure precisely.",
+  "id": "reproducible-environment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "eval case",
+  "type": "Concept",
+  "quote": "freeze it as an eval case with the expected behavior written down",
+  "id": "eval-case",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "expected behavior",
+  "type": "Concept",
+  "quote": "freeze it as an eval case with the expected behavior written down",
+  "id": "expected-behavior",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "selection",
+  "type": "Concept",
+  "quote": "Selection covers incident, similar failures, edge cases, and healthy controls.",
+  "id": "selection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "healthy controls",
+  "type": "Concept",
+  "quote": "Selection covers incident, similar failures, edge cases, and healthy controls.",
+  "id": "healthy-controls",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "regression set",
+  "type": "Concept",
+  "quote": "add the case to the regression set with its provenance and redaction record",
+  "id": "regression-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "add the case to the regression set with its provenance and redaction record",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
+  "kind": "source-note",
+  "surface": "mocked replay",
+  "type": "Method",
+  "quote": "Mocked replay must validate the query, not just return old answers.",
+  "id": "mocked-replay",
+  "how": "new"
+ },
+ {
   "note": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
   "kind": "source-note",
   "surface": "Splunk",
@@ -57058,6 +57157,114 @@
   "quote": "Claim-based composability keeps the two failure modes (under-claiming, over-claiming) as separate signals instead of one composite score.",
   "id": "composite-score",
   "how": "alias"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "regression suite",
+  "type": "Concept",
+  "quote": "Promoting a production failure into the regression suite takes two gates",
+  "id": "regression-suite",
+  "how": "alias"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "frozen, reproducible case",
+  "type": "Concept",
+  "quote": "a frozen, reproducible case and reviewer agreement",
+  "id": "frozen-reproducible-case",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "reviewer agreement",
+  "type": "Concept",
+  "quote": "reviewer agreement on the expected behavior before the candidate output is shown",
+  "id": "reviewer-agreement",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "Agnost",
+  "type": "Organization",
+  "quote": "In the Agnost source, the case file holds the exact user request",
+  "id": "agnost",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "case file",
+  "type": "Concept",
+  "quote": "the case file holds the exact user request, the tool fixture with the retrieved policy version",
+  "id": "case-file",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "Mocks",
+  "type": "Tool",
+  "quote": "Mocks validate the expected inputs and fail on unrecognized operations",
+  "id": "mocks",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "stale recorded answer",
+  "type": "Concept",
+  "quote": "cannot pass behind a stale recorded answer",
+  "id": "stale-recorded-answer",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "confirmed failures",
+  "type": "Concept",
+  "quote": "confirmed failures feed back into the offline dataset",
+  "id": "confirmed-failures",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "offline dataset",
+  "type": "Dataset",
+  "quote": "confirmed failures feed back into the offline dataset",
+  "id": "offline-dataset",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "fixture contract",
+  "type": "Concept",
+  "quote": "with the same fixture contract",
+  "id": "fixture-contract",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "provenance and redaction record",
+  "type": "Concept",
+  "quote": "with its provenance and redaction record",
+  "id": "provenance-and-redaction-record",
+  "how": "new"
+ },
+ {
+  "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+  "kind": "evergreen",
+  "surface": "production finding",
+  "type": "Concept",
+  "quote": "linked to the production finding and to the pull request that introduced the fix",
+  "id": "production-finding",
+  "how": "new"
  },
  {
   "note": "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication",
