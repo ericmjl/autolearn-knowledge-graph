@@ -1,0 +1,109 @@
+{
+ "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "05fe295d5c529b92",
+ "extracted_at": "2026-12-08T12:07:26-05:00",
+ "prompt_tokens": 1367,
+ "completion_tokens": 3543,
+ "reasoning_tokens": 2771,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.6,
+ "completion_tokens_all": 3543,
+ "entities": [
+  {
+   "name": "Hosted tool search",
+   "type": "Concept",
+   "quote": "Hosted tool search fits when the app knows the full inventory of tools at request time"
+  },
+  {
+   "name": "client-executed tool search",
+   "type": "Concept",
+   "quote": "client-executed tool search fits when discovery depends on project state, tenant state, or another system the app controls"
+  },
+  {
+   "name": "OpenAI tool-search guide",
+   "type": "Paper",
+   "quote": "According to the OpenAI tool-search guide, the app declares functions, namespaces, or MCP servers up front"
+  },
+  {
+   "name": "tool_search",
+   "type": "Tool",
+   "quote": "adds the tool_search entry, and lets the API decide what to load in the same response"
+  },
+  {
+   "name": "client mode",
+   "type": "Concept",
+   "quote": "In client mode the model emits a tool_search_call"
+  },
+  {
+   "name": "tool_search_call",
+   "type": "Tool",
+   "quote": "the model emits a tool_search_call, the app performs the lookup"
+  },
+  {
+   "name": "tool_search_output",
+   "type": "Tool",
+   "quote": "the app returns the matching tool_search_output with the same call_id"
+  },
+  {
+   "name": "MCP servers",
+   "type": "Tool",
+   "quote": "the app declares functions, namespaces, or MCP servers up front"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hosted tool search",
+   "relation": "contrasts_with",
+   "target": "client-executed tool search",
+   "quote": "Hosted tool search fits when the app knows the full inventory of tools at request time; client-executed tool search fits when discovery depends on project state, tenant state, or another system the app controls.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two modes as alternatives with different fit conditions."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAI tool-search guide",
+   "relation": "uses",
+   "target": "tool_search",
+   "quote": "According to the OpenAI tool-search guide, the app declares functions, namespaces, or MCP servers up front, adds the tool_search entry",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide is cited; the app adds tool_search, not the guide."
+  },
+  {
+   "source": "OpenAI tool-search guide",
+   "relation": "uses",
+   "target": "MCP servers",
+   "quote": "According to the OpenAI tool-search guide, the app declares functions, namespaces, or MCP servers up front",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide is cited; the app declares MCP servers, not the guide."
+  },
+  {
+   "source": "client mode",
+   "relation": "uses",
+   "target": "tool_search_call",
+   "quote": "In client mode the model emits a tool_search_call, the app performs the lookup",
+   "verifier": "co_mention",
+   "verifier_reason": "Model emits tool_search_call in client mode; client mode does not call it."
+  },
+  {
+   "source": "client mode",
+   "relation": "uses",
+   "target": "tool_search_output",
+   "quote": "In client mode the model emits a tool_search_call, the app performs the lookup, and the app returns the matching tool_search_output with the same call_id.",
+   "verifier": "co_mention",
+   "verifier_reason": "App returns tool_search_output; client mode is only the context."
+  }
+ ]
+}

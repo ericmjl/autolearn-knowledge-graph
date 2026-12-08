@@ -5991,7 +5991,7 @@
   "type": "Concept",
   "quote": "The KV cache makes the cost explicit.",
   "id": "kv-cache",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
@@ -6000,7 +6000,7 @@
   "type": "Method",
   "quote": "Eviction keeps a subset of original entries: Attention Sink keeps initial sink tokens plus the recent tail, L2 norm pruning ranks keys by -||k_i||_2, SnapKV scores prefix tokens from the observation window of the last query tokens, and H2O keeps heavy hitters plus recency under a fixed budget.",
   "id": "eviction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
@@ -6009,7 +6009,7 @@
   "type": "Method",
   "quote": "the Cartridges recipe generates supervision conversations from the corpus, then optimizes the compact K/V with context distillation",
   "id": "cartridges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
@@ -6018,7 +6018,7 @@
   "type": "Method",
   "quote": "STILL unrotates RoPE keys, runs perceiver latents over the cache, rerotates compact keys at latent positions, and adds an additive attention bias",
   "id": "still",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
@@ -6027,7 +6027,7 @@
   "type": "Method",
   "quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K",
   "id": "proactive-triggers-plus-selective-span-compression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
@@ -6036,7 +6036,7 @@
   "type": "Method",
   "quote": "threshold-based full-context compression doubles token usage while erasing the prefix cache the next turns depend on",
   "id": "threshold-based-full-context-compression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
@@ -6054,7 +6054,7 @@
   "type": "Metric",
   "quote": "scoring 0.315 MCQ accuracy versus 0.885 for Cartridges and 0.950 for full context",
   "id": "mcq-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
@@ -6063,7 +6063,7 @@
   "type": "Metric",
   "quote": "it reported the lowest online latency while still scoring 0.315 MCQ accuracy",
   "id": "online-latency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
@@ -14262,6 +14262,78 @@
   "type": "Concept",
   "quote": "the final number measures reusable design rather than adaptation to instances",
   "id": "adaptation-to-instances",
+  "how": "alias"
+ },
+ {
+  "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+  "kind": "evergreen",
+  "surface": "Hosted tool search",
+  "type": "Concept",
+  "quote": "Hosted tool search fits when the app knows the full inventory of tools at request time",
+  "id": "hosted-tool-search",
+  "how": "new"
+ },
+ {
+  "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+  "kind": "evergreen",
+  "surface": "client-executed tool search",
+  "type": "Concept",
+  "quote": "client-executed tool search fits when discovery depends on project state, tenant state, or another system the app controls",
+  "id": "client-executed-tool-search",
+  "how": "new"
+ },
+ {
+  "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+  "kind": "evergreen",
+  "surface": "OpenAI tool-search guide",
+  "type": "Paper",
+  "quote": "According to the OpenAI tool-search guide, the app declares functions, namespaces, or MCP servers up front",
+  "id": "openai-tool-search-guide",
+  "how": "new"
+ },
+ {
+  "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+  "kind": "evergreen",
+  "surface": "tool_search",
+  "type": "Tool",
+  "quote": "adds the tool_search entry, and lets the API decide what to load in the same response",
+  "id": "tool_search",
+  "how": "alias"
+ },
+ {
+  "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+  "kind": "evergreen",
+  "surface": "client mode",
+  "type": "Concept",
+  "quote": "In client mode the model emits a tool_search_call",
+  "id": "client-mode",
+  "how": "new"
+ },
+ {
+  "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+  "kind": "evergreen",
+  "surface": "tool_search_call",
+  "type": "Tool",
+  "quote": "the model emits a tool_search_call, the app performs the lookup",
+  "id": "tool_search_call",
+  "how": "new"
+ },
+ {
+  "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+  "kind": "evergreen",
+  "surface": "tool_search_output",
+  "type": "Tool",
+  "quote": "the app returns the matching tool_search_output with the same call_id",
+  "id": "tool_search_output",
+  "how": "new"
+ },
+ {
+  "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+  "kind": "evergreen",
+  "surface": "MCP servers",
+  "type": "Tool",
+  "quote": "the app declares functions, namespaces, or MCP servers up front",
+  "id": "mcp-servers",
   "how": "alias"
  },
  {
@@ -47589,7 +47661,7 @@
   "type": "Method",
   "quote": "StreamingLLM keeps the first G tokens and the last W tokens",
   "id": "streamingllm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
@@ -47598,7 +47670,7 @@
   "type": "Concept",
   "quote": "the initial positions act as attention sinks where excess attention mass is safely allocated",
   "id": "attention-sinks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
@@ -47634,7 +47706,7 @@
   "type": "Concept",
   "quote": "then optimizes the compact cache with a context-distillation objective",
   "id": "context-distillation-objective",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
@@ -47661,7 +47733,7 @@
   "type": "Method",
   "quote": "SnapKV scores prefix positions from an observation window",
   "id": "snapkv",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
@@ -47670,7 +47742,7 @@
   "type": "Concept",
   "quote": "SnapKV scores prefix positions from an observation window",
   "id": "observation-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",
@@ -51208,6 +51280,114 @@
   "quote": "Meta's tool-calling documentation",
   "id": "meta",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "tool search",
+  "type": "Method",
+  "quote": "OpenAI's tool search guide explains how to defer large tool surfaces",
+  "id": "tool-search-tool",
+  "how": "auto-merge string=1.00 cos=0.97"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's tool search guide explains how to defer large tool surfaces",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "tool_search",
+  "type": "Tool",
+  "quote": "then loads parameter schemas on demand through a tool_search step",
+  "id": "tool_search",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "hosted mode",
+  "type": "Method",
+  "quote": "Hosted mode for known inventories, client mode for state-dependent discovery.",
+  "id": "hosted-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "client mode",
+  "type": "Method",
+  "quote": "Hosted mode for known inventories, client mode for state-dependent discovery.",
+  "id": "client-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "client-executed tool search",
+  "type": "Method",
+  "quote": "Use client-executed tool search when tool discovery depends on project state, tenant state, or another system your application controls.",
+  "id": "client-executed-tool-search",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "project state",
+  "type": "Concept",
+  "quote": "Use client-executed tool search when tool discovery depends on project state, tenant state, or another system your application controls.",
+  "id": "project-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "namespaces",
+  "type": "Concept",
+  "quote": "Group deferred functions into namespaces or MCP servers with clear, high-level descriptions.",
+  "id": "namespaces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "MCP servers",
+  "type": "Tool",
+  "quote": "Group deferred functions into namespaces or MCP servers with clear, high-level descriptions.",
+  "id": "mcp-servers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "additional_tools",
+  "type": "Tool",
+  "quote": "An additional_tools input item with role developer makes tools available at a specific point in the conversation",
+  "id": "additional_tools",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "tool_search_output",
+  "type": "Tool",
+  "quote": "If you want to disable a loaded tool, you can remove it from the tool_search_output item",
+  "id": "tool_search_output",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-search-openai-api",
+  "kind": "source-note",
+  "surface": "parameter schema",
+  "type": "Concept",
+  "quote": "only the parameter schema is deferred for an individual deferred function",
+  "id": "parameter-schema",
+  "how": "new"
  },
  {
   "note": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",

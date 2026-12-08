@@ -1,0 +1,54 @@
+{
+ "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1071,
+ "completion_tokens": 692,
+ "reasoning_tokens": 475,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.1,
+ "completion_tokens_all": 692,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hosted tool search",
+   "relation": "contrasts_with",
+   "target": "client-executed tool search",
+   "verdict": "supported",
+   "reason": "Quote sets the two modes as alternatives with different fit conditions."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI tool-search guide",
+   "relation": "uses",
+   "target": "tool_search",
+   "verdict": "co_mention",
+   "reason": "Guide is cited; the app adds tool_search, not the guide."
+  },
+  {
+   "id": 2,
+   "source": "OpenAI tool-search guide",
+   "relation": "uses",
+   "target": "MCP servers",
+   "verdict": "co_mention",
+   "reason": "Guide is cited; the app declares MCP servers, not the guide."
+  },
+  {
+   "id": 3,
+   "source": "client mode",
+   "relation": "uses",
+   "target": "tool_search_call",
+   "verdict": "co_mention",
+   "reason": "Model emits tool_search_call in client mode; client mode does not call it."
+  },
+  {
+   "id": 4,
+   "source": "client mode",
+   "relation": "uses",
+   "target": "tool_search_output",
+   "verdict": "co_mention",
+   "reason": "App returns tool_search_output; client mode is only the context."
+  }
+ ]
+}

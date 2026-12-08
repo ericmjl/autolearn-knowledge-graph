@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-tool-search-openai-api",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1020,
+ "completion_tokens": 608,
+ "reasoning_tokens": 379,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.5,
+ "completion_tokens_all": 608,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tool search",
+   "relation": "uses",
+   "target": "tool_search",
+   "verdict": "supported",
+   "reason": "Quote says schemas load on demand through a tool_search step, i.e. tool search uses tool_search."
+  },
+  {
+   "id": 1,
+   "source": "tool search",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "co_mention",
+   "reason": "Quote only says OpenAI's guide explains tool search; does not assert OpenAI proposed it."
+  },
+  {
+   "id": 2,
+   "source": "hosted mode",
+   "relation": "contrasts_with",
+   "target": "client mode",
+   "verdict": "supported",
+   "reason": "Hosted vs client mode are set against each other for different use cases."
+  },
+  {
+   "id": 3,
+   "source": "namespaces",
+   "relation": "contrasts_with",
+   "target": "MCP servers",
+   "verdict": "supported",
+   "reason": "Namespaces or MCP servers are presented as alternatives ('or')."
+  },
+  {
+   "id": 4,
+   "source": "client-executed tool search",
+   "relation": "depends_on",
+   "target": "project state",
+   "verdict": "supported",
+   "reason": "Client-executed tool search is used when discovery depends on project state."
+  }
+ ]
+}

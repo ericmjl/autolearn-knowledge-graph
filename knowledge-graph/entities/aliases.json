@@ -15877,7 +15877,9 @@
   "tool-search-tool": {
    "name": "Tool Search Tool",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "tool search"
+   ],
    "status": "auto"
   },
   "programmatic-tool-calling": {
@@ -30239,6 +30241,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "hosted-tool-search": {
+   "name": "Hosted tool search",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "client-executed-tool-search": {
+   "name": "client-executed tool search",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-tool-search-guide": {
+   "name": "OpenAI tool-search guide",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "client-mode": {
+   "name": "client mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool_search_call": {
+   "name": "tool_search_call",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool_search_output": {
+   "name": "tool_search_output",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "project-state": {
+   "name": "project state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "additional_tools": {
+   "name": "additional_tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parameter-schema": {
+   "name": "parameter schema",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -43144,6 +43200,46 @@
    "string": 0.667,
    "cosine": 0.882,
    "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "client-executed tool search",
+   "b": "client-executed mode",
+   "b_id": "client-executed-mode",
+   "string": 0.766,
+   "cosine": 0.798,
+   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool_search_call",
+   "b": "tool_search",
+   "b_id": "tool_search",
+   "string": 0.815,
+   "cosine": 0.914,
+   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool_search_output",
+   "b": "tool_search",
+   "b_id": "tool_search",
+   "string": 0.759,
+   "cosine": 0.89,
+   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "project state",
+   "b": "Project APE",
+   "b_id": "project-ape",
+   "string": 0.833,
+   "cosine": 0.745,
+   "note": "notes-on-tool-search-openai-api",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

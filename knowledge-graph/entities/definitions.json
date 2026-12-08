@@ -1856,6 +1856,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage matches the definition: GEN versus refine at a node, shifting to budget allocation across ReAct rollout turns."
   },
+  "additional_tools": {
+   "evidence_quote": "An additional_tools input item with role developer makes tools available at a specific point in the conversation",
+   "generated_at": "2026-12-08T12:19:56-05:00",
+   "input_hash": "3db9db3b90d7ad98",
+   "model": "inkling-2-mini",
+   "name": "additional_tools",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-search-openai-api"
+   ],
+   "text": "additional_tools is a developer-role input item that makes tools available at a specific point in the conversation; its position must be preserved when round-tripping conversation items.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a developer-role input item making tools available at a specific point, with position preserved on round-trip."
+  },
   "addy-osmani": {
    "candidate": "Addy Osmani is a person whose workflows argue that LLM coding agents need plans, specs, context, supervised use and verification rather than push-button automation.",
    "evidence_quote": "Addy Osmani argues that LLM coding tools in 2026 are powerful but require disciplined, structured workflows rather than push-button use.",
@@ -11698,6 +11713,38 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it hands lookup to the app, which defines exactly what becomes available, for tenant/project-dependent availability."
+  },
+  "client-executed-tool-search": {
+   "evidence_quote": "client-executed tool search fits when discovery depends on project state, tenant state, or another system the app controls",
+   "generated_at": "2026-12-08T12:19:28-05:00",
+   "input_hash": "e2bcfd9d88b3a3c8",
+   "model": "inkling-2-mini",
+   "name": "client-executed tool search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+    "notes-on-tool-search-openai-api"
+   ],
+   "text": "Client-executed tool search is a tool-search mode for discovery that depends on project state, tenant state, or another system the app controls, where the app performs the lookup and returns the tools to load.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it fits state-dependent discovery and that the app performs the lookup and returns the tools/output to load."
+  },
+  "client-mode": {
+   "evidence_quote": "In client mode the model emits a tool_search_call",
+   "generated_at": "2026-12-08T12:19:28-05:00",
+   "input_hash": "fd5caebf6dd02141",
+   "model": "inkling-2-mini",
+   "name": "client mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+    "notes-on-tool-search-openai-api"
+   ],
+   "text": "Client mode is a tool-search mode for state-dependent discovery: the model emits a tool_search_call, the app performs the lookup, and the app returns the matching tool_search_output with the same call_id.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state client mode is for state-dependent discovery, with model emitting tool_search_call and app returning matching tool_search_output with same call_id."
   },
   "client-side-retrieval": {
    "evidence_quote": "supports client-side retrieval for own registries, per-user permission filters, and mid-conversation tool injection",
@@ -32272,16 +32319,17 @@
   },
   "hosted-mode": {
    "evidence_quote": "Hosted mode lets the API search the declared tools and load the matching subset in the same response",
-   "generated_at": "2026-12-07T23:24:21-05:00",
-   "input_hash": "5197ab481566afc5",
+   "generated_at": "2026-12-08T12:19:03-05:00",
+   "input_hash": "5b53515187cdaec5",
    "model": "inkling-2-mini",
    "name": "hosted mode",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-tool-calling",
+    "notes-on-tool-search-openai-api",
     "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
    ],
-   "text": "Hosted mode is a tool-search mode where the API searches the declared tools and loads the matching subset in the same response.",
+   "text": "Hosted mode is a tool-search execution mode in which the API searches the declared tools and loads the matching subset in the same response.",
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state hosted mode lets the API search declared tools and load the matching subset in the same response."
@@ -32314,6 +32362,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "hosted-tool-search": {
+   "evidence_quote": "Hosted tool search fits when the app knows the full inventory of tools at request time",
+   "generated_at": "2026-12-08T12:19:56-05:00",
+   "input_hash": "af124cd74e24750e",
+   "model": "inkling-2-mini",
+   "name": "Hosted tool search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery"
+   ],
+   "text": "Hosted tool search is a tool-search mode that fits when the app knows the full inventory of tools at request time.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states hosted tool search fits when the app knows the full inventory of tools at request time."
   },
   "hotpotqa": {
    "evidence_quote": "HotpotQA (multi-hop QA, grounded by web retrieval)",
@@ -40945,18 +41008,20 @@
   },
   "mcp-servers": {
    "evidence_quote": "MCP servers serve as the declarative integration seam",
-   "generated_at": "2026-12-05T12:45:23-05:00",
-   "input_hash": "6e6fb4bff333a8bc",
+   "generated_at": "2026-12-08T12:19:03-05:00",
+   "input_hash": "35031e843aa4cdf1",
    "model": "inkling-2-mini",
    "name": "MCP servers",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision"
+    "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+    "notes-on-standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision",
+    "notes-on-tool-search-openai-api"
    ],
-   "text": "MCP servers are tools that serve as the declarative integration seam for retrieval across heterogeneous backends in agentic RAG.",
+   "text": "MCP servers are declared integration endpoints used to group and expose tools and serve as the declarative integration seam for heterogeneous backends.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage states MCP servers serve as the declarative integration seam for retrieval across heterogeneous backends in agentic RAG."
+   "verifier_reason": "Passages say MCP servers are declared up front, group deferred functions, and serve as the declarative integration seam."
   },
   "mcp-style-agent": {
    "evidence_quote": "an augmented LLM wired into open-ended tasks mixes private-data access with untrusted content and external communication",
@@ -44412,19 +44477,20 @@
   },
   "namespaces": {
    "evidence_quote": "Grouping tools into namespaces makes the search surface cleaner",
-   "generated_at": "2026-12-07T23:24:49-05:00",
-   "input_hash": "e6e579997693fc18",
+   "generated_at": "2026-12-08T12:19:28-05:00",
+   "input_hash": "4281425fe269a36d",
    "model": "inkling-2-mini",
    "name": "namespaces",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-tool-calling",
+    "notes-on-tool-search-openai-api",
     "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
    ],
-   "text": "Namespaces are groupings of tools that make the search surface cleaner, with the model seeing only the namespace name and description up front and fewer than ten functions per namespace recommended.",
+   "text": "Namespaces are groupings of tools that make the search surface cleaner: the model sees only the namespace name and description up front, with fewer than 10 functions per namespace recommended.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state namespaces group tools, clean the search surface, show only name/description up front, and recommend under ten functions."
+   "verifier_reason": "Passages directly state namespaces group tools, clean the search surface, show only name/description up front, and recommend fewer than 10 functions."
   },
   "nanobot": {
    "evidence_quote": "Nanobot averages 38.45 requests per task with Sol, versus 9.38 to 15.01 for the other harnesses.",
@@ -46382,6 +46448,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes it as provider-native opaque state the server cannot inspect and a client can replay."
   },
+  "openai-tool-search-guide": {
+   "evidence_quote": "the app declares functions, namespaces, or MCP servers up front, adds the tool_search entry, and lets the API decide what to load in the same response",
+   "generated_at": "2026-12-08T12:19:56-05:00",
+   "input_hash": "70527ab37976016a",
+   "model": "inkling-2-mini",
+   "name": "OpenAI tool-search guide",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery"
+   ],
+   "text": "OpenAI tool-search guide describes how an app declares functions, namespaces, or MCP servers up front, adds the tool_search entry, and lets the API decide what to load in the same response.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the guide describes declaring functions/namespaces/MCP servers up front, adding tool_search, and letting the API decide what to load."
+  },
   "openairesponsesmodel": {
    "evidence_quote": "OpenAIResponsesModel calls OpenAI's /responses/compact endpoint",
    "generated_at": "2026-12-05T00:34:03-05:00",
@@ -48182,6 +48263,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a workflow pattern where independent facets run concurrently, covering more ground, buying thoroughness not speed, with more computation and often longer time."
+  },
+  "parameter-schema": {
+   "evidence_quote": "only the parameter schema is deferred for an individual deferred function",
+   "generated_at": "2026-12-08T12:20:22-05:00",
+   "input_hash": "67bb69bb3d73edcf",
+   "model": "inkling-2-mini",
+   "name": "parameter schema",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-search-openai-api"
+   ],
+   "text": "A parameter schema is the schema for a deferred function's parameters that tool search withholds from the model at the start of a request.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states tool search defers only the parameter schema for an individual deferred function, withholding it from the model at request start."
   },
   "parametric-only-seq2seq-baseline": {
    "evidence_quote": "RAG models generate more specific, diverse, and factual language than a state-of-the-art parametric-only seq2seq baseline.",
@@ -51930,6 +52026,20 @@
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "project-state": {
+   "generated_at": "2026-12-08T12:20:22-05:00",
+   "input_hash": "cab311d15ddde628",
+   "model": "inkling-2-mini",
+   "name": "project state",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-search-openai-api"
    ],
    "text": "",
    "type": "Concept",
@@ -65843,6 +65953,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "still": {
+   "evidence_quote": "STILL amortizes compaction across corpora",
+   "generated_at": "2026-12-08T12:19:28-05:00",
+   "input_hash": "02e1fdc7f025d5f0",
+   "model": "inkling-2-mini",
+   "name": "STILL",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "STILL is a method that amortizes compaction across corpora by learning a reusable compactor that unrotates RoPE keys, runs perceiver latents over the cache, rerotates compact keys at latent positions, and adds an additive attention bias.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state STILL amortizes compaction across corpora via a reusable compactor that unrotates RoPE keys, runs perceiver latents, rerotates keys, and adds additive attention bias."
+  },
   "stochastic-process": {
    "generated_at": "2026-12-05T09:35:41-05:00",
    "input_hash": "5010f7d10dc9a317",
@@ -70445,21 +70571,22 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tool-search-tool": {
-   "evidence_quote": "Tool Search Tool (on-demand discovery of tool definitions, with defer_loading)",
-   "generated_at": "2026-12-07T11:20:29-05:00",
-   "input_hash": "63a4ba69cf818697",
+   "evidence_quote": "on-demand discovery of tool definitions, with defer_loading",
+   "generated_at": "2026-12-08T12:19:03-05:00",
+   "input_hash": "a61a89400d0e61dd",
    "model": "inkling-2-mini",
    "name": "Tool Search Tool",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-introducing-advanced-tool-use-for-claude",
+    "notes-on-tool-search-openai-api",
     "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
     "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
    ],
-   "text": "Tool Search Tool is an on-demand discovery mechanism for tool definitions that defers loading, keeping only the search tool and a few relevant tools in context, cutting token use and improving MCP evaluation accuracy.",
+   "text": "Tool Search Tool is a method for on-demand discovery of tool definitions that defers loading, keeping only names, descriptions and a small relevant subset in context to cut token use and improve tool-selection accuracy.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe on-demand discovery of tool definitions with defer_loading, keeping only search tool and few relevant tools in context, cutting tokens and improving MCP accuracy."
+   "verifier_reason": "Passages describe on-demand discovery with defer_loading, only names/descriptions and a small subset in context, cutting tokens and improving accuracy."
   },
   "tool-selection": {
    "evidence_quote": "Tool Selection from 12% to 67.9% on VAKRA",
@@ -70540,20 +70667,53 @@
    "verifier_reason": "Passages describe sample calls showing usage patterns schemas cannot express, improving complex parameter handling."
   },
   "tool_search": {
-   "evidence_quote": "the request adds a tool_search tool and sets defer_loading: true on the tools to hold back.",
-   "generated_at": "2026-12-07T23:24:49-05:00",
-   "input_hash": "06f2aaed1337b31f",
+   "evidence_quote": "loads parameter schemas on demand through a tool_search step",
+   "generated_at": "2026-12-08T12:19:03-05:00",
+   "input_hash": "72c811500acf4ec5",
    "model": "inkling-2-mini",
    "name": "tool_search",
    "prompt_version": "d4",
    "source_notes": [
+    "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
     "notes-on-introducing-tool-retrieval-in-the-gemini-api",
-    "notes-on-tool-calling"
+    "notes-on-tool-calling",
+    "notes-on-tool-search-openai-api"
    ],
-   "text": "tool_search is a tool that lets a model load tool definitions on demand, keeping only name and description visible until the tool is called.",
+   "text": "tool_search is a tool that lets a model load tool definitions or parameter schemas on demand instead of sending full schemas up front.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe tool_search as enabling on-demand loading with only name and description visible until the tool is called."
+   "verifier_reason": "Passages describe tool_search loading tool definitions/parameter schemas on demand while names and descriptions stay visible."
+  },
+  "tool_search_call": {
+   "evidence_quote": "the model emits a tool_search_call, the app performs the lookup",
+   "generated_at": "2026-12-08T12:20:22-05:00",
+   "input_hash": "de86835f0753c15f",
+   "model": "inkling-2-mini",
+   "name": "tool_search_call",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery"
+   ],
+   "text": "A tool_search_call is the call the model emits in client mode so the app can perform the lookup and return the matching tool_search_output.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says in client mode the model emits a tool_search_call, the app performs the lookup, and returns the matching tool_search_output."
+  },
+  "tool_search_output": {
+   "evidence_quote": "the app returns the matching tool_search_output with the same call_id",
+   "generated_at": "2026-12-08T12:19:56-05:00",
+   "input_hash": "9f158ff38e9a192d",
+   "model": "inkling-2-mini",
+   "name": "tool_search_output",
+   "prompt_version": "d4",
+   "source_notes": [
+    "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+    "notes-on-tool-search-openai-api"
+   ],
+   "text": "tool_search_output is the output item returned in client-executed tool search for a tool_search_call; removing a loaded tool from it disables that tool.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is the output item returned for a tool_search_call and that removing a loaded tool from it disables that tool."
   },
   "toolkit": {
    "evidence_quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report",
@@ -76251,5 +76411,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T11:31:18-05:00"
+ "updated_at": "2026-12-08T12:20:41-05:00"
 }
