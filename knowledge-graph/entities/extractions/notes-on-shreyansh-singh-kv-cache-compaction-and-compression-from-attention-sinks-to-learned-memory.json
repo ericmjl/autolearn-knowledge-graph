@@ -1,0 +1,164 @@
+{
+ "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e8ec957493df4022",
+ "extracted_at": "2026-12-08T11:17:34-05:00",
+ "prompt_tokens": 1914,
+ "completion_tokens": 6639,
+ "reasoning_tokens": 5552,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 372.8,
+ "completion_tokens_all": 18639,
+ "entities": [
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "The takeaway is that KV compaction is three levels: eviction, per-corpus compaction, and amortized compaction"
+  },
+  {
+   "name": "Compression",
+   "type": "Concept",
+   "quote": "Compression keeps a subset of existing KV entries"
+  },
+  {
+   "name": "StreamingLLM",
+   "type": "Method",
+   "quote": "StreamingLLM keeps the first G tokens and the last W tokens"
+  },
+  {
+   "name": "attention sinks",
+   "type": "Concept",
+   "quote": "the initial positions act as attention sinks where excess attention mass is safely allocated"
+  },
+  {
+   "name": "Llama-3.1-8B",
+   "type": "Tool",
+   "quote": "For a Llama-3.1-8B style configuration"
+  },
+  {
+   "name": "KV cache",
+   "type": "Concept",
+   "quote": "each token costs 128 KiB of KV cache"
+  },
+  {
+   "name": "Cartridges",
+   "type": "Method",
+   "quote": "Cartridges train a per-corpus compact KV cache as offline compilation"
+  },
+  {
+   "name": "context-distillation objective",
+   "type": "Concept",
+   "quote": "then optimizes the compact cache with a context-distillation objective"
+  },
+  {
+   "name": "STILL",
+   "type": "Method",
+   "quote": "STILL amortizes compaction across corpora"
+  },
+  {
+   "name": "MCQ accuracy",
+   "type": "Metric",
+   "quote": "lowest MCQ accuracy"
+  },
+  {
+   "name": "SnapKV",
+   "type": "Method",
+   "quote": "SnapKV scores prefix positions from an observation window"
+  },
+  {
+   "name": "observation window",
+   "type": "Concept",
+   "quote": "SnapKV scores prefix positions from an observation window"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Compression",
+   "relation": "contrasts_with",
+   "target": "compaction",
+   "quote": "Compression keeps a subset of existing KV entries; compaction makes a smaller KV object that is not just a subset of the original tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets compression and compaction against each other with distinct definitions."
+  },
+  {
+   "source": "StreamingLLM",
+   "relation": "uses",
+   "target": "attention sinks",
+   "quote": "the initial positions act as attention sinks where excess attention mass is safely allocated, so StreamingLLM keeps the first G tokens and the last W tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote links initial positions/attention sinks to StreamingLLM keeping first G tokens.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Llama-3.1-8B",
+   "relation": "uses",
+   "target": "KV cache",
+   "quote": "For a Llama-3.1-8B style configuration (L=32, H_kv=8, d_head=128, bf16), each token costs 128 KiB of KV cache",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Llama-3.1-8B-style configuration per-token KV cache cost.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "STILL",
+   "relation": "measured_by",
+   "target": "MCQ accuracy",
+   "quote": "STILL learns a reusable compactor f_phi(K_s, V_s) -> C_s instead of re-optimizing a cache per corpus; it unrotates RoPE keys, runs perceiver latents over the cache, rerotates compact keys at latent positions, adds an additive attention bias, and in a Qwen3-4B benchmark reports the lowest online latency with lowest MCQ accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says STILL reports MCQ accuracy, a metric it is measured/scored by."
+  },
+  {
+   "source": "SnapKV",
+   "relation": "uses",
+   "target": "observation window",
+   "quote": "SnapKV scores prefix positions from an observation window",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SnapKV scores prefix positions from an observation window.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Cartridges",
+   "relation": "uses",
+   "target": "context-distillation objective",
+   "quote": "The Cartridges recipe generates supervision conversations from the full corpus, then optimizes the compact cache with a context-distillation objective",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Cartridges optimizes the compact cache with a context-distillation objective.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Cartridges",
+    "relation": "part_of",
+    "target": "compaction",
+    "quote": "then the two learned-compaction methods he implemented in detail: per-corpus Cartridges and amortized STILL"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "STILL",
+   "relation": "part_of",
+   "target": "compaction",
+   "quote": "STILL amortizes compaction across corpora",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions STILL amortizing compaction, not being a component or stage of it."
+  }
+ ]
+}

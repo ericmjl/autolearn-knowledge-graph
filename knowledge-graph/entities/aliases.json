@@ -30161,6 +30161,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "kv-cache": {
+   "name": "KV cache",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eviction": {
+   "name": "Eviction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cartridges": {
+   "name": "Cartridges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "still": {
+   "name": "STILL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proactive-triggers-plus-selective-span-compression": {
+   "name": "Proactive triggers plus selective span compression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threshold-based-full-context-compression": {
+   "name": "Threshold-based full-context compression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcq-accuracy": {
+   "name": "MCQ accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-latency": {
+   "name": "online latency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "streamingllm": {
+   "name": "StreamingLLM",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attention-sinks": {
+   "name": "attention sinks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-distillation-objective": {
+   "name": "context-distillation objective",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "snapkv": {
+   "name": "SnapKV",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "observation-window": {
+   "name": "observation window",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -43036,6 +43114,36 @@
    "string": 0.774,
    "cosine": 0.867,
    "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Threshold-based full-context compression",
+   "b": "threshold-based compression",
+   "b_id": "threshold-based-compression",
+   "string": 0.806,
+   "cosine": 0.893,
+   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MCQ accuracy",
+   "b": "accuracy",
+   "b_id": "accuracy",
+   "string": 0.8,
+   "cosine": 0.814,
+   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "online latency",
+   "b": "latency",
+   "b_id": "latency",
+   "string": 0.667,
+   "cosine": 0.882,
+   "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

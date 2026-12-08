@@ -5416,6 +5416,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states LLMs draw on a finite attention budget when parsing context; each new token depletes it, yielding diminishing returns."
   },
+  "attention-sinks": {
+   "evidence_quote": "the initial positions act as attention sinks where excess attention mass is safely allocated",
+   "generated_at": "2026-12-08T11:30:02-05:00",
+   "input_hash": "4dcd21d497028c2b",
+   "model": "inkling-2-mini",
+   "name": "attention sinks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "Attention sinks are the initial positions in a cache where excess attention mass is safely allocated, so StreamingLLM keeps the first G tokens plus the last W tokens.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines initial positions as attention sinks where excess mass is safely allocated, used by StreamingLLM."
+  },
   "attribution": {
    "evidence_quote": "Attribution lags detection too: among credited findings the correct chapter is named 93% of the time",
    "generated_at": "2026-12-05T18:31:53-05:00",
@@ -9523,6 +9538,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "cartridges": {
+   "evidence_quote": "Cartridges train a per-corpus compact KV cache as offline compilation",
+   "generated_at": "2026-12-08T11:29:25-05:00",
+   "input_hash": "00c2f6110fad34c3",
+   "model": "inkling-2-mini",
+   "name": "Cartridges",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "Cartridges is a method that trains a per-corpus compact KV cache offline by generating supervision conversations from the corpus and optimizing the compact cache with context distillation, so future queries reuse the cartridge instead of re-prefilling.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Cartridges trains a per-corpus compact KV cache offline via supervision conversations and context distillation, reusing it instead of re-prefilling."
+  },
   "cascade": {
    "evidence_quote": "grade every output with a cheap calibrated decision model, forward only the items inside the escalation band to a frontier judge",
    "generated_at": "2026-12-05T09:21:09-05:00",
@@ -12538,24 +12569,24 @@
    "verifier_reason": "Passage directly defines it as structured, lossy summary replacing older working history, not archival truth."
   },
   "compaction": {
-   "evidence_quote": "Compaction keeps history inside the context window.",
-   "generated_at": "2026-12-05T00:23:54-05:00",
-   "input_hash": "ada335f16b571a92",
+   "evidence_quote": "Compaction is the process agent systems use when they run low on tokens in their context window.",
+   "generated_at": "2026-12-08T11:28:54-05:00",
+   "input_hash": "7f3062025ebb60e9",
    "model": "inkling-2-mini",
    "name": "Compaction",
    "prompt_version": "d4",
    "source_notes": [
     "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
     "compaction-erases-in-context-constraints-pinning-restores-them",
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
     "compaction-summaries-recycle-instructions-into-trusted-state",
     "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
-    "notes-on-compaction",
-    "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook"
+    "notes-on-compaction"
    ],
-   "text": "Compaction is a method agent systems use when they run low on tokens in their context window: it shrinks older messages (trimming, clearing, or summarizing them) while preserving recent context and tool-call integrity, keeping history inside the context window.",
+   "text": "Compaction is a context-management method for agent systems that shrinks or summarizes older messages when the context window runs low, preserving recent context and tool-call integrity while keeping stable state cached.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state compaction is the process agent systems use when low on tokens, shrinking older messages while preserving recent context and tool-call integrity."
+   "verifier_reason": "Passages define compaction as shrinking/summarizing older messages when low on tokens, preserving recent context and tool-call integrity, and keeping stable state cached."
   },
   "compaction-boundary": {
    "evidence_quote": "Typed invariants turn the compaction boundary into a testable checkpoint",
@@ -13230,18 +13261,20 @@
    "verifier_reason": "Passage describes a percentage-point comprehension gap from full delegation of code generation."
   },
   "compression": {
-   "generated_at": "2026-12-04T13:48:00-05:00",
-   "input_hash": "354131af871a0218",
+   "evidence_quote": "Median compression is GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x",
+   "generated_at": "2026-12-08T11:29:25-05:00",
+   "input_hash": "3cb42b98f701d683",
    "model": "inkling-2-mini",
    "name": "compression",
    "prompt_version": "d4",
    "source_notes": [
-    "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+    "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
    ],
-   "text": "",
+   "text": "Compression is a metric for KV-cache reduction, reported as a median ratio, and the corresponding move keeps a subset of existing KV entries.",
    "type": "Metric",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages report median compression ratios and state that compression keeps a subset of existing KV entries."
   },
   "compression-monitor": {
    "evidence_quote": "Three-instrument toolkit for detecting silent behavioral change in persistent AI agents",
@@ -14412,6 +14445,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes context degradation as token masking/substitution that makes a degraded single pass worse than a structured multi-step pipeline."
+  },
+  "context-distillation-objective": {
+   "evidence_quote": "then optimizes the compact cache with a context-distillation objective",
+   "generated_at": "2026-12-08T11:30:02-05:00",
+   "input_hash": "162291717ce45f7b",
+   "model": "inkling-2-mini",
+   "name": "context-distillation objective",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "The context-distillation objective is used to optimize a compact KV cache so future queries reuse the cartridge instead of re-prefilling.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it optimizes the compact cache so future queries reuse the cartridge instead of re-prefilling."
   },
   "context-driven-decomposition": {
    "evidence_quote": "It introduces Context-Driven Decomposition (CDD), a five-step inference-time diagnostic",
@@ -22597,6 +22645,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it is a SentinelAgent component collecting traces via OpenTelemetry and Arize Phoenix into the interaction graph."
+  },
+  "eviction": {
+   "evidence_quote": "Eviction keeps a subset of original entries",
+   "generated_at": "2026-12-08T11:30:02-05:00",
+   "input_hash": "d9964e372717fb4b",
+   "model": "inkling-2-mini",
+   "name": "Eviction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
+   ],
+   "text": "Eviction is a KV-cache compaction level that keeps a subset of original entries, using rules such as keeping initial sink tokens plus the recent tail, ranking keys by -||k_i||_2, scoring prefix tokens from the last query tokens, or keeping heavy hitters plus recency under a fixed budget.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines eviction as a compaction level keeping a subset of original entries, with the listed rules."
   },
   "evidence": {
    "evidence_quote": "Evidence is a structured record carrying a binding of materialHash/headHash/storyFilesHash/policyHash/commandSetHash",
@@ -36823,6 +36886,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it compares agents allowed to write their own tests vs barred, scoring success on 111 coding tasks."
   },
+  "kv-cache": {
+   "evidence_quote": "each token costs 128 KiB of KV cache",
+   "generated_at": "2026-12-08T11:29:25-05:00",
+   "input_hash": "a5702d407232a476",
+   "model": "inkling-2-mini",
+   "name": "KV cache",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "KV cache is the cached key/value state whose memory cost makes long-context serving a residency problem; at 128 KiB per token for a Llama-3.1-8B style shape, a 128K-token prompt is about 16 GiB before allocator overheads.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe KV cache memory cost, long-context serving as residency, and 128 KiB/token, ~16 GiB for 128K tokens."
+  },
   "l7-application-layer-context": {
    "evidence_quote": "L7 application-layer context captures the why behind syscall activity",
    "generated_at": "2026-12-05T01:39:23-05:00",
@@ -38374,20 +38453,22 @@
   },
   "llama-3.1-8b": {
    "evidence_quote": "Llama-3.1-8B frequently fails format/instruction requirements",
-   "generated_at": "2026-12-05T00:26:21-05:00",
-   "input_hash": "50f8a79799b985bd",
+   "generated_at": "2026-12-08T11:28:54-05:00",
+   "input_hash": "a27100517d05ee27",
    "model": "inkling-2-mini",
    "name": "Llama-3.1-8B",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
     "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
-    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations"
+    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
    ],
-   "text": "Llama-3.1-8B is a weak foundation model used in evaluations; it collapses to the benign label and frequently fails format/instruction requirements.",
+   "text": "Llama-3.1-8B is a weak foundation model used in agent and detection experiments; it can collapse to the benign label and frequently fails format/instruction requirements.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages call it a weak foundation model used in evaluations and state it collapses to benign label and fails format/instruction requirements."
+   "verifier_reason": "Passages call it a weak foundation model used in agent/detection experiments, collapsing to benign label and failing format/instruction requirements."
   },
   "llama-3.1-8b-instant": {
    "generated_at": "2026-12-05T14:41:12-05:00",
@@ -40920,6 +41001,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "mcq-accuracy": {
+   "evidence_quote": "scoring 0.315 MCQ accuracy versus 0.885 for Cartridges and 0.950 for full context",
+   "generated_at": "2026-12-08T11:29:25-05:00",
+   "input_hash": "f6a7689164761fa7",
+   "model": "inkling-2-mini",
+   "name": "MCQ accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "MCQ accuracy is a metric used to score compact-cache methods against Cartridges and full context.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages use MCQ accuracy to compare compact-cache methods, e.g. STILL 0.315 vs Cartridges 0.885 and full context 0.950."
   },
   "mcts": {
    "generated_at": "2026-12-04T14:48:30-05:00",
@@ -45355,6 +45452,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines observable SLOs as latency, denial-rate, teardown, and audit-availability targets that pause automation when governance degrades."
   },
+  "observation-window": {
+   "evidence_quote": "The prompt's final tokens reveal what the model will look for during decoding",
+   "generated_at": "2026-12-08T11:30:25-05:00",
+   "input_hash": "26b7c9005940fd39",
+   "model": "inkling-2-mini",
+   "name": "observation window",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "An observation window is the recent query-token span used to reveal what the model will look for during decoding and to score older prefix positions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties the observation window to final prompt tokens revealing decoding targets and scoring older prefix positions."
+  },
   "october-2026-report": {
    "evidence_quote": "Anthropic's October 2026 report describes unintended model actions during evaluations and internal use",
    "generated_at": "2026-12-05T05:26:23-05:00",
@@ -45888,6 +46000,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says it logs traces/answers, samples, watches drift, captures user signals, catching regressions the golden set misses."
+  },
+  "online-latency": {
+   "evidence_quote": "it reported the lowest online latency while still scoring 0.315 MCQ accuracy",
+   "generated_at": "2026-12-08T11:30:25-05:00",
+   "input_hash": "d98dec2dd298ce5e",
+   "model": "inkling-2-mini",
+   "name": "online latency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
+   ],
+   "text": "Online latency is a benchmark metric reported for compaction methods.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports online latency as a benchmark result for a compaction method."
   },
   "online-metrics": {
    "evidence_quote": "Online metrics must connect to outcomes.",
@@ -51103,6 +51230,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states exactly that it beats fixed thresholds on cache reuse; type Method is allowed."
   },
+  "proactive-triggers-plus-selective-span-compression": {
+   "evidence_quote": "with fewer total tokens than the uncompressed baseline",
+   "generated_at": "2026-12-08T11:30:25-05:00",
+   "input_hash": "a8403602446533a4",
+   "model": "inkling-2-mini",
+   "name": "Proactive triggers plus selective span compression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
+   ],
+   "text": "Proactive triggers plus selective span compression is a harness-layer compaction method that uses proactive triggers and selective span compression to reduce total token use.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a harness-layer approach reducing total tokens versus baseline."
+  },
   "probabilistic-model": {
    "evidence_quote": "the core control unit of an agent is a probabilistic model",
    "generated_at": "2026-12-05T09:34:22-05:00",
@@ -53874,21 +54016,22 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen3-4b": {
-   "evidence_quote": "one 4B model learns to play both roles",
-   "generated_at": "2026-12-06T02:29:50-05:00",
-   "input_hash": "f3b4b5788bdf0c48",
+   "evidence_quote": "The evidence is on MATH500, 79.0% for Qwen3-4B",
+   "generated_at": "2026-12-08T11:28:54-05:00",
+   "input_hash": "6b0f40619a214b18",
    "model": "inkling-2-mini",
    "name": "Qwen3-4B",
    "prompt_version": "d4",
    "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
     "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning",
     "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
     "trajectory-tracking-beats-score-watching-for-catching-reward-hacking"
    ],
-   "text": "Qwen3-4B is a 4B model used in evaluations of bias exploitability and trajectory/verification performance.",
+   "text": "Qwen3-4B is a small model used in compaction, reward-hacking and verifier experiments; it scores 79.0% on MATH500 and is weaker on format bias, hitting those patterns only 66% of the time.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Qwen3-4B as a 4B model evaluated for bias exploitability and for trajectory/verification performance (MATH500)."
+   "verifier_reason": "Passages show Qwen3-4B in compaction, reward-hacking, and verifier experiments, scoring 79.0% on MATH500 and 66% on format bias."
   },
   "qwen3-4b-instruct-2507": {
    "evidence_quote": "The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22%",
@@ -63716,6 +63859,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "snapkv": {
+   "evidence_quote": "SnapKV scores prefix positions from an observation window",
+   "generated_at": "2026-12-08T11:30:25-05:00",
+   "input_hash": "7b3e6ed3f09867c4",
+   "model": "inkling-2-mini",
+   "name": "SnapKV",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "SnapKV is a KV-cache compression method that scores prefix positions from an observation window, pooling attention from the last window_size query tokens to older prefix tokens, keeping the top positions plus the recent window, and needing a manual attention path.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states SnapKV scores prefix positions from an observation window, pooling attention and keeping top positions plus recent window."
+  },
   "snapshot-id": {
    "evidence_quote": "Pin the baseline judge by snapshot ID.",
    "generated_at": "2026-12-07T02:26:51-05:00",
@@ -66047,6 +66205,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it yields low single-digit second staleness, but only for documents with known change events."
   },
+  "streamingllm": {
+   "evidence_quote": "StreamingLLM keeps the first G tokens and the last W tokens",
+   "generated_at": "2026-12-08T11:31:02-05:00",
+   "input_hash": "87577040daa04a6b",
+   "model": "inkling-2-mini",
+   "name": "StreamingLLM",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+   ],
+   "text": "StreamingLLM is a KV-cache technique that keeps the first G tokens and the last W tokens, preserving initial attention-sink positions and a recent tail.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states StreamingLLM keeps first G tokens and last W tokens, preserving initial attention-sink positions and recent tail."
+  },
   "stress-testing": {
    "generated_at": "2026-12-05T13:36:47-05:00",
    "input_hash": "75387f03c7451660",
@@ -67142,9 +67315,9 @@
    "verifier_reason": "Passages describe SWE-Bench Pro V2 certification tasks used to test harness gains under issue-formatting and tool-output field-order changes."
   },
   "swe-bench-verified": {
-   "evidence_quote": "SWE-bench Verified and Terminal-Bench 2 rise 9.9% and 9.6% on average",
-   "generated_at": "2026-12-08T02:18:29-05:00",
-   "input_hash": "cc5ee2610f3e3608",
+   "evidence_quote": "reach 60.2% resolve on SWE-Bench Verified at 32K",
+   "generated_at": "2026-12-08T11:28:54-05:00",
+   "input_hash": "bb00faca22a70311",
    "model": "inkling-2-mini",
    "name": "SWE-Bench Verified",
    "prompt_version": "d4",
@@ -67152,14 +67325,14 @@
     "agents-discover-solutions-but-rarely-act-on-them",
     "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
     "capability-evals-climb-regression-suites-hold-the-line",
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
     "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
-    "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
-    "harness-evolution-makes-the-harness-itself-the-optimization-target"
+    "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer"
    ],
-   "text": "SWE-Bench Verified is a benchmark used to measure agent pass rates and leaderboard rankings on software-engineering tasks.",
+   "text": "SWE-Bench Verified is a software-engineering benchmark used to measure agent resolve and pass rates, including leaderboard rankings and gains from compaction, verifiers and harness evolution.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a software-engineering benchmark with pass rates, leaderboard rankings, and agent-run results."
+   "verifier_reason": "Passages use SWE-Bench Verified for resolve/pass rates, leaderboard rankings, and gains from compaction, verifiers, and harness evolution."
   },
   "swe-chat": {
    "evidence_quote": "real developer-agent conversations in SWE-chat",
@@ -69181,6 +69354,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as fixed-threshold compression and reports the 32K SWE-Bench Verified token-usage and resolve-rate effects."
+  },
+  "threshold-based-full-context-compression": {
+   "evidence_quote": "threshold-based full-context compression doubles token usage while erasing the prefix cache the next turns depend on",
+   "generated_at": "2026-12-08T11:31:02-05:00",
+   "input_hash": "fb82c46cdda3131f",
+   "model": "inkling-2-mini",
+   "name": "Threshold-based full-context compression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
+   ],
+   "text": "Threshold-based full-context compression is a compression approach that doubles token usage while erasing the prefix cache that later turns depend on.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it doubles token usage while erasing the prefix cache later turns depend on; it is a compression approach."
   },
   "threshold-drift": {
    "evidence_quote": "threshold drift means the outputs are the same quality and the instrument moved",
@@ -76063,5 +76251,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T10:29:36-05:00"
+ "updated_at": "2026-12-08T11:31:18-05:00"
 }

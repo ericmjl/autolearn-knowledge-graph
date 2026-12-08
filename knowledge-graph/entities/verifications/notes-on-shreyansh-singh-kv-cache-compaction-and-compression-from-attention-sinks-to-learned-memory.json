@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1177,
+ "completion_tokens": 1315,
+ "reasoning_tokens": 1006,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.3,
+ "completion_tokens_all": 1315,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Compression",
+   "relation": "contrasts_with",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Quote sets compression and compaction against each other with distinct definitions."
+  },
+  {
+   "id": 1,
+   "source": "StreamingLLM",
+   "relation": "uses",
+   "target": "attention sinks",
+   "verdict": "supported",
+   "reason": "Quote links initial positions/attention sinks to StreamingLLM keeping first G tokens."
+  },
+  {
+   "id": 2,
+   "source": "Llama-3.1-8B",
+   "relation": "uses",
+   "target": "KV cache",
+   "verdict": "supported",
+   "reason": "Quote gives Llama-3.1-8B-style configuration per-token KV cache cost."
+  },
+  {
+   "id": 3,
+   "source": "STILL",
+   "relation": "part_of",
+   "target": "compaction",
+   "verdict": "co_mention",
+   "reason": "Quote mentions STILL amortizing compaction, not being a component or stage of it."
+  },
+  {
+   "id": 4,
+   "source": "STILL",
+   "relation": "measured_by",
+   "target": "MCQ accuracy",
+   "verdict": "supported",
+   "reason": "Quote says STILL reports MCQ accuracy, a metric it is measured/scored by."
+  },
+  {
+   "id": 5,
+   "source": "SnapKV",
+   "relation": "uses",
+   "target": "observation window",
+   "verdict": "supported",
+   "reason": "Quote says SnapKV scores prefix positions from an observation window."
+  },
+  {
+   "id": 6,
+   "source": "Cartridges",
+   "relation": "uses",
+   "target": "context-distillation objective",
+   "verdict": "supported",
+   "reason": "Quote says Cartridges optimizes the compact cache with a context-distillation objective."
+  }
+ ]
+}

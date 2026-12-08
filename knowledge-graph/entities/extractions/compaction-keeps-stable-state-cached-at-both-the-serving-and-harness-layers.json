@@ -1,0 +1,153 @@
+{
+ "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "764d58bddf6f77e9",
+ "extracted_at": "2026-12-08T11:13:54-05:00",
+ "prompt_tokens": 1669,
+ "completion_tokens": 6242,
+ "reasoning_tokens": 4905,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 155.6,
+ "completion_tokens_all": 6242,
+ "entities": [
+  {
+   "name": "Compaction",
+   "type": "Concept",
+   "quote": "Compaction keeps stable state cached at both the serving and harness layers."
+  },
+  {
+   "name": "KV cache",
+   "type": "Concept",
+   "quote": "The KV cache makes the cost explicit."
+  },
+  {
+   "name": "Eviction",
+   "type": "Method",
+   "quote": "Eviction keeps a subset of original entries: Attention Sink keeps initial sink tokens plus the recent tail, L2 norm pruning ranks keys by -||k_i||_2, SnapKV scores prefix tokens from the observation window of the last query tokens, and H2O keeps heavy hitters plus recency under a fixed budget."
+  },
+  {
+   "name": "Cartridges",
+   "type": "Method",
+   "quote": "the Cartridges recipe generates supervision conversations from the corpus, then optimizes the compact K/V with context distillation"
+  },
+  {
+   "name": "STILL",
+   "type": "Method",
+   "quote": "STILL unrotates RoPE keys, runs perceiver latents over the cache, rerotates compact keys at latent positions, and adds an additive attention bias"
+  },
+  {
+   "name": "Proactive triggers plus selective span compression",
+   "type": "Method",
+   "quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K"
+  },
+  {
+   "name": "Threshold-based full-context compression",
+   "type": "Method",
+   "quote": "threshold-based full-context compression doubles token usage while erasing the prefix cache the next turns depend on"
+  },
+  {
+   "name": "SWE-Bench Verified",
+   "type": "Dataset",
+   "quote": "reach 60.2% resolve on SWE-Bench Verified at 32K"
+  },
+  {
+   "name": "MCQ accuracy",
+   "type": "Metric",
+   "quote": "scoring 0.315 MCQ accuracy versus 0.885 for Cartridges and 0.950 for full context"
+  },
+  {
+   "name": "online latency",
+   "type": "Metric",
+   "quote": "it reported the lowest online latency while still scoring 0.315 MCQ accuracy"
+  },
+  {
+   "name": "Llama-3.1-8B",
+   "type": "Tool",
+   "quote": "At 128 KiB per token for a Llama-3.1-8B style shape"
+  },
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "in one Qwen3-4B benchmark it reported the lowest online latency"
+  }
+ ],
+ "relations": [
+  {
+   "source": "STILL",
+   "relation": "measured_by",
+   "target": "MCQ accuracy",
+   "quote": "STILL unrotates RoPE keys, runs perceiver latents over the cache, rerotates compact keys at latent positions, and adds an additive attention bias, and in one Qwen3-4B benchmark it reported the lowest online latency while still scoring 0.315 MCQ accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote says STILL scored 0.315 MCQ accuracy."
+  },
+  {
+   "source": "STILL",
+   "relation": "measured_by",
+   "target": "online latency",
+   "quote": "STILL unrotates RoPE keys, runs perceiver latents over the cache, rerotates compact keys at latent positions, and adds an additive attention bias, and in one Qwen3-4B benchmark it reported the lowest online latency",
+   "verifier": "supported",
+   "verifier_reason": "Quote says STILL reported the lowest online latency."
+  },
+  {
+   "source": "Cartridges",
+   "relation": "measured_by",
+   "target": "MCQ accuracy",
+   "quote": "in one Qwen3-4B benchmark it reported the lowest online latency while still scoring 0.315 MCQ accuracy versus 0.885 for Cartridges and 0.950 for full context at 1024 latents.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Cartridges scored 0.885 MCQ accuracy."
+  },
+  {
+   "source": "Proactive triggers plus selective span compression",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K",
+   "verifier": "supported",
+   "verifier_reason": "Quote says they reach 60.2% resolve on SWE-Bench Verified."
+  },
+  {
+   "source": "Proactive triggers plus selective span compression",
+   "relation": "contrasts_with",
+   "target": "Threshold-based full-context compression",
+   "quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K with fewer total tokens than the uncompressed baseline, and threshold-based full-context compression doubles token usage while erasing the prefix cache the next turns depend on.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts fewer tokens vs threshold-based compression doubling usage."
+  },
+  {
+   "source": "Eviction",
+   "relation": "part_of",
+   "target": "Compaction",
+   "quote": "According to the KV-cache source, compaction works at three levels. Eviction keeps a subset of original entries",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Eviction as one of three compaction levels."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Cartridges",
+   "relation": "part_of",
+   "target": "Compaction",
+   "quote": "Per-corpus compaction trains a compact cache for one stable source; the Cartridges recipe generates supervision conversations from the corpus",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions per-corpus compaction and Cartridges recipe together, no part_of claim."
+  },
+  {
+   "source": "STILL",
+   "relation": "part_of",
+   "target": "Compaction",
+   "quote": "Amortized compaction trains one reusable compactor instead; STILL unrotates RoPE keys",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions amortized compaction and STILL as example, not component."
+  }
+ ]
+}

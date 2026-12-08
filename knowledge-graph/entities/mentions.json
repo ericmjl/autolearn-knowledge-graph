@@ -5976,6 +5976,114 @@
   "how": "alias"
  },
  {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "Compaction",
+  "type": "Concept",
+  "quote": "Compaction keeps stable state cached at both the serving and harness layers.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "KV cache",
+  "type": "Concept",
+  "quote": "The KV cache makes the cost explicit.",
+  "id": "kv-cache",
+  "how": "new"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "Eviction",
+  "type": "Method",
+  "quote": "Eviction keeps a subset of original entries: Attention Sink keeps initial sink tokens plus the recent tail, L2 norm pruning ranks keys by -||k_i||_2, SnapKV scores prefix tokens from the observation window of the last query tokens, and H2O keeps heavy hitters plus recency under a fixed budget.",
+  "id": "eviction",
+  "how": "new"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "Cartridges",
+  "type": "Method",
+  "quote": "the Cartridges recipe generates supervision conversations from the corpus, then optimizes the compact K/V with context distillation",
+  "id": "cartridges",
+  "how": "new"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "STILL",
+  "type": "Method",
+  "quote": "STILL unrotates RoPE keys, runs perceiver latents over the cache, rerotates compact keys at latent positions, and adds an additive attention bias",
+  "id": "still",
+  "how": "new"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "Proactive triggers plus selective span compression",
+  "type": "Method",
+  "quote": "proactive triggers plus selective span compression reach 60.2% resolve on SWE-Bench Verified at 32K",
+  "id": "proactive-triggers-plus-selective-span-compression",
+  "how": "new"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "Threshold-based full-context compression",
+  "type": "Method",
+  "quote": "threshold-based full-context compression doubles token usage while erasing the prefix cache the next turns depend on",
+  "id": "threshold-based-full-context-compression",
+  "how": "new"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "SWE-Bench Verified",
+  "type": "Dataset",
+  "quote": "reach 60.2% resolve on SWE-Bench Verified at 32K",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "MCQ accuracy",
+  "type": "Metric",
+  "quote": "scoring 0.315 MCQ accuracy versus 0.885 for Cartridges and 0.950 for full context",
+  "id": "mcq-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "online latency",
+  "type": "Metric",
+  "quote": "it reported the lowest online latency while still scoring 0.315 MCQ accuracy",
+  "id": "online-latency",
+  "how": "new"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "Llama-3.1-8B",
+  "type": "Tool",
+  "quote": "At 128 KiB per token for a Llama-3.1-8B style shape",
+  "id": "llama-3.1-8b",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+  "kind": "evergreen",
+  "surface": "Qwen3-4B",
+  "type": "Tool",
+  "quote": "in one Qwen3-4B benchmark it reported the lowest online latency",
+  "id": "qwen3-4b",
+  "how": "alias"
+ },
+ {
   "note": "compaction-summaries-recycle-instructions-into-trusted-state",
   "kind": "evergreen",
   "surface": "Compaction summaries",
@@ -14424,7 +14532,7 @@
   "type": "Concept",
   "quote": "The Ringelmann source formalizes the split as a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
   "id": "ringelmann",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14433,7 +14541,7 @@
   "type": "Dataset",
   "quote": "Thirty debating agents produce no more answer diversity than one on MMLU-Hard.",
   "id": "mmlu-hard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14442,7 +14550,7 @@
   "type": "Concept",
   "quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
   "id": "hard-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14451,7 +14559,7 @@
   "type": "Concept",
   "quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
   "id": "architectural-diversity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14460,7 +14568,7 @@
   "type": "Concept",
   "quote": "A homogeneous roster is a bet on independence that interaction does not deliver",
   "id": "homogeneous-roster",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14469,7 +14577,7 @@
   "type": "Method",
   "quote": "Dense debate lands homogeneous teams in the hard-ceiling regime.",
   "id": "dense-debate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14478,7 +14586,7 @@
   "type": "Metric",
   "quote": "stop adding agents when N_eff flattens rather than when the roster is full",
   "id": "n_eff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14505,7 +14613,7 @@
   "type": "Concept",
   "quote": "A noise placebo tracks self-correction",
   "id": "noise-placebo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14514,7 +14622,7 @@
   "type": "Concept",
   "quote": "A noise placebo tracks self-correction",
   "id": "self-correction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
@@ -14523,7 +14631,7 @@
   "type": "Paper",
   "quote": "[[notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective|Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size]]",
   "id": "ringelmann-effect-in-multi-agent-llm-systems",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -42531,7 +42639,7 @@
   "type": "Concept",
   "quote": "The Hugging Face paper page for the Ringelmann scaling law argues that nominal agent count is the wrong unit for inference-time multi-agent systems",
   "id": "ringelmann-scaling-law",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
@@ -42540,7 +42648,7 @@
   "type": "Concept",
   "quote": "a team's independent evidence is governed by a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
   "id": "two-parameter-law",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
@@ -42549,7 +42657,7 @@
   "type": "Concept",
   "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not.",
   "id": "hard-ceiling-regime",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
@@ -42567,7 +42675,7 @@
   "type": "Method",
   "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not.",
   "id": "communication-mode-interventions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
@@ -42594,7 +42702,7 @@
   "type": "Dataset",
   "quote": "On free-form math, dense peer influence collapses the answer-level regime from sublinear into hard-ceiling; correctness-level fits remain hard-ceiling throughout.",
   "id": "free-form-math",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
@@ -42603,7 +42711,7 @@
   "type": "Concept",
   "quote": "On free-form math, dense peer influence collapses the answer-level regime from sublinear into hard-ceiling; correctness-level fits remain hard-ceiling throughout.",
   "id": "dense-peer-influence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
@@ -42612,7 +42720,7 @@
   "type": "Concept",
   "quote": "The authors fit the functional form to 44 model × task × condition cells at R^2 > 0.99",
   "id": "functional-form",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
@@ -42630,7 +42738,7 @@
   "type": "Method",
   "quote": "A mean-field theorem predicts that peer count k and rounds τ during agent debate enter the dynamics only through their product kτ.",
   "id": "mean-field-theorem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic",
@@ -47455,6 +47563,114 @@
   "quote": "Context anxiety moves the first compaction far earlier.",
   "id": "context-anxiety",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "The takeaway is that KV compaction is three levels: eviction, per-corpus compaction, and amortized compaction",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "Compression",
+  "type": "Concept",
+  "quote": "Compression keeps a subset of existing KV entries",
+  "id": "compression",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "StreamingLLM",
+  "type": "Method",
+  "quote": "StreamingLLM keeps the first G tokens and the last W tokens",
+  "id": "streamingllm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "attention sinks",
+  "type": "Concept",
+  "quote": "the initial positions act as attention sinks where excess attention mass is safely allocated",
+  "id": "attention-sinks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "Llama-3.1-8B",
+  "type": "Tool",
+  "quote": "For a Llama-3.1-8B style configuration",
+  "id": "llama-3.1-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "KV cache",
+  "type": "Concept",
+  "quote": "each token costs 128 KiB of KV cache",
+  "id": "kv-cache",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "Cartridges",
+  "type": "Method",
+  "quote": "Cartridges train a per-corpus compact KV cache as offline compilation",
+  "id": "cartridges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "context-distillation objective",
+  "type": "Concept",
+  "quote": "then optimizes the compact cache with a context-distillation objective",
+  "id": "context-distillation-objective",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "STILL",
+  "type": "Method",
+  "quote": "STILL amortizes compaction across corpora",
+  "id": "still",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "MCQ accuracy",
+  "type": "Metric",
+  "quote": "lowest MCQ accuracy",
+  "id": "mcq-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "SnapKV",
+  "type": "Method",
+  "quote": "SnapKV scores prefix positions from an observation window",
+  "id": "snapkv",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+  "kind": "source-note",
+  "surface": "observation window",
+  "type": "Concept",
+  "quote": "SnapKV scores prefix positions from an observation window",
+  "id": "observation-window",
+  "how": "new"
  },
  {
   "note": "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal",

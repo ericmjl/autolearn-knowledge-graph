@@ -1,0 +1,78 @@
+{
+ "note": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1299,
+ "completion_tokens": 1140,
+ "reasoning_tokens": 813,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.9,
+ "completion_tokens_all": 1140,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "STILL",
+   "relation": "measured_by",
+   "target": "MCQ accuracy",
+   "verdict": "supported",
+   "reason": "Quote says STILL scored 0.315 MCQ accuracy."
+  },
+  {
+   "id": 1,
+   "source": "STILL",
+   "relation": "measured_by",
+   "target": "online latency",
+   "verdict": "supported",
+   "reason": "Quote says STILL reported the lowest online latency."
+  },
+  {
+   "id": 2,
+   "source": "Cartridges",
+   "relation": "measured_by",
+   "target": "MCQ accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports Cartridges scored 0.885 MCQ accuracy."
+  },
+  {
+   "id": 3,
+   "source": "Proactive triggers plus selective span compression",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Verified",
+   "verdict": "supported",
+   "reason": "Quote says they reach 60.2% resolve on SWE-Bench Verified."
+  },
+  {
+   "id": 4,
+   "source": "Proactive triggers plus selective span compression",
+   "relation": "contrasts_with",
+   "target": "Threshold-based full-context compression",
+   "verdict": "supported",
+   "reason": "Quote contrasts fewer tokens vs threshold-based compression doubling usage."
+  },
+  {
+   "id": 5,
+   "source": "Eviction",
+   "relation": "part_of",
+   "target": "Compaction",
+   "verdict": "supported",
+   "reason": "Quote lists Eviction as one of three compaction levels."
+  },
+  {
+   "id": 6,
+   "source": "Cartridges",
+   "relation": "part_of",
+   "target": "Compaction",
+   "verdict": "co_mention",
+   "reason": "Quote mentions per-corpus compaction and Cartridges recipe together, no part_of claim."
+  },
+  {
+   "id": 7,
+   "source": "STILL",
+   "relation": "part_of",
+   "target": "Compaction",
+   "verdict": "co_mention",
+   "reason": "Quote mentions amortized compaction and STILL as example, not component."
+  }
+ ]
+}
