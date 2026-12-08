@@ -13084,16 +13084,18 @@
       "slug": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
       "inputs": [
         "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
-        "green-exit-codes-certify-nothing-so-verify-the-artifact"
+        "green-exit-codes-certify-nothing-so-verify-the-artifact",
+        "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
       ],
       "provenance_urls": [
         "https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2",
         "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
         "https://arxiv.org/abs/2401.07339",
-        "https://addyosmani.com/blog/ai-coding-workflow/"
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://dev.to/oolongtea2026/the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing-55co"
       ],
       "created_at": "2026-12-02T08:02:48Z",
-      "updated_at": "2026-12-02T08:02:48Z",
+      "updated_at": "2026-12-08T19:04:53Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -21635,6 +21637,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports.md"
+    },
+    {
+      "id": "raw-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "type": "RawArticle",
+      "label": "The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing",
+      "title": "The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing",
+      "url": "https://dev.to/oolongtea2026/the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing-55co",
+      "hash_sha256": "748c6f43f2e76e2f",
+      "fetched_at": "2026-12-08T19:01:36Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing.md",
+      "created_at": "2026-12-08T19:05:56Z"
+    },
+    {
+      "id": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "type": "SourceNote",
+      "label": "Notes on: The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing",
+      "title": "Notes on: The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing",
+      "raw": "the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "url": "https://dev.to/oolongtea2026/the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing-55co",
+      "created_at": "2026-12-08T19:01:56Z",
+      "updated_at": "2026-12-08T19:01:56Z",
+      "path": "source-notes/notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing.md"
     }
   ],
   "edges": [
@@ -33350,6 +33376,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "target": "raw-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
       "target": "raw-the-bottleneck-moved-most-teams-have-not-karim-bhalwani"
     },
@@ -39150,6 +39181,11 @@
       "target": "green-exit-codes-certify-nothing-so-verify-the-artifact"
     },
     {
+      "type": "SYNTHESIZES",
+      "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+      "target": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing"
+    },
+    {
       "type": "EXTENDS",
       "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
       "target": "green-exit-codes-certify-nothing-so-verify-the-artifact",
@@ -39177,6 +39213,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

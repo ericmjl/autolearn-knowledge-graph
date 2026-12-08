@@ -71,6 +71,7 @@
 - [[notes-on-agent-memory-poisoning-provenance-can-t-buy-truth|Agent memory poisoning: provenance can't buy truth]]
 - [[notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption|Anthropic, OpenAI, and Google Confront Stealing AI Reasoning Traces Despite Encryption]]
 - [[notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit|Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit]]
+- [[notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing|The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing]]
 
 ## Notes
 
