@@ -1,0 +1,148 @@
+{
+ "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f8d85bf48acdaf44",
+ "extracted_at": "2026-12-08T13:09:20-05:00",
+ "prompt_tokens": 1557,
+ "completion_tokens": 3383,
+ "reasoning_tokens": 2378,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 95.4,
+ "completion_tokens_all": 3383,
+ "entities": [
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "The guide turns an LLM judge from vibes into an instrument"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "measure agreement with a human reference"
+  },
+  {
+   "name": "human reference sample",
+   "type": "Concept",
+   "quote": "the expensive part is the 100-200 item human reference sample"
+  },
+  {
+   "name": "standard errors",
+   "type": "Metric",
+   "quote": "report standard errors"
+  },
+  {
+   "name": "execution-based grading",
+   "type": "Method",
+   "quote": "Gates that need reproducible verdicts stay on execution-based grading"
+  },
+  {
+   "name": "recalibration",
+   "type": "Concept",
+   "quote": "Recalibration is triggered, not spot-checked. Recalibrate when the judge model changes"
+  },
+  {
+   "name": "promotion",
+   "type": "Concept",
+   "quote": "Promotion is precision-bounded. The judge may gate only the decisions whose required precision its measured agreement supports"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "Position: re-grade pairwise items with the order swapped and treat the flip rate as the position bias"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "Self-preference: if the judge also generates candidates, measure the delta it awards its own outputs"
+  },
+  {
+   "name": "reasoning limit",
+   "type": "Concept",
+   "quote": "Reasoning limit: check agreement separately on the hardest stratum; judges degrade there first"
+  },
+  {
+   "name": "verbosity",
+   "type": "Concept",
+   "quote": "Verbosity: grade length-controlled variants of the same content and measure the drift"
+  },
+  {
+   "name": "human reference",
+   "type": "Concept",
+   "quote": "measure agreement with a human reference"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "The guide turns an LLM judge from vibes into an instrument: sample and audit real graded items, measure agreement with a human reference",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judge is measured by agreement with a human reference."
+  },
+  {
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "execution-based grading",
+   "quote": "Calibration bounds a judge; it does not make it deterministic. Gates that need reproducible verdicts stay on execution-based grading",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets judge against execution-based grading for reproducible verdicts."
+  },
+  {
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "judge",
+   "quote": "Recalibration is triggered, not spot-checked. Recalibrate when the judge model changes",
+   "verifier": "supported",
+   "verifier_reason": "Recalibration is triggered when the judge model changes."
+  },
+  {
+   "source": "promotion",
+   "relation": "depends_on",
+   "target": "agreement",
+   "quote": "Promotion is precision-bounded. The judge may gate only the decisions whose required precision its measured agreement supports",
+   "verifier": "supported",
+   "verifier_reason": "Promotion is bounded by measured agreement supporting required precision."
+  },
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "human reference",
+   "quote": "The guide turns an LLM judge from vibes into an instrument: sample and audit real graded items, measure agreement with a human reference",
+   "verifier": "supported",
+   "verifier_reason": "Judge is instrumented by measuring agreement with a human reference."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "judge",
+    "relation": "measured_by",
+    "target": "standard errors",
+    "quote": "Judge-fed comparisons need error bars. Treat graded items as samples from a larger population and report standard errors"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "human reference sample",
+   "quote": "Calibration bounds a judge; it does not make it deterministic. Gates that need reproducible verdicts stay on execution-based grading, and the standard tooling makes running the calibrated judge cheap; the expensive part is the 100-200 item human reference sample",
+   "verifier": "co_mention",
+   "verifier_reason": "Human reference sample is mentioned as expensive, not as required for judge operation."
+  }
+ ]
+}

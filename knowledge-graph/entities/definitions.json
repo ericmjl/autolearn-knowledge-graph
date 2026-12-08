@@ -3341,24 +3341,24 @@
    "verifier_reason": "Passage states Agnost AI lays out the online-to-offline loop for agent evals and describes that loop."
   },
   "agreement": {
-   "evidence_quote": "agreement between the judge and humans decaying more than 0.05",
-   "generated_at": "2026-12-08T07:20:49-05:00",
-   "input_hash": "a34e97e8e104c397",
+   "evidence_quote": "measure agreement against that human reference",
+   "generated_at": "2026-12-08T13:20:49-05:00",
+   "input_hash": "410c1c0c1a96da4b",
    "model": "inkling-2-mini",
    "name": "agreement",
    "prompt_version": "d4",
    "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
     "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
     "notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq",
-    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
-    "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
-    "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
+    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
    ],
-   "text": "Agreement is a metric measuring how closely a judge's scores match human labels, used to check calibration and gate judge adoption.",
+   "text": "Agreement is a measure of how closely a judge's scores match a human reference, used to check calibration and gate judge-fed decisions.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly define agreement as the measure of judge-human match, used for calibration checks and gates."
+   "verifier_reason": "Passages describe measuring agreement against a human reference to check calibration and gate judge-fed decisions."
   },
   "ahe": {
    "generated_at": "2026-12-05T10:31:43-05:00",
@@ -8829,18 +8829,19 @@
   },
   "calibrated-judge": {
    "evidence_quote": "A calibrated judge clears agreement plus probes green and sits in the pass-rate gate with flake-aware rates.",
-   "generated_at": "2026-12-06T05:21:53-05:00",
-   "input_hash": "403a488c29fedd3a",
+   "generated_at": "2026-12-08T13:21:11-05:00",
+   "input_hash": "a66d024c6cc0acec",
    "model": "inkling-2-mini",
    "name": "calibrated judge",
    "prompt_version": "d4",
    "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
     "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
    ],
-   "text": "A calibrated judge is a judge that clears agreement plus probes green and sits in the pass-rate gate with flake-aware rates.",
+   "text": "A calibrated judge is an LLM judge whose measured agreement and probes support gating decisions; it clears agreement plus probes green and sits in the pass-rate gate with flake-aware rates.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states a calibrated judge clears agreement plus probes green and sits in the pass-rate gate with flake-aware rates."
+   "verifier_reason": "Passages say a calibrated judge clears agreement plus probes green, sits in the pass-rate gate with flake-aware rates, and gates only decisions its measured agreement supports."
   },
   "calibrated-judgment": {
    "evidence_quote": "Release gates consume statistical consistency and calibrated judgment, not one green run",
@@ -18927,6 +18928,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states deterministic invariants stay binary and merge-blocking, and a calibrated judge cannot excuse a violation."
   },
+  "deterministic-layer": {
+   "evidence_quote": "rules the deterministic layer as the decider",
+   "generated_at": "2026-12-08T13:21:41-05:00",
+   "input_hash": "430b50642785d26d",
+   "model": "inkling-2-mini",
+   "name": "deterministic layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports"
+   ],
+   "text": "The deterministic layer is the decider in a two-layer answer, keeping the hard layer while the judge advises.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is the decider in a two-layer answer, keeping the hard layer while the judge advises."
+  },
   "deterministic-matcher": {
    "evidence_quote": "scoring detectors with a deterministic matcher instead of an LLM judge",
    "generated_at": "2026-12-05T15:38:44-05:00",
@@ -23196,6 +23212,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states tool design splits into discovery, execution, invocation, and execution stays intact as catalog grows."
+  },
+  "execution-based-grading": {
+   "evidence_quote": "Gates that need reproducible verdicts stay on execution-based grading",
+   "generated_at": "2026-12-08T13:21:11-05:00",
+   "input_hash": "21aa6210e0038e24",
+   "model": "inkling-2-mini",
+   "name": "execution-based grading",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+   ],
+   "text": "Execution-based grading is the approach used for gates that need reproducible verdicts, since calibration bounds a judge but does not make it deterministic.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state calibration bounds a judge but never makes it deterministic, so gates needing reproducible verdicts stay on execution-based grading."
   },
   "execution-feedback": {
    "evidence_quote": "Execution feedback guides harness rewrites",
@@ -33001,6 +33033,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the human panel is an eval signal measuring whether humans see a difference on a weekly production sample."
   },
+  "human-reference": {
+   "evidence_quote": "measure agreement with a human reference",
+   "generated_at": "2026-12-08T13:21:41-05:00",
+   "input_hash": "474b964eb1b63140",
+   "model": "inkling-2-mini",
+   "name": "human reference",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+   ],
+   "text": "A human reference is the standard against which an LLM judge's agreement is measured.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says agreement is measured with a human reference, matching the proposed standard."
+  },
+  "human-reference-sample": {
+   "evidence_quote": "the expensive part is the 100-200 item human reference sample",
+   "generated_at": "2026-12-08T13:21:41-05:00",
+   "input_hash": "a85ddfdcf96f55aa",
+   "model": "inkling-2-mini",
+   "name": "human reference sample",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+   ],
+   "text": "A human reference sample is the 100-200 item set used for calibration, and it is the expensive part.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies the 100-200 item human reference sample as the expensive part in calibration."
+  },
   "human-review": {
    "evidence_quote": "High-risk changes, including deleting claims, rewriting canonical pages, changing decision records, and resolving contradictions, should get human review.",
    "generated_at": "2026-12-06T01:21:31-05:00",
@@ -35719,24 +35781,24 @@
    "verifier_reason": "Passages state JSON Schema proves shape not truth, is used for structured output, and cannot express conventions carried by tool-use examples."
   },
   "judge": {
-   "evidence_quote": "with judges calibrated against human labels",
-   "generated_at": "2026-12-08T09:29:41-05:00",
-   "input_hash": "ff7e4f5521b2dfa1",
+   "evidence_quote": "The guide turns an LLM judge from vibes into an instrument",
+   "generated_at": "2026-12-08T13:20:49-05:00",
+   "input_hash": "b5c0517e20e25f92",
    "model": "inkling-2-mini",
    "name": "judge",
    "prompt_version": "d4",
    "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
     "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "notes-on-1-introduction",
     "notes-on-analyzing-ai-model-behavior-in-production",
-    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
-    "notes-on-llm-evaluation-framework-trajectories-vs-outputs"
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
    ],
-   "text": "A judge is an evaluation component that scores or selects candidates from traces, proxy signals, or rubrics, and is calibrated and tracked against human labels.",
+   "text": "A judge is an LLM-based evaluator that scores or selects candidates and is calibrated against human references before it gates decisions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe the judge as selecting candidates via traces/proxy signals, scoring, and being calibrated/tracked against human labels."
+   "verifier_reason": "Passages describe an LLM judge that scores/selects candidates and is calibrated against human references before gating decisions."
   },
   "judge-bench": {
    "evidence_quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement",
@@ -50456,24 +50518,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "position-bias": {
-   "evidence_quote": "Position bias flips up to 40% of verdicts on closely matched pairs.",
-   "generated_at": "2026-12-05T17:26:36-05:00",
-   "input_hash": "32d877801c3a3553",
+   "evidence_quote": "Test position bias by running every pair in AB and BA order and counting flips",
+   "generated_at": "2026-12-08T13:20:49-05:00",
+   "input_hash": "082d2692ababcca2",
    "model": "inkling-2-mini",
    "name": "Position bias",
    "prompt_version": "d4",
    "source_notes": [
     "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
     "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
     "notes-on-llm-judge-bias-and-reliability-learnixo",
-    "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow",
-    "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing"
+    "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow"
    ],
-   "text": "Position bias is a systematic judge bias in which the judge favors whichever answer sits in position A, flipping up to 40% of verdicts on closely matched pairs.",
+   "text": "Position bias is a judge bias in which the same quality answer is favored by position, detected by swapping order and counting flips.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe position bias as judges favoring position A, flipping up to 40% of verdicts on closely matched pairs."
+   "verifier_reason": "Passages describe position bias as favoring an answer by position, detected by swapping order and counting flips."
   },
   "position-bias-floor": {
    "evidence_quote": "the flip rate between A-then-B and B-then-A orderings is the position-bias floor",
@@ -50903,6 +50965,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage uses Precision@1 to compare DAT vs fixed hybrid on hybrid-sensitive queries."
+  },
+  "precision-ceiling": {
+   "evidence_quote": "the precision ceiling that decides which decisions the judge gates at all",
+   "generated_at": "2026-12-08T13:21:41-05:00",
+   "input_hash": "bcac70a3827bb607",
+   "model": "inkling-2-mini",
+   "name": "precision ceiling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports"
+   ],
+   "text": "A precision ceiling is the limit that decides which decisions a judge gates, only those whose required precision its measured agreement supports.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it decides which decisions the judge gates, only those within measured agreement precision."
   },
   "predefined-categories": {
    "evidence_quote": "Predefined categories can make you overlook unexpected failures",
@@ -52059,6 +52136,36 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "promotion": {
+   "evidence_quote": "Promotion is precision-bounded. The judge may gate only the decisions whose required precision its measured agreement supports",
+   "generated_at": "2026-12-08T13:21:57-05:00",
+   "input_hash": "c391557ce1092309",
+   "model": "inkling-2-mini",
+   "name": "promotion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+   ],
+   "text": "Promotion is a precision-bounded rule: a judge may gate only the decisions whose required precision its measured agreement supports.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states promotion is precision-bounded and the judge may gate only decisions whose required precision its measured agreement supports."
+  },
+  "promotion-decision": {
+   "evidence_quote": "write the promotion decision: which decisions it may gate, which it may only report, and the recalibration triggers that revoke it the day the instrument changes",
+   "generated_at": "2026-12-08T13:21:57-05:00",
+   "input_hash": "2c8dda7eac82abc5",
+   "model": "inkling-2-mini",
+   "name": "promotion decision",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports"
+   ],
+   "text": "A promotion decision is the written rule made before a judge gates anything, stating which decisions it may gate, which it may only report, and the recalibration triggers that revoke it when the instrument changes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the written rule before gating: which decisions may gate, which only report, and recalibration triggers."
   },
   "promotion-gates": {
    "evidence_quote": "Promotion gates should be multidimensional, not a single global accuracy target.",
@@ -55571,6 +55678,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state reasoning blocks are authenticated ciphertexts returned by frontier LLM APIs under one global key, stored and returned by clients on later turns."
   },
+  "reasoning-limit": {
+   "evidence_quote": "Reasoning limit: check agreement separately on the hardest stratum; judges degrade there first",
+   "generated_at": "2026-12-08T13:21:57-05:00",
+   "input_hash": "54ce716647e2a294",
+   "model": "inkling-2-mini",
+   "name": "reasoning limit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+   ],
+   "text": "A reasoning limit is a check that agreement is measured separately on the hardest stratum, because judges degrade there first.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says check agreement separately on the hardest stratum because judges degrade there first."
+  },
   "reasoning-models": {
    "evidence_quote": "Reasoning models trade compute for accuracy.",
    "generated_at": "2026-12-05T16:35:13-05:00",
@@ -55713,21 +55835,23 @@
    "verifier_reason": "Passage describes a rubric judge whose criteria are rewritten via failure-balanced training, chance-corrected prompt rewriting, and untouched validation selection to survive rare-failure problems."
   },
   "recalibration": {
-   "evidence_quote": "Judges need recalibration when their model, prompt, or product changes.",
-   "generated_at": "2026-12-04T21:22:11-05:00",
-   "input_hash": "bf75247e9f34f6fb",
+   "evidence_quote": "Recalibration is triggered, not spot-checked",
+   "generated_at": "2026-12-08T13:21:11-05:00",
+   "input_hash": "f26308aeff691c3a",
    "model": "inkling-2-mini",
    "name": "recalibration",
    "prompt_version": "d4",
    "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
     "high-abstention-means-the-holdout-is-not-certifying-the-judge",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
-    "notes-on-analyzing-ai-model-behavior-in-production"
+    "notes-on-analyzing-ai-model-behavior-in-production",
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
    ],
-   "text": "Recalibration is a method for re-aligning a judge when its model, prompt, or product changes or when calibration drifts, though it can raise an in-sample score without widening the region it certifies.",
+   "text": "Recalibration is the re-alignment of a judge when its model, prompt, rubric, task distribution, candidate family, or calibration drift changes; it rewrites the criteria that produce the score.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages define recalibration as re-aligning a judge after model/prompt/product change or drift, with a caveat about in-sample scores."
+   "verifier_reason": "Passages state recalibration is triggered by model/prompt/rubric/task-distribution/candidate-family/calibration-drift changes and rewrites the criteria producing the score."
   },
   "recall": {
    "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
@@ -59595,6 +59719,21 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passage identifies him as SygentAI's Samir Sengupta and states his argument about finite, non-renewable evaluation cases becoming regression checks."
   },
+  "sample-and-audit": {
+   "evidence_quote": "sample and audit (100 to 200 real graded items, stratified across the score range, humans grading blind with the same rubric)",
+   "generated_at": "2026-12-08T13:21:57-05:00",
+   "input_hash": "cfdb0b224801b720",
+   "model": "inkling-2-mini",
+   "name": "sample and audit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports"
+   ],
+   "text": "Sample and audit is a protocol that samples 100 to 200 real graded items, stratified across the score range, with humans grading blind with the same rubric.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the protocol: 100-200 real graded items, stratified across score range, humans grading blind with same rubric."
+  },
   "sampled-judging": {
    "evidence_quote": "Sampled judging gives a real quality number on live traffic.",
    "generated_at": "2026-12-06T08:20:21-05:00",
@@ -61094,9 +61233,9 @@
    "verifier_reason": "Passages state the mechanism (agent inspects task/tools/environment and reports a token estimate) and that estimates are cheap, noisy, weak-to-moderate, systematically low, and coarse triage rather than enforcement."
   },
   "self-preference": {
-   "evidence_quote": "favors its own outputs regardless of quality",
-   "generated_at": "2026-12-04T23:23:35-05:00",
-   "input_hash": "2d43c8938ebfdbcd",
+   "evidence_quote": "measure the delta it awards its own outputs",
+   "generated_at": "2026-12-08T13:20:49-05:00",
+   "input_hash": "07647d0f1c686a18",
    "model": "inkling-2-mini",
    "name": "Self-preference",
    "prompt_version": "d4",
@@ -61106,12 +61245,12 @@
     "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
     "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
-    "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble"
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
    ],
-   "text": "Self-preference is a judge bias in which a model favors its own outputs or drafts regardless of quality, often because it recognizes its own formatting and phrasing.",
+   "text": "Self-preference is a judge bias where a model favors its own outputs regardless of quality, measured by the delta it awards its own drafts.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as a judge bias favoring its own outputs/drafts regardless of quality, often via self-recognized formatting/phrasing."
+   "verifier_reason": "Passages describe self-preference as favoring own outputs regardless of quality, measured by the delta awarded to own outputs."
   },
   "self-preference-bias": {
    "evidence_quote": "Self-preference bias is driven by output familiarity (low perplexity)",
@@ -65208,6 +65347,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages use standard deviation to flag unreliable judgments and compare per-task detection rates."
   },
+  "standard-errors": {
+   "evidence_quote": "Treat graded items as samples from a larger population and report standard errors",
+   "generated_at": "2026-12-08T13:22:12-05:00",
+   "input_hash": "0eccc625efa28c2d",
+   "model": "inkling-2-mini",
+   "name": "standard errors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+   ],
+   "text": "Standard errors are error bars reported for judge-fed comparisons, capturing sampling error so the minimum meaningful score difference can be defined.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says judge-fed comparisons need error bars/standard errors from sampling, with minimum meaningful score difference defined by variance plus sampling error."
+  },
   "standard-mad": {
    "evidence_quote": "standard MAD flips isolated-agent safety into unsafe consensus",
    "generated_at": "2026-12-05T15:42:52-05:00",
@@ -68702,6 +68856,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe long trajectories with subtle spread first mistakes and tracking claim introduction, consequence, and reuse."
+  },
+  "telemetry": {
+   "evidence_quote": "everything else reporting as telemetry",
+   "generated_at": "2026-12-08T13:22:12-05:00",
+   "input_hash": "8b973c888a79c7f4",
+   "model": "inkling-2-mini",
+   "name": "telemetry",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports"
+   ],
+   "text": "Telemetry is the reporting status for decisions the calibrated judge does not gate, as opposed to the decisions it gates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says decisions not gated by the judge report as telemetry, unlike decisions the judge gates."
   },
   "tell-me-about-yourself-llms-are-aware-of-their-learned-behaviors": {
    "generated_at": "2026-12-05T13:37:15-05:00",
@@ -74061,19 +74230,20 @@
    "verifier_reason": "Passages describe verbatim old context preserved across compaction and recommend a 30k-60k tail rather than a short digest."
   },
   "verbosity": {
-   "evidence_quote": "verbosity (pair the gold-answer response with a deliberately padded twin; the wrong winner reveals length preference)",
-   "generated_at": "2026-12-04T19:19:06-05:00",
-   "input_hash": "060d61fa0f8383df",
+   "evidence_quote": "Verbosity: grade length-controlled variants of the same content and measure the drift",
+   "generated_at": "2026-12-08T13:21:11-05:00",
+   "input_hash": "78096f9d4876f70b",
    "model": "inkling-2-mini",
    "name": "Verbosity",
    "prompt_version": "d4",
    "source_notes": [
-    "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides"
+    "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
+    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
    ],
-   "text": "Verbosity is a control task that pairs a gold-answer response with a deliberately padded twin to reveal a judge's length preference.",
+   "text": "Verbosity is a judge length-preference bias: grade length-controlled variants of the same content and measure the drift, or pair a gold-answer response with a padded twin and watch for the wrong winner.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage defines verbosity as pairing the gold-answer response with a deliberately padded twin, where the wrong winner reveals length preference."
+   "verifier_reason": "Passages define verbosity as length preference, probed by grading length-controlled variants or pairing a gold answer with a padded twin."
   },
   "verbosity-bias": {
    "evidence_quote": "verbosity bias (longer responses win even when shorter is more appropriate)",
@@ -76411,5 +76581,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T12:20:41-05:00"
+ "updated_at": "2026-12-08T13:22:27-05:00"
 }

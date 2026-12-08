@@ -1,0 +1,118 @@
+{
+ "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b541947ee744c371",
+ "extracted_at": "2026-12-08T13:09:30-05:00",
+ "prompt_tokens": 1543,
+ "completion_tokens": 3802,
+ "reasoning_tokens": 3052,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.6,
+ "completion_tokens_all": 3802,
+ "entities": [
+  {
+   "name": "calibrated judge",
+   "type": "Concept",
+   "quote": "A calibrated judge may gate only the decisions whose required precision its measured agreement supports"
+  },
+  {
+   "name": "sample and audit",
+   "type": "Method",
+   "quote": "The protocol in the new source runs sample and audit (100 to 200 real graded items, stratified across the score range, humans grading blind with the same rubric)"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "measure agreement against that human reference"
+  },
+  {
+   "name": "execution-based grading",
+   "type": "Method",
+   "quote": "reproducible gates stay on execution-based grading"
+  },
+  {
+   "name": "deterministic layer",
+   "type": "Concept",
+   "quote": "That note rules the deterministic layer as the decider and the judge as an advisor"
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "Calibration bounds a judge; it never makes it deterministic, so reproducible gates stay on execution-based grading."
+  },
+  {
+   "name": "promotion decision",
+   "type": "Concept",
+   "quote": "before letting a judge gate anything, write the promotion decision"
+  },
+  {
+   "name": "precision ceiling",
+   "type": "Concept",
+   "quote": "the new source adds the precision ceiling that decides which decisions the judge gates at all"
+  },
+  {
+   "name": "recalibration",
+   "type": "Concept",
+   "quote": "Recalibration is triggered, not spot-checked"
+  },
+  {
+   "name": "telemetry",
+   "type": "Concept",
+   "quote": "everything else reporting as telemetry"
+  }
+ ],
+ "relations": [
+  {
+   "source": "calibrated judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "A calibrated judge may gate only the decisions whose required precision its measured agreement supports",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties the judge's measured agreement to what it may gate."
+  },
+  {
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "execution-based grading",
+   "quote": "Calibration bounds a judge; it never makes it deterministic, so reproducible gates stay on execution-based grading.",
+   "verifier": "supported",
+   "verifier_reason": "Judge is contrasted with execution-based grading for reproducible gates."
+  },
+  {
+   "source": "deterministic layer",
+   "relation": "contrasts_with",
+   "target": "judge",
+   "quote": "That note rules the deterministic layer as the decider and the judge as an advisor",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic layer and judge are set as decider versus advisor."
+  },
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "promotion decision",
+   "quote": "before letting a judge gate anything, write the promotion decision",
+   "verifier": "supported",
+   "verifier_reason": "Promotion decision must be written before the judge gates anything."
+  },
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "precision ceiling",
+   "quote": "the new source adds the precision ceiling that decides which decisions the judge gates at all",
+   "verifier": "supported",
+   "verifier_reason": "Precision ceiling decides which decisions the judge gates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

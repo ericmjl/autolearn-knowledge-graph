@@ -30295,6 +30295,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "sample-and-audit": {
+   "name": "sample and audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "execution-based-grading": {
+   "name": "execution-based grading",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-layer": {
+   "name": "deterministic layer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion-decision": {
+   "name": "promotion decision",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "precision-ceiling": {
+   "name": "precision ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "telemetry": {
+   "name": "telemetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-reference-sample": {
+   "name": "human reference sample",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standard-errors": {
+   "name": "standard errors",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promotion": {
+   "name": "promotion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-limit": {
+   "name": "reasoning limit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-reference": {
+   "name": "human reference",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -43240,6 +43306,56 @@
    "string": 0.833,
    "cosine": 0.745,
    "note": "notes-on-tool-search-openai-api",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "execution-based grading",
+   "b": "Outcome-based grading",
+   "b_id": "outcome-based-grading",
+   "string": 0.773,
+   "cosine": 0.883,
+   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic layer",
+   "b": "deterministic gates",
+   "b_id": "deterministic-gates",
+   "string": 0.865,
+   "cosine": 0.807,
+   "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "promotion",
+   "b": "promotion path",
+   "b_id": "promotion-path",
+   "string": 0.783,
+   "cosine": 0.868,
+   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reasoning limit",
+   "b": "reasoning",
+   "b_id": "reasoning",
+   "string": 0.75,
+   "cosine": 0.853,
+   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human reference",
+   "b": "human reference sample",
+   "b_id": "human-reference-sample",
+   "string": 0.811,
+   "cosine": 0.905,
+   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

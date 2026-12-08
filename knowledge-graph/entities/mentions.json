@@ -63,6 +63,96 @@
   "how": "alias"
  },
  {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "calibrated judge",
+  "type": "Concept",
+  "quote": "A calibrated judge may gate only the decisions whose required precision its measured agreement supports",
+  "id": "calibrated-judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "sample and audit",
+  "type": "Method",
+  "quote": "The protocol in the new source runs sample and audit (100 to 200 real graded items, stratified across the score range, humans grading blind with the same rubric)",
+  "id": "sample-and-audit",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "measure agreement against that human reference",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "execution-based grading",
+  "type": "Method",
+  "quote": "reproducible gates stay on execution-based grading",
+  "id": "execution-based-grading",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "deterministic layer",
+  "type": "Concept",
+  "quote": "That note rules the deterministic layer as the decider and the judge as an advisor",
+  "id": "deterministic-layer",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "Calibration bounds a judge; it never makes it deterministic, so reproducible gates stay on execution-based grading.",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "promotion decision",
+  "type": "Concept",
+  "quote": "before letting a judge gate anything, write the promotion decision",
+  "id": "promotion-decision",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "precision ceiling",
+  "type": "Concept",
+  "quote": "the new source adds the precision ceiling that decides which decisions the judge gates at all",
+  "id": "precision-ceiling",
+  "how": "new"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "recalibration",
+  "type": "Concept",
+  "quote": "Recalibration is triggered, not spot-checked",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+  "kind": "evergreen",
+  "surface": "telemetry",
+  "type": "Concept",
+  "quote": "everything else reporting as telemetry",
+  "id": "telemetry",
+  "how": "new"
+ },
+ {
   "note": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
   "kind": "evergreen",
   "surface": "staleness",
@@ -14271,7 +14361,7 @@
   "type": "Concept",
   "quote": "Hosted tool search fits when the app knows the full inventory of tools at request time",
   "id": "hosted-tool-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
@@ -14280,7 +14370,7 @@
   "type": "Concept",
   "quote": "client-executed tool search fits when discovery depends on project state, tenant state, or another system the app controls",
   "id": "client-executed-tool-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
@@ -14289,7 +14379,7 @@
   "type": "Paper",
   "quote": "According to the OpenAI tool-search guide, the app declares functions, namespaces, or MCP servers up front",
   "id": "openai-tool-search-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
@@ -14307,7 +14397,7 @@
   "type": "Concept",
   "quote": "In client mode the model emits a tool_search_call",
   "id": "client-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
@@ -14316,7 +14406,7 @@
   "type": "Tool",
   "quote": "the model emits a tool_search_call, the app performs the lookup",
   "id": "tool_search_call",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
@@ -14325,7 +14415,7 @@
   "type": "Tool",
   "quote": "the app returns the matching tool_search_output with the same call_id",
   "id": "tool_search_output",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
@@ -24991,6 +25081,114 @@
   "quote": "the four question types (comprehensive, reporting, reasoning, ambiguous)",
   "id": "four-question-types",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "The guide turns an LLM judge from vibes into an instrument",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "measure agreement with a human reference",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "human reference sample",
+  "type": "Concept",
+  "quote": "the expensive part is the 100-200 item human reference sample",
+  "id": "human-reference-sample",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "standard errors",
+  "type": "Metric",
+  "quote": "report standard errors",
+  "id": "standard-errors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "execution-based grading",
+  "type": "Method",
+  "quote": "Gates that need reproducible verdicts stay on execution-based grading",
+  "id": "execution-based-grading",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "recalibration",
+  "type": "Concept",
+  "quote": "Recalibration is triggered, not spot-checked. Recalibrate when the judge model changes",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "promotion",
+  "type": "Concept",
+  "quote": "Promotion is precision-bounded. The judge may gate only the decisions whose required precision its measured agreement supports",
+  "id": "promotion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "Position: re-grade pairwise items with the order swapped and treat the flip rate as the position bias",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "self-preference",
+  "type": "Concept",
+  "quote": "Self-preference: if the judge also generates candidates, measure the delta it awards its own outputs",
+  "id": "self-preference",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "reasoning limit",
+  "type": "Concept",
+  "quote": "Reasoning limit: check agreement separately on the hardest stratum; judges degrade there first",
+  "id": "reasoning-limit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "verbosity",
+  "type": "Concept",
+  "quote": "Verbosity: grade length-controlled variants of the same content and measure the drift",
+  "id": "verbosity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+  "kind": "source-note",
+  "surface": "human reference",
+  "type": "Concept",
+  "quote": "measure agreement with a human reference",
+  "id": "human-reference",
+  "how": "new"
  },
  {
   "note": "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory",
@@ -51288,7 +51486,7 @@
   "type": "Method",
   "quote": "OpenAI's tool search guide explains how to defer large tool surfaces",
   "id": "tool-search-tool",
-  "how": "auto-merge string=1.00 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-search-openai-api",
@@ -51342,7 +51540,7 @@
   "type": "Concept",
   "quote": "Use client-executed tool search when tool discovery depends on project state, tenant state, or another system your application controls.",
   "id": "project-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-search-openai-api",
@@ -51369,7 +51567,7 @@
   "type": "Tool",
   "quote": "An additional_tools input item with role developer makes tools available at a specific point in the conversation",
   "id": "additional_tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-search-openai-api",
@@ -51387,7 +51585,7 @@
   "type": "Concept",
   "quote": "only the parameter schema is deferred for an individual deferred function",
   "id": "parameter-schema",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",

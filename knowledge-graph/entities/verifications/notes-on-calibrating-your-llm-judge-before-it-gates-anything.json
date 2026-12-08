@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1094,
+ "completion_tokens": 1636,
+ "reasoning_tokens": 1402,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.6,
+ "completion_tokens_all": 1636,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Quote says judge is measured by agreement with a human reference."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "human reference sample",
+   "verdict": "co_mention",
+   "reason": "Human reference sample is mentioned as expensive, not as required for judge operation."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "execution-based grading",
+   "verdict": "supported",
+   "reason": "Quote sets judge against execution-based grading for reproducible verdicts."
+  },
+  {
+   "id": 3,
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Recalibration is triggered when the judge model changes."
+  },
+  {
+   "id": 4,
+   "source": "promotion",
+   "relation": "depends_on",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Promotion is bounded by measured agreement supporting required precision."
+  },
+  {
+   "id": 5,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "human reference",
+   "verdict": "supported",
+   "reason": "Judge is instrumented by measuring agreement with a human reference."
+  }
+ ]
+}

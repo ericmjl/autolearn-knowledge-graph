@@ -1,0 +1,54 @@
+{
+ "note": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 990,
+ "completion_tokens": 891,
+ "reasoning_tokens": 690,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.0,
+ "completion_tokens_all": 891,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "calibrated judge",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Quote ties the judge's measured agreement to what it may gate."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "execution-based grading",
+   "verdict": "supported",
+   "reason": "Judge is contrasted with execution-based grading for reproducible gates."
+  },
+  {
+   "id": 2,
+   "source": "deterministic layer",
+   "relation": "contrasts_with",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Deterministic layer and judge are set as decider versus advisor."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "promotion decision",
+   "verdict": "supported",
+   "reason": "Promotion decision must be written before the judge gates anything."
+  },
+  {
+   "id": 4,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "precision ceiling",
+   "verdict": "supported",
+   "reason": "Precision ceiling decides which decisions the judge gates."
+  }
+ ]
+}
