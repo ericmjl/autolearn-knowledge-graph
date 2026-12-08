@@ -53,6 +53,7 @@
 - [[notes-on-context-compaction-in-agent-frameworks|Context compaction in agent frameworks]]
 - [[notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not|Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.]]
 - [[notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective|Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size]]
+- [[notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk|SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk]]
 
 ## Notes
 

@@ -21685,6 +21685,75 @@
       "created_at": "2026-12-08T20:03:36Z",
       "updated_at": "2026-12-08T20:03:36Z",
       "path": "source-notes/notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai.md"
+    },
+    {
+      "id": "lower-cost",
+      "type": "Concept",
+      "label": "Lower Cost",
+      "created_at": "2026-12-08T21:15:21.169051Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-context-language-models",
+        "notes-on-harness-affects-cost-more-than-correctness",
+        "notes-on-how-reward-hacking-detection-works-in-ari",
+        "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
+        "notes-on-probes-in-production",
+        "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+        "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+        "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone"
+      ]
+    },
+    {
+      "id": "raw-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "type": "RawArticle",
+      "label": "SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk",
+      "title": "SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk",
+      "url": "https://www.splunk.com/en_us/blog/learn/build-slm-judge.html",
+      "hash_sha256": "20529a274278b12d",
+      "fetched_at": "2026-12-08T21:03:20Z",
+      "fetch_status": "ok",
+      "domain": "www.splunk.com",
+      "path": "raw/slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk.md",
+      "created_at": "2026-12-08T21:15:21Z"
+    },
+    {
+      "id": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "type": "SourceNote",
+      "label": "Notes on: SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk",
+      "title": "Notes on: SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk",
+      "raw": "slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "url": "https://www.splunk.com/en_us/blog/learn/build-slm-judge.html",
+      "created_at": "2026-12-08T21:05:02Z",
+      "updated_at": "2026-12-08T21:05:02Z",
+      "path": "source-notes/notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk.md"
+    },
+    {
+      "id": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+      "type": "EvergreenNote",
+      "label": "Shadow-mode disagreements and F1 gaps catch SLM judge drift",
+      "title": "Shadow-mode disagreements and F1 gaps catch SLM judge drift",
+      "slug": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+      "inputs": [
+        "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+        "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
+      ],
+      "provenance_urls": [
+        "https://www.splunk.com/en_us/blog/learn/build-slm-judge.html",
+        "https://www.splunk.com/en_us/blog/learn/llm-judges-vs-slm-judges.html",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-08T21:14:03Z",
+      "updated_at": "2026-12-08T21:14:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift.md"
     }
   ],
   "edges": [
@@ -33323,6 +33392,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "raw-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-software-agent-wikipedia",
       "target": "raw-software-agent-wikipedia"
     },
@@ -38228,6 +38302,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+      "target": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift",
+      "target": "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "shared-key-reasoning-blocks-turn-weak-siblings-into-decryption-oracles",
       "target": "notes-on-ai-security-incident-case-encrypted-reasoning-blocks-of-proprietary-llms-can-be-stolen"
     },
@@ -39270,6 +39354,62 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-language-models",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probes-in-production",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
