@@ -1,0 +1,62 @@
+{
+ "note": "production-drift-detection-inverts-the-eval-budget",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1105,
+ "completion_tokens": 1251,
+ "reasoning_tokens": 1012,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.1,
+ "completion_tokens_all": 1251,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Production drift detection",
+   "relation": "uses",
+   "target": "Online monitoring",
+   "verdict": "supported",
+   "reason": "Quote says online monitoring is the primary eval for production drift detection."
+  },
+  {
+   "id": 1,
+   "source": "Statistical process control",
+   "relation": "uses",
+   "target": "Control charts",
+   "verdict": "supported",
+   "reason": "Quote ties statistical process control to scores going on control charts."
+  },
+  {
+   "id": 2,
+   "source": "Shewhart",
+   "relation": "uses",
+   "target": "Control charts",
+   "verdict": "supported",
+   "reason": "Quote places Shewhart with control charts for step changes."
+  },
+  {
+   "id": 3,
+   "source": "CUSUM",
+   "relation": "uses",
+   "target": "Control charts",
+   "verdict": "supported",
+   "reason": "Quote places CUSUM with control charts for slow drifts."
+  },
+  {
+   "id": 4,
+   "source": "EWMA",
+   "relation": "uses",
+   "target": "Control charts",
+   "verdict": "supported",
+   "reason": "Quote places EWMA with control charts for slow drifts."
+  },
+  {
+   "id": 5,
+   "source": "KS tests",
+   "relation": "part_of",
+   "target": "Statistical process control",
+   "verdict": "co_mention",
+   "reason": "KS tests are mentioned separately for input-distribution comparison, not as part of SPC."
+  }
+ ]
+}

@@ -27414,6 +27414,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "Drift detection",
+  "type": "Concept",
+  "quote": "Drift detection in production is the primary eval, not the offline suite.",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "Offline suite",
+  "type": "Concept",
+  "quote": "the offline suite is only its supporting cast",
+  "id": "offline-suite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "Statistical process control",
+  "type": "Concept",
+  "quote": "Drift detection is statistical process control.",
+  "id": "statistical-process-control",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "Shewhart",
+  "type": "Method",
+  "quote": "Shewhart for step changes",
+  "id": "shewhart",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "CUSUM",
+  "type": "Method",
+  "quote": "CUSUM and EWMA for slow drifts",
+  "id": "cusum",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "EWMA",
+  "type": "Method",
+  "quote": "CUSUM and EWMA for slow drifts",
+  "id": "ewma",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "KS tests",
+  "type": "Method",
+  "quote": "KS tests against input-distribution baselines",
+  "id": "ks-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "Sampled LLM-as-judge scoring gives a continuous quality signal on live traffic",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "Shadow mode",
+  "type": "Method",
+  "quote": "shadow mode runs a new prompt or model invisibly against production input",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "Canary rollouts",
+  "type": "Method",
+  "quote": "canary rollouts step traffic with metric gates",
+  "id": "canary-rollouts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "Automated rollback",
+  "type": "Method",
+  "quote": "automated rollback triggers close the loop when a gate fails",
+  "id": "automated-rollback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+  "kind": "source-note",
+  "surface": "Madhav Rao",
+  "type": "Person",
+  "quote": "Madhav Rao argues that drift detection in production is the primary eval",
+  "id": "madhav-rao",
+  "how": "new"
+ },
+ {
   "note": "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent",
   "kind": "source-note",
   "surface": "EARS",
@@ -49434,7 +49542,7 @@
   "type": "Concept",
   "quote": "Marking tools with defer_loading: true keeps only name and description visible",
   "id": "defer_loading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-calling",
@@ -49443,7 +49551,7 @@
   "type": "Concept",
   "quote": "Grouping tools into namespaces makes the search surface cleaner",
   "id": "namespaces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-calling",
@@ -49452,7 +49560,7 @@
   "type": "Method",
   "quote": "Hosted mode lets the API search the declared tools and load the matching subset in the same response",
   "id": "hosted-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-calling",
@@ -49461,7 +49569,7 @@
   "type": "Method",
   "quote": "client-executed mode hands the lookup to the app via {execution: \"client\"}",
   "id": "client-executed-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-calling",
@@ -49470,7 +49578,7 @@
   "type": "Tool",
   "quote": "not combinable with json_schema structured output",
   "id": "json-schema",
-  "how": "auto-merge string=0.91 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-calling",
@@ -49479,7 +49587,7 @@
   "type": "Concept",
   "quote": "reasoning.effort \"none\"",
   "id": "reasoning.effort",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-calling",
@@ -49488,7 +49596,7 @@
   "type": "Concept",
   "quote": "preserves the prompt cache prefix",
   "id": "prompt-cache-prefix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-calling",
@@ -49497,7 +49605,7 @@
   "type": "Concept",
   "quote": "cuts input tokens",
   "id": "input-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-calling",
@@ -49506,7 +49614,7 @@
   "type": "Organization",
   "quote": "Meta's tool-calling documentation",
   "id": "meta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
@@ -57051,6 +57159,123 @@
   "how": "alias"
  },
  {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "Production drift detection",
+  "type": "Concept",
+  "quote": "Production drift detection inverts the eval budget: online monitoring is the primary eval",
+  "id": "production-drift-detection",
+  "how": "new"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "Online monitoring",
+  "type": "Concept",
+  "quote": "Production drift detection inverts the eval budget: online monitoring is the primary eval",
+  "id": "online-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "Frozen offline suite",
+  "type": "Concept",
+  "quote": "the frozen offline suite is the supporting cast that gates what you predicted",
+  "id": "frozen-offline-suite",
+  "how": "new"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "Statistical process control",
+  "type": "Method",
+  "quote": "The mechanism is statistical process control, according to the drift-detection source.",
+  "id": "statistical-process-control",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "Control charts",
+  "type": "Method",
+  "quote": "Rolling task-success and quality scores go on control charts",
+  "id": "control-chart",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "Shewhart",
+  "type": "Method",
+  "quote": "Shewhart for step changes",
+  "id": "shewhart",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "CUSUM",
+  "type": "Method",
+  "quote": "CUSUM or EWMA for the slow drifts",
+  "id": "cusum",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "EWMA",
+  "type": "Method",
+  "quote": "CUSUM or EWMA for the slow drifts",
+  "id": "ewma",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "KS tests",
+  "type": "Method",
+  "quote": "Input distributions get compared against baselines with KS tests",
+  "id": "ks-tests",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "Sampled LLM-as-judge scoring",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "Canary rollouts",
+  "type": "Method",
+  "quote": "canary rollouts with metric gates",
+  "id": "canary-rollouts",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "p95 latency",
+  "type": "Metric",
+  "quote": "per-query token counts, relevance scores per retrieved chunk, and p95 latency are the early warnings",
+  "id": "p95-latency",
+  "how": "alias"
+ },
+ {
+  "note": "production-drift-detection-inverts-the-eval-budget",
+  "kind": "evergreen",
+  "surface": "Drift detection",
+  "type": "Concept",
+  "quote": "Drift detection is the production eval — offline suites only catch what you predicted",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
   "note": "production-failures-not-synthetic-prompts-build-the-living-regression-dataset",
   "kind": "evergreen",
   "surface": "living regression dataset",
@@ -63321,7 +63546,7 @@
   "type": "Concept",
   "quote": "Stability of the loaded tool set is what keeps the prompt cache prefix intact.",
   "id": "stability-of-the-loaded-tool-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
@@ -63339,7 +63564,7 @@
   "type": "Tool",
   "quote": "Meta's tool search keeps each deferred tool's name and description visible from the start",
   "id": "meta-s-tool-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
@@ -63348,7 +63573,7 @@
   "type": "Concept",
   "quote": "Meta's tool search keeps each deferred tool's name and description visible from the start",
   "id": "deferred-tool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",

@@ -1,0 +1,154 @@
+{
+ "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8459dced75ff6da9",
+ "extracted_at": "2026-12-08T00:12:40-05:00",
+ "prompt_tokens": 1741,
+ "completion_tokens": 4914,
+ "reasoning_tokens": 3939,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.4,
+ "completion_tokens_all": 4914,
+ "entities": [
+  {
+   "name": "Drift detection",
+   "type": "Concept",
+   "quote": "Drift detection in production is the primary eval, not the offline suite."
+  },
+  {
+   "name": "Offline suite",
+   "type": "Concept",
+   "quote": "the offline suite is only its supporting cast"
+  },
+  {
+   "name": "Statistical process control",
+   "type": "Concept",
+   "quote": "Drift detection is statistical process control."
+  },
+  {
+   "name": "Shewhart",
+   "type": "Method",
+   "quote": "Shewhart for step changes"
+  },
+  {
+   "name": "CUSUM",
+   "type": "Method",
+   "quote": "CUSUM and EWMA for slow drifts"
+  },
+  {
+   "name": "EWMA",
+   "type": "Method",
+   "quote": "CUSUM and EWMA for slow drifts"
+  },
+  {
+   "name": "KS tests",
+   "type": "Method",
+   "quote": "KS tests against input-distribution baselines"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "Sampled LLM-as-judge scoring gives a continuous quality signal on live traffic"
+  },
+  {
+   "name": "Shadow mode",
+   "type": "Method",
+   "quote": "shadow mode runs a new prompt or model invisibly against production input"
+  },
+  {
+   "name": "Canary rollouts",
+   "type": "Method",
+   "quote": "canary rollouts step traffic with metric gates"
+  },
+  {
+   "name": "Automated rollback",
+   "type": "Method",
+   "quote": "automated rollback triggers close the loop when a gate fails"
+  },
+  {
+   "name": "Madhav Rao",
+   "type": "Person",
+   "quote": "Madhav Rao argues that drift detection in production is the primary eval"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Drift detection",
+   "relation": "contrasts_with",
+   "target": "Offline suite",
+   "quote": "Drift detection in production is the primary eval, not the offline suite.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts production drift detection with the offline suite."
+  },
+  {
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "Statistical process control",
+   "quote": "Drift detection is statistical process control.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states drift detection is statistical process control.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "Shewhart",
+   "quote": "Drift detection is statistical process control. Track rolling task-success and quality scores on control charts: Shewhart for step changes, CUSUM and EWMA for slow drifts",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns Shewhart to step-change control charts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "CUSUM",
+   "quote": "Drift detection is statistical process control. Track rolling task-success and quality scores on control charts: Shewhart for step changes, CUSUM and EWMA for slow drifts",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns CUSUM to slow-drift control charts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "EWMA",
+   "quote": "Drift detection is statistical process control. Track rolling task-success and quality scores on control charts: Shewhart for step changes, CUSUM and EWMA for slow drifts",
+   "verifier": "supported",
+   "verifier_reason": "Quote assigns EWMA to slow-drift control charts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "KS tests",
+   "quote": "Drift detection is statistical process control. Track rolling task-success and quality scores on control charts: Shewhart for step changes, CUSUM and EWMA for slow drifts; compare input distributions against baselines with KS tests",
+   "verifier": "supported",
+   "verifier_reason": "Quote says compare distributions with KS tests.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Automated rollback",
+   "relation": "depends_on",
+   "target": "Canary rollouts",
+   "quote": "canary rollouts step traffic with metric gates; automated rollback triggers close the loop when a gate fails",
+   "verifier": "supported",
+   "verifier_reason": "Rollback triggers when canary-rollout metric gates fail."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

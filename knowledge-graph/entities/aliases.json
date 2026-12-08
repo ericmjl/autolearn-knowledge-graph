@@ -18097,7 +18097,9 @@
   "control-chart": {
    "name": "control chart",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Control charts"
+   ],
    "status": "auto"
   },
   "pollution": {
@@ -29350,6 +29352,54 @@
   },
   "deferred-tool": {
    "name": "deferred tool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shewhart": {
+   "name": "Shewhart",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ewma": {
+   "name": "EWMA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ks-tests": {
+   "name": "KS tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-rollouts": {
+   "name": "Canary rollouts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-rollback": {
+   "name": "Automated rollback",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "madhav-rao": {
+   "name": "Madhav Rao",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-drift-detection": {
+   "name": "Production drift detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-offline-suite": {
+   "name": "Frozen offline suite",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -41818,6 +41868,36 @@
    "string": 0.765,
    "cosine": 0.862,
    "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "KS tests",
+   "b": "A/B test",
+   "b_id": "b-test",
+   "string": 0.769,
+   "cosine": 0.72,
+   "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Production drift detection",
+   "b": "drift detection",
+   "b_id": "drift-detection",
+   "string": 0.732,
+   "cosine": 0.898,
+   "note": "production-drift-detection-inverts-the-eval-budget",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Frozen offline suite",
+   "b": "offline suite",
+   "b_id": "offline-suite",
+   "string": 0.788,
+   "cosine": 0.86,
+   "note": "production-drift-detection-inverts-the-eval-budget",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

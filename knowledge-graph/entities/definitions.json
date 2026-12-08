@@ -5855,6 +5855,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says automated labels for verifiable tasks, with RL gyms and reward functions, drive faster progress on those tasks."
   },
+  "automated-rollback": {
+   "evidence_quote": "automated rollback triggers close the loop when a gate fails",
+   "generated_at": "2026-12-08T00:33:37-05:00",
+   "input_hash": "22e7ff2a155e948d",
+   "model": "inkling-2-mini",
+   "name": "Automated rollback",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted"
+   ],
+   "text": "Automated rollback is a method that triggers when a gate fails, closing the loop after rollout checks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says automated rollback triggers close the loop when a gate fails, in the rollout/canary context."
+  },
   "automated-trip-wires": {
    "evidence_quote": "used automated trip-wires to send scorer information back to the board",
    "generated_at": "2026-12-06T07:34:38-05:00",
@@ -8971,6 +8986,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages list canary cases among deterministic guardrails and state they are engineered so a perfect score evidences cheating."
+  },
+  "canary-rollouts": {
+   "evidence_quote": "canary rollouts step traffic with metric gates",
+   "generated_at": "2026-12-08T00:32:38-05:00",
+   "input_hash": "bc6b0d6217bf88a1",
+   "model": "inkling-2-mini",
+   "name": "Canary rollouts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+    "production-drift-detection-inverts-the-eval-budget"
+   ],
+   "text": "Canary rollouts are a deployment pattern that step traffic through metric gates.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe canary rollouts stepping traffic with metric gates as part of deployment machinery."
   },
   "canary-scoring": {
    "evidence_quote": "with canary scoring, drift detection on 10 percent of live traffic",
@@ -14107,6 +14138,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a color-escalating context gauge that turns the trigger into a visible signal."
   },
+  "context-header": {
+   "evidence_quote": "the context gauge and the /context header turn the trigger into a visible signal",
+   "generated_at": "2026-12-08T00:33:37-05:00",
+   "input_hash": "6ecf90e1143b1abf",
+   "model": "inkling-2-mini",
+   "name": "/context header",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean"
+   ],
+   "text": "The /context header is a visible signal that turns the compaction trigger into a readable signal, including a \"compaction cap\" line.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the /context header turns the trigger into a visible signal and includes the \"compaction cap\" line."
+  },
   "context-hygiene": {
    "generated_at": "2026-12-05T05:28:28-05:00",
    "input_hash": "6826556eda1841aa",
@@ -14660,18 +14706,19 @@
   },
   "control-chart": {
    "evidence_quote": "A control chart with moving average and standard-deviation bands on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution catches gradual departure",
-   "generated_at": "2026-12-05T09:27:07-05:00",
-   "input_hash": "b8489660bba2155b",
+   "generated_at": "2026-12-08T00:32:38-05:00",
+   "input_hash": "7e8b836f48b1db0a",
    "model": "inkling-2-mini",
    "name": "control chart",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-performance-drift-in-agent-systems"
+    "notes-on-performance-drift-in-agent-systems",
+    "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "A control chart is a statistical process control technique that uses moving average and standard-deviation bands on metrics such as output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution to catch gradual departure from the historical distribution.",
+   "text": "Control charts are statistical process control tools that track rolling task-success and quality scores, and metrics such as output-format conformance, tool-call success rate, mean trajectory length and judge score distribution, with moving average and standard-deviation bands to catch gradual departure.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly describes a control chart with moving average and standard-deviation bands on listed metrics catching gradual departure from historical distribution."
+   "verifier_reason": "Passages describe control charts in statistical process control tracking rolling scores and listed metrics with moving average and standard-deviation bands."
   },
   "control-evaluations": {
    "evidence_quote": "OpenAI plans control evaluations to estimate monitor recall on adversarially-constructed distributions",
@@ -15189,6 +15236,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it via failed calls re-sending context/history and uncontrolled loops costing 200x a successful execution."
+  },
+  "cost-figure": {
+   "evidence_quote": "the running /cost figure is the honest accounting of what a summarized window actually bought",
+   "generated_at": "2026-12-08T00:33:37-05:00",
+   "input_hash": "5d8686e1ab611c22",
+   "model": "inkling-2-mini",
+   "name": "/cost figure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "harness-levers-beside-a-per-task-threshold-keep-sessions-lean"
+   ],
+   "text": "The /cost figure is a running session cost measure that does not reset across compaction and shows what a summarized window actually bought.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says cost never resets across compaction and the running /cost figure accounts for what a summarized window bought."
   },
   "cost-per-accepted-result": {
    "evidence_quote": "the unit to manage is cost per accepted result, not cost per token",
@@ -16262,18 +16324,20 @@
   },
   "cusum": {
    "evidence_quote": "a CUSUM chart flags a sustained shift earlier",
-   "generated_at": "2026-12-07T02:27:14-05:00",
-   "input_hash": "5540a8386b7af8ef",
+   "generated_at": "2026-12-08T00:32:09-05:00",
+   "input_hash": "77cdc6d9c40a88f7",
    "model": "inkling-2-mini",
    "name": "CUSUM",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+    "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "CUSUM is a chart method that flags a sustained shift earlier.",
+   "text": "CUSUM is a control-chart method that flags a sustained shift in rolling scores earlier, used for slow drifts alongside EWMA.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage states a CUSUM chart flags a sustained shift earlier."
+   "verifier_reason": "Passages state CUSUM flags a sustained shift earlier and is used with EWMA for slow drifts on rolling scores."
   },
   "cve": {
    "generated_at": "2026-12-04T14:12:39-05:00",
@@ -19563,19 +19627,21 @@
    "verifier_reason": "Passage lists what the dashboard includes and that it rides alongside the pass rate."
   },
   "drift-detection": {
-   "evidence_quote": "drift detection on 10 percent of live traffic",
-   "generated_at": "2026-12-04T23:33:49-05:00",
-   "input_hash": "05c937fe78806191",
+   "evidence_quote": "Drift detection in production is the primary eval, not the offline suite.",
+   "generated_at": "2026-12-08T00:32:09-05:00",
+   "input_hash": "e12abf6880ce6867",
    "model": "inkling-2-mini",
    "name": "drift detection",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock"
+    "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+    "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "Drift detection is a technique used in production-agent evaluation to monitor live traffic, applied to 10 percent of live traffic.",
+   "text": "Drift detection is the production-time evaluation that monitors live systems for degradation along axes offline suites miss, such as prompt distribution, response quality, and provider-side drift.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage places drift detection in a production-agent evaluation framework, applied to 10 percent of live traffic."
+   "verifier_reason": "Passages describe drift detection as the production-time eval monitoring live systems for degradation along axes offline suites miss."
   },
   "drift-gauntlet": {
    "evidence_quote": "zero post-block forgetting on all four Drift Gauntlet streams",
@@ -22345,6 +22411,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage ties the evolver loop to fast, oracle-backed loops for self-verifying agents and held-out outcome grading preventing overfitting."
+  },
+  "ewma": {
+   "generated_at": "2026-12-08T00:32:38-05:00",
+   "input_hash": "a94b3446f13c0e77",
+   "model": "inkling-2-mini",
+   "name": "EWMA",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+    "production-drift-detection-inverts-the-eval-budget"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "exact-count-comparison": {
    "evidence_quote": "Its exact-count check drops the decimal part before comparing the values.",
@@ -26190,6 +26271,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes frozen linear probes on activations and their warning behavior across Apertus, Llama, and Mistral."
+  },
+  "frozen-offline-suite": {
+   "evidence_quote": "the frozen offline suite is the supporting cast that gates what you predicted",
+   "generated_at": "2026-12-08T00:33:37-05:00",
+   "input_hash": "2c1b30e4796cfc77",
+   "model": "inkling-2-mini",
+   "name": "Frozen offline suite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "production-drift-detection-inverts-the-eval-budget"
+   ],
+   "text": "The frozen offline suite is the supporting evaluation that gates what you predicted, while online monitoring is the primary eval.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says online monitoring is the primary eval and the frozen offline suite is the supporting cast gating what you predicted."
   },
   "frozen-probes": {
    "candidate": "Frozen probes are probes of Llama and Mistral used for early warning; on sources held out from training, their early-warning rates drop to 0.20 and 0.12.",
@@ -35776,6 +35872,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as an agreement measure between judges/graders that misbehaves on skewed production score distributions."
   },
+  "ks-tests": {
+   "evidence_quote": "Input distributions get compared against baselines with KS tests",
+   "generated_at": "2026-12-08T00:32:38-05:00",
+   "input_hash": "69a88c4949bfc859",
+   "model": "inkling-2-mini",
+   "name": "KS tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+    "production-drift-detection-inverts-the-eval-budget"
+   ],
+   "text": "KS tests compare input distributions against baselines.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state input distributions are compared against baselines with KS tests."
+  },
   "kubectl": {
    "evidence_quote": "executes the plan with kubectl and tofu",
    "generated_at": "2026-12-04T23:36:46-05:00",
@@ -38950,6 +39062,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines MADAM-RAG as a multi-agent debate framework with per-document agents and an aggregator distinguishing ambiguity from misinformation."
+  },
+  "madhav-rao": {
+   "candidate": "Madhav Rao is a person who argues that drift detection in production is the primary eval, with the offline suite as only its supporting cast.",
+   "evidence_quote": "Madhav Rao argues that drift detection in production is the primary eval",
+   "generated_at": "2026-12-08T00:34:00-05:00",
+   "input_hash": "5f395f40fb0d1829",
+   "model": "inkling-2-mini",
+   "name": "Madhav Rao",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passage directly states Madhav Rao argues production drift detection is the primary eval and the offline suite is only its supporting cast."
   },
   "magentic-one": {
    "evidence_quote": "For Magentic-One, step-level accuracy is 8% early, 19% mid, and 52% late",
@@ -44256,18 +44384,20 @@
    "verifier_reason": "Passage ties training/evaluation to an offline, indexed-and-cached web world with live internet outside the security boundary."
   },
   "offline-suite": {
-   "generated_at": "2026-12-06T08:20:21-05:00",
-   "input_hash": "b3887b5162cf7068",
+   "evidence_quote": "An offline suite tests the failures you predicted on the distribution you sampled",
+   "generated_at": "2026-12-08T00:33:09-05:00",
+   "input_hash": "61fc86785d7cab20",
    "model": "inkling-2-mini",
    "name": "offline suite",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "notes-on-monitoring-rag-quality-in-production-rag-eval"
    ],
-   "text": "",
+   "text": "An offline suite is a pre-merge regression gate that tests predicted failures on a sampled distribution; it is the supporting cast to production drift detection, not the primary eval.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state it tests predicted failures on sampled distribution, is the pre-merge regression gate, and only supporting cast to production drift detection."
   },
   "offline-test-cases": {
    "evidence_quote": "Production failures become offline test cases through error analysis",
@@ -44617,19 +44747,20 @@
    "verifier_reason": "Passage states online metrics connect to outcomes by instrumenting whether users complete the job after an AI answer, with examples."
   },
   "online-monitoring": {
-   "evidence_quote": "online monitoring on a traffic sample",
-   "generated_at": "2026-12-04T17:36:38-05:00",
-   "input_hash": "b1cf16bda8b4aec7",
+   "evidence_quote": "online monitoring is the primary eval",
+   "generated_at": "2026-12-08T00:33:09-05:00",
+   "input_hash": "3d5092e10fa5496f",
    "model": "inkling-2-mini",
    "name": "online monitoring",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-llm-agent-evals-graders-metrics-and-release-gates"
+    "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
+    "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "Online monitoring is a component of the minimal production set for evals on LLM agents, run on a traffic sample.",
+   "text": "Online monitoring is the primary eval for production LLM systems, run on a traffic sample, used to catch drift that offline suites miss.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage lists online monitoring on a traffic sample as part of the minimal production set for evals on LLM agents."
+   "verifier_reason": "Passages call it the primary eval run on a traffic sample, catching drift that a green offline suite misses."
   },
   "online-monitoring-triage": {
    "generated_at": "2026-12-05T04:33:33-05:00",
@@ -46187,19 +46318,20 @@
    "verifier_reason": "Passage says use p95 latency and p95 cost per task so long runs do not hide behind an average."
   },
   "p95-latency": {
-   "evidence_quote": "p95 latency surface the same shift at the trace level before any aggregate metric moves",
-   "generated_at": "2026-12-06T13:43:55-05:00",
-   "input_hash": "028c742a0a66bab2",
+   "evidence_quote": "per-query token counts, relevance scores per retrieved chunk, and p95 latency are the early warnings",
+   "generated_at": "2026-12-08T00:33:09-05:00",
+   "input_hash": "4a11c464ddd11379",
    "model": "inkling-2-mini",
    "name": "p95 latency",
    "prompt_version": "d4",
    "source_notes": [
-    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+    "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+    "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "p95 latency is a trace-level latency measure that can surface a shift before any aggregate metric moves.",
+   "text": "p95 latency is a trace-level metric that acts as an early warning of drift, surfacing shifts before aggregate metrics move.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage says p95 latency surfaces a shift at trace level before any aggregate metric moves."
+   "verifier_reason": "Passages describe p95 latency as a trace-level early warning surfacing shifts before aggregate metrics move."
   },
   "pacc": {
    "evidence_quote": "the ability to tell a vulnerable function apart from its patched benign version",
@@ -49951,6 +50083,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state product-specific evals run on every transaction and beat generic benchmarks, purpose-built."
+  },
+  "production-drift-detection": {
+   "evidence_quote": "Production drift detection inverts the eval budget: online monitoring is the primary eval",
+   "generated_at": "2026-12-08T00:34:00-05:00",
+   "input_hash": "978806044239bb5a",
+   "model": "inkling-2-mini",
+   "name": "Production drift detection",
+   "prompt_version": "d4",
+   "source_notes": [
+    "production-drift-detection-inverts-the-eval-budget"
+   ],
+   "text": "Production drift detection is the idea that online monitoring is the primary eval for production LLM systems, while the frozen offline suite only gates predicted failures.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it inverts the eval budget: online monitoring is primary, frozen offline suite gates predicted failures."
   },
   "production-evaluation": {
    "evidence_quote": "Production evaluation samples live traffic and routes flagged traces to a human review queue.",
@@ -60392,22 +60539,23 @@
    "verifier_reason": "Passages describe sampling real de-identified inputs, scoring decisions off the hot path, and feeding failures into a review queue as candidate golden cases."
   },
   "shadow-mode": {
-   "evidence_quote": "the candidate runs in shadow mode on the same stored inputs, never controlling deployment",
-   "generated_at": "2026-12-06T13:42:42-05:00",
-   "input_hash": "83f4639394d8cd8d",
+   "evidence_quote": "shadow mode runs a new prompt or model invisibly against production input",
+   "generated_at": "2026-12-08T00:32:09-05:00",
+   "input_hash": "e828a61f92be5d1c",
    "model": "inkling-2-mini",
    "name": "shadow mode",
    "prompt_version": "d4",
    "source_notes": [
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
     "notes-on-stateful-context-pruning-for-long-horizon-agents",
     "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor"
    ],
-   "text": "Shadow mode is a validation state in which a candidate runs on the same stored inputs without controlling deployment, so its decisions can be compared before cutover.",
+   "text": "Shadow mode is a validation pattern where a new prompt, model, judge, or summarizer runs alongside the existing system without controlling deployment, so outputs can be compared before cutover or pruning.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a candidate running on the same stored inputs without controlling deployment, compared before cutover."
+   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/judge/summarizer alongside the existing system without controlling deployment, comparing outputs before cutover or pruning."
   },
   "shadow-mode-deployment": {
    "evidence_quote": "shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
@@ -60697,6 +60845,22 @@
    "type": "Concept",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages contrast shared visibility with independent oversight/verification and keep checkers out of shared scratchpads."
+  },
+  "shewhart": {
+   "evidence_quote": "Shewhart for step changes",
+   "generated_at": "2026-12-08T00:33:09-05:00",
+   "input_hash": "333af2b58897d970",
+   "model": "inkling-2-mini",
+   "name": "Shewhart",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+    "production-drift-detection-inverts-the-eval-budget"
+   ],
+   "text": "Shewhart is a statistical process control method for step changes, used on rolling task-success and quality scores in control charts.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Shewhart as statistical process control for step changes on rolling task-success and quality scores in control charts."
   },
   "shifting-input-distributions": {
    "evidence_quote": "production LLM behavior drifts through provider updates, shifting input distributions, prompt accumulation, and context-length mismatch",
@@ -63817,19 +63981,21 @@
    "verifier_reason": "Passage defines it as techniques to reach conclusions about probabilistic behavior."
   },
   "statistical-process-control": {
-   "evidence_quote": "Drift detection needs statistical process control, not threshold alerts.",
-   "generated_at": "2026-12-05T09:35:41-05:00",
-   "input_hash": "b35c43993a177c75",
+   "evidence_quote": "Drift detection is statistical process control.",
+   "generated_at": "2026-12-08T00:32:09-05:00",
+   "input_hash": "22faddea756d8383",
    "model": "inkling-2-mini",
    "name": "statistical process control",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-performance-drift-in-agent-systems"
+    "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+    "notes-on-performance-drift-in-agent-systems",
+    "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "Statistical process control is a drift-detection method using control charts with moving average and standard-deviation bands on agent-system metrics, catching gradual departure from the historical distribution earlier than threshold alerts.",
+   "text": "Statistical process control is the mechanism behind drift detection, using control charts for rolling scores, KS tests for input distributions, and calibrated windows and thresholds.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage describes control charts with moving average and standard-deviation bands on agent-system metrics catching gradual drift earlier than threshold alerts."
+   "verifier_reason": "Passages state drift detection is statistical process control: control charts for rolling scores, KS tests for input distributions, calibrated windows and thresholds."
   },
   "statistical-process-control-alerting": {
    "evidence_quote": "statistical-process-control alerting instead of simple thresholds",
@@ -73995,5 +74161,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T23:26:26-05:00"
+ "updated_at": "2026-12-08T00:34:16-05:00"
 }

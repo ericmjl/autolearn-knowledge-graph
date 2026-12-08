@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1142,
+ "completion_tokens": 813,
+ "reasoning_tokens": 551,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 813,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Drift detection",
+   "relation": "contrasts_with",
+   "target": "Offline suite",
+   "verdict": "supported",
+   "reason": "Quote contrasts production drift detection with the offline suite."
+  },
+  {
+   "id": 1,
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "Statistical process control",
+   "verdict": "supported",
+   "reason": "Quote states drift detection is statistical process control."
+  },
+  {
+   "id": 2,
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "Shewhart",
+   "verdict": "supported",
+   "reason": "Quote assigns Shewhart to step-change control charts."
+  },
+  {
+   "id": 3,
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "CUSUM",
+   "verdict": "supported",
+   "reason": "Quote assigns CUSUM to slow-drift control charts."
+  },
+  {
+   "id": 4,
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "EWMA",
+   "verdict": "supported",
+   "reason": "Quote assigns EWMA to slow-drift control charts."
+  },
+  {
+   "id": 5,
+   "source": "Drift detection",
+   "relation": "uses",
+   "target": "KS tests",
+   "verdict": "supported",
+   "reason": "Quote says compare distributions with KS tests."
+  },
+  {
+   "id": 6,
+   "source": "Automated rollback",
+   "relation": "depends_on",
+   "target": "Canary rollouts",
+   "verdict": "supported",
+   "reason": "Rollback triggers when canary-rollout metric gates fail."
+  }
+ ]
+}
