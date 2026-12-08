@@ -4005,6 +4005,105 @@
   "how": "alias"
  },
  {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "Automated benchmark auditing",
+  "type": "Concept",
+  "quote": "Automated benchmark auditing surfaces far more major defects than headline scores reveal.",
+  "id": "automated-benchmark-auditing",
+  "how": "new"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "agentic auditor",
+  "type": "Method",
+  "quote": "An agentic auditor reads a benchmark's repository and dataset and emits structured findings",
+  "id": "agentic-auditors",
+  "how": "alias"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "uniform schema",
+  "type": "Concept",
+  "quote": "emits structured findings (category, severity, evidence, suggested fix) across a uniform schema",
+  "id": "uniform-schema",
+  "how": "new"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "Trajectory mode",
+  "type": "Method",
+  "quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode",
+  "id": "trajectory-mode",
+  "how": "new"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "static mode",
+  "type": "Method",
+  "quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode",
+  "id": "static-mode",
+  "how": "new"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "recorded agent runs",
+  "type": "Concept",
+  "quote": "Trajectory mode, which reads recorded agent runs",
+  "id": "recorded-agent-runs",
+  "how": "new"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "environment drift",
+  "type": "Concept",
+  "quote": "exposes environment drift that static inspection misses",
+  "id": "environment-drift",
+  "how": "new"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "SWE-bench Verified and Terminal-Bench 2 rise 9.9% and 9.6% on average",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2",
+  "type": "Dataset",
+  "quote": "SWE-bench Verified and Terminal-Bench 2 rise 9.9% and 9.6% on average",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "Dabstep",
+  "type": "Dataset",
+  "quote": "and Dabstep lifts 12.8 points",
+  "id": "dabstep",
+  "how": "new"
+ },
+ {
+  "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+  "kind": "evergreen",
+  "surface": "Filtering flagged tasks",
+  "type": "Method",
+  "quote": "Filtering flagged tasks shifts leaderboard rankings",
+  "id": "filtering-flagged-tasks",
+  "how": "new"
+ },
+ {
   "note": "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
   "kind": "evergreen",
   "surface": "Behavioral self-awareness",
@@ -21798,6 +21897,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "Auto Benchmark Audit (ABA)",
+  "type": "Tool",
+  "quote": "The authors introduce Auto Benchmark Audit (ABA), an agentic framework that audits individual benchmark tasks across heterogeneous evaluation harnesses",
+  "id": "auto-benchmark-audit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "trajectory mode",
+  "type": "Method",
+  "quote": "Trajectory mode finds more major issues than static mode.",
+  "id": "trajectory-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "static mode",
+  "type": "Method",
+  "quote": "Trajectory mode finds more major issues than static mode.",
+  "id": "static-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "trajectory auditor",
+  "type": "Method",
+  "quote": "Against Terminal-Bench 2 maintainer PR #53 (21 issues across 18 tasks), the trajectory auditor recovers 14 strictly",
+  "id": "trajectory-auditor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "lifts average performance on SWE-bench Verified and Terminal-Bench 2 by 9.9% and 9.6% respectively",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2",
+  "type": "Dataset",
+  "quote": "lifts average performance on SWE-bench Verified and Terminal-Bench 2 by 9.9% and 9.6% respectively",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "BenchGuard",
+  "type": "Dataset",
+  "quote": "against BenchGuard gold sets it matches the Opus 4.6 baseline on ScienceAgentBench",
+  "id": "benchguard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "ScienceAgentBench",
+  "type": "Dataset",
+  "quote": "against BenchGuard gold sets it matches the Opus 4.6 baseline on ScienceAgentBench",
+  "id": "scienceagentbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "BixBench",
+  "type": "Dataset",
+  "quote": "improves strict recall on BixBench (62.5% vs 54.2%)",
+  "id": "bixbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "Opus 4.6",
+  "type": "Tool",
+  "quote": "matches the Opus 4.6 baseline on ScienceAgentBench",
+  "id": "opus-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI retired SWE-bench Verified citing two unreliable-grading tasks",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "complex grading such as LLM-as-a-judge and test rubrics",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-autorefine-auto-calibrating-code-judges-from-workflow-outcomesthanks-these-authors",
   "kind": "source-note",
   "surface": "AutoRefine",
@@ -27447,7 +27654,7 @@
   "type": "Method",
   "quote": "Shewhart for step changes",
   "id": "shewhart",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
@@ -27465,7 +27672,7 @@
   "type": "Method",
   "quote": "CUSUM and EWMA for slow drifts",
   "id": "ewma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
@@ -27474,7 +27681,7 @@
   "type": "Method",
   "quote": "KS tests against input-distribution baselines",
   "id": "ks-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
@@ -27501,7 +27708,7 @@
   "type": "Method",
   "quote": "canary rollouts step traffic with metric gates",
   "id": "canary-rollouts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
@@ -27510,7 +27717,7 @@
   "type": "Method",
   "quote": "automated rollback triggers close the loop when a gate fails",
   "id": "automated-rollback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
@@ -27519,7 +27726,7 @@
   "type": "Person",
   "quote": "Madhav Rao argues that drift detection in production is the primary eval",
   "id": "madhav-rao",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent",
@@ -57165,7 +57372,7 @@
   "type": "Concept",
   "quote": "Production drift detection inverts the eval budget: online monitoring is the primary eval",
   "id": "production-drift-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-drift-detection-inverts-the-eval-budget",
@@ -57183,7 +57390,7 @@
   "type": "Concept",
   "quote": "the frozen offline suite is the supporting cast that gates what you predicted",
   "id": "frozen-offline-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-drift-detection-inverts-the-eval-budget",

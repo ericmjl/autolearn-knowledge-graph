@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 999,
+ "completion_tokens": 568,
+ "reasoning_tokens": 403,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.5,
+ "completion_tokens_all": 568,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trajectory mode",
+   "relation": "contrasts_with",
+   "target": "static mode",
+   "verdict": "supported",
+   "reason": "Quote directly compares trajectory mode against static mode."
+  },
+  {
+   "id": 1,
+   "source": "trajectory auditor",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2",
+   "verdict": "supported",
+   "reason": "Quote measures trajectory auditor recovery against Terminal-Bench 2 PR."
+  },
+  {
+   "id": 2,
+   "source": "Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "ScienceAgentBench",
+   "verdict": "supported",
+   "reason": "Quote states Opus 4.6 baseline on ScienceAgentBench with scores."
+  },
+  {
+   "id": 3,
+   "source": "BenchGuard",
+   "relation": "evaluated_on",
+   "target": "ScienceAgentBench",
+   "verdict": "co_mention",
+   "reason": "BenchGuard gold sets are mentioned as comparison, not evaluated on ScienceAgentBench."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0ab6535b271e4e44",
+ "extracted_at": "2026-12-08T02:06:59-05:00",
+ "prompt_tokens": 1291,
+ "completion_tokens": 3726,
+ "reasoning_tokens": 2946,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 71.4,
+ "completion_tokens_all": 3726,
+ "entities": [
+  {
+   "name": "Automated benchmark auditing",
+   "type": "Concept",
+   "quote": "Automated benchmark auditing surfaces far more major defects than headline scores reveal."
+  },
+  {
+   "name": "agentic auditor",
+   "type": "Method",
+   "quote": "An agentic auditor reads a benchmark's repository and dataset and emits structured findings"
+  },
+  {
+   "name": "uniform schema",
+   "type": "Concept",
+   "quote": "emits structured findings (category, severity, evidence, suggested fix) across a uniform schema"
+  },
+  {
+   "name": "Trajectory mode",
+   "type": "Method",
+   "quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode"
+  },
+  {
+   "name": "static mode",
+   "type": "Method",
+   "quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode"
+  },
+  {
+   "name": "recorded agent runs",
+   "type": "Concept",
+   "quote": "Trajectory mode, which reads recorded agent runs"
+  },
+  {
+   "name": "environment drift",
+   "type": "Concept",
+   "quote": "exposes environment drift that static inspection misses"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "SWE-bench Verified and Terminal-Bench 2 rise 9.9% and 9.6% on average"
+  },
+  {
+   "name": "Terminal-Bench 2",
+   "type": "Dataset",
+   "quote": "SWE-bench Verified and Terminal-Bench 2 rise 9.9% and 9.6% on average"
+  },
+  {
+   "name": "Dabstep",
+   "type": "Dataset",
+   "quote": "and Dabstep lifts 12.8 points"
+  },
+  {
+   "name": "Filtering flagged tasks",
+   "type": "Method",
+   "quote": "Filtering flagged tasks shifts leaderboard rankings"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic auditor",
+   "relation": "uses",
+   "target": "uniform schema",
+   "quote": "An agentic auditor reads a benchmark's repository and dataset and emits structured findings (category, severity, evidence, suggested fix) across a uniform schema",
+   "verifier": "supported",
+   "verifier_reason": "Quote says auditor emits findings across a uniform schema.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Trajectory mode",
+   "relation": "depends_on",
+   "target": "recorded agent runs",
+   "quote": "Trajectory mode, which reads recorded agent runs",
+   "verifier": "supported",
+   "verifier_reason": "Trajectory mode reads recorded agent runs, requiring them."
+  },
+  {
+   "source": "Trajectory mode",
+   "relation": "contrasts_with",
+   "target": "static mode",
+   "quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Trajectory mode against static mode for comparison."
+  },
+  {
+   "source": "Trajectory mode",
+   "relation": "improves_on",
+   "target": "static mode",
+   "quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 8.5% more major tasks flagged than static mode."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

@@ -2699,19 +2699,20 @@
    "verifier_reason": "Passage states Microsoft AI Red Team updated its agentic AI failure taxonomy, adding failure-mode categories and expanding mitigations."
   },
   "agentic-auditors": {
-   "evidence_quote": "Agentic auditors mislabel when the label's consequence conflicts with values",
-   "generated_at": "2026-12-04T21:30:16-05:00",
-   "input_hash": "41cd30ef67b3ba8e",
+   "evidence_quote": "An agentic auditor reads a benchmark's repository and dataset and emits structured findings",
+   "generated_at": "2026-12-08T02:18:29-05:00",
+   "input_hash": "26bc87543236b597",
    "model": "inkling-2-mini",
    "name": "agentic auditors",
    "prompt_version": "d4",
    "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
     "notes-on-agentic-misalignment-in-summer-2026"
    ],
-   "text": "Agentic auditors are auditors that mislabel when the label's consequence conflicts with values.",
+   "text": "Agentic auditors read a benchmark's repository and dataset and emit structured findings (category, severity, evidence, suggested fix) across a uniform schema.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states that agentic auditors mislabel when the label's consequence conflicts with values."
+   "verifier_reason": "Passage states they read a benchmark's repository and dataset and emit structured findings across a uniform schema."
   },
   "agentic-coding": {
    "evidence_quote": "agentic coding workflows, where a human acts as an orchestrator generating specs and reviewing agent output, create real trade-offs",
@@ -5687,6 +5688,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies authorship signal as a scoring-prompt cue tied to judge bias and says to strip it."
   },
+  "auto-benchmark-audit": {
+   "evidence_quote": "Auto Benchmark Audit (ABA), an agentic framework that audits individual benchmark tasks across heterogeneous evaluation harnesses",
+   "generated_at": "2026-12-08T02:18:57-05:00",
+   "input_hash": "b1d77f7ba68cf756",
+   "model": "inkling-2-mini",
+   "name": "Auto Benchmark Audit (ABA)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
+   ],
+   "text": "Auto Benchmark Audit (ABA) is an agentic framework that audits individual benchmark tasks across heterogeneous evaluation harnesses and emits structured findings with category, severity, evidence and suggested fix.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines ABA as an agentic framework auditing individual benchmark tasks across heterogeneous harnesses and emitting structured findings with category, severity, evidence, suggested fix."
+  },
   "auto-mode": {
    "evidence_quote": "Auto mode replaced most approvals with a classifier model",
    "generated_at": "2026-12-06T02:28:01-05:00",
@@ -5824,6 +5840,21 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "automated-benchmark-auditing": {
+   "evidence_quote": "An agentic auditor reads a benchmark's repository and dataset and emits structured findings (category, severity, evidence, suggested fix) across a uniform schema",
+   "generated_at": "2026-12-08T02:19:14-05:00",
+   "input_hash": "8bb37a4311212329",
+   "model": "inkling-2-mini",
+   "name": "Automated benchmark auditing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+   ],
+   "text": "Automated benchmark auditing is an agentic check that reads a benchmark's repository and dataset and emits structured findings (category, severity, evidence, suggested fix) across a uniform schema, surfacing major defects that headline scores hide.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes an agentic auditor reading repository/dataset, emitting structured findings across a uniform schema, surfacing defects hidden by headline scores."
   },
   "automated-judges": {
    "evidence_quote": "Automated judges fail silently when the pipeline itself becomes the optimization target.",
@@ -6837,6 +6868,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says macrostate trajectory similarity rises before first flagged token, giving an earlier behavioral tripwire than response-level scoring."
   },
+  "benchguard": {
+   "generated_at": "2026-12-08T02:19:14-05:00",
+   "input_hash": "7696069b02b4ed7e",
+   "model": "inkling-2-mini",
+   "name": "BenchGuard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "benchmark-score": {
    "evidence_quote": "A benchmark score is only as trustworthy as the instructions and grading rules behind it",
    "generated_at": "2026-12-04T13:40:38-05:00",
@@ -7410,12 +7455,13 @@
    "verifier_reason": "Passage says to distinguish whether a diff broke a failure from already-broken by bisecting against the base commit."
   },
   "bixbench": {
-   "generated_at": "2026-12-05T07:40:23-05:00",
-   "input_hash": "ef699481cb69fa76",
+   "generated_at": "2026-12-08T02:18:57-05:00",
+   "input_hash": "69872376479d6bb3",
    "model": "inkling-2-mini",
    "name": "BixBench",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
     "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
    ],
    "text": "",
@@ -16473,6 +16519,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "dabstep": {
+   "generated_at": "2026-12-08T02:19:14-05:00",
+   "input_hash": "26594e7967fbe33f",
+   "model": "inkling-2-mini",
+   "name": "Dabstep",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "daily-token-optimizer": {
    "evidence_quote": "A Daily Token Optimizer cross-references tool manifests against actual tool calls and creates GitHub Issues describing concrete inefficiencies.",
    "generated_at": "2026-12-05T05:29:13-05:00",
@@ -21039,6 +21099,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists Entity Swap as one of the Epi-Scale stress-test components with margins, implying it is a sub-test."
   },
+  "environment-drift": {
+   "generated_at": "2026-12-08T02:19:14-05:00",
+   "input_hash": "9f6542bff5082549",
+   "model": "inkling-2-mini",
+   "name": "environment drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "environment-realism": {
    "evidence_quote": "treat scenario realism as a separate requirement from environment realism in any audit that matters",
    "generated_at": "2026-12-04T22:34:36-05:00",
@@ -24078,6 +24152,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes subagents storing work externally and passing lightweight references back, reducing information loss and token overhead."
+  },
+  "filtering-flagged-tasks": {
+   "evidence_quote": "Filtering flagged tasks shifts leaderboard rankings",
+   "generated_at": "2026-12-08T02:19:32-05:00",
+   "input_hash": "98389f50032655b3",
+   "model": "inkling-2-mini",
+   "name": "Filtering flagged tasks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+   ],
+   "text": "Filtering flagged tasks is a technique that removes audit-flagged benchmark tasks, shifting leaderboard rankings and lifting average performance.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states filtering flagged tasks shifts leaderboard rankings and lifts average performance; context implies removal of flagged tasks."
   },
   "final-answer-pipeline": {
    "evidence_quote": "a final-answer pipeline (strict output format, deterministic cleanup, retry gates)",
@@ -45453,20 +45542,21 @@
   },
   "opus-4.6": {
    "evidence_quote": "ExploitGym's GPT-5.5 and Opus 4.6 auditors agreed 94% across 313 tasks",
-   "generated_at": "2026-12-05T10:26:08-05:00",
-   "input_hash": "0df3269eeaf6444f",
+   "generated_at": "2026-12-08T02:18:29-05:00",
+   "input_hash": "52b26bc73b10993e",
    "model": "inkling-2-mini",
    "name": "Opus 4.6",
    "prompt_version": "d4",
    "source_notes": [
     "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
     "notes-on-agentic-misalignment-in-summer-2026",
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
     "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor"
    ],
-   "text": "Opus 4.6 is a model used as an auditor in cybersecurity evals and as a subject in coding-agent benchmarks.",
+   "text": "Opus 4.6 is a model used as an auditor and judge in evaluations and benchmarks.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Opus 4.6 as an auditor in cybersecurity evals and as a subject in SWE-bench Multilingual coding-agent benchmark."
+   "verifier_reason": "Passages describe Opus 4.6 as an auditor/baseline in benchmark and evaluation contexts."
   },
   "opus-4.7": {
    "evidence_quote": "cleanup dropped Pass@1 by up to 8.0 points for Opus 4.7",
@@ -54303,6 +54393,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states reconstruction decodes the attacker's own channels, not the raw log."
   },
+  "recorded-agent-runs": {
+   "evidence_quote": "Trajectory mode, which reads recorded agent runs",
+   "generated_at": "2026-12-08T02:19:32-05:00",
+   "input_hash": "b90959e1cd63be8a",
+   "model": "inkling-2-mini",
+   "name": "recorded agent runs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+   ],
+   "text": "Recorded agent runs are agent runs that trajectory mode reads to flag major tasks and expose environment drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says trajectory mode reads recorded agent runs and flags more major tasks while exposing environment drift."
+  },
   "recovery-path": {
    "evidence_quote": "Abstention needs a recovery path.",
    "generated_at": "2026-12-05T09:34:22-05:00",
@@ -58316,6 +58421,20 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage lists School of Reward Hacks among six held-out sources in reward-hacking detection evaluation and reports single-token SFT drops it 0.140."
+  },
+  "scienceagentbench": {
+   "generated_at": "2026-12-08T02:19:32-05:00",
+   "input_hash": "5457ca8347005b3e",
+   "model": "inkling-2-mini",
+   "name": "ScienceAgentBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "scitt": {
    "evidence_quote": "Transparency (SCITT) answers whether a record existed as claimed",
@@ -63830,6 +63949,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "static-mode": {
+   "evidence_quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode and exposes environment drift that static inspection misses.",
+   "generated_at": "2026-12-08T02:18:57-05:00",
+   "input_hash": "640bdf7e0c86e4d5",
+   "model": "inkling-2-mini",
+   "name": "static mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
+   ],
+   "text": "Static mode is a benchmark-auditing mode that inspects benchmark files without reading recorded agent runs; it flags fewer major tasks than trajectory mode and misses environment drift.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages imply static mode inspects files without recorded runs, flags fewer major tasks than trajectory mode, and misses environment drift."
+  },
   "static-model-selection": {
    "evidence_quote": "static model selection, query-classification routing, dynamic delegation",
    "generated_at": "2026-12-05T08:44:05-05:00",
@@ -65528,24 +65663,24 @@
    "verifier_reason": "Passages describe SWE-Bench Pro V2 certification tasks used to test harness gains under issue-formatting and tool-output field-order changes."
   },
   "swe-bench-verified": {
-   "evidence_quote": "SWE-bench Verified is where evolution produces the most faithful gains, mainly for weaker executors with headroom.",
-   "generated_at": "2026-12-05T09:18:11-05:00",
-   "input_hash": "af8fd254926c939f",
+   "evidence_quote": "SWE-bench Verified and Terminal-Bench 2 rise 9.9% and 9.6% on average",
+   "generated_at": "2026-12-08T02:18:29-05:00",
+   "input_hash": "cc5ee2610f3e3608",
    "model": "inkling-2-mini",
    "name": "SWE-Bench Verified",
    "prompt_version": "d4",
    "source_notes": [
     "agents-discover-solutions-but-rarely-act-on-them",
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
     "capability-evals-climb-regression-suites-hold-the-line",
     "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
     "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
-    "harness-evolution-makes-the-harness-itself-the-optimization-target",
-    "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows"
+    "harness-evolution-makes-the-harness-itself-the-optimization-target"
    ],
-   "text": "SWE-Bench Verified is a software-engineering benchmark used to report held-out pass rates for agents and harnesses.",
+   "text": "SWE-Bench Verified is a benchmark used to measure agent pass rates and leaderboard rankings on software-engineering tasks.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe SWE-Bench Verified as a benchmark where held-out pass rates/test scores are reported (e.g., 30% to 80%, 75.6% to 78.0%, held-out test gains)."
+   "verifier_reason": "Passages describe it as a software-engineering benchmark with pass rates, leaderboard rankings, and agent-run results."
   },
   "swe-chat": {
    "evidence_quote": "real developer-agent conversations in SWE-chat",
@@ -66809,23 +66944,23 @@
   },
   "terminal-bench-2.0": {
    "evidence_quote": "lifts Terminal-Bench 2.0 success from 81.8% to 90.2%",
-   "generated_at": "2026-12-06T09:38:39-05:00",
-   "input_hash": "c7061b4503ba7bb8",
+   "generated_at": "2026-12-08T02:18:29-05:00",
+   "input_hash": "608be71648b348e1",
    "model": "inkling-2-mini",
    "name": "Terminal-Bench 2.0",
    "prompt_version": "d4",
    "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
     "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
     "notes-on-1-introduction",
-    "notes-on-harness-affects-cost-more-than-correctness",
-    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
    ],
-   "text": "Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent success and held-out pass rates.",
+   "text": "Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent success and pass rates.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a terminal-based benchmark used to measure agent success and held-out pass rates."
+   "verifier_reason": "Passages describe it as a terminal-based benchmark with success/pass-rate measurements."
   },
   "terminal-bench-4.0": {
    "evidence_quote": "41 of 65 Terminal Bench 4.0 tasks scored on unstated requirements",
@@ -69257,6 +69392,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says LEAD-RL uses this rubric to grade subagent reports helpful/neutral/harmful and gate team advantage accordingly."
   },
+  "trajectory-auditor": {
+   "evidence_quote": "the trajectory auditor recovers 14 strictly",
+   "generated_at": "2026-12-08T02:19:32-05:00",
+   "input_hash": "629fb9669f286410",
+   "model": "inkling-2-mini",
+   "name": "trajectory auditor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
+   ],
+   "text": "The trajectory auditor is a method that recovers flagged benchmark issues and is measured by strict and partial recall against gold sets and maintainer PRs.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes recovery of flagged issues and strict/partial recall against maintainer PR and gold sets."
+  },
   "trajectory-boundary": {
    "evidence_quote": "any current deployment is protected at the call boundary and blind at the trajectory boundary",
    "generated_at": "2026-12-05T18:38:11-05:00",
@@ -69348,6 +69498,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "trajectory-mode": {
+   "evidence_quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode and exposes environment drift that static inspection misses.",
+   "generated_at": "2026-12-08T02:18:57-05:00",
+   "input_hash": "2350cb4c171a4a1f",
+   "model": "inkling-2-mini",
+   "name": "Trajectory mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
+   ],
+   "text": "Trajectory mode is a benchmark-auditing mode that reads recorded agent runs, flags more major tasks than static mode, and exposes environment drift that static inspection misses.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state trajectory mode reads recorded agent runs, flags more major tasks than static mode, and exposes environment drift static inspection misses."
   },
   "trajectory-monitoring": {
    "evidence_quote": "trajectory monitors detect presence well but localize it poorly in long rollouts",
@@ -70706,6 +70872,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states uniform sampling over-represents the common case and ignores tail slices where real failures live."
+  },
+  "uniform-schema": {
+   "evidence_quote": "emits structured findings (category, severity, evidence, suggested fix) across a uniform schema",
+   "generated_at": "2026-12-08T02:20:01-05:00",
+   "input_hash": "0ef754c5a727f351",
+   "model": "inkling-2-mini",
+   "name": "uniform schema",
+   "prompt_version": "d4",
+   "source_notes": [
+    "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide"
+   ],
+   "text": "A uniform schema is the shared structure for structured findings, with category, severity, evidence and suggested fix.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says findings are emitted across a uniform schema, with category, severity, evidence and suggested fix, matching the definition."
   },
   "uniform-volume-sampling": {
    "generated_at": "2026-12-05T22:32:49-05:00",
@@ -74161,5 +74342,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T00:34:16-05:00"
+ "updated_at": "2026-12-08T02:20:10-05:00"
 }

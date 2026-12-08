@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f60ca44ee3889515",
+ "extracted_at": "2026-12-08T02:07:43-05:00",
+ "prompt_tokens": 1853,
+ "completion_tokens": 6911,
+ "reasoning_tokens": 6019,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.7,
+ "completion_tokens_all": 6911,
+ "entities": [
+  {
+   "name": "Auto Benchmark Audit (ABA)",
+   "type": "Tool",
+   "quote": "The authors introduce Auto Benchmark Audit (ABA), an agentic framework that audits individual benchmark tasks across heterogeneous evaluation harnesses"
+  },
+  {
+   "name": "trajectory mode",
+   "type": "Method",
+   "quote": "Trajectory mode finds more major issues than static mode."
+  },
+  {
+   "name": "static mode",
+   "type": "Method",
+   "quote": "Trajectory mode finds more major issues than static mode."
+  },
+  {
+   "name": "trajectory auditor",
+   "type": "Method",
+   "quote": "Against Terminal-Bench 2 maintainer PR #53 (21 issues across 18 tasks), the trajectory auditor recovers 14 strictly"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "lifts average performance on SWE-bench Verified and Terminal-Bench 2 by 9.9% and 9.6% respectively"
+  },
+  {
+   "name": "Terminal-Bench 2",
+   "type": "Dataset",
+   "quote": "lifts average performance on SWE-bench Verified and Terminal-Bench 2 by 9.9% and 9.6% respectively"
+  },
+  {
+   "name": "BenchGuard",
+   "type": "Dataset",
+   "quote": "against BenchGuard gold sets it matches the Opus 4.6 baseline on ScienceAgentBench"
+  },
+  {
+   "name": "ScienceAgentBench",
+   "type": "Dataset",
+   "quote": "against BenchGuard gold sets it matches the Opus 4.6 baseline on ScienceAgentBench"
+  },
+  {
+   "name": "BixBench",
+   "type": "Dataset",
+   "quote": "improves strict recall on BixBench (62.5% vs 54.2%)"
+  },
+  {
+   "name": "Opus 4.6",
+   "type": "Tool",
+   "quote": "matches the Opus 4.6 baseline on ScienceAgentBench"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI retired SWE-bench Verified citing two unreliable-grading tasks"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "complex grading such as LLM-as-a-judge and test rubrics"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trajectory mode",
+   "relation": "contrasts_with",
+   "target": "static mode",
+   "quote": "Trajectory mode finds more major issues than static mode.",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares trajectory mode against static mode."
+  },
+  {
+   "source": "trajectory auditor",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2",
+   "quote": "Against Terminal-Bench 2 maintainer PR #53 (21 issues across 18 tasks), the trajectory auditor recovers 14 strictly",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures trajectory auditor recovery against Terminal-Bench 2 PR."
+  },
+  {
+   "source": "Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "ScienceAgentBench",
+   "quote": "against BenchGuard gold sets it matches the Opus 4.6 baseline on ScienceAgentBench (10/12 strict, 11/12 partial)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Opus 4.6 baseline on ScienceAgentBench with scores."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "BenchGuard",
+   "relation": "evaluated_on",
+   "target": "ScienceAgentBench",
+   "quote": "against BenchGuard gold sets it matches the Opus 4.6 baseline on ScienceAgentBench (10/12 strict, 11/12 partial)",
+   "verifier": "co_mention",
+   "verifier_reason": "BenchGuard gold sets are mentioned as comparison, not evaluated on ScienceAgentBench."
+  }
+ ]
+}

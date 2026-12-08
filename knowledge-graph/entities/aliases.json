@@ -5633,7 +5633,8 @@
    "aliases": [
     "Terminal-Bench-2",
     "Terminal-Bench 2.1",
-    "Terminal Bench 2.0"
+    "Terminal Bench 2.0",
+    "Terminal-Bench 2"
    ],
    "status": "auto"
   },
@@ -10213,7 +10214,9 @@
   "agentic-auditors": {
    "name": "agentic auditors",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "agentic auditor"
+   ],
    "status": "auto"
   },
   "agentic-rag": {
@@ -29403,6 +29406,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "automated-benchmark-auditing": {
+   "name": "Automated benchmark auditing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uniform-schema": {
+   "name": "uniform schema",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-mode": {
+   "name": "Trajectory mode",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-mode": {
+   "name": "static mode",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recorded-agent-runs": {
+   "name": "recorded agent runs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "environment-drift": {
+   "name": "environment drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dabstep": {
+   "name": "Dabstep",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "filtering-flagged-tasks": {
+   "name": "Filtering flagged tasks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-benchmark-audit": {
+   "name": "Auto Benchmark Audit (ABA)",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-auditor": {
+   "name": "trajectory auditor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchguard": {
+   "name": "BenchGuard",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scienceagentbench": {
+   "name": "ScienceAgentBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -41898,6 +41973,46 @@
    "string": 0.788,
    "cosine": 0.86,
    "note": "production-drift-detection-inverts-the-eval-budget",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Trajectory mode",
+   "b": "trajectory checks",
+   "b_id": "trajectory-checks",
+   "string": 0.774,
+   "cosine": 0.833,
+   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "environment drift",
+   "b": "environment's ID",
+   "b_id": "environment-s-id",
+   "string": 0.788,
+   "cosine": 0.733,
+   "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trajectory auditor",
+   "b": "trajectory evaluator",
+   "b_id": "trajectory-evaluator",
+   "string": 0.842,
+   "cosine": 0.868,
+   "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ScienceAgentBench",
+   "b": "CodeAgentBench",
+   "b_id": "codeagentbench",
+   "string": 0.774,
+   "cosine": 0.84,
+   "note": "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

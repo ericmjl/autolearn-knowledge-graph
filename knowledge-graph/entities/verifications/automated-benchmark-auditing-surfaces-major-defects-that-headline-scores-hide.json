@@ -1,0 +1,46 @@
+{
+ "note": "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 976,
+ "completion_tokens": 649,
+ "reasoning_tokens": 491,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.1,
+ "completion_tokens_all": 649,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agentic auditor",
+   "relation": "uses",
+   "target": "uniform schema",
+   "verdict": "supported",
+   "reason": "Quote says auditor emits findings across a uniform schema."
+  },
+  {
+   "id": 1,
+   "source": "Trajectory mode",
+   "relation": "depends_on",
+   "target": "recorded agent runs",
+   "verdict": "supported",
+   "reason": "Trajectory mode reads recorded agent runs, requiring them."
+  },
+  {
+   "id": 2,
+   "source": "Trajectory mode",
+   "relation": "contrasts_with",
+   "target": "static mode",
+   "verdict": "supported",
+   "reason": "Quote sets Trajectory mode against static mode for comparison."
+  },
+  {
+   "id": 3,
+   "source": "Trajectory mode",
+   "relation": "improves_on",
+   "target": "static mode",
+   "verdict": "supported",
+   "reason": "Quote reports 8.5% more major tasks flagged than static mode."
+  }
+ ]
+}
