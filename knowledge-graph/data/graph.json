@@ -21465,6 +21465,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/independent-evidence-not-agent-count-sets-the-multi-agent-ceiling.md"
+    },
+    {
+      "id": "raw-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+      "type": "RawArticle",
+      "label": "Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory",
+      "title": "Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory",
+      "url": "https://shreyansh26.github.io/post/2026-06-01_kv-cache-compaction-compression/",
+      "hash_sha256": "7b5c3fa176881602",
+      "fetched_at": "2026-12-08T16:02:43Z",
+      "fetch_status": "ok",
+      "domain": "shreyansh26.github.io",
+      "path": "raw/shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory.md",
+      "created_at": "2026-12-08T16:11:08Z"
+    },
+    {
+      "id": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+      "type": "SourceNote",
+      "label": "Notes on: Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory",
+      "title": "Notes on: Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory",
+      "raw": "shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+      "url": "https://shreyansh26.github.io/post/2026-06-01_kv-cache-compaction-compression/",
+      "created_at": "2026-12-08T16:03:53Z",
+      "updated_at": "2026-12-08T16:03:53Z",
+      "path": "source-notes/notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory.md"
+    },
+    {
+      "id": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "type": "EvergreenNote",
+      "label": "Compaction keeps stable state cached at both the serving and harness layers",
+      "title": "Compaction keeps stable state cached at both the serving and harness layers",
+      "slug": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "inputs": [
+        "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+        "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse"
+      ],
+      "provenance_urls": [
+        "https://shreyansh26.github.io/post/2026-06-01_kv-cache-compaction-compression/",
+        "https://codex.danielvaughan.com/2026/07/17/swe-mem-adaptive-memory-management-coding-agents-codex-cli-compaction-learned-compression-grpo/",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-08T16:09:58Z",
+      "updated_at": "2026-12-08T16:09:58Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers.md"
     }
   ],
   "edges": [
@@ -31495,6 +31545,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32928,6 +32999,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-should-the-model-decide-when-to-compact-its-context",
       "target": "raw-should-the-model-decide-when-to-compact-its-context"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+      "target": "raw-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
     },
     {
       "type": "SUMMARIZES",
@@ -34449,6 +34525,16 @@
       "type": "SYNTHESIZES",
       "source": "compaction-erases-in-context-constraints-pinning-restores-them",
       "target": "typed-invariants-turn-compaction-boundaries-into-testable-checkpoints"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse"
     },
     {
       "type": "SYNTHESIZES",
@@ -38846,22 +38932,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
-      "target": "multi-agent-systems",
+      "source": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
-      "target": "agent-count",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
-      "target": "agent-count",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "total-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

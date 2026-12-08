@@ -51,6 +51,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-measuring-retrieval-quality-without-vanity-metrics|Measuring Retrieval Quality Without Vanity Metrics]]
 - [[notes-on-introducing-tool-retrieval-in-the-gemini-api|Introducing Tool Retrieval in the Gemini API]]
 - [[notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases|Benchmark Contamination Detection: N-grams Miss Paraphrases]]
+- [[notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory|Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory]]
 
 ## Notes
 
