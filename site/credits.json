@@ -2008,6 +2008,13 @@
   "publication": "Ahood",
   "date": "2026-11-26"
  },
+ "shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory": {
+  "title": "Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory",
+  "url": "https://shreyansh26.github.io/post/2026-06-01_kv-cache-compaction-compression/",
+  "authors": "Shreyansh Singh",
+  "publication": "Shreyansh Singh",
+  "date": "2026-06-01"
+ },
  "single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal": {
   "title": "Single-Agent LLMs Outperform Multi-Agent Systems on Multi-Hop Reasoning Under Equal Thinking Token Budgets",
   "url": "https://arxiv.org/html/2604.02460v1",
