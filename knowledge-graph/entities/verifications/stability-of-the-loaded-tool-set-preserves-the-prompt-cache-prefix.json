@@ -1,0 +1,46 @@
+{
+ "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 976,
+ "completion_tokens": 560,
+ "reasoning_tokens": 398,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 560,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prompt cache prefix",
+   "relation": "depends_on",
+   "target": "Stability of the loaded tool set",
+   "verdict": "supported",
+   "reason": "Quote says stability keeps the prompt cache prefix intact."
+  },
+  {
+   "id": 1,
+   "source": "Meta's tool search",
+   "relation": "uses",
+   "target": "deferred tool",
+   "verdict": "co_mention",
+   "reason": "Deferred tool is mentioned, but no active use is asserted."
+  },
+  {
+   "id": 2,
+   "source": "hosted mode",
+   "relation": "contrasts_with",
+   "target": "client-executed mode",
+   "verdict": "supported",
+   "reason": "Quote sets hosted and client-executed modes against each other."
+  },
+  {
+   "id": 3,
+   "source": "Meta's tool search",
+   "relation": "proposed_by",
+   "target": "Meta",
+   "verdict": "co_mention",
+   "reason": "Meta is only possessive; no introduction is asserted."
+  }
+ ]
+}

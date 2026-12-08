@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-tool-calling",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "08a803ac2a6144ee",
+ "extracted_at": "2026-12-07T23:12:04-05:00",
+ "prompt_tokens": 1561,
+ "completion_tokens": 4846,
+ "reasoning_tokens": 4044,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 123.5,
+ "completion_tokens_all": 4846,
+ "entities": [
+  {
+   "name": "tool_search",
+   "type": "Tool",
+   "quote": "Meta's tool-calling documentation describes how a model loads tool definitions on demand through the built-in tool_search tool."
+  },
+  {
+   "name": "defer_loading",
+   "type": "Concept",
+   "quote": "Marking tools with defer_loading: true keeps only name and description visible"
+  },
+  {
+   "name": "namespaces",
+   "type": "Concept",
+   "quote": "Grouping tools into namespaces makes the search surface cleaner"
+  },
+  {
+   "name": "hosted mode",
+   "type": "Method",
+   "quote": "Hosted mode lets the API search the declared tools and load the matching subset in the same response"
+  },
+  {
+   "name": "client-executed mode",
+   "type": "Method",
+   "quote": "client-executed mode hands the lookup to the app via {execution: \"client\"}"
+  },
+  {
+   "name": "json_schema",
+   "type": "Tool",
+   "quote": "not combinable with json_schema structured output"
+  },
+  {
+   "name": "reasoning.effort",
+   "type": "Concept",
+   "quote": "reasoning.effort \"none\""
+  },
+  {
+   "name": "prompt cache prefix",
+   "type": "Concept",
+   "quote": "preserves the prompt cache prefix"
+  },
+  {
+   "name": "input tokens",
+   "type": "Concept",
+   "quote": "cuts input tokens"
+  },
+  {
+   "name": "Meta",
+   "type": "Organization",
+   "quote": "Meta's tool-calling documentation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "hosted mode",
+   "relation": "contrasts_with",
+   "target": "client-executed mode",
+   "quote": "Two execution modes exist: hosted (the API searches and loads the subset in the same response) and client-executed (your app performs the lookup and returns the tools to load).",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly presents two execution modes as distinct alternatives."
+  },
+  {
+   "source": "tool_search",
+   "relation": "contrasts_with",
+   "target": "json_schema",
+   "quote": "tool_search is a reserved name; not combinable with json_schema structured output",
+   "verifier": "supported",
+   "verifier_reason": "Quote states tool_search is not combinable with json_schema structured output."
+  },
+  {
+   "source": "tool_search",
+   "relation": "contrasts_with",
+   "target": "reasoning.effort",
+   "quote": "tool_search is a reserved name; not combinable with json_schema structured output or reasoning.effort \"none\"",
+   "verifier": "supported",
+   "verifier_reason": "Quote states tool_search is not combinable with reasoning.effort \"none\"."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "hosted mode",
+    "relation": "uses",
+    "target": "tool_search",
+    "quote": "Hosted mode lets the API search the declared tools and load the matching subset in the same response (tool_search_call and tool_search_output items before the final function call)"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "input tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "defer_loading",
+   "relation": "measured_by",
+   "target": "input tokens",
+   "quote": "Marking tools with defer_loading: true keeps only name and description visible; the parameter schema ships only when the model calls the tool, which cuts input tokens and preserves the prompt cache prefix.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says defer_loading cuts input tokens; no measurement/evaluation on input tokens asserted."
+  }
+ ]
+}

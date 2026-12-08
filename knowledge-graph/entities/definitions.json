@@ -11314,6 +11314,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "client-executed-mode": {
+   "evidence_quote": "client-executed mode hands the lookup to the app via {execution: \"client\"}",
+   "generated_at": "2026-12-07T23:24:21-05:00",
+   "input_hash": "ba1a8df1c3f5f77f",
+   "model": "inkling-2-mini",
+   "name": "client-executed mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-calling",
+    "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+   ],
+   "text": "Client-executed mode is a tool-search mode where the app performs the lookup and defines exactly which tools become available, for availability that depends on tenant or project state.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it hands lookup to the app, which defines exactly what becomes available, for tenant/project-dependent availability."
+  },
   "client-side-retrieval": {
    "evidence_quote": "supports client-side retrieval for own registries, per-user permission filters, and mid-conversation tool injection",
    "generated_at": "2026-12-07T11:21:05-05:00",
@@ -12138,19 +12154,20 @@
    "verifier_reason": "Passage describes one commit per turn via commitTurn (git add -A, commit -q -m, rev-parse HEAD), matching staging, quiet commit, and returning HEAD."
   },
   "compact": {
-   "evidence_quote": "lets the model proactively call compact() at task-phase boundaries",
-   "generated_at": "2026-12-05T23:29:21-05:00",
-   "input_hash": "e9552eba93e5917c",
+   "evidence_quote": "AutoCompact lets the model proactively call compact() at task-phase boundaries",
+   "generated_at": "2026-12-07T23:24:21-05:00",
+   "input_hash": "6a12278589be0f64",
    "model": "inkling-2-mini",
    "name": "compact()",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents"
+    "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
+    "notes-on-managing-context-compaction"
    ],
-   "text": "compact() is a call that AutoCompact lets the model proactively invoke at task-phase boundaries, such as after localizing an issue and before making the edit.",
+   "text": "compact() is a compaction call that summarizes and compacts the current session; in AutoCompact the model can call it proactively at task-phase boundaries.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage states AutoCompact lets the model proactively call compact() at task-phase boundaries, such as after localizing an issue and before editing."
+   "verifier_reason": "Passages state compaction summarizes/compacts the current session and AutoCompact lets the model call compact() at task-phase boundaries."
   },
   "compacted-working-representation": {
    "evidence_quote": "It distinguishes the persisted event history from the compacted working representation",
@@ -17560,6 +17577,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says keep raw context addressable and defer compression until a question exists, because step count makes upfront summaries lossy."
   },
+  "defer_loading": {
+   "evidence_quote": "Marking tools with defer_loading: true keeps only name and description visible",
+   "generated_at": "2026-12-07T23:25:30-05:00",
+   "input_hash": "2a60dc3883592164",
+   "model": "inkling-2-mini",
+   "name": "defer_loading",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-calling"
+   ],
+   "text": "defer_loading is a tool-marking option that keeps only a tool's name and description visible until the model calls it, cutting input tokens and preserving the prompt cache prefix.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is a marking option keeping only name/description visible, with schema shipped on call, cutting tokens and preserving cache prefix."
+  },
   "deferred-compression": {
    "candidate": "Deferred compression is a technique that still pays latency cost unless it runs off the critical path; when the window fills with redundant history, inference time roughly doubles.",
    "evidence_quote": "Deferred compression still pays its latency cost unless it runs off the critical path.",
@@ -17590,6 +17622,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states they stay out of the prompt start, keep cached prefix stable, and are billed as input once loaded."
+  },
+  "deferred-tool": {
+   "evidence_quote": "Meta's tool search keeps each deferred tool's name and description visible from the start",
+   "generated_at": "2026-12-07T23:25:30-05:00",
+   "input_hash": "e9d1c00003bbf63f",
+   "model": "inkling-2-mini",
+   "name": "deferred tool",
+   "prompt_version": "d4",
+   "source_notes": [
+    "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+   ],
+   "text": "A deferred tool is a tool whose name and description stay visible from the start while its parameter schema is withheld until the model loads it, appended at the end of context so earlier turns stay cacheable.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes name/description visible from start, schema withheld until load, appended at end of context for cacheability."
   },
   "deferred-tool-loading": {
    "evidence_quote": "deferred tool loading keeps the always-loaded surface small",
@@ -31254,6 +31301,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages say teams track hops per query alongside tool selection precision and redundant retrieval rate because answer quality alone is not a proxy for loop health."
   },
+  "hosted-mode": {
+   "evidence_quote": "Hosted mode lets the API search the declared tools and load the matching subset in the same response",
+   "generated_at": "2026-12-07T23:24:21-05:00",
+   "input_hash": "5197ab481566afc5",
+   "model": "inkling-2-mini",
+   "name": "hosted mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-calling",
+    "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+   ],
+   "text": "Hosted mode is a tool-search mode where the API searches the declared tools and loads the matching subset in the same response.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state hosted mode lets the API search declared tools and load the matching subset in the same response."
+  },
   "hosted-model-routing": {
    "evidence_quote": "formalizes hosted model routing as a stochastic process",
    "generated_at": "2026-12-05T09:31:00-05:00",
@@ -33435,6 +33498,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe input drift as a change/upstream shift in inputs, separated from model drift by a frozen canary set."
   },
+  "input-tokens": {
+   "evidence_quote": "cuts input tokens",
+   "generated_at": "2026-12-07T23:25:53-05:00",
+   "input_hash": "3330d1c1449607ac",
+   "model": "inkling-2-mini",
+   "name": "input tokens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-calling"
+   ],
+   "text": "Input tokens are the tokens a model loads; deferring a tool's parameter schema keeps only its name and description visible and cuts them.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage implies input tokens are what the model loads and that deferring schema cuts them while keeping name/description visible."
+  },
   "input_filter": {
    "evidence_quote": "an input_filter that transforms the payload and structured metadata transfer via input_type",
    "generated_at": "2026-12-04T20:19:03-05:00",
@@ -34545,21 +34623,21 @@
    "verifier_reason": "Passage identifies Google's A2A protocol as JSON-RPC 2.0 over HTTPS."
   },
   "json-schema": {
-   "candidate": "JSON Schema is a schema format that defines structure but not truth or conventions, such as date formats, ID conventions, nested structure usage or parameter correlations.",
    "evidence_quote": "JSON Schema can prove shape, not truth",
-   "generated_at": "2026-12-06T01:22:44-05:00",
-   "input_hash": "9be322e0f4d8e7c0",
+   "generated_at": "2026-12-07T23:24:21-05:00",
+   "input_hash": "0a0486c54bd76753",
    "model": "inkling-2-mini",
    "name": "JSON Schema",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+    "notes-on-tool-calling",
     "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation"
    ],
-   "text": "",
+   "text": "JSON Schema is a schema tool used to specify the shape of structured output; it can prove shape, not truth, and cannot express conventions that tool-use examples carry.",
    "type": "Tool",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages support shape-not-truth and conventions not expressible, but do not mention date formats, ID conventions, nested structure usage or parameter correlations."
+   "verdict": "supported",
+   "verifier_reason": "Passages state JSON Schema proves shape not truth, is used for structured output, and cannot express conventions carried by tool-use examples."
   },
   "judge": {
    "evidence_quote": "with judges calibrated against human labels",
@@ -40316,6 +40394,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "meta": {
+   "evidence_quote": "Meta's tool-calling documentation describes how a model loads tool definitions on demand through the built-in tool_search tool.",
+   "generated_at": "2026-12-07T23:24:49-05:00",
+   "input_hash": "5c67eacdad3ae000",
+   "model": "inkling-2-mini",
+   "name": "Meta",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-calling",
+    "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+   ],
+   "text": "Meta is an organization; its tool-calling documentation describes how a model loads tool definitions on demand.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Meta's tool-calling documentation as describing on-demand loading of tool definitions; organization type is allowed."
+  },
   "meta-ai-s-ram-team": {
    "generated_at": "2026-12-05T03:26:39-05:00",
    "input_hash": "479df34b1350f8fd",
@@ -40381,6 +40475,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe Meta-Harness optimizing the full coding harness, with a proposer given a filesystem of source, scores, and traces, running online evolution."
+  },
+  "meta-s-tool-search": {
+   "evidence_quote": "Meta's tool search keeps each deferred tool's name and description visible from the start",
+   "generated_at": "2026-12-07T23:25:53-05:00",
+   "input_hash": "5b8285e65a4b6978",
+   "model": "inkling-2-mini",
+   "name": "Meta's tool search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+   ],
+   "text": "Meta's tool search is a tool that loads tool definitions on demand, keeping each deferred tool's name and description visible from the start and withholding the parameter schema until the model loads the tool.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it loads tool definitions on demand, keeps name/description visible, and withholds schema until the model loads the tool."
   },
   "metabase": {
    "generated_at": "2026-12-05T14:41:33-05:00",
@@ -43004,6 +43113,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists naive-then-optimize among declarative success criteria (tests first, browser MCP) used instead of imperative instructions."
+  },
+  "namespaces": {
+   "evidence_quote": "Grouping tools into namespaces makes the search surface cleaner",
+   "generated_at": "2026-12-07T23:24:49-05:00",
+   "input_hash": "e6e579997693fc18",
+   "model": "inkling-2-mini",
+   "name": "namespaces",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-calling",
+    "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+   ],
+   "text": "Namespaces are groupings of tools that make the search surface cleaner, with the model seeing only the namespace name and description up front and fewer than ten functions per namespace recommended.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state namespaces group tools, clean the search surface, show only name/description up front, and recommend under ten functions."
   },
   "nanobot": {
    "evidence_quote": "Nanobot averages 38.45 requests per task with Sol, versus 9.38 to 15.01 for the other harnesses.",
@@ -50332,6 +50457,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe them as telling the model not to obey, unreliable due to non-determinism and infinite phrasings."
   },
+  "prompt-cache-prefix": {
+   "evidence_quote": "Stability of the loaded tool set is what keeps the prompt cache prefix intact.",
+   "generated_at": "2026-12-07T23:24:49-05:00",
+   "input_hash": "47020af5b74b068a",
+   "model": "inkling-2-mini",
+   "name": "prompt cache prefix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-calling",
+    "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+   ],
+   "text": "The prompt cache prefix is the earlier part of the context that stays cacheable when the loaded tool set stays stable and tool schemas are appended at the end.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages link stable loaded tool sets and end-of-context schema appending to earlier turns staying cacheable."
+  },
   "prompt-caching": {
    "evidence_quote": "Prompt caching multiplies the constant, not the exponent.",
    "generated_at": "2026-12-05T08:39:22-05:00",
@@ -53801,6 +53942,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it reviews reasoning traces and can miss defects hidden inside invoked tools/skills, so effects should be inspected too."
+  },
+  "reasoning.effort": {
+   "generated_at": "2026-12-07T23:25:53-05:00",
+   "input_hash": "5a100a08d110e348",
+   "model": "inkling-2-mini",
+   "name": "reasoning.effort",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-tool-calling"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "rebalanced-data": {
    "evidence_quote": "resample the set for rare failures, tune on the rebalanced data",
@@ -62752,6 +62907,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists the canary subset, monthly refresh, and quarterly coverage audit as keeping the suite honest."
   },
+  "stability-of-the-loaded-tool-set": {
+   "evidence_quote": "Stability of the loaded tool set is what keeps the prompt cache prefix intact.",
+   "generated_at": "2026-12-07T23:25:53-05:00",
+   "input_hash": "7038b6fc5490a4fa",
+   "model": "inkling-2-mini",
+   "name": "Stability of the loaded tool set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+   ],
+   "text": "Stability of the loaded tool set is the property that keeps the prompt cache prefix intact, so earlier turns stay cacheable.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states this property keeps the prompt cache prefix intact so earlier turns stay cacheable."
+  },
   "stabilization-recipe": {
    "evidence_quote": "The stabilization recipe freezes the failing CI evidence first, then builds a variance root-cause tree, runs a controlled repeat matrix",
    "generated_at": "2026-12-06T01:27:06-05:00",
@@ -68295,19 +68465,20 @@
    "verifier_reason": "Passages describe sample calls showing usage patterns schemas cannot express, improving complex parameter handling."
   },
   "tool_search": {
-   "evidence_quote": "the request adds a tool_search tool and sets defer_loading: true on the tools to hold back",
-   "generated_at": "2026-12-07T11:21:38-05:00",
-   "input_hash": "ecb076e1eea5dfe8",
+   "evidence_quote": "the request adds a tool_search tool and sets defer_loading: true on the tools to hold back.",
+   "generated_at": "2026-12-07T23:24:49-05:00",
+   "input_hash": "06f2aaed1337b31f",
    "model": "inkling-2-mini",
    "name": "tool_search",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-introducing-tool-retrieval-in-the-gemini-api"
+    "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+    "notes-on-tool-calling"
    ],
-   "text": "tool_search is a tool added to a request to turn on Tool Retrieval, holding back parameter schemas while names and descriptions stay visible.",
+   "text": "tool_search is a tool that lets a model load tool definitions on demand, keeping only name and description visible until the tool is called.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage says the request adds a tool_search tool to turn on Tool Retrieval; names/descriptions stay visible while schemas stay out."
+   "verifier_reason": "Passages describe tool_search as enabling on-demand loading with only name and description visible until the tool is called."
   },
   "toolkit": {
    "evidence_quote": "The toolkit tracks three surface signals that do not depend on the agent's self-report",
@@ -73824,5 +73995,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-07T21:29:05-05:00"
+ "updated_at": "2026-12-07T23:26:26-05:00"
 }

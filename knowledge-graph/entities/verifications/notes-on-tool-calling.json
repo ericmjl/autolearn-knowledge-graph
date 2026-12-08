@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-tool-calling",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1014,
+ "completion_tokens": 640,
+ "reasoning_tokens": 462,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.1,
+ "completion_tokens_all": 640,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "hosted mode",
+   "relation": "contrasts_with",
+   "target": "client-executed mode",
+   "verdict": "supported",
+   "reason": "Quote explicitly presents two execution modes as distinct alternatives."
+  },
+  {
+   "id": 1,
+   "source": "tool_search",
+   "relation": "contrasts_with",
+   "target": "json_schema",
+   "verdict": "supported",
+   "reason": "Quote states tool_search is not combinable with json_schema structured output."
+  },
+  {
+   "id": 2,
+   "source": "tool_search",
+   "relation": "contrasts_with",
+   "target": "reasoning.effort",
+   "verdict": "supported",
+   "reason": "Quote states tool_search is not combinable with reasoning.effort \"none\"."
+  },
+  {
+   "id": 3,
+   "source": "defer_loading",
+   "relation": "measured_by",
+   "target": "input tokens",
+   "verdict": "co_mention",
+   "reason": "Quote says defer_loading cuts input tokens; no measurement/evaluation on input tokens asserted."
+  }
+ ]
+}

@@ -20509,7 +20509,8 @@
    "name": "JSON Schema",
    "type": "Tool",
    "aliases": [
-    "JSON schemas"
+    "JSON schemas",
+    "json_schema"
    ],
    "status": "auto"
   },
@@ -29283,6 +29284,72 @@
   },
   "production-finding": {
    "name": "production finding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "defer_loading": {
+   "name": "defer_loading",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "namespaces": {
+   "name": "namespaces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hosted-mode": {
+   "name": "hosted mode",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "client-executed-mode": {
+   "name": "client-executed mode",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning.effort": {
+   "name": "reasoning.effort",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-cache-prefix": {
+   "name": "prompt cache prefix",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "input-tokens": {
+   "name": "input tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meta": {
+   "name": "Meta",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stability-of-the-loaded-tool-set": {
+   "name": "Stability of the loaded tool set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meta-s-tool-search": {
+   "name": "Meta's tool search",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deferred-tool": {
+   "name": "deferred tool",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -41711,6 +41778,46 @@
    "string": 0.769,
    "cosine": 0.812,
    "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reasoning.effort",
+   "b": "reasoning",
+   "b_id": "reasoning",
+   "string": 0.72,
+   "cosine": 0.864,
+   "note": "notes-on-tool-calling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt cache prefix",
+   "b": "cached prefix",
+   "b_id": "cached-prefix",
+   "string": 0.75,
+   "cosine": 0.836,
+   "note": "notes-on-tool-calling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Meta",
+   "b": "METR",
+   "b_id": "metr",
+   "string": 0.75,
+   "cosine": 0.689,
+   "note": "notes-on-tool-calling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deferred tool",
+   "b": "deferred tool loading",
+   "b_id": "deferred-tool-loading",
+   "string": 0.765,
+   "cosine": 0.862,
+   "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

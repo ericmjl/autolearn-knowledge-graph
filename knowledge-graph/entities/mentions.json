@@ -49419,6 +49419,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "tool_search",
+  "type": "Tool",
+  "quote": "Meta's tool-calling documentation describes how a model loads tool definitions on demand through the built-in tool_search tool.",
+  "id": "tool_search",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "defer_loading",
+  "type": "Concept",
+  "quote": "Marking tools with defer_loading: true keeps only name and description visible",
+  "id": "defer_loading",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "namespaces",
+  "type": "Concept",
+  "quote": "Grouping tools into namespaces makes the search surface cleaner",
+  "id": "namespaces",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "hosted mode",
+  "type": "Method",
+  "quote": "Hosted mode lets the API search the declared tools and load the matching subset in the same response",
+  "id": "hosted-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "client-executed mode",
+  "type": "Method",
+  "quote": "client-executed mode hands the lookup to the app via {execution: \"client\"}",
+  "id": "client-executed-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "json_schema",
+  "type": "Tool",
+  "quote": "not combinable with json_schema structured output",
+  "id": "json-schema",
+  "how": "auto-merge string=0.91 cos=0.97"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "reasoning.effort",
+  "type": "Concept",
+  "quote": "reasoning.effort \"none\"",
+  "id": "reasoning.effort",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "prompt cache prefix",
+  "type": "Concept",
+  "quote": "preserves the prompt cache prefix",
+  "id": "prompt-cache-prefix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "input tokens",
+  "type": "Concept",
+  "quote": "cuts input tokens",
+  "id": "input-tokens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-calling",
+  "kind": "source-note",
+  "surface": "Meta",
+  "type": "Organization",
+  "quote": "Meta's tool-calling documentation",
+  "id": "meta",
+  "how": "new"
+ },
+ {
   "note": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
   "kind": "source-note",
   "surface": "Towards a science of scaling agent systems: When and why agent systems work",
@@ -50010,7 +50100,7 @@
   "type": "Organization",
   "quote": "Agnost AI lays out the online-to-offline loop for agent evals",
   "id": "agnost-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
@@ -50019,7 +50109,7 @@
   "type": "Concept",
   "quote": "Agnost AI lays out the online-to-offline loop for agent evals",
   "id": "online-to-offline-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
@@ -50037,7 +50127,7 @@
   "type": "Concept",
   "quote": "A regression case also needs a reproducible environment and an assertion that expresses the failure precisely.",
   "id": "reproducible-environment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
@@ -50046,7 +50136,7 @@
   "type": "Concept",
   "quote": "freeze it as an eval case with the expected behavior written down",
   "id": "eval-case",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
@@ -50055,7 +50145,7 @@
   "type": "Concept",
   "quote": "freeze it as an eval case with the expected behavior written down",
   "id": "expected-behavior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
@@ -50073,7 +50163,7 @@
   "type": "Concept",
   "quote": "Selection covers incident, similar failures, edge cases, and healthy controls.",
   "id": "healthy-controls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-turn-production-ai-agent-failures-into-regression-tests",
@@ -50100,7 +50190,7 @@
   "type": "Method",
   "quote": "Mocked replay must validate the query, not just return old answers.",
   "id": "mocked-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
@@ -57174,7 +57264,7 @@
   "type": "Concept",
   "quote": "a frozen, reproducible case and reviewer agreement",
   "id": "frozen-reproducible-case",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57183,7 +57273,7 @@
   "type": "Concept",
   "quote": "reviewer agreement on the expected behavior before the candidate output is shown",
   "id": "reviewer-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57192,7 +57282,7 @@
   "type": "Organization",
   "quote": "In the Agnost source, the case file holds the exact user request",
   "id": "agnost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57201,7 +57291,7 @@
   "type": "Concept",
   "quote": "the case file holds the exact user request, the tool fixture with the retrieved policy version",
   "id": "case-file",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57210,7 +57300,7 @@
   "type": "Tool",
   "quote": "Mocks validate the expected inputs and fail on unrecognized operations",
   "id": "mocks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57219,7 +57309,7 @@
   "type": "Concept",
   "quote": "cannot pass behind a stale recorded answer",
   "id": "stale-recorded-answer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57228,7 +57318,7 @@
   "type": "Concept",
   "quote": "confirmed failures feed back into the offline dataset",
   "id": "confirmed-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57237,7 +57327,7 @@
   "type": "Dataset",
   "quote": "confirmed failures feed back into the offline dataset",
   "id": "offline-dataset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57246,7 +57336,7 @@
   "type": "Concept",
   "quote": "with the same fixture contract",
   "id": "fixture-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57255,7 +57345,7 @@
   "type": "Concept",
   "quote": "with its provenance and redaction record",
   "id": "provenance-and-redaction-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "promoting-production-failures-needs-frozen-evidence-and-reviewer-agreement",
@@ -57264,7 +57354,7 @@
   "type": "Concept",
   "quote": "linked to the production finding and to the pull request that introduced the fix",
   "id": "production-finding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication",
@@ -63222,6 +63312,78 @@
   "type": "Method",
   "quote": "Catching the gap needs evals that score the full interaction, not just the final answer",
   "id": "evals",
+  "how": "alias"
+ },
+ {
+  "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+  "kind": "evergreen",
+  "surface": "Stability of the loaded tool set",
+  "type": "Concept",
+  "quote": "Stability of the loaded tool set is what keeps the prompt cache prefix intact.",
+  "id": "stability-of-the-loaded-tool-set",
+  "how": "new"
+ },
+ {
+  "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+  "kind": "evergreen",
+  "surface": "prompt cache prefix",
+  "type": "Concept",
+  "quote": "Stability of the loaded tool set is what keeps the prompt cache prefix intact.",
+  "id": "prompt-cache-prefix",
+  "how": "alias"
+ },
+ {
+  "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+  "kind": "evergreen",
+  "surface": "Meta's tool search",
+  "type": "Tool",
+  "quote": "Meta's tool search keeps each deferred tool's name and description visible from the start",
+  "id": "meta-s-tool-search",
+  "how": "new"
+ },
+ {
+  "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+  "kind": "evergreen",
+  "surface": "deferred tool",
+  "type": "Concept",
+  "quote": "Meta's tool search keeps each deferred tool's name and description visible from the start",
+  "id": "deferred-tool",
+  "how": "new"
+ },
+ {
+  "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+  "kind": "evergreen",
+  "surface": "hosted mode",
+  "type": "Method",
+  "quote": "hosted mode loads the matching subset in the same response while client-executed mode hands the lookup to the app",
+  "id": "hosted-mode",
+  "how": "alias"
+ },
+ {
+  "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+  "kind": "evergreen",
+  "surface": "client-executed mode",
+  "type": "Method",
+  "quote": "hosted mode loads the matching subset in the same response while client-executed mode hands the lookup to the app",
+  "id": "client-executed-mode",
+  "how": "alias"
+ },
+ {
+  "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+  "kind": "evergreen",
+  "surface": "Meta",
+  "type": "Organization",
+  "quote": "Meta's tool search keeps each deferred tool's name and description visible from the start",
+  "id": "meta",
+  "how": "alias"
+ },
+ {
+  "note": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+  "kind": "evergreen",
+  "surface": "namespaces",
+  "type": "Concept",
+  "quote": "keep namespaces under ten functions",
+  "id": "namespaces",
   "how": "alias"
  },
  {
