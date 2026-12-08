@@ -90,6 +90,13 @@
   "publication": "Peppereffect",
   "date": "2026-04-13"
  },
+ "agent-harnesses-need-their-ebpf": {
+  "title": "Agent Harnesses Need Their eBPF",
+  "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+  "authors": "Ron Yifeng Wang, Aditya Akella",
+  "publication": "InfraAI & LDOS Blog",
+  "date": "2026-12-01"
+ },
  "agent-memory-poisoning-provenance-can-t-buy-truth": {
   "title": "Agent memory poisoning: provenance can't buy truth",
   "url": "https://dancenitra.github.io/agora/public/posts/agent-memory-defense-provenance-not-truth.html",
