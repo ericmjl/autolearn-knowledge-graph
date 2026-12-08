@@ -21236,6 +21236,78 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks.md"
+    },
+    {
+      "id": "eval-suite",
+      "type": "Concept",
+      "label": "Eval Suite",
+      "created_at": "2026-12-08T12:05:15.775234Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+        "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+        "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+        "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+        "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+        "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+        "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
+        "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+      ]
+    },
+    {
+      "id": "raw-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+      "type": "RawArticle",
+      "label": "The LLM Judge Is a Versioned Dependency, Not Neutral Infrastructure - TianPan.co",
+      "title": "The LLM Judge Is a Versioned Dependency, Not Neutral Infrastructure - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history",
+      "hash_sha256": "c1b0b965283ccc47",
+      "fetched_at": "2026-12-08T12:01:12Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co.md",
+      "created_at": "2026-12-08T12:05:15Z"
+    },
+    {
+      "id": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: The LLM Judge Is a Versioned Dependency, Not Neutral Infrastructure - TianPan.co",
+      "title": "Notes on: The LLM Judge Is a Versioned Dependency, Not Neutral Infrastructure - TianPan.co",
+      "raw": "the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history",
+      "created_at": "2026-12-08T12:01:34Z",
+      "updated_at": "2026-12-08T12:01:34Z",
+      "path": "source-notes/notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co.md"
+    },
+    {
+      "id": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+      "type": "EvergreenNote",
+      "label": "Pin, anchor, migrate and re-check the LLM judge as a versioned dependency",
+      "title": "Pin, anchor, migrate and re-check the LLM judge as a versioned dependency",
+      "slug": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+      "inputs": [
+        "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+        "calibrated-judges-not-trusted-ones-keep-evaluation-honest"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-08T12:04:05Z",
+      "updated_at": "2026-12-08T12:04:05Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency.md"
     }
   ],
   "edges": [
@@ -31182,6 +31254,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32745,6 +32838,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanations",
       "target": "raw-the-lifecycle-of-llm-as-a-judge-for-large-scale-recommendation-explanations"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+      "target": "raw-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
     },
     {
       "type": "SUMMARIZES",
@@ -36421,6 +36519,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+      "target": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+      "target": "calibrated-judges-not-trusted-ones-keep-evaluation-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
       "target": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings"
     },
@@ -38473,22 +38581,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
-      "target": "prompt-injection",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
-      "target": "coding-agents",
+      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
-      "target": "agent-runs",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-eval-suite-that-only-grows-keeps-its-coverage-from-rotting-backward",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

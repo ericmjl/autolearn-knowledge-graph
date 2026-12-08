@@ -157,6 +157,7 @@
 - [[notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline|Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline]]
 - [[notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not|Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.]]
 - [[notes-on-finding-widespread-cheating-on-popular-agent-benchmarks|Finding Widespread Cheating on Popular Agent Benchmarks]]
+- [[notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co|The LLM Judge Is a Versioned Dependency, Not Neutral Infrastructure - TianPan.co]]
 
 ## Notes
 
@@ -331,6 +332,7 @@
 - [[automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide|Automated benchmark auditing surfaces major defects that headline scores hide]]
 - [[enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report|Enriched and random cuts must travel together in a judge calibration report]]
 - [[false-success-needs-a-witness-the-agent-cannot-author|False success needs a witness the agent cannot author]]
+- [[pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency|Pin, anchor, migrate and re-check the LLM judge as a versioned dependency]]
 
 ## Open questions
 
