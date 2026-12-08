@@ -2498,6 +2498,13 @@
   "publication": "DEV Community",
   "date": "2026-08-03"
  },
+ "your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not": {
+  "title": "Your Agent Said It Finished. In 361 Tasks It Never Once Said It Could Not.",
+  "url": "https://clelp.ai/blog/agent-false-success-self-report-verification",
+  "authors": "Clelp, Jason Haugh",
+  "publication": "Clelp",
+  "date": "2026-09-04"
+ },
  "your-ai-product-needs-evals-hamel-husain": {
   "title": "Your AI Product Needs Evals (Hamel Husain)",
   "url": "https://hamel.dev/blog/posts/evals/",
