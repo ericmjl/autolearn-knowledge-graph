@@ -21362,6 +21362,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/surface-matching-cannot-certify-a-rewritten-benchmark-prompt.md"
+    },
+    {
+      "id": "raw-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+      "type": "RawArticle",
+      "label": "Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base",
+      "title": "Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base",
+      "url": "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
+      "hash_sha256": "b37bad38f933364c",
+      "fetched_at": "2026-12-08T14:04:17Z",
+      "fetch_status": "ok",
+      "domain": "wj.pro",
+      "path": "raw/did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and.md",
+      "created_at": "2026-12-08T14:12:45Z"
+    },
+    {
+      "id": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+      "type": "SourceNote",
+      "label": "Notes on: Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base",
+      "title": "Notes on: Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base",
+      "raw": "did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+      "url": "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
+      "created_at": "2026-12-08T14:04:45Z",
+      "updated_at": "2026-12-08T14:04:45Z",
+      "path": "source-notes/notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and.md"
+    },
+    {
+      "id": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "type": "EvergreenNote",
+      "label": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline",
+      "title": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline",
+      "slug": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "inputs": [
+        "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+        "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+      ],
+      "provenance_urls": [
+        "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
+        "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-08T14:11:29Z",
+      "updated_at": "2026-12-08T14:11:29Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline.md"
     }
   ],
   "edges": [
@@ -31906,6 +31962,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+      "target": "raw-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
       "target": "raw-disrupting-a-coordinated-model-distillation-campaign"
     },
@@ -33527,6 +33588,16 @@
       "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
       "why": "A\u2019s live-traffic shadow set and calendar-blindness argument independently evidence B\u2019s claim that calendar re-checks are inadequate and trigger-based re-audits are needed.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "target": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "target": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
     },
     {
       "type": "SYNTHESIZES",
@@ -38703,6 +38774,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

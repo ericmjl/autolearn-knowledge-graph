@@ -107,6 +107,7 @@
 - [[notes-on-how-reward-hacking-detection-works-in-ari|How reward hacking detection works in Ari]]
 - [[notes-on-your-coding-agent-shouldn-t-grade-its-own-homework|Your coding agent shouldn't grade its own homework]]
 - [[notes-on-pre-warm-sandboxes-openai-api|Pre-warm sandboxes | OpenAI API]]
+- [[notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and|Did an AI Model Upgrade Change Your Research Results? Audit Drift with Frozen Tasks and Paired Retests | WeJot Knowledge Base]]
 
 ## Notes
 
