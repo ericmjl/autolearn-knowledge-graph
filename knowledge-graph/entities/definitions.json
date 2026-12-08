@@ -4895,6 +4895,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage places ARC-AGI-3 in long-horizon game settings where task-specific harness evolution beats fixed-harness sequential refinement by roughly 80%."
   },
+  "architectural-diversity": {
+   "evidence_quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
+   "generated_at": "2026-12-08T10:26:48-05:00",
+   "input_hash": "df2345e64005fe8b",
+   "model": "inkling-2-mini",
+   "name": "architectural diversity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "Architectural diversity is the use of heterogeneous teams whose roles start from distinct priors; it lowers c and helps escape the hard-ceiling regime.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it means heterogeneous teams whose roles start from distinct priors, lowering c and escaping the hard-ceiling regime."
+  },
   "architectural-separation": {
    "evidence_quote": "durable protection comes from architectural separation of private data, untrusted content, and external communication",
    "generated_at": "2026-12-05T19:30:08-05:00",
@@ -7365,6 +7381,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says biased or inaccurate training data makes an LLM's output less reliable."
+  },
+  "biderman-et-al.": {
+   "evidence_quote": "Biderman et al. document how sensitive results are to evaluation setup, even prompt whitespace",
+   "generated_at": "2026-12-08T10:27:09-05:00",
+   "input_hash": "da1addbc4ab3f4fb",
+   "model": "inkling-2-mini",
+   "name": "Biderman et al.",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
+   ],
+   "text": "Biderman et al. is a paper documenting how sensitive results are to evaluation setup, even prompt whitespace.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Biderman et al. document how sensitive results are to evaluation setup, even prompt whitespace."
   },
   "bidirectional-trace-checking": {
    "evidence_quote": "a forward agent walks premises to conclusion for sufficiency",
@@ -12461,6 +12492,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes one commit per turn via commitTurn (git add -A, commit -q -m, rev-parse HEAD), matching staging, quiet commit, and returning HEAD."
   },
+  "communication-mode-interventions": {
+   "generated_at": "2026-12-08T10:27:09-05:00",
+   "input_hash": "42bccbd1605d03b1",
+   "model": "inkling-2-mini",
+   "name": "communication-mode interventions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "compact": {
    "evidence_quote": "AutoCompact lets the model proactively call compact() at task-phase boundaries",
    "generated_at": "2026-12-07T23:24:21-05:00",
@@ -14477,18 +14522,19 @@
   },
   "context-loss": {
    "evidence_quote": "Context loss erodes fidelity across handoffs.",
-   "generated_at": "2026-12-05T14:38:15-05:00",
-   "input_hash": "a12312c78a1cc0a7",
+   "generated_at": "2026-12-08T10:26:48-05:00",
+   "input_hash": "f1d920c67fb36859",
    "model": "inkling-2-mini",
    "name": "Context loss",
    "prompt_version": "d4",
    "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
     "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk"
    ],
-   "text": "Context loss is a failure mode in which sequential chains compress earlier messages with each hop, eroding fidelity across handoffs and contributing to coordination breakdowns.",
+   "text": "Context loss is the erosion of fidelity across handoffs, as sequential chains compress earlier messages so downstream agents reason from partial snapshots.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states sequential chains compress earlier messages, eroding fidelity across handoffs, contributing to coordination breakdowns."
+   "verifier_reason": "Passages describe context loss eroding fidelity across handoffs, with sequential chains compressing earlier messages so downstream agents reason from partial snapshots."
   },
   "context-loss-across-handoffs": {
    "evidence_quote": "context loss across handoffs erodes fidelity at every hop",
@@ -18313,6 +18359,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the failure mode should be demotion to human review rather than a crash, treating a gate trip as demotion rather than an error."
   },
+  "dense-debate": {
+   "evidence_quote": "Dense debate lands homogeneous teams in the hard-ceiling regime.",
+   "generated_at": "2026-12-08T10:27:09-05:00",
+   "input_hash": "e3f6e2bf282cc6f1",
+   "model": "inkling-2-mini",
+   "name": "dense debate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "Dense debate is a multi-agent debate pattern in which dense peer influence pushes homogeneous teams into a hard-ceiling regime, with thirty debating agents producing no more answer diversity than one on MMLU-Hard.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe dense debate as agent debate that lands homogeneous teams in the hard-ceiling regime, with 30 agents no better than one on MMLU-Hard."
+  },
   "dense-execution-trace-judge": {
    "evidence_quote": "a dense execution-trace judge that picks a harness against the same tasks it is graded on",
    "generated_at": "2026-12-05T20:36:07-05:00",
@@ -18356,6 +18418,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "dense-peer-influence": {
+   "evidence_quote": "dense peer influence collapses the answer-level regime from sublinear into hard-ceiling",
+   "generated_at": "2026-12-08T10:27:40-05:00",
+   "input_hash": "24656fd568e17345",
+   "model": "inkling-2-mini",
+   "name": "dense peer influence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "Dense peer influence is the effect in which dense debate among homogeneous agents collapses the answer-level regime from sublinear into a hard ceiling.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states dense peer influence collapses the answer-level regime from sublinear into hard-ceiling, in the context of dense debating/homogeneous agents."
   },
   "dense-retrieval": {
    "generated_at": "2026-12-05T00:31:28-05:00",
@@ -26244,6 +26321,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as eliciting a backdoor trigger, failing without reversal-augmented training (~30%)."
   },
+  "free-form-math": {
+   "generated_at": "2026-12-08T10:27:40-05:00",
+   "input_hash": "a606fa88b8203767",
+   "model": "inkling-2-mini",
+   "name": "free-form math",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "free-form-questions": {
    "evidence_quote": "treat free-form conditional-behavior reports as weak",
    "generated_at": "2026-12-04T14:29:35-05:00",
@@ -27153,6 +27244,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states HaluGate reuses function-calling tool results as ground truth instead of calling another LLM as a judge."
+  },
+  "functional-form": {
+   "evidence_quote": "a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β}), which classifies every configuration into a hard-ceiling, sublinear, or linear regime",
+   "generated_at": "2026-12-08T10:27:40-05:00",
+   "input_hash": "863adbd6d2e2172e",
+   "model": "inkling-2-mini",
+   "name": "functional form",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "The functional form is the two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β}) that classifies multi-agent configurations into hard-ceiling, sublinear, or linear regimes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the exact two-parameter law and says it classifies configurations into hard-ceiling, sublinear, or linear regimes."
   },
   "fused-retriever": {
    "evidence_quote": "Corpus growth invalidates a fused retriever's abstention thresholds and its slice-level recall gates.",
@@ -30506,6 +30612,38 @@
    "verdict": "supported",
    "verifier_reason": "Passage catalogs four handoff patterns (sequential, hierarchical routing, parallel delegation, event-driven) as the layer transferring control, context, and decision authority between agents."
   },
+  "hard-ceiling": {
+   "candidate": "A hard ceiling is the regime where dense debate of homogeneous agents caps gains, so more agents do not add answer diversity.",
+   "evidence_quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
+   "generated_at": "2026-12-08T10:27:40-05:00",
+   "input_hash": "aa385cca2afe1c72",
+   "model": "inkling-2-mini",
+   "name": "hard ceiling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage only says architectural diversity escapes the hard ceiling; it does not define it as dense debate capping gains."
+  },
+  "hard-ceiling-regime": {
+   "candidate": "The hard-ceiling regime is the β = 0 case where effective performance saturates at 1/c; only architectural diversity escapes it, while communication-mode interventions do not.",
+   "evidence_quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not.",
+   "generated_at": "2026-12-08T10:28:12-05:00",
+   "input_hash": "d4f50ebaa122add2",
+   "model": "inkling-2-mini",
+   "name": "hard-ceiling regime",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage supports that only architectural diversity escapes it and communication-mode interventions do not, but does not state the β = 0 or 1/c saturation details."
+  },
   "hard-gates": {
    "evidence_quote": "hard gates stay hard regardless of the score",
    "generated_at": "2026-12-05T09:30:07-05:00",
@@ -32007,6 +32145,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "homogeneous-roster": {
+   "evidence_quote": "A homogeneous roster is a bet on independence that interaction does not deliver",
+   "generated_at": "2026-12-08T10:28:12-05:00",
+   "input_hash": "53b212bc68cd8674",
+   "model": "inkling-2-mini",
+   "name": "homogeneous roster",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+   ],
+   "text": "A homogeneous roster is a bet on independence that interaction does not deliver.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states verbatim that a homogeneous roster is a bet on independence that interaction does not deliver."
   },
   "honest-problem-solving": {
    "evidence_quote": "synthetic off-policy text depicting reward hacking and honest problem solving",
@@ -34544,19 +34697,20 @@
   },
   "inter-agent-misalignment": {
    "evidence_quote": "Inter-agent misalignment is the most common failure mode.",
-   "generated_at": "2026-12-05T23:26:39-05:00",
-   "input_hash": "eae98d7a1338368e",
+   "generated_at": "2026-12-08T10:26:48-05:00",
+   "input_hash": "fc5194246022513b",
    "model": "inkling-2-mini",
    "name": "Inter-agent misalignment",
    "prompt_version": "d4",
    "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
     "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
     "specialized-agents-fail-through-coordination-not-capability"
    ],
-   "text": "Inter-agent misalignment is the most common failure mode in multi-agent systems, where agents drift out of sync by talking past each other, duplicating effort, or forgetting responsibilities.",
+   "text": "Inter-agent misalignment is a failure mode in multi-agent systems where agents drift out of sync by talking past each other, duplicating effort, or forgetting responsibilities.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages call it the most common failure mode/breakdown, with agents drifting out of sync via talking past each other, duplicating effort, or forgetting responsibilities."
+   "verifier_reason": "Passages define it as the most common failure mode where agents drift out of sync by talking past each other, duplicating effort, or forgetting responsibilities."
   },
   "inter-judge-agreement-patterns": {
    "evidence_quote": "A disagreement-based estimator derives both rates purely from inter-judge agreement patterns",
@@ -40868,6 +41022,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports 48.7% mean execution accuracy on BIRD, implying it scores execution performance on benchmarks."
   },
+  "mean-field-theorem": {
+   "evidence_quote": "A mean-field theorem predicts that peer count k and rounds τ during agent debate enter the dynamics only through their product kτ.",
+   "generated_at": "2026-12-08T10:28:12-05:00",
+   "input_hash": "12ac5b902a5eaef1",
+   "model": "inkling-2-mini",
+   "name": "mean-field theorem",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "A mean-field theorem predicts that peer count k and rounds τ during agent debate enter the dynamics only through their product kτ.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states verbatim that a mean-field theorem predicts peer count k and rounds τ enter debate dynamics only through kτ."
+  },
   "mean-held-out-lift": {
    "evidence_quote": "mean held-out lifts of 14.2, 14.9, and 10.1 percentage points",
    "generated_at": "2026-12-04T23:38:15-05:00",
@@ -42441,6 +42610,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "mmlu-hard": {
+   "evidence_quote": "Thirty dense debating agents produce no more answer diversity than one on MMLU-Hard.",
+   "generated_at": "2026-12-08T10:27:09-05:00",
+   "input_hash": "4624571e802e3c66",
+   "model": "inkling-2-mini",
+   "name": "MMLU-Hard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "MMLU-Hard is a benchmark on which dense debate hits the hard ceiling, with thirty dense debating agents producing no more answer diversity than one.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages state dense debate hits the hard ceiling on MMLU-Hard, with 30 agents producing no more answer diversity than one."
+  },
   "mmlu-pro": {
    "candidate": "MMLU-Pro is a benchmark used to compare multi-agent methods, where debate and mixture-of-agents lead self-consistency at comparable Pareto-front compute.",
    "evidence_quote": "debate (+1.3pp) and mixture-of-agents (+2.7pp) lead self-consistency at comparable Pareto-front compute on MMLU-Pro",
@@ -43903,6 +44088,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports N-gram recall for exact copies, reorders, synonym substitutions, and heavy variants, i.e. how well n-gram matching catches leaks."
   },
+  "n_eff": {
+   "evidence_quote": "stop adding agents when N_eff flattens rather than when the roster is full",
+   "generated_at": "2026-12-08T10:28:12-05:00",
+   "input_hash": "8f500b3ae646c523",
+   "model": "inkling-2-mini",
+   "name": "N_eff",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+   ],
+   "text": "N_eff is the measure used to decide when to stop adding agents: add agents until N_eff flattens rather than until the roster is full.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to stop adding agents when N_eff flattens rather than when the roster is full, supporting its use as the stopping measure."
+  },
   "naive-attacks": {
    "evidence_quote": "Naive attacks optimized for general security corpora achieved 0% retrieval",
    "generated_at": "2026-12-05T12:45:47-05:00",
@@ -44758,6 +44958,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages say the noise floor comes from running the detector on two random golden-set splits and is used to judge meaningful production-vs-eval drift."
+  },
+  "noise-placebo": {
+   "evidence_quote": "A noise placebo tracks self-correction",
+   "generated_at": "2026-12-08T10:28:45-05:00",
+   "input_hash": "c525515306e8e5fc",
+   "model": "inkling-2-mini",
+   "name": "noise placebo",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+   ],
+   "text": "A noise placebo tracks self-correction, so the gain commonly attributed to debate comes from re-evaluation rather than from peer content.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the noise placebo tracks self-correction and that debate gains come from re-evaluation, not peer content."
   },
   "non-determinism": {
    "generated_at": "2026-12-04T15:13:59-05:00",
@@ -53773,19 +53988,20 @@
   },
   "r-2": {
    "evidence_quote": "Fitted exponent 2.55 with R^2 = 0.994",
-   "generated_at": "2026-12-05T14:35:29-05:00",
-   "input_hash": "5e3364d519f0c73e",
+   "generated_at": "2026-12-08T10:26:48-05:00",
+   "input_hash": "ede6a3e6d17786e6",
    "model": "inkling-2-mini",
    "name": "R^2",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-optimal-context-window-for-coding-agents-langwatch",
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
     "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work"
    ],
-   "text": "R^2 is a metric reported for fitted and predictive models.",
+   "text": "R^2 is a metric used to report how well a fitted model or functional form matches the data.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report R^2 for a fitted exponent and a predictive model of task properties."
+   "verifier_reason": "Passages use R^2 to report fit quality of fitted exponents, functional forms, and predictive models (e.g., R^2 = 0.994, >0.99, 0.513)."
   },
   "r2": {
    "evidence_quote": "cross-validated R2 = 0.373",
@@ -57951,6 +58167,51 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe rho as ranking validity used to judge how well an evaluation orders agents."
   },
+  "ringelmann": {
+   "evidence_quote": "The Ringelmann source formalizes the split as a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
+   "generated_at": "2026-12-08T10:28:45-05:00",
+   "input_hash": "f9aebb38c7957bdd",
+   "model": "inkling-2-mini",
+   "name": "Ringelmann",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+   ],
+   "text": "Ringelmann is a two-parameter law, R(N) = N_eff/N = 1/(1+c(N-1)N^{-β}), that classifies configurations into hard-ceiling, sublinear, or linear regimes by the exponent β.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the two-parameter law and says exponent beta classifies configurations into hard-ceiling, sublinear, or linear regimes."
+  },
+  "ringelmann-effect-in-multi-agent-llm-systems": {
+   "evidence_quote": "The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size",
+   "generated_at": "2026-12-08T10:28:45-05:00",
+   "input_hash": "d0060ff16191f0c6",
+   "model": "inkling-2-mini",
+   "name": "The Ringelmann Effect in Multi-Agent LLM Systems",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+   ],
+   "text": "The Ringelmann Effect in Multi-Agent LLM Systems is a paper about a scaling law for effective team size.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a paper page titled about a scaling law for effective team size."
+  },
+  "ringelmann-scaling-law": {
+   "evidence_quote": "a team's independent evidence is governed by a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
+   "generated_at": "2026-12-08T10:28:45-05:00",
+   "input_hash": "0e6bcce3b5f1d38c",
+   "model": "inkling-2-mini",
+   "name": "Ringelmann scaling law",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "The Ringelmann scaling law is a two-parameter law for a team's independent evidence in inference-time multi-agent systems, R(N) = N_eff/N = 1/(1+c(N-1)N^{-β}), classifying configurations into hard-ceiling, sublinear, or linear regimes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as governing a team's independent evidence in inference-time multi-agent systems via the stated two-parameter law and regimes."
+  },
   "risk-30": {
    "evidence_quote": "At 30% coverage, SURE-RAG reaches Risk@30 of 0.1642",
    "generated_at": "2026-12-05T12:48:00-05:00",
@@ -60393,6 +60654,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "self-correction": {
+   "evidence_quote": "A noise placebo tracks self-correction, so the gain commonly attributed to debate comes from re-evaluation rather than from peer content.",
+   "generated_at": "2026-12-08T10:29:22-05:00",
+   "input_hash": "7c98ec6dd99af3da",
+   "model": "inkling-2-mini",
+   "name": "self-correction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+   ],
+   "text": "Self-correction is the re-evaluation behind gains commonly attributed to debate, rather than peer content.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly links self-correction to re-evaluation behind gains attributed to debate, not peer content."
   },
   "self-editing-harness-loops": {
    "evidence_quote": "Self-editing harness loops fail by conflating regressions with gaps.",
@@ -71568,6 +71844,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states two loops provide layered control: outer loop owns plan, memory, stop conditions; inner loop proves each step with a concrete verifier."
   },
+  "two-parameter-law": {
+   "evidence_quote": "a team's independent evidence is governed by a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
+   "generated_at": "2026-12-08T10:29:22-05:00",
+   "input_hash": "1ce9f95cbee70e8d",
+   "model": "inkling-2-mini",
+   "name": "two-parameter law",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+   ],
+   "text": "The two-parameter law is the formula R(N) = N_eff/N = 1/(1+c(N-1)N^{-β}) that governs a team's independent evidence and classifies configurations into hard-ceiling, sublinear, or linear regimes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the exact formula and states it classifies configurations into hard-ceiling, sublinear, or linear regimes."
+  },
   "two-pass-entailment-judge": {
    "candidate": "A two-pass entailment judge is a judge used as a tune-time signal; it looks strong on tune (0.434) but collapses on evaluation (0.183).",
    "evidence_quote": "a two-pass entailment judge that looks strong on tune (0.434) collapses on evaluation (0.183)",
@@ -75772,5 +76063,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T09:31:27-05:00"
+ "updated_at": "2026-12-08T10:29:36-05:00"
 }

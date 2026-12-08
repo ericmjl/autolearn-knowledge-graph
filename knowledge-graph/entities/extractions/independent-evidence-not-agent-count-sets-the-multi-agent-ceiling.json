@@ -1,0 +1,130 @@
+{
+ "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "955b701977350d7a",
+ "extracted_at": "2026-12-08T10:15:36-05:00",
+ "prompt_tokens": 1533,
+ "completion_tokens": 7395,
+ "reasoning_tokens": 6340,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 277.7,
+ "completion_tokens_all": 19395,
+ "entities": [
+  {
+   "name": "Ringelmann",
+   "type": "Concept",
+   "quote": "The Ringelmann source formalizes the split as a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})"
+  },
+  {
+   "name": "MMLU-Hard",
+   "type": "Dataset",
+   "quote": "Thirty debating agents produce no more answer diversity than one on MMLU-Hard."
+  },
+  {
+   "name": "hard ceiling",
+   "type": "Concept",
+   "quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling."
+  },
+  {
+   "name": "architectural diversity",
+   "type": "Concept",
+   "quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling."
+  },
+  {
+   "name": "homogeneous roster",
+   "type": "Concept",
+   "quote": "A homogeneous roster is a bet on independence that interaction does not deliver"
+  },
+  {
+   "name": "dense debate",
+   "type": "Method",
+   "quote": "Dense debate lands homogeneous teams in the hard-ceiling regime."
+  },
+  {
+   "name": "N_eff",
+   "type": "Metric",
+   "quote": "stop adding agents when N_eff flattens rather than when the roster is full"
+  },
+  {
+   "name": "inter-agent misalignment",
+   "type": "Concept",
+   "quote": "inter-agent misalignment is the most common breakdown"
+  },
+  {
+   "name": "context loss",
+   "type": "Concept",
+   "quote": "context loss at every handoff erodes fidelity"
+  },
+  {
+   "name": "noise placebo",
+   "type": "Concept",
+   "quote": "A noise placebo tracks self-correction"
+  },
+  {
+   "name": "self-correction",
+   "type": "Concept",
+   "quote": "A noise placebo tracks self-correction"
+  },
+  {
+   "name": "The Ringelmann Effect in Multi-Agent LLM Systems",
+   "type": "Paper",
+   "quote": "[[notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective|Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size]]"
+  }
+ ],
+ "relations": [
+  {
+   "source": "dense debate",
+   "relation": "evaluated_on",
+   "target": "MMLU-Hard",
+   "quote": "Dense debate lands homogeneous teams in the hard-ceiling regime. Thirty debating agents produce no more answer diversity than one on MMLU-Hard.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports answer diversity on MMLU-Hard for debating agents."
+  },
+  {
+   "source": "architectural diversity",
+   "relation": "contrasts_with",
+   "target": "homogeneous roster",
+   "quote": "A homogeneous roster is a bet on independence that interaction does not deliver; roster length is not the instrument, the pair (c, β) fitted on a small pilot is. Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts homogeneous roster with architectural diversity."
+  },
+  {
+   "source": "architectural diversity",
+   "relation": "improves_on",
+   "target": "hard ceiling",
+   "quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says architectural diversity escapes the hard ceiling."
+  },
+  {
+   "source": "N_eff",
+   "relation": "part_of",
+   "target": "Ringelmann",
+   "quote": "The Ringelmann source formalizes the split as a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
+   "verifier": "supported",
+   "verifier_reason": "N_eff is a term in the Ringelmann law."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Ringelmann",
+   "relation": "uses",
+   "target": "N_eff",
+   "quote": "The Ringelmann source formalizes the split as a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines Ringelmann law using N_eff.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

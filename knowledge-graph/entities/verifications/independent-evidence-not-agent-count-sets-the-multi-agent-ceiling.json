@@ -1,0 +1,54 @@
+{
+ "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1122,
+ "completion_tokens": 812,
+ "reasoning_tokens": 619,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 812,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "dense debate",
+   "relation": "evaluated_on",
+   "target": "MMLU-Hard",
+   "verdict": "supported",
+   "reason": "Quote reports answer diversity on MMLU-Hard for debating agents."
+  },
+  {
+   "id": 1,
+   "source": "architectural diversity",
+   "relation": "contrasts_with",
+   "target": "homogeneous roster",
+   "verdict": "supported",
+   "reason": "Quote contrasts homogeneous roster with architectural diversity."
+  },
+  {
+   "id": 2,
+   "source": "architectural diversity",
+   "relation": "improves_on",
+   "target": "hard ceiling",
+   "verdict": "supported",
+   "reason": "Quote says architectural diversity escapes the hard ceiling."
+  },
+  {
+   "id": 3,
+   "source": "Ringelmann",
+   "relation": "uses",
+   "target": "N_eff",
+   "verdict": "supported",
+   "reason": "Quote defines Ringelmann law using N_eff."
+  },
+  {
+   "id": 4,
+   "source": "N_eff",
+   "relation": "part_of",
+   "target": "Ringelmann",
+   "verdict": "supported",
+   "reason": "N_eff is a term in the Ringelmann law."
+  }
+ ]
+}

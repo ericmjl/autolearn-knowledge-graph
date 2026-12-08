@@ -1518,7 +1518,7 @@
   "type": "Concept",
   "quote": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline",
   "id": "vendor-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1527,7 +1527,7 @@
   "type": "Concept",
   "quote": "A vendor refresh is a pre-registered re-audit trigger, not a new baseline",
   "id": "new-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1536,7 +1536,7 @@
   "type": "Concept",
   "quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation.",
   "id": "frozen-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1545,7 +1545,7 @@
   "type": "Method",
   "quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation.",
   "id": "paired-re-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1563,7 +1563,7 @@
   "type": "Concept",
   "quote": "The pinning discipline comes from the sampled gate note: the judge is a new instrument on every vendor refresh",
   "id": "pinning-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1572,7 +1572,7 @@
   "type": "Method",
   "quote": "a judge conflict pauses the decision and sends it back for rubric recalibration before anything ships",
   "id": "rubric-recalibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1581,7 +1581,7 @@
   "type": "Concept",
   "quote": "The release rule is registered before any number moves",
   "id": "release-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1590,7 +1590,7 @@
   "type": "Metric",
   "quote": "a stable average with rising critical failures stops automated use in those contexts",
   "id": "critical-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1599,7 +1599,7 @@
   "type": "Metric",
   "quote": "The triage reads average quality and critical failures separately",
   "id": "average-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -1608,7 +1608,7 @@
   "type": "Concept",
   "quote": "The release rule is registered before any number moves, naming the smallest meaningful difference, the maximum critical failures, and the rollback trigger.",
   "id": "rollback-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -14416,6 +14416,114 @@
   "quote": "the SDK's automatic compaction",
   "id": "sdk",
   "how": "alias"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "Ringelmann",
+  "type": "Concept",
+  "quote": "The Ringelmann source formalizes the split as a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
+  "id": "ringelmann",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "MMLU-Hard",
+  "type": "Dataset",
+  "quote": "Thirty debating agents produce no more answer diversity than one on MMLU-Hard.",
+  "id": "mmlu-hard",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "hard ceiling",
+  "type": "Concept",
+  "quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
+  "id": "hard-ceiling",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "architectural diversity",
+  "type": "Concept",
+  "quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
+  "id": "architectural-diversity",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "homogeneous roster",
+  "type": "Concept",
+  "quote": "A homogeneous roster is a bet on independence that interaction does not deliver",
+  "id": "homogeneous-roster",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "dense debate",
+  "type": "Method",
+  "quote": "Dense debate lands homogeneous teams in the hard-ceiling regime.",
+  "id": "dense-debate",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "N_eff",
+  "type": "Metric",
+  "quote": "stop adding agents when N_eff flattens rather than when the roster is full",
+  "id": "n_eff",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "inter-agent misalignment",
+  "type": "Concept",
+  "quote": "inter-agent misalignment is the most common breakdown",
+  "id": "inter-agent-misalignment",
+  "how": "alias"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "context loss",
+  "type": "Concept",
+  "quote": "context loss at every handoff erodes fidelity",
+  "id": "context-loss",
+  "how": "alias"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "noise placebo",
+  "type": "Concept",
+  "quote": "A noise placebo tracks self-correction",
+  "id": "noise-placebo",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "self-correction",
+  "type": "Concept",
+  "quote": "A noise placebo tracks self-correction",
+  "id": "self-correction",
+  "how": "new"
+ },
+ {
+  "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+  "kind": "evergreen",
+  "surface": "The Ringelmann Effect in Multi-Agent LLM Systems",
+  "type": "Paper",
+  "quote": "[[notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective|Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size]]",
+  "id": "ringelmann-effect-in-multi-agent-llm-systems",
+  "how": "new"
  },
  {
   "note": "independent-live-verification-beats-agent-self-grading",
@@ -28014,7 +28122,7 @@
   "type": "Method",
   "quote": "The WeJot drift audit guide treats an AI call after a vendor upgrade as an experiment: freeze a task set that mirrors the workflow",
   "id": "wejot-drift-audit-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28023,7 +28131,7 @@
   "type": "Concept",
   "quote": "The WeJot drift audit guide treats an AI call after a vendor upgrade as an experiment: freeze a task set that mirrors the workflow",
   "id": "task-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28032,7 +28140,7 @@
   "type": "Method",
   "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
   "id": "paired-task-level-differences",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28041,7 +28149,7 @@
   "type": "Person",
   "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
   "id": "miller",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28050,7 +28158,7 @@
   "type": "Metric",
   "quote": "Miller argues for resampling answers, inference on paired task-level differences, and sizing tasks around power and the smallest meaningful difference.",
   "id": "smallest-meaningful-difference",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28077,7 +28185,7 @@
   "type": "Organization",
   "quote": "NIST treats changes over time, fine-tuning, drift, and decay as risks needing continuing monitoring",
   "id": "nist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28086,7 +28194,7 @@
   "type": "Concept",
   "quote": "The method stops at outcome-level drift.",
   "id": "outcome-level-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28095,7 +28203,7 @@
   "type": "Concept",
   "quote": "The version number is a trigger for review, not evidence of drift.",
   "id": "version-number",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28104,7 +28212,7 @@
   "type": "Concept",
   "quote": "A single before/after comparison cannot establish model-version drift.",
   "id": "model-version-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
@@ -28113,7 +28221,7 @@
   "type": "Paper",
   "quote": "Biderman et al. document how sensitive results are to evaluation setup, even prompt whitespace",
   "id": "biderman-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
@@ -42415,6 +42523,114 @@
   "quote": "Auditors are overseen through registration, inspection, standard setting and enforcement (Public Company Accounting Oversight Board)",
   "id": "public-company-accounting-oversight-board",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "Ringelmann scaling law",
+  "type": "Concept",
+  "quote": "The Hugging Face paper page for the Ringelmann scaling law argues that nominal agent count is the wrong unit for inference-time multi-agent systems",
+  "id": "ringelmann-scaling-law",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "two-parameter law",
+  "type": "Concept",
+  "quote": "a team's independent evidence is governed by a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
+  "id": "two-parameter-law",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "hard-ceiling regime",
+  "type": "Concept",
+  "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not.",
+  "id": "hard-ceiling-regime",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "architectural diversity",
+  "type": "Concept",
+  "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not.",
+  "id": "architectural-diversity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "communication-mode interventions",
+  "type": "Method",
+  "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not.",
+  "id": "communication-mode-interventions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "dense debate",
+  "type": "Method",
+  "quote": "Dense debate hits the hard ceiling on MMLU-Hard.",
+  "id": "dense-debate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "MMLU-Hard",
+  "type": "Dataset",
+  "quote": "Dense debate hits the hard ceiling on MMLU-Hard.",
+  "id": "mmlu-hard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "free-form math",
+  "type": "Dataset",
+  "quote": "On free-form math, dense peer influence collapses the answer-level regime from sublinear into hard-ceiling; correctness-level fits remain hard-ceiling throughout.",
+  "id": "free-form-math",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "dense peer influence",
+  "type": "Concept",
+  "quote": "On free-form math, dense peer influence collapses the answer-level regime from sublinear into hard-ceiling; correctness-level fits remain hard-ceiling throughout.",
+  "id": "dense-peer-influence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "functional form",
+  "type": "Concept",
+  "quote": "The authors fit the functional form to 44 model × task × condition cells at R^2 > 0.99",
+  "id": "functional-form",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "R^2",
+  "type": "Metric",
+  "quote": "The authors fit the functional form to 44 model × task × condition cells at R^2 > 0.99",
+  "id": "r-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+  "kind": "source-note",
+  "surface": "mean-field theorem",
+  "type": "Method",
+  "quote": "A mean-field theorem predicts that peer count k and rounds τ during agent debate enter the dynamics only through their product kτ.",
+  "id": "mean-field-theorem",
+  "how": "new"
  },
  {
   "note": "notes-on-paper-page-trace-a-unified-rollout-budget-allocation-framework-for-efficient-agentic",

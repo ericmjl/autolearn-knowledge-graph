@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1140,
+ "completion_tokens": 813,
+ "reasoning_tokens": 576,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.1,
+ "completion_tokens_all": 813,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Ringelmann scaling law",
+   "relation": "uses",
+   "target": "two-parameter law",
+   "verdict": "supported",
+   "reason": "Quote says the law is governed by a two-parameter law."
+  },
+  {
+   "id": 1,
+   "source": "functional form",
+   "relation": "measured_by",
+   "target": "R^2",
+   "verdict": "supported",
+   "reason": "Functional form is fit at R^2 > 0.99."
+  },
+  {
+   "id": 2,
+   "source": "dense debate",
+   "relation": "evaluated_on",
+   "target": "MMLU-Hard",
+   "verdict": "supported",
+   "reason": "Dense debate is stated to hit the ceiling on MMLU-Hard."
+  },
+  {
+   "id": 3,
+   "source": "dense peer influence",
+   "relation": "evaluated_on",
+   "target": "free-form math",
+   "verdict": "supported",
+   "reason": "Dense peer influence is discussed on free-form math."
+  },
+  {
+   "id": 4,
+   "source": "architectural diversity",
+   "relation": "contrasts_with",
+   "target": "communication-mode interventions",
+   "verdict": "supported",
+   "reason": "Architectural diversity is set against communication-mode interventions."
+  },
+  {
+   "id": 5,
+   "source": "architectural diversity",
+   "relation": "improves_on",
+   "target": "hard-ceiling regime",
+   "verdict": "supported",
+   "reason": "Architectural diversity lowers c and escapes the hard-ceiling regime."
+  }
+ ]
+}

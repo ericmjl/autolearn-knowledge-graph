@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fa8be1994fc7af82",
+ "extracted_at": "2026-12-08T10:12:45-05:00",
+ "prompt_tokens": 1710,
+ "completion_tokens": 5245,
+ "reasoning_tokens": 4078,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.7,
+ "completion_tokens_all": 5245,
+ "entities": [
+  {
+   "name": "Ringelmann scaling law",
+   "type": "Concept",
+   "quote": "The Hugging Face paper page for the Ringelmann scaling law argues that nominal agent count is the wrong unit for inference-time multi-agent systems"
+  },
+  {
+   "name": "two-parameter law",
+   "type": "Concept",
+   "quote": "a team's independent evidence is governed by a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})"
+  },
+  {
+   "name": "hard-ceiling regime",
+   "type": "Concept",
+   "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not."
+  },
+  {
+   "name": "architectural diversity",
+   "type": "Concept",
+   "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not."
+  },
+  {
+   "name": "communication-mode interventions",
+   "type": "Method",
+   "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not."
+  },
+  {
+   "name": "dense debate",
+   "type": "Method",
+   "quote": "Dense debate hits the hard ceiling on MMLU-Hard."
+  },
+  {
+   "name": "MMLU-Hard",
+   "type": "Dataset",
+   "quote": "Dense debate hits the hard ceiling on MMLU-Hard."
+  },
+  {
+   "name": "free-form math",
+   "type": "Dataset",
+   "quote": "On free-form math, dense peer influence collapses the answer-level regime from sublinear into hard-ceiling; correctness-level fits remain hard-ceiling throughout."
+  },
+  {
+   "name": "dense peer influence",
+   "type": "Concept",
+   "quote": "On free-form math, dense peer influence collapses the answer-level regime from sublinear into hard-ceiling; correctness-level fits remain hard-ceiling throughout."
+  },
+  {
+   "name": "functional form",
+   "type": "Concept",
+   "quote": "The authors fit the functional form to 44 model × task × condition cells at R^2 > 0.99"
+  },
+  {
+   "name": "R^2",
+   "type": "Metric",
+   "quote": "The authors fit the functional form to 44 model × task × condition cells at R^2 > 0.99"
+  },
+  {
+   "name": "mean-field theorem",
+   "type": "Method",
+   "quote": "A mean-field theorem predicts that peer count k and rounds τ during agent debate enter the dynamics only through their product kτ."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Ringelmann scaling law",
+   "relation": "uses",
+   "target": "two-parameter law",
+   "quote": "The Hugging Face paper page for the Ringelmann scaling law argues that nominal agent count is the wrong unit for inference-time multi-agent systems: a team's independent evidence is governed by a two-parameter law R(N) = N_eff/N = 1/(1+c(N-1)N^{-β})",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the law is governed by a two-parameter law.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "functional form",
+   "relation": "measured_by",
+   "target": "R^2",
+   "quote": "The authors fit the functional form to 44 model × task × condition cells at R^2 > 0.99",
+   "verifier": "supported",
+   "verifier_reason": "Functional form is fit at R^2 > 0.99."
+  },
+  {
+   "source": "dense debate",
+   "relation": "evaluated_on",
+   "target": "MMLU-Hard",
+   "quote": "Dense debate hits the hard ceiling on MMLU-Hard.",
+   "verifier": "supported",
+   "verifier_reason": "Dense debate is stated to hit the ceiling on MMLU-Hard."
+  },
+  {
+   "source": "dense peer influence",
+   "relation": "evaluated_on",
+   "target": "free-form math",
+   "quote": "On free-form math, dense peer influence collapses the answer-level regime from sublinear into hard-ceiling; correctness-level fits remain hard-ceiling throughout.",
+   "verifier": "supported",
+   "verifier_reason": "Dense peer influence is discussed on free-form math."
+  },
+  {
+   "source": "architectural diversity",
+   "relation": "contrasts_with",
+   "target": "communication-mode interventions",
+   "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not.",
+   "verifier": "supported",
+   "verifier_reason": "Architectural diversity is set against communication-mode interventions."
+  },
+  {
+   "source": "architectural diversity",
+   "relation": "improves_on",
+   "target": "hard-ceiling regime",
+   "quote": "only architectural diversity (heterogeneous teams) lowers c and escapes the hard-ceiling regime; communication-mode interventions do not.",
+   "verifier": "supported",
+   "verifier_reason": "Architectural diversity lowers c and escapes the hard-ceiling regime."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -30053,6 +30053,114 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "ringelmann": {
+   "name": "Ringelmann",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mmlu-hard": {
+   "name": "MMLU-Hard",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-ceiling": {
+   "name": "hard ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "architectural-diversity": {
+   "name": "architectural diversity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "homogeneous-roster": {
+   "name": "homogeneous roster",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dense-debate": {
+   "name": "dense debate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "n_eff": {
+   "name": "N_eff",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "noise-placebo": {
+   "name": "noise placebo",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-correction": {
+   "name": "self-correction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ringelmann-effect-in-multi-agent-llm-systems": {
+   "name": "The Ringelmann Effect in Multi-Agent LLM Systems",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ringelmann-scaling-law": {
+   "name": "Ringelmann scaling law",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-parameter-law": {
+   "name": "two-parameter law",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-ceiling-regime": {
+   "name": "hard-ceiling regime",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "communication-mode-interventions": {
+   "name": "communication-mode interventions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "free-form-math": {
+   "name": "free-form math",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dense-peer-influence": {
+   "name": "dense peer influence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "functional-form": {
+   "name": "functional form",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-field-theorem": {
+   "name": "mean-field theorem",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -42908,6 +43016,26 @@
    "string": 0.786,
    "cosine": 0.774,
    "note": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-correction",
+   "b": "self-prediction",
+   "b_id": "self-prediction",
+   "string": 0.8,
+   "cosine": 0.787,
+   "note": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hard-ceiling regime",
+   "b": "hard ceiling",
+   "b_id": "hard-ceiling",
+   "string": 0.774,
+   "cosine": 0.867,
+   "note": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
