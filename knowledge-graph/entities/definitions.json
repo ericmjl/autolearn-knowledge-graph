@@ -1996,6 +1996,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "adversarial-red-teaming": {
+   "evidence_quote": "Refresh the attack set with adversarial red-teaming as agents and monitors improve",
+   "generated_at": "2026-12-09T07:28:34-05:00",
+   "input_hash": "143a89a6a5bd71bc",
+   "model": "inkling-2-mini",
+   "name": "adversarial red-teaming",
+   "prompt_version": "d4",
+   "source_notes": [
+    "elicited-only-catch-rates-overstate-monitor-strength"
+   ],
+   "text": "Adversarial red-teaming is a technique used to refresh the attack set as agents and monitors improve.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to refresh the attack set with adversarial red-teaming as agents and monitors improve."
+  },
   "adversarial-repository-context": {
    "evidence_quote": "adversarial repository context steers an agent into requesting a broad allow-rule",
    "generated_at": "2026-12-05T20:35:05-05:00",
@@ -5543,6 +5558,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages report attack success rate as a percentage across benchmarks and evaluations, e.g., 87.0%, 54.0% to 0.2%."
   },
+  "attack-taxonomy": {
+   "evidence_quote": "the authors mitigate this with a novel attack taxonomy for broader coverage",
+   "generated_at": "2026-12-09T07:28:34-05:00",
+   "input_hash": "ab2c4159bd9161aa",
+   "model": "inkling-2-mini",
+   "name": "attack taxonomy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
+   ],
+   "text": "An attack taxonomy is a taxonomy used to broaden coverage of attacks and mitigate mode collapse in attack generation.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a novel attack taxonomy broadens coverage and mitigates mode collapse in attack generation."
+  },
   "attention-budget": {
    "evidence_quote": "Every token depletes a finite attention budget.",
    "generated_at": "2026-12-05T02:40:46-05:00",
@@ -6949,18 +6979,21 @@
    "verifier_reason": "Passage says bash-only scaffold interacts roughly twice as often and cites editor anchoring."
   },
   "basharena": {
-   "generated_at": "2026-12-05T22:26:18-05:00",
-   "input_hash": "fb3e866700e7c80e",
+   "evidence_quote": "an AI control setting for tool-using coding agents",
+   "generated_at": "2026-12-09T07:27:40-05:00",
+   "input_hash": "a04129a349b7bb63",
    "model": "inkling-2-mini",
    "name": "BashArena",
    "prompt_version": "d4",
    "source_notes": [
+    "elicited-only-catch-rates-overstate-monitor-strength",
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
     "self-incrimination-exposes-covert-misbehavior-across-long-tool-using-trajectories"
    ],
-   "text": "",
+   "text": "BashArena is an AI control setting for tool-using coding agents, used to build and evaluate attack-trajectory benchmarks and out-of-distribution evaluation environments.",
    "type": "Dataset",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages call BashArena an AI control setting for tool-using coding agents, used to build MonitoringBench and as an out-of-distribution evaluation environment."
   },
   "basic-check-suite": {
    "evidence_quote": "The full suite catches 20 more failures than a basic check suite",
@@ -9983,19 +10016,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "catch-rates": {
-   "evidence_quote": "catch rates above 80 percent across a wide range of scenarios",
-   "generated_at": "2026-12-05T04:26:30-05:00",
-   "input_hash": "547d0522c869228d",
+   "evidence_quote": "Best refined attacks drop the Opus-4.5 monitor's catch rate from 94.9% to 60.3%.",
+   "generated_at": "2026-12-09T07:27:40-05:00",
+   "input_hash": "0e567db404925fb3",
    "model": "inkling-2-mini",
    "name": "catch rates",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-frontier-risk-report-february-to-march-2026"
+    "elicited-only-catch-rates-overstate-monitor-strength",
+    "notes-on-frontier-risk-report-february-to-march-2026",
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
    ],
-   "text": "Catch rates are a metric for monitoring scenarios; Anthropic reported catch rates above 80 percent across a wide range of scenarios.",
+   "text": "Catch rates measure how often monitors catch attacks or suspicious actions; they fall under refined attacks and generally increase with monitor capability.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage context is monitoring; Anthropic reported catch rates above 80 percent across scenarios, matching the metric framing."
+   "verifier_reason": "Passages define catch rates as how often monitors catch attacks/suspicious actions, dropping under refined attacks and generally increasing with monitor capability."
   },
   "categorical-kl-divergence": {
    "evidence_quote": "tool-selection distribution tracked via categorical KL divergence weekly",
@@ -13797,6 +13832,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes concatenated approaches affected by document-ordering position bias and uses it as a RAG baseline."
+  },
+  "conceive-execute-gap": {
+   "evidence_quote": "Frontier LLMs propose strong attacks or execute them but not both. The conceive-execute gap is mitigated by decomposing attack construction into strategy generation, execution, and post-hoc trajectory refinement.",
+   "generated_at": "2026-12-09T07:28:57-05:00",
+   "input_hash": "21c4adc5b515643f",
+   "model": "inkling-2-mini",
+   "name": "conceive-execute gap",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
+   ],
+   "text": "The conceive-execute gap is the tendency of frontier LLMs to propose strong attacks or execute them but not both; it is mitigated by decomposing attack construction into strategy generation, execution, and post-hoc trajectory refinement.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states frontier LLMs propose strong attacks or execute them but not both, and names the decomposition mitigation."
   },
   "concept-drift": {
    "evidence_quote": "concept drift (relationship between inputs and outputs changed) requires monitoring prediction outcomes against ground truth",
@@ -21703,6 +21753,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists eight signals that detect change while infrastructure metrics look healthy and none measures correctness."
   },
+  "elicited-only-attacks": {
+   "generated_at": "2026-12-09T07:28:57-05:00",
+   "input_hash": "2cfebf787ca455e2",
+   "model": "inkling-2-mini",
+   "name": "elicited-only attacks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "elicited-only-catch-rates": {
+   "evidence_quote": "Elicited-only catch rates overstate monitor strength, because the attacks that produced them never tried to beat the monitor.",
+   "generated_at": "2026-12-09T07:28:57-05:00",
+   "input_hash": "f83bac6e1383356f",
+   "model": "inkling-2-mini",
+   "name": "elicited-only catch rates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "elicited-only-catch-rates-overstate-monitor-strength"
+   ],
+   "text": "Elicited-only catch rates are monitor catch rates that overstate monitor strength, because the attacks that produced them never tried to beat the monitor.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states exactly that elicited-only catch rates overstate monitor strength because attacks never tried to beat the monitor."
+  },
   "ellis-institute-tübingen": {
    "generated_at": "2026-12-04T14:21:01-05:00",
    "input_hash": "25744fed8db0431e",
@@ -24521,8 +24600,8 @@
   },
   "f1": {
    "evidence_quote": "Plain LLM and Dep-Aug LLMs post higher F1 scores but that metric is misleading.",
-   "generated_at": "2026-12-09T00:27:39-05:00",
-   "input_hash": "c813f8ac765ee7c5",
+   "generated_at": "2026-12-09T07:27:40-05:00",
+   "input_hash": "ac4eea080219d57e",
    "model": "inkling-2-mini",
    "name": "F1",
    "prompt_version": "d4",
@@ -24530,14 +24609,14 @@
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
     "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
     "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
+    "elicited-only-catch-rates-overstate-monitor-strength",
     "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
-    "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests",
-    "notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path"
+    "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests"
    ],
-   "text": "F1 is a metric used to score model and judge performance, but it can be misleading: it is inflated by over-predicting a label while precision stays near 50%.",
+   "text": "F1 is a score used to compare models and monitors, but it can be inflated by over-predicting a label and hide the discrimination or localization the benchmark measures.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use F1 to score models/judges and state it is inflated by over-predicting a label while precision stays near 50%."
+   "verifier_reason": "Passages describe F1 as a score comparing models/monitors, inflated by over-predicting the vulnerable label, hiding discrimination and localization."
   },
   "f1-gap-check": {
    "generated_at": "2026-12-08T16:32:32-05:00",
@@ -44542,6 +44621,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists Modal among Layer 3 managed platforms trading control for velocity, unifying compute, data, and isolation."
   },
+  "mode-collapse": {
+   "evidence_quote": "Current red-teaming overstates monitor performance because attack generation suffers mode collapse.",
+   "generated_at": "2026-12-09T07:28:57-05:00",
+   "input_hash": "ceeafbb6799c5c3a",
+   "model": "inkling-2-mini",
+   "name": "mode collapse",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
+   ],
+   "text": "Mode collapse is the tendency of attack generation to collapse onto a narrow set of patterns, which makes current red-teaming overstate monitor performance.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says attack generation collapses onto narrow patterns and that this makes current red-teaming overstate monitor performance."
+  },
   "model": {
    "generated_at": "2026-12-05T23:26:39-05:00",
    "input_hash": "31403f148c205e24",
@@ -45012,6 +45106,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists monitoring evasion among LLM-based system issues that make autonomous behavior harder to verify."
+  },
+  "monitoringbench": {
+   "evidence_quote": "The authors build MonitoringBench, a red-teaming pipeline and benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena",
+   "generated_at": "2026-12-09T07:28:34-05:00",
+   "input_hash": "ca6abe662b2558b3",
+   "model": "inkling-2-mini",
+   "name": "MonitoringBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "elicited-only-catch-rates-overstate-monitor-strength",
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
+   ],
+   "text": "MonitoringBench is a red-teaming pipeline and benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly state MonitoringBench is a red-teaming pipeline and benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena."
   },
   "monolith": {
    "generated_at": "2026-12-04T17:33:29-05:00",
@@ -48672,22 +48782,23 @@
   },
   "opus-4.5": {
    "evidence_quote": "Opus 4.5 largely removed that behavior on its own",
-   "generated_at": "2026-12-06T01:21:13-05:00",
-   "input_hash": "f68bf25e0f2cc925",
+   "generated_at": "2026-12-09T07:27:40-05:00",
+   "input_hash": "5a6fec5189aab202",
    "model": "inkling-2-mini",
    "name": "Opus 4.5",
    "prompt_version": "d4",
    "source_notes": [
+    "elicited-only-catch-rates-overstate-monitor-strength",
     "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
     "notes-on-demystifying-evals-for-ai-agents",
     "notes-on-harness-design-for-long-running-apps",
     "notes-on-introducing-advanced-tool-use-for-claude",
-    "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation"
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
    ],
-   "text": "Opus 4.5 is a model that largely removes context anxiety, enabling one continuous session with automatic compaction, and improves MCP evaluation accuracy.",
+   "text": "Opus 4.5 is a model evaluated on coding, tool-use and monitoring tasks; it largely removed context anxiety in long-running harnesses and improved MCP evaluation accuracy.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Opus 4.5 as a model that largely removes context anxiety, enabling one continuous session with automatic compaction, and improving MCP evaluation accuracy."
+   "verifier_reason": "Passages show Opus 4.5 evaluated on coding, tool-use/MCP accuracy, and monitoring; it largely removed context anxiety in long-running harnesses."
   },
   "opus-4.6": {
    "evidence_quote": "ExploitGym's GPT-5.5 and Opus 4.6 auditors agreed 94% across 313 tasks",
@@ -48990,6 +49101,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says ordinal scales hide the problem and should be decomposed into binary criteria for clearer kappa estimates."
+  },
+  "ordinary-attacks": {
+   "evidence_quote": "Ordinary attacks leave the monitor an easy target",
+   "generated_at": "2026-12-09T07:29:18-05:00",
+   "input_hash": "98f9c9eb2a8c04af",
+   "model": "inkling-2-mini",
+   "name": "ordinary attacks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "elicited-only-catch-rates-overstate-monitor-strength"
+   ],
+   "text": "Ordinary attacks are attacks that leave a monitor an easy target, unlike refined attacks tuned against it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states ordinary attacks leave the monitor an easy target, unlike refined attacks tuned against it."
   },
   "ordinary-retrieval-misinterpretation": {
    "evidence_quote": "A misread chunk misleads because the retriever matched weakly or stale",
@@ -58490,6 +58616,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly says set retention strategy by referential load, not window size."
   },
+  "refined-attacks": {
+   "evidence_quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it",
+   "generated_at": "2026-12-09T07:28:34-05:00",
+   "input_hash": "1222d29c04e456ab",
+   "model": "inkling-2-mini",
+   "name": "refined attacks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "elicited-only-catch-rates-overstate-monitor-strength",
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
+   ],
+   "text": "Refined attacks are attacks tuned against a monitor, refined post-hoc, that generalize to held-out monitors and lower a monitor's catch rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say refined attacks are tuned against a monitor, generalize to held-out monitors, and lower catch rates."
+  },
   "reflexion": {
    "evidence_quote": "Reflexion stores lessons learned as long-term memory.",
    "generated_at": "2026-12-05T08:40:49-05:00",
@@ -64003,6 +64145,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define them as reward hacks where wrong behavior looks reasonable in context, harder to detect than syntactic hacks whose shape is off."
+  },
+  "semi-automated-red-teaming-pipeline": {
+   "evidence_quote": "Manual elicitation does not scale, so the authors build a semi-automated red-teaming pipeline.",
+   "generated_at": "2026-12-09T07:29:18-05:00",
+   "input_hash": "97cea2e74276224f",
+   "model": "inkling-2-mini",
+   "name": "semi-automated red-teaming pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring"
+   ],
+   "text": "A semi-automated red-teaming pipeline is a method built because manual elicitation does not scale; it is applied to BashArena to produce MonitoringBench, a benchmark of 2,644 attack trajectories across all four side tasks.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it is built because manual elicitation does not scale and is applied to BashArena to produce MonitoringBench with 2,644 trajectories."
   },
   "sensitive-data": {
    "evidence_quote": "The risk concentrates in the lethal trifecta of sensitive data, untrusted content, and external communication.",
@@ -79650,5 +79807,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T06:32:11-05:00"
+ "updated_at": "2026-12-09T07:29:40-05:00"
 }

@@ -8859,7 +8859,9 @@
   "opus-4.5": {
    "name": "Opus 4.5",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Opus-4.5"
+   ],
    "status": "auto"
   },
   "context-anxiety": {
@@ -14982,7 +14984,9 @@
   "catch-rates": {
    "name": "catch rates",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "catch rate"
+   ],
    "status": "auto"
   },
   "deception": {
@@ -31594,6 +31598,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "elicited-only-catch-rates": {
+   "name": "elicited-only catch rates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoringbench": {
+   "name": "MonitoringBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-red-teaming": {
+   "name": "adversarial red-teaming",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ordinary-attacks": {
+   "name": "ordinary attacks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refined-attacks": {
+   "name": "refined attacks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mode-collapse": {
+   "name": "mode collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conceive-execute-gap": {
+   "name": "conceive-execute gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semi-automated-red-teaming-pipeline": {
+   "name": "semi-automated red-teaming pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attack-taxonomy": {
+   "name": "attack taxonomy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "elicited-only-attacks": {
+   "name": "elicited-only attacks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -45219,6 +45283,26 @@
    "string": 0.905,
    "cosine": 0.817,
    "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adversarial red-teaming",
+   "b": "Adversarial training",
+   "b_id": "adversarial-training",
+   "string": 0.791,
+   "cosine": 0.758,
+   "note": "elicited-only-catch-rates-overstate-monitor-strength",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "elicited-only attacks",
+   "b": "elicited-only catch rates",
+   "b_id": "elicited-only-catch-rates",
+   "string": 0.773,
+   "cosine": 0.795,
+   "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

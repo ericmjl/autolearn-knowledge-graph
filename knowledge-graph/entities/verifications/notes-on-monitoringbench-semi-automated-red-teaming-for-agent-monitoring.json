@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 980,
+ "completion_tokens": 549,
+ "reasoning_tokens": 403,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 549,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MonitoringBench",
+   "relation": "part_of",
+   "target": "BashArena",
+   "verdict": "co_mention",
+   "reason": "MonitoringBench is described as a benchmark in BashArena, not as a component of it."
+  },
+  {
+   "id": 1,
+   "source": "refined attacks",
+   "relation": "contrasts_with",
+   "target": "elicited-only attacks",
+   "verdict": "supported",
+   "reason": "Quote contrasts elicited-only attacks with best refined attacks via different catch rates."
+  },
+  {
+   "id": 2,
+   "source": "Opus-4.5",
+   "relation": "measured_by",
+   "target": "catch rate",
+   "verdict": "supported",
+   "reason": "Quote states the Opus-4.5 monitor's catch rate, a metric it is scored by."
+  }
+ ]
+}

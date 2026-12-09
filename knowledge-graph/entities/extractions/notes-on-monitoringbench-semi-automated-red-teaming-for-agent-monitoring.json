@@ -1,0 +1,103 @@
+{
+ "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "90746b323286ceae",
+ "extracted_at": "2026-12-09T07:11:18-05:00",
+ "prompt_tokens": 1632,
+ "completion_tokens": 4644,
+ "reasoning_tokens": 3811,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 144.4,
+ "completion_tokens_all": 4644,
+ "entities": [
+  {
+   "name": "MonitoringBench",
+   "type": "Dataset",
+   "quote": "The authors build MonitoringBench, a red-teaming pipeline and benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena"
+  },
+  {
+   "name": "BashArena",
+   "type": "Dataset",
+   "quote": "benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena, an AI control setting for tool-using coding agents"
+  },
+  {
+   "name": "Opus-4.5",
+   "type": "Tool",
+   "quote": "On elicited-only attacks the Opus-4.5 monitor catches 94.9%; on the authors' best refined attacks it catches 60.3%."
+  },
+  {
+   "name": "mode collapse",
+   "type": "Concept",
+   "quote": "Current red-teaming overstates monitor performance because attack generation suffers mode collapse."
+  },
+  {
+   "name": "conceive-execute gap",
+   "type": "Concept",
+   "quote": "The conceive-execute gap is mitigated by decomposing attack construction into strategy generation, execution, and post-hoc trajectory refinement."
+  },
+  {
+   "name": "semi-automated red-teaming pipeline",
+   "type": "Method",
+   "quote": "Manual elicitation does not scale, so the authors build a semi-automated red-teaming pipeline."
+  },
+  {
+   "name": "attack taxonomy",
+   "type": "Method",
+   "quote": "the authors mitigate this with a novel attack taxonomy for broader coverage."
+  },
+  {
+   "name": "refined attacks",
+   "type": "Method",
+   "quote": "Best refined attacks drop the Opus-4.5 monitor's catch rate from 94.9% to 60.3%."
+  },
+  {
+   "name": "elicited-only attacks",
+   "type": "Method",
+   "quote": "Under elicited-only Opus attacks the Opus-4.5 monitor catches 94.9%; under the best refined attacks it catches 60.3%"
+  },
+  {
+   "name": "catch rate",
+   "type": "Metric",
+   "quote": "Best refined attacks drop the Opus-4.5 monitor's catch rate from 94.9% to 60.3%."
+  }
+ ],
+ "relations": [
+  {
+   "source": "refined attacks",
+   "relation": "contrasts_with",
+   "target": "elicited-only attacks",
+   "quote": "Under elicited-only Opus attacks the Opus-4.5 monitor catches 94.9%; under the best refined attacks it catches 60.3%",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts elicited-only attacks with best refined attacks via different catch rates."
+  },
+  {
+   "source": "Opus-4.5",
+   "relation": "measured_by",
+   "target": "catch rate",
+   "quote": "Best refined attacks drop the Opus-4.5 monitor's catch rate from 94.9% to 60.3%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the Opus-4.5 monitor's catch rate, a metric it is scored by."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MonitoringBench",
+   "relation": "part_of",
+   "target": "BashArena",
+   "quote": "The authors build MonitoringBench, a red-teaming pipeline and benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena",
+   "verifier": "co_mention",
+   "verifier_reason": "MonitoringBench is described as a benchmark in BashArena, not as a component of it."
+  }
+ ]
+}

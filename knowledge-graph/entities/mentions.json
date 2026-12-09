@@ -9567,6 +9567,87 @@
   "how": "alias"
  },
  {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "elicited-only catch rates",
+  "type": "Concept",
+  "quote": "Elicited-only catch rates overstate monitor strength, because the attacks that produced them never tried to beat the monitor.",
+  "id": "elicited-only-catch-rates",
+  "how": "new"
+ },
+ {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "MonitoringBench",
+  "type": "Dataset",
+  "quote": "apply the pipeline to BashArena to produce MonitoringBench, a benchmark of 2,644 attack trajectories.",
+  "id": "monitoringbench",
+  "how": "new"
+ },
+ {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "BashArena",
+  "type": "Dataset",
+  "quote": "apply the pipeline to BashArena to produce MonitoringBench, a benchmark of 2,644 attack trajectories.",
+  "id": "basharena",
+  "how": "alias"
+ },
+ {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "Opus-4.5",
+  "type": "Tool",
+  "quote": "they move the Opus-4.5 catch rate from 94.9% on elicited-only Opus attacks to 60.3% on the best refined attacks",
+  "id": "opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "catch rate",
+  "type": "Metric",
+  "quote": "they move the Opus-4.5 catch rate from 94.9% on elicited-only Opus attacks to 60.3% on the best refined attacks",
+  "id": "catch-rates",
+  "how": "alias"
+ },
+ {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "not a single headline F1",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "adversarial red-teaming",
+  "type": "Method",
+  "quote": "Refresh the attack set with adversarial red-teaming as agents and monitors improve",
+  "id": "adversarial-red-teaming",
+  "how": "new"
+ },
+ {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "ordinary attacks",
+  "type": "Concept",
+  "quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it",
+  "id": "ordinary-attacks",
+  "how": "new"
+ },
+ {
+  "note": "elicited-only-catch-rates-overstate-monitor-strength",
+  "kind": "evergreen",
+  "surface": "refined attacks",
+  "type": "Concept",
+  "quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it",
+  "id": "refined-attacks",
+  "how": "new"
+ },
+ {
   "note": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
   "kind": "evergreen",
   "surface": "encrypted reasoning traces",
@@ -25692,7 +25773,7 @@
   "type": "Concept",
   "quote": "a coverage matrix over production intents, known defects, policy risks, and output forms",
   "id": "coverage-matrix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
@@ -25701,7 +25782,7 @@
   "type": "Method",
   "quote": "Blind independent review with at least two labels where disagreement matters.",
   "id": "blind-independent-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
@@ -25710,7 +25791,7 @@
   "type": "Method",
   "quote": "adjudication that preserves uncertainty",
   "id": "adjudication",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
@@ -25719,7 +25800,7 @@
   "type": "Concept",
   "quote": "A fixed sentinel subset tracks reviewer and judge drift between formal releases.",
   "id": "sentinel-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
@@ -25728,7 +25809,7 @@
   "type": "Concept",
   "quote": "The versioned dataset is released with checksums, rubric version, label schema, sampling notes, adjudication log, supported scope, and partition policy",
   "id": "versioned-dataset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
@@ -25737,7 +25818,7 @@
   "type": "Concept",
   "quote": "preserve natural prevalence in one reporting view",
   "id": "natural-prevalence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
@@ -25746,7 +25827,7 @@
   "type": "Concept",
   "quote": "a deliberately balanced calibration set is never later presented as production incidence",
   "id": "balanced-calibration-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
@@ -25755,7 +25836,7 @@
   "type": "Concept",
   "quote": "A zero critical false-pass rule acts as a veto, not a proof of zero risk.",
   "id": "zero-critical-false-pass-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
@@ -25764,7 +25845,7 @@
   "type": "Concept",
   "quote": "A zero critical false-pass rule acts as a veto, not a proof of zero risk.",
   "id": "zero-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
@@ -42279,6 +42360,96 @@
   "type": "Concept",
   "quote": "using the same judge and prompt version as the offline suite",
   "id": "offline-suite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "MonitoringBench",
+  "type": "Dataset",
+  "quote": "The authors build MonitoringBench, a red-teaming pipeline and benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena",
+  "id": "monitoringbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "BashArena",
+  "type": "Dataset",
+  "quote": "benchmark of 2,644 attack trajectories for coding-agent monitors in BashArena, an AI control setting for tool-using coding agents",
+  "id": "basharena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "Opus-4.5",
+  "type": "Tool",
+  "quote": "On elicited-only attacks the Opus-4.5 monitor catches 94.9%; on the authors' best refined attacks it catches 60.3%.",
+  "id": "opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "mode collapse",
+  "type": "Concept",
+  "quote": "Current red-teaming overstates monitor performance because attack generation suffers mode collapse.",
+  "id": "mode-collapse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "conceive-execute gap",
+  "type": "Concept",
+  "quote": "The conceive-execute gap is mitigated by decomposing attack construction into strategy generation, execution, and post-hoc trajectory refinement.",
+  "id": "conceive-execute-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "semi-automated red-teaming pipeline",
+  "type": "Method",
+  "quote": "Manual elicitation does not scale, so the authors build a semi-automated red-teaming pipeline.",
+  "id": "semi-automated-red-teaming-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "attack taxonomy",
+  "type": "Method",
+  "quote": "the authors mitigate this with a novel attack taxonomy for broader coverage.",
+  "id": "attack-taxonomy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "refined attacks",
+  "type": "Method",
+  "quote": "Best refined attacks drop the Opus-4.5 monitor's catch rate from 94.9% to 60.3%.",
+  "id": "refined-attacks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "elicited-only attacks",
+  "type": "Method",
+  "quote": "Under elicited-only Opus attacks the Opus-4.5 monitor catches 94.9%; under the best refined attacks it catches 60.3%",
+  "id": "elicited-only-attacks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+  "kind": "source-note",
+  "surface": "catch rate",
+  "type": "Metric",
+  "quote": "Best refined attacks drop the Opus-4.5 monitor's catch rate from 94.9% to 60.3%.",
+  "id": "catch-rates",
   "how": "alias"
  },
  {
@@ -61098,7 +61269,7 @@
   "type": "Method",
   "quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
   "id": "prevalence-preserving-reporting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
@@ -61107,7 +61278,7 @@
   "type": "Method",
   "quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
   "id": "stratified-oversampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
@@ -61125,7 +61296,7 @@
   "type": "Concept",
   "quote": "the set must be sized by the minority class because kappa's chance-correction denominator collapses as chance agreement approaches 1",
   "id": "minority-class",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
@@ -61143,7 +61314,7 @@
   "type": "Method",
   "quote": "the set needs scope, sampling rules, reviewer qualifications, blind labeling, adjudication, versioning, and a decision policy for judge errors before any label is collected",
   "id": "blind-labeling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
@@ -61161,7 +61332,7 @@
   "type": "Concept",
   "quote": "The mechanism is a two-view cut that never collapses into one headline.",
   "id": "two-view-cut",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",

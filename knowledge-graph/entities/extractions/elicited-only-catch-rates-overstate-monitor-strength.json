@@ -1,0 +1,110 @@
+{
+ "note": "elicited-only-catch-rates-overstate-monitor-strength",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1698aa4456a96591",
+ "extracted_at": "2026-12-09T07:14:15-05:00",
+ "prompt_tokens": 1411,
+ "completion_tokens": 3976,
+ "reasoning_tokens": 3219,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 318.8,
+ "completion_tokens_all": 15976,
+ "entities": [
+  {
+   "name": "elicited-only catch rates",
+   "type": "Concept",
+   "quote": "Elicited-only catch rates overstate monitor strength, because the attacks that produced them never tried to beat the monitor."
+  },
+  {
+   "name": "MonitoringBench",
+   "type": "Dataset",
+   "quote": "apply the pipeline to BashArena to produce MonitoringBench, a benchmark of 2,644 attack trajectories."
+  },
+  {
+   "name": "BashArena",
+   "type": "Dataset",
+   "quote": "apply the pipeline to BashArena to produce MonitoringBench, a benchmark of 2,644 attack trajectories."
+  },
+  {
+   "name": "Opus-4.5",
+   "type": "Tool",
+   "quote": "they move the Opus-4.5 catch rate from 94.9% on elicited-only Opus attacks to 60.3% on the best refined attacks"
+  },
+  {
+   "name": "catch rate",
+   "type": "Metric",
+   "quote": "they move the Opus-4.5 catch rate from 94.9% on elicited-only Opus attacks to 60.3% on the best refined attacks"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "not a single headline F1"
+  },
+  {
+   "name": "adversarial red-teaming",
+   "type": "Method",
+   "quote": "Refresh the attack set with adversarial red-teaming as agents and monitors improve"
+  },
+  {
+   "name": "ordinary attacks",
+   "type": "Concept",
+   "quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it"
+  },
+  {
+   "name": "refined attacks",
+   "type": "Concept",
+   "quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MonitoringBench",
+   "relation": "uses",
+   "target": "BashArena",
+   "quote": "apply the pipeline to BashArena to produce MonitoringBench",
+   "verifier": "supported",
+   "verifier_reason": "MonitoringBench is produced by applying the pipeline to BashArena.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Opus-4.5",
+   "relation": "measured_by",
+   "target": "catch rate",
+   "quote": "they move the Opus-4.5 catch rate from 94.9% on elicited-only Opus attacks to 60.3% on the best refined attacks",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Opus-4.5 catch rate, a metric it is scored by."
+  },
+  {
+   "source": "ordinary attacks",
+   "relation": "contrasts_with",
+   "target": "refined attacks",
+   "quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it",
+   "verifier": "supported",
+   "verifier_reason": "Ordinary and refined attacks are set against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "elicited-only catch rates",
+    "relation": "contrasts_with",
+    "target": "refined attacks",
+    "quote": "Elicited-only catch rates overstate monitor strength, because the attacks that produced them never tried to beat the monitor."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
