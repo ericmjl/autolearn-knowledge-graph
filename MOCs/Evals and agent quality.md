@@ -163,6 +163,7 @@
 - [[notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai|Automated Regression Testing for Custom LLMs in 2026 | Divinci AI]]
 - [[notes-on-agent-harnesses-need-their-ebpf|Agent Harnesses Need Their eBPF]]
 - [[notes-on-confidence-intervals-for-llm-eval-release-gates|Confidence Intervals for LLM Eval Release Gates]]
+- [[notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement|When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement]]
 
 ## Notes
 
@@ -344,6 +345,7 @@
 - [[shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift|Shadow-mode disagreements and F1 gaps catch SLM judge drift]]
 - [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]
 - [[sample-size-for-a-release-gate-follows-material-harm|Sample size for a release gate follows material harm]]
+- [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]
 
 ## Open questions
 

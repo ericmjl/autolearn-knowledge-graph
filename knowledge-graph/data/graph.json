@@ -22050,6 +22050,68 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-monitoring-promise-is-only-as-strong-as-its-capture.md"
+    },
+    {
+      "id": "raw-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
+      "type": "RawArticle",
+      "label": "When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement",
+      "title": "When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement",
+      "url": "https://arxiv.org/html/2606.03238",
+      "hash_sha256": "17e5f0840f489fc4",
+      "fetched_at": "2026-12-09T05:03:50Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement.md",
+      "created_at": "2026-12-09T05:14:45Z"
+    },
+    {
+      "id": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
+      "type": "SourceNote",
+      "label": "Notes on: When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement",
+      "title": "Notes on: When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement",
+      "raw": "when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
+      "url": "https://arxiv.org/html/2606.03238",
+      "created_at": "2026-12-09T05:04:44Z",
+      "updated_at": "2026-12-09T05:04:44Z",
+      "path": "source-notes/notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement.md"
+    },
+    {
+      "id": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "type": "EvergreenNote",
+      "label": "Aggregate checkpoint metrics hide localized reward hacking",
+      "title": "Aggregate checkpoint metrics hide localized reward hacking",
+      "slug": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "inputs": [
+        "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
+        "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+        "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.03238",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-09T05:11:25Z",
+      "updated_at": "2026-12-09T05:11:25Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/aggregate-checkpoint-metrics-hide-localized-reward-hacking.md"
     }
   ],
   "edges": [
@@ -34247,6 +34309,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
+      "target": "raw-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
       "target": "raw-when-the-ai-agent-can-edit-the-evidence-workos"
     },
@@ -34971,6 +35038,21 @@
       "target": "agentic-workflows-trade-latency-and-cost-for-performance",
       "why": "Note A builds on Note B's cost-side framing by adding a new measurement mechanism and scope: pre-execution estimates fail, costs are stochastic, and runtime caps are needed.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "target": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "target": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "target": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
     },
     {
       "type": "SYNTHESIZES",

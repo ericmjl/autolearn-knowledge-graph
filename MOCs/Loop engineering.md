@@ -112,6 +112,7 @@
 - [[notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk|SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk]]
 - [[notes-on-agent-harnesses-need-their-ebpf|Agent Harnesses Need Their eBPF]]
 - [[notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas|LLM Drift Detection: Build a Behavior Canary for Production AI - Pavel Duglas]]
+- [[notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement|When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement]]
 
 ## Notes
 
@@ -213,6 +214,7 @@
 - [[three-surface-instruments-detect-compaction-induced-agent-drift|Three surface instruments detect compaction-induced agent drift]]
 - [[pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup|Pre-warmed environments trade a 5-minute idle price for setup-free startup]]
 - [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]
+- [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]
 
 ## Open questions
 
