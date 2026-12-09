@@ -22176,6 +22176,48 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record.md"
+    },
+    {
+      "id": "tool-output",
+      "type": "Concept",
+      "label": "Tool Output",
+      "created_at": "2026-12-09T07:01:46.285840Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-compaction-summary-is-tool-output-in-a-trusted-slot",
+        "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+        "notes-on-can-compaction-summaries-be-trusted",
+        "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+        "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+        "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+        "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+        "subagent-reports-are-auditable-only-against-the-transcript"
+      ]
+    },
+    {
+      "id": "raw-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "type": "RawArticle",
+      "label": "Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes \u2014 and How to Defend Your Codex CLI Workflows",
+      "title": "Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes \u2014 and How to Defend Your Codex CLI Workflows",
+      "url": "https://codex.danielvaughan.com/2026/07/16/compaction-as-epistemic-failure-fabricated-results-killed-processes-codex-cli-auto-compact-posttooluse-verification/",
+      "hash_sha256": "1771be6b53294b97",
+      "fetched_at": "2026-12-09T07:01:16Z",
+      "fetch_status": "ok",
+      "domain": "codex.danielvaughan.com",
+      "path": "raw/compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes.md",
+      "created_at": "2026-12-09T07:01:46Z"
+    },
+    {
+      "id": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "type": "SourceNote",
+      "label": "Notes on: Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes \u2014 and How to Defend Your Codex CLI Workflows",
+      "title": "Notes on: Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes \u2014 and How to Defend Your Codex CLI Workflows",
+      "raw": "compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "url": "https://codex.danielvaughan.com/2026/07/16/compaction-as-epistemic-failure-fabricated-results-killed-processes-codex-cli-auto-compact-posttooluse-verification/",
+      "created_at": "2026-12-09T07:01:37Z",
+      "updated_at": "2026-12-09T07:01:37Z",
+      "path": "source-notes/notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes.md"
     }
   ],
   "edges": [
@@ -32577,6 +32619,118 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-handoff-patterns-that-actually-work",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33000,6 +33154,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-combatting-adversarial-distillation",
       "target": "raw-combatting-adversarial-distillation"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "raw-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes"
     },
     {
       "type": "SUMMARIZES",
@@ -40128,113 +40287,113 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
-      "target": "coordination-overhead",
+      "source": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
-      "target": "claude-code",
+      "source": "notes-on-can-compaction-summaries-be-trusted",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
-      "target": "multi-agent-coordination",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
-      "target": "coordination-overhead",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
-      "target": "agents-need",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
       "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them",
-      "target": "coordination-overhead",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-handoff-patterns-that-actually-work",
-      "target": "coordination-overhead",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
-      "target": "coordination-overhead",
+      "source": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
-      "target": "coordination-overhead",
+      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
-      "target": "coordination-overhead",
+      "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
-      "target": "coordination-overhead",
+      "source": "a-compaction-summary-is-tool-output-in-a-trusted-slot",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
-      "target": "context-window",
+      "source": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
-      "target": "langgraph",
+      "source": "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-reports-are-auditable-only-against-the-transcript",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

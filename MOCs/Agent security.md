@@ -73,6 +73,7 @@
 - [[notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit|Stealing Reasoning Traces from LLM APIs: How It Works and What to Audit]]
 - [[notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing|The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing]]
 - [[notes-on-the-enterprise-guide-to-securing-coding-agents|The enterprise guide to securing coding agents]]
+- [[notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes|Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes — and How to Defend Your Codex CLI Workflows]]
 
 ## Notes
 
