@@ -1,0 +1,255 @@
+{
+ "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "c1d12d897a9a6219",
+ "extracted_at": "2026-12-09T15:36:08-05:00",
+ "seconds": 1201.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 19701,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+   "type": "Paper",
+   "quote": "Notes on: Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines"
+  },
+  {
+   "name": "anytime-valid attribution",
+   "type": "Concept",
+   "quote": "Anytime-Valid Attribution in LLM Evaluation Pipelines"
+  },
+  {
+   "name": "monitoring construction",
+   "type": "Concept",
+   "quote": "A monitoring construction for LLM evaluation pipelines that separates a real system regression from a quiet change to the judge itself."
+  },
+  {
+   "name": "LLM evaluation pipelines",
+   "type": "Concept",
+   "quote": "A monitoring construction for LLM evaluation pipelines that separates a real system regression"
+  },
+  {
+   "name": "cheap judge",
+   "type": "Tool",
+   "quote": "A cheap judge scores every item, a strong judge is sampled under a budget"
+  },
+  {
+   "name": "strong judge",
+   "type": "Tool",
+   "quote": "a strong judge is sampled under a budget"
+  },
+  {
+   "name": "e-process",
+   "type": "Method",
+   "quote": "one e-process watches the per-(rubric x stratum) cells for system drift"
+  },
+  {
+   "name": "anchor set",
+   "type": "Dataset",
+   "quote": "A fixed, human-labeled anchor set, held out before monitoring begins"
+  },
+  {
+   "name": "guard-window rule",
+   "type": "Method",
+   "quote": "a guard-window rule combines the two stopping times into a verdict of none, system, or judge"
+  },
+  {
+   "name": "system drift",
+   "type": "Concept",
+   "quote": "watches the per-(rubric x stratum) cells for system drift"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "the anchor process is a one-way mirror for judge drift"
+  },
+  {
+   "name": "judge-versus-human gap",
+   "type": "Metric",
+   "quote": "drives a second e-process on the judge-versus-human gap"
+  },
+  {
+   "name": "anchor",
+   "type": "Concept",
+   "quote": "one anchor is re-scored by the current judge"
+  },
+  {
+   "name": "judge-to-system misattribution",
+   "type": "Metric",
+   "quote": "judge drift is detected with 0 judge-to-system misattribution"
+  },
+  {
+   "name": "HelpSteer2",
+   "type": "Dataset",
+   "quote": "under-provisioned anchors (k=50, rate 1/20) let genuine judge drift land in system in 48-50 of 60 (HelpSteer2) and 54-58 of 60 (TL;DR) runs."
+  },
+  {
+   "name": "TL;DR",
+   "type": "Dataset",
+   "quote": "under-provisioned anchors (k=50, rate 1/20) let genuine judge drift land in system in 48-50 of 60 (HelpSteer2) and 54-58 of 60 (TL;DR) runs."
+  },
+  {
+   "name": "none/system/judge verdict",
+   "type": "Concept",
+   "quote": "A guard-window rule turns two stopping times into an explicit none/system/judge verdict."
+  },
+  {
+   "name": "z-testing",
+   "type": "Method",
+   "quote": "Naive repeated z-testing false-alarms on drift-free streams."
+  },
+  {
+   "name": "Page-Hinkley detector",
+   "type": "Method",
+   "quote": "A carefully calibrated Page-Hinkley detector holds its false-alarm budget but detects the real lenient bump only 8% of the time."
+  },
+  {
+   "name": "alpha_judge",
+   "type": "Metric",
+   "quote": "cannot manufacture false judge verdicts beyond alpha_judge"
+  },
+  {
+   "name": "strict-prompt policy change",
+   "type": "Concept",
+   "quote": "A strict-prompt policy change that genuinely contaminates the main monitor is correctly attributed on 110 of 120 contaminated runs at guard width W=300"
+  },
+  {
+   "name": "monitor",
+   "type": "Concept",
+   "quote": "The monitor runs at roughly half the cost of full strong-judging."
+  },
+  {
+   "name": "full strong-judging",
+   "type": "Method",
+   "quote": "The monitor runs at roughly half the cost of full strong-judging."
+  },
+  {
+   "name": "cost-fraction",
+   "type": "Metric",
+   "quote": "The featured configuration is at cost-fraction about 0.64 (HelpSteer2) / 0.63-0.65 (TL;DR) of strong-evaluating every item"
+  },
+  {
+   "name": "anchor refresh",
+   "type": "Method",
+   "quote": "Anchor refresh is needed when the human labels themselves become stale."
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "Anchor refresh is needed when the human labels themselves become stale."
+  },
+  {
+   "name": "judge-vs-anchor disagreement",
+   "type": "Concept",
+   "quote": "the anchor process keeps reporting judge-vs-anchor disagreement, but its reading as judge drift weakens until a periodic anchor refresh re-establishes the baseline."
+  },
+  {
+   "name": "gemini-3.1-pro",
+   "type": "Tool",
+   "quote": "A silent gemini-3.1-pro to 3.5-flash bump is detected as judge drift"
+  },
+  {
+   "name": "3.5-flash",
+   "type": "Tool",
+   "quote": "A silent gemini-3.1-pro to 3.5-flash bump is detected as judge drift"
+  }
+ ],
+ "relations": [
+  {
+   "source": "strong judge",
+   "relation": "uses",
+   "target": "anchor set",
+   "quote": "A fixed, human-labeled anchor set, held out before monitoring begins and re-scored by the current strong judge at a steady interleave",
+   "verifier": "supported",
+   "verifier_reason": "Quote says anchor set is re-scored by the current strong judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judge drift",
+   "relation": "evaluated_on",
+   "target": "HelpSteer2",
+   "quote": "under-provisioned anchors (k=50, rate 1/20) let genuine judge drift land in system in 48-50 of 60 (HelpSteer2) and 54-58 of 60 (TL;DR) runs.",
+   "verifier": "supported",
+   "verifier_reason": "Judge drift is reported in HelpSteer2 runs."
+  },
+  {
+   "source": "judge drift",
+   "relation": "evaluated_on",
+   "target": "TL;DR",
+   "quote": "under-provisioned anchors (k=50, rate 1/20) let genuine judge drift land in system in 48-50 of 60 (HelpSteer2) and 54-58 of 60 (TL;DR) runs.",
+   "verifier": "supported",
+   "verifier_reason": "Judge drift is reported in TL;DR runs."
+  },
+  {
+   "source": "monitor",
+   "relation": "contrasts_with",
+   "target": "full strong-judging",
+   "quote": "The monitor runs at roughly half the cost of full strong-judging.",
+   "verifier": "supported",
+   "verifier_reason": "Monitor cost is contrasted with full strong-judging cost."
+  },
+  {
+   "source": "anchor refresh",
+   "relation": "depends_on",
+   "target": "human labels",
+   "quote": "Anchor refresh is needed when the human labels themselves become stale.",
+   "verifier": "supported",
+   "verifier_reason": "Anchor refresh is needed when human labels become stale."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 35,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "e-process",
+   "relation": "uses",
+   "target": "system drift",
+   "quote": "one e-process watches the per-(rubric x stratum) cells for system drift",
+   "verifier": "co_mention",
+   "verifier_reason": "E-process watches cells for system drift; no use relation asserted."
+  },
+  {
+   "source": "anchor set",
+   "relation": "uses",
+   "target": "judge-versus-human gap",
+   "quote": "A fixed, human-labeled anchor set, held out before monitoring begins and re-scored by the current strong judge at a steady interleave, drives a second e-process on the judge-versus-human gap",
+   "verifier": "co_mention",
+   "verifier_reason": "Anchor set drives an e-process on the gap, not uses the gap.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "anchor set",
+   "relation": "depends_on",
+   "target": "strong judge",
+   "quote": "A fixed, human-labeled anchor set, held out before monitoring begins and re-scored by the current strong judge at a steady interleave",
+   "verifier": "co_mention",
+   "verifier_reason": "Anchor set is re-scored by strong judge; no dependency asserted."
+  },
+  {
+   "source": "anchor",
+   "relation": "uses",
+   "target": "e-process",
+   "quote": "at every position i congruent to 0 mod rho, one anchor is re-scored by the current judge and the rescaled gap to its frozen human label feeds a second e-process.",
+   "verifier": "co_mention",
+   "verifier_reason": "Anchor gap feeds e-process; anchor does not use e-process."
+  },
+  {
+   "source": "judge drift",
+   "relation": "measured_by",
+   "target": "judge-to-system misattribution",
+   "quote": "judge drift is detected with 0 judge-to-system misattribution",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says detection has zero misattribution, not measurement by it."
+  }
+ ]
+}

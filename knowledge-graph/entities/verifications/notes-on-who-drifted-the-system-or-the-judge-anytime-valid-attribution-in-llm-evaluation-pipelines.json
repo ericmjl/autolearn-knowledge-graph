@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1303,
+ "completion_tokens": 2006,
+ "reasoning_tokens": 1608,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.6,
+ "completion_tokens_all": 2006,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "strong judge",
+   "relation": "uses",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Quote says anchor set is re-scored by the current strong judge."
+  },
+  {
+   "id": 1,
+   "source": "e-process",
+   "relation": "uses",
+   "target": "system drift",
+   "verdict": "co_mention",
+   "reason": "E-process watches cells for system drift; no use relation asserted."
+  },
+  {
+   "id": 2,
+   "source": "anchor set",
+   "relation": "uses",
+   "target": "judge-versus-human gap",
+   "verdict": "co_mention",
+   "reason": "Anchor set drives an e-process on the gap, not uses the gap."
+  },
+  {
+   "id": 3,
+   "source": "anchor set",
+   "relation": "depends_on",
+   "target": "strong judge",
+   "verdict": "co_mention",
+   "reason": "Anchor set is re-scored by strong judge; no dependency asserted."
+  },
+  {
+   "id": 4,
+   "source": "anchor",
+   "relation": "uses",
+   "target": "e-process",
+   "verdict": "co_mention",
+   "reason": "Anchor gap feeds e-process; anchor does not use e-process."
+  },
+  {
+   "id": 5,
+   "source": "judge drift",
+   "relation": "evaluated_on",
+   "target": "HelpSteer2",
+   "verdict": "supported",
+   "reason": "Judge drift is reported in HelpSteer2 runs."
+  },
+  {
+   "id": 6,
+   "source": "judge drift",
+   "relation": "evaluated_on",
+   "target": "TL;DR",
+   "verdict": "supported",
+   "reason": "Judge drift is reported in TL;DR runs."
+  },
+  {
+   "id": 7,
+   "source": "judge drift",
+   "relation": "measured_by",
+   "target": "judge-to-system misattribution",
+   "verdict": "co_mention",
+   "reason": "Quote says detection has zero misattribution, not measurement by it."
+  },
+  {
+   "id": 8,
+   "source": "monitor",
+   "relation": "contrasts_with",
+   "target": "full strong-judging",
+   "verdict": "supported",
+   "reason": "Monitor cost is contrasted with full strong-judging cost."
+  },
+  {
+   "id": 9,
+   "source": "anchor refresh",
+   "relation": "depends_on",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "Anchor refresh is needed when human labels become stale."
+  }
+ ]
+}

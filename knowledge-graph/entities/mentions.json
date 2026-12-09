@@ -38148,7 +38148,7 @@
   "type": "Concept",
   "quote": "anomaly detection against the historical per-agent/per-user baseline is more defensible than within-session drift",
   "id": "within-session-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38157,7 +38157,7 @@
   "type": "Concept",
   "quote": "anomaly detection against the historical per-agent/per-user baseline is more defensible than within-session drift",
   "id": "per-agent-per-user-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38166,7 +38166,7 @@
   "type": "Method",
   "quote": "The fix is behavioral baselining per user and agent over time",
   "id": "behavioral-baselining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38175,7 +38175,7 @@
   "type": "Concept",
   "quote": "plus preventative governance enforcement for transitions that should not happen at all rather than detection rules for them",
   "id": "preventative-governance-enforcement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38184,7 +38184,7 @@
   "type": "Concept",
   "quote": "plus preventative governance enforcement for transitions that should not happen at all rather than detection rules for them",
   "id": "detection-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38193,7 +38193,7 @@
   "type": "Method",
   "quote": "The most conservative literal rule, alert when a session switches project context mid-stream",
   "id": "most-conservative-literal-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38202,7 +38202,7 @@
   "type": "Metric",
   "quote": "produced 0.40 benign alerts per endpoint per day",
   "id": "benign-alerts-per-endpoint-per-day",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38211,7 +38211,7 @@
   "type": "Metric",
   "quote": "median tool-mix similarity 0.76 versus 0.35",
   "id": "tool-mix-similarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38220,7 +38220,7 @@
   "type": "Organization",
   "quote": "The Manifold source argues",
   "id": "manifold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -38229,7 +38229,7 @@
   "type": "Paper",
   "quote": "Notes on: Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold",
   "id": "intent-drift-noise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-introducing-advanced-tool-use-for-claude",
@@ -58086,6 +58086,267 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+  "type": "Paper",
+  "quote": "Notes on: Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+  "id": "who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "anytime-valid attribution",
+  "type": "Concept",
+  "quote": "Anytime-Valid Attribution in LLM Evaluation Pipelines",
+  "id": "anytime-valid-attribution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "monitoring construction",
+  "type": "Concept",
+  "quote": "A monitoring construction for LLM evaluation pipelines that separates a real system regression from a quiet change to the judge itself.",
+  "id": "monitoring-construction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "LLM evaluation pipelines",
+  "type": "Concept",
+  "quote": "A monitoring construction for LLM evaluation pipelines that separates a real system regression",
+  "id": "llm-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "cheap judge",
+  "type": "Tool",
+  "quote": "A cheap judge scores every item, a strong judge is sampled under a budget",
+  "id": "cheap-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "strong judge",
+  "type": "Tool",
+  "quote": "a strong judge is sampled under a budget",
+  "id": "strong-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "e-process",
+  "type": "Method",
+  "quote": "one e-process watches the per-(rubric x stratum) cells for system drift",
+  "id": "e-process",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "anchor set",
+  "type": "Dataset",
+  "quote": "A fixed, human-labeled anchor set, held out before monitoring begins",
+  "id": "anchor-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "guard-window rule",
+  "type": "Method",
+  "quote": "a guard-window rule combines the two stopping times into a verdict of none, system, or judge",
+  "id": "guard-window-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "system drift",
+  "type": "Concept",
+  "quote": "watches the per-(rubric x stratum) cells for system drift",
+  "id": "system-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "the anchor process is a one-way mirror for judge drift",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "judge-versus-human gap",
+  "type": "Metric",
+  "quote": "drives a second e-process on the judge-versus-human gap",
+  "id": "judge-versus-human-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "anchor",
+  "type": "Concept",
+  "quote": "one anchor is re-scored by the current judge",
+  "id": "anchor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "judge-to-system misattribution",
+  "type": "Metric",
+  "quote": "judge drift is detected with 0 judge-to-system misattribution",
+  "id": "judge-to-system-misattribution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "HelpSteer2",
+  "type": "Dataset",
+  "quote": "under-provisioned anchors (k=50, rate 1/20) let genuine judge drift land in system in 48-50 of 60 (HelpSteer2) and 54-58 of 60 (TL;DR) runs.",
+  "id": "helpsteer2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "TL;DR",
+  "type": "Dataset",
+  "quote": "under-provisioned anchors (k=50, rate 1/20) let genuine judge drift land in system in 48-50 of 60 (HelpSteer2) and 54-58 of 60 (TL;DR) runs.",
+  "id": "tl-dr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "none/system/judge verdict",
+  "type": "Concept",
+  "quote": "A guard-window rule turns two stopping times into an explicit none/system/judge verdict.",
+  "id": "none-system-judge-verdict",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "z-testing",
+  "type": "Method",
+  "quote": "Naive repeated z-testing false-alarms on drift-free streams.",
+  "id": "z-testing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "Page-Hinkley detector",
+  "type": "Method",
+  "quote": "A carefully calibrated Page-Hinkley detector holds its false-alarm budget but detects the real lenient bump only 8% of the time.",
+  "id": "page-hinkley-detector",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "alpha_judge",
+  "type": "Metric",
+  "quote": "cannot manufacture false judge verdicts beyond alpha_judge",
+  "id": "alpha_judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "strict-prompt policy change",
+  "type": "Concept",
+  "quote": "A strict-prompt policy change that genuinely contaminates the main monitor is correctly attributed on 110 of 120 contaminated runs at guard width W=300",
+  "id": "strict-prompt-policy-change",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "monitor",
+  "type": "Concept",
+  "quote": "The monitor runs at roughly half the cost of full strong-judging.",
+  "id": "monitor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "full strong-judging",
+  "type": "Method",
+  "quote": "The monitor runs at roughly half the cost of full strong-judging.",
+  "id": "full-strong-judging",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "cost-fraction",
+  "type": "Metric",
+  "quote": "The featured configuration is at cost-fraction about 0.64 (HelpSteer2) / 0.63-0.65 (TL;DR) of strong-evaluating every item",
+  "id": "cost-fraction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "anchor refresh",
+  "type": "Method",
+  "quote": "Anchor refresh is needed when the human labels themselves become stale.",
+  "id": "anchor-refresh",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "Anchor refresh is needed when the human labels themselves become stale.",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "judge-vs-anchor disagreement",
+  "type": "Concept",
+  "quote": "the anchor process keeps reporting judge-vs-anchor disagreement, but its reading as judge drift weakens until a periodic anchor refresh re-establishes the baseline.",
+  "id": "judge-vs-anchor-disagreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "gemini-3.1-pro",
+  "type": "Tool",
+  "quote": "A silent gemini-3.1-pro to 3.5-flash bump is detected as judge drift",
+  "id": "gemini-3.1-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+  "kind": "source-note",
+  "surface": "3.5-flash",
+  "type": "Tool",
+  "quote": "A silent gemini-3.1-pro to 3.5-flash bump is detected as judge drift",
+  "id": "3.5-flash",
+  "how": "new"
+ },
+ {
   "note": "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
   "kind": "source-note",
   "surface": "judge",
@@ -74616,7 +74877,7 @@
   "type": "Concept",
   "quote": "Within-session intent drift is a losing detection rule at scale; per-user, per-agent behavioral baselines are the workable replacement.",
   "id": "within-session-intent-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
@@ -74625,7 +74886,7 @@
   "type": "Concept",
   "quote": "Within-session intent drift is a losing detection rule at scale; per-user, per-agent behavioral baselines are the workable replacement.",
   "id": "per-user-per-agent-behavioral-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
@@ -74634,7 +74895,7 @@
   "type": "Concept",
   "quote": "the most conservative literal drift rule still fires 0.40 benign alerts per endpoint per day",
   "id": "literal-drift-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
@@ -74652,7 +74913,7 @@
   "type": "Metric",
   "quote": "a median tool-mix similarity of 0.76 versus 0.35 across users",
   "id": "median-tool-mix-similarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
@@ -74661,7 +74922,7 @@
   "type": "Concept",
   "quote": "profiles anchor to Deployment identity so they survive pod churn",
   "id": "profiles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
@@ -74670,7 +74931,7 @@
   "type": "Concept",
   "quote": "profiles anchor to Deployment identity so they survive pod churn",
   "id": "deployment-identity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
@@ -74679,7 +74940,7 @@
   "type": "Concept",
   "quote": "block prohibited transitions, like commingling customer data in a session, by policy up front",
   "id": "prohibited-transitions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",

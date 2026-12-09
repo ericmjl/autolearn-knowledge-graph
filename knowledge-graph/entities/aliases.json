@@ -773,7 +773,9 @@
   "gemini-3.1-pro": {
    "name": "Gemini 3.1 Pro",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "gemini-3.1-pro"
+   ],
    "status": "auto"
   },
   "llama-3.3-70b": {
@@ -12438,7 +12440,8 @@
    "type": "Concept",
    "aliases": [
     "LLM evaluations",
-    "LLM Evaluation Framework"
+    "LLM Evaluation Framework",
+    "LLM evaluation pipelines"
    ],
    "status": "auto"
   },
@@ -32179,6 +32182,132 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines": {
+   "name": "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anytime-valid-attribution": {
+   "name": "anytime-valid attribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoring-construction": {
+   "name": "monitoring construction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cheap-judge": {
+   "name": "cheap judge",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strong-judge": {
+   "name": "strong judge",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "e-process": {
+   "name": "e-process",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guard-window-rule": {
+   "name": "guard-window rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-versus-human-gap": {
+   "name": "judge-versus-human gap",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor": {
+   "name": "anchor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-to-system-misattribution": {
+   "name": "judge-to-system misattribution",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "helpsteer2": {
+   "name": "HelpSteer2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "none-system-judge-verdict": {
+   "name": "none/system/judge verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "z-testing": {
+   "name": "z-testing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "page-hinkley-detector": {
+   "name": "Page-Hinkley detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alpha_judge": {
+   "name": "alpha_judge",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strict-prompt-policy-change": {
+   "name": "strict-prompt policy change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-strong-judging": {
+   "name": "full strong-judging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-fraction": {
+   "name": "cost-fraction",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-refresh": {
+   "name": "anchor refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-vs-anchor-disagreement": {
+   "name": "judge-vs-anchor disagreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "3.5-flash": {
+   "name": "3.5-flash",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -46104,6 +46233,96 @@
    "string": 0.765,
    "cosine": 0.855,
    "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anytime-valid attribution",
+   "b": "quarantine and attribution",
+   "b_id": "quarantine-and-attribution",
+   "string": 0.784,
+   "cosine": 0.749,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "strong judge",
+   "b": "frozen judge",
+   "b_id": "frozen-judge",
+   "string": 0.75,
+   "cosine": 0.742,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-versus-human gap",
+   "b": "human-versus-judge agreement",
+   "b_id": "human-versus-judge-agreement",
+   "string": 0.8,
+   "cosine": 0.87,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anchor",
+   "b": "anchor set",
+   "b_id": "anchor-set",
+   "string": 0.75,
+   "cosine": 0.89,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "z-testing",
+   "b": "A/B testing",
+   "b_id": "b-testing",
+   "string": 0.889,
+   "cosine": 0.736,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full strong-judging",
+   "b": "strong judge",
+   "b_id": "strong-judge",
+   "string": 0.71,
+   "cosine": 0.875,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anchor refresh",
+   "b": "vendor refresh",
+   "b_id": "vendor-refresh",
+   "string": 0.786,
+   "cosine": 0.747,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-vs-anchor disagreement",
+   "b": "judge disagreement",
+   "b_id": "judge-disagreement",
+   "string": 0.783,
+   "cosine": 0.831,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "3.5-flash",
+   "b": "Qwen 3.6-flash",
+   "b_id": "qwen-3.6-flash",
+   "string": 0.783,
+   "cosine": 0.8,
+   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
