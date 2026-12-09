@@ -7,6 +7,7 @@ inputs: ["notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-atte
 provenance_urls: ["https://shreyansh26.github.io/post/2026-06-01_kv-cache-compaction-compression/", "https://codex.danielvaughan.com/2026/07/17/swe-mem-adaptive-memory-management-coding-agents-codex-cli-compaction-learned-compression-grpo/", "https://www.ahood.dev/blog/model-managed-context-compaction", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["How do serving layers handle prefix-cache reuse and per-model compaction triggers when compaction policies change?"]
+links: [{"to": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse", "rel": "extends", "why": "Note A keeps the harness-layer compaction result from Note B and extends it to the serving/KV-cache layer and the broader stable-prefix reuse picture."}, {"to": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger", "rel": "extends", "why": "A builds on B’s per-model timing claim and adds the serving-layer reuse/cache division of labor."}]
 ---
 
 # Compaction keeps stable state cached at both the serving and harness layers
@@ -28,3 +29,8 @@ Keep the stable prefix intact and compact late and surgically at the harness, ke
 ## What this builds on
 
 - [[proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]]
+
+## How it relates
+
+- Extends [[proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse|Proactive selective compaction beats fixed thresholds on cache reuse]]: Note A keeps the harness-layer compaction result from Note B and extends it to the serving/KV-cache layer and the broader stable-prefix reuse picture.
+- Extends [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]: A builds on B’s per-model timing claim and adds the serving-layer reuse/cache division of labor.

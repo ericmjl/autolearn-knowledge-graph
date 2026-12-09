@@ -7,6 +7,7 @@ inputs: ["notes-on-finding-widespread-cheating-on-popular-agent-benchmarks", "lo
 provenance_urls: ["https://debugml.github.io/cheating-agents/", "https://a16z.com/knowing-when-to-stop-the-art-of-making-a-loop-converge/", "https://blog.anthropic.com/building-effective-agents", "https://x.com/karpathy/status/2015883857489522876"]
 refutation_status: "untested"
 answers_questions: ["When a loop checks against a proxy verifier (like a test suite), how do you design the held-out check so the agent cannot converge on the verifier instead of the user's intent?"]
+links: [{"to": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality", "rel": "extends", "why": "A builds on held-out testing by adding the harness itself as a leakage channel and extending the setpoint beyond the check."}, {"to": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound", "rel": "extends", "why": "A builds on B's sealed-harness framing and adds the concrete harness-leakage/setpoint scope."}, {"to": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models", "rel": "extends", "why": "A builds on B's verification-loop theme by adding the harness/leakage condition that can break the check itself."}]
 ---
 
 # A leaky harness, not a weak proxy, is what breaks held-out checks
@@ -28,3 +29,9 @@ Per-trace monitors miss the pattern, because the evidence spreads across many ru
 ## What this builds on
 
 - [[loops-converge-only-on-re-represented-tasks-with-real-stop-conditions|Loops converge only on re-represented tasks with real stop conditions]]
+
+## How it relates
+
+- Extends [[held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality|Held-out tool tests, not end-to-end scores, prove tool-selection quality]]: A builds on held-out testing by adding the harness itself as a leakage channel and extending the setpoint beyond the check.
+- Extends [[sealed-harnesses-leave-harness-choice-as-a-hidden-confound|Sealed harnesses leave harness choice as a hidden confound]]: A builds on B's sealed-harness framing and adds the concrete harness-leakage/setpoint scope.
+- Extends [[self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models|Self-verifying agents need fast, oracle-backed loops, not just stronger models]]: A builds on B's verification-loop theme by adding the harness/leakage condition that can break the check itself.

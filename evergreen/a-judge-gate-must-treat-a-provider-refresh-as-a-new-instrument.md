@@ -7,6 +7,7 @@ inputs: ["notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-
 provenance_urls: ["https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression", "https://pnakhat.com/writing/llm-judge-calibration-ci.html", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How frequently should a production LLM judge be re-calibrated, and what does the gate do when provider snapshots change under a stable marketing name?"]
+links: [{"to": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports", "rel": "extends", "why": "B takes A’s broader recalibration trigger and adds the provider-refresh/drift-layer mechanism."}]
 ---
 
 # A judge gate must treat a provider refresh as a new instrument
@@ -28,3 +29,7 @@ Read together with [[uncalibrated-judges-may-comment-but-must-never-block-the-me
 ## What this builds on
 
 - [[uncalibrated-judges-may-comment-but-must-never-block-the-merge|Uncalibrated judges may comment but must never block the merge]]
+
+## How it relates
+
+- Extends [[a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports|A calibrated judge gates only the decisions its measured precision supports]]: B takes A’s broader recalibration trigger and adds the provider-refresh/drift-layer mechanism.

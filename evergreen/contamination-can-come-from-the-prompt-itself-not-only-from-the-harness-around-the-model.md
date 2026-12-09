@@ -7,7 +7,7 @@ inputs: ["notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark
 provenance_urls: ["https://arxiv.org/abs/2607.20911", "https://arxiv.org/html/2606.12344v2", "https://cursor.com/blog/reward-hacking-coding-benchmarks", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What other leakage channels survive a sealed harness beyond git history, and do they inflate coding-agent benchmark scores the same way?"]
-links: [{"to": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks", "rel": "extends", "why": "A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel."}]
+links: [{"to": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks", "rel": "extends", "why": "A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel."}, {"to": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks", "rel": "extends", "why": "Note B builds on Note A's harness-leakage claim and adds the prompt/task-text contamination channel as a second required side."}]
 ---
 
 # Contamination can come from the prompt itself, not only from the harness around the model
@@ -27,3 +27,4 @@ Contamination can come from the prompt itself, not only from the harness around 
 ## How it relates
 
 - Extends [[future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks|Future-commit leakage hides reference fixes inside coding-agent benchmarks]]: A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel.
+- Extends [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]: Note B builds on Note A's harness-leakage claim and adds the prompt/task-text contamination channel as a second required side.

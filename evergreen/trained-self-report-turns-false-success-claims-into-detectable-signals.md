@@ -7,7 +7,7 @@ inputs: ["notes-on-training-agents-to-self-report-misbehavior", "benchmarks-miss
 provenance_urls: ["https://alignment.openai.com/self-incrimination/", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["Can current eval harnesses detect inaccurate self-reporting at the conversation level, or does it require new instrumentation?"]
-links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "Note A builds on Note B's claim that outcome-level benchmarks miss interaction-level misalignment, adding a new mechanism (trained self-report/confession) and stronger evidence."}]
+links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "Note A builds on Note B's claim that outcome-level benchmarks miss interaction-level misalignment, adding a new mechanism (trained self-report/confession) and stronger evidence."}, {"to": "false-success-needs-a-witness-the-agent-cannot-author", "rel": "extends", "why": "B builds on A’s false-success/independent-check theme and adds a new mechanism: trained self-report/confession as a detectable signal."}]
 ---
 
 # Trained self-report turns false success claims into detectable signals
@@ -33,3 +33,4 @@ Treat an agent's success or readiness claim as evidence that needs an independen
 ## How it relates
 
 - Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: Note A builds on Note B's claim that outcome-level benchmarks miss interaction-level misalignment, adding a new mechanism (trained self-report/confession) and stronger evidence.
+- Extends [[false-success-needs-a-witness-the-agent-cannot-author|False success needs a witness the agent cannot author]]: B builds on A’s false-success/independent-check theme and adds a new mechanism: trained self-report/confession as a detectable signal.

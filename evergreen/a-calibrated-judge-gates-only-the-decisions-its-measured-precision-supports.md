@@ -7,6 +7,7 @@ inputs: ["notes-on-calibrating-your-llm-judge-before-it-gates-anything", "an-llm
 provenance_urls: ["https://agentreliability.dev/k/calibrating-your-llm-judge", "https://arxiv.org/abs/2609.02246", "https://www.desplega.ai/blog/deep-dive-ai-agent-quality-gates", "https://arxiv.org/html/2609.31937v1", "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://sygentai.com/blog/2026-09-09-your-held-out-cases-get-spent-the-moment-the-agent-sees-them", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502"]
 refutation_status: "untested"
 answers_questions: ["When an LLM judge's false-accept rate creeps up over time, what does recalibration look like in practice?"]
+links: [{"to": "uncalibrated-judges-may-comment-but-must-never-block-the-merge", "rel": "extends", "why": "A builds on B’s calibration/promotion gate by adding the precision ceiling: the judge may gate only decisions within the precision its measured agreement supports."}, {"to": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check", "rel": "extends", "why": "Note A builds on Note B’s recurring validation/drift-gate framing and adds a new precision-ceiling condition for which decisions the judge may gate."}, {"to": "calibrated-judges-not-trusted-ones-keep-evaluation-honest", "rel": "extends", "why": "Note A builds on Note B's calibration/re-calibration claim and adds a new gating condition: the judge may gate only decisions whose required precision its measured agreement supports."}]
 ---
 
 # A calibrated judge gates only the decisions its measured precision supports
@@ -28,3 +29,9 @@ Run the audit sample this week, and before letting a judge gate anything, write 
 ## What this builds on
 
 - [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]
+
+## How it relates
+
+- Extends [[uncalibrated-judges-may-comment-but-must-never-block-the-merge|Uncalibrated judges may comment but must never block the merge]]: A builds on B’s calibration/promotion gate by adding the precision ceiling: the judge may gate only decisions within the precision its measured agreement supports.
+- Extends [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]: Note A builds on Note B’s recurring validation/drift-gate framing and adds a new precision-ceiling condition for which decisions the judge may gate.
+- Extends [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]: Note A builds on Note B's calibration/re-calibration claim and adds a new gating condition: the judge may gate only decisions whose required precision its measured agreement supports.

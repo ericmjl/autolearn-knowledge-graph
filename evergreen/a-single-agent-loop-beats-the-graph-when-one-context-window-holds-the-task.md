@@ -7,6 +7,7 @@ inputs: ["notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-l
 provenance_urls: ["https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop", "https://www.ideabosque.com/library/multi-agent-systems-coordination-patterns-failure-modes/", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system"]
 refutation_status: "untested"
 answers_questions: ["What does the 39-70% multi-agent degradation mean in practice: at what task granularity should a team keep a single agent instead of a graph?"]
+links: [{"to": "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition", "rel": "extends", "why": "A builds on B’s coordination/decomposition boundary and adds a concrete working-set/context-window condition, folding procedure, and tool-count threshold."}, {"to": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain", "rel": "extends", "why": "Note A explicitly builds on the focused-decomposition note’s measurement-gated escalation rule and adds a concrete folding procedure and boundary criterion."}]
 ---
 
 # A single agent loop beats the graph when one context window holds the task
@@ -28,3 +29,8 @@ The boundary is set by what one window can hold. Past roughly 30-50 tool definit
 ## What this builds on
 
 - [[focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain|Focused decomposition pays off only while measured coordination stays below the gain]]
+
+## How it relates
+
+- Extends [[multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition|Multi-agent graphs bottleneck at coordination, not at decomposition]]: A builds on B’s coordination/decomposition boundary and adds a concrete working-set/context-window condition, folding procedure, and tool-count threshold.
+- Extends [[focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain|Focused decomposition pays off only while measured coordination stays below the gain]]: Note A explicitly builds on the focused-decomposition note’s measurement-gated escalation rule and adds a concrete folding procedure and boundary criterion.

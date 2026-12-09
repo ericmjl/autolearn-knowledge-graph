@@ -7,6 +7,7 @@ inputs: ["notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-dr
 provenance_urls: ["https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation", "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression", "https://pnakhat.com/writing/llm-judge-calibration-ci.html", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How should a team re-calibrate a judge after a vendor refresh without re-running the whole eval corpus, and what is the right rollback threshold?"]
+links: [{"to": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check", "rel": "extends", "why": "A builds on B’s recurring judge-validation gate and adds a vendor-refresh-specific pre-registered re-audit trigger, frozen set, paired re-test, and release rule."}, {"to": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic", "rel": "extends", "why": "A builds on B's judge-calibration/refresh concern and adds a pre-registered release rule, frozen paired re-test, and separate average/critical-failure reading."}, {"to": "agent-observability-is-a-lifecycle-not-a-dashboard", "rel": "extends", "why": "A builds on the gate/judge-pinning idea and adds a pre-registered release rule, threshold and paired re-test for vendor refreshes."}, {"to": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest", "rel": "extends", "why": "A builds on B’s trigger-based re-audit idea by adding a pre-registered release rule, frozen set, paired re-test, and triage thresholds."}]
 ---
 
 # A vendor refresh is a pre-registered re-audit trigger, not a new baseline
@@ -26,3 +27,10 @@ The pinning discipline comes from [[a-judge-gate-must-treat-a-provider-refresh-a
 ## What this builds on
 
 - [[a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument|A judge gate must treat a provider refresh as a new instrument]]
+
+## How it relates
+
+- Extends [[judge-validation-is-a-recurring-per-change-gate-not-a-launch-check|Judge validation is a recurring per-change gate plus a drift loop, not a launch check]]: A builds on B’s recurring judge-validation gate and adds a vendor-refresh-specific pre-registered re-audit trigger, frozen set, paired re-test, and release rule.
+- Extends [[a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic|A calibrated judge needs a golden set that refreshes with production traffic]]: A builds on B's judge-calibration/refresh concern and adds a pre-registered release rule, frozen paired re-test, and separate average/critical-failure reading.
+- Extends [[agent-observability-is-a-lifecycle-not-a-dashboard|Agent observability is a lifecycle, not a dashboard]]: A builds on the gate/judge-pinning idea and adds a pre-registered release rule, threshold and paired re-test for vendor refreshes.
+- Extends [[frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest|Trigger-based re-audits, not calendar re-checks, keep judges honest]]: A builds on B’s trigger-based re-audit idea by adding a pre-registered release rule, frozen set, paired re-test, and triage thresholds.

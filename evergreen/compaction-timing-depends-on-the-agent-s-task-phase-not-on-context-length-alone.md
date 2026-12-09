@@ -7,6 +7,7 @@ inputs: ["notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-
 provenance_urls: ["https://autocompact.github.io/", "https://www.ahood.dev/blog/model-managed-context-compaction", "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools", "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents", "https://addyosmani.com/blog/ai-coding-workflow/", "https://blog.anthropic.com/building-effective-agents"]
 refutation_status: "untested"
 answers_questions: ["Does the measured-compaction-timing approach transfer to very large context windows or long-horizon agent loops?"]
+links: [{"to": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers", "rel": "extends", "why": "B builds on A’s harness/serving division by adding a phase-dependent, learned compaction-timing policy rather than a fixed per-model threshold."}]
 ---
 
 # Compaction timing depends on the agent's task phase, not on context length alone
@@ -28,3 +29,7 @@ Measure tau and compression per model, then teach the agent to compact at phase 
 ## What this builds on
 
 - [[compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger|Compaction timing is a per-model measurement, not a fixed harness trigger]]
+
+## How it relates
+
+- Extends [[compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers|Compaction keeps stable state cached at both the serving and harness layers]]: B builds on A’s harness/serving division by adding a phase-dependent, learned compaction-timing policy rather than a fixed per-model threshold.

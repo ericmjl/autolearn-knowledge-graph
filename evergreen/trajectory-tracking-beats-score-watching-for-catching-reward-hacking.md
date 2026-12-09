@@ -7,7 +7,7 @@ inputs: ["notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-
 provenance_urls: ["https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What do practitioners do to detect and measure proxy-vs-true reward divergence in agentic systems before scaling?"]
-links: [{"to": "growing-capability-makes-proxy-rewards-less-reliable", "rel": "extends", "why": "Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability)."}]
+links: [{"to": "growing-capability-makes-proxy-rewards-less-reliable", "rel": "extends", "why": "Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability)."}, {"to": "a-monitoring-promise-is-only-as-strong-as-its-capture", "rel": "extends", "why": "Note B adds an operational mechanism/scope for detecting proxy-vs-true divergence that goes beyond Note A’s caution that the synthetic-training premise remains unverified."}, {"to": "false-success-needs-a-witness-the-agent-cannot-author", "rel": "extends", "why": "B builds on A’s measurement-gap/outside-witness concern by adding a concrete trajectory-tracking mechanism and operational recipe."}]
 ---
 
 # Trajectory-tracking beats score-watching for catching reward hacking
@@ -33,3 +33,5 @@ Test evals by trajectory, not just by score. Run a judge-blind detector over ear
 ## How it relates
 
 - Extends [[growing-capability-makes-proxy-rewards-less-reliable|Growing capability makes proxy rewards less reliable]]: Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability).
+- Extends [[a-monitoring-promise-is-only-as-strong-as-its-capture|A monitoring promise is only as strong as its capture]]: Note B adds an operational mechanism/scope for detecting proxy-vs-true divergence that goes beyond Note A’s caution that the synthetic-training premise remains unverified.
+- Extends [[false-success-needs-a-witness-the-agent-cannot-author|False success needs a witness the agent cannot author]]: B builds on A’s measurement-gap/outside-witness concern by adding a concrete trajectory-tracking mechanism and operational recipe.

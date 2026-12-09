@@ -7,7 +7,7 @@ inputs: ["notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autorese
 provenance_urls: ["https://facebookresearch.github.io/RAM/blogs/hackbench/", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["How does trajectory-based reward hacking detection hold up in production multi-turn agent sessions, where rollouts are long, partial, and proxies drift?"]
-links: [{"to": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking", "rel": "extends", "why": "A builds on B’s trajectory-tracking claim by adding the localization/reliability ceiling and the need for multiple independent detectors."}]
+links: [{"to": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking", "rel": "extends", "why": "A builds on B’s trajectory-tracking claim by adding the localization/reliability ceiling and the need for multiple independent detectors."}, {"to": "a-monitoring-promise-is-only-as-strong-as-its-capture", "rel": "supports", "why": "B gives independent evidence that monitors are limited and not sufficient, supporting A's caution that the synthetic-training premise remains unverified."}]
 ---
 
 # Trajectory monitors catch hack presence but localize it poorly in long rollouts
@@ -33,3 +33,4 @@ Test evals by trajectory, but budget for the fact that precision-localizing moni
 ## How it relates
 
 - Extends [[trajectory-tracking-beats-score-watching-for-catching-reward-hacking|Trajectory-tracking beats score-watching for catching reward hacking]]: A builds on B’s trajectory-tracking claim by adding the localization/reliability ceiling and the need for multiple independent detectors.
+- Supports [[a-monitoring-promise-is-only-as-strong-as-its-capture|A monitoring promise is only as strong as its capture]]: B gives independent evidence that monitors are limited and not sufficient, supporting A's caution that the synthetic-training premise remains unverified.

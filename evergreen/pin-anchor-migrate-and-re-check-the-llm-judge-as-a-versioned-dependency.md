@@ -7,6 +7,7 @@ inputs: ["notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastru
 provenance_urls: ["https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["How stale can human-label calibration sets be, and what refreshes them?"]
+links: [{"to": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports", "rel": "extends", "why": "B builds on the calibrated-judge synthesis and adds the versioned-dependency management layer: pinning, anchor sets, migration mapping and re-checking."}]
 ---
 
 # Pin, anchor, migrate and re-check the LLM judge as a versioned dependency
@@ -28,3 +29,7 @@ Start with the audit on the most-watched dashboard: which exact judge version pr
 ## What this builds on
 
 - [[calibrated-judges-not-trusted-ones-keep-evaluation-honest|Judges need calibration against human labels and re-calibration after upgrades]]
+
+## How it relates
+
+- Extends [[a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports|A calibrated judge gates only the decisions its measured precision supports]]: B builds on the calibrated-judge synthesis and adds the versioned-dependency management layer: pinning, anchor sets, migration mapping and re-checking.

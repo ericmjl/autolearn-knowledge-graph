@@ -7,7 +7,7 @@ inputs: ["notes-on-detecting-misbehavior-in-frontier-reasoning-models", "traject
 provenance_urls: ["https://openai.com/index/chain-of-thought-monitoring/", "https://facebookresearch.github.io/RAM/blogs/hackbench/", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["What is the cheapest reliable way to give a monitoring stack multiple independent detectors for reward hacking detection?"]
-links: [{"to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts", "rel": "extends", "why": "Note A builds on Note B’s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint."}]
+links: [{"to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts", "rel": "extends", "why": "Note A builds on Note B’s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint."}, {"to": "aggregate-checkpoint-metrics-hide-localized-reward-hacking", "rel": "supports", "why": "Note B independently corroborates Note A’s claim that presence detection and exact localization are separate problems, while adding a different mechanism/scope rather than making the identical claim."}]
 ---
 
 # Chain-of-thought monitoring catches hack presence, but training against it hides the intent
@@ -31,3 +31,4 @@ The practical recipe: add a simple LLM CoT monitor as a second detector next to 
 ## How it relates
 
 - Extends [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: Note A builds on Note B’s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint.
+- Supports [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]: Note B independently corroborates Note A’s claim that presence detection and exact localization are separate problems, while adding a different mechanism/scope rather than making the identical claim.

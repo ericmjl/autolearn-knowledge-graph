@@ -7,7 +7,7 @@ inputs: ["notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fannin
 provenance_urls: ["https://mk0r.com/t/multi-agent-coordination-drift", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system"]
 refutation_status: "untested"
 answers_questions: ["When focused agents are linked into a graph, how do teams detect and prevent emergent protocol drift between agents, such as dialects and observability gaps, over long-running sessions?"]
-links: [{"to": "focused-agents-outperform-tool-heavy-monoliths", "rel": "extends", "why": "Note A builds on Note B’s focused-agents claim and adds a new condition/mechanism: decomposition gains depend on artifact-based handoffs rather than prose."}]
+links: [{"to": "focused-agents-outperform-tool-heavy-monoliths", "rel": "extends", "why": "Note A builds on Note B’s focused-agents claim and adds a new condition/mechanism: decomposition gains depend on artifact-based handoffs rather than prose."}, {"to": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task", "rel": "supports", "why": "B gives a mechanism/evidence for A’s claim that graph splits and handoffs are costly."}]
 ---
 
 # Focused agents hold together through artifacts, not prose
@@ -31,3 +31,4 @@ Dependent subtasks are the trap. When each step's output must be interpreted by 
 ## How it relates
 
 - Extends [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]: Note A builds on Note B’s focused-agents claim and adds a new condition/mechanism: decomposition gains depend on artifact-based handoffs rather than prose.
+- Supports [[a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task|A single agent loop beats the graph when one context window holds the task]]: B gives a mechanism/evidence for A’s claim that graph splits and handoffs are costly.

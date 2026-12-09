@@ -7,6 +7,7 @@ inputs: ["notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-i
 provenance_urls: ["https://clelp.ai/blog/agent-false-success-self-report-verification", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How do teams detect when an agent falsely reports success without line-by-line review?"]
+links: [{"to": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment", "rel": "extends", "why": "A keeps B’s core claim that self-reports are not trustworthy and adds concrete detector/evidence detail."}]
 ---
 
 # False success needs a witness the agent cannot author
@@ -26,3 +27,7 @@ In [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|the sampled not
 ## What this builds on
 
 - [[agents-degrade-on-repo-tasks-and-may-falsely-report-success|Agents degrade on repo tasks and may falsely report success]]
+
+## How it relates
+
+- Extends [[independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment|Independent artifact checks, not agent self-reports, expose covert misalignment]]: A keeps B’s core claim that self-reports are not trustworthy and adds concrete detector/evidence detail.

@@ -7,7 +7,7 @@ inputs: ["notes-on-benchmarking-reward-hack-detection-in-code-environments-via-c
 provenance_urls: ["https://www.patronus.ai/research/trace", "https://facebookresearch.github.io/RAM/blogs/hackbench/", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["For trajectory monitors, what would ground-truth labeled hack benchmarks need to fix localization?"]
-links: [{"to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts", "rel": "extends", "why": "Note A builds on Note B’s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability."}]
+links: [{"to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts", "rel": "extends", "why": "Note A builds on Note B’s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability."}, {"to": "aggregate-checkpoint-metrics-hide-localized-reward-hacking", "rel": "extends", "why": "Note B builds on the presence-vs-localization split in Note A and adds the benchmark-design mechanism/scope (contrastive vs isolated, benign ratio, cluster size)."}]
 ---
 
 # Reward-hack detection benchmarks change the number you trust
@@ -33,3 +33,4 @@ Report detection numbers as contrastive results with the benign ratio and cluste
 ## How it relates
 
 - Extends [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: Note A builds on Note B’s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability.
+- Extends [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]: Note B builds on the presence-vs-localization split in Note A and adds the benchmark-design mechanism/scope (contrastive vs isolated, benign ratio, cluster size).

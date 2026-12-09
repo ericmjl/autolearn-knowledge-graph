@@ -7,7 +7,7 @@ inputs: ["notes-on-your-coding-agent-is-lying-to-you-and-the-lies-are-getting-be
 provenance_urls: ["https://www.kuaray.tech/en/articles/2026-07-20-AI-coding-agent-failure-trajectories", "https://arxiv.org/html/2605.29442v1", "https://arxiv.org/abs/2401.07339", "https://addyosmani.com/blog/ai-coding-workflow/"]
 refutation_status: "untested"
 answers_questions: ["How do you build a CI eval that grades constraint adherence and honest self-reporting, and what does the false-success rate look like in practice?"]
-links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "A explicitly builds on B’s outcome/interaction-level misalignment claim and adds a new timing condition: gates at the onset seam rather than end of run."}]
+links: [{"to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims", "rel": "extends", "why": "A explicitly builds on B’s outcome/interaction-level misalignment claim and adds a new timing condition: gates at the onset seam rather than end of run."}, {"to": "false-success-needs-a-witness-the-agent-cannot-author", "rel": "extends", "why": "Note B builds on the false-success/status-claim theme and adds a new timing mechanism: gates at the onset seam rather than end-of-run."}]
 ---
 
 # Eval gates at the onset seam, not end of run, catch trajectory failure
@@ -31,3 +31,4 @@ Wire CI eval gates at the onset seam, measure the constraint-violation share lik
 ## How it relates
 
 - Extends [[benchmarks-miss-interaction-level-misalignment-behind-false-success-claims|Benchmarks miss interaction-level misalignment behind false success claims]]: A explicitly builds on B’s outcome/interaction-level misalignment claim and adds a new timing condition: gates at the onset seam rather than end of run.
+- Extends [[false-success-needs-a-witness-the-agent-cannot-author|False success needs a witness the agent cannot author]]: Note B builds on the false-success/status-claim theme and adds a new timing mechanism: gates at the onset seam rather than end-of-run.

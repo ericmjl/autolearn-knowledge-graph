@@ -7,6 +7,7 @@ inputs: ["notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-coll
 provenance_urls: ["https://arxiv.org/html/2606.03238", "https://facebookresearch.github.io/RAM/blogs/hackbench/", "https://arxiv.org/html/2606.04923v3", "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/", "https://addyo.substack.com/p/agentic-verification", "https://hamel.dev/blog/posts/evals/", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history", "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock", "https://arxiv.org/html/2605.29442v1", "https://addyosmani.com/blog/ai-coding-workflow/", "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/", "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["Can multiple independent detectors combined with checkpointed review close the localization gap in long-rollout hack detection?"]
+links: [{"to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts", "rel": "extends", "why": "Note A builds on Note B's trajectory-monitor ceiling and adds aggregate-checkpoint/localized-hacking structure, second-judge channels, and early-warning triage."}, {"to": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors", "rel": "supports", "why": "Each note independently evidences that pooled/aggregate reward-hacking signals hide localized or hard-slice failures."}]
 ---
 
 # Aggregate checkpoint metrics hide localized reward hacking
@@ -27,3 +28,8 @@ Neither [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long
 
 - [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]
 - [[pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency|Pin, anchor, migrate and re-check the LLM judge as a versioned dependency]]
+
+## How it relates
+
+- Extends [[trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts|Trajectory monitors catch hack presence but localize it poorly in long rollouts]]: Note A builds on Note B's trajectory-monitor ceiling and adds aggregate-checkpoint/localized-hacking structure, second-judge channels, and early-warning triage.
+- Supports [[source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors|Source-stratified validation exposes the false-positive gap in reward-hacking monitors]]: Each note independently evidences that pooled/aggregate reward-hacking signals hide localized or hard-slice failures.

@@ -7,6 +7,7 @@ inputs: ["notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-enginee
 provenance_urls: ["https://arxiv.org/html/2604.16790", "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format", "https://arxiv.org/html/2604.22891v4", "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation", "https://en.wikipedia.org/wiki/Retrieval-augmented_generation", "https://en.wikipedia.org/wiki/Large_language_model"]
 refutation_status: "untested"
 answers_questions: ["What does the judge bias audit protocol look like for long-form generation tasks, where there is no A/B pair to length-control or swap?"]
+links: [{"to": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration", "rel": "supports", "why": "A independently shows that accuracy over answered items hides missing verdicts and hidden consistency failures, supporting B’s claim that judges need repeated validation rather than one-time calibration."}, {"to": "an-llm-judge-advises-while-deterministic-checks-decide", "rel": "supports", "why": "Both notes independently evidence that judge-only accuracy is insufficient and that deterministic/mechanical checks must gate or override the judge."}]
 ---
 
 # Code judge audits need answer rate and repeatability, not accuracy alone
@@ -28,3 +29,8 @@ A/B swap checks do not exist for long-form generation, and the controls do not t
 ## What this builds on
 
 - [[judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument|Judge bias audits convert a biased oracle into a calibrated instrument]]
+
+## How it relates
+
+- Supports [[claim-level-judges-need-repeated-re-validation-not-one-time-calibration|Claim-level judges need repeated re-validation, not one-time calibration]]: A independently shows that accuracy over answered items hides missing verdicts and hidden consistency failures, supporting B’s claim that judges need repeated validation rather than one-time calibration.
+- Supports [[an-llm-judge-advises-while-deterministic-checks-decide|An LLM judge advises while deterministic checks decide]]: Both notes independently evidence that judge-only accuracy is insufficient and that deterministic/mechanical checks must gate or override the judge.

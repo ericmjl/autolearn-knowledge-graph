@@ -7,7 +7,7 @@ inputs: ["notes-on-the-agent-access-model", "egress-allowlists-must-be-read-just
 provenance_urls: ["https://blog.cloudflare.com/the-agent-access-model", "https://workos.com/blog/agent-sandbox-egress-defaults", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["How do agent frameworks enforce per-agent credentials and default-deny tool maps at the tool boundary today?"]
-links: [{"to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials", "rel": "extends", "why": "Note A builds on Note B’s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet."}]
+links: [{"to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials", "rel": "extends", "why": "Note A builds on Note B’s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet."}, {"to": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session", "rel": "extends", "why": "Note B builds on Note A’s allowlist/per-agent-credential pairing and adds the mechanism underneath it (task-scoped credentials, harness/network enforcement, Trust Ratchet)."}]
 ---
 
 # Short-lived task-scoped credentials beat standing keys at the tool boundary
@@ -33,3 +33,4 @@ Start with one bounded agent that touches a system of record, replace standing k
 ## How it relates
 
 - Extends [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]]: Note A builds on Note B’s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet.
+- Extends [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]: Note B builds on Note A’s allowlist/per-agent-credential pairing and adds the mechanism underneath it (task-scoped credentials, harness/network enforcement, Trust Ratchet).

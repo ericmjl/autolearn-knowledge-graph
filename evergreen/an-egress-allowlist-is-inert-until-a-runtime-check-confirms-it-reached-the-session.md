@@ -7,6 +7,7 @@ inputs: ["notes-on-the-enterprise-guide-to-securing-coding-agents", "egress-allo
 provenance_urls: ["https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents", "https://workos.com/blog/agent-sandbox-egress-defaults", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["Who verifies that an egress allowlist is actually read and applied in production agent deployments, and what tooling automates that check?"]
+links: [{"to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials", "rel": "extends", "why": "Note A builds on Note B’s allowlist/per-agent-credentials pairing by adding the runtime-check/precedence mechanism and pilot verification."}, {"to": "egress-control-is-the-boundary-that-makes-unattended-sandboxes-real", "rel": "extends", "why": "Note A builds on Note B's egress-control claim by adding a runtime-verification condition and precedence mechanism."}, {"to": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox", "rel": "extends", "why": "A builds on B’s containment/egress point by adding the specific condition that an egress allowlist must be verified at runtime and in logs, not trusted from the file."}]
 ---
 
 # An egress allowlist is inert until a runtime check confirms it reached the session
@@ -28,3 +29,9 @@ Builders should write down which route delivers settings, verify the session's s
 ## What this builds on
 
 - [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]]
+
+## How it relates
+
+- Extends [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]]: Note A builds on Note B’s allowlist/per-agent-credentials pairing by adding the runtime-check/precedence mechanism and pilot verification.
+- Extends [[egress-control-is-the-boundary-that-makes-unattended-sandboxes-real|Egress control is the boundary that makes unattended sandboxes real]]: Note A builds on Note B's egress-control claim by adding a runtime-verification condition and precedence mechanism.
+- Extends [[safety-classifiers-fail-unattended-agents-need-a-real-sandbox|Safety classifiers fail; unattended agents need a real sandbox]]: A builds on B’s containment/egress point by adding the specific condition that an egress allowlist must be verified at runtime and in logs, not trusted from the file.

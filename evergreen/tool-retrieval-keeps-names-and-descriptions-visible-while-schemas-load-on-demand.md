@@ -7,6 +7,7 @@ inputs: ["notes-on-introducing-tool-retrieval-in-the-gemini-api", "tool-definiti
 provenance_urls: ["https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/", "https://www.anthropic.com/research/advanced-tool-use", "https://blog.anthropic.com/building-effective-agents", "https://arxiv.org/abs/2401.07339"]
 refutation_status: "untested"
 answers_questions: ["Does tool retrieval (Tool Search Tool) hold up as the catalog grows, and what breaks first, discovery recall or parameter correctness?"]
+links: [{"to": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery", "rel": "extends", "why": "Note B builds on Note A’s client-executed/discovery boundary and adds a concrete mechanism and scope: in-app lookup, one round trip per search, and mid-conversation tool exposure."}]
 ---
 
 # Tool retrieval keeps names and descriptions visible while schemas load on demand
@@ -28,3 +29,7 @@ Keep the most-used tools loaded up front and defer the long tail. Treat names an
 ## What this builds on
 
 - [[tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation|Tool definitions are a three-layer problem: discovery, execution, and invocation]]
+
+## How it relates
+
+- Extends [[hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery|Hosted mode for known inventories, client-executed for state-dependent discovery]]: Note B builds on Note A’s client-executed/discovery boundary and adds a concrete mechanism and scope: in-app lookup, one round trip per search, and mid-conversation tool exposure.

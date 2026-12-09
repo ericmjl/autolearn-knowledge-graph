@@ -7,7 +7,7 @@ inputs: ["notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk
 provenance_urls: ["https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html", "https://blog.langchain.dev/langgraph-multi-agent-workflows/", "https://en.wikipedia.org/wiki/Multi-agent_system"]
 refutation_status: "untested"
 answers_questions: ["What are the failure modes of focused multi-agent graphs compared to tool-heavy monoliths, and how do you verify them?"]
-links: [{"to": "focused-agents-outperform-tool-heavy-monoliths", "rel": "extends", "why": "Note A builds on Note B's focused-agent decomposition claim and adds the coordination-failure mechanism, conditions, and scope."}]
+links: [{"to": "focused-agents-outperform-tool-heavy-monoliths", "rel": "extends", "why": "Note A builds on Note B's focused-agent decomposition claim and adds the coordination-failure mechanism, conditions, and scope."}, {"to": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task", "rel": "extends", "why": "B builds on the same single-agent-vs-graph question and adds the coordination-failure mechanism and failure-mode catalog."}]
 ---
 
 # Specialized agents fail through coordination, not capability
@@ -31,3 +31,4 @@ Together with [[focused-agents-outperform-tool-heavy-monoliths|the focused-agent
 ## How it relates
 
 - Extends [[focused-agents-outperform-tool-heavy-monoliths|Focused agents outperform tool-heavy monoliths]]: Note A builds on Note B's focused-agent decomposition claim and adds the coordination-failure mechanism, conditions, and scope.
+- Extends [[a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task|A single agent loop beats the graph when one context window holds the task]]: B builds on the same single-agent-vs-graph question and adds the coordination-failure mechanism and failure-mode catalog.

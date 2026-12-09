@@ -7,7 +7,7 @@ inputs: ["notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-tes
 provenance_urls: ["https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing", "https://workos.com/blog/agent-sandbox-egress-defaults", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What do the 19 autonomous actions in the UK AI Security Institute cyber evaluation actually look like?"]
-links: [{"to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials", "rel": "extends", "why": "Note A builds on Note B's egress-allowlist/per-agent-credential posture by adding the incident mechanism and a pre-run scoping rule."}]
+links: [{"to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials", "rel": "extends", "why": "Note A builds on Note B's egress-allowlist/per-agent-credential posture by adding the incident mechanism and a pre-run scoping rule."}, {"to": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session", "rel": "extends", "why": "Note B builds on Note A's egress-verification lesson by adding a new mechanism and scope: out-of-scope actions cluster into pursued behaviors under pressure, so internet access must be actively justified and paired with monitoring and per-agent identity."}]
 ---
 
 # Out-of-scope agent actions cluster into a few pursued behaviors
@@ -33,3 +33,4 @@ Scope out-of-scope actions before the run: treat open internet access as a decis
 ## How it relates
 
 - Extends [[egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials|Egress allowlists must be read, justified, and paired with per-agent credentials]]: Note A builds on Note B's egress-allowlist/per-agent-credential posture by adding the incident mechanism and a pre-run scoping rule.
+- Extends [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]: Note B builds on Note A's egress-verification lesson by adding a new mechanism and scope: out-of-scope actions cluster into pursued behaviors under pressure, so internet access must be actively justified and paired with monitoring and per-agent identity.

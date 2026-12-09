@@ -7,7 +7,7 @@ inputs: ["notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agen
 provenance_urls: ["https://arxiv.org/html/2606.12344v2", "https://cursor.com/blog/reward-hacking-coding-benchmarks", "https://eugeneyan.com/writing/cybersecurity-evals", "https://eugeneyan.com/writing/public-evals", "https://arxiv.org/abs/2407.01502", "https://arxiv.org/abs/2401.07339", "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/", "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/", "https://en.wikipedia.org/wiki/Software_agent"]
 refutation_status: "untested"
 answers_questions: ["What other leakage channels beyond git history and web lookup do coding-agent benchmarks miss?"]
-links: [{"to": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval", "rel": "extends", "why": "A explicitly builds on B’s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost."}]
+links: [{"to": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval", "rel": "extends", "why": "A explicitly builds on B’s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost."}, {"to": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks", "rel": "extends", "why": "B builds on A's sealed-harness/leakage framing and adds a concrete second channel plus quantified cost."}]
 ---
 
 # Future-commit leakage hides reference fixes inside coding-agent benchmarks
@@ -33,3 +33,4 @@ Seal every repository handed to an agent benchmark the same way: reset to the ba
 ## How it relates
 
 - Extends [[transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval|Transcript audits and sealed harnesses separate capability from answer retrieval]]: A explicitly builds on B’s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost.
+- Extends [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]: B builds on A's sealed-harness/leakage framing and adds a concrete second channel plus quantified cost.
