@@ -2533,6 +2533,13 @@
   "publication": "workos.com",
   "date": "2026-09-15"
  },
+ "when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and": {
+  "title": "When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark",
+  "url": "https://www.alphaxiv.org/abs/2610.16067",
+  "authors": "Junjie Chen",
+  "publication": "Alphaxiv",
+  "date": "2026-11-26"
+ },
  "when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety": {
   "title": "When Debate Amplifies Risk: Social-Bias Vulnerabilities in Multi-Agent Safety DeliberationThanks: Preprint. Under review.",
   "url": "https://arxiv.org/html/2611.04289v1",
