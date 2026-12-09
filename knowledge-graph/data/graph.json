@@ -23190,6 +23190,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift.md"
+    },
+    {
+      "id": "raw-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "type": "RawArticle",
+      "label": "MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It",
+      "title": "MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It",
+      "url": "https://www.codersarts.com/post/mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "hash_sha256": "3475209d48b01bb4",
+      "fetched_at": "2026-12-09T21:02:57Z",
+      "fetch_status": "ok",
+      "domain": "www.codersarts.com",
+      "path": "raw/mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it.md",
+      "created_at": "2026-12-09T21:18:49Z"
+    },
+    {
+      "id": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "type": "SourceNote",
+      "label": "Notes on: MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It",
+      "title": "Notes on: MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It",
+      "raw": "mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "url": "https://www.codersarts.com/post/mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "created_at": "2026-12-09T21:03:54Z",
+      "updated_at": "2026-12-09T21:03:54Z",
+      "path": "source-notes/notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it.md"
+    },
+    {
+      "id": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "type": "EvergreenNote",
+      "label": "Count tokens by category and per tool to catch context bloat early",
+      "title": "Count tokens by category and per tool to catch context bloat early",
+      "slug": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "inputs": [
+        "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+        "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+      ],
+      "provenance_urls": [
+        "https://www.codersarts.com/post/mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+        "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+        "https://www.ideabosque.com/library/multi-agent-systems-coordination-patterns-failure-modes/",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-09T21:14:59Z",
+      "updated_at": "2026-12-09T21:14:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/count-tokens-by-category-and-per-tool-to-catch-context-bloat-early.md"
     }
   ],
   "edges": [
@@ -35216,6 +35264,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "raw-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-measuring-and-improving-coding-audit-realism-with-deployment-resources",
       "target": "raw-measuring-and-improving-coding-audit-realism-with-deployment-resources"
     },
@@ -37790,6 +37843,16 @@
       "target": "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals",
       "why": "A builds on B's complement claim and adds the escalation-band/cascade mechanism and evidence.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
     },
     {
       "type": "SYNTHESIZES",
@@ -42191,6 +42254,62 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
