@@ -23103,6 +23103,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal.md"
+    },
+    {
+      "id": "raw-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough",
+      "type": "RawArticle",
+      "label": "Your LLM Judge's Secret Drift: Why 80% Agreement Isn't Enough",
+      "title": "Your LLM Judge's Secret Drift: Why 80% Agreement Isn't Enough",
+      "url": "https://www.khetwal.com/blog/your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough",
+      "hash_sha256": "630b1423578554a1",
+      "fetched_at": "2026-12-09T19:03:28Z",
+      "fetch_status": "ok",
+      "domain": "www.khetwal.com",
+      "path": "raw/your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough.md",
+      "created_at": "2026-12-09T19:17:13Z"
+    },
+    {
+      "id": "notes-on-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough",
+      "type": "SourceNote",
+      "label": "Notes on: Your LLM Judge's Secret Drift: Why 80% Agreement Isn't Enough",
+      "title": "Notes on: Your LLM Judge's Secret Drift: Why 80% Agreement Isn't Enough",
+      "raw": "your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough",
+      "url": "https://www.khetwal.com/blog/your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough",
+      "created_at": "2026-12-09T19:04:17Z",
+      "updated_at": "2026-12-09T19:04:17Z",
+      "path": "source-notes/notes-on-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough.md"
     }
   ],
   "edges": [
@@ -35996,6 +36020,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
       "target": "raw-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough",
+      "target": "raw-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough"
     },
     {
       "type": "SUMMARIZES",

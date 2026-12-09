@@ -169,6 +169,7 @@
 - [[notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration|Building Human-Adjudicated Gold Sets for LLM Judge Calibration]]
 - [[notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs|GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.]]
 - [[notes-on-adversarial-code-review-what-the-term-leaves-out|Adversarial code review: what the term leaves out]]
+- [[notes-on-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough|Your LLM Judge's Secret Drift: Why 80% Agreement Isn't Enough]]
 
 ## Notes
 
