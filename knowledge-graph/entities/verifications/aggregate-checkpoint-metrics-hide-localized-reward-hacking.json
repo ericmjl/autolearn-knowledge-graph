@@ -1,0 +1,54 @@
+{
+ "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1074,
+ "completion_tokens": 1578,
+ "reasoning_tokens": 1362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.6,
+ "completion_tokens_all": 1578,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pre-state features",
+   "relation": "measured_by",
+   "target": "ROC-AUC",
+   "verdict": "supported",
+   "reason": "Quote explicitly says pre-state features reach ROC-AUC 0.821."
+  },
+  {
+   "id": 1,
+   "source": "frontier monitor",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote states the frontier monitor is at 64.88 F1."
+  },
+  {
+   "id": 2,
+   "source": "anchor judge",
+   "relation": "contrasts_with",
+   "target": "comparison judge",
+   "verdict": "supported",
+   "reason": "Quote sets anchor and comparison judges with distinct roles/diagnostics."
+  },
+  {
+   "id": 3,
+   "source": "triage",
+   "relation": "depends_on",
+   "target": "pre-state features",
+   "verdict": "co_mention",
+   "reason": "Features and triage are mentioned together, but dependency is not explicitly asserted."
+  },
+  {
+   "id": 4,
+   "source": "triage",
+   "relation": "depends_on",
+   "target": "multi-judge review",
+   "verdict": "wrong_type",
+   "reason": "Quote says triage routes to multi-judge review, closer to uses than depends_on."
+  }
+ ]
+}

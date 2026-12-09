@@ -31131,6 +31131,78 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "localized-reward-hacking": {
+   "name": "localized reward hacking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ppo": {
+   "name": "PPO",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-state-features": {
+   "name": "pre-state features",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frontier-monitor": {
+   "name": "frontier monitor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-judge": {
+   "name": "anchor judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "comparison-judge": {
+   "name": "comparison judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-judge-review": {
+   "name": "multi-judge review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-disagreement": {
+   "name": "judge disagreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "up-ppo": {
+   "name": "UP-PPO",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-state-only-logistic-model": {
+   "name": "pre-state-only logistic model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-forest": {
+   "name": "random forest",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "when-rlhf-fails": {
+   "name": "When RLHF Fails",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -44466,6 +44538,46 @@
    "string": 0.786,
    "cosine": 0.814,
    "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "localized reward hacking",
+   "b": "reward hacking",
+   "b_id": "reward-hacking",
+   "string": 0.737,
+   "cosine": 0.873,
+   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frontier monitor",
+   "b": "runtime monitor",
+   "b_id": "runtime-monitor",
+   "string": 0.839,
+   "cosine": 0.751,
+   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "multi-judge review",
+   "b": "multi-judge ensembles",
+   "b_id": "multi-judge-ensembles",
+   "string": 0.737,
+   "cosine": 0.876,
+   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge disagreement",
+   "b": "inter-judge agreement patterns",
+   "b_id": "inter-judge-agreement-patterns",
+   "string": 0.769,
+   "cosine": 0.774,
+   "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 991,
+ "completion_tokens": 759,
+ "reasoning_tokens": 629,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.6,
+ "completion_tokens_all": 759,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "UP-PPO",
+   "relation": "improves_on",
+   "target": "PPO",
+   "verdict": "supported",
+   "reason": "UP-PPO shows lower reward hacking than Aggressive PPO."
+  },
+  {
+   "id": 1,
+   "source": "pre-state-only logistic model",
+   "relation": "measured_by",
+   "target": "ROC-AUC",
+   "verdict": "supported",
+   "reason": "Quote states the model reaches ROC-AUC 0.821."
+  },
+  {
+   "id": 2,
+   "source": "random forest",
+   "relation": "measured_by",
+   "target": "ROC-AUC",
+   "verdict": "supported",
+   "reason": "Random forest is given 0.813 alongside ROC-AUC 0.821."
+  }
+ ]
+}

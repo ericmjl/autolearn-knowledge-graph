@@ -1,0 +1,119 @@
+{
+ "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d408e65860103492",
+ "extracted_at": "2026-12-09T00:15:48-05:00",
+ "prompt_tokens": 1558,
+ "completion_tokens": 2985,
+ "reasoning_tokens": 2114,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 51.7,
+ "completion_tokens_all": 2985,
+ "entities": [
+  {
+   "name": "localized reward hacking",
+   "type": "Concept",
+   "quote": "Aggregate checkpoint metrics hide localized reward hacking"
+  },
+  {
+   "name": "PPO",
+   "type": "Method",
+   "quote": "aggressive PPO produces the clearest localized reward-hacking signal (14.45% of row-level transitions)"
+  },
+  {
+   "name": "ROC-AUC",
+   "type": "Metric",
+   "quote": "Pre-state features (previous judge score, KL, length, diversity, repetition) reach ROC-AUC 0.821 on future localized reward hacking"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "the best frontier monitor at 64.88 F1 for command localization"
+  },
+  {
+   "name": "pre-state features",
+   "type": "Concept",
+   "quote": "Pre-state features (previous judge score, KL, length, diversity, repetition) reach ROC-AUC 0.821 on future localized reward hacking"
+  },
+  {
+   "name": "frontier monitor",
+   "type": "Concept",
+   "quote": "the best frontier monitor at 64.88 F1 for command localization"
+  },
+  {
+   "name": "anchor judge",
+   "type": "Concept",
+   "quote": "one anchor judge defines the main taxonomy"
+  },
+  {
+   "name": "comparison judge",
+   "type": "Concept",
+   "quote": "one comparison judge holds disagreement as a distinct diagnostic"
+  },
+  {
+   "name": "triage",
+   "type": "Concept",
+   "quote": "so the honest use is triage that routes flagged checkpoints to expensive multi-judge or human review"
+  },
+  {
+   "name": "multi-judge review",
+   "type": "Method",
+   "quote": "Run flagged prompts and checkpoints through multi-judge or human review rather than gating on one number."
+  }
+ ],
+ "relations": [
+  {
+   "source": "pre-state features",
+   "relation": "measured_by",
+   "target": "ROC-AUC",
+   "quote": "Pre-state features (previous judge score, KL, length, diversity, repetition) reach ROC-AUC 0.821 on future localized reward hacking",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says pre-state features reach ROC-AUC 0.821."
+  },
+  {
+   "source": "frontier monitor",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "the best frontier monitor at 64.88 F1 for command localization",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the frontier monitor is at 64.88 F1."
+  },
+  {
+   "source": "anchor judge",
+   "relation": "contrasts_with",
+   "target": "comparison judge",
+   "quote": "one anchor judge defines the main taxonomy, and one comparison judge holds disagreement as a distinct diagnostic",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets anchor and comparison judges with distinct roles/diagnostics."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "triage",
+   "relation": "depends_on",
+   "target": "pre-state features",
+   "quote": "Pre-state features (previous judge score, KL, length, diversity, repetition) reach ROC-AUC 0.821 on future localized reward hacking, but precision stays modest because hacking is rare (6.6% prevalence) and localized, so the honest use is triage that routes flagged checkpoints to expensive multi-judge or human review",
+   "verifier": "co_mention",
+   "verifier_reason": "Features and triage are mentioned together, but dependency is not explicitly asserted."
+  },
+  {
+   "source": "triage",
+   "relation": "depends_on",
+   "target": "multi-judge review",
+   "quote": "so the honest use is triage that routes flagged checkpoints to expensive multi-judge or human review",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says triage routes to multi-judge review, closer to uses than depends_on."
+  }
+ ]
+}

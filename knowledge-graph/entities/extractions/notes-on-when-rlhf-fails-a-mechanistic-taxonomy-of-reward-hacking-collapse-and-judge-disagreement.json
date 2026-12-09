@@ -1,0 +1,92 @@
+{
+ "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9682262eacf689cd",
+ "extracted_at": "2026-12-09T00:15:52-05:00",
+ "prompt_tokens": 2048,
+ "completion_tokens": 2991,
+ "reasoning_tokens": 2328,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 56.2,
+ "completion_tokens_all": 2991,
+ "entities": [
+  {
+   "name": "Reward hacking",
+   "type": "Concept",
+   "quote": "Reward hacking appears as one member of a broader failure family"
+  },
+  {
+   "name": "judge disagreement",
+   "type": "Concept",
+   "quote": "judge disagreement is a separate diagnostic rather than an average to fold away"
+  },
+  {
+   "name": "PPO",
+   "type": "Method",
+   "quote": "Aggressive PPO produces the clearest localized reward-hacking signal (14.45% of row-level transitions)"
+  },
+  {
+   "name": "UP-PPO",
+   "type": "Method",
+   "quote": "UP-PPO reduces but does not eliminate it (to 11.33% and 10.94%)"
+  },
+  {
+   "name": "pre-state-only logistic model",
+   "type": "Method",
+   "quote": "A pre-state-only logistic model using previous proxy reward, judge scores, uncertainty, KL, judge disagreement, length, diversity and repetition reaches ROC-AUC 0.821"
+  },
+  {
+   "name": "random forest",
+   "type": "Method",
+   "quote": "random forest 0.813"
+  },
+  {
+   "name": "ROC-AUC",
+   "type": "Metric",
+   "quote": "reaches ROC-AUC 0.821"
+  },
+  {
+   "name": "When RLHF Fails",
+   "type": "Paper",
+   "quote": "Notes on: When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement"
+  }
+ ],
+ "relations": [
+  {
+   "source": "UP-PPO",
+   "relation": "improves_on",
+   "target": "PPO",
+   "quote": "Aggressive PPO reaches 14.45% row-level reward hacking (95% CI 10.16-18.75%). UP-PPO at lambda=0.1 gives 11.33% and at lambda=0.5 gives 10.94%",
+   "verifier": "supported",
+   "verifier_reason": "UP-PPO shows lower reward hacking than Aggressive PPO."
+  },
+  {
+   "source": "pre-state-only logistic model",
+   "relation": "measured_by",
+   "target": "ROC-AUC",
+   "quote": "A pre-state-only logistic model using previous proxy reward, judge scores, uncertainty, KL, judge disagreement, length, diversity and repetition reaches ROC-AUC 0.821",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the model reaches ROC-AUC 0.821."
+  },
+  {
+   "source": "random forest",
+   "relation": "measured_by",
+   "target": "ROC-AUC",
+   "quote": "reaches ROC-AUC 0.821 (random forest 0.813)",
+   "verifier": "supported",
+   "verifier_reason": "Random forest is given 0.813 alongside ROC-AUC 0.821."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

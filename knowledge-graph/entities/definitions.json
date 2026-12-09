@@ -4261,6 +4261,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "anchor-judge": {
+   "evidence_quote": "one anchor judge defines the main taxonomy",
+   "generated_at": "2026-12-09T00:28:19-05:00",
+   "input_hash": "aad28273091d63c3",
+   "model": "inkling-2-mini",
+   "name": "anchor judge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking"
+   ],
+   "text": "An anchor judge is a judge channel that defines the main taxonomy.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states one anchor judge defines the main taxonomy; definition matches."
+  },
   "anchor-set": {
    "evidence_quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
    "generated_at": "2026-12-08T07:20:49-05:00",
@@ -12990,6 +13005,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as the knob setting the compaction trigger; lower compacts earlier, higher keeps more verbatim history."
+  },
+  "comparison-judge": {
+   "evidence_quote": "one comparison judge holds disagreement as a distinct diagnostic",
+   "generated_at": "2026-12-09T00:28:19-05:00",
+   "input_hash": "5db34198356459b8",
+   "model": "inkling-2-mini",
+   "name": "comparison judge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking"
+   ],
+   "text": "A comparison judge is a judge channel that holds disagreement as a distinct diagnostic.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states one comparison judge holds disagreement as a distinct diagnostic; definition matches."
   },
   "compensation-layer-regulator": {
    "evidence_quote": "the non-regression gate is a compensation-layer regulator, not a fidelity judge.",
@@ -24172,23 +24202,23 @@
   },
   "f1": {
    "evidence_quote": "Plain LLM and Dep-Aug LLMs post higher F1 scores but that metric is misleading.",
-   "generated_at": "2026-12-05T18:23:26-05:00",
-   "input_hash": "87c748351b273011",
+   "generated_at": "2026-12-09T00:27:39-05:00",
+   "input_hash": "c813f8ac765ee7c5",
    "model": "inkling-2-mini",
    "name": "F1",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
     "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
     "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
     "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests",
-    "notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path",
-    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
+    "notes-on-grasp-query-adaptive-graph-retrieval-framework-with-cross-attention-scoring-and-path"
    ],
-   "text": "F1 is a score used to compare models and classifiers, but it can be misleading when a model over-predicts a label: recall rises while precision stays low, hiding discrimination.",
+   "text": "F1 is a metric used to score model and judge performance, but it can be misleading: it is inflated by over-predicting a label while precision stays near 50%.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe F1 as a score comparing models/classifiers, noting it can be misleading when a model over-predicts a label (recall up, precision low)."
+   "verifier_reason": "Passages use F1 to score models/judges and state it is inflated by over-predicting a label while precision stays near 50%."
   },
   "f1-gap-check": {
    "generated_at": "2026-12-08T16:32:32-05:00",
@@ -27372,6 +27402,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe frontier models as expensive, kept as main agent/orchestrator, with cheaper models handling subtasks."
+  },
+  "frontier-monitor": {
+   "evidence_quote": "the best frontier monitor at 64.88 F1 for command localization",
+   "generated_at": "2026-12-09T00:28:19-05:00",
+   "input_hash": "c12ad272edd0ddd8",
+   "model": "inkling-2-mini",
+   "name": "frontier monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking"
+   ],
+   "text": "A frontier monitor is a monitor that catches reward-hacking presence but localizes it poorly; the best reaches 64.88 F1 for command localization.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says monitors catch hack presence but localize poorly, best frontier monitor at 64.88 F1 for command localization."
   },
   "frontier-risk-report": {
    "generated_at": "2026-12-05T04:29:11-05:00",
@@ -36765,6 +36810,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly says to measure judge cost per interaction before choosing an eval stack."
   },
+  "judge-disagreement": {
+   "evidence_quote": "judge disagreement is a separate diagnostic rather than an average to fold away",
+   "generated_at": "2026-12-09T00:28:19-05:00",
+   "input_hash": "5e3bdf479337277f",
+   "model": "inkling-2-mini",
+   "name": "judge disagreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+   ],
+   "text": "Judge disagreement is a separate diagnostic in the failure family, not an average to fold away.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says judge disagreement is a separate diagnostic rather than an average to fold away; definition matches."
+  },
   "judge-drift": {
    "evidence_quote": "a provider model update or a new prompt shifts the judge's scoring behavior before any aggregate metric moves",
    "generated_at": "2026-12-07T06:19:01-05:00",
@@ -40396,6 +40456,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states detection of presence is easy while localization fails."
+  },
+  "localized-reward-hacking": {
+   "evidence_quote": "when the learned reward improves while an external judge declines, the failure localizes to specific prompt-policy-checkpoint combinations",
+   "generated_at": "2026-12-09T00:28:32-05:00",
+   "input_hash": "d828d6d1e5d00503",
+   "model": "inkling-2-mini",
+   "name": "localized reward hacking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking"
+   ],
+   "text": "Localized reward hacking is a failure mode in which learned reward improves while an external judge declines, localizing to specific prompt-policy-checkpoint combinations rather than spreading evenly across the checkpoint.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as learned reward improving while external judge declines, localizing to specific prompt-policy-checkpoint combinations."
   },
   "log-streams": {
    "evidence_quote": "Log Streams send a copy of every event to storage under security team control such as a SIEM, data warehouse, or S3.",
@@ -45000,6 +45075,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multi-judge-review": {
+   "evidence_quote": "Run flagged prompts and checkpoints through multi-judge or human review rather than gating on one number.",
+   "generated_at": "2026-12-09T00:28:32-05:00",
+   "input_hash": "cfb5cddbaf5a0d2c",
+   "model": "inkling-2-mini",
+   "name": "multi-judge review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking"
+   ],
+   "text": "Multi-judge review is a check that sends flagged prompts and checkpoints to multiple judges or human review instead of gating on one number.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says run flagged prompts and checkpoints through multi-judge or human review rather than gating on one number."
   },
   "multi-layer-concatenation": {
    "evidence_quote": "Multi-layer concatenation (Cunningham et al. used all 46 layers of Gemma 3 27B)",
@@ -51984,6 +52074,22 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage calls it a long-horizon PostTrainBench trace and it is used as a benchmark-like trace; definition adds no unsupported detail."
   },
+  "ppo": {
+   "evidence_quote": "Aggressive PPO produces the clearest localized reward-hacking signal (14.45% of row-level transitions)",
+   "generated_at": "2026-12-09T00:27:39-05:00",
+   "input_hash": "01685e8550e2e779",
+   "model": "inkling-2-mini",
+   "name": "PPO",
+   "prompt_version": "d4",
+   "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+    "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+   ],
+   "text": "PPO is a method; aggressive PPO produces the clearest localized reward-hacking signal, while UP-PPO reduces but does not eliminate it.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify PPO as a method and report aggressive PPO's clearest localized reward-hacking signal and UP-PPO's reduction without elimination."
+  },
   "pr-checks": {
    "evidence_quote": "Only stable cases belong in PR checks.",
    "generated_at": "2026-12-05T15:41:33-05:00",
@@ -52150,6 +52256,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says checkable claims about observations, artifacts, delivery and cause are verified against the pre-report trajectory."
+  },
+  "pre-state-features": {
+   "evidence_quote": "Pre-state features (previous judge score, KL, length, diversity, repetition) reach ROC-AUC 0.821 on future localized reward hacking",
+   "generated_at": "2026-12-09T00:28:32-05:00",
+   "input_hash": "a7f8e593471f801e",
+   "model": "inkling-2-mini",
+   "name": "pre-state features",
+   "prompt_version": "d4",
+   "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking"
+   ],
+   "text": "Pre-state features are earlier signals, such as previous judge score, KL, length, diversity and repetition, used to flag future localized reward hacking for triage rather than certification.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists these as earlier signals used for triage on future localized reward hacking, not certification."
+  },
+  "pre-state-only-logistic-model": {
+   "evidence_quote": "A pre-state-only logistic model using previous proxy reward, judge scores, uncertainty, KL, judge disagreement, length, diversity and repetition reaches ROC-AUC 0.821",
+   "generated_at": "2026-12-09T00:28:32-05:00",
+   "input_hash": "e6ba74c6674553fe",
+   "model": "inkling-2-mini",
+   "name": "pre-state-only logistic model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+   ],
+   "text": "A pre-state-only logistic model uses earlier proxy reward, judge scores, uncertainty, KL, judge disagreement, length, diversity and repetition to discriminate future localized reward hacking within a pipeline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it using those features to discriminate future localized reward hacking within a pipeline."
   },
   "pre-trained-neural-retriever": {
    "evidence_quote": "The index is accessed with a pre-trained neural retriever.",
@@ -55982,6 +56118,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says the harness found no judge uniformly reliable across benchmarks after formatting, paraphrasing, and verbosity changes."
+  },
+  "random-forest": {
+   "candidate": "Random forest is a model used for pre-transition discrimination, reaching ROC-AUC 0.813 in the notes.",
+   "evidence_quote": "random forest 0.813",
+   "generated_at": "2026-12-09T00:28:56-05:00",
+   "input_hash": "cd01889958b50f2c",
+   "model": "inkling-2-mini",
+   "name": "random forest",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage places random forest with pre-transition features and reports ROC-AUC 0.813, matching the definition."
   },
   "random-samples": {
    "evidence_quote": "Random samples can leave a rare, high-impact slice with too few cases",
@@ -60313,19 +60465,21 @@
   },
   "roc-auc": {
    "evidence_quote": "ROC-AUC is robust to class imbalance",
-   "generated_at": "2026-12-05T18:29:42-05:00",
-   "input_hash": "d02bf48398e0cf1f",
+   "generated_at": "2026-12-09T00:27:39-05:00",
+   "input_hash": "c86a1f37bdd9f9e6",
    "model": "inkling-2-mini",
    "name": "ROC-AUC",
    "prompt_version": "d4",
    "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
     "notes-on-task-specific-llm-evals-that-do-don-t-work",
+    "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
     "per-call-judges-need-risk-calibrated-guardrails-not-just-cheap-evals"
    ],
-   "text": "ROC-AUC is a metric robust to class imbalance that does not require picking a threshold.",
+   "text": "ROC-AUC is a metric robust to class imbalance that does not require picking a threshold, used to score discrimination.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state ROC-AUC is robust to class imbalance and does not require picking a threshold."
+   "verifier_reason": "Passages state ROC-AUC is robust to class imbalance, needs no threshold, and scores discrimination."
   },
   "rogan-gladen-correction": {
    "evidence_quote": "plug them into a Rogan-Gladen correction",
@@ -73617,18 +73771,19 @@
   },
   "triage": {
    "evidence_quote": "TRIAGE routes failure signals through a fixed typed attribution schema",
-   "generated_at": "2026-12-05T08:46:40-05:00",
-   "input_hash": "5c8fc92295955cef",
+   "generated_at": "2026-12-09T00:27:39-05:00",
+   "input_hash": "83359b99952ced9a",
    "model": "inkling-2-mini",
    "name": "TRIAGE",
    "prompt_version": "d4",
    "source_notes": [
+    "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
     "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models"
    ],
-   "text": "TRIAGE is a method that routes failure signals through a fixed typed attribution schema and records each edit as a falsifiable contract with predicted fixes and regressions scored next round.",
+   "text": "TRIAGE is a method that routes failure signals through a fixed typed attribution schema and records each edit as a falsifiable contract; in checkpoint monitoring, triage routes flagged checkpoints to expensive multi-judge or human review.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage states TRIAGE routes failure signals through a fixed typed attribution schema and records each edit as a falsifiable contract with predicted fixes and regressions scored next round."
+   "verifier_reason": "Passages state TRIAGE routes failure signals through a typed attribution schema, records edits as falsifiable contracts, and routes flagged checkpoints to review."
   },
   "trial-budget": {
    "evidence_quote": "the trial budget decides whether the estimate is trustworthy",
@@ -75301,6 +75456,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says unweighted majority vote degrades under drift and calibrated WMV should be preferred over unweighted voting."
+  },
+  "up-ppo": {
+   "evidence_quote": "UP-PPO reduces but does not eliminate it (to 11.33% and 10.94%)",
+   "generated_at": "2026-12-09T00:28:56-05:00",
+   "input_hash": "f955c7fab56e17bb",
+   "model": "inkling-2-mini",
+   "name": "UP-PPO",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+   ],
+   "text": "UP-PPO is a method that reduces localized reward hacking but does not eliminate it, lowering it to 11.33% and 10.94%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states UP-PPO reduces but does not eliminate localized reward hacking, to 11.33% and 10.94%."
   },
   "updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems": {
    "evidence_quote": "Updating the taxonomy of failure modes in agentic AI systems: What a year of red teaming taught us | Microsoft Security Blog",
@@ -77329,6 +77499,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "when-rlhf-fails": {
+   "generated_at": "2026-12-09T00:28:56-05:00",
+   "input_hash": "cd2907e183202d87",
+   "model": "inkling-2-mini",
+   "name": "When RLHF Fails",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "when-your-evals-disagree": {
    "generated_at": "2026-12-07T06:20:08-05:00",
    "input_hash": "2570e7d837aaab35",
@@ -78502,5 +78686,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T23:29:47-05:00"
+ "updated_at": "2026-12-09T00:29:13-05:00"
 }
