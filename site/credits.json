@@ -2645,6 +2645,13 @@
   "publication": "arXiv.org",
   "date": "2026-07-23"
  },
+ "who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines": {
+  "title": "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+  "url": "https://arxiv.org/html/2606.15474",
+  "authors": "Yitao Li Email yitaoli",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "who-watches-the-judge-calibrating-llm-as-a-judge": {
   "title": "Who Watches the Judge? Calibrating LLM-as-a-Judge",
   "url": "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
@@ -2784,6 +2791,13 @@
   "authors": "Pankaj Nakhat",
   "publication": "Pankaj Nakhat",
   "date": "2026-09-30"
+ },
+ "your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough": {
+  "title": "Your LLM Judge's Secret Drift: Why 80% Agreement Isn't Enough",
+  "url": "https://www.khetwal.com/blog/your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough",
+  "authors": "Sunder K",
+  "publication": "Khetwal",
+  "date": "2026-02-10"
  },
  "your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical": {
   "title": "Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical",
