@@ -496,6 +496,13 @@
   "publication": "Harvey",
   "date": "2026-10-07"
  },
+ "building-human-adjudicated-gold-sets-for-llm-judge-calibration": {
+  "title": "Building Human-Adjudicated Gold Sets for LLM Judge Calibration",
+  "url": "https://qabattle.com/blog/human-adjudicated-gold-sets-llm-judge-calibration",
+  "authors": "The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-07-11"
+ },
  "building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock": {
   "title": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore | Amazon Web Services",
   "url": "https://aws.amazon.com/blogs/machine-learning/building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock-agentcore/",
