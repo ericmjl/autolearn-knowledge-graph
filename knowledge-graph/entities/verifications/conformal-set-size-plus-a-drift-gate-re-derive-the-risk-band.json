@@ -1,0 +1,46 @@
+{
+ "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 959,
+ "completion_tokens": 1001,
+ "reasoning_tokens": 832,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.8,
+ "completion_tokens_all": 1001,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Conformal calibrator",
+   "relation": "uses",
+   "target": "Coverage guarantee",
+   "verdict": "co_mention",
+   "reason": "Quote mentions calibrator and coverage guarantee but does not say it uses it."
+  },
+  {
+   "id": 1,
+   "source": "Coverage guarantee",
+   "relation": "depends_on",
+   "target": "Drift signal",
+   "verdict": "supported",
+   "reason": "Quote states coverage guarantees are conditional on a green drift signal."
+  },
+  {
+   "id": 2,
+   "source": "Calibration service",
+   "relation": "uses",
+   "target": "Fairness and drift services",
+   "verdict": "supported",
+   "reason": "Quote says calibration service must carry fairness and drift services with it."
+  },
+  {
+   "id": 3,
+   "source": "RFF-MMD detector",
+   "relation": "contrasts_with",
+   "target": "Coverage guarantee",
+   "verdict": "wrong_type",
+   "reason": "Quote says detector firing suspends guarantees, not that they contrast."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a16b1f29ad68acba",
+ "extracted_at": "2026-12-09T17:22:04-05:00",
+ "prompt_tokens": 1564,
+ "completion_tokens": 5037,
+ "reasoning_tokens": 4132,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 405.9,
+ "completion_tokens_all": 17037,
+ "entities": [
+  {
+   "name": "Risk-coverage band",
+   "type": "Concept",
+   "quote": "A risk-coverage band stays honest when it is re-derived from live evidence, not from yesterday's threshold."
+  },
+  {
+   "name": "Conformal set size",
+   "type": "Concept",
+   "quote": "Conformal set size plus a drift gate re-derive the risk band"
+  },
+  {
+   "name": "Drift gate",
+   "type": "Concept",
+   "quote": "Conformal set size plus a drift gate re-derive the risk band"
+  },
+  {
+   "name": "Conformal calibrator",
+   "type": "Method",
+   "quote": "A conformal calibrator wraps the raw confidence signal in a prediction set with a finite-sample coverage guarantee"
+  },
+  {
+   "name": "RFF-MMD detector",
+   "type": "Method",
+   "quote": "when the RFF-MMD detector fires, the coverage guarantees are suspended"
+  },
+  {
+   "name": "MMLU",
+   "type": "Dataset",
+   "quote": "The MMLU numbers are a plumbing proof, not a production guarantee"
+  },
+  {
+   "name": "Mean prediction-set size",
+   "type": "Metric",
+   "quote": "with the mean prediction-set size at constant traffic as the early symptom"
+  },
+  {
+   "name": "Kept-answer error rate",
+   "type": "Metric",
+   "quote": "the kept-answer error rate is the alarm"
+  },
+  {
+   "name": "Calibration service",
+   "type": "Tool",
+   "quote": "the calibration service must carry the fairness and drift services with it rather than ship alone"
+  },
+  {
+   "name": "Fairness and drift services",
+   "type": "Tool",
+   "quote": "the calibration service must carry the fairness and drift services with it rather than ship alone"
+  },
+  {
+   "name": "Coverage guarantee",
+   "type": "Concept",
+   "quote": "with a finite-sample coverage guarantee"
+  },
+  {
+   "name": "Drift signal",
+   "type": "Concept",
+   "quote": "coverage guarantees are conditional on a green drift signal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Coverage guarantee",
+   "relation": "depends_on",
+   "target": "Drift signal",
+   "quote": "coverage guarantees are conditional on a green drift signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote states coverage guarantees are conditional on a green drift signal."
+  },
+  {
+   "source": "Calibration service",
+   "relation": "uses",
+   "target": "Fairness and drift services",
+   "quote": "the calibration service must carry the fairness and drift services with it rather than ship alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote says calibration service must carry fairness and drift services with it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Risk-coverage band",
+    "relation": "uses",
+    "target": "Conformal set size",
+    "quote": "Conformal set size plus a drift gate re-derive the risk band"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Risk-coverage band",
+    "relation": "uses",
+    "target": "Drift gate",
+    "quote": "Conformal set size plus a drift gate re-derive the risk band"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Conformal calibrator",
+   "relation": "uses",
+   "target": "Coverage guarantee",
+   "quote": "A conformal calibrator wraps the raw confidence signal in a prediction set with a finite-sample coverage guarantee",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions calibrator and coverage guarantee but does not say it uses it."
+  },
+  {
+   "source": "RFF-MMD detector",
+   "relation": "contrasts_with",
+   "target": "Coverage guarantee",
+   "quote": "when the RFF-MMD detector fires, the coverage guarantees are suspended",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says detector firing suspends guarantees, not that they contrast."
+  }
+ ]
+}

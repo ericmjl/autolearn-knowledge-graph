@@ -7236,6 +7236,114 @@
   "how": "alias"
  },
  {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Risk-coverage band",
+  "type": "Concept",
+  "quote": "A risk-coverage band stays honest when it is re-derived from live evidence, not from yesterday's threshold.",
+  "id": "risk-coverage-band",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Conformal set size",
+  "type": "Concept",
+  "quote": "Conformal set size plus a drift gate re-derive the risk band",
+  "id": "conformal-set-size",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Drift gate",
+  "type": "Concept",
+  "quote": "Conformal set size plus a drift gate re-derive the risk band",
+  "id": "drift-gate",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Conformal calibrator",
+  "type": "Method",
+  "quote": "A conformal calibrator wraps the raw confidence signal in a prediction set with a finite-sample coverage guarantee",
+  "id": "conformal-calibrator",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "RFF-MMD detector",
+  "type": "Method",
+  "quote": "when the RFF-MMD detector fires, the coverage guarantees are suspended",
+  "id": "rff-mmd-detector",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "MMLU",
+  "type": "Dataset",
+  "quote": "The MMLU numbers are a plumbing proof, not a production guarantee",
+  "id": "mmlu",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Mean prediction-set size",
+  "type": "Metric",
+  "quote": "with the mean prediction-set size at constant traffic as the early symptom",
+  "id": "mean-prediction-set-size",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Kept-answer error rate",
+  "type": "Metric",
+  "quote": "the kept-answer error rate is the alarm",
+  "id": "kept-answer-error-rate",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Calibration service",
+  "type": "Tool",
+  "quote": "the calibration service must carry the fairness and drift services with it rather than ship alone",
+  "id": "calibration-service",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Fairness and drift services",
+  "type": "Tool",
+  "quote": "the calibration service must carry the fairness and drift services with it rather than ship alone",
+  "id": "fairness-and-drift-services",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Coverage guarantee",
+  "type": "Concept",
+  "quote": "with a finite-sample coverage guarantee",
+  "id": "coverage-guarantee",
+  "how": "new"
+ },
+ {
+  "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+  "kind": "evergreen",
+  "surface": "Drift signal",
+  "type": "Concept",
+  "quote": "coverage guarantees are conditional on a green drift signal",
+  "id": "drift-signal",
+  "how": "new"
+ },
+ {
   "note": "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch",
   "kind": "evergreen",
   "surface": "Constraint drift",
@@ -8349,7 +8457,7 @@
   "type": "Concept",
   "quote": "before the 30-50 tool definition cliff",
   "id": "tool-definition-cliff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
@@ -8358,7 +8466,7 @@
   "type": "Concept",
   "quote": "the loaded-versus-used gap is the earliest symptom to read",
   "id": "loaded-versus-used-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
@@ -8376,7 +8484,7 @@
   "type": "Concept",
   "quote": "beats an orchestrated graph whenever one window holds the task",
   "id": "orchestrated-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
@@ -8385,7 +8493,7 @@
   "type": "Method",
   "quote": "but a per-task audit tied to the fold boundary",
   "id": "per-task-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
@@ -8394,7 +8502,7 @@
   "type": "Concept",
   "quote": "a per-task audit tied to the fold boundary",
   "id": "fold-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
@@ -8403,7 +8511,7 @@
   "type": "Concept",
   "quote": "neither a total-token limit nor a fixed tool count",
   "id": "total-token-limit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
@@ -8421,7 +8529,7 @@
   "type": "Concept",
   "quote": "re-run the test set after every cut",
   "id": "test-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
@@ -27018,6 +27126,168 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+  "type": "Paper",
+  "quote": "Notes on: Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy",
+  "id": "calibrated-llm-monitoring-conformal-prediction-with-drift-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "Groundy",
+  "type": "Organization",
+  "quote": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy",
+  "id": "groundy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "Conformal Prediction",
+  "type": "Method",
+  "quote": "Conformal Prediction with Drift Detection",
+  "id": "conformal-prediction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "Drift Detection",
+  "type": "Concept",
+  "quote": "Conformal Prediction with Drift Detection",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "Cloud-Native Evaluation-as-a-Service",
+  "type": "Paper",
+  "quote": "Cloud-Native Evaluation-as-a-Service (arXiv:2607.21623, July 2026)",
+  "id": "cloud-native-evaluation-as-a-service",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "RFF-MMD drift detector",
+  "type": "Method",
+  "quote": "gated by a slower RFF-MMD drift detector",
+  "id": "rff-mmd-drift-detector",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "exchangeability",
+  "type": "Concept",
+  "quote": "the exchangeability that makes those guarantees valid stops holding",
+  "id": "exchangeability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "calibrated prediction-set size",
+  "type": "Metric",
+  "quote": "should fire on calibrated prediction-set size",
+  "id": "calibrated-prediction-set-size",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "model routing",
+  "type": "Method",
+  "quote": "selective abstention, and model routing should fire",
+  "id": "model-routing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "coverage guarantees",
+  "type": "Concept",
+  "quote": "coverage guarantees must be read as conditional",
+  "id": "coverage-guarantee",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "drift signal",
+  "type": "Concept",
+  "quote": "conditional on a currently-green drift signal",
+  "id": "drift-signal",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "raw logprob",
+  "type": "Concept",
+  "quote": "Conformal prediction converts raw logprob into finite-sample-corrected prediction sets.",
+  "id": "raw-logprob",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "set size",
+  "type": "Metric",
+  "quote": "Raw logprob is not a calibrated signal; set size is the defensible risk signal.",
+  "id": "set-size",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "EaaS",
+  "type": "Tool",
+  "quote": "EaaS implements this with finite-sample-corrected Adaptive Prediction Sets",
+  "id": "eaas",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "Adaptive Prediction Sets",
+  "type": "Method",
+  "quote": "EaaS implements this with finite-sample-corrected Adaptive Prediction Sets",
+  "id": "adaptive-prediction-sets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "Type I error",
+  "type": "Metric",
+  "quote": "The RFF-MMD drift detector shows 100% detection power on synthetic drift and 5-8.5% Type I error.",
+  "id": "type-i-error",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "detection power",
+  "type": "Metric",
+  "quote": "The RFF-MMD drift detector shows 100% detection power on synthetic drift and 5-8.5% Type I error.",
+  "id": "detection-power",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+  "kind": "source-note",
+  "surface": "Conformal coverage",
+  "type": "Concept",
+  "quote": "Conformal coverage rests on exchangeability",
+  "id": "conformal-coverage",
+  "how": "new"
+ },
+ {
   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
   "kind": "source-note",
   "surface": "judge",
@@ -42396,7 +42666,7 @@
   "type": "Concept",
   "quote": "Tool results often cost more than definitions and are easier to control.",
   "id": "tool-results",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
@@ -42432,7 +42702,7 @@
   "type": "Method",
   "quote": "Load tools on demand, group tools into task-based sets, retire unused tools",
   "id": "load-tools-on-demand",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
@@ -42441,7 +42711,7 @@
   "type": "Method",
   "quote": "a before-and-after test set as the check",
   "id": "before-and-after-test-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
@@ -42450,7 +42720,7 @@
   "type": "Concept",
   "quote": "Context discipline runs as a workflow, not a one-time fix.",
   "id": "workflow-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-and-improving-coding-audit-realism-with-deployment-resources",

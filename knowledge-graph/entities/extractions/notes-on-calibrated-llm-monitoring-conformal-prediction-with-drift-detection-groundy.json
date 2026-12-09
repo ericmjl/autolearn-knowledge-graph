@@ -1,0 +1,236 @@
+{
+ "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "f466da9b11e07571",
+ "extracted_at": "2026-12-09T17:31:11-05:00",
+ "seconds": 943.4,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 3,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 31768,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+   "type": "Paper",
+   "quote": "Notes on: Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy"
+  },
+  {
+   "name": "Groundy",
+   "type": "Organization",
+   "quote": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy"
+  },
+  {
+   "name": "Conformal Prediction",
+   "type": "Method",
+   "quote": "Conformal Prediction with Drift Detection"
+  },
+  {
+   "name": "Drift Detection",
+   "type": "Concept",
+   "quote": "Conformal Prediction with Drift Detection"
+  },
+  {
+   "name": "Cloud-Native Evaluation-as-a-Service",
+   "type": "Paper",
+   "quote": "Cloud-Native Evaluation-as-a-Service (arXiv:2607.21623, July 2026)"
+  },
+  {
+   "name": "RFF-MMD drift detector",
+   "type": "Method",
+   "quote": "gated by a slower RFF-MMD drift detector"
+  },
+  {
+   "name": "exchangeability",
+   "type": "Concept",
+   "quote": "the exchangeability that makes those guarantees valid stops holding"
+  },
+  {
+   "name": "calibrated prediction-set size",
+   "type": "Metric",
+   "quote": "should fire on calibrated prediction-set size"
+  },
+  {
+   "name": "model routing",
+   "type": "Method",
+   "quote": "selective abstention, and model routing should fire"
+  },
+  {
+   "name": "coverage guarantees",
+   "type": "Concept",
+   "quote": "coverage guarantees must be read as conditional"
+  },
+  {
+   "name": "drift signal",
+   "type": "Concept",
+   "quote": "conditional on a currently-green drift signal"
+  },
+  {
+   "name": "raw logprob",
+   "type": "Concept",
+   "quote": "Conformal prediction converts raw logprob into finite-sample-corrected prediction sets."
+  },
+  {
+   "name": "set size",
+   "type": "Metric",
+   "quote": "Raw logprob is not a calibrated signal; set size is the defensible risk signal."
+  },
+  {
+   "name": "EaaS",
+   "type": "Tool",
+   "quote": "EaaS implements this with finite-sample-corrected Adaptive Prediction Sets"
+  },
+  {
+   "name": "Adaptive Prediction Sets",
+   "type": "Method",
+   "quote": "EaaS implements this with finite-sample-corrected Adaptive Prediction Sets"
+  },
+  {
+   "name": "Type I error",
+   "type": "Metric",
+   "quote": "The RFF-MMD drift detector shows 100% detection power on synthetic drift and 5-8.5% Type I error."
+  },
+  {
+   "name": "detection power",
+   "type": "Metric",
+   "quote": "The RFF-MMD drift detector shows 100% detection power on synthetic drift and 5-8.5% Type I error."
+  },
+  {
+   "name": "Conformal coverage",
+   "type": "Concept",
+   "quote": "Conformal coverage rests on exchangeability"
+  }
+ ],
+ "relations": [
+  {
+   "source": "coverage guarantees",
+   "relation": "depends_on",
+   "target": "drift signal",
+   "quote": "coverage guarantees must be read as conditional on a currently-green drift signal",
+   "verifier": "supported",
+   "verifier_reason": "Coverage guarantees are conditional on a green drift signal."
+  },
+  {
+   "source": "Conformal Prediction",
+   "relation": "uses",
+   "target": "raw logprob",
+   "quote": "Conformal prediction converts raw logprob into finite-sample-corrected prediction sets.",
+   "verifier": "supported",
+   "verifier_reason": "Conformal prediction converts raw logprob into prediction sets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "EaaS",
+   "relation": "uses",
+   "target": "Adaptive Prediction Sets",
+   "quote": "EaaS implements this with finite-sample-corrected Adaptive Prediction Sets",
+   "verifier": "supported",
+   "verifier_reason": "EaaS implements this with Adaptive Prediction Sets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "raw logprob",
+   "relation": "contrasts_with",
+   "target": "set size",
+   "quote": "Raw logprob is not a calibrated signal; set size is the defensible risk signal.",
+   "verifier": "supported",
+   "verifier_reason": "Raw logprob is contrasted with set size as risk signal."
+  },
+  {
+   "source": "Conformal coverage",
+   "relation": "depends_on",
+   "target": "exchangeability",
+   "quote": "Conformal coverage rests on exchangeability",
+   "verifier": "supported",
+   "verifier_reason": "Conformal coverage rests on exchangeability."
+  },
+  {
+   "source": "RFF-MMD drift detector",
+   "relation": "measured_by",
+   "target": "detection power",
+   "quote": "The RFF-MMD drift detector shows 100% detection power on synthetic drift and 5-8.5% Type I error.",
+   "verifier": "supported",
+   "verifier_reason": "Detector shows 100% detection power on synthetic drift."
+  },
+  {
+   "source": "RFF-MMD drift detector",
+   "relation": "measured_by",
+   "target": "Type I error",
+   "quote": "The RFF-MMD drift detector shows 100% detection power on synthetic drift and 5-8.5% Type I error.",
+   "verifier": "supported",
+   "verifier_reason": "Detector shows 5-8.5% Type I error."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Cloud-Native Evaluation-as-a-Service",
+    "relation": "uses",
+    "target": "conformal prediction",
+    "quote": "packages conformal prediction as a sub-2ms online microservice"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Cloud-Native Evaluation-as-a-Service",
+    "relation": "uses",
+    "target": "RFF-MMD drift detector",
+    "quote": "gated by a slower RFF-MMD drift detector"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 13
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+   "relation": "uses",
+   "target": "Conformal Prediction",
+   "quote": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+   "verifier": "co_mention",
+   "verifier_reason": "Title names Conformal Prediction but does not state the work uses it."
+  },
+  {
+   "source": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+   "relation": "uses",
+   "target": "Drift Detection",
+   "quote": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+   "verifier": "co_mention",
+   "verifier_reason": "Title names Drift Detection but does not state the work uses it."
+  },
+  {
+   "source": "RFF-MMD drift detector",
+   "relation": "uses",
+   "target": "exchangeability",
+   "quote": "RFF-MMD drift detector that fires when the exchangeability that makes those guarantees valid stops holding",
+   "verifier": "co_mention",
+   "verifier_reason": "Detector fires when exchangeability stops holding; not shown as using it."
+  },
+  {
+   "source": "model routing",
+   "relation": "uses",
+   "target": "calibrated prediction-set size",
+   "quote": "model routing should fire on calibrated prediction-set size",
+   "verifier": "supported",
+   "verifier_reason": "Routing should fire on calibrated prediction-set size.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

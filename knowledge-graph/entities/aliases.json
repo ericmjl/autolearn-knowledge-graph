@@ -32374,6 +32374,164 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "risk-coverage-band": {
+   "name": "Risk-coverage band",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conformal-set-size": {
+   "name": "Conformal set size",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-gate": {
+   "name": "Drift gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conformal-calibrator": {
+   "name": "Conformal calibrator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rff-mmd-detector": {
+   "name": "RFF-MMD detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mmlu": {
+   "name": "MMLU",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-prediction-set-size": {
+   "name": "Mean prediction-set size",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kept-answer-error-rate": {
+   "name": "Kept-answer error rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-service": {
+   "name": "Calibration service",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fairness-and-drift-services": {
+   "name": "Fairness and drift services",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-guarantee": {
+   "name": "Coverage guarantee",
+   "type": "Concept",
+   "aliases": [
+    "coverage guarantees"
+   ],
+   "status": "auto"
+  },
+  "drift-signal": {
+   "name": "Drift signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibrated-llm-monitoring-conformal-prediction-with-drift-detection": {
+   "name": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "groundy": {
+   "name": "Groundy",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conformal-prediction": {
+   "name": "Conformal Prediction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cloud-native-evaluation-as-a-service": {
+   "name": "Cloud-Native Evaluation-as-a-Service",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rff-mmd-drift-detector": {
+   "name": "RFF-MMD drift detector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exchangeability": {
+   "name": "exchangeability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibrated-prediction-set-size": {
+   "name": "calibrated prediction-set size",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-logprob": {
+   "name": "raw logprob",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "set-size": {
+   "name": "set size",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eaas": {
+   "name": "EaaS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-prediction-sets": {
+   "name": "Adaptive Prediction Sets",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "type-i-error": {
+   "name": "Type I error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-power": {
+   "name": "detection power",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conformal-coverage": {
+   "name": "Conformal coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -46449,6 +46607,96 @@
    "string": 0.71,
    "cosine": 0.877,
    "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Risk-coverage band",
+   "b": "risk-coverage tradeoff",
+   "b_id": "risk-coverage-tradeoff",
+   "string": 0.8,
+   "cosine": 0.837,
+   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Drift gate",
+   "b": "drift watches",
+   "b_id": "drift-watches",
+   "string": 0.818,
+   "cosine": 0.757,
+   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RFF-MMD detector",
+   "b": "TF-IDF detector",
+   "b_id": "tf-idf-detector",
+   "string": 0.774,
+   "cosine": 0.752,
+   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MMLU",
+   "b": "MMLU-Hard",
+   "b_id": "mmlu-hard",
+   "string": 0.615,
+   "cosine": 0.886,
+   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Calibration service",
+   "b": "calibration suite",
+   "b_id": "calibration-suite",
+   "string": 0.778,
+   "cosine": 0.853,
+   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RFF-MMD drift detector",
+   "b": "RFF-MMD detector",
+   "b_id": "rff-mmd-detector",
+   "string": 0.842,
+   "cosine": 0.925,
+   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibrated prediction-set size",
+   "b": "Mean prediction-set size",
+   "b_id": "mean-prediction-set-size",
+   "string": 0.778,
+   "cosine": 0.889,
+   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "EaaS",
+   "b": "EARS",
+   "b_id": "ears",
+   "string": 0.75,
+   "cosine": 0.737,
+   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detection power",
+   "b": "detection rate",
+   "b_id": "detection-rate",
+   "string": 0.759,
+   "cosine": 0.809,
+   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1236,
+ "completion_tokens": 1506,
+ "reasoning_tokens": 1086,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.3,
+ "completion_tokens_all": 1506,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+   "relation": "uses",
+   "target": "Conformal Prediction",
+   "verdict": "co_mention",
+   "reason": "Title names Conformal Prediction but does not state the work uses it."
+  },
+  {
+   "id": 1,
+   "source": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection",
+   "relation": "uses",
+   "target": "Drift Detection",
+   "verdict": "co_mention",
+   "reason": "Title names Drift Detection but does not state the work uses it."
+  },
+  {
+   "id": 2,
+   "source": "RFF-MMD drift detector",
+   "relation": "uses",
+   "target": "exchangeability",
+   "verdict": "co_mention",
+   "reason": "Detector fires when exchangeability stops holding; not shown as using it."
+  },
+  {
+   "id": 3,
+   "source": "model routing",
+   "relation": "uses",
+   "target": "calibrated prediction-set size",
+   "verdict": "supported",
+   "reason": "Routing should fire on calibrated prediction-set size."
+  },
+  {
+   "id": 4,
+   "source": "coverage guarantees",
+   "relation": "depends_on",
+   "target": "drift signal",
+   "verdict": "supported",
+   "reason": "Coverage guarantees are conditional on a green drift signal."
+  },
+  {
+   "id": 5,
+   "source": "Conformal Prediction",
+   "relation": "uses",
+   "target": "raw logprob",
+   "verdict": "supported",
+   "reason": "Conformal prediction converts raw logprob into prediction sets."
+  },
+  {
+   "id": 6,
+   "source": "EaaS",
+   "relation": "uses",
+   "target": "Adaptive Prediction Sets",
+   "verdict": "supported",
+   "reason": "EaaS implements this with Adaptive Prediction Sets."
+  },
+  {
+   "id": 7,
+   "source": "raw logprob",
+   "relation": "contrasts_with",
+   "target": "set size",
+   "verdict": "supported",
+   "reason": "Raw logprob is contrasted with set size as risk signal."
+  },
+  {
+   "id": 8,
+   "source": "Conformal coverage",
+   "relation": "depends_on",
+   "target": "exchangeability",
+   "verdict": "supported",
+   "reason": "Conformal coverage rests on exchangeability."
+  },
+  {
+   "id": 9,
+   "source": "RFF-MMD drift detector",
+   "relation": "measured_by",
+   "target": "detection power",
+   "verdict": "supported",
+   "reason": "Detector shows 100% detection power on synthetic drift."
+  },
+  {
+   "id": 10,
+   "source": "RFF-MMD drift detector",
+   "relation": "measured_by",
+   "target": "Type I error",
+   "verdict": "supported",
+   "reason": "Detector shows 5-8.5% Type I error."
+  }
+ ]
+}
