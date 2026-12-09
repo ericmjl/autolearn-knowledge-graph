@@ -117,6 +117,7 @@
 - [[notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do|Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do]]
 - [[notes-on-benchmarks-are-surprisingly-compaction-friendly|Benchmarks Are Surprisingly Compaction-Friendly]]
 - [[notes-on-anthropic-says-cache-misses-are-production-incidents|Anthropic Says Cache Misses Are Production Incidents]]
+- [[notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold|Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold]]
 
 ## Notes
 
@@ -221,6 +222,7 @@
 - [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]
 - [[dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts|Dual baselines and sustained-deviation gates calibrate agent drift alerts]]
 - [[final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument|Final task scores miss compaction harm; constraint preservation is the instrument]]
+- [[within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal|Within-session drift floods the SOC; per-user baselines carry the signal]]
 
 ## Open questions
 

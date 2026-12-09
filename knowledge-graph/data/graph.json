@@ -23054,6 +23054,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/adversarial-independence-is-three-properties-not-one-frame.md"
+    },
+    {
+      "id": "raw-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+      "type": "RawArticle",
+      "label": "Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold",
+      "title": "Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold",
+      "url": "https://www.manifold.security/blog/intent-drift-noise",
+      "hash_sha256": "354f02fa0be76710",
+      "fetched_at": "2026-12-09T18:02:45Z",
+      "fetch_status": "ok",
+      "domain": "www.manifold.security",
+      "path": "raw/intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold.md",
+      "created_at": "2026-12-09T18:17:57Z"
+    },
+    {
+      "id": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+      "type": "SourceNote",
+      "label": "Notes on: Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold",
+      "title": "Notes on: Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold",
+      "raw": "intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+      "url": "https://www.manifold.security/blog/intent-drift-noise",
+      "created_at": "2026-12-09T18:03:22Z",
+      "updated_at": "2026-12-09T18:03:22Z",
+      "path": "source-notes/notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold.md"
+    },
+    {
+      "id": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+      "type": "EvergreenNote",
+      "label": "Within-session drift floods the SOC; per-user baselines carry the signal",
+      "title": "Within-session drift floods the SOC; per-user baselines carry the signal",
+      "slug": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+      "inputs": [
+        "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+        "runtime-action-chain-correlation-catches-intent-drift-per-event-scoring-misses"
+      ],
+      "provenance_urls": [
+        "https://www.manifold.security/blog/intent-drift-noise",
+        "https://www.armosec.io/blog/detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data/",
+        "https://arxiv.org/abs/2601.04170",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://arxiv.org/html/2505.24201v1"
+      ],
+      "created_at": "2026-12-09T18:14:35Z",
+      "updated_at": "2026-12-09T18:14:35Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal.md"
     }
   ],
   "edges": [
@@ -33952,6 +34001,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "adversarial-independence-is-three-properties-not-one-frame",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -34875,6 +34931,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-inspect-cyber",
       "target": "raw-inspect-cyber"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+      "target": "raw-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold"
     },
     {
       "type": "SUMMARIZES",
@@ -41957,6 +42018,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+      "target": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+      "target": "runtime-action-chain-correlation-catches-intent-drift-per-event-scoring-misses"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "workflows-encode-fixed-paths-agents-need-declarative-criteria",
       "target": "notes-on-building-effective-agents-anthropic"
     },
@@ -42008,13 +42079,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "adversarial-independence-is-three-properties-not-one-frame",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

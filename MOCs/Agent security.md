@@ -75,6 +75,7 @@
 - [[notes-on-the-enterprise-guide-to-securing-coding-agents|The enterprise guide to securing coding agents]]
 - [[notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes|Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes — and How to Defend Your Codex CLI Workflows]]
 - [[notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring|MonitoringBench: Semi-Automated Red-Teaming for Agent Monitoring]]
+- [[notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold|Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold]]
 
 ## Notes
 

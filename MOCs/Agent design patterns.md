@@ -91,6 +91,7 @@
 - [[a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task|A single agent loop beats the graph when one context window holds the task]]
 - [[the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record|The supervisor pattern buys a legible interface, not an omniscient record]]
 - [[decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges|Decomposition pays off where the dependency graph exposes sparse bridge edges]]
+- [[within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal|Within-session drift floods the SOC; per-user baselines carry the signal]]
 
 ## Open questions
 
