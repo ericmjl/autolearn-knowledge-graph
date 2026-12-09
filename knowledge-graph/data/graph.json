@@ -23289,6 +23289,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band.md"
+    },
+    {
+      "id": "raw-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+      "type": "RawArticle",
+      "label": "LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+      "title": "LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+      "url": "https://www.adaline.ai/blog/llm-as-a-judge-reliability-bias",
+      "hash_sha256": "14ce7f0111d9033c",
+      "fetched_at": "2026-12-09T23:04:45Z",
+      "fetch_status": "ok",
+      "domain": "www.adaline.ai",
+      "path": "raw/llm-as-a-judge-why-frontier-models-fail-50-bias-tests.md",
+      "created_at": "2026-12-09T23:19:22Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+      "title": "Notes on: LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+      "raw": "llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+      "url": "https://www.adaline.ai/blog/llm-as-a-judge-reliability-bias",
+      "created_at": "2026-12-09T23:05:35Z",
+      "updated_at": "2026-12-09T23:05:35Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests.md"
+    },
+    {
+      "id": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+      "type": "EvergreenNote",
+      "label": "A live production judge needs calibration, stress-testing, and family separation",
+      "title": "A live production judge needs calibration, stress-testing, and family separation",
+      "slug": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+      "inputs": [
+        "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+        "judge-selection-needs-discriminability-and-low-self-preference-not-reputation"
+      ],
+      "provenance_urls": [
+        "https://www.adaline.ai/blog/llm-as-a-judge-reliability-bias",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-09T23:16:03Z",
+      "updated_at": "2026-12-09T23:16:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-live-production-judge-needs-calibration-stress-testing-and-family-separation.md"
     }
   ],
   "edges": [
@@ -34250,6 +34298,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35253,6 +35329,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails",
       "target": "raw-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+      "target": "raw-llm-as-a-judge-why-frontier-models-fail-50-bias-tests"
     },
     {
       "type": "SUMMARIZES",
@@ -36511,6 +36592,16 @@
       "target": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors",
       "why": "Note A builds on Note B\u2019s staging idea by adding gateway enforcement, policy-as-code, SLOs, and enterprise controls.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+      "target": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+      "target": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation"
     },
     {
       "type": "SYNTHESIZES",
@@ -42376,34 +42467,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
-      "target": "costs-roughly",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
