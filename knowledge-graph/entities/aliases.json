@@ -32308,6 +32308,72 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "tool-definition-cliff": {
+   "name": "tool definition cliff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loaded-versus-used-gap": {
+   "name": "loaded-versus-used gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestrated-graph": {
+   "name": "orchestrated graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-task-audit": {
+   "name": "per-task audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fold-boundary": {
+   "name": "fold boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "total-token-limit": {
+   "name": "total-token limit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-set": {
+   "name": "test set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-results": {
+   "name": "tool results",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "load-tools-on-demand": {
+   "name": "load tools on demand",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "before-and-after-test-set": {
+   "name": "before-and-after test set",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "workflow-discipline": {
+   "name": "workflow discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -46323,6 +46389,66 @@
    "string": 0.783,
    "cosine": 0.8,
    "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool definition cliff",
+   "b": "Tool definitions",
+   "b_id": "tool-definitions",
+   "string": 0.833,
+   "cosine": 0.85,
+   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "orchestrated graph",
+   "b": "orchestrated subagent graph",
+   "b_id": "orchestrated-subagent-graph",
+   "string": 0.8,
+   "cosine": 0.871,
+   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fold boundary",
+   "b": "call boundary",
+   "b_id": "call-boundary",
+   "string": 0.769,
+   "cosine": 0.778,
+   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "total-token limit",
+   "b": "total tokens",
+   "b_id": "total-tokens",
+   "string": 0.786,
+   "cosine": 0.898,
+   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "test set",
+   "b": "test cases",
+   "b_id": "test-cases",
+   "string": 0.824,
+   "cosine": 0.794,
+   "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool results",
+   "b": "tool result clearing",
+   "b_id": "tool-result-clearing",
+   "string": 0.71,
+   "cosine": 0.877,
+   "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,125 @@
+{
+ "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b9db4cd654cbcddf",
+ "extracted_at": "2026-12-09T16:24:59-05:00",
+ "prompt_tokens": 1395,
+ "completion_tokens": 5292,
+ "reasoning_tokens": 4548,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 341.1,
+ "completion_tokens_all": 17292,
+ "entities": [
+  {
+   "name": "context bloat",
+   "type": "Concept",
+   "quote": "A team can catch context bloat before the 30-50 tool definition cliff"
+  },
+  {
+   "name": "tool definition cliff",
+   "type": "Concept",
+   "quote": "before the 30-50 tool definition cliff"
+  },
+  {
+   "name": "loaded-versus-used gap",
+   "type": "Concept",
+   "quote": "the loaded-versus-used gap is the earliest symptom to read"
+  },
+  {
+   "name": "single agent loop",
+   "type": "Method",
+   "quote": "a single agent loop with progressively disclosed skills"
+  },
+  {
+   "name": "orchestrated graph",
+   "type": "Concept",
+   "quote": "beats an orchestrated graph whenever one window holds the task"
+  },
+  {
+   "name": "per-task audit",
+   "type": "Method",
+   "quote": "but a per-task audit tied to the fold boundary"
+  },
+  {
+   "name": "fold boundary",
+   "type": "Concept",
+   "quote": "a per-task audit tied to the fold boundary"
+  },
+  {
+   "name": "total-token limit",
+   "type": "Concept",
+   "quote": "neither a total-token limit nor a fixed tool count"
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "count tokens by category"
+  },
+  {
+   "name": "test set",
+   "type": "Concept",
+   "quote": "re-run the test set after every cut"
+  }
+ ],
+ "relations": [
+  {
+   "source": "single agent loop",
+   "relation": "improves_on",
+   "target": "orchestrated graph",
+   "quote": "a single agent loop with progressively disclosed skills beats an orchestrated graph whenever one window holds the task",
+   "verifier": "supported",
+   "verifier_reason": "Quote says single agent loop beats orchestrated graph."
+  },
+  {
+   "source": "per-task audit",
+   "relation": "contrasts_with",
+   "target": "total-token limit",
+   "quote": "neither a total-token limit nor a fixed tool count, but a per-task audit tied to the fold boundary",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts per-task audit with total-token limit."
+  },
+  {
+   "source": "per-task audit",
+   "relation": "depends_on",
+   "target": "fold boundary",
+   "quote": "a per-task audit tied to the fold boundary",
+   "verifier": "supported",
+   "verifier_reason": "Quote says audit is tied to fold boundary."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "per-task audit",
+   "relation": "uses",
+   "target": "tokens",
+   "quote": "a per-task audit tied to the fold boundary: count tokens by category",
+   "verifier": "co_mention",
+   "verifier_reason": "Tokens are counted/reported, not actively used by audit."
+  },
+  {
+   "source": "per-task audit",
+   "relation": "depends_on",
+   "target": "test set",
+   "quote": "a per-task audit tied to the fold boundary: count tokens by category, log loaded versus used tools, fold only when the counts say the task no longer fits one window, and re-run the test set after every cut",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says audit re-runs test set, not depends on it."
+  }
+ ]
+}

@@ -8334,6 +8334,96 @@
   "how": "alias"
  },
  {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "context bloat",
+  "type": "Concept",
+  "quote": "A team can catch context bloat before the 30-50 tool definition cliff",
+  "id": "context-bloat",
+  "how": "alias"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "tool definition cliff",
+  "type": "Concept",
+  "quote": "before the 30-50 tool definition cliff",
+  "id": "tool-definition-cliff",
+  "how": "new"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "loaded-versus-used gap",
+  "type": "Concept",
+  "quote": "the loaded-versus-used gap is the earliest symptom to read",
+  "id": "loaded-versus-used-gap",
+  "how": "new"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "single agent loop",
+  "type": "Method",
+  "quote": "a single agent loop with progressively disclosed skills",
+  "id": "single-agent-loop",
+  "how": "alias"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "orchestrated graph",
+  "type": "Concept",
+  "quote": "beats an orchestrated graph whenever one window holds the task",
+  "id": "orchestrated-graph",
+  "how": "new"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "per-task audit",
+  "type": "Method",
+  "quote": "but a per-task audit tied to the fold boundary",
+  "id": "per-task-audit",
+  "how": "new"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "fold boundary",
+  "type": "Concept",
+  "quote": "a per-task audit tied to the fold boundary",
+  "id": "fold-boundary",
+  "how": "new"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "total-token limit",
+  "type": "Concept",
+  "quote": "neither a total-token limit nor a fixed tool count",
+  "id": "total-token-limit",
+  "how": "new"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "tokens",
+  "type": "Concept",
+  "quote": "count tokens by category",
+  "id": "tokens",
+  "how": "alias"
+ },
+ {
+  "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+  "kind": "evergreen",
+  "surface": "test set",
+  "type": "Concept",
+  "quote": "re-run the test set after every cut",
+  "id": "test-set",
+  "how": "new"
+ },
+ {
   "note": "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
   "kind": "evergreen",
   "surface": "covert channel",
@@ -42282,6 +42372,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "context bloat",
+  "type": "Concept",
+  "quote": "**Context bloat is the buildup of text in the context window that does not help the current task.**",
+  "id": "context-bloat",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "tool definitions",
+  "type": "Concept",
+  "quote": "Tool definitions load up front and are paid for on every step.",
+  "id": "tool-definitions",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "tool results",
+  "type": "Concept",
+  "quote": "Tool results often cost more than definitions and are easier to control.",
+  "id": "tool-results",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Notes on: MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "a crowded context can reduce accuracy because the model has more to read and more to confuse.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "tokens",
+  "type": "Concept",
+  "quote": "track per-task cost in tokens and time",
+  "id": "tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "load tools on demand",
+  "type": "Method",
+  "quote": "Load tools on demand, group tools into task-based sets, retire unused tools",
+  "id": "load-tools-on-demand",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "before-and-after test set",
+  "type": "Method",
+  "quote": "a before-and-after test set as the check",
+  "id": "before-and-after-test-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "kind": "source-note",
+  "surface": "workflow discipline",
+  "type": "Concept",
+  "quote": "Context discipline runs as a workflow, not a one-time fix.",
+  "id": "workflow-discipline",
+  "how": "new"
+ },
+ {
   "note": "notes-on-measuring-and-improving-coding-audit-realism-with-deployment-resources",
   "kind": "source-note",
   "surface": "realism win rate",
@@ -58092,7 +58263,7 @@
   "type": "Paper",
   "quote": "Notes on: Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
   "id": "who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58101,7 +58272,7 @@
   "type": "Concept",
   "quote": "Anytime-Valid Attribution in LLM Evaluation Pipelines",
   "id": "anytime-valid-attribution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58110,7 +58281,7 @@
   "type": "Concept",
   "quote": "A monitoring construction for LLM evaluation pipelines that separates a real system regression from a quiet change to the judge itself.",
   "id": "monitoring-construction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58128,7 +58299,7 @@
   "type": "Tool",
   "quote": "A cheap judge scores every item, a strong judge is sampled under a budget",
   "id": "cheap-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58137,7 +58308,7 @@
   "type": "Tool",
   "quote": "a strong judge is sampled under a budget",
   "id": "strong-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58146,7 +58317,7 @@
   "type": "Method",
   "quote": "one e-process watches the per-(rubric x stratum) cells for system drift",
   "id": "e-process",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58164,7 +58335,7 @@
   "type": "Method",
   "quote": "a guard-window rule combines the two stopping times into a verdict of none, system, or judge",
   "id": "guard-window-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58191,7 +58362,7 @@
   "type": "Metric",
   "quote": "drives a second e-process on the judge-versus-human gap",
   "id": "judge-versus-human-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58200,7 +58371,7 @@
   "type": "Concept",
   "quote": "one anchor is re-scored by the current judge",
   "id": "anchor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58209,7 +58380,7 @@
   "type": "Metric",
   "quote": "judge drift is detected with 0 judge-to-system misattribution",
   "id": "judge-to-system-misattribution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58218,7 +58389,7 @@
   "type": "Dataset",
   "quote": "under-provisioned anchors (k=50, rate 1/20) let genuine judge drift land in system in 48-50 of 60 (HelpSteer2) and 54-58 of 60 (TL;DR) runs.",
   "id": "helpsteer2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58236,7 +58407,7 @@
   "type": "Concept",
   "quote": "A guard-window rule turns two stopping times into an explicit none/system/judge verdict.",
   "id": "none-system-judge-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58245,7 +58416,7 @@
   "type": "Method",
   "quote": "Naive repeated z-testing false-alarms on drift-free streams.",
   "id": "z-testing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58254,7 +58425,7 @@
   "type": "Method",
   "quote": "A carefully calibrated Page-Hinkley detector holds its false-alarm budget but detects the real lenient bump only 8% of the time.",
   "id": "page-hinkley-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58263,7 +58434,7 @@
   "type": "Metric",
   "quote": "cannot manufacture false judge verdicts beyond alpha_judge",
   "id": "alpha_judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58272,7 +58443,7 @@
   "type": "Concept",
   "quote": "A strict-prompt policy change that genuinely contaminates the main monitor is correctly attributed on 110 of 120 contaminated runs at guard width W=300",
   "id": "strict-prompt-policy-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58290,7 +58461,7 @@
   "type": "Method",
   "quote": "The monitor runs at roughly half the cost of full strong-judging.",
   "id": "full-strong-judging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58299,7 +58470,7 @@
   "type": "Metric",
   "quote": "The featured configuration is at cost-fraction about 0.64 (HelpSteer2) / 0.63-0.65 (TL;DR) of strong-evaluating every item",
   "id": "cost-fraction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58308,7 +58479,7 @@
   "type": "Method",
   "quote": "Anchor refresh is needed when the human labels themselves become stale.",
   "id": "anchor-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58326,7 +58497,7 @@
   "type": "Concept",
   "quote": "the anchor process keeps reporting judge-vs-anchor disagreement, but its reading as judge drift weakens until a periodic anchor refresh re-establishes the baseline.",
   "id": "judge-vs-anchor-disagreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
@@ -58344,7 +58515,7 @@
   "type": "Tool",
   "quote": "A silent gemini-3.1-pro to 3.5-flash bump is detected as judge drift",
   "id": "3.5-flash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",

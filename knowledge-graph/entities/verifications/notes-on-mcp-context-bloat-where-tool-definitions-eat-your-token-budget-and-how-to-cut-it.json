@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 971,
+ "completion_tokens": 537,
+ "reasoning_tokens": 401,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.5,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tool definitions",
+   "relation": "part_of",
+   "target": "context bloat",
+   "verdict": "supported",
+   "reason": "Quote lists unused tool definitions as a cause/component of context bloat."
+  },
+  {
+   "id": 1,
+   "source": "tool results",
+   "relation": "part_of",
+   "target": "context bloat",
+   "verdict": "supported",
+   "reason": "Quote lists oversized tool results as a cause/component of context bloat."
+  },
+  {
+   "id": 2,
+   "source": "before-and-after test set",
+   "relation": "part_of",
+   "target": "workflow discipline",
+   "verdict": "co_mention",
+   "reason": "Quote lists workflow discipline and test set as separate additions; no part_of link."
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "note": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06010fe1b31286e7",
+ "extracted_at": "2026-12-09T16:21:45-05:00",
+ "prompt_tokens": 1603,
+ "completion_tokens": 4222,
+ "reasoning_tokens": 3576,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 150.1,
+ "completion_tokens_all": 4222,
+ "entities": [
+  {
+   "name": "context bloat",
+   "type": "Concept",
+   "quote": "**Context bloat is the buildup of text in the context window that does not help the current task.**"
+  },
+  {
+   "name": "tool definitions",
+   "type": "Concept",
+   "quote": "Tool definitions load up front and are paid for on every step."
+  },
+  {
+   "name": "tool results",
+   "type": "Concept",
+   "quote": "Tool results often cost more than definitions and are easier to control."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Notes on: MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "a crowded context can reduce accuracy because the model has more to read and more to confuse."
+  },
+  {
+   "name": "tokens",
+   "type": "Concept",
+   "quote": "track per-task cost in tokens and time"
+  },
+  {
+   "name": "load tools on demand",
+   "type": "Method",
+   "quote": "Load tools on demand, group tools into task-based sets, retire unused tools"
+  },
+  {
+   "name": "before-and-after test set",
+   "type": "Method",
+   "quote": "a before-and-after test set as the check"
+  },
+  {
+   "name": "workflow discipline",
+   "type": "Concept",
+   "quote": "Context discipline runs as a workflow, not a one-time fix."
+  }
+ ],
+ "relations": [
+  {
+   "source": "tool definitions",
+   "relation": "part_of",
+   "target": "context bloat",
+   "quote": "**Context bloat is the buildup of text in the context window that does not help the current task.** Unused tool definitions and oversized tool results bloat the window",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists unused tool definitions as a cause/component of context bloat."
+  },
+  {
+   "source": "tool results",
+   "relation": "part_of",
+   "target": "context bloat",
+   "quote": "**Context bloat is the buildup of text in the context window that does not help the current task.** Unused tool definitions and oversized tool results bloat the window",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists oversized tool results as a cause/component of context bloat."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "before-and-after test set",
+   "relation": "part_of",
+   "target": "workflow discipline",
+   "quote": "It adds workflow discipline for catching bloat over time and a before-and-after test set as the check.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote lists workflow discipline and test set as separate additions; no part_of link."
+  }
+ ]
+}

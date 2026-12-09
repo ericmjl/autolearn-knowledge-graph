@@ -1,0 +1,54 @@
+{
+ "note": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1027,
+ "completion_tokens": 941,
+ "reasoning_tokens": 745,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.0,
+ "completion_tokens_all": 941,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "single agent loop",
+   "relation": "improves_on",
+   "target": "orchestrated graph",
+   "verdict": "supported",
+   "reason": "Quote says single agent loop beats orchestrated graph."
+  },
+  {
+   "id": 1,
+   "source": "per-task audit",
+   "relation": "contrasts_with",
+   "target": "total-token limit",
+   "verdict": "supported",
+   "reason": "Quote contrasts per-task audit with total-token limit."
+  },
+  {
+   "id": 2,
+   "source": "per-task audit",
+   "relation": "depends_on",
+   "target": "fold boundary",
+   "verdict": "supported",
+   "reason": "Quote says audit is tied to fold boundary."
+  },
+  {
+   "id": 3,
+   "source": "per-task audit",
+   "relation": "uses",
+   "target": "tokens",
+   "verdict": "co_mention",
+   "reason": "Tokens are counted/reported, not actively used by audit."
+  },
+  {
+   "id": 4,
+   "source": "per-task audit",
+   "relation": "depends_on",
+   "target": "test set",
+   "verdict": "wrong_type",
+   "reason": "Quote says audit re-runs test set, not depends on it."
+  }
+ ]
+}
