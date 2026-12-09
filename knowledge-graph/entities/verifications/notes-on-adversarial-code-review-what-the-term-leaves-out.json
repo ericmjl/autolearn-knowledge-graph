@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1067,
+ "completion_tokens": 355,
+ "reasoning_tokens": 174,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.9,
+ "completion_tokens_all": 355,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Critic prompt",
+   "relation": "part_of",
+   "target": "Adversarial code review",
+   "verdict": "supported",
+   "reason": "Quote lists critic prompt as one of four practices under adversarial code review."
+  },
+  {
+   "id": 1,
+   "source": "Two-reviewer orchestrator",
+   "relation": "part_of",
+   "target": "Adversarial code review",
+   "verdict": "supported",
+   "reason": "Quote lists two-reviewer orchestrator as one of four practices under adversarial code review."
+  },
+  {
+   "id": 2,
+   "source": "Platform ensemble",
+   "relation": "part_of",
+   "target": "Adversarial code review",
+   "verdict": "supported",
+   "reason": "Quote lists platform ensemble as one of four practices under adversarial code review."
+  },
+  {
+   "id": 3,
+   "source": "Attacker-minded human reviewers",
+   "relation": "part_of",
+   "target": "Adversarial code review",
+   "verdict": "supported",
+   "reason": "Quote lists attacker-minded human reviewers as one of four practices under adversarial code review."
+  }
+ ]
+}

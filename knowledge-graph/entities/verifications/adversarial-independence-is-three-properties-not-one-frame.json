@@ -1,0 +1,38 @@
+{
+ "note": "adversarial-independence-is-three-properties-not-one-frame",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 998,
+ "completion_tokens": 316,
+ "reasoning_tokens": 183,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.5,
+ "completion_tokens_all": 316,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "error independence",
+   "relation": "part_of",
+   "target": "adversarial independence",
+   "verdict": "supported",
+   "reason": "Quote lists error independence as one of three properties bundled in adversarial independence."
+  },
+  {
+   "id": 1,
+   "source": "organizational independence",
+   "relation": "part_of",
+   "target": "adversarial independence",
+   "verdict": "supported",
+   "reason": "Quote lists organizational independence as one of three properties bundled in adversarial independence."
+  },
+  {
+   "id": 2,
+   "source": "task framing",
+   "relation": "part_of",
+   "target": "adversarial independence",
+   "verdict": "supported",
+   "reason": "Quote lists task framing as one of three properties bundled in adversarial independence."
+  }
+ ]
+}

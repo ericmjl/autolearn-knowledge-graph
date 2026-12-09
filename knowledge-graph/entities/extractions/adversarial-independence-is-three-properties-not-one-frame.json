@@ -1,0 +1,102 @@
+{
+ "note": "adversarial-independence-is-three-properties-not-one-frame",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "39717fe09647327e",
+ "extracted_at": "2026-12-09T12:23:32-05:00",
+ "prompt_tokens": 1444,
+ "completion_tokens": 8479,
+ "reasoning_tokens": 7712,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 211.4,
+ "completion_tokens_all": 8479,
+ "entities": [
+  {
+   "name": "adversarial independence",
+   "type": "Concept",
+   "quote": "Adversarial independence is three properties, not one frame."
+  },
+  {
+   "name": "task framing",
+   "type": "Concept",
+   "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs"
+  },
+  {
+   "name": "error independence",
+   "type": "Concept",
+   "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs"
+  },
+  {
+   "name": "organizational independence",
+   "type": "Concept",
+   "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs"
+  },
+  {
+   "name": "CounterProof source",
+   "type": "Paper",
+   "quote": "A study across more than 350 models, reported in the CounterProof source, finds that two models that both get something wrong agree on the same wrong answer far more often than chance"
+  },
+  {
+   "name": "two-reviewer setups",
+   "type": "Concept",
+   "quote": "The error-independence half is where two-reviewer setups fall short."
+  },
+  {
+   "name": "three-leg checklist",
+   "type": "Method",
+   "quote": "The synthesis is a three-leg checklist."
+  },
+  {
+   "name": "reachable surface",
+   "type": "Concept",
+   "quote": "Keep the conclusion off the reviewer's reachable surface until the check finishes"
+  },
+  {
+   "name": "blind phase",
+   "type": "Concept",
+   "quote": "A blind phase satisfies one leg, so the reachable surface alone is not an audit."
+  },
+  {
+   "name": "named person",
+   "type": "Person",
+   "quote": "Then a named person signs, so the record names an accountable party instead of a model's verdict."
+  }
+ ],
+ "relations": [
+  {
+   "source": "error independence",
+   "relation": "part_of",
+   "target": "adversarial independence",
+   "quote": "Adversarial independence is three properties, not one frame. In the CounterProof source, the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists error independence as one of three properties bundled in adversarial independence."
+  },
+  {
+   "source": "organizational independence",
+   "relation": "part_of",
+   "target": "adversarial independence",
+   "quote": "Adversarial independence is three properties, not one frame. In the CounterProof source, the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists organizational independence as one of three properties bundled in adversarial independence."
+  },
+  {
+   "source": "task framing",
+   "relation": "part_of",
+   "target": "adversarial independence",
+   "quote": "Adversarial independence is three properties, not one frame. In the CounterProof source, the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists task framing as one of three properties bundled in adversarial independence."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

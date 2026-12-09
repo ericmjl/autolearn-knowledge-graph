@@ -31969,6 +31969,114 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "adversarial-independence": {
+   "name": "adversarial independence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-framing": {
+   "name": "task framing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-independence": {
+   "name": "error independence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "organizational-independence": {
+   "name": "organizational independence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "counterproof-source": {
+   "name": "CounterProof source",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-reviewer-setups": {
+   "name": "two-reviewer setups",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-leg-checklist": {
+   "name": "three-leg checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-phase": {
+   "name": "blind phase",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "named-person": {
+   "name": "named person",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-code-review": {
+   "name": "Adversarial code review",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critic-prompt": {
+   "name": "Critic prompt",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-reviewer-orchestrator": {
+   "name": "Two-reviewer orchestrator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "platform-ensemble": {
+   "name": "Platform ensemble",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attacker-minded-human-reviewers": {
+   "name": "Attacker-minded human reviewers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "brief": {
+   "name": "Brief",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-outputs": {
+   "name": "Blind outputs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-rungs": {
+   "name": "Evidence rungs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "named-signature": {
+   "name": "Named signature",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -45804,6 +45912,46 @@
    "string": 0.75,
    "cosine": 0.729,
    "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "error independence",
+   "b": "independence",
+   "b_id": "independence",
+   "string": 0.8,
+   "cosine": 0.849,
+   "note": "adversarial-independence-is-three-properties-not-one-frame",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blind phase",
+   "b": "blinded panel",
+   "b_id": "blinded-panel",
+   "string": 0.75,
+   "cosine": 0.779,
+   "note": "adversarial-independence-is-three-properties-not-one-frame",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Adversarial code review",
+   "b": "adversarial review",
+   "b_id": "adversarial-review",
+   "string": 0.878,
+   "cosine": 0.911,
+   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evidence rungs",
+   "b": "evidence gap",
+   "b_id": "evidence-gap",
+   "string": 0.8,
+   "cosine": 0.764,
+   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

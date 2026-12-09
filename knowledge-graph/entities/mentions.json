@@ -2565,6 +2565,96 @@
   "how": "alias"
  },
  {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "adversarial independence",
+  "type": "Concept",
+  "quote": "Adversarial independence is three properties, not one frame.",
+  "id": "adversarial-independence",
+  "how": "new"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "task framing",
+  "type": "Concept",
+  "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
+  "id": "task-framing",
+  "how": "new"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "error independence",
+  "type": "Concept",
+  "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
+  "id": "error-independence",
+  "how": "new"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "organizational independence",
+  "type": "Concept",
+  "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
+  "id": "organizational-independence",
+  "how": "new"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "CounterProof source",
+  "type": "Paper",
+  "quote": "A study across more than 350 models, reported in the CounterProof source, finds that two models that both get something wrong agree on the same wrong answer far more often than chance",
+  "id": "counterproof-source",
+  "how": "new"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "two-reviewer setups",
+  "type": "Concept",
+  "quote": "The error-independence half is where two-reviewer setups fall short.",
+  "id": "two-reviewer-setups",
+  "how": "new"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "three-leg checklist",
+  "type": "Method",
+  "quote": "The synthesis is a three-leg checklist.",
+  "id": "three-leg-checklist",
+  "how": "new"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "reachable surface",
+  "type": "Concept",
+  "quote": "Keep the conclusion off the reviewer's reachable surface until the check finishes",
+  "id": "reachable-surface",
+  "how": "alias"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "blind phase",
+  "type": "Concept",
+  "quote": "A blind phase satisfies one leg, so the reachable surface alone is not an audit.",
+  "id": "blind-phase",
+  "how": "new"
+ },
+ {
+  "note": "adversarial-independence-is-three-properties-not-one-frame",
+  "kind": "evergreen",
+  "surface": "named person",
+  "type": "Person",
+  "quote": "Then a named person signs, so the record names an accountable party instead of a model's verdict.",
+  "id": "named-person",
+  "how": "new"
+ },
+ {
   "note": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
   "kind": "evergreen",
   "surface": "Agent faithfulness",
@@ -12345,7 +12435,7 @@
   "type": "Tool",
   "quote": "loads the full schema only when the model calls ToolSearch",
   "id": "toolsearch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
@@ -12354,7 +12444,7 @@
   "type": "Method",
   "quote": "Auto-caching adds a single cache_control parameter",
   "id": "auto-caching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
@@ -12363,7 +12453,7 @@
   "type": "Concept",
   "quote": "Auto-caching adds a single cache_control parameter",
   "id": "cache_control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
@@ -12372,7 +12462,7 @@
   "type": "Organization",
   "quote": "Manus independently reached the same rule from a different angle",
   "id": "manus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
@@ -12381,7 +12471,7 @@
   "type": "Person",
   "quote": "founder Peak Ji calls the KV-cache hit rate",
   "id": "peak-ji",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
@@ -12390,7 +12480,7 @@
   "type": "Metric",
   "quote": "founder Peak Ji calls the KV-cache hit rate the single most important metric",
   "id": "kv-cache-hit-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "full-execution-traces-make-multi-agent-failure-attribution-work",
@@ -19494,6 +19584,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Adversarial code review",
+  "type": "Concept",
+  "quote": "The authors separate four practices that go by the name adversarial code review",
+  "id": "adversarial-code-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Critic prompt",
+  "type": "Method",
+  "quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
+  "id": "critic-prompt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Two-reviewer orchestrator",
+  "type": "Method",
+  "quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
+  "id": "two-reviewer-orchestrator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Platform ensemble",
+  "type": "Method",
+  "quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
+  "id": "platform-ensemble",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Attacker-minded human reviewers",
+  "type": "Method",
+  "quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
+  "id": "attacker-minded-human-reviewers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Task framing",
+  "type": "Concept",
+  "quote": "the attacker's task framing",
+  "id": "task-framing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Error independence",
+  "type": "Concept",
+  "quote": "error independence between reviewers",
+  "id": "error-independence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Organizational independence",
+  "type": "Concept",
+  "quote": "organizational independence of whoever signs",
+  "id": "organizational-independence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Brief",
+  "type": "Concept",
+  "quote": "the brief (prompt, tools, evidence bundle, role framing)",
+  "id": "brief",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Blind outputs",
+  "type": "Concept",
+  "quote": "Blind outputs are captured before adjudication exists",
+  "id": "blind-outputs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Evidence rungs",
+  "type": "Concept",
+  "quote": "Evidence rungs grade findings",
+  "id": "evidence-rungs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+  "kind": "source-note",
+  "surface": "Named signature",
+  "type": "Concept",
+  "quote": "adjudication should end in a named signature over a record",
+  "id": "named-signature",
+  "how": "new"
+ },
+ {
   "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
   "kind": "source-note",
   "surface": "Agent drift",
@@ -23604,7 +23802,7 @@
   "type": "Concept",
   "quote": "Anthropic Says Cache Misses Are Production Incidents",
   "id": "cache-misses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
@@ -23613,7 +23811,7 @@
   "type": "Concept",
   "quote": "Anthropic Says Cache Misses Are Production Incidents",
   "id": "production-incidents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
@@ -23658,7 +23856,7 @@
   "type": "Concept",
   "quote": "keep the prompt prefix byte-identical across requests",
   "id": "prefix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
@@ -23667,7 +23865,7 @@
   "type": "Concept",
   "quote": "built its framework on stable prefixes",
   "id": "stable-prefixes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
@@ -23685,7 +23883,7 @@
   "type": "Person",
   "quote": "Thariq Shafi wrote that the Claude Code team builds its entire harness around prompt caching",
   "id": "thariq-shafi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
@@ -23703,7 +23901,7 @@
   "type": "Metric",
   "quote": "treats drops in cache hit rate as production incidents",
   "id": "cache-hit-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
@@ -23712,7 +23910,7 @@
   "type": "Tool",
   "quote": "at the top level of a Messages API request",
   "id": "messages-api",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
@@ -23730,7 +23928,7 @@
   "type": "Tool",
   "quote": "EnterPlanMode and ExitPlanMode are callable functions",
   "id": "enterplanmode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
@@ -23766,7 +23964,7 @@
   "type": "Organization",
   "quote": "The Claude Code team puts system prompt, tool definitions, and project configuration first and the conversation last",
   "id": "claude-code-team",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
