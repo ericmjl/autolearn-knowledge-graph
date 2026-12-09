@@ -1,0 +1,135 @@
+{
+ "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d777857bd4038cc0",
+ "extracted_at": "2026-12-08T23:16:08-05:00",
+ "prompt_tokens": 1317,
+ "completion_tokens": 4491,
+ "reasoning_tokens": 3585,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 114.4,
+ "completion_tokens_all": 4491,
+ "entities": [
+  {
+   "name": "reward-hacking monitoring promise",
+   "type": "Concept",
+   "quote": "A reward-hacking monitoring promise is only as strong as the capture behind it."
+  },
+  {
+   "name": "capture",
+   "type": "Concept",
+   "quote": "the capture is the audit trail for the premise"
+  },
+  {
+   "name": "JavaScript-rendered shell",
+   "type": "Tool",
+   "quote": "A JavaScript-rendered shell confirms the title, the authors and the date, and nothing about the numbers"
+  },
+  {
+   "name": "synthetic-training premise",
+   "type": "Concept",
+   "quote": "treat the synthetic-training premise as unverified until the capture behind its generalization numbers is read"
+  },
+  {
+   "name": "probe-based monitors",
+   "type": "Method",
+   "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data"
+  },
+  {
+   "name": "zero-shot LLM monitors",
+   "type": "Method",
+   "quote": "zero-shot LLM monitors decline the same way"
+  },
+  {
+   "name": "synthetic data",
+   "type": "Concept",
+   "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data and degrade to near-random on naturally emerging hacking"
+  },
+  {
+   "name": "naturally emerging hacking",
+   "type": "Concept",
+   "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data and degrade to near-random on naturally emerging hacking"
+  },
+  {
+   "name": "instruction-induced hacking",
+   "type": "Concept",
+   "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data"
+  },
+  {
+   "name": "false-positive rate",
+   "type": "Metric",
+   "quote": "hold the false-positive rate per slice visible"
+  },
+  {
+   "name": "deployment distribution",
+   "type": "Concept",
+   "quote": "a promised transfer of hacking behavior from stale synthetic text to the deployment distribution stays unverified"
+  },
+  {
+   "name": "slice coverage",
+   "type": "Concept",
+   "quote": "until the capture behind its generalization numbers is read and the slice coverage is visible"
+  }
+ ],
+ "relations": [
+  {
+   "source": "reward-hacking monitoring promise",
+   "relation": "depends_on",
+   "target": "capture",
+   "quote": "A reward-hacking monitoring promise is only as strong as the capture behind it.",
+   "verifier": "supported",
+   "verifier_reason": "Promise is explicitly only as strong as the capture behind it."
+  },
+  {
+   "source": "synthetic-training premise",
+   "relation": "depends_on",
+   "target": "capture",
+   "quote": "treat the synthetic-training premise as unverified until the capture behind its generalization numbers is read",
+   "verifier": "supported",
+   "verifier_reason": "Premise is unverified until the capture behind its numbers is read."
+  },
+  {
+   "source": "probe-based monitors",
+   "relation": "uses",
+   "target": "instruction-induced hacking",
+   "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data",
+   "verifier": "supported",
+   "verifier_reason": "Monitors are trained on instruction-induced hacking.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "probe-based monitors",
+    "relation": "evaluated_on",
+    "target": "synthetic data",
+    "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data"
+   },
+   "reason": "evaluated_on target is Concept"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "probe-based monitors",
+    "relation": "evaluated_on",
+    "target": "naturally emerging hacking",
+    "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data and degrade to near-random on naturally emerging hacking"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

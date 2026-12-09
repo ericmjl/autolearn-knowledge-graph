@@ -1,0 +1,38 @@
+{
+ "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 929,
+ "completion_tokens": 518,
+ "reasoning_tokens": 394,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.5,
+ "completion_tokens_all": 518,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reward-hacking monitoring promise",
+   "relation": "depends_on",
+   "target": "capture",
+   "verdict": "supported",
+   "reason": "Promise is explicitly only as strong as the capture behind it."
+  },
+  {
+   "id": 1,
+   "source": "synthetic-training premise",
+   "relation": "depends_on",
+   "target": "capture",
+   "verdict": "supported",
+   "reason": "Premise is unverified until the capture behind its numbers is read."
+  },
+  {
+   "id": 2,
+   "source": "probe-based monitors",
+   "relation": "uses",
+   "target": "instruction-induced hacking",
+   "verdict": "supported",
+   "reason": "Monitors are trained on instruction-induced hacking."
+  }
+ ]
+}

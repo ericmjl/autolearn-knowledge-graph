@@ -31029,6 +31029,108 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "reward-hacking-monitoring-promise": {
+   "name": "reward-hacking monitoring promise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "capture": {
+   "name": "capture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "javascript-rendered-shell": {
+   "name": "JavaScript-rendered shell",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-training-premise": {
+   "name": "synthetic-training premise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naturally-emerging-hacking": {
+   "name": "naturally emerging hacking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instruction-induced-hacking": {
+   "name": "instruction-induced hacking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deployment-distribution": {
+   "name": "deployment distribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slice-coverage": {
+   "name": "slice coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reward-hacking-behavior-can-generalize-across-tasks": {
+   "name": "Reward hacking behavior can generalize across tasks",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kei-nishimura-gasparian": {
+   "name": "Kei Nishimura-Gasparian",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "isaac-dunn": {
+   "name": "Isaac Dunn",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "henry-sleight": {
+   "name": "Henry Sleight",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "miles-turpin": {
+   "name": "Miles Turpin",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evhub": {
+   "name": "evhub",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "carson-denison": {
+   "name": "Carson Denison",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ethan-perez": {
+   "name": "Ethan Perez",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mats-program": {
+   "name": "MATS Program",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -44344,6 +44446,26 @@
    "string": 0.725,
    "cosine": 0.875,
    "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "instruction-induced hacking",
+   "b": "Instructed hacking",
+   "b_id": "instructed-hacking",
+   "string": 0.8,
+   "cosine": 0.876,
+   "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "slice coverage",
+   "b": "claim coverage",
+   "b_id": "claim-coverage",
+   "string": 0.786,
+   "cosine": 0.814,
+   "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

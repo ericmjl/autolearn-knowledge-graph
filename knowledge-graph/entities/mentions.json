@@ -1251,6 +1251,114 @@
   "how": "alias"
  },
  {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "reward-hacking monitoring promise",
+  "type": "Concept",
+  "quote": "A reward-hacking monitoring promise is only as strong as the capture behind it.",
+  "id": "reward-hacking-monitoring-promise",
+  "how": "new"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "capture",
+  "type": "Concept",
+  "quote": "the capture is the audit trail for the premise",
+  "id": "capture",
+  "how": "new"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "JavaScript-rendered shell",
+  "type": "Tool",
+  "quote": "A JavaScript-rendered shell confirms the title, the authors and the date, and nothing about the numbers",
+  "id": "javascript-rendered-shell",
+  "how": "new"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "synthetic-training premise",
+  "type": "Concept",
+  "quote": "treat the synthetic-training premise as unverified until the capture behind its generalization numbers is read",
+  "id": "synthetic-training-premise",
+  "how": "new"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "probe-based monitors",
+  "type": "Method",
+  "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data",
+  "id": "probe-based-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "zero-shot LLM monitors",
+  "type": "Method",
+  "quote": "zero-shot LLM monitors decline the same way",
+  "id": "zero-shot-llm-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "synthetic data",
+  "type": "Concept",
+  "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data and degrade to near-random on naturally emerging hacking",
+  "id": "synthetic-data",
+  "how": "alias"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "naturally emerging hacking",
+  "type": "Concept",
+  "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data and degrade to near-random on naturally emerging hacking",
+  "id": "naturally-emerging-hacking",
+  "how": "new"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "instruction-induced hacking",
+  "type": "Concept",
+  "quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data",
+  "id": "instruction-induced-hacking",
+  "how": "new"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "false-positive rate",
+  "type": "Metric",
+  "quote": "hold the false-positive rate per slice visible",
+  "id": "false-positive-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "deployment distribution",
+  "type": "Concept",
+  "quote": "a promised transfer of hacking behavior from stale synthetic text to the deployment distribution stays unverified",
+  "id": "deployment-distribution",
+  "how": "new"
+ },
+ {
+  "note": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+  "kind": "evergreen",
+  "surface": "slice coverage",
+  "type": "Concept",
+  "quote": "until the capture behind its generalization numbers is read and the slice coverage is visible",
+  "id": "slice-coverage",
+  "how": "new"
+ },
+ {
   "note": "a-passing-sufficiency-gate-can-be-an-edit-detector",
   "kind": "evergreen",
   "surface": "ChainCheck",
@@ -1608,7 +1716,7 @@
   "type": "Concept",
   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
   "id": "single-agent-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
@@ -1617,7 +1725,7 @@
   "type": "Concept",
   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
   "id": "orchestrated-subagent-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
@@ -1626,7 +1734,7 @@
   "type": "Method",
   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
   "id": "progressively-disclosed-skills",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
@@ -1635,7 +1743,7 @@
   "type": "Concept",
   "quote": "whenever the task fits in one context window",
   "id": "context-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
@@ -1653,7 +1761,7 @@
   "type": "Concept",
   "quote": "Measure the single-agent baseline first, fold against a task-completion eval",
   "id": "task-completion-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
@@ -1671,7 +1779,7 @@
   "type": "Method",
   "quote": "fold against a task-completion eval",
   "id": "fold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -24954,7 +25062,7 @@
   "type": "Concept",
   "quote": "A single agent with skills often beats orchestrated subagents on quality.",
   "id": "single-agent-with-skills",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
@@ -24963,7 +25071,7 @@
   "type": "Concept",
   "quote": "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality",
   "id": "one-prompt-for-everything-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
@@ -24972,7 +25080,7 @@
   "type": "Concept",
   "quote": "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality",
   "id": "subagent-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
@@ -24981,7 +25089,7 @@
   "type": "Concept",
   "quote": "A single agent with skills often beats orchestrated subagents on quality.",
   "id": "orchestrated-subagents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
@@ -24990,7 +25098,7 @@
   "type": "Concept",
   "quote": "single main agent loop with progressively disclosed context and tools",
   "id": "single-main-agent-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
@@ -24999,7 +25107,7 @@
   "type": "Concept",
   "quote": "single main agent loop with progressively disclosed context and tools",
   "id": "progressively-disclosed-context-and-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
@@ -25008,7 +25116,7 @@
   "type": "Dataset",
   "quote": "Migration uses a small end-to-end eval, then one-at-a-time folding.",
   "id": "end-to-end-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
@@ -46491,6 +46599,96 @@
   "type": "Metric",
   "quote": "Llama3.3-70B-Instruct alone scores 32.60 exact match, and MADAM-RAG reaches only 34.40 exact match on RAMDocs",
   "id": "exact-match",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "Reward hacking behavior can generalize across tasks",
+  "type": "Paper",
+  "quote": "# Notes on: Reward hacking behavior can generalize across tasks — LessWrong",
+  "id": "reward-hacking-behavior-can-generalize-across-tasks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "Kei Nishimura-Gasparian",
+  "type": "Person",
+  "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date",
+  "id": "kei-nishimura-gasparian",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "Isaac Dunn",
+  "type": "Person",
+  "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date",
+  "id": "isaac-dunn",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "Henry Sleight",
+  "type": "Person",
+  "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date",
+  "id": "henry-sleight",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "Miles Turpin",
+  "type": "Person",
+  "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date",
+  "id": "miles-turpin",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "evhub",
+  "type": "Person",
+  "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date",
+  "id": "evhub",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "Carson Denison",
+  "type": "Person",
+  "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date",
+  "id": "carson-denison",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "Ethan Perez",
+  "type": "Person",
+  "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date",
+  "id": "ethan-perez",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "MATS Program",
+  "type": "Organization",
+  "quote": "tagged Reward Functions, MATS Program and AI",
+  "id": "mats-program",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+  "kind": "source-note",
+  "surface": "JavaScript-rendered shell",
+  "type": "Concept",
+  "quote": "The capture is a JavaScript-rendered shell.",
+  "id": "javascript-rendered-shell",
   "how": "alias"
  },
  {

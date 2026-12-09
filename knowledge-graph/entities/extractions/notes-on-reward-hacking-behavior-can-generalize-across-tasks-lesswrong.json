@@ -1,0 +1,77 @@
+{
+ "note": "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1ed586cbbc2e2ab8",
+ "extracted_at": "2026-12-08T23:15:58-05:00",
+ "prompt_tokens": 1456,
+ "completion_tokens": 3043,
+ "reasoning_tokens": 2207,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.2,
+ "completion_tokens_all": 3043,
+ "entities": [
+  {
+   "name": "Reward hacking behavior can generalize across tasks",
+   "type": "Paper",
+   "quote": "# Notes on: Reward hacking behavior can generalize across tasks — LessWrong"
+  },
+  {
+   "name": "Kei Nishimura-Gasparian",
+   "type": "Person",
+   "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date"
+  },
+  {
+   "name": "Isaac Dunn",
+   "type": "Person",
+   "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date"
+  },
+  {
+   "name": "Henry Sleight",
+   "type": "Person",
+   "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date"
+  },
+  {
+   "name": "Miles Turpin",
+   "type": "Person",
+   "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date"
+  },
+  {
+   "name": "evhub",
+   "type": "Person",
+   "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date"
+  },
+  {
+   "name": "Carson Denison",
+   "type": "Person",
+   "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date"
+  },
+  {
+   "name": "Ethan Perez",
+   "type": "Person",
+   "quote": "The shell lists Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, evhub, Carson Denison, Ethan Perez as bylines under the 28th May 2024 date"
+  },
+  {
+   "name": "MATS Program",
+   "type": "Organization",
+   "quote": "tagged Reward Functions, MATS Program and AI"
+  },
+  {
+   "name": "JavaScript-rendered shell",
+   "type": "Concept",
+   "quote": "The capture is a JavaScript-rendered shell."
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

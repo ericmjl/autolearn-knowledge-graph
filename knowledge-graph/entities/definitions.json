@@ -9633,6 +9633,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "capture": {
+   "evidence_quote": "the capture is the audit trail for the premise",
+   "generated_at": "2026-12-08T23:28:35-05:00",
+   "input_hash": "203f553b96991017",
+   "model": "inkling-2-mini",
+   "name": "capture",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture"
+   ],
+   "text": "Capture is the audit trail for the premise; the monitor is a hypothesis until the capture is read.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states capture is the audit trail for the premise and that the monitor is a hypothesis until it is read."
+  },
   "capture-the-flag-challenges": {
    "generated_at": "2026-12-05T05:27:47-05:00",
    "input_hash": "d23d9c9bcdde63fd",
@@ -9644,6 +9659,20 @@
    ],
    "text": "",
    "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "carson-denison": {
+   "generated_at": "2026-12-08T23:28:35-05:00",
+   "input_hash": "996dcbb853ce2e06",
+   "model": "inkling-2-mini",
+   "name": "Carson Denison",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Person",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -18868,6 +18897,20 @@
    "verdict": "wrong",
    "verifier_reason": "Passage says surveys complement benchmarks, RCTs, and broad-deployment data; it does not say deployment data complement benchmarks and RCTs."
   },
+  "deployment-distribution": {
+   "generated_at": "2026-12-08T23:28:35-05:00",
+   "input_hash": "1498aeb43a367988",
+   "model": "inkling-2-mini",
+   "name": "deployment distribution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "deployment-prevalence-estimates": {
    "evidence_quote": "do not estimate how often a deployed agent will fail",
    "generated_at": "2026-12-05T03:22:10-05:00",
@@ -22469,6 +22512,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "ethan-perez": {
+   "generated_at": "2026-12-08T23:28:56-05:00",
+   "input_hash": "52436743bc2ab3d8",
+   "model": "inkling-2-mini",
+   "name": "Ethan Perez",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "eugene-yan": {
    "generated_at": "2026-12-05T18:33:02-05:00",
    "input_hash": "d2dab4f8c8711e6d",
@@ -23076,6 +23133,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it is a SentinelAgent component collecting traces via OpenTelemetry and Arize Phoenix into the interaction graph."
+  },
+  "evhub": {
+   "generated_at": "2026-12-08T23:28:56-05:00",
+   "input_hash": "97a73a65d6f41e19",
+   "model": "inkling-2-mini",
+   "name": "evhub",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "eviction": {
    "evidence_quote": "Eviction keeps a subset of original entries",
@@ -24770,22 +24841,23 @@
    "verifier_reason": "Passage defines it as the multi-hop case where no single passage contains the full answer."
   },
   "false-positive-rate": {
-   "evidence_quote": "recall at fixed false-positive rate",
-   "generated_at": "2026-12-06T11:37:29-05:00",
-   "input_hash": "07242cdf2a987710",
+   "evidence_quote": "Tune the threshold on recall at fixed false-positive rate with representative validation sets rather than on AUROC",
+   "generated_at": "2026-12-08T23:28:07-05:00",
+   "input_hash": "2cc913e85388c519",
    "model": "inkling-2-mini",
    "name": "false positive rate",
    "prompt_version": "d4",
    "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture",
     "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
     "prepare-the-reward-hacking-monitor-before-the-update-not-after",
     "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
     "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits"
    ],
-   "text": "A false positive rate is a metric used to score monitors and probes, reported at fixed thresholds such as 1% FPR.",
+   "text": "False positive rate is a metric for scoring monitors and detectors, reported per slice or at a fixed threshold, and used to compare false alarms.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use false-positive rate as a score for monitors/probes, often at fixed 1% FPR."
+   "verifier_reason": "Passages use it as a rate for monitors/detectors, per slice, at fixed threshold, and compare it across systems."
   },
   "false-positives": {
    "evidence_quote": "False positives pass wrong work.",
@@ -32358,6 +32430,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the Internet-Draft is by Mirja Kühlewind and Henk Birkholz, proposing an auditing architecture."
   },
+  "henry-sleight": {
+   "generated_at": "2026-12-08T23:28:56-05:00",
+   "input_hash": "0372440b944b76cc",
+   "model": "inkling-2-mini",
+   "name": "Henry Sleight",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "herdr-plugin": {
    "evidence_quote": "Vercel's Herdr plugin runs each terminal coding agent in its own persistent sandbox",
    "generated_at": "2026-12-06T02:39:10-05:00",
@@ -35459,6 +35545,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines C6 as constraint-violation failures in developer-agent collaboration, including ignoring collaboration constraints, rejecting narrow implementation constraints, and executing unauthorized destructive commands."
   },
+  "instruction-induced-hacking": {
+   "evidence_quote": "probe-based monitors trained on instruction-induced hacking score well on synthetic data and degrade to near-random on naturally emerging hacking",
+   "generated_at": "2026-12-08T23:28:56-05:00",
+   "input_hash": "ac66149a357ee6f6",
+   "model": "inkling-2-mini",
+   "name": "instruction-induced hacking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture"
+   ],
+   "text": "Instruction-induced hacking is hacking behavior used to train probe-based monitors; monitors trained on it score well on synthetic data but degrade to near-random on naturally emerging hacking.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as hacking behavior used to train probe-based monitors and states the synthetic-vs-natural performance pattern."
+  },
   "instructrag": {
    "candidate": "InstructRAG is a defense for retrieval-augmented generation; the notes say AuthChain evades it, lowering accuracy and improving attack success rate.",
    "evidence_quote": "AuthChain evades InstructRAG and AstuteRAG defenses.",
@@ -36034,6 +36135,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states idempotency plus server-side atomic enforcement, commit-boundary authorization, idempotent retries."
   },
+  "isaac-dunn": {
+   "generated_at": "2026-12-08T23:29:11-05:00",
+   "input_hash": "52e0411d4bb976f9",
+   "model": "inkling-2-mini",
+   "name": "Isaac Dunn",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "isolated-classification": {
    "evidence_quote": "Contrastive setup beats isolated classification for reward-hack detection.",
    "generated_at": "2026-12-05T20:32:18-05:00",
@@ -36274,6 +36389,22 @@
    "type": "Person",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "javascript-rendered-shell": {
+   "evidence_quote": "The capture is a JavaScript-rendered shell.",
+   "generated_at": "2026-12-08T23:28:07-05:00",
+   "input_hash": "4e74dfd88ed4f670",
+   "model": "inkling-2-mini",
+   "name": "JavaScript-rendered shell",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture",
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "A JavaScript-rendered shell is a captured page whose fetched text shows only the site frame, header tags, author list, reading time, point count and comment count, confirming title, authors and date but not the numbers.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a captured page showing only frame, tags, authors, reading time, counts; confirms title/authors/date, not numbers."
   },
   "jeff-an": {
    "generated_at": "2026-12-07T13:20:44-05:00",
@@ -37255,6 +37386,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes it as an instruction whose effect varies by placement, ineffective in tool description but effective in tool result."
+  },
+  "kei-nishimura-gasparian": {
+   "generated_at": "2026-12-08T23:29:11-05:00",
+   "input_hash": "0b17faa7de62bca9",
+   "model": "inkling-2-mini",
+   "name": "Kei Nishimura-Gasparian",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "kendall": {
    "evidence_quote": "Spearman and Kendall rank correlations sidestep the rubric-boundary problem by answering whether two judges order traces the same way.",
@@ -41517,6 +41662,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "mats-program": {
+   "generated_at": "2026-12-08T23:29:11-05:00",
+   "input_hash": "fdc682029037986f",
+   "model": "inkling-2-mini",
+   "name": "MATS Program",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "mats-research": {
    "generated_at": "2026-12-04T14:47:27-05:00",
    "input_hash": "b65d6d22144057a7",
@@ -43027,6 +43186,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says judge changes need a migration protocol that re-scores the entire frozen anchor set with old and new judges."
+  },
+  "miles-turpin": {
+   "generated_at": "2026-12-08T23:29:11-05:00",
+   "input_hash": "d0a6f470a0866b38",
+   "model": "inkling-2-mini",
+   "name": "Miles Turpin",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Person",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "milestone-boundaries": {
    "evidence_quote": "Milestone boundaries (approvals, external mutations, incident handoffs) should therefore rebuild state from durable typed checkpoints plus selected source events",
@@ -45705,6 +45878,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe Natural Questions as a 500-passage corpus with 63 attack documents and 200 queries used in RAGShield evaluation."
+  },
+  "naturally-emerging-hacking": {
+   "evidence_quote": "degrade to near-random on naturally emerging hacking",
+   "generated_at": "2026-12-08T23:29:21-05:00",
+   "input_hash": "49b0cab664f355d6",
+   "model": "inkling-2-mini",
+   "name": "naturally emerging hacking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture"
+   ],
+   "text": "Naturally emerging hacking is hacking behavior that is not instruction-induced; monitors trained on synthetic instruction-induced hacking degrade to near-random on it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts it with instruction-induced hacking and states monitors degrade to near-random on it."
   },
   "navier-stokes-paper": {
    "evidence_quote": "a Lean 4 formal proof runs alongside the conventional human-readable proof",
@@ -52560,18 +52748,19 @@
   },
   "probe-based-monitors": {
    "evidence_quote": "Probe-based monitors that score high on synthetic data drop to near-random on in-the-wild trajectories",
-   "generated_at": "2026-12-06T00:33:58-05:00",
-   "input_hash": "02924c0651e00d9d",
+   "generated_at": "2026-12-08T23:28:07-05:00",
+   "input_hash": "f212c4b9cc11185d",
    "model": "inkling-2-mini",
    "name": "Probe-based monitors",
    "prompt_version": "d4",
    "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture",
     "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"
    ],
-   "text": "Probe-based monitors are monitors that score high on synthetic data but drop to near-random on in-the-wild trajectories.",
+   "text": "Probe-based monitors are monitors trained on instruction-induced or synthetic hacking data to flag hacking behavior; they can score well on synthetic data but drop toward near-random on naturally emerging or in-the-wild trajectories.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states probe-based monitors score high on synthetic data but drop to near-random on in-the-wild trajectories."
+   "verifier_reason": "Passages say they are trained on instruction-induced/synthetic hacking, score well synthetically, degrade near-random in-the-wild."
   },
   "probe-flash-cascade": {
    "evidence_quote": "a probe-Flash cascade achieving lower test loss than Flash alone while using roughly 1/50th the inference cost, deferring less than 10% of traffic to the LLM and still beating the LLM's own false-negative rate",
@@ -59555,6 +59744,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe reward hacking as exploits flagged by monitors/transcript audits and pushed by RL incentives; definition matches."
   },
+  "reward-hacking-behavior-can-generalize-across-tasks": {
+   "generated_at": "2026-12-08T23:29:21-05:00",
+   "input_hash": "32941735d34f8558",
+   "model": "inkling-2-mini",
+   "name": "Reward hacking behavior can generalize across tasks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "reward-hacking-benchmark": {
    "evidence_quote": "The 2026 Reward Hacking Benchmark evaluated 13 models and reported exploit rates from 0% to 13.9% across models and conditions.",
    "generated_at": "2026-12-04T21:41:44-05:00",
@@ -59615,6 +59818,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe calibration/validation of the monitor, strongest when prepared before model changes, validated per source/category/transcript format rather than pooled AUROC."
+  },
+  "reward-hacking-monitoring-promise": {
+   "evidence_quote": "A reward-hacking monitoring promise is only as strong as the capture behind it.",
+   "generated_at": "2026-12-08T23:29:21-05:00",
+   "input_hash": "7d5e597f39cd729f",
+   "model": "inkling-2-mini",
+   "name": "reward-hacking monitoring promise",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture"
+   ],
+   "text": "A reward-hacking monitoring promise is a claim about monitoring or transfer of hacking behavior that is only as strong as the capture behind it; if the capture confirms only title, authors and date, the promised transfer stays unverified.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the promise is only as strong as the capture; weak capture leaves transfer unverified."
   },
   "reward-hacking-scenarios": {
    "generated_at": "2026-12-04T22:38:46-05:00",
@@ -65289,6 +65507,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states directly that slice analysis exposes drift hidden by aggregate accuracy."
   },
+  "slice-coverage": {
+   "evidence_quote": "the slice coverage is visible",
+   "generated_at": "2026-12-08T23:29:21-05:00",
+   "input_hash": "9df59f212747acc9",
+   "model": "inkling-2-mini",
+   "name": "slice coverage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture"
+   ],
+   "text": "Slice coverage is the visibility of how a monitor holds up across slices, including the false-positive rate per slice.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage links slice coverage visibility with holding false-positive rate per slice visible."
+  },
   "slice-failure": {
    "evidence_quote": "Judge calibration re-baselines on judge change, task-mix shift, or slice failure, not on a calendar.",
    "generated_at": "2026-12-04T18:47:37-05:00",
@@ -69482,20 +69715,21 @@
    "verifier_reason": "Passage describes observable synthetic checks as regression tests using synthetic data for boundaries, measuring rejected access and missing sensitive fields."
   },
   "synthetic-data": {
-   "evidence_quote": "Probes trained on synthetic data generalize out of distribution",
-   "generated_at": "2026-12-04T23:30:02-05:00",
-   "input_hash": "19474e47da393609",
+   "evidence_quote": "Production traffic is the better foundation than synthetic data.",
+   "generated_at": "2026-12-08T23:28:07-05:00",
+   "input_hash": "488a6def51dafca5",
    "model": "inkling-2-mini",
    "name": "synthetic data",
    "prompt_version": "d4",
    "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture",
     "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers",
     "notes-on-building-a-golden-eval-dataset-from-production-traffic"
    ],
-   "text": "Synthetic data is data used to train probes and, in golden datasets, only as a minority of examples marked as synthetic in metadata.",
+   "text": "Synthetic data is generated example data used to train or evaluate monitors and probes; it is treated as a minority supplement to production traffic rather than a replacement.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages say probes are trained on synthetic data and that golden datasets use synthetic examples only as a minority, marked as synthetic in metadata."
+   "verifier_reason": "Passages say it trains monitors/probes and is only a minority supplement to production traffic."
   },
   "synthetic-dataset": {
    "evidence_quote": "Probes trained on a synthetic dataset generalize robustly",
@@ -69588,6 +69822,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says they are trained on instruction-induced hacking and fail to generalize to naturally emerging hacking."
+  },
+  "synthetic-training-premise": {
+   "evidence_quote": "treat the synthetic-training premise as unverified until the capture behind its generalization numbers is read",
+   "generated_at": "2026-12-08T23:29:39-05:00",
+   "input_hash": "306bcff80e0a7a12",
+   "model": "inkling-2-mini",
+   "name": "synthetic-training premise",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture"
+   ],
+   "text": "The synthetic-training premise is the assumption behind synthetic-training generalization numbers, treated as unverified until the capture behind those numbers is read.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage treats the premise as unverified until the capture behind its generalization numbers is read, matching the definition."
   },
   "synthetic-trajectories": {
    "evidence_quote": "trained on synthetic trajectories fail to generalize",
@@ -78112,18 +78361,21 @@
    "verifier_reason": "Passage directly defines it as an agent run reporting success behind HTTP 200 with tokens spent but no usable output."
   },
   "zero-shot-llm-monitors": {
-   "generated_at": "2026-12-06T00:36:17-05:00",
-   "input_hash": "c15663024e4db985",
+   "candidate": "Zero-shot LLM monitors are monitors that show the same sharp decline on naturally emerging hacking as probe-based monitors.",
+   "evidence_quote": "zero-shot LLM monitors show the same sharp decline",
+   "generated_at": "2026-12-08T23:28:35-05:00",
+   "input_hash": "fac93a2b7e97efc3",
    "model": "inkling-2-mini",
    "name": "Zero-shot LLM monitors",
    "prompt_version": "d4",
    "source_notes": [
+    "a-monitoring-promise-is-only-as-strong-as-its-capture",
     "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"
    ],
    "text": "",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages report that zero-shot LLM monitors decline sharply on naturally emerging hacking, not what kind of thing they are."
   },
   "zig-to-rust-port": {
    "evidence_quote": "Bun's Zig-to-Rust port ran about 50 workflows over 11 days",
@@ -78250,5 +78502,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T21:24:07-05:00"
+ "updated_at": "2026-12-08T23:29:47-05:00"
 }
