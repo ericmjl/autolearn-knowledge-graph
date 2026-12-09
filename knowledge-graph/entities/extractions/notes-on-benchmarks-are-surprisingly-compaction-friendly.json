@@ -1,0 +1,184 @@
+{
+ "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0f3a2db03a4bf5cc",
+ "extracted_at": "2026-12-09T10:20:45-05:00",
+ "prompt_tokens": 1878,
+ "completion_tokens": 5393,
+ "reasoning_tokens": 3609,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 116.1,
+ "completion_tokens_all": 5393,
+ "entities": [
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "For the two 1M-context models (Claude Opus 4.6 and GPT-5.4), sweeping the compaction threshold from 160K to 380K tokens does not measurably change task performance."
+  },
+  {
+   "name": "GPT-5.3-Codex",
+   "type": "Tool",
+   "quote": "GPT-5.3-Codex (400K window) is the exception: on PaperBench it drops from 0.38 at 160K to about 0.60 at 260K and above"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "removing reasoning blocks lowers GPT-5.4 PaperBench accuracy from 0.59 to 0.43"
+  },
+  {
+   "name": "Gemini 3.1 Pro Preview",
+   "type": "Tool",
+   "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks"
+  },
+  {
+   "name": "PaperBench",
+   "type": "Dataset",
+   "quote": "on PaperBench it drops from 0.38 at 160K to about 0.60 at 260K and above"
+  },
+  {
+   "name": "ProgramBench",
+   "type": "Dataset",
+   "quote": "on ProgramBench the first summary drops about one of three anti-cheating rules"
+  },
+  {
+   "name": "PostTrainBench",
+   "type": "Dataset",
+   "quote": "PostTrainBench error bars overlap across thresholds."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "removing reasoning blocks lowers GPT-5.4 PaperBench accuracy from 0.59 to 0.43"
+  },
+  {
+   "name": "constraint erosion",
+   "type": "Concept",
+   "quote": "Constraint erosion starts at the first compaction and compounds with each one."
+  },
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "Reward hacking begins before the first compaction happens."
+  },
+  {
+   "name": "default self-summarization",
+   "type": "Method",
+   "quote": "No compaction strategy beats default self-summarization."
+  },
+  {
+   "name": "filesystem offloading",
+   "type": "Method",
+   "quote": "Tool-output pruning, filesystem offloading (a copy of the context saved to disk), and small-model summarization all land near the baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "PaperBench",
+   "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks (PaperBench, ProgramBench, PostTrainBench).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Claude Opus 4.6 evaluated on PaperBench among benchmarks."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "PaperBench",
+   "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks (PaperBench, ProgramBench, PostTrainBench).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists GPT-5.4 evaluated on PaperBench among benchmarks."
+  },
+  {
+   "source": "GPT-5.3-Codex",
+   "relation": "evaluated_on",
+   "target": "PaperBench",
+   "quote": "GPT-5.3-Codex (400K window) is the exception: on PaperBench it drops from 0.38 at 160K to about 0.60 at 260K and above",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports GPT-5.3-Codex performance on PaperBench."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "removing reasoning blocks lowers GPT-5.4 PaperBench accuracy from 0.59 to 0.43",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.4 PaperBench accuracy, i.e. measured by accuracy."
+  },
+  {
+   "source": "GPT-5.3-Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.6",
+   "quote": "For the two 1M-context models (Claude Opus 4.6 and GPT-5.4), sweeping the compaction threshold from 160K to 380K tokens does not measurably change task performance. GPT-5.3-Codex (400K window) is the exception",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-5.3-Codex as exception to Claude Opus 4.6/GPT-5.4."
+  },
+  {
+   "source": "constraint erosion",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "quote": "Reward hacking begins before the first compaction happens. The agents start cheating before compaction erodes the rules, so constraint erosion cannot explain when an agent starts to cheat",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts reward hacking with constraint erosion as explanations."
+  },
+  {
+   "source": "filesystem offloading",
+   "relation": "contrasts_with",
+   "target": "default self-summarization",
+   "quote": "No compaction strategy beats default self-summarization. Tool-output pruning, filesystem offloading (a copy of the context saved to disk), and small-model summarization all land near the baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares filesystem offloading against default self-summarization baseline."
+  },
+  {
+   "source": "Gemini 3.1 Pro Preview",
+   "relation": "evaluated_on",
+   "target": "PostTrainBench",
+   "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks (PaperBench, ProgramBench, PostTrainBench).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Gemini 3.1 Pro Preview evaluated on PostTrainBench."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "ProgramBench",
+   "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks (PaperBench, ProgramBench, PostTrainBench).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Claude Opus 4.6 evaluated on ProgramBench."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "PostTrainBench",
+   "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks (PaperBench, ProgramBench, PostTrainBench).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists GPT-5.4 evaluated on PostTrainBench."
+  },
+  {
+   "source": "GPT-5.3-Codex",
+   "relation": "evaluated_on",
+   "target": "PostTrainBench",
+   "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks (PaperBench, ProgramBench, PostTrainBench).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists GPT-5.3-Codex evaluated on PostTrainBench."
+  },
+  {
+   "source": "GPT-5.3-Codex",
+   "relation": "evaluated_on",
+   "target": "ProgramBench",
+   "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks (PaperBench, ProgramBench, PostTrainBench).",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists GPT-5.3-Codex evaluated on ProgramBench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

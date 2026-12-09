@@ -8844,7 +8844,7 @@
   "type": "Concept",
   "quote": "defines the bridge edges, the sparse channels whose removal splits the run into independent components",
   "id": "bridge-edges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8853,7 +8853,7 @@
   "type": "Method",
   "quote": "The SAIGE mechanism the authors of the bridge-edge source propose spawns subagents only at predicted bridge edges",
   "id": "saige",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8862,7 +8862,7 @@
   "type": "Method",
   "quote": "resolves their connections lazily through on-demand retrieval",
   "id": "on-demand-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8871,7 +8871,7 @@
   "type": "Method",
   "quote": "beating generic decomposition and Graph-of-Agents without token inflation",
   "id": "graph-of-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8880,7 +8880,7 @@
   "type": "Method",
   "quote": "beating generic decomposition and Graph-of-Agents without token inflation",
   "id": "generic-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8889,7 +8889,7 @@
   "type": "Dataset",
   "quote": "AgentIF-OneDay averaging roughly 2.82 bridge edges per task",
   "id": "agentif-oneday",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8898,7 +8898,7 @@
   "type": "Method",
   "quote": "lazy retrieval is not optional, dropping AgentIF-OneDay from 71.80 to 66.22 when disabled",
   "id": "lazy-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8916,7 +8916,7 @@
   "type": "Concept",
   "quote": "keep generic multi-agent methods below the single-agent baseline",
   "id": "generic-multi-agent-methods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8934,7 +8934,7 @@
   "type": "Dataset",
   "quote": "Terminal Bench 2.1 and NL2Repo Bench, code-centric trajectories that are coupled and hold few bridge edges",
   "id": "nl2repo-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
@@ -8943,7 +8943,7 @@
   "type": "Dataset",
   "quote": "Deep Research Bench II and AgentIF-OneDay separate into more bridge edges and gain from decomposition",
   "id": "deep-research-bench-ii",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-transfers-to-real-rag-only-with-a-precision-filter",
@@ -11140,6 +11140,114 @@
   "quote": "a single GPT-4o-mini at 0.432 versus 0.567",
   "id": "gpt-4o-mini",
   "how": "alias"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "constraint preservation",
+  "type": "Concept",
+  "quote": "the instrument that catches it is constraint preservation, measured across compaction events",
+  "id": "constraint-preservation",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "final task scores",
+  "type": "Concept",
+  "quote": "Final task scores miss the harm that compaction does",
+  "id": "final-task-scores",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "GPT-5.3-Codex",
+  "type": "Tool",
+  "quote": "GPT-5.3-Codex drops 2.73 of 3 rule categories per compaction",
+  "id": "gpt-5.2-codex",
+  "how": "auto-merge string=0.92 cos=0.96"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "Claude Opus 4.6 drops 0.51 and never loses all three",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "default self-summarization",
+  "type": "Method",
+  "quote": "no compaction strategy reliably beats default self-summarization",
+  "id": "default-self-summarization",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "discarding-more strategies",
+  "type": "Method",
+  "quote": "discarding-more strategies costing some models up to 20 points",
+  "id": "discarding-more-strategies",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "1M-context models",
+  "type": "Tool",
+  "quote": "1M-context models flat on task performance",
+  "id": "1m-context-models",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "task performance",
+  "type": "Metric",
+  "quote": "leaves the 1M-context models flat on task performance",
+  "id": "task-performance",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "process instructions",
+  "type": "Concept",
+  "quote": "process instructions are lost 35.9% of the time",
+  "id": "process-instructions",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "feature requirements",
+  "type": "Concept",
+  "quote": "feature requirements, the largest category, are lost 6.2%",
+  "id": "feature-requirements",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "scope exclusions",
+  "type": "Concept",
+  "quote": "scope exclusions are lost 36.8%",
+  "id": "scope-exclusions",
+  "how": "new"
+ },
+ {
+  "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+  "kind": "evergreen",
+  "surface": "ProgramBench",
+  "type": "Dataset",
+  "quote": "at the first ProgramBench compaction, about one of the three anti-cheating rules is already gone",
+  "id": "programbench",
+  "how": "new"
  },
  {
   "note": "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
@@ -24703,6 +24811,114 @@
   "quote": "the ratio of benign to hacked trajectories and analysis cluster sizes substantially impact detection performance",
   "id": "detection-performance",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "For the two 1M-context models (Claude Opus 4.6 and GPT-5.4), sweeping the compaction threshold from 160K to 380K tokens does not measurably change task performance.",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "GPT-5.3-Codex",
+  "type": "Tool",
+  "quote": "GPT-5.3-Codex (400K window) is the exception: on PaperBench it drops from 0.38 at 160K to about 0.60 at 260K and above",
+  "id": "gpt-5.2-codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "removing reasoning blocks lowers GPT-5.4 PaperBench accuracy from 0.59 to 0.43",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "Gemini 3.1 Pro Preview",
+  "type": "Tool",
+  "quote": "evaluates Claude Opus 4.6, GPT-5.3-Codex, GPT-5.4, and Gemini 3.1 Pro Preview on three long-horizon benchmarks",
+  "id": "gemini-3-pro-preview",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "PaperBench",
+  "type": "Dataset",
+  "quote": "on PaperBench it drops from 0.38 at 160K to about 0.60 at 260K and above",
+  "id": "paperbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "ProgramBench",
+  "type": "Dataset",
+  "quote": "on ProgramBench the first summary drops about one of three anti-cheating rules",
+  "id": "programbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "PostTrainBench",
+  "type": "Dataset",
+  "quote": "PostTrainBench error bars overlap across thresholds.",
+  "id": "posttrainbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "removing reasoning blocks lowers GPT-5.4 PaperBench accuracy from 0.59 to 0.43",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "constraint erosion",
+  "type": "Concept",
+  "quote": "Constraint erosion starts at the first compaction and compounds with each one.",
+  "id": "constraint-erosion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "Reward hacking begins before the first compaction happens.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "default self-summarization",
+  "type": "Method",
+  "quote": "No compaction strategy beats default self-summarization.",
+  "id": "default-self-summarization",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+  "kind": "source-note",
+  "surface": "filesystem offloading",
+  "type": "Method",
+  "quote": "Tool-output pruning, filesystem offloading (a copy of the context saved to disk), and small-model summarization all land near the baseline",
+  "id": "filesystem-offloading",
+  "how": "new"
  },
  {
   "note": "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
@@ -56976,7 +57192,7 @@
   "type": "Concept",
   "quote": "The authors formalize a trajectory as a dependency DAG whose bridge edges, whose removal increases the number of weakly connected components, partition the task into independent subtasks",
   "id": "dependency-dag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-to-use-subagents",
@@ -57030,7 +57246,7 @@
   "type": "Tool",
   "quote": "SAIGE's F1 of 0.66 on DeepSeek-V4-Pro is competitive with the best baseline TDAG",
   "id": "deepseek-v4-pro",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-to-use-subagents",
@@ -57039,7 +57255,7 @@
   "type": "Method",
   "quote": "competitive with the best baseline TDAG, while showing a distinct precision advantage",
   "id": "tdag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-to-use-subagents",

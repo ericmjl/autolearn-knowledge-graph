@@ -9136,7 +9136,8 @@
    "name": "Gemini-3-Pro-Preview",
    "type": "Tool",
    "aliases": [
-    "Gemini-3.1-pro-preview"
+    "Gemini-3.1-pro-preview",
+    "Gemini 3.1 Pro Preview"
    ],
    "status": "auto"
   },
@@ -21050,7 +21051,8 @@
    "name": "gpt-5.2-codex",
    "type": "Tool",
    "aliases": [
-    "GPT-5.5-Codex"
+    "GPT-5.5-Codex",
+    "GPT-5.3-Codex"
    ],
    "status": "auto"
   },
@@ -31796,6 +31798,84 @@
   },
   "tdag": {
    "name": "TDAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "constraint-preservation": {
+   "name": "constraint preservation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-task-scores": {
+   "name": "final task scores",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "default-self-summarization": {
+   "name": "default self-summarization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "discarding-more-strategies": {
+   "name": "discarding-more strategies",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "1m-context-models": {
+   "name": "1M-context models",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-performance": {
+   "name": "task performance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "process-instructions": {
+   "name": "process instructions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "feature-requirements": {
+   "name": "feature requirements",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scope-exclusions": {
+   "name": "scope exclusions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "programbench": {
+   "name": "ProgramBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paperbench": {
+   "name": "PaperBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "constraint-erosion": {
+   "name": "constraint erosion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "filesystem-offloading": {
+   "name": "filesystem offloading",
    "type": "Method",
    "aliases": [],
    "status": "auto"
@@ -45554,6 +45634,46 @@
    "string": 0.769,
    "cosine": 0.858,
    "note": "notes-on-when-to-use-subagents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "constraint preservation",
+   "b": "constraint violations",
+   "b_id": "constraint-violations",
+   "string": 0.791,
+   "cosine": 0.793,
+   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "process instructions",
+   "b": "no-prose instruction",
+   "b_id": "no-prose-instruction",
+   "string": 0.821,
+   "cosine": 0.674,
+   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "feature requirements",
+   "b": "unstated requirements",
+   "b_id": "unstated-requirements",
+   "string": 0.769,
+   "cosine": 0.758,
+   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "constraint erosion",
+   "b": "constraint violations",
+   "b_id": "constraint-violations",
+   "string": 0.789,
+   "cosine": 0.823,
+   "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

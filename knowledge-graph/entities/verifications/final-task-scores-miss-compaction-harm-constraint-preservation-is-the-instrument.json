@@ -1,0 +1,62 @@
+{
+ "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1131,
+ "completion_tokens": 914,
+ "reasoning_tokens": 663,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 914,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "final task scores",
+   "relation": "contrasts_with",
+   "target": "constraint preservation",
+   "verdict": "supported",
+   "reason": "Quote sets final task scores against constraint preservation as the instrument that catches harm."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.3-Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.6",
+   "verdict": "supported",
+   "reason": "Quote directly compares GPT-5.3-Codex and Claude Opus 4.6 loss rates."
+  },
+  {
+   "id": 2,
+   "source": "default self-summarization",
+   "relation": "contrasts_with",
+   "target": "discarding-more strategies",
+   "verdict": "supported",
+   "reason": "Quote sets default self-summarization against discarding-more strategies as worse."
+  },
+  {
+   "id": 3,
+   "source": "1M-context models",
+   "relation": "measured_by",
+   "target": "task performance",
+   "verdict": "supported",
+   "reason": "Quote says 1M-context models are flat on task performance."
+  },
+  {
+   "id": 4,
+   "source": "process instructions",
+   "relation": "contrasts_with",
+   "target": "feature requirements",
+   "verdict": "supported",
+   "reason": "Quote contrasts process instructions loss with feature requirements loss."
+  },
+  {
+   "id": 5,
+   "source": "process instructions",
+   "relation": "contrasts_with",
+   "target": "scope exclusions",
+   "verdict": "co_mention",
+   "reason": "Quote mentions scope exclusions separately; contrast is with feature requirements."
+  }
+ ]
+}

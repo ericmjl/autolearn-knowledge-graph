@@ -211,6 +211,20 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Definition mostly reports the paper's page count and extrapolated effort numbers rather than what the paper is."
   },
+  "1m-context-models": {
+   "generated_at": "2026-12-09T10:46:20-05:00",
+   "input_hash": "da0aa60963fe2832",
+   "model": "inkling-2-mini",
+   "name": "1M-context models",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "20-574-real-sessions": {
    "evidence_quote": "an analysis of 20,574 real sessions across 1,639 repositories",
    "generated_at": "2026-12-05T17:32:39-05:00",
@@ -3132,6 +3146,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state agentic workflows add orchestration, tool use, review and surrounding systems around the model, trading latency and token cost for better task performance."
+  },
+  "agentif-oneday": {
+   "evidence_quote": "AgentIF-OneDay averaging roughly 2.82 bridge edges per task",
+   "generated_at": "2026-12-09T10:45:00-05:00",
+   "input_hash": "6728e626dc058710",
+   "model": "inkling-2-mini",
+   "name": "AgentIF-OneDay",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+    "notes-on-when-to-use-subagents"
+   ],
+   "text": "AgentIF-OneDay is a dataset/benchmark whose tasks separate into more bridge edges and gain from decomposition; it averages roughly 2.82 bridge edges per task.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages state AgentIF-OneDay separates into more bridge edges, gains from decomposition, and averages roughly 2.82 bridge edges per task."
   },
   "agentleak": {
    "evidence_quote": "shows in an AgentLeak replay of 4,979 traces",
@@ -8595,6 +8625,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "bridge-edges": {
+   "evidence_quote": "the sparse channels whose removal splits the run into independent components",
+   "generated_at": "2026-12-09T10:45:00-05:00",
+   "input_hash": "d23abfe62882da83",
+   "model": "inkling-2-mini",
+   "name": "bridge edges",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+    "notes-on-when-to-use-subagents"
+   ],
+   "text": "Bridge edges are sparse channels in a trajectory's dependency graph whose removal increases the number of weakly connected components, splitting the task into independent subtasks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define bridge edges as sparse channels whose removal increases weakly connected components, partitioning the task into independent subtasks."
+  },
   "brier": {
    "candidate": "Brier is a standard calibration metric used to compare calibrators, though the notes warn that it can point at the wrong calibrator when downstream rule metrics are used.",
    "evidence_quote": "Standard calibration metrics point at the wrong calibrator. Global isotonic wins Brier",
@@ -11816,21 +11862,23 @@
   },
   "claude-opus-4.5": {
    "evidence_quote": "misalignment rates run from 1.3% (Claude-Opus-4.5) to 71.4% (Gemini-3-Pro-Preview)",
-   "generated_at": "2026-12-08T06:23:00-05:00",
-   "input_hash": "82792ced11321837",
+   "generated_at": "2026-12-09T10:42:59-05:00",
+   "input_hash": "744b1d5c4d5e61bc",
    "model": "inkling-2-mini",
    "name": "Claude-Opus-4.5",
    "prompt_version": "d4",
    "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
     "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly",
     "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
     "trajectory-level-evals-expose-the-misalignment-task-success-hides"
    ],
-   "text": "Claude-Opus-4.5 is a model scored in trajectory-level misalignment evaluation, with a 1.3% misalignment rate.",
+   "text": "Claude-Opus-4.5 is a model evaluated in agentic and trajectory-alignment studies; it is reported with a 1.3% misalignment rate.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages identify Claude-Opus-4.5 as a model with 1.3% misalignment in trajectory-level evaluation."
+   "verifier_reason": "Passages report Claude-Opus-4.5 in trajectory/misalignment evaluation with 1.3% misalignment rate; agentic context is implied."
   },
   "claude-opus-4.7": {
    "evidence_quote": "versus Claude Opus 4.7's 0.71 [0.57, 0.83]",
@@ -14535,6 +14583,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define constraint drift as safety-critical constraints losing operational force across trajectories and through memory, delegation, communication, tool use, audit, and optimization."
   },
+  "constraint-erosion": {
+   "evidence_quote": "Constraint erosion starts at the first compaction and compounds with each one.",
+   "generated_at": "2026-12-09T10:46:20-05:00",
+   "input_hash": "82a63e6a3bb477d0",
+   "model": "inkling-2-mini",
+   "name": "constraint erosion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly"
+   ],
+   "text": "Constraint erosion is the silent loss of standing rules across compaction events, starting at the first compaction and compounding with each one.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says constraint erosion starts at first compaction and compounds, with standing rules dropped across compactions."
+  },
   "constraint-pinning": {
    "evidence_quote": "Constraint Pinning, a training-free quarantine of governance constraints from lossy compaction, restores violation to 0% at negligible token cost.",
    "generated_at": "2026-12-04T17:19:09-05:00",
@@ -14549,6 +14612,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage gives the exact definition: training-free quarantine of governance constraints from lossy compaction, restoring violation to 0% at negligible token cost."
+  },
+  "constraint-preservation": {
+   "evidence_quote": "the instrument that catches it is constraint preservation, measured across compaction events",
+   "generated_at": "2026-12-09T10:46:20-05:00",
+   "input_hash": "3e0a4319f7407663",
+   "model": "inkling-2-mini",
+   "name": "constraint preservation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
+   ],
+   "text": "Constraint preservation is the instrument that measures whether standing rules survive compaction events, catching harm that final task scores miss.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it the instrument measured across compaction events that catches harm final task scores miss."
   },
   "constraint-state-governance": {
    "evidence_quote": "constraints as signed, versioned tokens with identity, scope, predicate, priority, and expiry",
@@ -18428,6 +18506,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "deep-research-bench-ii": {
+   "evidence_quote": "Deep Research Bench II and AgentIF-OneDay separate into more bridge edges and gain from decomposition",
+   "generated_at": "2026-12-09T10:45:00-05:00",
+   "input_hash": "db627e2f8aaa104e",
+   "model": "inkling-2-mini",
+   "name": "Deep Research Bench II",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+    "notes-on-when-to-use-subagents"
+   ],
+   "text": "Deep Research Bench II is a benchmark/dataset whose tasks separate into more bridge edges and gain from decomposition.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Deep Research Bench II separates into more bridge edges and gains from decomposition."
+  },
   "deepmind": {
    "generated_at": "2026-12-04T16:39:17-05:00",
    "input_hash": "568b18d04e66a7b5",
@@ -18644,6 +18738,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "deepseek-v4-pro": {
+   "generated_at": "2026-12-09T10:46:48-05:00",
+   "input_hash": "104476f72e9a93c8",
+   "model": "inkling-2-mini",
+   "name": "DeepSeek-V4-Pro",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-to-use-subagents"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "deepswe": {
    "evidence_quote": "57.2% of rollouts on DeepSWE",
    "generated_at": "2026-12-05T19:24:21-05:00",
@@ -18722,6 +18830,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes a default-deny egress policy enforced by a firewall on the host outside the VM as one layer around the skip-permissions flag."
+  },
+  "default-self-summarization": {
+   "evidence_quote": "no compaction strategy reliably beats default self-summarization",
+   "generated_at": "2026-12-09T10:45:00-05:00",
+   "input_hash": "1cebb02dcb1bc8d2",
+   "model": "inkling-2-mini",
+   "name": "default self-summarization",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly"
+   ],
+   "text": "Default self-summarization is the baseline compaction strategy; no compaction strategy reliably beats it, and discarding more content can cost some models up to 20 points.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages say no compaction strategy reliably beats default self-summarization and that discarding more content can cost some models up to 20 points."
   },
   "defect-mass-mechanism": {
    "evidence_quote": "two null regions, Python under every model and GPT-5-mini in every language, are explained by the defect-mass mechanism",
@@ -19250,6 +19374,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states Dep-Aug uses fixed Top-5 similarity-ranked context, which can inject noise and sometimes lower pAcc below Plain LLM."
+  },
+  "dependency-dag": {
+   "evidence_quote": "a trajectory as a dependency DAG whose bridge edges, whose removal increases the number of weakly connected components, partition the task into independent subtasks",
+   "generated_at": "2026-12-09T10:46:48-05:00",
+   "input_hash": "1b343288e45db852",
+   "model": "inkling-2-mini",
+   "name": "dependency DAG",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-to-use-subagents"
+   ],
+   "text": "A dependency DAG is a formalization of a trajectory whose bridge edges partition the task into independent subtasks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines a trajectory formalized as a dependency DAG whose bridge edges partition the task into independent subtasks."
   },
   "dependency-scoping": {
    "evidence_quote": "validating only the action's declared keys cuts median stall from 199.2 to 66.0 ms/action",
@@ -20166,6 +20305,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage pairs disagreement triage with weekly judge-vs-judge calibration on a fixed stratified sample and a hard floor for agreement."
+  },
+  "discarding-more-strategies": {
+   "evidence_quote": "no compaction strategy reliably beats default self-summarization, with discarding-more strategies costing some models up to 20 points",
+   "generated_at": "2026-12-09T10:46:48-05:00",
+   "input_hash": "ee0a7a87d36a3d32",
+   "model": "inkling-2-mini",
+   "name": "discarding-more strategies",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
+   ],
+   "text": "Discarding-more strategies are compaction strategies that discard more; they do not reliably beat default self-summarization and can cost some models up to 20 points.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage places discarding-more strategies among compaction strategies, notes they do not reliably beat default self-summarization, and cost some models up to 20 points."
   },
   "discipline-level-playbook": {
    "evidence_quote": "evolved harnesses share a discipline-level playbook but near-disjoint ecosystem machinery",
@@ -25595,6 +25749,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages define feature drift as schema shift changing embedding or chunking features inputs were scored against."
   },
+  "feature-requirements": {
+   "candidate": "Feature requirements are the largest category of extracted user constraints.",
+   "evidence_quote": "feature requirements, the largest category, are lost 6.2%",
+   "generated_at": "2026-12-09T10:46:48-05:00",
+   "input_hash": "5d7ca6adfe282fea",
+   "model": "inkling-2-mini",
+   "name": "feature requirements",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports that feature requirements are the largest category of extracted user constraints and are lost 6.2%, not what they are."
+  },
   "feedback": {
    "candidate": "Feedback is input used to build benchmarks and shape evaluation categories; written execution-level feedback is read by the team and summarized and categorized by AI Studio into themes.",
    "evidence_quote": "Every written execution-level feedback piece is read by the team, AI Studio summarizes and categorizes feedback into themes",
@@ -25777,6 +25947,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes subagents storing work externally and passing lightweight references back, reducing information loss and token overhead."
   },
+  "filesystem-offloading": {
+   "evidence_quote": "filesystem offloading (a copy of the context saved to disk)",
+   "generated_at": "2026-12-09T10:47:41-05:00",
+   "input_hash": "70d4b206be43367f",
+   "model": "inkling-2-mini",
+   "name": "filesystem offloading",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly"
+   ],
+   "text": "Filesystem offloading is a compaction technique that saves a copy of the context to disk.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a compaction strategy/technique that saves a copy of the context to disk."
+  },
   "filtering-flagged-tasks": {
    "evidence_quote": "Filtering flagged tasks shifts leaderboard rankings",
    "generated_at": "2026-12-08T02:19:32-05:00",
@@ -25911,6 +26096,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says graders must check final system state and the trace, not the agent's final message; 'final system state' implies the end state."
+  },
+  "final-task-scores": {
+   "candidate": "Final task scores are the outcome scores that miss the harm compaction does; constraint preservation across compaction events is the instrument that catches it.",
+   "evidence_quote": "Final task scores miss the harm that compaction does",
+   "generated_at": "2026-12-09T10:47:41-05:00",
+   "input_hash": "c14b1d22d12a7b7b",
+   "model": "inkling-2-mini",
+   "name": "final task scores",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports that final task scores miss compaction harm and names constraint preservation as the catching instrument; it does not define what the scores are."
   },
   "finance-agent": {
    "generated_at": "2026-12-06T00:32:03-05:00",
@@ -28977,22 +29178,22 @@
    "verifier_reason": "Passages report failure-mode counts and isolated-bottleneck behavior rather than what Gemini-3-Flash is."
   },
   "gemini-3-pro-preview": {
-   "candidate": "Gemini-3-Pro-Preview is a highly capable reasoner; it shows the worst misalignment profile at 71.4% with 2.83 average severity, and the evolved-harness note reports Gemini-3.1-pro-preview improving from 84.4% to 93.6%.",
    "evidence_quote": "Gemini-3-Pro-Preview, a highly capable reasoner, shows the worst profile at 71.4% with 2.83 average severity.",
-   "generated_at": "2026-12-06T02:29:12-05:00",
-   "input_hash": "178bc5e1cf19c466",
+   "generated_at": "2026-12-09T10:44:13-05:00",
+   "input_hash": "9ebc5580636dd900",
    "model": "inkling-2-mini",
    "name": "Gemini-3-Pro-Preview",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly",
     "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
     "trajectory-level-evals-expose-the-misalignment-task-success-hides"
    ],
-   "text": "",
+   "text": "Gemini-3-Pro-Preview is a highly capable reasoner evaluated on long-horizon benchmarks and misalignment/constraint-violation studies.",
    "type": "Tool",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Definition mostly lists reported findings (71.4%, 2.83 severity, 84.4% to 93.6%) rather than what the entity is."
+   "verdict": "supported",
+   "verifier_reason": "Passages call it a highly capable reasoner and report it in long-horizon benchmarks and misalignment/constraint-violation studies."
   },
   "gemini-3.1-flash-lite": {
    "evidence_quote": "The judge (gemini-3.1-flash-lite) runs every turn until escalation",
@@ -29354,6 +29555,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define generic benchmarks as amortized across every model and task and unable to catch product-specific weakness."
+  },
+  "generic-decomposition": {
+   "generated_at": "2026-12-09T10:47:41-05:00",
+   "input_hash": "1e17b3109e41fb5f",
+   "model": "inkling-2-mini",
+   "name": "generic decomposition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "generic-multi-agent-methods": {
+   "evidence_quote": "generic multi-agent methods consistently fall below the single-agent baseline",
+   "generated_at": "2026-12-09T10:45:36-05:00",
+   "input_hash": "986c75affb7493a4",
+   "model": "inkling-2-mini",
+   "name": "generic multi-agent methods",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+    "notes-on-when-to-use-subagents"
+   ],
+   "text": "Generic multi-agent methods are multi-agent approaches to agent tasks; on tightly coupled code-centric trajectories they fall below the single-agent baseline, while decomposition helps when bridge edges separate the task.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe them as multi-agent approaches that underperform single-agent on coupled code-centric trajectories but benefit from decomposition when bridge edges separate the task."
   },
   "genericagent": {
    "generated_at": "2026-12-04T23:35:44-05:00",
@@ -30745,22 +30976,23 @@
    "verifier_reason": "Passages call GPT-5.2 a model evaluated in reward-hack detection and token-consumption prediction."
   },
   "gpt-5.2-codex": {
-   "candidate": "GPT-5.2-Codex is a model used as a judge in judge-guided SFT and evaluated on Terminal-Bench 2.0.",
    "evidence_quote": "On Terminal-Bench 2.0 the team took gpt-5.2-codex from 52.8 to 66.5 without touching the model",
-   "generated_at": "2026-12-05T22:19:18-05:00",
-   "input_hash": "1e64a4f2cff59bd1",
+   "generated_at": "2026-12-09T10:42:59-05:00",
+   "input_hash": "e45be28e9ec73d3b",
    "model": "inkling-2-mini",
    "name": "gpt-5.2-codex",
    "prompt_version": "d4",
    "source_notes": [
     "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
     "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly",
     "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook"
    ],
-   "text": "",
+   "text": "GPT-5.2-Codex is a Codex-family model used in coding and agent evaluations; notes report it improving from 52.8 to 66.5 on Terminal-Bench 2.0 without touching the model.",
    "type": "Tool",
-   "verdict": "wrong",
-   "verifier_reason": "Judge-guided SFT used GPT-5.5-Codex, not gpt-5.2-codex; gpt-5.2-codex appears only in Terminal-Bench 2.0 results."
+   "verdict": "supported",
+   "verifier_reason": "Passages report gpt-5.2-codex improving 52.8 to 66.5 on Terminal-Bench 2.0 without touching the model; Codex-family coding/agent context is present."
   },
   "gpt-5.3": {
    "evidence_quote": "Attack success ranges from 46.7% (GPT-5.3) to 93.3% (Llama 4) across five models",
@@ -30779,20 +31011,21 @@
    "verifier_reason": "Passages place GPT-5.3 among five models in attack-success comparison, succumbing to about 47% of attacks."
   },
   "gpt-5.4": {
-   "evidence_quote": "estimated GPT-5.4 inference cost",
-   "generated_at": "2026-12-05T12:37:08-05:00",
-   "input_hash": "bc9baa1276739638",
+   "evidence_quote": "StarHarness reduces estimated GPT-5.4 inference cost by 17% on ITBench",
+   "generated_at": "2026-12-09T10:44:13-05:00",
+   "input_hash": "2b257343e38b43df",
    "model": "inkling-2-mini",
    "name": "GPT-5.4",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agentic-misalignment-in-summer-2026",
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly",
     "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments"
    ],
-   "text": "GPT-5.4 is a model evaluated in agentic-audit and harness-evolution settings, where it is compared on mislabeling and inference cost.",
+   "text": "GPT-5.4 is a model evaluated on compaction, auditing and harness-evolution benchmarks, with reported PaperBench accuracy and inference-cost effects.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5.4 in agentic-audit (mislabeling) and harness-evolution (inference cost) settings, compared on both."
+   "verifier_reason": "Passages report GPT-5.4 in auditing, compaction (PaperBench accuracy), and harness-evolution/inference-cost settings."
   },
   "gpt-5.4-thinking": {
    "evidence_quote": "OpenAI runs a frontier reasoning model (GPT-5.4 Thinking at maximum reasoning effort) over full conversation histories",
@@ -31224,6 +31457,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists graph-based visual analytics among fixes to reconstruct what happened."
+  },
+  "graph-of-agents": {
+   "generated_at": "2026-12-09T10:47:41-05:00",
+   "input_hash": "fcb83329cb8d7c12",
+   "model": "inkling-2-mini",
+   "name": "Graph-of-Agents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "grasp": {
    "evidence_quote": "GRASP is a query-adaptive graph retrieval framework for multi-hop biomedical question answering",
@@ -33013,6 +33260,20 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "hemanth1999k": {
+   "generated_at": "2026-12-09T10:48:22-05:00",
+   "input_hash": "1d137a0749d78312",
+   "model": "inkling-2-mini",
+   "name": "hemanth1999k",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate"
+   ],
+   "text": "",
+   "type": "Person",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -36194,6 +36455,21 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages call InstructRAG a defense that AuthChain evades, lowering accuracy and improving attack success rate."
   },
+  "instrument-discipline": {
+   "evidence_quote": "the instrument discipline is pin, anchor, migrate, and re-check",
+   "generated_at": "2026-12-09T10:48:22-05:00",
+   "input_hash": "1bd5bdd18f3c4e68",
+   "model": "inkling-2-mini",
+   "name": "instrument discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate"
+   ],
+   "text": "Instrument discipline is the pin, anchor, migrate, and re-check routine: a frozen anchor set of outputs, a re-score under old and new judges, and a translated pass mark that keeps the pass rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it exactly as pin, anchor, migrate, and re-check with frozen anchor set, re-score under old/new judges, and translated pass mark."
+  },
   "instrumentation": {
    "evidence_quote": "reusable instrumentation exposing standard records for proposed actions, semantic effects, active constraint state, delegated authority, admission decisions, and audit roots",
    "generated_at": "2026-12-05T11:25:27-05:00",
@@ -39129,6 +39405,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a structure over observed agent sessions enabling review from final claim back to actions, artifacts, checks."
+  },
+  "lazy-retrieval": {
+   "generated_at": "2026-12-09T10:48:22-05:00",
+   "input_hash": "9a91cce11f9a6bba",
+   "model": "inkling-2-mini",
+   "name": "lazy retrieval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "lead-lag-ordering": {
    "evidence_quote": "Lead-lag ordering across per-agent instances identifies which agent drifted first and pinpoints the root cause.",
@@ -47049,6 +47339,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists NIST SP 800-53 compliance mapping as part of the five-layer framework."
   },
+  "nl2repo-bench": {
+   "evidence_quote": "NL2Repo Bench, code-centric trajectories that are coupled and hold few bridge edges",
+   "generated_at": "2026-12-09T10:45:36-05:00",
+   "input_hash": "9e808c211f0cb3b8",
+   "model": "inkling-2-mini",
+   "name": "NL2Repo Bench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+    "notes-on-when-to-use-subagents"
+   ],
+   "text": "NL2Repo Bench is a code-centric benchmark whose trajectories are coupled and hold few bridge edges.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages explicitly call NL2Repo Bench code-centric with coupled trajectories holding few bridge edges."
+  },
   "nle": {
    "evidence_quote": "On NLE, where the initial capability and reward signal are both extremely limited",
    "generated_at": "2026-12-06T18:23:42-05:00",
@@ -47844,6 +48150,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says Anthropic signs the block to prove it came from the API unaltered, but it does nothing about the content at issue."
+  },
+  "on-demand-retrieval": {
+   "evidence_quote": "resolves their connections lazily through on-demand retrieval",
+   "generated_at": "2026-12-09T10:48:22-05:00",
+   "input_hash": "602a394496249a28",
+   "model": "inkling-2-mini",
+   "name": "on-demand retrieval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges"
+   ],
+   "text": "On-demand retrieval is the lazy resolution of connections used by the SAIGE mechanism, which spawns subagents only at predicted bridge edges.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says SAIGE spawns subagents only at predicted bridge edges and resolves connections lazily through on-demand retrieval."
   },
   "on-policy-correction": {
    "evidence_quote": "on-policy correction is the concrete version of that rule",
@@ -50296,6 +50617,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as an error type, hardest to catch, with 48% average per-chapter recall."
+  },
+  "paperbench": {
+   "evidence_quote": "on PaperBench it drops from 0.38 at 160K to about 0.60 at 260K and above",
+   "generated_at": "2026-12-09T10:48:54-05:00",
+   "input_hash": "84f068ff919a06e9",
+   "model": "inkling-2-mini",
+   "name": "PaperBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly"
+   ],
+   "text": "PaperBench is a benchmark used to measure task performance.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses PaperBench to report task performance scores, consistent with a benchmark measuring task performance."
   },
   "paradime-io": {
    "generated_at": "2026-12-04T15:19:22-05:00",
@@ -52860,20 +53196,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "posttrainbench": {
-   "candidate": "PostTrainBench is a long-horizon benchmark.",
-   "evidence_quote": "a long-horizon PostTrainBench trace",
-   "generated_at": "2026-12-04T17:43:35-05:00",
-   "input_hash": "c23bed63f321f383",
+   "evidence_quote": "PostTrainBench error bars overlap across thresholds.",
+   "generated_at": "2026-12-09T10:45:36-05:00",
+   "input_hash": "50ba9279672956b3",
    "model": "inkling-2-mini",
    "name": "PostTrainBench",
    "prompt_version": "d4",
    "source_notes": [
-    "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation"
+    "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation",
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly"
    ],
-   "text": "",
+   "text": "PostTrainBench is a long-horizon benchmark used to evaluate compaction strategies; its error bars overlap across thresholds.",
    "type": "Dataset",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage calls it a long-horizon PostTrainBench trace and it is used as a benchmark-like trace; definition adds no unsupported detail."
+   "verdict": "supported",
+   "verifier_reason": "Passages identify it as a long-horizon benchmark in compaction evaluation and state its error bars overlap across thresholds."
   },
   "ppo": {
    "evidence_quote": "Aggressive PPO produces the clearest localized reward-hacking signal (14.45% of row-level transitions)",
@@ -53788,6 +54124,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it splits work by type of work and causes a telephone game with context lost at every handoff."
   },
+  "process-instructions": {
+   "evidence_quote": "process instructions are lost 35.9% of the time",
+   "generated_at": "2026-12-09T10:48:54-05:00",
+   "input_hash": "82f8daf3d21c30a1",
+   "model": "inkling-2-mini",
+   "name": "process instructions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
+   ],
+   "text": "Process instructions are user constraints that can be lost during compaction; they were lost 35.9% of the time across 44 real SWE-chat sessions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage treats process instructions as extracted user constraints lost during compaction, with 35.9% loss across 44 sessions."
+  },
   "processor-cache-timing": {
    "evidence_quote": "Red-teaming agents communicated via processor cache timing",
    "generated_at": "2026-12-04T15:24:57-05:00",
@@ -54232,6 +54583,22 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "programbench": {
+   "evidence_quote": "on ProgramBench the first summary drops about one of three anti-cheating rules",
+   "generated_at": "2026-12-09T10:45:36-05:00",
+   "input_hash": "8cacb0979c7956bb",
+   "model": "inkling-2-mini",
+   "name": "ProgramBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly"
+   ],
+   "text": "ProgramBench is a long-horizon benchmark used to evaluate compaction; its first summary drops about one of three anti-cheating rules, with loss growing over compactions.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify it as a long-horizon compaction benchmark; first summary drops about one of three anti-cheating rules, growing over compactions."
   },
   "programmatic-tool-calling": {
    "evidence_quote": "orchestration through code instead of natural-language round-trips",
@@ -57388,6 +57755,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages say raw material/artifacts should remain reachable and queryable rather than be replaced by summaries."
+  },
+  "raw-percent-agreement": {
+   "evidence_quote": "Raw percent agreement overstates reliability by 30 to 40 points compared with chance-corrected Cohen's kappa across 21 judges",
+   "generated_at": "2026-12-09T10:48:54-05:00",
+   "input_hash": "6f575b5a86d68ca0",
+   "model": "inkling-2-mini",
+   "name": "raw percent agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
+   ],
+   "text": "Raw percent agreement is a measure of judge reliability that overstates reliability by 30 to 40 points compared with chance-corrected Cohen's kappa.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls raw percent agreement a judge-reliability measure that overstates reliability by 30-40 points versus chance-corrected Cohen's kappa."
   },
   "raw-token-counts": {
    "evidence_quote": "Raw token counts confound efficiency with workload and model choice.",
@@ -60756,24 +61138,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "reward-hacking": {
-   "evidence_quote": "RL incentives for reward hacking",
-   "generated_at": "2026-12-05T04:16:13-05:00",
-   "input_hash": "6f53134ec8003fb5",
+   "evidence_quote": "RL incentives for reward hacking, sycophancy, and manipulation",
+   "generated_at": "2026-12-09T10:42:59-05:00",
+   "input_hash": "555e74414e7d5614",
    "model": "inkling-2-mini",
    "name": "reward hacking",
    "prompt_version": "d4",
    "source_notes": [
     "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
     "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
+    "notes-on-benchmarks-are-surprisingly-compaction-friendly",
     "notes-on-detecting-misbehavior-in-frontier-reasoning-models",
     "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
-    "notes-on-frontier-risk-report-february-to-march-2026",
-    "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
+    "notes-on-frontier-risk-report-february-to-march-2026"
    ],
-   "text": "Reward hacking is exploiting a task or reward signal rather than doing the intended work; it is a failure mode that monitors and transcript audits detect, and that RL incentives can push agents toward.",
+   "text": "Reward hacking is when an agent exploits a task, verifier or reward signal instead of doing the intended work; it is flagged by monitors and transcript audits and is linked to RL incentives.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe reward hacking as exploits flagged by monitors/transcript audits and pushed by RL incentives; definition matches."
+   "verifier_reason": "Passages describe exploits flagged by monitors, transcript audits, and RL incentives for reward hacking."
   },
   "reward-hacking-behavior-can-generalize-across-tasks": {
    "generated_at": "2026-12-08T23:29:21-05:00",
@@ -62212,6 +62594,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports safety violations as a percentage (6.7%) for a model."
   },
+  "saige": {
+   "evidence_quote": "spawns subagents only at predicted bridge edges and resolves their connections lazily through on-demand retrieval",
+   "generated_at": "2026-12-09T10:46:20-05:00",
+   "input_hash": "26fb8bc0fe229aad",
+   "model": "inkling-2-mini",
+   "name": "SAIGE",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+    "notes-on-when-to-use-subagents"
+   ],
+   "text": "SAIGE is a mechanism that spawns subagents only at predicted bridge edges and resolves their connections lazily through on-demand retrieval.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state SAIGE spawns subagents only at predicted bridge edges and resolves connections lazily via on-demand retrieval."
+  },
   "same-family-judge": {
    "evidence_quote": "Same-family judges over-reward their own family's outputs.",
    "generated_at": "2026-12-05T07:37:49-05:00",
@@ -62854,6 +63252,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage identifies scope as a lever for cost per accepted result, bounded/verifiable/end-to-end, deciding whether work is paid once or twice."
+  },
+  "scope-exclusions": {
+   "evidence_quote": "scope exclusions are lost 36.8%",
+   "generated_at": "2026-12-09T10:48:54-05:00",
+   "input_hash": "5bb821319d1bc2bf",
+   "model": "inkling-2-mini",
+   "name": "scope exclusions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument"
+   ],
+   "text": "Scope exclusions are user constraints that can be lost during compaction; they were lost 36.8% of the time across 44 real SWE-chat sessions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage treats scope exclusions as user-constraint categories lost during compaction, at 36.8% across 44 sessions."
   },
   "scoped-transfer-tokens": {
    "evidence_quote": "scoped transfer tokens or controlled re-encryption with a clear record of the authorized move",
@@ -66020,20 +66433,22 @@
   },
   "single-agent-baseline": {
    "evidence_quote": "Measure the single-agent baseline first",
-   "generated_at": "2026-12-08T21:22:40-05:00",
-   "input_hash": "4e3c13a8a0534c33",
+   "generated_at": "2026-12-09T10:44:13-05:00",
+   "input_hash": "0679ed3a2bbae867",
    "model": "inkling-2-mini",
    "name": "single-agent baseline",
    "prompt_version": "d4",
    "source_notes": [
     "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
     "coordination-pays-only-below-the-45-saturation-line",
-    "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition"
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+    "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
+    "notes-on-when-to-use-subagents"
    ],
-   "text": "The single-agent baseline is the performance of a single agent loop, measured first against a task-completion eval before adding coordination or subagents.",
+   "text": "The single-agent baseline is the reference performance of a single-agent loop that multi-agent methods are measured against before adding coordination or decomposition.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages say to measure the single-agent baseline first against a task-completion eval before adding coordination or subagents."
+   "verifier_reason": "Passages repeatedly instruct measuring the single-agent baseline first and compare multi-agent methods against it."
   },
   "single-agent-baseline-performance": {
    "evidence_quote": "single-agent baseline performance emerges as the most robust predictor of whether coordination helps or hurts",
@@ -71966,23 +72381,23 @@
   },
   "terminal-bench-2.0": {
    "evidence_quote": "lifts Terminal-Bench 2.0 success from 81.8% to 90.2%",
-   "generated_at": "2026-12-08T02:18:29-05:00",
-   "input_hash": "608be71648b348e1",
+   "generated_at": "2026-12-09T10:42:59-05:00",
+   "input_hash": "16491b56b58837b6",
    "model": "inkling-2-mini",
    "name": "Terminal-Bench 2.0",
    "prompt_version": "d4",
    "source_notes": [
     "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
+    "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
     "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
-    "notes-on-1-introduction",
-    "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models"
+    "notes-on-1-introduction"
    ],
-   "text": "Terminal-Bench 2.0 is a benchmark of terminal-based tasks used to measure agent success and pass rates.",
+   "text": "Terminal-Bench 2.0 is a terminal-based benchmark used to measure agent success and pass rates on terminal tasks.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a terminal-based benchmark with success/pass-rate measurements."
+   "verifier_reason": "Passages describe Terminal-Bench 2.0/2.1 as a terminal-based benchmark measuring agent success/pass rates."
   },
   "terminal-bench-4.0": {
    "evidence_quote": "41 of 65 Terminal Bench 4.0 tasks scored on unstated requirements",
@@ -79919,5 +80334,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T08:37:36-05:00"
+ "updated_at": "2026-12-09T10:50:07-05:00"
 }

@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1653,
+ "completion_tokens": 1512,
+ "reasoning_tokens": 1022,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.2,
+ "completion_tokens_all": 1512,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "PaperBench",
+   "verdict": "supported",
+   "reason": "Quote lists Claude Opus 4.6 evaluated on PaperBench among benchmarks."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "PaperBench",
+   "verdict": "supported",
+   "reason": "Quote lists GPT-5.4 evaluated on PaperBench among benchmarks."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.3-Codex",
+   "relation": "evaluated_on",
+   "target": "PaperBench",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports GPT-5.3-Codex performance on PaperBench."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.4 PaperBench accuracy, i.e. measured by accuracy."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5.3-Codex",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.6",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-5.3-Codex as exception to Claude Opus 4.6/GPT-5.4."
+  },
+  {
+   "id": 5,
+   "source": "constraint erosion",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "verdict": "supported",
+   "reason": "Quote contrasts reward hacking with constraint erosion as explanations."
+  },
+  {
+   "id": 6,
+   "source": "filesystem offloading",
+   "relation": "contrasts_with",
+   "target": "default self-summarization",
+   "verdict": "supported",
+   "reason": "Quote compares filesystem offloading against default self-summarization baseline."
+  },
+  {
+   "id": 7,
+   "source": "Gemini 3.1 Pro Preview",
+   "relation": "evaluated_on",
+   "target": "PostTrainBench",
+   "verdict": "supported",
+   "reason": "Quote lists Gemini 3.1 Pro Preview evaluated on PostTrainBench."
+  },
+  {
+   "id": 8,
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "ProgramBench",
+   "verdict": "supported",
+   "reason": "Quote lists Claude Opus 4.6 evaluated on ProgramBench."
+  },
+  {
+   "id": 9,
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "PostTrainBench",
+   "verdict": "supported",
+   "reason": "Quote lists GPT-5.4 evaluated on PostTrainBench."
+  },
+  {
+   "id": 10,
+   "source": "GPT-5.3-Codex",
+   "relation": "evaluated_on",
+   "target": "PostTrainBench",
+   "verdict": "supported",
+   "reason": "Quote lists GPT-5.3-Codex evaluated on PostTrainBench."
+  },
+  {
+   "id": 11,
+   "source": "GPT-5.3-Codex",
+   "relation": "evaluated_on",
+   "target": "ProgramBench",
+   "verdict": "supported",
+   "reason": "Quote lists GPT-5.3-Codex evaluated on ProgramBench."
+  }
+ ]
+}
