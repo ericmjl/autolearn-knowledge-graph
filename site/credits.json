@@ -1294,6 +1294,13 @@
   "publication": "AI Security Institute",
   "date": "2025-06-26"
  },
+ "intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold": {
+  "title": "Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold",
+  "url": "https://www.manifold.security/blog/intent-drift-noise",
+  "authors": "Nate Demuth",
+  "publication": "Manifold",
+  "date": "2026-07-16"
+ },
  "introducing-advanced-tool-use-for-claude": {
   "title": "Introducing advanced tool use for Claude",
   "url": "https://www.anthropic.com/research/advanced-tool-use",
