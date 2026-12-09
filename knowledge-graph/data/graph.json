@@ -22776,6 +22776,61 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/elicited-only-catch-rates-overstate-monitor-strength.md"
+    },
+    {
+      "id": "raw-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+      "type": "RawArticle",
+      "label": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
+      "title": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
+      "url": "https://github.com/hemanth1999k/mistrial",
+      "hash_sha256": "00f728c3f82303a9",
+      "fetched_at": "2026-12-09T13:02:21Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs.md",
+      "created_at": "2026-12-09T13:11:50Z"
+    },
+    {
+      "id": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
+      "title": "Notes on: GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
+      "raw": "github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+      "url": "https://github.com/hemanth1999k/mistrial",
+      "created_at": "2026-12-09T13:03:16Z",
+      "updated_at": "2026-12-09T13:03:16Z",
+      "path": "source-notes/notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs.md"
+    },
+    {
+      "id": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+      "type": "EvergreenNote",
+      "label": "A pass mark on a flaky judge hides its own false-alarm rate",
+      "title": "A pass mark on a flaky judge hides its own false-alarm rate",
+      "slug": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+      "inputs": [
+        "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+        "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+      ],
+      "provenance_urls": [
+        "https://github.com/hemanth1999k/mistrial",
+        "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-09T13:10:42Z",
+      "updated_at": "2026-12-09T13:10:42Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate.md"
     }
   ],
   "edges": [
@@ -33513,6 +33568,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -34211,6 +34280,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
       "target": "raw-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+      "target": "raw-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
     },
     {
       "type": "SUMMARIZES",
@@ -35797,6 +35871,16 @@
       "target": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
       "why": "A builds on B\u2019s stratified-validation rule by adding the capture/attribution-only condition and the requirement that generalization numbers remain unverified until the capture and slice coverage are read.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+      "target": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+      "target": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
     },
     {
       "type": "SYNTHESIZES",
@@ -41484,20 +41568,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
