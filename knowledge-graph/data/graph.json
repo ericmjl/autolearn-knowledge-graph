@@ -22626,6 +22626,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts.md"
+    },
+    {
+      "id": "raw-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+      "type": "RawArticle",
+      "label": "When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark",
+      "title": "When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark",
+      "url": "https://www.alphaxiv.org/abs/2610.16067",
+      "hash_sha256": "e56187ebc06b976d",
+      "fetched_at": "2026-12-09T10:02:50Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and.md",
+      "created_at": "2026-12-09T10:08:53Z"
+    },
+    {
+      "id": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+      "type": "SourceNote",
+      "label": "Notes on: When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark",
+      "title": "Notes on: When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark",
+      "raw": "when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+      "url": "https://www.alphaxiv.org/abs/2610.16067",
+      "created_at": "2026-12-09T10:03:24Z",
+      "updated_at": "2026-12-09T10:03:24Z",
+      "path": "source-notes/notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and.md"
+    },
+    {
+      "id": "oracle-integrity-audits-run-per-version-not-once-per-release",
+      "type": "EvergreenNote",
+      "label": "Oracle-integrity audits run per version, not once per release",
+      "title": "Oracle-integrity audits run per version, not once per release",
+      "slug": "oracle-integrity-audits-run-per-version-not-once-per-release",
+      "inputs": [
+        "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+        "audit-benchmark-instructions-and-graders-before-trusting-scores"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2610.16067",
+        "https://www.withbeaker.ai/blog/benchmark-defects-before-the-first-rollout",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-09T10:08:00Z",
+      "updated_at": "2026-12-09T10:08:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/oracle-integrity-audits-run-per-version-not-once-per-release.md"
     }
   ],
   "edges": [
@@ -33258,6 +33306,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-agents-hold-together-through-artifacts-not-prose",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "three-surface-instruments-detect-compaction-induced-agent-drift",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35066,6 +35212,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
       "target": "raw-what-your-agent-sandbox-can-reach-by-default-workos"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+      "target": "raw-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
     },
     {
       "type": "SUMMARIZES",
@@ -38781,6 +38932,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "oracle-integrity-audits-run-per-version-not-once-per-release",
+      "target": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "oracle-integrity-audits-run-per-version-not-once-per-release",
+      "target": "audit-benchmark-instructions-and-graders-before-trusting-scores"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors",
       "target": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work"
     },
@@ -41187,99 +41348,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
-      "target": "agent-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
-      "target": "agent-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
-      "target": "agent-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out",
-      "target": "agent-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
-      "target": "agent-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
-      "target": "agent-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-agents-hold-together-through-artifacts-not-prose",
-      "target": "agent-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
-      "target": "agent-drift",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "three-surface-instruments-detect-compaction-induced-agent-drift",
-      "target": "agent-drift",
+      "source": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+      "target": "agent-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

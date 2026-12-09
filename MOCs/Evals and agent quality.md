@@ -165,6 +165,7 @@
 - [[notes-on-confidence-intervals-for-llm-eval-release-gates|Confidence Intervals for LLM Eval Release Gates]]
 - [[notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement|When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement]]
 - [[notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering|Bias in the Loop: Auditing LLM-as-a-Judge for Software Engineering]]
+- [[notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and|When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark]]
 
 ## Notes
 
@@ -349,6 +350,7 @@
 - [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]
 - [[code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone|Code judge audits need answer rate and repeatability, not accuracy alone]]
 - [[dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts|Dual baselines and sustained-deviation gates calibrate agent drift alerts]]
+- [[oracle-integrity-audits-run-per-version-not-once-per-release|Oracle-integrity audits run per version, not once per release]]
 
 ## Open questions
 
