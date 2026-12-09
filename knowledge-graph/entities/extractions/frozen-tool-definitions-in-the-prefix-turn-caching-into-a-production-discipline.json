@@ -1,0 +1,104 @@
+{
+ "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b1a1cacbe86570c7",
+ "extracted_at": "2026-12-09T11:20:57-05:00",
+ "prompt_tokens": 1513,
+ "completion_tokens": 5411,
+ "reasoning_tokens": 4841,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.5,
+ "completion_tokens_all": 5411,
+ "entities": [
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code keeps every tool present in every request through lightweight stub entries"
+  },
+  {
+   "name": "ToolSearch",
+   "type": "Tool",
+   "quote": "loads the full schema only when the model calls ToolSearch"
+  },
+  {
+   "name": "Auto-caching",
+   "type": "Method",
+   "quote": "Auto-caching adds a single cache_control parameter"
+  },
+  {
+   "name": "cache_control",
+   "type": "Concept",
+   "quote": "Auto-caching adds a single cache_control parameter"
+  },
+  {
+   "name": "Manus",
+   "type": "Organization",
+   "quote": "Manus independently reached the same rule from a different angle"
+  },
+  {
+   "name": "Peak Ji",
+   "type": "Person",
+   "quote": "founder Peak Ji calls the KV-cache hit rate"
+  },
+  {
+   "name": "KV-cache hit rate",
+   "type": "Metric",
+   "quote": "founder Peak Ji calls the KV-cache hit rate the single most important metric"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "ToolSearch",
+   "quote": "Claude Code keeps every tool present in every request through lightweight stub entries, a name plus a defer_loading flag, and loads the full schema only when the model calls ToolSearch.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Code loads full schema when the model calls ToolSearch.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Auto-caching",
+   "relation": "uses",
+   "target": "cache_control",
+   "quote": "Auto-caching adds a single cache_control parameter",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Auto-caching adds a single cache_control parameter.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Manus",
+    "relation": "proposed_by",
+    "target": "Peak Ji",
+    "quote": "Manus independently reached the same rule from a different angle: founder Peak Ji calls the KV-cache hit rate the single most important metric for a production-stage AI agent"
+   },
+   "reason": "proposed_by source is Organization"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Peak Ji",
+   "relation": "uses",
+   "target": "KV-cache hit rate",
+   "quote": "founder Peak Ji calls the KV-cache hit rate the single most important metric for a production-stage AI agent",
+   "verifier": "co_mention",
+   "verifier_reason": "Peak Ji calls KV-cache hit rate important; no use asserted.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

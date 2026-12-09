@@ -1,0 +1,274 @@
+{
+ "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8eb8412a510fbf02",
+ "extracted_at": "2026-12-09T11:28:57-05:00",
+ "seconds": 623.1,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 12433,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic Says Cache Misses Are Production Incidents"
+  },
+  {
+   "name": "Cache Misses",
+   "type": "Concept",
+   "quote": "Anthropic Says Cache Misses Are Production Incidents"
+  },
+  {
+   "name": "Production Incidents",
+   "type": "Concept",
+   "quote": "Anthropic Says Cache Misses Are Production Incidents"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "The Claude Code team runs every feature, plan mode, tool search, compaction, around the prefix"
+  },
+  {
+   "name": "Manus",
+   "type": "Organization",
+   "quote": "Manus independently confirmed the KV-cache hit rate as the single most important production agent metric"
+  },
+  {
+   "name": "Auto-caching",
+   "type": "Method",
+   "quote": "Auto-caching, a single cache_control parameter with 10%-of-standard cached read pricing"
+  },
+  {
+   "name": "KV-cache hit rate",
+   "type": "Metric",
+   "quote": "the KV-cache hit rate as the single most important production agent metric"
+  },
+  {
+   "name": "prefix",
+   "type": "Concept",
+   "quote": "keep the prompt prefix byte-identical across requests"
+  },
+  {
+   "name": "stable prefixes",
+   "type": "Concept",
+   "quote": "built its framework on stable prefixes"
+  },
+  {
+   "name": "cache_control",
+   "type": "Tool",
+   "quote": "a single cache_control parameter with 10%-of-standard cached read pricing"
+  },
+  {
+   "name": "Thariq Shafi",
+   "type": "Person",
+   "quote": "Thariq Shafi wrote that the Claude Code team builds its entire harness around prompt caching"
+  },
+  {
+   "name": "prompt caching",
+   "type": "Method",
+   "quote": "builds its entire harness around prompt caching"
+  },
+  {
+   "name": "cache hit rate",
+   "type": "Metric",
+   "quote": "treats drops in cache hit rate as production incidents"
+  },
+  {
+   "name": "Messages API",
+   "type": "Tool",
+   "quote": "at the top level of a Messages API request"
+  },
+  {
+   "name": "plan mode",
+   "type": "Concept",
+   "quote": "When a user enters plan mode"
+  },
+  {
+   "name": "EnterPlanMode",
+   "type": "Tool",
+   "quote": "EnterPlanMode and ExitPlanMode are callable functions"
+  },
+  {
+   "name": "ToolSearch",
+   "type": "Tool",
+   "quote": "it calls ToolSearch"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Claude Code loads dozens of MCP tools"
+  },
+  {
+   "name": "Compaction",
+   "type": "Method",
+   "quote": "Compaction runs with the exact same system prompt"
+  },
+  {
+   "name": "Claude Code team",
+   "type": "Organization",
+   "quote": "The Claude Code team puts system prompt, tool definitions, and project configuration first and the conversation last"
+  },
+  {
+   "name": "Peak Ji",
+   "type": "Person",
+   "quote": "Manus founder Peak Ji confirmed the KV-cache hit rate as the single most important production agent metric"
+  },
+  {
+   "name": "subagents",
+   "type": "Method",
+   "quote": "the team routes such requests through subagents with handoff messages"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Code",
+   "relation": "part_of",
+   "target": "Anthropic",
+   "quote": "Anthropic's Claude Code team and Manus independently arrived at the same design rule",
+   "verifier": "supported",
+   "verifier_reason": "\"Anthropic's Claude Code team\" possessive implies Claude Code belongs to Anthropic."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "prefix",
+   "quote": "The Claude Code team runs every feature, plan mode, tool search, compaction, around the prefix",
+   "verifier": "supported",
+   "verifier_reason": "\"runs every feature ... around the prefix\" asserts use of prefix.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Manus",
+   "relation": "uses",
+   "target": "stable prefixes",
+   "quote": "Manus independently confirmed the KV-cache hit rate as the single most important production agent metric and built its framework on stable prefixes",
+   "verifier": "supported",
+   "verifier_reason": "\"built its framework on stable prefixes\" asserts use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Auto-caching",
+   "relation": "uses",
+   "target": "cache_control",
+   "quote": "Auto-caching, a single cache_control parameter with 10%-of-standard cached read pricing, packages the lesson for external developers",
+   "verifier": "supported",
+   "verifier_reason": "Auto-caching is defined as a single cache_control parameter.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "prompt caching",
+   "quote": "the Claude Code team builds its entire harness around prompt caching",
+   "verifier": "supported",
+   "verifier_reason": "\"builds its entire harness around prompt caching\" asserts use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "measured_by",
+   "target": "cache hit rate",
+   "quote": "the Claude Code team builds its entire harness around prompt caching and treats drops in cache hit rate as production incidents",
+   "verifier": "supported",
+   "verifier_reason": "Treats drops in cache hit rate as production incidents; monitored metric."
+  },
+  {
+   "source": "Auto-caching",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's auto-caching adds a single cache_control field",
+   "verifier": "supported",
+   "verifier_reason": "\"Anthropic's auto-caching\" implies Anthropic introduced it."
+  },
+  {
+   "source": "Auto-caching",
+   "relation": "uses",
+   "target": "Messages API",
+   "quote": "Anthropic's auto-caching adds a single cache_control field at the top level of a Messages API request",
+   "verifier": "supported",
+   "verifier_reason": "Adds cache_control field at top level of a Messages API request.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "Claude Code loads dozens of MCP tools through placeholder entries",
+   "verifier": "supported",
+   "verifier_reason": "\"loads dozens of MCP tools\" asserts use of MCP.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "ToolSearch",
+   "quote": "Claude Code loads dozens of MCP tools through placeholder entries: a name with a defer_loading flag. When the model needs the full schema it calls ToolSearch.",
+   "verifier": "supported",
+   "verifier_reason": "\"it calls ToolSearch\" asserts use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code team",
+   "relation": "uses",
+   "target": "subagents",
+   "quote": "The Claude Code team puts system prompt, tool definitions, and project configuration first and the conversation last, citing past incidents where a timestamp in the system prompt or non-deterministic tool ordering silently killed cache hit rates. A model switch mid-session would require rebuilding a 100,000-token prefix, so the team routes such requests through subagents with handoff messages.",
+   "verifier": "supported",
+   "verifier_reason": "\"routes such requests through subagents\" asserts use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 15
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Manus",
+   "relation": "uses",
+   "target": "KV-cache hit rate",
+   "quote": "Manus independently confirmed the KV-cache hit rate as the single most important production agent metric",
+   "verifier": "co_mention",
+   "verifier_reason": "KV-cache hit rate is a metric confirmed as important, not used by Manus.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "EnterPlanMode",
+   "relation": "part_of",
+   "target": "plan mode",
+   "quote": "When a user enters plan mode, the obvious move (strip write tools, keep read-only) would blow the cache and lose tens of thousands of cached tokens. EnterPlanMode and ExitPlanMode are callable functions",
+   "verifier": "co_mention",
+   "verifier_reason": "EnterPlanMode mentioned as callable function in plan-mode context, not asserted as part of it."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Messages API",
+   "quote": "Anthropic's auto-caching adds a single cache_control field at the top level of a Messages API request",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote concerns auto-caching's field in Messages API request, not Anthropic using Messages API."
+  },
+  {
+   "source": "Manus",
+   "relation": "measured_by",
+   "target": "KV-cache hit rate",
+   "quote": "Manus founder Peak Ji confirmed the KV-cache hit rate as the single most important production agent metric",
+   "verifier": "co_mention",
+   "verifier_reason": "Founder confirms KV-cache hit rate as important metric; no measurement of Manus asserted."
+  }
+ ]
+}

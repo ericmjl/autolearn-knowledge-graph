@@ -11148,7 +11148,7 @@
   "type": "Concept",
   "quote": "the instrument that catches it is constraint preservation, measured across compaction events",
   "id": "constraint-preservation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11157,7 +11157,7 @@
   "type": "Concept",
   "quote": "Final task scores miss the harm that compaction does",
   "id": "final-task-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11166,7 +11166,7 @@
   "type": "Tool",
   "quote": "GPT-5.3-Codex drops 2.73 of 3 rule categories per compaction",
   "id": "gpt-5.2-codex",
-  "how": "auto-merge string=0.92 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11184,7 +11184,7 @@
   "type": "Method",
   "quote": "no compaction strategy reliably beats default self-summarization",
   "id": "default-self-summarization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11193,7 +11193,7 @@
   "type": "Method",
   "quote": "discarding-more strategies costing some models up to 20 points",
   "id": "discarding-more-strategies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11202,7 +11202,7 @@
   "type": "Tool",
   "quote": "1M-context models flat on task performance",
   "id": "1m-context-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11211,7 +11211,7 @@
   "type": "Metric",
   "quote": "leaves the 1M-context models flat on task performance",
   "id": "task-performance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11220,7 +11220,7 @@
   "type": "Concept",
   "quote": "process instructions are lost 35.9% of the time",
   "id": "process-instructions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11229,7 +11229,7 @@
   "type": "Concept",
   "quote": "feature requirements, the largest category, are lost 6.2%",
   "id": "feature-requirements",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11238,7 +11238,7 @@
   "type": "Concept",
   "quote": "scope exclusions are lost 36.8%",
   "id": "scope-exclusions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
@@ -11247,7 +11247,7 @@
   "type": "Dataset",
   "quote": "at the first ProgramBench compaction, about one of the three anti-cheating rules is already gone",
   "id": "programbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
@@ -12328,6 +12328,69 @@
   "quote": "1.00 on GoTo",
   "id": "goto",
   "how": "alias"
+ },
+ {
+  "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code keeps every tool present in every request through lightweight stub entries",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+  "kind": "evergreen",
+  "surface": "ToolSearch",
+  "type": "Tool",
+  "quote": "loads the full schema only when the model calls ToolSearch",
+  "id": "toolsearch",
+  "how": "new"
+ },
+ {
+  "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+  "kind": "evergreen",
+  "surface": "Auto-caching",
+  "type": "Method",
+  "quote": "Auto-caching adds a single cache_control parameter",
+  "id": "auto-caching",
+  "how": "new"
+ },
+ {
+  "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+  "kind": "evergreen",
+  "surface": "cache_control",
+  "type": "Concept",
+  "quote": "Auto-caching adds a single cache_control parameter",
+  "id": "cache_control",
+  "how": "new"
+ },
+ {
+  "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+  "kind": "evergreen",
+  "surface": "Manus",
+  "type": "Organization",
+  "quote": "Manus independently reached the same rule from a different angle",
+  "id": "manus",
+  "how": "new"
+ },
+ {
+  "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+  "kind": "evergreen",
+  "surface": "Peak Ji",
+  "type": "Person",
+  "quote": "founder Peak Ji calls the KV-cache hit rate",
+  "id": "peak-ji",
+  "how": "new"
+ },
+ {
+  "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+  "kind": "evergreen",
+  "surface": "KV-cache hit rate",
+  "type": "Metric",
+  "quote": "founder Peak Ji calls the KV-cache hit rate the single most important metric",
+  "id": "kv-cache-hit-rate",
+  "how": "new"
  },
  {
   "note": "full-execution-traces-make-multi-agent-failure-attribution-work",
@@ -23526,6 +23589,204 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic Says Cache Misses Are Production Incidents",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Cache Misses",
+  "type": "Concept",
+  "quote": "Anthropic Says Cache Misses Are Production Incidents",
+  "id": "cache-misses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Production Incidents",
+  "type": "Concept",
+  "quote": "Anthropic Says Cache Misses Are Production Incidents",
+  "id": "production-incidents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "The Claude Code team runs every feature, plan mode, tool search, compaction, around the prefix",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Manus",
+  "type": "Organization",
+  "quote": "Manus independently confirmed the KV-cache hit rate as the single most important production agent metric",
+  "id": "manus",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Auto-caching",
+  "type": "Method",
+  "quote": "Auto-caching, a single cache_control parameter with 10%-of-standard cached read pricing",
+  "id": "auto-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "KV-cache hit rate",
+  "type": "Metric",
+  "quote": "the KV-cache hit rate as the single most important production agent metric",
+  "id": "kv-cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "prefix",
+  "type": "Concept",
+  "quote": "keep the prompt prefix byte-identical across requests",
+  "id": "prefix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "stable prefixes",
+  "type": "Concept",
+  "quote": "built its framework on stable prefixes",
+  "id": "stable-prefixes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "cache_control",
+  "type": "Tool",
+  "quote": "a single cache_control parameter with 10%-of-standard cached read pricing",
+  "id": "cache_control",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Thariq Shafi",
+  "type": "Person",
+  "quote": "Thariq Shafi wrote that the Claude Code team builds its entire harness around prompt caching",
+  "id": "thariq-shafi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "prompt caching",
+  "type": "Method",
+  "quote": "builds its entire harness around prompt caching",
+  "id": "prompt-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "cache hit rate",
+  "type": "Metric",
+  "quote": "treats drops in cache hit rate as production incidents",
+  "id": "cache-hit-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Messages API",
+  "type": "Tool",
+  "quote": "at the top level of a Messages API request",
+  "id": "messages-api",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "plan mode",
+  "type": "Concept",
+  "quote": "When a user enters plan mode",
+  "id": "plan-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "EnterPlanMode",
+  "type": "Tool",
+  "quote": "EnterPlanMode and ExitPlanMode are callable functions",
+  "id": "enterplanmode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "ToolSearch",
+  "type": "Tool",
+  "quote": "it calls ToolSearch",
+  "id": "toolsearch",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Claude Code loads dozens of MCP tools",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Compaction",
+  "type": "Method",
+  "quote": "Compaction runs with the exact same system prompt",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Claude Code team",
+  "type": "Organization",
+  "quote": "The Claude Code team puts system prompt, tool definitions, and project configuration first and the conversation last",
+  "id": "claude-code-team",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "Peak Ji",
+  "type": "Person",
+  "quote": "Manus founder Peak Ji confirmed the KV-cache hit rate as the single most important production agent metric",
+  "id": "peak-ji",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+  "kind": "source-note",
+  "surface": "subagents",
+  "type": "Method",
+  "quote": "the team routes such requests through subagents with handoff messages",
+  "id": "subagents",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog",
   "kind": "source-note",
   "surface": "Are AI agents already more expensive than the humans they replace?",
@@ -24855,7 +25116,7 @@
   "type": "Dataset",
   "quote": "on PaperBench it drops from 0.38 at 160K to about 0.60 at 260K and above",
   "id": "paperbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
@@ -24891,7 +25152,7 @@
   "type": "Concept",
   "quote": "Constraint erosion starts at the first compaction and compounds with each one.",
   "id": "constraint-erosion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
@@ -24918,7 +25179,7 @@
   "type": "Method",
   "quote": "Tool-output pruning, filesystem offloading (a copy of the context saved to disk), and small-model summarization all land near the baseline",
   "id": "filesystem-offloading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",

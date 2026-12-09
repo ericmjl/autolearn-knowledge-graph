@@ -31879,6 +31879,96 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "toolsearch": {
+   "name": "ToolSearch",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-caching": {
+   "name": "Auto-caching",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache_control": {
+   "name": "cache_control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manus": {
+   "name": "Manus",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "peak-ji": {
+   "name": "Peak Ji",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kv-cache-hit-rate": {
+   "name": "KV-cache hit rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache-misses": {
+   "name": "Cache Misses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-incidents": {
+   "name": "Production Incidents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefix": {
+   "name": "prefix",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stable-prefixes": {
+   "name": "stable prefixes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thariq-shafi": {
+   "name": "Thariq Shafi",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache-hit-rate": {
+   "name": "cache hit rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "messages-api": {
+   "name": "Messages API",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enterplanmode": {
+   "name": "EnterPlanMode",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-code-team": {
+   "name": "Claude Code team",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -45674,6 +45764,46 @@
    "string": 0.789,
    "cosine": 0.823,
    "note": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ToolSearch",
+   "b": "Tool Search Tool",
+   "b_id": "tool-search-tool",
+   "string": 0.952,
+   "cosine": 0.859,
+   "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Production Incidents",
+   "b": "production finding",
+   "b_id": "production-finding",
+   "string": 0.811,
+   "cosine": 0.767,
+   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cache hit rate",
+   "b": "KV-cache hit rate",
+   "b_id": "kv-cache-hit-rate",
+   "string": 0.903,
+   "cosine": 0.897,
+   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Claude Code team",
+   "b": "Claude ecosystem",
+   "b_id": "claude-ecosystem",
+   "string": 0.75,
+   "cosine": 0.729,
+   "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

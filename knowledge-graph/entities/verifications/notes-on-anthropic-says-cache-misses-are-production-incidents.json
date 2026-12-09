@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1457,
+ "completion_tokens": 1760,
+ "reasoning_tokens": 1118,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.6,
+ "completion_tokens_all": 1760,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "part_of",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "\"Anthropic's Claude Code team\" possessive implies Claude Code belongs to Anthropic."
+  },
+  {
+   "id": 1,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "prefix",
+   "verdict": "supported",
+   "reason": "\"runs every feature ... around the prefix\" asserts use of prefix."
+  },
+  {
+   "id": 2,
+   "source": "Manus",
+   "relation": "uses",
+   "target": "stable prefixes",
+   "verdict": "supported",
+   "reason": "\"built its framework on stable prefixes\" asserts use."
+  },
+  {
+   "id": 3,
+   "source": "Manus",
+   "relation": "uses",
+   "target": "KV-cache hit rate",
+   "verdict": "co_mention",
+   "reason": "KV-cache hit rate is a metric confirmed as important, not used by Manus."
+  },
+  {
+   "id": 4,
+   "source": "Auto-caching",
+   "relation": "uses",
+   "target": "cache_control",
+   "verdict": "supported",
+   "reason": "Auto-caching is defined as a single cache_control parameter."
+  },
+  {
+   "id": 5,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "prompt caching",
+   "verdict": "supported",
+   "reason": "\"builds its entire harness around prompt caching\" asserts use."
+  },
+  {
+   "id": 6,
+   "source": "Claude Code",
+   "relation": "measured_by",
+   "target": "cache hit rate",
+   "verdict": "supported",
+   "reason": "Treats drops in cache hit rate as production incidents; monitored metric."
+  },
+  {
+   "id": 7,
+   "source": "Auto-caching",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "\"Anthropic's auto-caching\" implies Anthropic introduced it."
+  },
+  {
+   "id": 8,
+   "source": "Auto-caching",
+   "relation": "uses",
+   "target": "Messages API",
+   "verdict": "supported",
+   "reason": "Adds cache_control field at top level of a Messages API request."
+  },
+  {
+   "id": 9,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "\"loads dozens of MCP tools\" asserts use of MCP."
+  },
+  {
+   "id": 10,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "ToolSearch",
+   "verdict": "supported",
+   "reason": "\"it calls ToolSearch\" asserts use."
+  },
+  {
+   "id": 11,
+   "source": "EnterPlanMode",
+   "relation": "part_of",
+   "target": "plan mode",
+   "verdict": "co_mention",
+   "reason": "EnterPlanMode mentioned as callable function in plan-mode context, not asserted as part of it."
+  },
+  {
+   "id": 12,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "Messages API",
+   "verdict": "co_mention",
+   "reason": "Quote concerns auto-caching's field in Messages API request, not Anthropic using Messages API."
+  },
+  {
+   "id": 13,
+   "source": "Claude Code team",
+   "relation": "uses",
+   "target": "subagents",
+   "verdict": "supported",
+   "reason": "\"routes such requests through subagents\" asserts use."
+  },
+  {
+   "id": 14,
+   "source": "Manus",
+   "relation": "measured_by",
+   "target": "KV-cache hit rate",
+   "verdict": "co_mention",
+   "reason": "Founder confirms KV-cache hit rate as important metric; no measurement of Manus asserted."
+  }
+ ]
+}

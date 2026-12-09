@@ -1,0 +1,38 @@
+{
+ "note": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 937,
+ "completion_tokens": 386,
+ "reasoning_tokens": 258,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.5,
+ "completion_tokens_all": 386,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "ToolSearch",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code loads full schema when the model calls ToolSearch."
+  },
+  {
+   "id": 1,
+   "source": "Auto-caching",
+   "relation": "uses",
+   "target": "cache_control",
+   "verdict": "supported",
+   "reason": "Quote says Auto-caching adds a single cache_control parameter."
+  },
+  {
+   "id": 2,
+   "source": "Peak Ji",
+   "relation": "uses",
+   "target": "KV-cache hit rate",
+   "verdict": "co_mention",
+   "reason": "Peak Ji calls KV-cache hit rate important; no use asserted."
+  }
+ ]
+}
