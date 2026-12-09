@@ -1,0 +1,202 @@
+{
+ "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a301109ddf404624",
+ "extracted_at": "2026-12-09T08:15:03-05:00",
+ "prompt_tokens": 2301,
+ "completion_tokens": 5510,
+ "reasoning_tokens": 3964,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 162.7,
+ "completion_tokens_all": 5510,
+ "entities": [
+  {
+   "name": "Mistrial",
+   "type": "Tool",
+   "quote": "Mistrial measures how flaky an LLM judge is by re-running the same evaluator across runs, judge models, and rubric wordings, and reports a reliability card: self-agreement, flipped cases, Cohen's kappa"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "reports a reliability card: self-agreement, flipped cases, Cohen's kappa and Krippendorff's alpha between judges"
+  },
+  {
+   "name": "self-agreement",
+   "type": "Metric",
+   "quote": "reports a reliability card: self-agreement, flipped cases, Cohen's kappa"
+  },
+  {
+   "name": "gpt-5.4-nano",
+   "type": "Tool",
+   "quote": "gpt-5.4-nano flipped 5/32 cases (92% self-agreement, 81% vs human labels, kappa 0.63)"
+  },
+  {
+   "name": "gpt-5.5",
+   "type": "Tool",
+   "quote": "gpt-5.5 never flipped (91% vs human, kappa 0.81)"
+  },
+  {
+   "name": "gpt-5.4-mini",
+   "type": "Tool",
+   "quote": "gpt-5.4-mini on 4 (12%), gpt-5.5 on 0 (100% self-agreement)"
+  },
+  {
+   "name": "adaptive re-asking",
+   "type": "Method",
+   "quote": "Adaptive re-asking gives every case two runs, re-runs only the cases that disagreed, estimates self-agreement from pairs"
+  },
+  {
+   "name": "CI gate",
+   "type": "Tool",
+   "quote": "The CI gate is a self-agreement gate"
+  },
+  {
+   "name": "frozen anchor set",
+   "type": "Concept",
+   "quote": "a sentinel that re-checks a frozen anchor set on a schedule"
+  },
+  {
+   "name": "sentinel",
+   "type": "Method",
+   "quote": "a sentinel that re-checks a frozen anchor set on a schedule"
+  },
+  {
+   "name": "raw percent agreement",
+   "type": "Metric",
+   "quote": "Raw percent agreement overstates reliability by 30 to 40 points compared with chance-corrected Cohen's kappa across 21 judges"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gpt-5.4-nano",
+   "relation": "measured_by",
+   "target": "self-agreement",
+   "quote": "gpt-5.4-nano flipped 5/32 cases (92% self-agreement, 81% vs human labels, kappa 0.63)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives gpt-5.4-nano a 92% self-agreement score."
+  },
+  {
+   "source": "gpt-5.5",
+   "relation": "measured_by",
+   "target": "self-agreement",
+   "quote": "gpt-5.5 on 0 (100% self-agreement)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives gpt-5.5 a 100% self-agreement score."
+  },
+  {
+   "source": "sentinel",
+   "relation": "uses",
+   "target": "frozen anchor set",
+   "quote": "a sentinel that re-checks a frozen anchor set on a schedule",
+   "verifier": "supported",
+   "verifier_reason": "Sentinel re-checks the frozen anchor set on a schedule.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "raw percent agreement",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "quote": "Raw percent agreement overstates reliability by 30 to 40 points compared with chance-corrected Cohen's kappa across 21 judges",
+   "verifier": "supported",
+   "verifier_reason": "Raw percent agreement is compared against Cohen's kappa."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "majority vote",
+    "type": "Method",
+    "quote": "gpt-5.4-nano wrapped in a 5-vote majority goes from 92% to 99% self-agreement"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "gpt-5.4-nano",
+    "relation": "measured_by",
+    "target": "Cohen's kappa",
+    "quote": "gpt-5.4-nano flipped 5/32 cases (92% self-agreement, 81% vs human labels, kappa 0.63)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "gpt-5.5",
+    "relation": "measured_by",
+    "target": "Cohen's kappa",
+    "quote": "gpt-5.5 never flipped (91% vs human, kappa 0.81)"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "majority vote",
+    "relation": "improves_on",
+    "target": "gpt-5.4-nano",
+    "quote": "gpt-5.4-nano wrapped in a 5-vote majority goes from 92% to 99% self-agreement"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Mistrial",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "quote": "Mistrial measures how flaky an LLM judge is by re-running the same evaluator across runs, judge models, and rubric wordings, and reports a reliability card: self-agreement, flipped cases, Cohen's kappa",
+   "verifier": "co_mention",
+   "verifier_reason": "Cohen's kappa is reported as a reliability-card metric, not used by Mistrial.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Mistrial",
+   "relation": "uses",
+   "target": "self-agreement",
+   "quote": "Mistrial measures how flaky an LLM judge is by re-running the same evaluator across runs, judge models, and rubric wordings, and reports a reliability card: self-agreement, flipped cases, Cohen's kappa",
+   "verifier": "co_mention",
+   "verifier_reason": "Self-agreement is listed as a reported reliability metric, not actively used.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "adaptive re-asking",
+   "relation": "uses",
+   "target": "self-agreement",
+   "quote": "Adaptive re-asking gives every case two runs, re-runs only the cases that disagreed, estimates self-agreement from pairs",
+   "verifier": "co_mention",
+   "verifier_reason": "Self-agreement is estimated/reported, not clearly used to operate.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "self-agreement",
+   "quote": "The CI gate is a self-agreement gate",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the CI gate is a self-agreement gate.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "gpt-5.4-mini",
+   "relation": "contrasts_with",
+   "target": "gpt-5.5",
+   "quote": "gpt-5.4-mini on 4 (12%), gpt-5.5 on 0 (100% self-agreement)",
+   "verifier": "co_mention",
+   "verifier_reason": "Both models are listed with scores, but not set against each other."
+  }
+ ]
+}

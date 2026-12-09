@@ -606,6 +606,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as the idle price of pre-warmed environments: expiry after 5 minutes unattached rather than a standing pool."
   },
+  "5-vote-majority": {
+   "evidence_quote": "a 5-vote majority lifts self-agreement from 92% to 99%",
+   "generated_at": "2026-12-09T08:37:04-05:00",
+   "input_hash": "3cdf86b4df68f5be",
+   "model": "inkling-2-mini",
+   "name": "5-vote majority",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate"
+   ],
+   "text": "A 5-vote majority is a voting pattern that lifts self-agreement from 92% to 99%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it lifts self-agreement from 92% to 99%; name/type support voting pattern."
+  },
   "5.6-sol": {
    "generated_at": "2026-12-05T16:35:57-05:00",
    "input_hash": "7162ba68c84afbeb",
@@ -1826,6 +1841,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "adaptive-re-asking": {
+   "evidence_quote": "Adaptive re-asking gives every case two runs, re-runs only the cases that disagreed, estimates self-agreement from pairs",
+   "generated_at": "2026-12-09T08:36:33-05:00",
+   "input_hash": "b69a8b790495e84a",
+   "model": "inkling-2-mini",
+   "name": "adaptive re-asking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
+   ],
+   "text": "Adaptive re-asking is a technique that gives every case two runs, re-runs only the cases that disagreed, estimates self-agreement from pairs, and reaches the same numbers with fewer calls than voting five times everywhere.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it gives two runs per case, re-runs only disagreeing cases, estimates self-agreement from pairs, and reaches same numbers with fewer calls."
   },
   "adaptive-search-policy": {
    "evidence_quote": "agentic RAG turns retrieval into an adaptive search policy",
@@ -4341,20 +4372,21 @@
   },
   "anchor-set": {
    "evidence_quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
-   "generated_at": "2026-12-08T07:20:49-05:00",
-   "input_hash": "d1eb17020ac6e72a",
+   "generated_at": "2026-12-09T08:35:44-05:00",
+   "input_hash": "56822d71e5154f3f",
    "model": "inkling-2-mini",
    "name": "anchor set",
    "prompt_version": "d4",
    "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
     "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
    ],
-   "text": "An anchor set is a frozen, versioned set of inputs, candidate outputs, context and adjudicated human labels used to compare old and candidate judges and detect drift.",
+   "text": "An anchor set is a frozen, versioned set of about fifty to a few hundred outputs with human labels, used to re-check judges and catch drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state it freezes inputs, outputs, context and adjudicated labels to compare old/candidate judges and detect drift."
+   "verifier_reason": "Passages describe a frozen, versioned set of ~50-few hundred outputs with human labels used to re-check judges and catch drift."
   },
   "anchor-set-calibration": {
    "evidence_quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
@@ -7529,6 +7561,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "between-tier-agreement": {
+   "evidence_quote": "between-tier agreement is wider than within-tier agreement",
+   "generated_at": "2026-12-09T08:37:04-05:00",
+   "input_hash": "b595bd37da889495",
+   "model": "inkling-2-mini",
+   "name": "between-tier agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate"
+   ],
+   "text": "Between-tier agreement is the agreement across judge tiers, and it is wider than within-tier agreement.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is wider than within-tier agreement and contrasts across-tier vs within-tier judges."
   },
   "beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses": {
    "generated_at": "2026-12-04T23:31:03-05:00",
@@ -10970,8 +11017,8 @@
   },
   "ci-gate": {
    "evidence_quote": "CI gates enforce quality before release. A GitHub Action runs evals on every pull request and blocks merges that drop quality below a configured threshold.",
-   "generated_at": "2026-12-07T18:19:40-05:00",
-   "input_hash": "ad7b265114118bdd",
+   "generated_at": "2026-12-09T08:34:59-05:00",
+   "input_hash": "9c36d87eb16e75e6",
    "model": "inkling-2-mini",
    "name": "CI gate",
    "prompt_version": "d4",
@@ -10980,13 +11027,13 @@
     "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
     "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-    "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction",
-    "quarantine-and-attribution-turn-flaky-judge-scores-into-named-failure-layers"
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+    "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction"
    ],
-   "text": "A CI gate is a check that runs evals on a pull request and blocks merge when quality drops below a configured threshold, protecting the moment of deploy.",
+   "text": "A CI gate is a pre-release check that runs evals on pull requests and blocks merges when quality drops below a configured threshold.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a CI gate as a check/GitHub Action running evals on pull requests that blocks merges when quality drops below a configured threshold, protecting the moment of deploy."
+   "verifier_reason": "Passages describe a pre-release gate running evals on pull requests and blocking merges below a configured threshold."
   },
   "ci-logs": {
    "evidence_quote": "Failure logs keep agents grounded. Logs usually contain vital clues about what is going wrong",
@@ -12867,9 +12914,9 @@
    "verifier_reason": "Passages use Cohen's d to quantify score gaps and evaluation-signal strength, matching the definition."
   },
   "cohen-s-kappa": {
-   "evidence_quote": "Calibrate the judge with Cohen's kappa, not raw agreement.",
-   "generated_at": "2026-12-07T02:25:55-05:00",
-   "input_hash": "cbf8f14beb2ecbf0",
+   "evidence_quote": "chance-correct with Cohen's kappa",
+   "generated_at": "2026-12-09T08:34:59-05:00",
+   "input_hash": "232321829eafca31",
    "model": "inkling-2-mini",
    "name": "Cohen's kappa",
    "prompt_version": "d4",
@@ -12879,12 +12926,12 @@
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
-    "notes-on-how-to-evaluate-an-ai-agent-before-production"
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
    ],
-   "text": "Cohen's kappa is a chance-corrected agreement metric used to calibrate and monitor LLM judges against human labels, rather than raw agreement.",
+   "text": "Cohen's kappa is a chance-corrected agreement measure used to check judge reliability and agreement with human labels.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly describe Cohen's kappa as a chance-corrected agreement measure used to calibrate/monitor LLM judges against human labels, not raw agreement."
+   "verifier_reason": "Passages describe Cohen's kappa as a chance-corrected agreement measure for judge reliability and agreement with human labels."
   },
   "cold-start": {
    "evidence_quote": "a cold start costs conversation start plus warm-up",
@@ -25187,6 +25234,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says calibration against a versioned human-labeled set tracks false accepts and false rejects separately."
   },
+  "false-alarm-rate": {
+   "evidence_quote": "the false-alarm rate is the honest version of the pass mark",
+   "generated_at": "2026-12-09T08:37:04-05:00",
+   "input_hash": "c0ac12f6dbad0090",
+   "model": "inkling-2-mini",
+   "name": "false-alarm rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate"
+   ],
+   "text": "The false-alarm rate is the honest version of the pass mark on a flaky judge.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly says the false-alarm rate is the honest version of the pass mark."
+  },
   "false-negative-rates": {
    "evidence_quote": "false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming",
    "generated_at": "2026-12-07T17:31:19-05:00",
@@ -27924,19 +27986,20 @@
    "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage places FrontierSWE among evals/benchmarks reporting model trial outcomes."
   },
   "frozen-anchor-set": {
-   "evidence_quote": "A frozen anchor set of fifty to a few hundred stable outputs spans the full quality range and works as the eval equivalent of a calibration weight",
-   "generated_at": "2026-12-08T07:21:13-05:00",
-   "input_hash": "173e515af3b2aafb",
+   "evidence_quote": "A frozen anchor set of fifty to a few hundred stable outputs spans the full quality range",
+   "generated_at": "2026-12-09T08:36:33-05:00",
+   "input_hash": "787f09965b87bfa9",
    "model": "inkling-2-mini",
    "name": "frozen anchor set",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
     "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
    ],
-   "text": "A frozen anchor set is a small, stable set of fifty to a few hundred outputs spanning the full quality range, used as the eval equivalent of a calibration weight.",
+   "text": "A frozen anchor set is a small set of fifty to a few hundred stable outputs spanning the full quality range, kept unchanged and used as the eval equivalent of a calibration weight.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states it is a stable set of fifty to a few hundred outputs spanning the full quality range, acting as eval calibration weight."
+   "verifier_reason": "Passages describe a small stable set of fifty to a few hundred outputs spanning the full quality range, never changed, acting as eval calibration weight."
   },
   "frozen-baseline": {
    "evidence_quote": "stratified sampling of live traffic scored against a frozen baseline",
@@ -28687,6 +28750,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states transitions advance only when fresh, tracked-source-state-bound, mechanically verifiable evidence passes the gate predicate."
+  },
+  "gate-risk-probe": {
+   "evidence_quote": "The gate-risk probe re-samples the aggregate score 20,000 times from the observed verdicts",
+   "generated_at": "2026-12-09T08:37:04-05:00",
+   "input_hash": "8a488c14094cec3e",
+   "model": "inkling-2-mini",
+   "name": "gate-risk probe",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate"
+   ],
+   "text": "The gate-risk probe re-samples the aggregate score 20,000 times from the observed verdicts.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the probe re-samples the aggregate score 20,000 times from observed verdicts."
   },
   "gated-review": {
    "evidence_quote": "The gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells",
@@ -30600,9 +30678,9 @@
    "verifier_reason": "Passages compare GPT-5 on token cost, routing accuracy (RouterArena), and deep-research trajectories."
   },
   "gpt-5-mini": {
-   "evidence_quote": "a GPT-5-mini judge prefers AC3's next turn over both full context and AO in every configuration of the main table",
-   "generated_at": "2026-12-08T04:22:44-05:00",
-   "input_hash": "a3e78bd080174809",
+   "evidence_quote": "a GPT-5-mini harness ships no test-file rule at all",
+   "generated_at": "2026-12-09T08:35:44-05:00",
+   "input_hash": "d3f5d00031f4ddcb",
    "model": "inkling-2-mini",
    "name": "GPT-5-mini",
    "prompt_version": "d4",
@@ -30610,28 +30688,30 @@
     "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
     "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
     "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
     "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models"
    ],
-   "text": "GPT-5-mini is a model used in agentic-engineering evaluations, appearing as a harness, a judge, and one of the models in a language-model grid.",
+   "text": "GPT-5-mini is a model used as an LLM judge and harness in evaluation notes.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe GPT-5-mini as a harness, a judge, and a model in a language-model grid within agentic-engineering evaluations."
+   "verifier_reason": "Passages describe GPT-5-mini as a harness and as an LLM judge in evaluation notes."
   },
   "gpt-5-nano": {
    "evidence_quote": "GPT-5 Nano trails at pooled AUROC 0.817 with a 0.353 false-positive rate",
-   "generated_at": "2026-12-05T23:26:07-05:00",
-   "input_hash": "73bde7e21b50ceb6",
+   "generated_at": "2026-12-09T08:35:44-05:00",
+   "input_hash": "846d35e27e01424f",
    "model": "inkling-2-mini",
    "name": "GPT-5 Nano",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
     "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection",
     "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors"
    ],
-   "text": "GPT-5 Nano is a zero-shot detector for reward-hacking detection, trailing at pooled AUROC 0.817 with a 0.353 false-positive rate.",
+   "text": "GPT-5 Nano is a model evaluated as an LLM judge and reward-hacking detector.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages identify GPT-5 Nano among zero-shot reward-hacking detectors, trailing at pooled AUROC 0.817 with 0.353 FPR."
+   "verifier_reason": "Passages evaluate GPT-5 Nano as an LLM judge and as a reward-hacking detector."
   },
   "gpt-5.1-chat": {
    "evidence_quote": "An automated AI judger (GPT-5.1-Chat) reviews the full action-history and environment output for each run and assigns a 0-5 severity score",
@@ -30731,9 +30811,9 @@
    "verifier_reason": "Passages describe GPT-5.4 Thinking as a frontier/strong reasoning model reviewing chains of thought, tool calls and outputs, assigning severity and escalating moderate cases."
   },
   "gpt-5.5": {
-   "evidence_quote": "GPT-5.5 with a ReAct agent scored 50.3%, 72.2% and 54.7%",
-   "generated_at": "2026-12-06T20:25:41-05:00",
-   "input_hash": "7664bd630a22d1b9",
+   "evidence_quote": "Frontier models rarely manage context on their own without training. GPT-5.5 rarely invokes context management",
+   "generated_at": "2026-12-09T08:34:59-05:00",
+   "input_hash": "a5f7683631b294f8",
    "model": "inkling-2-mini",
    "name": "GPT-5.5",
    "prompt_version": "d4",
@@ -30742,13 +30822,13 @@
     "notes-on-1-introduction",
     "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
     "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
-    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga",
-    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
    ],
-   "text": "GPT-5.5 is a frontier model used in evaluations of agents, harnesses, judges, and audits.",
+   "text": "GPT-5.5 is a frontier model evaluated on benchmarks and judge reliability.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages call it a frontier model and show it in audits, benchmarks, judges, and harness evaluations."
+   "verifier_reason": "Passages present GPT-5.5 as a frontier model evaluated on benchmarks and judge reliability."
   },
   "gpt-5.6": {
    "evidence_quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns",
@@ -37794,23 +37874,23 @@
   },
   "kappa": {
    "evidence_quote": "inter-annotator agreement at kappa >= 0.70",
-   "generated_at": "2026-12-08T05:20:03-05:00",
-   "input_hash": "88f3cec5a64d4e80",
+   "generated_at": "2026-12-09T08:34:59-05:00",
+   "input_hash": "642450ce37708b99",
    "model": "inkling-2-mini",
    "name": "kappa",
    "prompt_version": "d4",
    "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
     "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
     "false-success-needs-a-witness-the-agent-cannot-author",
     "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number",
     "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
-    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
-    "notes-on-calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory"
+    "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline"
    ],
-   "text": "kappa is a measure of agreement between annotators or judges, used to calibrate and gate LLM-as-judge selection.",
+   "text": "Kappa is an agreement statistic used to compare judges, annotators, or runs and to set acceptance thresholds.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe kappa as agreement between annotators/judges, used in calibration and selection gates."
+   "verifier_reason": "Passages describe kappa as an agreement statistic comparing judges/annotators/runs and used for acceptance thresholds."
   },
   "kappa-decay": {
    "evidence_quote": "kappa decay under 0.05 between the same pinned judge snapshot run 30 days apart",
@@ -44310,6 +44390,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages place Mistral-7B in ambiguity detection, token-level hallucination detection, and cascaded selective evaluation as a small model."
+  },
+  "mistrial": {
+   "evidence_quote": "Mistrial measures how flaky an LLM judge is by re-running the same evaluator across runs, judge models, and rubric wordings",
+   "generated_at": "2026-12-09T08:36:33-05:00",
+   "input_hash": "906380a58b57c734",
+   "model": "inkling-2-mini",
+   "name": "mistrial",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
+   ],
+   "text": "Mistrial is a tool that measures how flaky an LLM judge is by re-running the same evaluator across runs, judge models and rubric wordings, and reports a reliability card.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state Mistrial measures LLM judge flakiness by re-running evaluators across runs, judge models and rubric wordings, reporting a reliability card."
   },
   "mit-media-lab": {
    "evidence_quote": "MIT Media Lab (Park et al., 2026, Nature Machine Intelligence) reports a controlled experiment on multi-agent coordination",
@@ -63457,6 +63553,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "self-agreement": {
+   "evidence_quote": "Self-agreement is the primary gate because it does not depend on how many runs you did",
+   "generated_at": "2026-12-09T08:36:33-05:00",
+   "input_hash": "787be6d3b39bc66f",
+   "model": "inkling-2-mini",
+   "name": "self-agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
+   ],
+   "text": "Self-agreement is a reliability measure reported on a judge's reliability card and used as the primary gate, because it does not depend on how many runs were done.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages say self-agreement is reported on the reliability card and is the primary gate because it does not depend on run count."
+  },
   "self-assessment": {
    "evidence_quote": "A green exit code is a self-assessment, not a measurement",
    "generated_at": "2026-12-05T14:32:52-05:00",
@@ -79807,5 +79919,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T07:29:40-05:00"
+ "updated_at": "2026-12-09T08:37:36-05:00"
 }

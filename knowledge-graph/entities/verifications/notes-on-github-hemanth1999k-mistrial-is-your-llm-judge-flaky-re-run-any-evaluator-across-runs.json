@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1258,
+ "completion_tokens": 1843,
+ "reasoning_tokens": 1472,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 74.5,
+ "completion_tokens_all": 1843,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Mistrial",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "verdict": "co_mention",
+   "reason": "Cohen's kappa is reported as a reliability-card metric, not used by Mistrial."
+  },
+  {
+   "id": 1,
+   "source": "Mistrial",
+   "relation": "uses",
+   "target": "self-agreement",
+   "verdict": "co_mention",
+   "reason": "Self-agreement is listed as a reported reliability metric, not actively used."
+  },
+  {
+   "id": 2,
+   "source": "gpt-5.4-nano",
+   "relation": "measured_by",
+   "target": "self-agreement",
+   "verdict": "supported",
+   "reason": "Quote gives gpt-5.4-nano a 92% self-agreement score."
+  },
+  {
+   "id": 3,
+   "source": "gpt-5.5",
+   "relation": "measured_by",
+   "target": "self-agreement",
+   "verdict": "supported",
+   "reason": "Quote gives gpt-5.5 a 100% self-agreement score."
+  },
+  {
+   "id": 4,
+   "source": "adaptive re-asking",
+   "relation": "uses",
+   "target": "self-agreement",
+   "verdict": "co_mention",
+   "reason": "Self-agreement is estimated/reported, not clearly used to operate."
+  },
+  {
+   "id": 5,
+   "source": "CI gate",
+   "relation": "uses",
+   "target": "self-agreement",
+   "verdict": "supported",
+   "reason": "Quote states the CI gate is a self-agreement gate."
+  },
+  {
+   "id": 6,
+   "source": "sentinel",
+   "relation": "uses",
+   "target": "frozen anchor set",
+   "verdict": "supported",
+   "reason": "Sentinel re-checks the frozen anchor set on a schedule."
+  },
+  {
+   "id": 7,
+   "source": "raw percent agreement",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Raw percent agreement is compared against Cohen's kappa."
+  },
+  {
+   "id": 8,
+   "source": "gpt-5.4-mini",
+   "relation": "contrasts_with",
+   "target": "gpt-5.5",
+   "verdict": "co_mention",
+   "reason": "Both models are listed with scores, but not set against each other."
+  }
+ ]
+}

@@ -19119,7 +19119,9 @@
   "gpt-5-nano": {
    "name": "GPT-5 Nano",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "gpt-5.4-nano"
+   ],
    "status": "auto"
   },
   "malt": {
@@ -31656,6 +31658,66 @@
   "elicited-only-attacks": {
    "name": "elicited-only attacks",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-alarm-rate": {
+   "name": "false-alarm rate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gate-risk-probe": {
+   "name": "gate-risk probe",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-agreement": {
+   "name": "self-agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-re-asking": {
+   "name": "adaptive re-asking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "5-vote-majority": {
+   "name": "5-vote majority",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "between-tier-agreement": {
+   "name": "between-tier agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instrument-discipline": {
+   "name": "instrument discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mistrial": {
+   "name": "mistrial",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hemanth1999k": {
+   "name": "hemanth1999k",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-percent-agreement": {
+   "name": "raw percent agreement",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -45303,6 +45365,56 @@
    "string": 0.773,
    "cosine": 0.795,
    "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-agreement",
+   "b": "self-assessment",
+   "b_id": "self-assessment",
+   "string": 0.759,
+   "cosine": 0.808,
+   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive re-asking",
+   "b": "Adaptive interleaving",
+   "b_id": "adaptive-interleaving",
+   "string": 0.769,
+   "cosine": 0.771,
+   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "instrument discipline",
+   "b": "Measurement discipline",
+   "b_id": "measurement-discipline",
+   "string": 0.791,
+   "cosine": 0.851,
+   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "mistrial",
+   "b": "Mistral",
+   "b_id": "mistral",
+   "string": 0.933,
+   "cosine": 0.814,
+   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "raw percent agreement",
+   "b": "Raw agreement",
+   "b_id": "raw-agreement",
+   "string": 0.765,
+   "cosine": 0.913,
+   "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

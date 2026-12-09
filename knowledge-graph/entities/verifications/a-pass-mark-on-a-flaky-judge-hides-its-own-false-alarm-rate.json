@@ -1,0 +1,54 @@
+{
+ "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1087,
+ "completion_tokens": 984,
+ "reasoning_tokens": 775,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 984,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "adaptive re-asking",
+   "relation": "improves_on",
+   "target": "5-vote majority",
+   "verdict": "supported",
+   "reason": "Adaptive re-asking reaches same numbers with fewer calls than 5-vote majority."
+  },
+  {
+   "id": 1,
+   "source": "sentinel",
+   "relation": "uses",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Sentinel re-checks a frozen human-labeled anchor set on a schedule."
+  },
+  {
+   "id": 2,
+   "source": "between-tier agreement",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Between-tier agreement is quantified with kappa 0.60."
+  },
+  {
+   "id": 3,
+   "source": "instrument discipline",
+   "relation": "uses",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Instrument discipline includes anchor step using a frozen anchor set."
+  },
+  {
+   "id": 4,
+   "source": "mistrial",
+   "relation": "proposed_by",
+   "target": "hemanth1999k",
+   "verdict": "supported",
+   "reason": "GitHub repo hemanth1999k/mistrial introduces the mistrial project."
+  }
+ ]
+}

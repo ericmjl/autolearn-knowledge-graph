@@ -1,0 +1,130 @@
+{
+ "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "54c50359badf4010",
+ "extracted_at": "2026-12-09T08:21:24-05:00",
+ "seconds": 537.6,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4267,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "false-alarm rate",
+   "type": "Concept",
+   "quote": "the false-alarm rate is the honest version of the pass mark"
+  },
+  {
+   "name": "gate-risk probe",
+   "type": "Method",
+   "quote": "The gate-risk probe re-samples the aggregate score 20,000 times from the observed verdicts"
+  },
+  {
+   "name": "self-agreement",
+   "type": "Concept",
+   "quote": "Self-agreement is the primary gate because it does not depend on how many runs you did"
+  },
+  {
+   "name": "adaptive re-asking",
+   "type": "Method",
+   "quote": "adaptive re-asking reaches the same numbers with 177 fewer calls than voting five times everywhere"
+  },
+  {
+   "name": "5-vote majority",
+   "type": "Method",
+   "quote": "a 5-vote majority lifts self-agreement from 92% to 99%"
+  },
+  {
+   "name": "sentinel",
+   "type": "Tool",
+   "quote": "The sentinel re-checks a frozen, human-labeled anchor set on a schedule"
+  },
+  {
+   "name": "anchor set",
+   "type": "Concept",
+   "quote": "a frozen anchor set of about fifty to a few hundred outputs"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "kappa 0.60 between gpt-5.4-nano and gpt-6.1-sol"
+  },
+  {
+   "name": "between-tier agreement",
+   "type": "Concept",
+   "quote": "between-tier agreement is wider than within-tier agreement"
+  },
+  {
+   "name": "instrument discipline",
+   "type": "Concept",
+   "quote": "the instrument discipline is pin, anchor, migrate, and re-check"
+  },
+  {
+   "name": "mistrial",
+   "type": "Tool",
+   "quote": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card."
+  },
+  {
+   "name": "hemanth1999k",
+   "type": "Person",
+   "quote": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card."
+  }
+ ],
+ "relations": [
+  {
+   "source": "adaptive re-asking",
+   "relation": "improves_on",
+   "target": "5-vote majority",
+   "quote": "a 5-vote majority lifts self-agreement from 92% to 99%, and adaptive re-asking reaches the same numbers with 177 fewer calls than voting five times everywhere",
+   "verifier": "supported",
+   "verifier_reason": "Adaptive re-asking reaches same numbers with fewer calls than 5-vote majority."
+  },
+  {
+   "source": "sentinel",
+   "relation": "uses",
+   "target": "anchor set",
+   "quote": "The sentinel re-checks a frozen, human-labeled anchor set on a schedule",
+   "verifier": "supported",
+   "verifier_reason": "Sentinel re-checks a frozen human-labeled anchor set on a schedule.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "between-tier agreement",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "between-tier agreement is wider than within-tier agreement (kappa 0.60 between gpt-5.4-nano and gpt-6.1-sol, alpha 0.97 across the three gpt-6 judges)",
+   "verifier": "supported",
+   "verifier_reason": "Between-tier agreement is quantified with kappa 0.60."
+  },
+  {
+   "source": "instrument discipline",
+   "relation": "uses",
+   "target": "anchor set",
+   "quote": "the instrument discipline is pin, anchor, migrate, and re-check: a frozen anchor set of about fifty to a few hundred outputs",
+   "verifier": "supported",
+   "verifier_reason": "Instrument discipline includes anchor step using a frozen anchor set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mistrial",
+   "relation": "proposed_by",
+   "target": "hemanth1999k",
+   "quote": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
+   "verifier": "supported",
+   "verifier_reason": "GitHub repo hemanth1999k/mistrial introduces the mistrial project."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

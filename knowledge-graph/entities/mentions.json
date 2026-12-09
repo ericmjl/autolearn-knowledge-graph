@@ -1359,6 +1359,114 @@
   "how": "alias"
  },
  {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "false-alarm rate",
+  "type": "Concept",
+  "quote": "the false-alarm rate is the honest version of the pass mark",
+  "id": "false-alarm-rate",
+  "how": "new"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "gate-risk probe",
+  "type": "Method",
+  "quote": "The gate-risk probe re-samples the aggregate score 20,000 times from the observed verdicts",
+  "id": "gate-risk-probe",
+  "how": "new"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "self-agreement",
+  "type": "Concept",
+  "quote": "Self-agreement is the primary gate because it does not depend on how many runs you did",
+  "id": "self-agreement",
+  "how": "new"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "adaptive re-asking",
+  "type": "Method",
+  "quote": "adaptive re-asking reaches the same numbers with 177 fewer calls than voting five times everywhere",
+  "id": "adaptive-re-asking",
+  "how": "new"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "5-vote majority",
+  "type": "Method",
+  "quote": "a 5-vote majority lifts self-agreement from 92% to 99%",
+  "id": "5-vote-majority",
+  "how": "new"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "sentinel",
+  "type": "Tool",
+  "quote": "The sentinel re-checks a frozen, human-labeled anchor set on a schedule",
+  "id": "sentinel",
+  "how": "alias"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "anchor set",
+  "type": "Concept",
+  "quote": "a frozen anchor set of about fifty to a few hundred outputs",
+  "id": "anchor-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "kappa 0.60 between gpt-5.4-nano and gpt-6.1-sol",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "between-tier agreement",
+  "type": "Concept",
+  "quote": "between-tier agreement is wider than within-tier agreement",
+  "id": "between-tier-agreement",
+  "how": "new"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "instrument discipline",
+  "type": "Concept",
+  "quote": "the instrument discipline is pin, anchor, migrate, and re-check",
+  "id": "instrument-discipline",
+  "how": "new"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "mistrial",
+  "type": "Tool",
+  "quote": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
+  "id": "mistrial",
+  "how": "new"
+ },
+ {
+  "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+  "kind": "evergreen",
+  "surface": "hemanth1999k",
+  "type": "Person",
+  "quote": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
+  "id": "hemanth1999k",
+  "how": "new"
+ },
+ {
   "note": "a-passing-sufficiency-gate-can-be-an-edit-detector",
   "kind": "evergreen",
   "surface": "ChainCheck",
@@ -9573,7 +9681,7 @@
   "type": "Concept",
   "quote": "Elicited-only catch rates overstate monitor strength, because the attacks that produced them never tried to beat the monitor.",
   "id": "elicited-only-catch-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "elicited-only-catch-rates-overstate-monitor-strength",
@@ -9582,7 +9690,7 @@
   "type": "Dataset",
   "quote": "apply the pipeline to BashArena to produce MonitoringBench, a benchmark of 2,644 attack trajectories.",
   "id": "monitoringbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "elicited-only-catch-rates-overstate-monitor-strength",
@@ -9627,7 +9735,7 @@
   "type": "Method",
   "quote": "Refresh the attack set with adversarial red-teaming as agents and monitors improve",
   "id": "adversarial-red-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "elicited-only-catch-rates-overstate-monitor-strength",
@@ -9636,7 +9744,7 @@
   "type": "Concept",
   "quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it",
   "id": "ordinary-attacks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "elicited-only-catch-rates-overstate-monitor-strength",
@@ -9645,7 +9753,7 @@
   "type": "Concept",
   "quote": "Ordinary attacks leave the monitor an easy target, while refined attacks are tuned against it",
   "id": "refined-attacks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions",
@@ -32751,6 +32859,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "Mistrial",
+  "type": "Tool",
+  "quote": "Mistrial measures how flaky an LLM judge is by re-running the same evaluator across runs, judge models, and rubric wordings, and reports a reliability card: self-agreement, flipped cases, Cohen's kappa",
+  "id": "mistrial",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "reports a reliability card: self-agreement, flipped cases, Cohen's kappa and Krippendorff's alpha between judges",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "self-agreement",
+  "type": "Metric",
+  "quote": "reports a reliability card: self-agreement, flipped cases, Cohen's kappa",
+  "id": "self-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "gpt-5.4-nano",
+  "type": "Tool",
+  "quote": "gpt-5.4-nano flipped 5/32 cases (92% self-agreement, 81% vs human labels, kappa 0.63)",
+  "id": "gpt-5-nano",
+  "how": "auto-merge string=0.91 cos=0.94"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "gpt-5.5",
+  "type": "Tool",
+  "quote": "gpt-5.5 never flipped (91% vs human, kappa 0.81)",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "gpt-5.4-mini",
+  "type": "Tool",
+  "quote": "gpt-5.4-mini on 4 (12%), gpt-5.5 on 0 (100% self-agreement)",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "adaptive re-asking",
+  "type": "Method",
+  "quote": "Adaptive re-asking gives every case two runs, re-runs only the cases that disagreed, estimates self-agreement from pairs",
+  "id": "adaptive-re-asking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "CI gate",
+  "type": "Tool",
+  "quote": "The CI gate is a self-agreement gate",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "frozen anchor set",
+  "type": "Concept",
+  "quote": "a sentinel that re-checks a frozen anchor set on a schedule",
+  "id": "frozen-anchor-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "sentinel",
+  "type": "Method",
+  "quote": "a sentinel that re-checks a frozen anchor set on a schedule",
+  "id": "sentinel",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+  "kind": "source-note",
+  "surface": "raw percent agreement",
+  "type": "Metric",
+  "quote": "Raw percent agreement overstates reliability by 30 to 40 points compared with chance-corrected Cohen's kappa across 21 judges",
+  "id": "raw-percent-agreement",
+  "how": "new"
+ },
+ {
   "note": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
   "kind": "source-note",
   "surface": "dbt-llm-evals",
@@ -42396,7 +42603,7 @@
   "type": "Concept",
   "quote": "Current red-teaming overstates monitor performance because attack generation suffers mode collapse.",
   "id": "mode-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
@@ -42405,7 +42612,7 @@
   "type": "Concept",
   "quote": "The conceive-execute gap is mitigated by decomposing attack construction into strategy generation, execution, and post-hoc trajectory refinement.",
   "id": "conceive-execute-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
@@ -42414,7 +42621,7 @@
   "type": "Method",
   "quote": "Manual elicitation does not scale, so the authors build a semi-automated red-teaming pipeline.",
   "id": "semi-automated-red-teaming-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
@@ -42423,7 +42630,7 @@
   "type": "Method",
   "quote": "the authors mitigate this with a novel attack taxonomy for broader coverage.",
   "id": "attack-taxonomy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
@@ -42441,7 +42648,7 @@
   "type": "Method",
   "quote": "Under elicited-only Opus attacks the Opus-4.5 monitor catches 94.9%; under the best refined attacks it catches 60.3%",
   "id": "elicited-only-attacks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring",
