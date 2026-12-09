@@ -1364,6 +1364,13 @@
   "publication": "Sinc-Llm",
   "date": "2026-07-10"
  },
+ "llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas": {
+  "title": "LLM Drift Detection: Build a Behavior Canary for Production AI - Pavel Duglas",
+  "url": "https://pavelduglas.com/en/blog/llm-behavior-canary-drift-detection",
+  "authors": "Pavel Duglas",
+  "publication": "Pavel Duglas - AI Automation & MVP Architect",
+  "date": "2026-09-30"
+ },
  "llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh": {
   "title": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh",
   "url": "https://qaskills.sh/blog/llm-eval-judge-model-drift-detection",
@@ -1916,6 +1923,13 @@
   "authors": "Han Wang, Archiki Prasad, Elias Stengel-Eskin, Mohit Bansal",
   "publication": "Alphaxiv",
   "date": "2025-08-12"
+ },
+ "reward-hacking-behavior-can-generalize-across-tasks-lesswrong": {
+  "title": "Reward hacking behavior can generalize across tasks — LessWrong",
+  "url": "https://www.lesswrong.com/posts/Ge55vxEmKXunFFwoe/reward-hacking-behavior-can-generalize-across-tasks",
+  "authors": "Kei Nishimura-Gasparian, Isaac Dunn, Henry Sleight, Miles Turpin, Evhub, Carson Denison, Ethan Perez",
+  "publication": "lesswrong.com",
+  "date": "2024-05-28"
  },
  "reward-hacking-in-reinforcement-learning": {
   "title": "Reward Hacking in Reinforcement Learning",
