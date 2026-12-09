@@ -307,6 +307,13 @@
   "publication": "Remio",
   "date": "2026-09-08"
  },
+ "anthropic-says-cache-misses-are-production-incidents": {
+  "title": "Anthropic Says Cache Misses Are Production Incidents",
+  "url": "https://www.implicator.ai/anthropic-says-cache-misses-are-production-incidents-reveals-caching-shaped-claude-code/",
+  "authors": "Marcus Schuler",
+  "publication": "Implicator.ai",
+  "date": "2026-02-20"
+ },
  "are-ai-agents-already-more-expensive-than-the-humans-they-replace-managed-code-blog": {
   "title": "Are AI agents already more expensive than the humans they replace? | Managed Code Blog",
   "url": "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
