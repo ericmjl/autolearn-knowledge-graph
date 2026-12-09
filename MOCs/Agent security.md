@@ -74,6 +74,7 @@
 - [[notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing|The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing]]
 - [[notes-on-the-enterprise-guide-to-securing-coding-agents|The enterprise guide to securing coding agents]]
 - [[notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes|Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes — and How to Defend Your Codex CLI Workflows]]
+- [[notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring|MonitoringBench: Semi-Automated Red-Teaming for Agent Monitoring]]
 
 ## Notes
 
@@ -147,6 +148,7 @@
 - [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]
 - [[pinning-in-context-constraints-is-necessary-but-not-sufficient|Pinning in-context constraints is necessary but not sufficient]]
 - [[a-monitoring-promise-is-only-as-strong-as-its-capture|A monitoring promise is only as strong as its capture]]
+- [[elicited-only-catch-rates-overstate-monitor-strength|Elicited-only catch rates overstate monitor strength]]
 
 ## Open questions
 

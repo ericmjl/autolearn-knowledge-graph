@@ -353,6 +353,7 @@
 - [[dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts|Dual baselines and sustained-deviation gates calibrate agent drift alerts]]
 - [[oracle-integrity-audits-run-per-version-not-once-per-release|Oracle-integrity audits run per version, not once per release]]
 - [[prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest|Prevalence-preserving reporting and stratified oversampling keep a gold set honest]]
+- [[elicited-only-catch-rates-overstate-monitor-strength|Elicited-only catch rates overstate monitor strength]]
 
 ## Open questions
 
