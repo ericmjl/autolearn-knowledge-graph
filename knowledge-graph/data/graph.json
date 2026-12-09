@@ -22831,6 +22831,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate.md"
+    },
+    {
+      "id": "token-consumption",
+      "type": "Concept",
+      "label": "Token Consumption",
+      "created_at": "2026-12-09T14:21:52.226381Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-a-token-is-not-a-unit-of-work",
+        "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+        "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
+        "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality",
+        "notes-on-when-to-use-subagents",
+        "notes-on-writing-effective-tools-for-ai-agents",
+        "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+        "tool-evaluation-must-measure-more-than-accuracy"
+      ]
+    },
+    {
+      "id": "raw-when-to-use-subagents",
+      "type": "RawArticle",
+      "label": "When to Use Subagents",
+      "title": "When to Use Subagents",
+      "url": "https://arxiv.org/html/2609.19759",
+      "hash_sha256": "4f0779ad26ba12cc",
+      "fetched_at": "2026-12-09T14:03:11Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/when-to-use-subagents.md",
+      "created_at": "2026-12-09T14:21:52Z"
+    },
+    {
+      "id": "notes-on-when-to-use-subagents",
+      "type": "SourceNote",
+      "label": "Notes on: When to Use Subagents",
+      "title": "Notes on: When to Use Subagents",
+      "raw": "when-to-use-subagents",
+      "url": "https://arxiv.org/html/2609.19759",
+      "created_at": "2026-12-09T14:05:03Z",
+      "updated_at": "2026-12-09T14:05:03Z",
+      "path": "source-notes/notes-on-when-to-use-subagents.md"
+    },
+    {
+      "id": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "type": "EvergreenNote",
+      "label": "Decomposition pays off where the dependency graph exposes sparse bridge edges",
+      "title": "Decomposition pays off where the dependency graph exposes sparse bridge edges",
+      "slug": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "inputs": [
+        "notes-on-when-to-use-subagents",
+        "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.19759",
+        "https://arxiv.org/html/2604.02460v1",
+        "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2407.01502",
+        "https://www.media.mit.edu/publications/capable-language-models-can-outgrow-the-benefits-of-collaboration/"
+      ],
+      "created_at": "2026-12-09T14:18:18Z",
+      "updated_at": "2026-12-09T14:18:18Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges.md"
     }
   ],
   "edges": [
@@ -35433,6 +35500,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-when-to-use-subagents",
+      "target": "raw-when-to-use-subagents"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each",
       "target": "raw-when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each"
     },
@@ -37350,6 +37422,16 @@
       "target": "set-level-sufficiency-gates-built-from-construction-metadata",
       "why": "A builds on B's set-level sufficiency gates and adds a hop-level decomposition/verification mechanism for natural text.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "target": "notes-on-when-to-use-subagents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "target": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades"
     },
     {
       "type": "SYNTHESIZES",
@@ -41568,6 +41650,90 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-token-is-not-a-unit-of-work",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-subagents",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-subagents",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-writing-effective-tools-for-ai-agents",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-evaluation-must-measure-more-than-accuracy",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
