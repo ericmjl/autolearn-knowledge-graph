@@ -468,6 +468,13 @@
   "publication": "Martinuke0'S Blog",
   "date": "2026-09-01"
  },
+ "building-agents-when-to-fold-subagents-into-your-main-agent-loop": {
+  "title": "Building agents: When to fold subagents into your main agent loop",
+  "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "authors": "Diane Sarkis",
+  "publication": "Anthropic",
+  "date": "2026-10-22"
+ },
  "building-effective-agents-anthropic": {
   "title": "Building effective agents (Anthropic)",
   "url": "https://blog.anthropic.com/building-effective-agents",
@@ -1643,6 +1650,13 @@
   "authors": "Addy Osmani",
   "publication": "AddyOsmani.com",
   "date": "2026-01-04"
+ },
+ "my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by": {
+  "title": "My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps — Enforced by Hooks, Not Dashboards",
+  "url": "https://dev.to/haoli/my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by-hooks-not-9e0",
+  "authors": "Hao Li",
+  "publication": "DEV Community",
+  "date": "2026-10-11"
  },
  "naive-retries-are-quietly-wrecking-your-production-agent": {
   "title": "Naive Retries Are Quietly Wrecking Your Production Agent",
