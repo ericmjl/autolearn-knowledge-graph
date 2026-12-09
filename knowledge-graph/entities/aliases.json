@@ -5639,7 +5639,8 @@
     "Terminal-Bench-2",
     "Terminal-Bench 2.1",
     "Terminal Bench 2.0",
-    "Terminal-Bench 2"
+    "Terminal-Bench 2",
+    "Terminal Bench 2.1"
    ],
    "status": "auto"
   },
@@ -31720,6 +31721,84 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "bridge-edges": {
+   "name": "bridge edges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "saige": {
+   "name": "SAIGE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "on-demand-retrieval": {
+   "name": "on-demand retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "graph-of-agents": {
+   "name": "Graph-of-Agents",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generic-decomposition": {
+   "name": "generic decomposition",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentif-oneday": {
+   "name": "AgentIF-OneDay",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lazy-retrieval": {
+   "name": "lazy retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "generic-multi-agent-methods": {
+   "name": "generic multi-agent methods",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nl2repo-bench": {
+   "name": "NL2Repo Bench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deep-research-bench-ii": {
+   "name": "Deep Research Bench II",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dependency-dag": {
+   "name": "dependency DAG",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deepseek-v4-pro": {
+   "name": "DeepSeek-V4-Pro",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tdag": {
+   "name": "TDAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -45415,6 +45494,66 @@
    "string": 0.765,
    "cosine": 0.913,
    "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SAIGE",
+   "b": "stages",
+   "b_id": "stages",
+   "string": 0.8,
+   "cosine": 0.654,
+   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "on-demand retrieval",
+   "b": "dense retrieval",
+   "b_id": "dense-retrieval",
+   "string": 0.765,
+   "cosine": 0.758,
+   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "generic decomposition",
+   "b": "decomposition",
+   "b_id": "decomposition",
+   "string": 0.765,
+   "cosine": 0.85,
+   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lazy retrieval",
+   "b": "Tool Retrieval",
+   "b_id": "tool-retrieval",
+   "string": 0.786,
+   "cosine": 0.749,
+   "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dependency DAG",
+   "b": "Dependency Tracer",
+   "b_id": "dependency-tracer",
+   "string": 0.774,
+   "cosine": 0.767,
+   "note": "notes-on-when-to-use-subagents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "DeepSeek-V4-Pro",
+   "b": "DeepSeek-V3",
+   "b_id": "deepseek-v3",
+   "string": 0.769,
+   "cosine": 0.858,
+   "note": "notes-on-when-to-use-subagents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

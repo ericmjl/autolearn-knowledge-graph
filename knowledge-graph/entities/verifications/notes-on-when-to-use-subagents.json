@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-when-to-use-subagents",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1136,
+ "completion_tokens": 1148,
+ "reasoning_tokens": 852,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 1148,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SAIGE",
+   "relation": "uses",
+   "target": "bridge edges",
+   "verdict": "supported",
+   "reason": "SAIGE spawns subagents only at predicted bridge edges."
+  },
+  {
+   "id": 1,
+   "source": "bridge edges",
+   "relation": "part_of",
+   "target": "dependency DAG",
+   "verdict": "supported",
+   "reason": "Bridge edges are described as belonging to the dependency DAG."
+  },
+  {
+   "id": 2,
+   "source": "generic multi-agent methods",
+   "relation": "evaluated_on",
+   "target": "Terminal Bench 2.1",
+   "verdict": "supported",
+   "reason": "Methods are compared on Terminal Bench 2.1."
+  },
+  {
+   "id": 3,
+   "source": "generic multi-agent methods",
+   "relation": "evaluated_on",
+   "target": "NL2Repo Bench",
+   "verdict": "supported",
+   "reason": "Methods are compared on NL2Repo Bench."
+  },
+  {
+   "id": 4,
+   "source": "generic multi-agent methods",
+   "relation": "contrasts_with",
+   "target": "single-agent baseline",
+   "verdict": "supported",
+   "reason": "Generic methods are set against the single-agent baseline."
+  },
+  {
+   "id": 5,
+   "source": "SAIGE",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "SAIGE is reported with an F1 score."
+  },
+  {
+   "id": 6,
+   "source": "SAIGE",
+   "relation": "contrasts_with",
+   "target": "TDAG",
+   "verdict": "supported",
+   "reason": "SAIGE is described as competitive with TDAG."
+  },
+  {
+   "id": 7,
+   "source": "SAIGE",
+   "relation": "evaluated_on",
+   "target": "Deep Research Bench II",
+   "verdict": "co_mention",
+   "reason": "Benchmark is mentioned, but SAIGE is not the evaluated subject."
+  }
+ ]
+}

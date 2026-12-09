@@ -1,0 +1,62 @@
+{
+ "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1148,
+ "completion_tokens": 622,
+ "reasoning_tokens": 395,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.2,
+ "completion_tokens_all": 622,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SAIGE",
+   "relation": "uses",
+   "target": "bridge edges",
+   "verdict": "supported",
+   "reason": "SAIGE spawns subagents at predicted bridge edges."
+  },
+  {
+   "id": 1,
+   "source": "SAIGE",
+   "relation": "uses",
+   "target": "on-demand retrieval",
+   "verdict": "supported",
+   "reason": "SAIGE resolves connections lazily through on-demand retrieval."
+  },
+  {
+   "id": 2,
+   "source": "SAIGE",
+   "relation": "improves_on",
+   "target": "Graph-of-Agents",
+   "verdict": "supported",
+   "reason": "Quote says SAIGE beats Graph-of-Agents."
+  },
+  {
+   "id": 3,
+   "source": "SAIGE",
+   "relation": "improves_on",
+   "target": "generic decomposition",
+   "verdict": "supported",
+   "reason": "Quote says SAIGE beats generic decomposition."
+  },
+  {
+   "id": 4,
+   "source": "AgentIF-OneDay",
+   "relation": "depends_on",
+   "target": "lazy retrieval",
+   "verdict": "supported",
+   "reason": "Disabling lazy retrieval drops AgentIF-OneDay performance."
+  },
+  {
+   "id": 5,
+   "source": "single-agent baseline",
+   "relation": "improves_on",
+   "target": "generic multi-agent methods",
+   "verdict": "supported",
+   "reason": "Generic multi-agent methods stay below the single-agent baseline."
+  }
+ ]
+}

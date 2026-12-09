@@ -1,0 +1,155 @@
+{
+ "note": "notes-on-when-to-use-subagents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "54be1f0bf6d4019a",
+ "extracted_at": "2026-12-09T09:28:29-05:00",
+ "prompt_tokens": 1680,
+ "completion_tokens": 4395,
+ "reasoning_tokens": 3245,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 365.0,
+ "completion_tokens_all": 16395,
+ "entities": [
+  {
+   "name": "SAIGE",
+   "type": "Method",
+   "quote": "It instantiates the principle as SAIGE, which spawns subagents only at predicted bridge edges"
+  },
+  {
+   "name": "dependency DAG",
+   "type": "Concept",
+   "quote": "The authors formalize a trajectory as a dependency DAG whose bridge edges, whose removal increases the number of weakly connected components, partition the task into independent subtasks"
+  },
+  {
+   "name": "bridge edges",
+   "type": "Concept",
+   "quote": "bridge edges, whose removal increases the number of weakly connected components"
+  },
+  {
+   "name": "Terminal Bench 2.1",
+   "type": "Dataset",
+   "quote": "On Terminal Bench 2.1 and NL2Repo Bench, generic multi-agent methods consistently fall below the single-agent baseline"
+  },
+  {
+   "name": "NL2Repo Bench",
+   "type": "Dataset",
+   "quote": "On Terminal Bench 2.1 and NL2Repo Bench, generic multi-agent methods consistently fall below the single-agent baseline"
+  },
+  {
+   "name": "Deep Research Bench II",
+   "type": "Dataset",
+   "quote": "On Deep Research Bench II and AgentIF-OneDay, decomposition appears more beneficial because search and daily tasks offer better separability and contain more bridge edges."
+  },
+  {
+   "name": "AgentIF-OneDay",
+   "type": "Dataset",
+   "quote": "disabling lazy retrieval drops AgentIF-OneDay from 71.80 to 66.22 at the default 4-agent setting"
+  },
+  {
+   "name": "DeepSeek-V4-Pro",
+   "type": "Tool",
+   "quote": "SAIGE's F1 of 0.66 on DeepSeek-V4-Pro is competitive with the best baseline TDAG"
+  },
+  {
+   "name": "TDAG",
+   "type": "Method",
+   "quote": "competitive with the best baseline TDAG, while showing a distinct precision advantage"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "SAIGE's F1 of 0.66 on DeepSeek-V4-Pro"
+  },
+  {
+   "name": "generic multi-agent methods",
+   "type": "Method",
+   "quote": "generic multi-agent methods consistently fall below the single-agent baseline"
+  },
+  {
+   "name": "single-agent baseline",
+   "type": "Method",
+   "quote": "generic multi-agent methods consistently fall below the single-agent baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SAIGE",
+   "relation": "uses",
+   "target": "bridge edges",
+   "quote": "SAIGE spawns subagents only at predicted bridge edges",
+   "verifier": "supported",
+   "verifier_reason": "SAIGE spawns subagents only at predicted bridge edges.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "bridge edges",
+   "relation": "part_of",
+   "target": "dependency DAG",
+   "quote": "a dependency DAG whose bridge edges, whose removal increases the number of weakly connected components",
+   "verifier": "supported",
+   "verifier_reason": "Bridge edges are described as belonging to the dependency DAG."
+  },
+  {
+   "source": "generic multi-agent methods",
+   "relation": "evaluated_on",
+   "target": "Terminal Bench 2.1",
+   "quote": "On Terminal Bench 2.1 and NL2Repo Bench, generic multi-agent methods consistently fall below the single-agent baseline",
+   "verifier": "supported",
+   "verifier_reason": "Methods are compared on Terminal Bench 2.1."
+  },
+  {
+   "source": "generic multi-agent methods",
+   "relation": "evaluated_on",
+   "target": "NL2Repo Bench",
+   "quote": "On Terminal Bench 2.1 and NL2Repo Bench, generic multi-agent methods consistently fall below the single-agent baseline",
+   "verifier": "supported",
+   "verifier_reason": "Methods are compared on NL2Repo Bench."
+  },
+  {
+   "source": "generic multi-agent methods",
+   "relation": "contrasts_with",
+   "target": "single-agent baseline",
+   "quote": "generic multi-agent methods consistently fall below the single-agent baseline",
+   "verifier": "supported",
+   "verifier_reason": "Generic methods are set against the single-agent baseline."
+  },
+  {
+   "source": "SAIGE",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "SAIGE's F1 of 0.66 on DeepSeek-V4-Pro",
+   "verifier": "supported",
+   "verifier_reason": "SAIGE is reported with an F1 score."
+  },
+  {
+   "source": "SAIGE",
+   "relation": "contrasts_with",
+   "target": "TDAG",
+   "quote": "SAIGE's F1 of 0.66 on DeepSeek-V4-Pro is competitive with the best baseline TDAG",
+   "verifier": "supported",
+   "verifier_reason": "SAIGE is described as competitive with TDAG."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SAIGE",
+   "relation": "evaluated_on",
+   "target": "Deep Research Bench II",
+   "quote": "On Deep Research Bench II, a static topology stays close to SAIGE",
+   "verifier": "co_mention",
+   "verifier_reason": "Benchmark is mentioned, but SAIGE is not the evaluated subject."
+  }
+ ]
+}

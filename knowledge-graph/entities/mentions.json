@@ -1365,7 +1365,7 @@
   "type": "Concept",
   "quote": "the false-alarm rate is the honest version of the pass mark",
   "id": "false-alarm-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -1374,7 +1374,7 @@
   "type": "Method",
   "quote": "The gate-risk probe re-samples the aggregate score 20,000 times from the observed verdicts",
   "id": "gate-risk-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -1383,7 +1383,7 @@
   "type": "Concept",
   "quote": "Self-agreement is the primary gate because it does not depend on how many runs you did",
   "id": "self-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -1392,7 +1392,7 @@
   "type": "Method",
   "quote": "adaptive re-asking reaches the same numbers with 177 fewer calls than voting five times everywhere",
   "id": "adaptive-re-asking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -1401,7 +1401,7 @@
   "type": "Method",
   "quote": "a 5-vote majority lifts self-agreement from 92% to 99%",
   "id": "5-vote-majority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -1437,7 +1437,7 @@
   "type": "Concept",
   "quote": "between-tier agreement is wider than within-tier agreement",
   "id": "between-tier-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -1446,7 +1446,7 @@
   "type": "Concept",
   "quote": "the instrument discipline is pin, anchor, migrate, and re-check",
   "id": "instrument-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -1455,7 +1455,7 @@
   "type": "Tool",
   "quote": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
   "id": "mistrial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -1464,7 +1464,7 @@
   "type": "Person",
   "quote": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
   "id": "hemanth1999k",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-passing-sufficiency-gate-can-be-an-edit-detector",
@@ -8836,6 +8836,114 @@
   "quote": "A shared QA cache stores intermediate answers so later questions reuse them",
   "id": "shared-qa-cache",
   "how": "alias"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "bridge edges",
+  "type": "Concept",
+  "quote": "defines the bridge edges, the sparse channels whose removal splits the run into independent components",
+  "id": "bridge-edges",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "SAIGE",
+  "type": "Method",
+  "quote": "The SAIGE mechanism the authors of the bridge-edge source propose spawns subagents only at predicted bridge edges",
+  "id": "saige",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "on-demand retrieval",
+  "type": "Method",
+  "quote": "resolves their connections lazily through on-demand retrieval",
+  "id": "on-demand-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "Graph-of-Agents",
+  "type": "Method",
+  "quote": "beating generic decomposition and Graph-of-Agents without token inflation",
+  "id": "graph-of-agents",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "generic decomposition",
+  "type": "Method",
+  "quote": "beating generic decomposition and Graph-of-Agents without token inflation",
+  "id": "generic-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "AgentIF-OneDay",
+  "type": "Dataset",
+  "quote": "AgentIF-OneDay averaging roughly 2.82 bridge edges per task",
+  "id": "agentif-oneday",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "lazy retrieval",
+  "type": "Method",
+  "quote": "lazy retrieval is not optional, dropping AgentIF-OneDay from 71.80 to 66.22 when disabled",
+  "id": "lazy-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "single-agent baseline",
+  "type": "Concept",
+  "quote": "keep generic multi-agent methods below the single-agent baseline",
+  "id": "single-agent-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "generic multi-agent methods",
+  "type": "Concept",
+  "quote": "keep generic multi-agent methods below the single-agent baseline",
+  "id": "generic-multi-agent-methods",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "Terminal Bench 2.1",
+  "type": "Dataset",
+  "quote": "Terminal Bench 2.1 and NL2Repo Bench, code-centric trajectories that are coupled and hold few bridge edges",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "NL2Repo Bench",
+  "type": "Dataset",
+  "quote": "Terminal Bench 2.1 and NL2Repo Bench, code-centric trajectories that are coupled and hold few bridge edges",
+  "id": "nl2repo-bench",
+  "how": "new"
+ },
+ {
+  "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+  "kind": "evergreen",
+  "surface": "Deep Research Bench II",
+  "type": "Dataset",
+  "quote": "Deep Research Bench II and AgentIF-OneDay separate into more bridge edges and gain from decomposition",
+  "id": "deep-research-bench-ii",
+  "how": "new"
  },
  {
   "note": "decomposition-transfers-to-real-rag-only-with-a-precision-filter",
@@ -32892,7 +33000,7 @@
   "type": "Tool",
   "quote": "gpt-5.4-nano flipped 5/32 cases (92% self-agreement, 81% vs human labels, kappa 0.63)",
   "id": "gpt-5-nano",
-  "how": "auto-merge string=0.91 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
@@ -32955,7 +33063,7 @@
   "type": "Metric",
   "quote": "Raw percent agreement overstates reliability by 30 to 40 points compared with chance-corrected Cohen's kappa across 21 judges",
   "id": "raw-percent-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
@@ -56850,6 +56958,114 @@
   "type": "Concept",
   "quote": "Specialization helps when tools pile up or domains conflict.",
   "id": "specialization",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "SAIGE",
+  "type": "Method",
+  "quote": "It instantiates the principle as SAIGE, which spawns subagents only at predicted bridge edges",
+  "id": "saige",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "dependency DAG",
+  "type": "Concept",
+  "quote": "The authors formalize a trajectory as a dependency DAG whose bridge edges, whose removal increases the number of weakly connected components, partition the task into independent subtasks",
+  "id": "dependency-dag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "bridge edges",
+  "type": "Concept",
+  "quote": "bridge edges, whose removal increases the number of weakly connected components",
+  "id": "bridge-edges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "Terminal Bench 2.1",
+  "type": "Dataset",
+  "quote": "On Terminal Bench 2.1 and NL2Repo Bench, generic multi-agent methods consistently fall below the single-agent baseline",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "NL2Repo Bench",
+  "type": "Dataset",
+  "quote": "On Terminal Bench 2.1 and NL2Repo Bench, generic multi-agent methods consistently fall below the single-agent baseline",
+  "id": "nl2repo-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "Deep Research Bench II",
+  "type": "Dataset",
+  "quote": "On Deep Research Bench II and AgentIF-OneDay, decomposition appears more beneficial because search and daily tasks offer better separability and contain more bridge edges.",
+  "id": "deep-research-bench-ii",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "AgentIF-OneDay",
+  "type": "Dataset",
+  "quote": "disabling lazy retrieval drops AgentIF-OneDay from 71.80 to 66.22 at the default 4-agent setting",
+  "id": "agentif-oneday",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "DeepSeek-V4-Pro",
+  "type": "Tool",
+  "quote": "SAIGE's F1 of 0.66 on DeepSeek-V4-Pro is competitive with the best baseline TDAG",
+  "id": "deepseek-v4-pro",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "TDAG",
+  "type": "Method",
+  "quote": "competitive with the best baseline TDAG, while showing a distinct precision advantage",
+  "id": "tdag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "SAIGE's F1 of 0.66 on DeepSeek-V4-Pro",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "generic multi-agent methods",
+  "type": "Method",
+  "quote": "generic multi-agent methods consistently fall below the single-agent baseline",
+  "id": "generic-multi-agent-methods",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-to-use-subagents",
+  "kind": "source-note",
+  "surface": "single-agent baseline",
+  "type": "Method",
+  "quote": "generic multi-agent methods consistently fall below the single-agent baseline",
+  "id": "single-agent-baseline",
   "how": "alias"
  },
  {

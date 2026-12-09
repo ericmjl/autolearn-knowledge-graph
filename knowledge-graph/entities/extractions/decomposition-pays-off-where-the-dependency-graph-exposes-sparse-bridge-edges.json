@@ -1,0 +1,140 @@
+{
+ "note": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "06f2f92418080789",
+ "extracted_at": "2026-12-09T09:25:40-05:00",
+ "prompt_tokens": 1486,
+ "completion_tokens": 4772,
+ "reasoning_tokens": 3705,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 198.8,
+ "completion_tokens_all": 4772,
+ "entities": [
+  {
+   "name": "bridge edges",
+   "type": "Concept",
+   "quote": "defines the bridge edges, the sparse channels whose removal splits the run into independent components"
+  },
+  {
+   "name": "SAIGE",
+   "type": "Method",
+   "quote": "The SAIGE mechanism the authors of the bridge-edge source propose spawns subagents only at predicted bridge edges"
+  },
+  {
+   "name": "on-demand retrieval",
+   "type": "Method",
+   "quote": "resolves their connections lazily through on-demand retrieval"
+  },
+  {
+   "name": "Graph-of-Agents",
+   "type": "Method",
+   "quote": "beating generic decomposition and Graph-of-Agents without token inflation"
+  },
+  {
+   "name": "generic decomposition",
+   "type": "Method",
+   "quote": "beating generic decomposition and Graph-of-Agents without token inflation"
+  },
+  {
+   "name": "AgentIF-OneDay",
+   "type": "Dataset",
+   "quote": "AgentIF-OneDay averaging roughly 2.82 bridge edges per task"
+  },
+  {
+   "name": "lazy retrieval",
+   "type": "Method",
+   "quote": "lazy retrieval is not optional, dropping AgentIF-OneDay from 71.80 to 66.22 when disabled"
+  },
+  {
+   "name": "single-agent baseline",
+   "type": "Concept",
+   "quote": "keep generic multi-agent methods below the single-agent baseline"
+  },
+  {
+   "name": "generic multi-agent methods",
+   "type": "Concept",
+   "quote": "keep generic multi-agent methods below the single-agent baseline"
+  },
+  {
+   "name": "Terminal Bench 2.1",
+   "type": "Dataset",
+   "quote": "Terminal Bench 2.1 and NL2Repo Bench, code-centric trajectories that are coupled and hold few bridge edges"
+  },
+  {
+   "name": "NL2Repo Bench",
+   "type": "Dataset",
+   "quote": "Terminal Bench 2.1 and NL2Repo Bench, code-centric trajectories that are coupled and hold few bridge edges"
+  },
+  {
+   "name": "Deep Research Bench II",
+   "type": "Dataset",
+   "quote": "Deep Research Bench II and AgentIF-OneDay separate into more bridge edges and gain from decomposition"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SAIGE",
+   "relation": "uses",
+   "target": "bridge edges",
+   "quote": "The SAIGE mechanism the authors of the bridge-edge source propose spawns subagents only at predicted bridge edges",
+   "verifier": "supported",
+   "verifier_reason": "SAIGE spawns subagents at predicted bridge edges.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SAIGE",
+   "relation": "uses",
+   "target": "on-demand retrieval",
+   "quote": "The SAIGE mechanism the authors of the bridge-edge source propose spawns subagents only at predicted bridge edges and resolves their connections lazily through on-demand retrieval",
+   "verifier": "supported",
+   "verifier_reason": "SAIGE resolves connections lazily through on-demand retrieval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SAIGE",
+   "relation": "improves_on",
+   "target": "Graph-of-Agents",
+   "quote": "The SAIGE mechanism the authors of the bridge-edge source propose spawns subagents only at predicted bridge edges and resolves their connections lazily through on-demand retrieval, beating generic decomposition and Graph-of-Agents without token inflation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SAIGE beats Graph-of-Agents."
+  },
+  {
+   "source": "SAIGE",
+   "relation": "improves_on",
+   "target": "generic decomposition",
+   "quote": "The SAIGE mechanism the authors of the bridge-edge source propose spawns subagents only at predicted bridge edges and resolves their connections lazily through on-demand retrieval, beating generic decomposition and Graph-of-Agents without token inflation",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SAIGE beats generic decomposition."
+  },
+  {
+   "source": "AgentIF-OneDay",
+   "relation": "depends_on",
+   "target": "lazy retrieval",
+   "quote": "lazy retrieval is not optional, dropping AgentIF-OneDay from 71.80 to 66.22 when disabled",
+   "verifier": "supported",
+   "verifier_reason": "Disabling lazy retrieval drops AgentIF-OneDay performance."
+  },
+  {
+   "source": "single-agent baseline",
+   "relation": "improves_on",
+   "target": "generic multi-agent methods",
+   "quote": "Terminal Bench 2.1 and NL2Repo Bench, code-centric trajectories that are coupled and hold few bridge edges, keep generic multi-agent methods below the single-agent baseline",
+   "verifier": "supported",
+   "verifier_reason": "Generic multi-agent methods stay below the single-agent baseline."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
