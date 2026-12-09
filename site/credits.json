@@ -2589,6 +2589,13 @@
   "publication": "Anthropic",
   "date": "2026-01-23"
  },
+ "when-to-use-subagents": {
+  "title": "When to Use Subagents",
+  "url": "https://arxiv.org/html/2609.19759",
+  "authors": "Yishuo Yuan",
+  "publication": "arXiv",
+  "date": "2026-09-06"
+ },
  "when-your-evals-disagree-a-signal-hierarchy-for-the-week-the-numbers-contradict-each": {
   "title": "When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/27/evals-disagree-signal-hierarchy-triage",
