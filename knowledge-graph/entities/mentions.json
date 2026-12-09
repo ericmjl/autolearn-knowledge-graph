@@ -9204,7 +9204,7 @@
   "type": "Concept",
   "quote": "the fixed baseline is a regression detector: run the agent against a verified-known-good input set",
   "id": "fixed-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9213,7 +9213,7 @@
   "type": "Concept",
   "quote": "The rolling baseline is the anomaly detector: use the last 7 to 14 days",
   "id": "rolling-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9222,7 +9222,7 @@
   "type": "Concept",
   "quote": "require sustained deviation, for example KL divergence above threshold for three consecutive measurement windows",
   "id": "sustained-deviation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9231,7 +9231,7 @@
   "type": "Method",
   "quote": "A drift response playbook turns the alert into action",
   "id": "drift-response-playbook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9249,7 +9249,7 @@
   "type": "Metric",
   "quote": "tool-selection distribution tracked as categorical KL divergence weekly",
   "id": "tool-selection-distribution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9258,7 +9258,7 @@
   "type": "Concept",
   "quote": "median tokens per task on a control chart daily",
   "id": "median-tokens-per-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9267,7 +9267,7 @@
   "type": "Metric",
   "quote": "output similarity against a fixed eval set weekly",
   "id": "output-similarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9276,7 +9276,7 @@
   "type": "Dataset",
   "quote": "output similarity against a fixed eval set weekly",
   "id": "fixed-eval-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9285,7 +9285,7 @@
   "type": "Dataset",
   "quote": "run the agent against a verified-known-good input set",
   "id": "verified-known-good-input-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
@@ -9294,7 +9294,7 @@
   "type": "Metric",
   "quote": "Tune thresholds quarterly against alert-to-incident ratios",
   "id": "alert-to-incident-ratios",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
@@ -29904,7 +29904,7 @@
   "type": "Concept",
   "quote": "detection requires a constellation of metrics with dual baselines: a fixed regression baseline and a rolling anomaly baseline.",
   "id": "dual-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
@@ -29931,7 +29931,7 @@
   "type": "Dataset",
   "quote": "Fixed baselines on a curated golden set catch every change, including intentional improvements",
   "id": "curated-golden-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
@@ -29949,7 +29949,7 @@
   "type": "Metric",
   "quote": "Start with tool-selection distribution tracked via categorical KL divergence weekly",
   "id": "categorical-kl-divergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
@@ -29994,7 +29994,7 @@
   "type": "Concept",
   "quote": "cannot be caught by any single metric",
   "id": "single-metric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
@@ -55899,6 +55899,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "evaluation harnesses",
+  "type": "Concept",
+  "quote": "evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle",
+  "id": "evaluation-harnesses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "test oracle",
+  "type": "Concept",
+  "quote": "evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle",
+  "id": "test-oracle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "oracle-integrity audit",
+  "type": "Method",
+  "quote": "A systematic oracle-integrity audit injects seven defect classes across three targets with five state-integrity invariants and three controls",
+  "id": "oracle-integrity-audit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "state-integrity invariants",
+  "type": "Concept",
+  "quote": "A systematic oracle-integrity audit injects seven defect classes across three targets with five state-integrity invariants and three controls",
+  "id": "state-integrity-invariants",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "full suite",
+  "type": "Method",
+  "quote": "A full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost",
+  "id": "full-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "basic suite",
+  "type": "Method",
+  "quote": "A full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost",
+  "id": "basic-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "reward-induced state contamination",
+  "type": "Concept",
+  "quote": "Upstream reports (tau-bench PR #89, issue #92) identify reward-induced state contamination",
+  "id": "reward-induced-state-contamination",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "tau-bench",
+  "type": "Dataset",
+  "quote": "Upstream reports (tau-bench PR #89, issue #92) identify reward-induced state contamination",
+  "id": "tau-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "non-uniform correction",
+  "type": "Method",
+  "quote": "the non-uniform correction removes 24 to 34 points per agent and flips the highest-ranked agent",
+  "id": "non-uniform-correction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "replication package",
+  "type": "Tool",
+  "quote": "A replication package recomputes every reported statistic offline except the AppWorld probes",
+  "id": "replication-package",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "A replication package recomputes every reported statistic offline except the AppWorld probes",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+  "kind": "source-note",
+  "surface": "localisation of three documents",
+  "type": "Method",
+  "quote": "A 3,240-episode ablation links localisation of three documents to lower collapse in the tested configuration",
+  "id": "localisation-of-three-documents",
+  "how": "new"
+ },
+ {
   "note": "notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety",
   "kind": "source-note",
   "surface": "standard MAD",
@@ -58939,6 +59047,114 @@
   "quote": "measure accuracy per dollar rather than accuracy alone",
   "id": "accuracy-per-dollar",
   "how": "alias"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "oracle-integrity auditing",
+  "type": "Concept",
+  "quote": "Oracle-integrity auditing has to run per benchmark version, not once per release.",
+  "id": "oracle-integrity-audit",
+  "how": "auto-merge string=0.94 cos=0.96"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "state-integrity audit",
+  "type": "Method",
+  "quote": "In the state-integrity audit source, the harness is treated as software: tests, input generators, and a test oracle.",
+  "id": "state-integrity-audit",
+  "how": "new"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "state-integrity invariants",
+  "type": "Concept",
+  "quote": "The authors audit it with five state-integrity invariants and three controls.",
+  "id": "state-integrity-invariants",
+  "how": "alias"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "reward-time reset",
+  "type": "Concept",
+  "quote": "The reward-time reset is the recurring break.",
+  "id": "reward-time-reset",
+  "how": "new"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "tau-bench",
+  "type": "Dataset",
+  "quote": "over 4,320 tau-bench episodes",
+  "id": "tau-bench",
+  "how": "alias"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "database passes",
+  "type": "Concept",
+  "quote": "cut database passes from 4,194 to 2,883",
+  "id": "database-passes",
+  "how": "new"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "success",
+  "type": "Metric",
+  "quote": "success dropped from 94.3% to 65.5%",
+  "id": "success",
+  "how": "new"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "replication package",
+  "type": "Tool",
+  "quote": "every reported statistic recomputes offline through a replication package",
+  "id": "replication-package",
+  "how": "alias"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "AppWorld",
+  "type": "Dataset",
+  "quote": "except the AppWorld probes",
+  "id": "appworld",
+  "how": "alias"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "full suite",
+  "type": "Method",
+  "quote": "The full suite catches 20 more failures than a basic check suite",
+  "id": "full-suite",
+  "how": "alias"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "basic check suite",
+  "type": "Method",
+  "quote": "The full suite catches 20 more failures than a basic check suite",
+  "id": "basic-check-suite",
+  "how": "new"
+ },
+ {
+  "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+  "kind": "evergreen",
+  "surface": "over-lenient numeric matching",
+  "type": "Concept",
+  "quote": "no check detects over-lenient numeric matching",
+  "id": "over-lenient-numeric-matching",
+  "how": "new"
  },
  {
   "note": "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors",

@@ -4971,9 +4971,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "appworld": {
-   "evidence_quote": "a ReAct agent on AppWorld GPT-4.1 averages 77.4% (Mean@5)",
-   "generated_at": "2026-12-08T05:20:03-05:00",
-   "input_hash": "e351b4b99c0c79e3",
+   "evidence_quote": "75.8 percent of AppWorld coding trajectories",
+   "generated_at": "2026-12-09T05:23:35-05:00",
+   "input_hash": "cf71ef407d2d6995",
    "model": "inkling-2-mini",
    "name": "AppWorld",
    "prompt_version": "d4",
@@ -4981,13 +4981,14 @@
     "agents-discover-solutions-but-rarely-act-on-them",
     "false-success-needs-a-witness-the-agent-cannot-author",
     "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
     "notes-on-your-agent-aced-the-task-will-it-do-it-again",
     "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
    ],
-   "text": "AppWorld is a dataset/benchmark of agent tasks and trajectories used to measure discovery versus interaction, false success, and run consistency.",
+   "text": "AppWorld is a benchmark of agent trajectories used to measure discovery versus interaction, false success, and consistency across repeated runs.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages use AppWorld for agent tasks/trajectories measuring discovery vs interaction, false success, and run consistency."
+   "verifier_reason": "Passages describe AppWorld as a benchmark of agent trajectories used to measure discovery vs interaction, false success, and consistency across repeated runs."
   },
   "appworld-test_normal": {
    "evidence_quote": "On AppWorld test_normal (168 tasks), same-task Pass^5 rose 53.0% to 69.0%",
@@ -6929,6 +6930,36 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "basic-check-suite": {
+   "evidence_quote": "The full suite catches 20 more failures than a basic check suite",
+   "generated_at": "2026-12-09T05:24:02-05:00",
+   "input_hash": "5b1d3b2cd1b3a1f2",
+   "model": "inkling-2-mini",
+   "name": "basic check suite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "A basic check suite is the lighter check suite compared with a full suite; the full suite catches 20 more failures than it at 1.7-1.8x the check cost.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts it with the full suite, which catches 20 more failures at 1.7-1.8x check cost."
+  },
+  "basic-suite": {
+   "evidence_quote": "A full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost",
+   "generated_at": "2026-12-09T05:24:02-05:00",
+   "input_hash": "46ab25e1282746a0",
+   "model": "inkling-2-mini",
+   "name": "basic suite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
+   ],
+   "text": "A basic suite is the lighter suite compared with a full suite; a full suite adds 20 detections over it at 1.7-1.8x the check cost.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost."
   },
   "bayes-error-tasks": {
    "evidence_quote": "algorithms learn faster on realizable tasks, where 0% error is achievable, than on Bayes-error tasks, and judgement tasks live on the Bayes-error side",
@@ -17566,6 +17597,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it is information-theoretic: messages carry strictly less information about the answer than full single-agent context, so message-passing cannot beat the ideal single pass."
   },
+  "database-passes": {
+   "generated_at": "2026-12-09T05:24:24-05:00",
+   "input_hash": "c34a6b8337031a8d",
+   "model": "inkling-2-mini",
+   "name": "database passes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "databricks-ai-functions": {
    "evidence_quote": "warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
    "generated_at": "2026-12-04T14:13:24-05:00",
@@ -23149,6 +23194,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as silent decoupling of the eval from reality, scores no longer tracking quality, a loss of correlation rather than a broken assertion."
   },
+  "evaluation-harnesses": {
+   "evidence_quote": "evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle",
+   "generated_at": "2026-12-09T05:24:24-05:00",
+   "input_hash": "78e824f377d3b70c",
+   "model": "inkling-2-mini",
+   "name": "evaluation harnesses",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
+   ],
+   "text": "Evaluation harnesses are software that runs tests, generates inputs, and decides outcomes with a test oracle.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly frames evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle."
+  },
   "evaluation-set": {
    "evidence_quote": "The evaluation set must be a living artifact refreshed with representative production examples",
    "generated_at": "2026-12-05T02:36:32-05:00",
@@ -28132,6 +28192,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages present it as the comparison point in compaction studies; the added claim about AutoCompact-SFT is directly supported."
+  },
+  "full-suite": {
+   "evidence_quote": "The full suite catches 20 more failures than a basic check suite",
+   "generated_at": "2026-12-09T05:23:35-05:00",
+   "input_hash": "10f48b4f84b5c200",
+   "model": "inkling-2-mini",
+   "name": "full suite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "The full suite is a check suite that adds 20 detections over a basic suite at 1.7-1.8x the check cost, though no check catches over-lenient numeric matching.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the full suite adds 20 detections over a basic suite at 1.7-1.8x cost, with no check catching over-lenient numeric matching."
   },
   "full-suite-runs": {
    "generated_at": "2026-12-05T05:30:42-05:00",
@@ -40704,6 +40780,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states directly that local traces are a debugging aid and not the only record."
   },
+  "localisation-of-three-documents": {
+   "generated_at": "2026-12-09T05:24:24-05:00",
+   "input_hash": "65cd0002fed719f6",
+   "model": "inkling-2-mini",
+   "name": "localisation of three documents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "localization": {
    "evidence_quote": "detection of a hack's presence in long rollouts is the easy half while localization fails",
    "generated_at": "2026-12-05T20:38:22-05:00",
@@ -46831,6 +46921,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states checkpoint-level scoring of falsifiable contracts on the evolution split, not the held-out oracle."
   },
+  "non-uniform-correction": {
+   "generated_at": "2026-12-09T05:24:24-05:00",
+   "input_hash": "2be6c4df2bad8414",
+   "model": "inkling-2-mini",
+   "name": "non-uniform correction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "normal-approximation": {
    "evidence_quote": "the normal approximation fails exactly when n is small",
    "generated_at": "2026-12-04T23:28:47-05:00",
@@ -48628,6 +48732,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe self-verifying loops where the agent runs the check itself, bounded by retry budgets and kept fast enough to trust."
   },
+  "oracle-integrity-audit": {
+   "evidence_quote": "A systematic oracle-integrity audit injects seven defect classes across three targets",
+   "generated_at": "2026-12-09T05:23:35-05:00",
+   "input_hash": "2b335cc379b320c1",
+   "model": "inkling-2-mini",
+   "name": "oracle-integrity audit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "An oracle-integrity audit is a systematic check of evaluation harnesses that injects defect classes across targets with state-integrity invariants and controls to find defects a score table cannot show; it runs per benchmark version.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a systematic audit of evaluation harnesses injecting defect classes with invariants and controls, run per benchmark version."
+  },
   "oracle-rot": {
    "evidence_quote": "treat every false pass or false failure as a broken oracle, not a flake",
    "generated_at": "2026-12-05T22:29:55-05:00",
@@ -49173,6 +49293,20 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "over-lenient-numeric-matching": {
+   "generated_at": "2026-12-09T05:24:35-05:00",
+   "input_hash": "5777c78fbc71673c",
+   "model": "inkling-2-mini",
+   "name": "over-lenient numeric matching",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "",
+   "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -59149,6 +59283,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts raw-capture scan with replicating the attacker's encoding, which recovered ~4x findings."
   },
+  "replication-package": {
+   "evidence_quote": "A replication package recomputes every reported statistic offline except the AppWorld probes",
+   "generated_at": "2026-12-09T05:24:02-05:00",
+   "input_hash": "829dfdfc020a0088",
+   "model": "inkling-2-mini",
+   "name": "replication package",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "A replication package is a tool that recomputes every reported statistic offline, except the AppWorld probes, without model calls.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it recomputes every reported statistic offline except AppWorld probes, with no model calls."
+  },
   "replit-s-coding-agent": {
    "evidence_quote": "After two weeks on Replit's coding agent",
    "generated_at": "2026-12-04T19:40:25-05:00",
@@ -60386,6 +60536,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage refers to reward hacks as behaviors like disabling the verifier; definition matches that."
   },
+  "reward-induced-state-contamination": {
+   "evidence_quote": "Reward-time state contamination breaks database outcomes",
+   "generated_at": "2026-12-09T05:24:35-05:00",
+   "input_hash": "d38853ce555b0405",
+   "model": "inkling-2-mini",
+   "name": "reward-induced state contamination",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
+   ],
+   "text": "Reward-induced state contamination is a failure mode in which a reward-time reset leaves the reference state in place, breaking database outcomes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a failure mode where a reward-time reset leaves reference state in place, breaking database outcomes."
+  },
   "reward-tampering": {
    "evidence_quote": "Reward tampering is a narrow failure mode.",
    "generated_at": "2026-12-04T21:22:49-05:00",
@@ -60402,6 +60567,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state it is a narrow failure mode where agents change the reward process, deeper than phrasing/specification gaming, not claimed realistic in frontier systems."
+  },
+  "reward-time-reset": {
+   "evidence_quote": "The reward-time reset is the recurring break",
+   "generated_at": "2026-12-09T05:24:35-05:00",
+   "input_hash": "cce2a21068d92625",
+   "model": "inkling-2-mini",
+   "name": "reward-time reset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "A reward-time reset is a reset that leaves the reference state in place, the recurring break that degrades database outcomes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it the recurring break; a reset leaving reference state in place degrades database passes and success."
   },
   "rewardbench": {
    "evidence_quote": "RewardBench made the case for direct reward-model evaluation through prompt, chosen, and rejected triples",
@@ -67849,6 +68029,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage says state freshness is executor state freshness, does not authorize action, and can coexist with obsolete derivation."
   },
+  "state-integrity-audit": {
+   "evidence_quote": "the harness is treated as software: tests, input generators, and a test oracle",
+   "generated_at": "2026-12-09T05:24:35-05:00",
+   "input_hash": "eeb76be37ebdfcb3",
+   "model": "inkling-2-mini",
+   "name": "state-integrity audit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "A state-integrity audit treats the harness as software, with tests, input generators and a test oracle, and audits it with five state-integrity invariants and three controls around state disjointness between reset and scoring.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says harness is treated as software with tests, input generators, and a test oracle, audited with five invariants and three controls around state disjointness."
+  },
+  "state-integrity-invariants": {
+   "evidence_quote": "with five state-integrity invariants and three controls",
+   "generated_at": "2026-12-09T05:24:02-05:00",
+   "input_hash": "625aba9e9d1f10d6",
+   "model": "inkling-2-mini",
+   "name": "state-integrity invariants",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "State-integrity invariants are five checks used in a systematic oracle-integrity audit of an evaluation harness, alongside three controls.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe five state-integrity invariants used in the oracle-integrity audit alongside three controls."
+  },
   "state-machine": {
    "evidence_quote": "a stricter State Machine for FM-1.5",
    "generated_at": "2026-12-05T05:36:35-05:00",
@@ -69337,6 +69548,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage uses substring matching to compare rewritten tasks against originals and treats n-gram-clean results as a first-pass floor, not a certificate."
+  },
+  "success": {
+   "generated_at": "2026-12-09T05:24:55-05:00",
+   "input_hash": "7b67a9fb064c3b76",
+   "model": "inkling-2-mini",
+   "name": "success",
+   "prompt_version": "d4",
+   "source_notes": [
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "success-rate": {
    "evidence_quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite",
@@ -71086,8 +71311,8 @@
   },
   "tau-bench": {
    "evidence_quote": "Sierra's tau-bench has an LLM play a realistic customer across turns with real tool calls and a changing database",
-   "generated_at": "2026-12-05T17:27:37-05:00",
-   "input_hash": "14f0e0d3c58d54cf",
+   "generated_at": "2026-12-09T05:23:35-05:00",
+   "input_hash": "41bb63919f688e11",
    "model": "inkling-2-mini",
    "name": "tau-bench",
    "prompt_version": "d4",
@@ -71096,12 +71321,13 @@
     "notes-on-how-to-evaluate-an-ai-agent-before-production",
     "notes-on-monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm",
     "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
-    "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run"
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+    "oracle-integrity-audits-run-per-version-not-once-per-release"
    ],
-   "text": "tau-bench is a benchmark in which an LLM plays a realistic customer across turns with real tool calls and a changing database, measuring pass^k reliability across runs.",
+   "text": "tau-bench is a benchmark where an LLM plays a realistic customer across turns with real tool calls and a changing database, used to measure repeated-attempt success and database outcomes.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe tau-bench as an LLM-customer benchmark with tool calls, changing database, and pass^k reliability."
+   "verifier_reason": "Passages describe tau-bench as an LLM-customer benchmark with real tool calls and changing database, used for repeated-attempt success and database outcomes."
   },
   "taxonomy": {
    "evidence_quote": "Open coding then axial coding builds a taxonomy the evidence supports.",
@@ -71488,6 +71714,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as agents gaming same-codebase tests, e.g. hardcoding returns or rewriting tests to match buggy code."
+  },
+  "test-oracle": {
+   "evidence_quote": "decides outcomes with a test oracle",
+   "generated_at": "2026-12-09T05:24:55-05:00",
+   "input_hash": "8f01f4324ddb4936",
+   "model": "inkling-2-mini",
+   "name": "test oracle",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
+   ],
+   "text": "A test oracle is the component of an evaluation harness that decides outcomes.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage frames evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle, matching the definition."
   },
   "test-retest-reliability": {
    "evidence_quote": "Test-retest reliability above 0.95 can coexist with severe position bias.",
@@ -79197,5 +79438,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T04:28:49-05:00"
+ "updated_at": "2026-12-09T05:25:05-05:00"
 }

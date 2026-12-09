@@ -1,0 +1,54 @@
+{
+ "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1128,
+ "completion_tokens": 831,
+ "reasoning_tokens": 620,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.0,
+ "completion_tokens_all": 831,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "state-integrity audit",
+   "relation": "uses",
+   "target": "state-integrity invariants",
+   "verdict": "supported",
+   "reason": "Quote says the audit is performed with five state-integrity invariants."
+  },
+  {
+   "id": 1,
+   "source": "reward-time reset",
+   "relation": "evaluated_on",
+   "target": "tau-bench",
+   "verdict": "supported",
+   "reason": "Quote reports the reset over 4,320 tau-bench episodes."
+  },
+  {
+   "id": 2,
+   "source": "reward-time reset",
+   "relation": "measured_by",
+   "target": "database passes",
+   "verdict": "supported",
+   "reason": "Quote reports database passes cut from 4,194 to 2,883."
+  },
+  {
+   "id": 3,
+   "source": "reward-time reset",
+   "relation": "measured_by",
+   "target": "success",
+   "verdict": "supported",
+   "reason": "Quote reports success dropping from 94.3% to 65.5%."
+  },
+  {
+   "id": 4,
+   "source": "full suite",
+   "relation": "improves_on",
+   "target": "basic check suite",
+   "verdict": "supported",
+   "reason": "Quote says the full suite catches 20 more failures than the basic suite."
+  }
+ ]
+}

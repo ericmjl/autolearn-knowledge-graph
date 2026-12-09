@@ -31411,6 +31411,104 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "evaluation-harnesses": {
+   "name": "evaluation harnesses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-oracle": {
+   "name": "test oracle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oracle-integrity-audit": {
+   "name": "oracle-integrity audit",
+   "type": "Method",
+   "aliases": [
+    "oracle-integrity auditing"
+   ],
+   "status": "auto"
+  },
+  "state-integrity-invariants": {
+   "name": "state-integrity invariants",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-suite": {
+   "name": "full suite",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "basic-suite": {
+   "name": "basic suite",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reward-induced-state-contamination": {
+   "name": "reward-induced state contamination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "non-uniform-correction": {
+   "name": "non-uniform correction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replication-package": {
+   "name": "replication package",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "localisation-of-three-documents": {
+   "name": "localisation of three documents",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "state-integrity-audit": {
+   "name": "state-integrity audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reward-time-reset": {
+   "name": "reward-time reset",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "database-passes": {
+   "name": "database passes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "success": {
+   "name": "success",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "basic-check-suite": {
+   "name": "basic check suite",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "over-lenient-numeric-matching": {
+   "name": "over-lenient numeric matching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -44936,6 +45034,76 @@
    "string": 0.769,
    "cosine": 0.805,
    "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evaluation harnesses",
+   "b": "evaluation cases",
+   "b_id": "evaluation-cases",
+   "string": 0.824,
+   "cosine": 0.724,
+   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full suite",
+   "b": "full suite runs",
+   "b_id": "full-suite-runs",
+   "string": 0.833,
+   "cosine": 0.904,
+   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "basic suite",
+   "b": "task suite",
+   "b_id": "task-suite",
+   "string": 0.762,
+   "cosine": 0.781,
+   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "state-integrity audit",
+   "b": "oracle-integrity audit",
+   "b_id": "oracle-integrity-audit",
+   "string": 0.837,
+   "cosine": 0.834,
+   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "database passes",
+   "b": "case passes",
+   "b_id": "case-passes",
+   "string": 0.75,
+   "cosine": 0.814,
+   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "success",
+   "b": "success rate",
+   "b_id": "success-rate",
+   "string": 0.737,
+   "cosine": 0.896,
+   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "basic check suite",
+   "b": "basic suite",
+   "b_id": "basic-suite",
+   "string": 0.786,
+   "cosine": 0.889,
+   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

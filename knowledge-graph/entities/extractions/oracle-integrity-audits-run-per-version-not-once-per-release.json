@@ -1,0 +1,136 @@
+{
+ "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b26294108933c29e",
+ "extracted_at": "2026-12-09T05:11:19-05:00",
+ "prompt_tokens": 1523,
+ "completion_tokens": 5432,
+ "reasoning_tokens": 4472,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 135.2,
+ "completion_tokens_all": 5432,
+ "entities": [
+  {
+   "name": "oracle-integrity auditing",
+   "type": "Concept",
+   "quote": "Oracle-integrity auditing has to run per benchmark version, not once per release."
+  },
+  {
+   "name": "state-integrity audit",
+   "type": "Method",
+   "quote": "In the state-integrity audit source, the harness is treated as software: tests, input generators, and a test oracle."
+  },
+  {
+   "name": "state-integrity invariants",
+   "type": "Concept",
+   "quote": "The authors audit it with five state-integrity invariants and three controls."
+  },
+  {
+   "name": "reward-time reset",
+   "type": "Concept",
+   "quote": "The reward-time reset is the recurring break."
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "over 4,320 tau-bench episodes"
+  },
+  {
+   "name": "database passes",
+   "type": "Concept",
+   "quote": "cut database passes from 4,194 to 2,883"
+  },
+  {
+   "name": "success",
+   "type": "Metric",
+   "quote": "success dropped from 94.3% to 65.5%"
+  },
+  {
+   "name": "replication package",
+   "type": "Tool",
+   "quote": "every reported statistic recomputes offline through a replication package"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "except the AppWorld probes"
+  },
+  {
+   "name": "full suite",
+   "type": "Method",
+   "quote": "The full suite catches 20 more failures than a basic check suite"
+  },
+  {
+   "name": "basic check suite",
+   "type": "Method",
+   "quote": "The full suite catches 20 more failures than a basic check suite"
+  },
+  {
+   "name": "over-lenient numeric matching",
+   "type": "Concept",
+   "quote": "no check detects over-lenient numeric matching"
+  }
+ ],
+ "relations": [
+  {
+   "source": "state-integrity audit",
+   "relation": "uses",
+   "target": "state-integrity invariants",
+   "quote": "In the state-integrity audit source, the harness is treated as software: tests, input generators, and a test oracle. The authors audit it with five state-integrity invariants and three controls.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the audit is performed with five state-integrity invariants.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "reward-time reset",
+   "relation": "evaluated_on",
+   "target": "tau-bench",
+   "quote": "The reward-time reset is the recurring break. A reset that leaves the reference state in place cut database passes from 4,194 to 2,883 over 4,320 tau-bench episodes",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the reset over 4,320 tau-bench episodes."
+  },
+  {
+   "source": "reward-time reset",
+   "relation": "measured_by",
+   "target": "database passes",
+   "quote": "The reward-time reset is the recurring break. A reset that leaves the reference state in place cut database passes from 4,194 to 2,883 over 4,320 tau-bench episodes",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports database passes cut from 4,194 to 2,883."
+  },
+  {
+   "source": "reward-time reset",
+   "relation": "measured_by",
+   "target": "success",
+   "quote": "The reward-time reset is the recurring break. A reset that leaves the reference state in place cut database passes from 4,194 to 2,883 over 4,320 tau-bench episodes, and success dropped from 94.3% to 65.5%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports success dropping from 94.3% to 65.5%."
+  },
+  {
+   "source": "full suite",
+   "relation": "improves_on",
+   "target": "basic check suite",
+   "quote": "The full suite catches 20 more failures than a basic check suite, at 1.7-1.8x the check cost",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the full suite catches 20 more failures than the basic suite."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "database passes",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

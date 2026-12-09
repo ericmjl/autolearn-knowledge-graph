@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b94d832503d55b87",
+ "extracted_at": "2026-12-09T05:10:53-05:00",
+ "prompt_tokens": 1811,
+ "completion_tokens": 4234,
+ "reasoning_tokens": 3403,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.2,
+ "completion_tokens_all": 4234,
+ "entities": [
+  {
+   "name": "evaluation harnesses",
+   "type": "Concept",
+   "quote": "evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle"
+  },
+  {
+   "name": "test oracle",
+   "type": "Concept",
+   "quote": "evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle"
+  },
+  {
+   "name": "oracle-integrity audit",
+   "type": "Method",
+   "quote": "A systematic oracle-integrity audit injects seven defect classes across three targets with five state-integrity invariants and three controls"
+  },
+  {
+   "name": "state-integrity invariants",
+   "type": "Concept",
+   "quote": "A systematic oracle-integrity audit injects seven defect classes across three targets with five state-integrity invariants and three controls"
+  },
+  {
+   "name": "full suite",
+   "type": "Method",
+   "quote": "A full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost"
+  },
+  {
+   "name": "basic suite",
+   "type": "Method",
+   "quote": "A full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost"
+  },
+  {
+   "name": "reward-induced state contamination",
+   "type": "Concept",
+   "quote": "Upstream reports (tau-bench PR #89, issue #92) identify reward-induced state contamination"
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "Upstream reports (tau-bench PR #89, issue #92) identify reward-induced state contamination"
+  },
+  {
+   "name": "non-uniform correction",
+   "type": "Method",
+   "quote": "the non-uniform correction removes 24 to 34 points per agent and flips the highest-ranked agent"
+  },
+  {
+   "name": "replication package",
+   "type": "Tool",
+   "quote": "A replication package recomputes every reported statistic offline except the AppWorld probes"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "A replication package recomputes every reported statistic offline except the AppWorld probes"
+  },
+  {
+   "name": "localisation of three documents",
+   "type": "Method",
+   "quote": "A 3,240-episode ablation links localisation of three documents to lower collapse in the tested configuration"
+  }
+ ],
+ "relations": [
+  {
+   "source": "evaluation harnesses",
+   "relation": "uses",
+   "target": "test oracle",
+   "quote": "evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle",
+   "verifier": "supported",
+   "verifier_reason": "Quote says harnesses decide outcomes with a test oracle.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "oracle-integrity audit",
+   "relation": "uses",
+   "target": "state-integrity invariants",
+   "quote": "A systematic oracle-integrity audit injects seven defect classes across three targets with five state-integrity invariants and three controls",
+   "verifier": "supported",
+   "verifier_reason": "Audit uses five state-integrity invariants alongside defect classes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "full suite",
+   "relation": "improves_on",
+   "target": "basic suite",
+   "quote": "A full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost",
+   "verifier": "supported",
+   "verifier_reason": "Full suite adds 20 detections over the basic suite."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

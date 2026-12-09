@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 943,
+ "completion_tokens": 450,
+ "reasoning_tokens": 330,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.1,
+ "completion_tokens_all": 450,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evaluation harnesses",
+   "relation": "uses",
+   "target": "test oracle",
+   "verdict": "supported",
+   "reason": "Quote says harnesses decide outcomes with a test oracle."
+  },
+  {
+   "id": 1,
+   "source": "oracle-integrity audit",
+   "relation": "uses",
+   "target": "state-integrity invariants",
+   "verdict": "supported",
+   "reason": "Audit uses five state-integrity invariants alongside defect classes."
+  },
+  {
+   "id": 2,
+   "source": "full suite",
+   "relation": "improves_on",
+   "target": "basic suite",
+   "verdict": "supported",
+   "reason": "Full suite adds 20 detections over the basic suite."
+  }
+ ]
+}
