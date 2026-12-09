@@ -22112,6 +22112,70 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/aggregate-checkpoint-metrics-hide-localized-reward-hacking.md"
+    },
+    {
+      "id": "coordination-overhead",
+      "type": "Concept",
+      "label": "Coordination Overhead",
+      "created_at": "2026-12-09T06:13:59.665420Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+        "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
+        "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+        "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them",
+        "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+        "notes-on-multi-agent-handoff-patterns-that-actually-work",
+        "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+        "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani"
+      ]
+    },
+    {
+      "id": "raw-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "type": "RawArticle",
+      "label": "Multi-agent coordination patterns: Five approaches and when to use them",
+      "title": "Multi-agent coordination patterns: Five approaches and when to use them",
+      "url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+      "hash_sha256": "9e8c3a7d84b32e7d",
+      "fetched_at": "2026-12-09T06:03:40Z",
+      "fetch_status": "ok",
+      "domain": "claude.com",
+      "path": "raw/multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a.md",
+      "created_at": "2026-12-09T06:13:59Z"
+    },
+    {
+      "id": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "type": "SourceNote",
+      "label": "Notes on: Multi-agent coordination patterns: Five approaches and when to use them",
+      "title": "Notes on: Multi-agent coordination patterns: Five approaches and when to use them",
+      "raw": "multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "url": "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+      "created_at": "2026-12-09T06:04:23Z",
+      "updated_at": "2026-12-09T06:04:23Z",
+      "path": "source-notes/notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a.md"
+    },
+    {
+      "id": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+      "type": "EvergreenNote",
+      "label": "The supervisor pattern buys a legible interface, not an omniscient record",
+      "title": "The supervisor pattern buys a legible interface, not an omniscient record",
+      "slug": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+      "inputs": [
+        "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+        "unstructured-dialogue-trades-coordination-for-observability"
+      ],
+      "provenance_urls": [
+        "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-09T06:12:51Z",
+      "updated_at": "2026-12-09T06:12:51Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record.md"
     }
   ],
   "edges": [
@@ -33664,6 +33728,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "raw-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them",
       "target": "raw-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them"
     },
@@ -39476,6 +39545,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+      "target": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+      "target": "unstructured-dialogue-trades-coordination-for-observability"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "three-surface-instruments-detect-compaction-induced-agent-drift",
       "target": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent"
     },
@@ -40046,6 +40125,118 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-handoff-patterns-that-actually-work",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
+      "target": "coordination-overhead",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
