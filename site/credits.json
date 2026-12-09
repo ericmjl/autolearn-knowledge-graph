@@ -1567,6 +1567,13 @@
   "publication": "Splunk",
   "date": "2026-09-07"
  },
+ "mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it": {
+  "title": "MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It",
+  "url": "https://www.codersarts.com/post/mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+  "authors": "Ganesh",
+  "publication": "Codersarts",
+  "date": "2026-10-23"
+ },
  "measuring-and-improving-coding-audit-realism-with-deployment-resources": {
   "title": "Measuring and improving coding audit realism with deployment resources",
   "url": "https://alignment.anthropic.com/2026/coding-audit-realism/",
