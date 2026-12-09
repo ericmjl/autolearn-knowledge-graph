@@ -170,6 +170,7 @@
 - [[notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs|GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.]]
 - [[notes-on-adversarial-code-review-what-the-term-leaves-out|Adversarial code review: what the term leaves out]]
 - [[notes-on-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough|Your LLM Judge's Secret Drift: Why 80% Agreement Isn't Enough]]
+- [[notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines|Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines]]
 
 ## Notes
 
@@ -359,6 +360,7 @@
 - [[elicited-only-catch-rates-overstate-monitor-strength|Elicited-only catch rates overstate monitor strength]]
 - [[a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate|A pass mark on a flaky judge hides its own false-alarm rate]]
 - [[adversarial-independence-is-three-properties-not-one-frame|Adversarial independence is three properties, not one frame]]
+- [[a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift|A frozen human-anchor e-process separates judge drift from system drift]]
 
 ## Open questions
 

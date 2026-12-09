@@ -23127,6 +23127,69 @@
       "created_at": "2026-12-09T19:04:17Z",
       "updated_at": "2026-12-09T19:04:17Z",
       "path": "source-notes/notes-on-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough.md"
+    },
+    {
+      "id": "raw-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+      "type": "RawArticle",
+      "label": "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+      "title": "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+      "url": "https://arxiv.org/html/2606.15474",
+      "hash_sha256": "a1f4cfc31fe438bb",
+      "fetched_at": "2026-12-09T20:02:10Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines.md",
+      "created_at": "2026-12-09T20:15:32Z"
+    },
+    {
+      "id": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+      "type": "SourceNote",
+      "label": "Notes on: Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+      "title": "Notes on: Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+      "raw": "who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+      "url": "https://arxiv.org/html/2606.15474",
+      "created_at": "2026-12-09T20:03:40Z",
+      "updated_at": "2026-12-09T20:03:40Z",
+      "path": "source-notes/notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines.md"
+    },
+    {
+      "id": "a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift",
+      "type": "EvergreenNote",
+      "label": "A frozen human-anchor e-process separates judge drift from system drift",
+      "title": "A frozen human-anchor e-process separates judge drift from system drift",
+      "slug": "a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift",
+      "inputs": [
+        "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+        "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+        "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.15474",
+        "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://qaskills.sh/blog/llm-eval-judge-model-drift-detection",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3"
+      ],
+      "created_at": "2026-12-09T20:11:43Z",
+      "updated_at": "2026-12-09T20:11:43Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift.md"
     }
   ],
   "edges": [
@@ -35923,6 +35986,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
+      "target": "raw-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-who-watches-the-judge-calibrating-llm-as-a-judge",
       "target": "raw-who-watches-the-judge-calibrating-llm-as-a-judge"
     },
@@ -36181,6 +36249,21 @@
       "type": "SYNTHESIZES",
       "source": "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
       "target": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift",
+      "target": "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift",
+      "target": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift",
+      "target": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
     },
     {
       "type": "SYNTHESIZES",

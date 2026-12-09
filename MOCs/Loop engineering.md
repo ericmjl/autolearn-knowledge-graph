@@ -223,6 +223,7 @@
 - [[dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts|Dual baselines and sustained-deviation gates calibrate agent drift alerts]]
 - [[final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument|Final task scores miss compaction harm; constraint preservation is the instrument]]
 - [[within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal|Within-session drift floods the SOC; per-user baselines carry the signal]]
+- [[a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift|A frozen human-anchor e-process separates judge drift from system drift]]
 
 ## Open questions
 
