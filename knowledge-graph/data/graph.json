@@ -22674,6 +22674,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/oracle-integrity-audits-run-per-version-not-once-per-release.md"
+    },
+    {
+      "id": "raw-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+      "type": "RawArticle",
+      "label": "Building Human-Adjudicated Gold Sets for LLM Judge Calibration",
+      "title": "Building Human-Adjudicated Gold Sets for LLM Judge Calibration",
+      "url": "https://qabattle.com/blog/human-adjudicated-gold-sets-llm-judge-calibration",
+      "hash_sha256": "6815f7a36d142086",
+      "fetched_at": "2026-12-09T11:02:24Z",
+      "fetch_status": "ok",
+      "domain": "qabattle.com",
+      "path": "raw/building-human-adjudicated-gold-sets-for-llm-judge-calibration.md",
+      "created_at": "2026-12-09T11:10:47Z"
+    },
+    {
+      "id": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+      "type": "SourceNote",
+      "label": "Notes on: Building Human-Adjudicated Gold Sets for LLM Judge Calibration",
+      "title": "Notes on: Building Human-Adjudicated Gold Sets for LLM Judge Calibration",
+      "raw": "building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+      "url": "https://qabattle.com/blog/human-adjudicated-gold-sets-llm-judge-calibration",
+      "created_at": "2026-12-09T11:02:59Z",
+      "updated_at": "2026-12-09T11:02:59Z",
+      "path": "source-notes/notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration.md"
+    },
+    {
+      "id": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+      "type": "EvergreenNote",
+      "label": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
+      "title": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
+      "slug": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+      "inputs": [
+        "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+        "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number"
+      ],
+      "provenance_urls": [
+        "https://qabattle.com/blog/human-adjudicated-gold-sets-llm-judge-calibration",
+        "https://dev.to/maya_andersson_dev/calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory-d1d",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-09T11:09:37Z",
+      "updated_at": "2026-12-09T11:09:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest.md"
     }
   ],
   "edges": [
@@ -33404,6 +33455,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33757,6 +33815,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-building-harvey-s-mcp-policy-engine",
       "target": "raw-building-harvey-s-mcp-policy-engine"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+      "target": "raw-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
     },
     {
       "type": "SUMMARIZES",
@@ -39228,6 +39291,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+      "target": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+      "target": "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
       "target": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for"
     },
@@ -41345,13 +41418,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
-      "target": "agent-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
