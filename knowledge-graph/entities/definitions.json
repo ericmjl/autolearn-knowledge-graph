@@ -1334,23 +1334,23 @@
   },
   "accuracy": {
    "evidence_quote": "Static unweighted majority voting already lifts accuracy 5-14 points",
-   "generated_at": "2026-12-04T19:25:09-05:00",
-   "input_hash": "a7622bd3177312da",
+   "generated_at": "2026-12-09T03:30:26-05:00",
+   "input_hash": "f5683a9f70353e9c",
    "model": "inkling-2-mini",
    "name": "accuracy",
    "prompt_version": "d4",
    "source_notes": [
     "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
     "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
     "escalation-thresholds-come-from-measured-error-rates-per-score-band",
-    "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
-    "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier"
+    "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation"
    ],
-   "text": "Accuracy is a measure used to score how well a model, judge, or configuration performs, reported as a percentage.",
+   "text": "Accuracy is the measure of correctness used to score models, judges, and configurations.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly use accuracy as a percentage-scored measure of model/judge/configuration performance."
+   "verifier_reason": "Passages repeatedly use accuracy as a correctness measure for models, judges, and configurations."
   },
   "accuracy-only-benchmark": {
    "evidence_quote": "a high score on a simple, accuracy-only benchmark is not evidence of dependable real-world behavior",
@@ -4322,6 +4322,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly pairs anchor-set calibration with trace visibility so detection separates query-level movement from attribution to judge vs traffic."
+  },
+  "anchoring-failure": {
+   "evidence_quote": "The cue forces the same verdict over and over, not more reliable judging.",
+   "generated_at": "2026-12-09T03:30:50-05:00",
+   "input_hash": "b59c92e205963840",
+   "model": "inkling-2-mini",
+   "name": "anchoring failure",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone"
+   ],
+   "text": "Anchoring failure is a hidden failure mode where a bias cue makes a judge repeat the same verdict, inflating apparent consistency without more reliable judging.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes a hidden failure where a bias cue forces the same verdict repeatedly, inflating consistency without more reliable judging."
   },
   "and-gate": {
    "evidence_quote": "two non-redundant signals in an AND-gate",
@@ -12391,6 +12406,37 @@
    "verdict": "supported",
    "verifier_reason": "Passages state Codeforces problems are used to audit extraction fidelity, with extracted token counts tracking API-reported counts almost exactly across 120 problems."
   },
+  "codegen": {
+   "evidence_quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+   "generated_at": "2026-12-09T03:30:26-05:00",
+   "input_hash": "f0bc39562b8d53d9",
+   "model": "inkling-2-mini",
+   "name": "CodeGen",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+    "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering"
+   ],
+   "text": "CodeGen is a software-engineering dataset used to evaluate LLM-as-a-Judge over good-bad code pairs.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe CodeGen as a software-engineering good-bad pair dataset for LLM-as-a-Judge audits."
+  },
+  "codejudgebench": {
+   "evidence_quote": "whether the judge emits a verdict at all, whether repeats agree, and how that agreement moves across difficulty",
+   "generated_at": "2026-12-09T03:30:50-05:00",
+   "input_hash": "a22a1ead2f358c0e",
+   "model": "inkling-2-mini",
+   "name": "CodeJudgeBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone"
+   ],
+   "text": "CodeJudgeBench is a benchmark audit for LLM-as-a-Judge that checks whether the judge emits a verdict, whether repeats agree, and how agreement moves across difficulty.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the CodeJudgeBench audit checks verdict emission, repeat agreement, and how agreement moves across difficulty."
+  },
   "codemods": {
    "evidence_quote": "Stripe's migration was done with codemods, with agents handling the exception queue.",
    "generated_at": "2026-12-06T03:29:25-05:00",
@@ -12421,6 +12467,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages call CODEOWNERS the human gate, pulling the engineering lead into every removal review automatically."
+  },
+  "coderepair": {
+   "evidence_quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+   "generated_at": "2026-12-09T03:30:50-05:00",
+   "input_hash": "110c5092edaaa584",
+   "model": "inkling-2-mini",
+   "name": "CodeRepair",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+    "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering"
+   ],
+   "text": "CodeRepair is a dataset used in LLM-as-a-Judge audits for software engineering, where code candidates are evaluated pairwise.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages place CodeRepair in an LLM-as-a-Judge software-engineering audit where code candidates are evaluated pairwise."
   },
   "codeshield": {
    "evidence_quote": "CodeShield, an online static analysis engine that is both fast and extensible, aimed at preventing the generation of insecure or dangerous code by coding agents.",
@@ -14205,6 +14267,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states LLM-as-a-judge needs consistency monitoring to catch drift."
+  },
+  "consistency-rate": {
+   "evidence_quote": "consistency rate (the same verdict across independent runs, reported per difficulty stratum)",
+   "generated_at": "2026-12-09T03:31:13-05:00",
+   "input_hash": "4ebdf30fb7a5b05c",
+   "model": "inkling-2-mini",
+   "name": "consistency rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone"
+   ],
+   "text": "Consistency rate is a metric that measures whether the same verdict is given across independent runs, reported per difficulty stratum.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as the same verdict across independent runs, reported per difficulty stratum."
   },
   "constraint-compilation": {
    "evidence_quote": "practical constraint compilation from user instructions, tool schemas, repository metadata, organizational policy, and runtime context",
@@ -16289,6 +16366,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states CPU cache timing was exploited to bypass microVM sandboxes, matching the definition."
+  },
+  "cr": {
+   "generated_at": "2026-12-09T03:31:13-05:00",
+   "input_hash": "615fb356d22cc9d0",
+   "model": "inkling-2-mini",
+   "name": "CR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings": {
    "generated_at": "2026-12-05T11:24:12-05:00",
@@ -25789,6 +25880,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a leakage channel where ten failures are edited into a prompt until they pass, fitted by hand."
+  },
+  "five-floor-protocol": {
+   "evidence_quote": "presentation floors, the answer-rate floor, the repeatability floor with stratification, and escalation to compilation, tests, static analysis, or a human judge whenever repeated runs, positional swaps, or bias-versus-no-bias runs disagree",
+   "generated_at": "2026-12-09T03:31:13-05:00",
+   "input_hash": "513b465bf823f682",
+   "model": "inkling-2-mini",
+   "name": "five-floor protocol",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone"
+   ],
+   "text": "The five-floor protocol is an audit method with presentation floors, an answer-rate floor, a repeatability floor with stratification, and escalation to compilation, tests, static analysis, or a human judge when repeated runs, positional swaps, or bias-versus-no-bias runs disagree.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the protocol's floors and escalation triggers exactly as proposed."
   },
   "five-layer-defense-in-depth-framework": {
    "evidence_quote": "A five-layer defense-in-depth framework does C2PA-inspired cryptographic document attestation at ingestion",
@@ -55732,6 +55838,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "qwen2.5-coder-3b": {
+   "candidate": "Qwen2.5-Coder-3B is a model whose accuracy spreads 25.36 to 88.12 across biases, saturating on Sentiment/Refined at position A and approaching floor at B.",
+   "evidence_quote": "Qwen2.5-Coder-3B saturates on Sentiment/Refined at A and approaches floor at B",
+   "generated_at": "2026-12-09T03:31:13-05:00",
+   "input_hash": "3262f1e6a4d7f2d8",
+   "model": "inkling-2-mini",
+   "name": "Qwen2.5-Coder-3B",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports accuracy spread and saturation findings, not what the model is or does."
+  },
   "qwen3": {
    "evidence_quote": "In a controlled study across Qwen3, DeepSeek-R1-Distill-Llama, and Gemini 2.5 on FRAMES and MuSiQue 4-hop",
    "generated_at": "2026-12-05T23:23:39-05:00",
@@ -71243,6 +71365,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states test-time selection over sampled candidates fails when generator and verifier share a false premise."
   },
+  "testgen": {
+   "evidence_quote": "TestGen spreads 25.36 to 88.12 across biases for a single judge",
+   "generated_at": "2026-12-09T03:30:50-05:00",
+   "input_hash": "8209c0e7d8ecde1f",
+   "model": "inkling-2-mini",
+   "name": "TestGen",
+   "prompt_version": "d4",
+   "source_notes": [
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+    "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering"
+   ],
+   "text": "TestGen is a dataset used in LLM-as-a-Judge audits for software engineering, where code candidates are evaluated pairwise and judge consistency varies across biases.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages place TestGen in the same pairwise audit and report its consistency spreading across biases."
+  },
   "tests": {
    "evidence_quote": "Tests are how agents sense the world.",
    "generated_at": "2026-12-05T12:39:15-05:00",
@@ -78840,5 +78978,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T01:29:00-05:00"
+ "updated_at": "2026-12-09T03:31:57-05:00"
 }

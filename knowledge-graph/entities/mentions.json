@@ -6147,6 +6147,87 @@
   "how": "alias"
  },
  {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "Qwen",
+  "type": "Tool",
+  "quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs, while a code-specialized Qwen returns one on about 99%",
+  "id": "qwen",
+  "how": "alias"
+ },
+ {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "CodeGen",
+  "type": "Dataset",
+  "quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs, while a code-specialized Qwen returns one on about 99%",
+  "id": "codegen",
+  "how": "new"
+ },
+ {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "TestGen",
+  "type": "Dataset",
+  "quote": "CodeRepair stays relatively stable, but TestGen spreads 25.36 to 88.12 across biases for a single judge",
+  "id": "testgen",
+  "how": "new"
+ },
+ {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "CodeRepair",
+  "type": "Dataset",
+  "quote": "CodeRepair stays relatively stable, but TestGen spreads 25.36 to 88.12 across biases for a single judge",
+  "id": "coderepair",
+  "how": "new"
+ },
+ {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "accuracy computed over the answered items hides the missing verdicts entirely",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "consistency rate",
+  "type": "Metric",
+  "quote": "The gates that sit alongside the three presentation floors are answer rate (a well-formed structured verdict per item) and consistency rate",
+  "id": "consistency-rate",
+  "how": "new"
+ },
+ {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "anchoring failure",
+  "type": "Concept",
+  "quote": "The same repeatability gate surfaces a hidden anchoring failure: a judge with a 50.36 baseline consistency rate on TestGen posts a consistency rate of about 86 under a sentiment cue.",
+  "id": "anchoring-failure",
+  "how": "new"
+ },
+ {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "five-floor protocol",
+  "type": "Method",
+  "quote": "The audit that survives that gate is a five-floor protocol: presentation floors, the answer-rate floor, the repeatability floor with stratification, and escalation to compilation, tests, static analysis, or a human judge whenever repeated runs, positional swaps, or bias-versus-no-bias runs disagree.",
+  "id": "five-floor-protocol",
+  "how": "new"
+ },
+ {
+  "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+  "kind": "evergreen",
+  "surface": "CodeJudgeBench",
+  "type": "Dataset",
+  "quote": "What those floors cannot see comes from the CodeJudgeBench audit: whether the judge emits a verdict at all, whether repeats agree, and how that agreement moves across difficulty.",
+  "id": "codejudgebench",
+  "how": "new"
+ },
+ {
   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
   "kind": "evergreen",
   "surface": "Code-level provenance check",
@@ -24489,6 +24570,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge",
+  "type": "Method",
+  "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+  "kind": "source-note",
+  "surface": "CodeGen",
+  "type": "Dataset",
+  "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+  "id": "codegen",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+  "kind": "source-note",
+  "surface": "CodeRepair",
+  "type": "Dataset",
+  "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+  "id": "coderepair",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+  "kind": "source-note",
+  "surface": "TestGen",
+  "type": "Dataset",
+  "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+  "id": "testgen",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+  "kind": "source-note",
+  "surface": "Qwen2.5-Coder-3B",
+  "type": "Tool",
+  "quote": "Qwen2.5-Coder-3B saturates on Sentiment/Refined at A and approaches floor at B",
+  "id": "qwen2.5-coder-3b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+  "kind": "source-note",
+  "surface": "Qwen3-4B",
+  "type": "Tool",
+  "quote": "Qwen3-4B shows TestGen hard-case drops under several biases",
+  "id": "qwen3-4b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+  "kind": "source-note",
+  "surface": "CR",
+  "type": "Metric",
+  "quote": "Qwen2.5-Coder-3B shows a baseline CR of 58.57 on CodeGen, 65.75 on CodeRepair, and 50.36 on TestGen (near-random), rising to roughly 86 under Sentiment.",
+  "id": "cr",
+  "how": "new"
+ },
+ {
   "note": "notes-on-breaking-claude-code-opus-5-auto-mode",
   "kind": "source-note",
   "surface": "auto mode",
@@ -42063,7 +42207,7 @@
   "type": "Method",
   "quote": "the orchestrator-subagent pattern puts one lead agent in charge",
   "id": "orchestrator-subagent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
@@ -42072,7 +42216,7 @@
   "type": "Method",
   "quote": "the shared-state pattern removes the intermediary",
   "id": "shared-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
@@ -42081,7 +42225,7 @@
   "type": "Method",
   "quote": "agent teams for sustained, multi-step work",
   "id": "agent-teams",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
@@ -42090,7 +42234,7 @@
   "type": "Method",
   "quote": "message bus for event-driven workflows that vary",
   "id": "message-bus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
@@ -42099,7 +42243,7 @@
   "type": "Concept",
   "quote": "The orchestrator becomes an information bottleneck.",
   "id": "information-bottleneck",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
@@ -42108,7 +42252,7 @@
   "type": "Concept",
   "quote": "Shared-state systems need first-class termination conditions.",
   "id": "first-class-termination-conditions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
@@ -42117,7 +42261,7 @@
   "type": "Concept",
   "quote": "Reactive loops, where agent A writes a finding",
   "id": "reactive-loops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
@@ -69315,7 +69459,7 @@
   "type": "Concept",
   "quote": "According to the unstructured dialogue note, open-ended natural-language exchange makes coordination emergent and flexible",
   "id": "unstructured-dialogue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
@@ -69333,7 +69477,7 @@
   "type": "Concept",
   "quote": "unless the design carries a termination condition up front, a time budget, a convergence threshold",
   "id": "termination-condition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
@@ -69342,7 +69486,7 @@
   "type": "Concept",
   "quote": "it pays with lossy handoffs on anything interdependent",
   "id": "lossy-handoffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",

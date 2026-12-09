@@ -1,0 +1,136 @@
+{
+ "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e639e9f309501017",
+ "extracted_at": "2026-12-09T03:18:50-05:00",
+ "prompt_tokens": 1562,
+ "completion_tokens": 3253,
+ "reasoning_tokens": 2191,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 249.8,
+ "completion_tokens_all": 15253,
+ "entities": [
+  {
+   "name": "Qwen",
+   "type": "Tool",
+   "quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs, while a code-specialized Qwen returns one on about 99%"
+  },
+  {
+   "name": "CodeGen",
+   "type": "Dataset",
+   "quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs, while a code-specialized Qwen returns one on about 99%"
+  },
+  {
+   "name": "TestGen",
+   "type": "Dataset",
+   "quote": "CodeRepair stays relatively stable, but TestGen spreads 25.36 to 88.12 across biases for a single judge"
+  },
+  {
+   "name": "CodeRepair",
+   "type": "Dataset",
+   "quote": "CodeRepair stays relatively stable, but TestGen spreads 25.36 to 88.12 across biases for a single judge"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy computed over the answered items hides the missing verdicts entirely"
+  },
+  {
+   "name": "consistency rate",
+   "type": "Metric",
+   "quote": "The gates that sit alongside the three presentation floors are answer rate (a well-formed structured verdict per item) and consistency rate"
+  },
+  {
+   "name": "anchoring failure",
+   "type": "Concept",
+   "quote": "The same repeatability gate surfaces a hidden anchoring failure: a judge with a 50.36 baseline consistency rate on TestGen posts a consistency rate of about 86 under a sentiment cue."
+  },
+  {
+   "name": "five-floor protocol",
+   "type": "Method",
+   "quote": "The audit that survives that gate is a five-floor protocol: presentation floors, the answer-rate floor, the repeatability floor with stratification, and escalation to compilation, tests, static analysis, or a human judge whenever repeated runs, positional swaps, or bias-versus-no-bias runs disagree."
+  },
+  {
+   "name": "CodeJudgeBench",
+   "type": "Dataset",
+   "quote": "What those floors cannot see comes from the CodeJudgeBench audit: whether the judge emits a verdict at all, whether repeats agree, and how that agreement moves across difficulty."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen",
+   "relation": "evaluated_on",
+   "target": "CodeGen",
+   "quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Qwen judging model performance on CodeGen inputs."
+  },
+  {
+   "source": "CodeRepair",
+   "relation": "contrasts_with",
+   "target": "TestGen",
+   "quote": "CodeRepair stays relatively stable, but TestGen spreads 25.36 to 88.12 across biases for a single judge",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stable CodeRepair with spreading TestGen."
+  },
+  {
+   "source": "TestGen",
+   "relation": "measured_by",
+   "target": "consistency rate",
+   "quote": "a judge with a 50.36 baseline consistency rate on TestGen posts a consistency rate of about 86 under a sentiment cue",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives consistency rate on TestGen as the measured metric."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "answer-rate",
+    "type": "Metric",
+    "quote": "The gates that sit alongside the three presentation floors are answer rate (a well-formed structured verdict per item) and consistency rate"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "answer-rate",
+    "relation": "contrasts_with",
+    "target": "accuracy",
+    "quote": "A code judge earns trust through answer-rate and repeatability checks, not accuracy alone."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "answer-rate",
+    "relation": "part_of",
+    "target": "five-floor protocol",
+    "quote": "The audit that survives that gate is a five-floor protocol: presentation floors, the answer-rate floor, the repeatability floor with stratification"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "anchoring failure",
+   "relation": "depends_on",
+   "target": "consistency rate",
+   "quote": "The same repeatability gate surfaces a hidden anchoring failure: a judge with a 50.36 baseline consistency rate on TestGen posts a consistency rate of about 86 under a sentiment cue.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions anchoring failure and consistency rate, but not dependence."
+  }
+ ]
+}

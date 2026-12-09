@@ -1,0 +1,119 @@
+{
+ "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "540ee3c80c15e6b2",
+ "extracted_at": "2026-12-09T03:16:20-05:00",
+ "prompt_tokens": 1929,
+ "completion_tokens": 3771,
+ "reasoning_tokens": 2790,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 102.7,
+ "completion_tokens_all": 3771,
+ "entities": [
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen"
+  },
+  {
+   "name": "CodeGen",
+   "type": "Dataset",
+   "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen"
+  },
+  {
+   "name": "CodeRepair",
+   "type": "Dataset",
+   "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen"
+  },
+  {
+   "name": "TestGen",
+   "type": "Dataset",
+   "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen"
+  },
+  {
+   "name": "Qwen2.5-Coder-3B",
+   "type": "Tool",
+   "quote": "Qwen2.5-Coder-3B saturates on Sentiment/Refined at A and approaches floor at B"
+  },
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "Qwen3-4B shows TestGen hard-case drops under several biases"
+  },
+  {
+   "name": "CR",
+   "type": "Metric",
+   "quote": "Qwen2.5-Coder-3B shows a baseline CR of 58.57 on CodeGen, 65.75 on CodeRepair, and 50.36 on TestGen (near-random), rising to roughly 86 under Sentiment."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-a-Judge",
+   "relation": "evaluated_on",
+   "target": "CodeGen",
+   "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+   "verifier": "supported",
+   "verifier_reason": "Quote says audit of LLM-as-a-Judge across CodeGen."
+  },
+  {
+   "source": "LLM-as-a-Judge",
+   "relation": "evaluated_on",
+   "target": "CodeRepair",
+   "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+   "verifier": "supported",
+   "verifier_reason": "Quote says audit across CodeRepair."
+  },
+  {
+   "source": "LLM-as-a-Judge",
+   "relation": "evaluated_on",
+   "target": "TestGen",
+   "quote": "An audit of LLM-as-a-Judge for software engineering across CodeGen, CodeRepair, and TestGen",
+   "verifier": "supported",
+   "verifier_reason": "Quote says audit across TestGen."
+  },
+  {
+   "source": "Qwen2.5-Coder-3B",
+   "relation": "measured_by",
+   "target": "CR",
+   "quote": "Qwen2.5-Coder-3B shows a baseline CR of 58.57 on CodeGen, 65.75 on CodeRepair, and 50.36 on TestGen (near-random), rising to roughly 86 under Sentiment.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Qwen2.5-Coder-3B baseline CR values."
+  },
+  {
+   "source": "Qwen2.5-Coder-3B",
+   "relation": "contrasts_with",
+   "target": "Qwen3-4B",
+   "quote": "Qwen2.5-Coder-3B returns a well-formed A/B verdict on ~99% of inputs; the generic Qwen3-4B only answers ~49% of CodeGen, ~42% of CodeRepair, and ~41% of TestGen (44.37% overall), otherwise generating free-form text until the context limit is reached.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Qwen2.5-Coder-3B with Qwen3-4B behavior."
+  },
+  {
+   "source": "CodeRepair",
+   "relation": "contrasts_with",
+   "target": "TestGen",
+   "quote": "CodeRepair is the most robust task, TestGen the most cue-sensitive",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets CodeRepair and TestGen against each other."
+  },
+  {
+   "source": "Qwen3-4B",
+   "relation": "evaluated_on",
+   "target": "TestGen",
+   "quote": "Qwen3-4B shows TestGen hard-case drops under several biases",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Qwen3-4B TestGen hard-case drops."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

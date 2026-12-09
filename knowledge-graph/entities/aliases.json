@@ -31267,6 +31267,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "codegen": {
+   "name": "CodeGen",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "testgen": {
+   "name": "TestGen",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coderepair": {
+   "name": "CodeRepair",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "consistency-rate": {
+   "name": "consistency rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchoring-failure": {
+   "name": "anchoring failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-floor-protocol": {
+   "name": "five-floor protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "codejudgebench": {
+   "name": "CodeJudgeBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen2.5-coder-3b": {
+   "name": "Qwen2.5-Coder-3B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cr": {
+   "name": "CR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -44712,6 +44766,26 @@
    "string": 0.786,
    "cosine": 0.841,
    "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CodeJudgeBench",
+   "b": "JudgeBench",
+   "b_id": "judgebench",
+   "string": 0.833,
+   "cosine": 0.819,
+   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen2.5-Coder-3B",
+   "b": "Qwen2.5-Coder-1.5B",
+   "b_id": "qwen2.5-coder-1.5b",
+   "string": 0.882,
+   "cosine": 0.938,
+   "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

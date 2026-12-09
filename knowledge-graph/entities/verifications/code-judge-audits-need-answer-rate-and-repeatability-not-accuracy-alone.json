@@ -1,0 +1,46 @@
+{
+ "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1003,
+ "completion_tokens": 826,
+ "reasoning_tokens": 664,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.0,
+ "completion_tokens_all": 826,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen",
+   "relation": "evaluated_on",
+   "target": "CodeGen",
+   "verdict": "supported",
+   "reason": "Quote reports Qwen judging model performance on CodeGen inputs."
+  },
+  {
+   "id": 1,
+   "source": "CodeRepair",
+   "relation": "contrasts_with",
+   "target": "TestGen",
+   "verdict": "supported",
+   "reason": "Quote contrasts stable CodeRepair with spreading TestGen."
+  },
+  {
+   "id": 2,
+   "source": "TestGen",
+   "relation": "measured_by",
+   "target": "consistency rate",
+   "verdict": "supported",
+   "reason": "Quote gives consistency rate on TestGen as the measured metric."
+  },
+  {
+   "id": 3,
+   "source": "anchoring failure",
+   "relation": "depends_on",
+   "target": "consistency rate",
+   "verdict": "co_mention",
+   "reason": "Quote mentions anchoring failure and consistency rate, but not dependence."
+  }
+ ]
+}
