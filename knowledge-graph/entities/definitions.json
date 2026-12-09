@@ -1031,21 +1031,22 @@
   },
   "abstention": {
    "evidence_quote": "questions whose correct behavior is abstention",
-   "generated_at": "2026-12-07T08:30:02-05:00",
-   "input_hash": "c24a23d467874aac",
+   "generated_at": "2026-12-08T19:28:18-05:00",
+   "input_hash": "e2d7a7b1434141e2",
    "model": "inkling-2-mini",
    "name": "abstention",
    "prompt_version": "d4",
    "source_notes": [
     "high-abstention-means-the-holdout-is-not-certifying-the-judge",
+    "notes-on-confidence-intervals-for-llm-eval-release-gates",
     "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
     "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",
     "notes-on-measuring-retrieval-quality-without-vanity-metrics"
    ],
-   "text": "Abstention is the decision to not answer or not retrieve, used as the correct behavior for insufficient-context questions and as a gate for releases.",
+   "text": "Abstention is the decision not to answer or retrieve, used as the correct behavior for insufficient or unsupported cases and as a routing signal alongside response, clarification, and review.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe abstention as correct behavior for insufficient-context questions and as a release gate."
+   "verifier_reason": "Passages describe abstention as not answering/retrieving, correct for insufficient or unsupported cases, and a routing option alongside response, clarification, and review."
   },
   "abstention-accuracy": {
    "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
@@ -4232,6 +4233,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages state analysis cluster size substantially impacts detection performance in reward-hack detection benchmarks."
   },
+  "analysis-plan": {
+   "generated_at": "2026-12-08T19:28:48-05:00",
+   "input_hash": "8f807eef052ddcf8",
+   "model": "inkling-2-mini",
+   "name": "Analysis plan",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "analyze": {
    "generated_at": "2026-12-05T10:32:03-05:00",
    "input_hash": "76b997227d51fcbd",
@@ -4384,6 +4399,21 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "annotation-uncertainty": {
+   "evidence_quote": "Grader and annotation uncertainty stays separate from sampling uncertainty.",
+   "generated_at": "2026-12-08T19:28:48-05:00",
+   "input_hash": "b442a3c6b5aaa6cd",
+   "model": "inkling-2-mini",
+   "name": "annotation uncertainty",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Annotation uncertainty is the uncertainty from human disagreement and model-grader error, kept separate from sampling uncertainty because the basic interval treats recorded scores as correct.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says annotation/grader uncertainty stays separate from sampling uncertainty because the basic interval treats recorded scores as correct."
   },
   "anomaly-detectors": {
    "generated_at": "2026-12-05T10:32:03-05:00",
@@ -11934,6 +11964,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage mentions Wilson or cluster-bootstrap confidence intervals, implying it is a method for confidence intervals."
   },
+  "cluster-identifiers": {
+   "evidence_quote": "Related turns and variants from one document are not independent units",
+   "generated_at": "2026-12-08T19:29:09-05:00",
+   "input_hash": "5e6ddc15c751b5c2",
+   "model": "inkling-2-mini",
+   "name": "Cluster identifiers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Cluster identifiers mark related turns and variants from one document as a group, so they are not treated as independent units.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states related turns/variants from one document are not independent units and that cluster identifiers keep a large conversation from narrowing intervals."
+  },
+  "cluster-level-resampling": {
+   "evidence_quote": "cluster-level resampling keep a large conversation from creating an artificially narrow interval",
+   "generated_at": "2026-12-08T19:29:09-05:00",
+   "input_hash": "1670be10862d2215",
+   "model": "inkling-2-mini",
+   "name": "Cluster-level resampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Cluster-level resampling is a resampling method that keeps a large conversation from creating an artificially narrow interval.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly pairs cluster-level resampling with keeping a large conversation from creating an artificially narrow interval."
+  },
   "cluster-robust-inference": {
    "generated_at": "2026-12-04T23:32:38-05:00",
    "input_hash": "a5a6d98efb1c07ef",
@@ -13663,6 +13723,35 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as model-agnostic routing that scores a cheaper candidate and escalates only when the score misses a threshold."
   },
+  "confidence-intervals": {
+   "evidence_quote": "Confidence intervals show whether the evaluation can distinguish a material regression, a meaningful improvement, or an unresolved region",
+   "generated_at": "2026-12-08T19:29:09-05:00",
+   "input_hash": "4b77c156c5298697",
+   "model": "inkling-2-mini",
+   "name": "Confidence Intervals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Confidence intervals show whether an evaluation can distinguish a material regression, a meaningful improvement, or an unresolved region.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states confidence intervals show whether the evaluation can distinguish a material regression, meaningful improvement, or unresolved region."
+  },
+  "confidence-intervals-for-llm-eval-release-gates": {
+   "generated_at": "2026-12-08T19:29:09-05:00",
+   "input_hash": "dc75fa6d2d4fc719",
+   "model": "inkling-2-mini",
+   "name": "Confidence Intervals for LLM Eval Release Gates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "confidence-loop": {
    "evidence_quote": "try the cheaper candidate, score it, escalate to the next candidate only if the score misses a threshold",
    "generated_at": "2026-12-04T20:15:08-05:00",
@@ -13799,6 +13888,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a harness configuration point that trims a large tool catalog before selection."
+  },
+  "confirmation-set": {
+   "evidence_quote": "reserve a fresh or tightly controlled confirmation set for the release claim",
+   "generated_at": "2026-12-08T19:29:26-05:00",
+   "input_hash": "e181eea907ba1192",
+   "model": "inkling-2-mini",
+   "name": "Confirmation set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sample-size-for-a-release-gate-follows-material-harm"
+   ],
+   "text": "A fresh or tightly controlled set reserved for the release claim, used instead of re-querying the same holdout while prompts are re-tuned.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states reserving a fresh or tightly controlled confirmation set for the release claim instead of re-querying the same holdout."
   },
   "confirmations": {
    "evidence_quote": "two consecutive negative verdicts (confirmations = 2) route the task to the frontier model going forward",
@@ -16374,6 +16478,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages give it in steps per question and state delegation efficiency is set by the longest subagent branch."
+  },
+  "critical-slices": {
+   "evidence_quote": "Critical slices get their own intervals and cannot hide inside a narrow top line.",
+   "generated_at": "2026-12-08T19:28:48-05:00",
+   "input_hash": "225b5bd977f5070a",
+   "model": "inkling-2-mini",
+   "name": "Critical slices",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates",
+    "sample-size-for-a-release-gate-follows-material-harm"
+   ],
+   "text": "Critical slices are predeclared slices tied to product risk that get their own estimate, interval, denominator, abstentions and integrity status, and cannot hide inside a narrow top line.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state predeclared product-risk slices get their own estimate, interval, denominator, abstentions and integrity status, not hidden in a narrow top line."
   },
   "criticality": {
    "evidence_quote": "Igor Yakushev allocates trials by criticality, 1-3 trials per task in the per-commit smoke suite and 5-10 trials on critical scenarios",
@@ -18994,6 +19114,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state zero-cost checks reading agent-unauthored state, catching malformed/empty/mistyped/repeated/placeholder outputs, stopping the agent for a stated reason, run before judge/review."
+  },
+  "deterministic-graders": {
+   "evidence_quote": "Deterministic graders handle exact properties",
+   "generated_at": "2026-12-08T19:29:26-05:00",
+   "input_hash": "eaa4d392f2810caa",
+   "model": "inkling-2-mini",
+   "name": "Deterministic graders",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Deterministic graders are graders that handle exact properties.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states deterministic graders handle exact properties."
   },
   "deterministic-guardrails": {
    "evidence_quote": "five deterministic guardrails (hermetic sandboxes, capability-disjoint roles, acceptance checks that outrank the Teacher, frozen holdouts, canary cases)",
@@ -23386,6 +23521,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states example-based tests have the agent make up its own succeeding examples from internal logic, reversed by property-based tests."
   },
+  "example-identity": {
+   "evidence_quote": "pair by example identity rather than row order",
+   "generated_at": "2026-12-08T19:29:26-05:00",
+   "input_hash": "013b678369b46a30",
+   "model": "inkling-2-mini",
+   "name": "Example identity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Example identity is the basis for pairing baseline and candidate evaluations, matching the same examples rather than rows by order.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says baseline and candidate must be paired by example identity, same examples rather than row order."
+  },
   "exchange-rate-discipline": {
    "evidence_quote": "The mechanism is an exchange-rate discipline. When the judge changes, the new ruler grades differently, not uniformly harder",
    "generated_at": "2026-12-08T07:21:13-05:00",
@@ -25805,6 +25955,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "fixed-trial-count": {
+   "evidence_quote": "not a fixed trial count",
+   "generated_at": "2026-12-08T19:29:26-05:00",
+   "input_hash": "219a302d9b048332",
+   "model": "inkling-2-mini",
+   "name": "fixed trial count",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sample-size-for-a-release-gate-follows-material-harm"
+   ],
+   "text": "A fixed trial count is not the binding input to a release gate; the binding input is the regression the decider cannot tolerate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the binding input is tolerated regression, not a fixed trial count."
   },
   "fixed-verifier": {
    "evidence_quote": "A fixed verifier silently goes stale as the actor, the harness state, and the task demands evolve",
@@ -30178,6 +30343,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the grader turns outputs into scores and must check final system state and trace, not the agent's final message."
   },
+  "grader-and-annotation-uncertainty": {
+   "candidate": "Grader and annotation uncertainty is the uncertainty from grader and annotation disagreement that a defensible release gate keeps separate from sampling uncertainty.",
+   "evidence_quote": "keeps grader and annotation uncertainty separate from sampling uncertainty",
+   "generated_at": "2026-12-08T19:29:42-05:00",
+   "input_hash": "cc34bc8fdaa66be0",
+   "model": "inkling-2-mini",
+   "name": "Grader and annotation uncertainty",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage only says a defensible gate keeps it separate from sampling uncertainty; it does not state the disagreement source."
+  },
+  "grader-bundle": {
+   "generated_at": "2026-12-08T19:29:42-05:00",
+   "input_hash": "f81249a58a4f6ea1",
+   "model": "inkling-2-mini",
+   "name": "Grader bundle",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "grader-call": {
    "evidence_quote": "The grader call is the test, and the CI gate is the agent loop that consumes its result",
    "generated_at": "2026-12-06T01:25:14-05:00",
@@ -30237,6 +30432,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly links grader noise to hidden unstated/erroneous checks behind clean public scores."
+  },
+  "grader-uncertainty": {
+   "evidence_quote": "model-grader and human-label disagreement stays a separate uncertainty source, calibrated by slice, not folded into the sampling interval",
+   "generated_at": "2026-12-08T19:29:42-05:00",
+   "input_hash": "eff33f303e1c1401",
+   "model": "inkling-2-mini",
+   "name": "Grader uncertainty",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sample-size-for-a-release-gate-follows-material-harm"
+   ],
+   "text": "Grader uncertainty is the uncertainty from model-grader and human-label disagreement, calibrated by slice and kept separate from the sampling interval.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as model-grader/human-label disagreement, calibrated by slice, kept separate from sampling interval."
   },
   "gradient-guided-dual-document-poisoning-attacks": {
    "evidence_quote": "The paper evaluates gradient-guided dual-document (sleeper-trigger) poisoning attacks against RAG systems",
@@ -33132,6 +33342,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages say human-audit agreement is a human-checked sample signal measuring correctness rather than change."
   },
+  "human-calibration": {
+   "evidence_quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration",
+   "generated_at": "2026-12-08T19:29:42-05:00",
+   "input_hash": "d02bec2e74ee03b5",
+   "model": "inkling-2-mini",
+   "name": "human calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Human calibration is the independent human calibration paired with narrow rubrics and frozen configurations for model graders.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states model graders use narrow rubrics, frozen configurations, and independent human calibration."
+  },
   "human-corrections": {
    "evidence_quote": "Human corrections must survive the boundary as explicit state transitions",
    "generated_at": "2026-12-05T14:34:34-05:00",
@@ -34410,19 +34635,20 @@
   },
   "inconclusive-rate": {
    "evidence_quote": "a rising inconclusive rate means the suite lacks power",
-   "generated_at": "2026-12-05T20:31:47-05:00",
-   "input_hash": "0db8bdd2211ff4a5",
+   "generated_at": "2026-12-08T19:28:18-05:00",
+   "input_hash": "a9a6643922ba46c6",
    "model": "inkling-2-mini",
    "name": "inconclusive rate",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
-    "repeated-paired-trials-beat-single-run-release-gates"
+    "repeated-paired-trials-beat-single-run-release-gates",
+    "sample-size-for-a-release-gate-follows-material-harm"
    ],
-   "text": "Inconclusive rate is a tracked measure of how often an eval gate returns inconclusive; a rising rate means the suite lacks power, the system became more variable, or the margin is tighter than the budget can support.",
+   "text": "Inconclusive rate is a tracked metric for release gates showing how often the gate cannot decide; a rising rate means the suite lacks power, the system became more variable, or the margin is tighter than the budget can support.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages track inconclusive rate over time and explain a rising rate as lack of power, more variability, or margin tighter than budget."
+   "verifier_reason": "Passages track inconclusive rate for release gates; a rising rate indicates insufficient power, more variability, or a margin tighter than budget."
   },
   "incorrect-answer-rate": {
    "evidence_quote": "Gemma's incorrect-answer rate jumps from 10.2% with no context to 66.1% with insufficient context",
@@ -38172,6 +38398,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage states leak detection must live at the decoder and gateway, not the conversation."
   },
+  "leakage": {
+   "evidence_quote": "Leakage must be controlled before precision is estimated",
+   "generated_at": "2026-12-08T19:30:08-05:00",
+   "input_hash": "1652cb2e0daef603",
+   "model": "inkling-2-mini",
+   "name": "Leakage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Leakage is an evaluation problem in which duplicates, shared sources, prompt-development records, fine-tuning data, retrieval content, or grader-calibration cases cross uses, so it must be controlled before precision is estimated.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says leakage must be controlled before precision is estimated and lists duplicates, shared sources, prompt-development records, fine-tuning data, retrieval content, and grader-calibration cases to check."
+  },
+  "leakage-control": {
+   "evidence_quote": "freeze the dataset, baseline, candidate, grader, and analysis plan, then reserve a fresh or tightly controlled confirmation set",
+   "generated_at": "2026-12-08T19:30:08-05:00",
+   "input_hash": "bd8bc3c7efe224ba",
+   "model": "inkling-2-mini",
+   "name": "Leakage control",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sample-size-for-a-release-gate-follows-material-harm"
+   ],
+   "text": "Leakage control is a method that freezes the dataset, baseline, candidate, grader, and analysis plan, then reserves a fresh or tightly controlled confirmation set for the release claim instead of re-querying the same holdout while prompts get re-tuned.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the exact definition: freeze dataset, baseline, candidate, grader, and analysis plan; reserve a fresh or tightly controlled confirmation set instead of re-querying the same holdout."
+  },
   "leaky-harness": {
    "evidence_quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
    "generated_at": "2026-12-08T06:24:09-05:00",
@@ -41141,6 +41397,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states under matched quality labels alone shift scores bidirectionally even without naming any model."
   },
+  "material-harm": {
+   "evidence_quote": "Sample size should be planned around material harm, not case counts",
+   "generated_at": "2026-12-08T19:30:08-05:00",
+   "input_hash": "f048448673113537",
+   "model": "inkling-2-mini",
+   "name": "Material harm",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Material harm is the harm that drives the decision, used to plan sample size and ask what regression size must be detectable in the slice that drives the decision, rather than planning around case counts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says sample size should be planned around material harm, not case counts, and asks what regression size must be detectable in the slice driving the decision."
+  },
   "math": {
    "evidence_quote": "FoT outperforms MCTSr at every MATH difficulty level",
    "generated_at": "2026-12-05T02:46:36-05:00",
@@ -43633,6 +43904,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "model-graders": {
+   "evidence_quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration",
+   "generated_at": "2026-12-08T19:30:08-05:00",
+   "input_hash": "a94effabf30bf33d",
+   "model": "inkling-2-mini",
+   "name": "model graders",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Model graders are graders that use narrow rubrics, frozen configurations, and independent human calibration, while deterministic graders handle exact properties.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states model graders use narrow rubrics, frozen configurations, and independent human calibration, while deterministic graders handle exact properties."
+  },
   "model-memory": {
    "evidence_quote": "the internal context state lived in model memory, not in the transcript",
    "generated_at": "2026-12-06T07:35:27-05:00",
@@ -45223,6 +45509,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states it lifts pass@1 while compressing explored solution space, lowering pass@10 and interaction rate."
   },
+  "narrow-rubrics": {
+   "evidence_quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
+   "generated_at": "2026-12-08T19:30:33-05:00",
+   "input_hash": "caa6365fc0da435a",
+   "model": "inkling-2-mini",
+   "name": "narrow rubrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Narrow rubrics are rubrics used by model graders, together with frozen configurations and independent human calibration.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states model graders use narrow rubrics with frozen configurations and independent human calibration."
+  },
   "native-ceiling": {
    "evidence_quote": "the portable core does not reach the native ceiling",
    "generated_at": "2026-12-05T08:38:40-05:00",
@@ -45850,6 +46151,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states they mutate state cumulatively, need idempotency key or are unsafe to retry, and unsure tools are treated as non-idempotent until proven otherwise."
+  },
+  "non-inferiority-margin": {
+   "evidence_quote": "Use an interval against a predeclared non-inferiority margin or minimum improvement",
+   "generated_at": "2026-12-08T19:30:33-05:00",
+   "input_hash": "39b8bd41ff07f5f2",
+   "model": "inkling-2-mini",
+   "name": "non-inferiority margin",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "A non-inferiority margin is a predeclared value against which an interval is used for an LLM eval release gate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to use an interval against a predeclared non-inferiority margin in LLM eval release-gate context."
   },
   "non-regression-gate": {
    "evidence_quote": "the non-regression gate is a compensation-layer regulator, not a fidelity judge.",
@@ -48677,19 +48993,20 @@
   },
   "paired-trials": {
    "evidence_quote": "the fix is paired trials and fresh state-bound receipts on the exact tree",
-   "generated_at": "2026-12-05T17:31:57-05:00",
-   "input_hash": "e90fd645982d1a50",
+   "generated_at": "2026-12-08T19:28:48-05:00",
+   "input_hash": "4a41012273879626",
    "model": "inkling-2-mini",
    "name": "paired trials",
    "prompt_version": "d4",
    "source_notes": [
     "fresh-state-bound-receipts-gate-release-not-green-tests",
-    "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run"
+    "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run",
+    "sample-size-for-a-release-gate-follows-material-harm"
    ],
-   "text": "Paired trials are a release-gate technique used with fresh state-bound receipts on the exact tree so a gate is not built on one green run.",
+   "text": "Paired trials are a release-gate technique used with fresh state-bound receipts on the exact tree so a gate does not rest on one green run.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state paired trials with fresh state-bound receipts on the exact tree fix gates built on one green run."
+   "verifier_reason": "Passages describe paired trials with fresh state-bound receipts on the exact tree as the fix so a gate does not rest on one green run."
   },
   "pairwise-accuracy": {
    "evidence_quote": "Pairwise accuracy exposes the gap that single-label F1 hides.",
@@ -50981,6 +51298,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "point-estimates": {
+   "evidence_quote": "Point estimates on LLM eval scores are not release evidence.",
+   "generated_at": "2026-12-08T19:30:33-05:00",
+   "input_hash": "0f88c949c08943db",
+   "model": "inkling-2-mini",
+   "name": "Point estimates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Point estimates are LLM eval scores that are estimates, not release evidence; they move when sampled cases, grader decisions, or execution randomness change.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines LLM eval scores as estimates, not release evidence, and notes they move with cases, graders, or randomness."
+  },
   "poisoned-corpus": {
    "evidence_quote": "citation verification alone cannot defend a poisoned corpus",
    "generated_at": "2026-12-04T19:39:41-05:00",
@@ -51587,24 +51919,24 @@
    "verifier_reason": "Passage matches the definition: free startup for predictable arrivals within expiry; gaps beyond 5-minute expiry cause re-creation work."
   },
   "precision": {
-   "evidence_quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
-   "generated_at": "2026-12-05T04:15:40-05:00",
-   "input_hash": "c7fbacde822e1289",
+   "evidence_quote": "over-flags, with a precision of only 54.84",
+   "generated_at": "2026-12-08T19:28:18-05:00",
+   "input_hash": "8e4c2eb19dec5843",
    "model": "inkling-2-mini",
    "name": "precision",
    "prompt_version": "d4",
    "source_notes": [
     "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade",
+    "notes-on-confidence-intervals-for-llm-eval-release-gates",
     "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
     "notes-on-effective-context-engineering-for-ai-agents",
     "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
-    "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment",
-    "notes-on-how-to-build-agent-evals-from-traces"
+    "notes-on-how-coding-agents-fail-their-users-a-large-scale-analysis-of-developer-agent-misalignment"
    ],
-   "text": "Precision is a metric used to score how often a flagged or predicted case is correct; it is reported for probes, judges, detectors, and localization, and is traded against recall.",
+   "text": "Precision is a metric used to score how much of what is flagged, kept, or grounded is correct, and is tracked alongside recall in evaluation and release decisions.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report precision for probes, judges, detectors, localization, and evidence filtering, and trade it against recall."
+   "verifier_reason": "Passages repeatedly use precision as a correctness measure for flagged, kept, or grounded outputs, alongside recall in evaluation and release decisions."
   },
   "precision-1": {
    "evidence_quote": "DAT beats fixed hybrid by roughly 5-7.5 points of Precision@1",
@@ -51635,6 +51967,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it decides which decisions the judge gates, only those within measured agreement precision."
+  },
+  "predeclared-critical-slices": {
+   "generated_at": "2026-12-08T19:30:33-05:00",
+   "input_hash": "9060bb0d53ce843b",
+   "model": "inkling-2-mini",
+   "name": "Predeclared critical slices",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "predefined-categories": {
    "evidence_quote": "Predefined categories can make you overlook unexpected failures",
@@ -57460,6 +57806,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state campaign findings, attack logs, and live failures become regression tests, guarding defenses and retraining so working cases do not regress."
   },
+  "regression-the-decider-cannot-tolerate": {
+   "evidence_quote": "The binding input to a release gate is the regression the decider cannot tolerate",
+   "generated_at": "2026-12-08T19:30:58-05:00",
+   "input_hash": "3ad46eeaa8b71a31",
+   "model": "inkling-2-mini",
+   "name": "regression the decider cannot tolerate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sample-size-for-a-release-gate-follows-material-harm"
+   ],
+   "text": "The regression the decider cannot tolerate is the unacceptable regression size that serves as the binding input to a release gate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is the binding input to a release gate, not a fixed trial count; tolerated harm/regression size is the relevant quantity."
+  },
   "regression-to-recovery-ratio": {
    "evidence_quote": "Net gain depends on the regression-to-recovery ratio.",
    "generated_at": "2026-12-05T14:42:42-05:00",
@@ -59961,6 +60322,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "row-order": {
+   "generated_at": "2026-12-08T19:30:58-05:00",
+   "input_hash": "4e28d8d886cfd4cb",
+   "model": "inkling-2-mini",
+   "name": "Row order",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "rrf": {
    "generated_at": "2026-12-05T20:41:38-05:00",
    "input_hash": "b646cfaccc73c361",
@@ -60497,6 +60872,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes the protocol: 100-200 real graded items, stratified across score range, humans grading blind with same rubric."
   },
+  "sample-size": {
+   "evidence_quote": "Sample size should be planned around material harm, not case counts",
+   "generated_at": "2026-12-08T19:30:58-05:00",
+   "input_hash": "f54b4e882f8864be",
+   "model": "inkling-2-mini",
+   "name": "Sample size",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Sample size is planned around material harm rather than case counts, so the slice that drives the decision can detect the required regression size.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says sample size should be planned around material harm, not case counts, to detect the required regression size in the decision-driving slice."
+  },
   "sampled-judging": {
    "evidence_quote": "Sampled judging gives a real quality number on live traffic.",
    "generated_at": "2026-12-06T08:20:21-05:00",
@@ -60526,6 +60916,48 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines the gap against sample-count/budget-matched baselines and states it is negative in every study reporting both."
+  },
+  "sampling-interval": {
+   "generated_at": "2026-12-08T19:30:58-05:00",
+   "input_hash": "5ab9db88b03291e7",
+   "model": "inkling-2-mini",
+   "name": "Sampling interval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sample-size-for-a-release-gate-follows-material-harm"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "sampling-uncertainty": {
+   "generated_at": "2026-12-08T19:31:17-05:00",
+   "input_hash": "622e27d5f73bc8c3",
+   "model": "inkling-2-mini",
+   "name": "Sampling uncertainty",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "sampling-variation": {
+   "generated_at": "2026-12-08T19:31:17-05:00",
+   "input_hash": "a3c3377a04166fc3",
+   "model": "inkling-2-mini",
+   "name": "Sampling variation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "sandbox": {
    "evidence_quote": "A sandbox must give isolation, determinism, resource caps, observability, and repeatability.",
@@ -62423,6 +62855,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages show sensitivity quantifying score drop under mistake injection and being estimated for a judge from a small human-labeled calibration dataset."
+  },
+  "sensitivity-analysis": {
+   "evidence_quote": "run sensitivity analysis that recomputes the candidate-baseline effect after plausible disputed labels are reversed",
+   "generated_at": "2026-12-08T19:31:17-05:00",
+   "input_hash": "08e5e8d902f72770",
+   "model": "inkling-2-mini",
+   "name": "sensitivity analysis",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-confidence-intervals-for-llm-eval-release-gates"
+   ],
+   "text": "Sensitivity analysis is a method that recomputes the candidate-baseline effect after plausible disputed labels are reversed.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as recomputing the candidate-baseline effect after plausible disputed labels are reversed."
   },
   "sensitivity-and-specificity": {
    "evidence_quote": "estimating the judge's sensitivity and specificity from a human-labeled calibration set",
@@ -77605,5 +78052,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T18:27:00-05:00"
+ "updated_at": "2026-12-08T19:31:28-05:00"
 }

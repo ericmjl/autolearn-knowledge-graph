@@ -366,7 +366,9 @@
   "abstention": {
    "name": "abstention",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "abstentions"
+   ],
    "status": "auto"
   },
   "holdout": {
@@ -30769,6 +30771,186 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "confidence-intervals": {
+   "name": "Confidence Intervals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-intervals-for-llm-eval-release-gates": {
+   "name": "Confidence Intervals for LLM Eval Release Gates",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-variation": {
+   "name": "Sampling variation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grader-bundle": {
+   "name": "Grader bundle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "analysis-plan": {
+   "name": "Analysis plan",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-uncertainty": {
+   "name": "Sampling uncertainty",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grader-and-annotation-uncertainty": {
+   "name": "Grader and annotation uncertainty",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "predeclared-critical-slices": {
+   "name": "Predeclared critical slices",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "point-estimates": {
+   "name": "Point estimates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cluster-level-resampling": {
+   "name": "Cluster-level resampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cluster-identifiers": {
+   "name": "Cluster identifiers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leakage": {
+   "name": "Leakage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "material-harm": {
+   "name": "Material harm",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sample-size": {
+   "name": "Sample size",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "example-identity": {
+   "name": "Example identity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "row-order": {
+   "name": "Row order",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "annotation-uncertainty": {
+   "name": "annotation uncertainty",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sensitivity-analysis": {
+   "name": "sensitivity analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "non-inferiority-margin": {
+   "name": "non-inferiority margin",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "critical-slices": {
+   "name": "Critical slices",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-graders": {
+   "name": "model graders",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-graders": {
+   "name": "Deterministic graders",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "narrow-rubrics": {
+   "name": "narrow rubrics",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-calibration": {
+   "name": "human calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-the-decider-cannot-tolerate": {
+   "name": "regression the decider cannot tolerate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-trial-count": {
+   "name": "fixed trial count",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leakage-control": {
+   "name": "Leakage control",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grader-uncertainty": {
+   "name": "Grader uncertainty",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-interval": {
+   "name": "Sampling interval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confirmation-set": {
+   "name": "Confirmation set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -43934,6 +44116,86 @@
    "string": 0.769,
    "cosine": 0.821,
    "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sampling uncertainty",
+   "b": "Uncertainty",
+   "b_id": "uncertainty",
+   "string": 0.71,
+   "cosine": 0.863,
+   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "annotation uncertainty",
+   "b": "Grader and annotation uncertainty",
+   "b_id": "grader-and-annotation-uncertainty",
+   "string": 0.8,
+   "cosine": 0.881,
+   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Deterministic graders",
+   "b": "deterministic gates",
+   "b_id": "deterministic-gates",
+   "string": 0.895,
+   "cosine": 0.796,
+   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "narrow rubrics",
+   "b": "binary rubrics",
+   "b_id": "binary-rubrics",
+   "string": 0.769,
+   "cosine": 0.814,
+   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human calibration",
+   "b": "blinded human calibration",
+   "b_id": "blinded-human-calibration",
+   "string": 0.81,
+   "cosine": 0.861,
+   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Leakage control",
+   "b": "egress control",
+   "b_id": "egress-control",
+   "string": 0.759,
+   "cosine": 0.777,
+   "note": "sample-size-for-a-release-gate-follows-material-harm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Grader uncertainty",
+   "b": "Uncertainty",
+   "b_id": "uncertainty",
+   "string": 0.759,
+   "cosine": 0.791,
+   "note": "sample-size-for-a-release-gate-follows-material-harm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Confirmation set",
+   "b": "confirmations",
+   "b_id": "confirmations",
+   "string": 0.857,
+   "cosine": 0.851,
+   "note": "sample-size-for-a-release-gate-follows-material-harm",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

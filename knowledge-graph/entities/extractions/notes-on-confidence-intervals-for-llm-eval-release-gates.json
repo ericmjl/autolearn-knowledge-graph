@@ -1,0 +1,282 @@
+{
+ "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "8ebe2ebec7946a4b",
+ "extracted_at": "2026-12-08T19:16:50-05:00",
+ "seconds": 546.0,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10805,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Confidence Intervals",
+   "type": "Concept",
+   "quote": "Confidence Intervals for LLM Eval Release Gates"
+  },
+  {
+   "name": "Confidence Intervals for LLM Eval Release Gates",
+   "type": "Paper",
+   "quote": "# Notes on: Confidence Intervals for LLM Eval Release Gates"
+  },
+  {
+   "name": "Release gate",
+   "type": "Concept",
+   "quote": "A release gate compares point estimates only and turns ordinary sampling variation into false confidence."
+  },
+  {
+   "name": "Sampling variation",
+   "type": "Concept",
+   "quote": "A release gate compares point estimates only and turns ordinary sampling variation into false confidence."
+  },
+  {
+   "name": "Grader bundle",
+   "type": "Concept",
+   "quote": "binds each run to a frozen dataset, candidate, baseline, grader bundle, and analysis plan"
+  },
+  {
+   "name": "Analysis plan",
+   "type": "Concept",
+   "quote": "binds each run to a frozen dataset, candidate, baseline, grader bundle, and analysis plan"
+  },
+  {
+   "name": "Sampling uncertainty",
+   "type": "Concept",
+   "quote": "keeps grader and annotation uncertainty separate from sampling uncertainty"
+  },
+  {
+   "name": "Grader and annotation uncertainty",
+   "type": "Concept",
+   "quote": "keeps grader and annotation uncertainty separate from sampling uncertainty"
+  },
+  {
+   "name": "Predeclared critical slices",
+   "type": "Concept",
+   "quote": "protects predeclared critical slices"
+  },
+  {
+   "name": "Point estimates",
+   "type": "Concept",
+   "quote": "Point estimates on LLM eval scores are not release evidence"
+  },
+  {
+   "name": "Cluster-level resampling",
+   "type": "Method",
+   "quote": "cluster identifiers and cluster-level resampling keep a large conversation from creating an artificially narrow interval"
+  },
+  {
+   "name": "Cluster identifiers",
+   "type": "Concept",
+   "quote": "cluster identifiers and cluster-level resampling keep a large conversation from creating an artificially narrow interval"
+  },
+  {
+   "name": "Leakage",
+   "type": "Concept",
+   "quote": "Leakage must be controlled before precision is estimated"
+  },
+  {
+   "name": "Precision",
+   "type": "Metric",
+   "quote": "Leakage must be controlled before precision is estimated"
+  },
+  {
+   "name": "Material harm",
+   "type": "Concept",
+   "quote": "Sample size should be planned around material harm, not case counts"
+  },
+  {
+   "name": "Sample size",
+   "type": "Concept",
+   "quote": "Sample size should be planned around material harm, not case counts"
+  },
+  {
+   "name": "Example identity",
+   "type": "Concept",
+   "quote": "pair by example identity rather than row order"
+  },
+  {
+   "name": "Row order",
+   "type": "Concept",
+   "quote": "pair by example identity rather than row order"
+  },
+  {
+   "name": "annotation uncertainty",
+   "type": "Concept",
+   "quote": "Grader and annotation uncertainty stays separate from sampling uncertainty."
+  },
+  {
+   "name": "sensitivity analysis",
+   "type": "Method",
+   "quote": "run sensitivity analysis that recomputes the candidate-baseline effect after plausible disputed labels are reversed."
+  },
+  {
+   "name": "non-inferiority margin",
+   "type": "Concept",
+   "quote": "Use an interval against a predeclared non-inferiority margin or minimum improvement"
+  },
+  {
+   "name": "Critical slices",
+   "type": "Concept",
+   "quote": "Critical slices get their own intervals and cannot hide inside a narrow top line."
+  },
+  {
+   "name": "abstentions",
+   "type": "Concept",
+   "quote": "preserve abstentions"
+  },
+  {
+   "name": "model graders",
+   "type": "Tool",
+   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration."
+  },
+  {
+   "name": "Deterministic graders",
+   "type": "Tool",
+   "quote": "Deterministic graders handle exact properties"
+  },
+  {
+   "name": "narrow rubrics",
+   "type": "Method",
+   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration."
+  },
+  {
+   "name": "human calibration",
+   "type": "Method",
+   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Grader and annotation uncertainty",
+   "relation": "contrasts_with",
+   "target": "Sampling uncertainty",
+   "quote": "keeps grader and annotation uncertainty separate from sampling uncertainty",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly keeps grader/annotation uncertainty separate from sampling uncertainty."
+  },
+  {
+   "source": "Sample size",
+   "relation": "depends_on",
+   "target": "Material harm",
+   "quote": "Sample size should be planned around material harm, not case counts",
+   "verifier": "supported",
+   "verifier_reason": "Sample size should be planned around material harm."
+  },
+  {
+   "source": "Precision",
+   "relation": "depends_on",
+   "target": "Leakage",
+   "quote": "Leakage must be controlled before precision is estimated",
+   "verifier": "supported",
+   "verifier_reason": "Leakage must be controlled before precision is estimated."
+  },
+  {
+   "source": "Example identity",
+   "relation": "contrasts_with",
+   "target": "Row order",
+   "quote": "pair by example identity rather than row order",
+   "verifier": "supported",
+   "verifier_reason": "Pairing by example identity rather than row order contrasts them."
+  },
+  {
+   "source": "annotation uncertainty",
+   "relation": "contrasts_with",
+   "target": "Sampling uncertainty",
+   "quote": "Grader and annotation uncertainty stays separate from sampling uncertainty.",
+   "verifier": "supported",
+   "verifier_reason": "Annotation uncertainty is kept separate from sampling uncertainty."
+  },
+  {
+   "source": "model graders",
+   "relation": "uses",
+   "target": "narrow rubrics",
+   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states model graders use narrow rubrics.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "model graders",
+   "relation": "uses",
+   "target": "human calibration",
+   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states model graders use independent human calibration.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Deterministic graders",
+   "relation": "contrasts_with",
+   "target": "model graders",
+   "quote": "Deterministic graders handle exact properties; model graders use narrow rubrics, frozen configurations, and independent human calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic and model graders are set against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "qabattle",
+    "type": "Organization",
+    "quote": "<https://qabattle.com/blog/confidence-intervals-llm-eval-release-gates>"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Transformations",
+    "type": "Concept",
+    "quote": "Ten transformations from one source case do not count as ten unrelated users for statistical precision"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Unrelated users",
+    "type": "Concept",
+    "quote": "Ten transformations from one source case do not count as ten unrelated users for statistical precision"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Transformations",
+    "relation": "contrasts_with",
+    "target": "Unrelated users",
+    "quote": "Ten transformations from one source case do not count as ten unrelated users for statistical precision"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Precision",
+   "from": "Concept",
+   "to": "Metric"
+  }
+ ],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Cluster-level resampling",
+   "relation": "uses",
+   "target": "Cluster identifiers",
+   "quote": "cluster identifiers and cluster-level resampling keep a large conversation from creating an artificially narrow interval",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned together, but no use relation is asserted."
+  }
+ ]
+}

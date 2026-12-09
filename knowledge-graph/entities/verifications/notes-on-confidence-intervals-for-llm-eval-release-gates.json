@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1116,
+ "completion_tokens": 1098,
+ "reasoning_tokens": 768,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.5,
+ "completion_tokens_all": 1098,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Grader and annotation uncertainty",
+   "relation": "contrasts_with",
+   "target": "Sampling uncertainty",
+   "verdict": "supported",
+   "reason": "Quote explicitly keeps grader/annotation uncertainty separate from sampling uncertainty."
+  },
+  {
+   "id": 1,
+   "source": "Cluster-level resampling",
+   "relation": "uses",
+   "target": "Cluster identifiers",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned together, but no use relation is asserted."
+  },
+  {
+   "id": 2,
+   "source": "Sample size",
+   "relation": "depends_on",
+   "target": "Material harm",
+   "verdict": "supported",
+   "reason": "Sample size should be planned around material harm."
+  },
+  {
+   "id": 3,
+   "source": "Precision",
+   "relation": "depends_on",
+   "target": "Leakage",
+   "verdict": "supported",
+   "reason": "Leakage must be controlled before precision is estimated."
+  },
+  {
+   "id": 4,
+   "source": "Example identity",
+   "relation": "contrasts_with",
+   "target": "Row order",
+   "verdict": "supported",
+   "reason": "Pairing by example identity rather than row order contrasts them."
+  },
+  {
+   "id": 5,
+   "source": "annotation uncertainty",
+   "relation": "contrasts_with",
+   "target": "Sampling uncertainty",
+   "verdict": "supported",
+   "reason": "Annotation uncertainty is kept separate from sampling uncertainty."
+  },
+  {
+   "id": 6,
+   "source": "model graders",
+   "relation": "uses",
+   "target": "narrow rubrics",
+   "verdict": "supported",
+   "reason": "Quote states model graders use narrow rubrics."
+  },
+  {
+   "id": 7,
+   "source": "model graders",
+   "relation": "uses",
+   "target": "human calibration",
+   "verdict": "supported",
+   "reason": "Quote states model graders use independent human calibration."
+  },
+  {
+   "id": 8,
+   "source": "Deterministic graders",
+   "relation": "contrasts_with",
+   "target": "model graders",
+   "verdict": "supported",
+   "reason": "Deterministic and model graders are set against each other."
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "note": "sample-size-for-a-release-gate-follows-material-harm",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dba92ab288bceecc",
+ "extracted_at": "2026-12-08T19:12:53-05:00",
+ "prompt_tokens": 1414,
+ "completion_tokens": 4957,
+ "reasoning_tokens": 4090,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 311.8,
+ "completion_tokens_all": 16957,
+ "entities": [
+  {
+   "name": "Release gate",
+   "type": "Concept",
+   "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count."
+  },
+  {
+   "name": "regression the decider cannot tolerate",
+   "type": "Concept",
+   "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count."
+  },
+  {
+   "name": "fixed trial count",
+   "type": "Concept",
+   "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count."
+  },
+  {
+   "name": "Paired trials",
+   "type": "Method",
+   "quote": "Paired trials, a practical regression margin, a bounded inconclusive policy, and a tracked inconclusive rate make up the discipline of the paired-trials note."
+  },
+  {
+   "name": "Leakage control",
+   "type": "Method",
+   "quote": "Leakage control: freeze the dataset, baseline, candidate, grader, and analysis plan, then reserve a fresh or tightly controlled confirmation set for the release claim instead of re-querying the same holdout while prompts get re-tuned."
+  },
+  {
+   "name": "Grader uncertainty",
+   "type": "Concept",
+   "quote": "Grader uncertainty: model-grader and human-label disagreement stays a separate uncertainty source, calibrated by slice, not folded into the sampling interval."
+  },
+  {
+   "name": "Critical slices",
+   "type": "Concept",
+   "quote": "Critical slices: report estimate, interval, denominator, abstentions, and integrity status per predeclared slice, because a wide interval on the top line and a confirmed event on a critical slice both mean review, never a pass."
+  },
+  {
+   "name": "Inconclusive rate",
+   "type": "Metric",
+   "quote": "a tracked inconclusive rate make up the discipline of the paired-trials note"
+  },
+  {
+   "name": "Sampling interval",
+   "type": "Concept",
+   "quote": "not folded into the sampling interval"
+  },
+  {
+   "name": "Confirmation set",
+   "type": "Concept",
+   "quote": "reserve a fresh or tightly controlled confirmation set for the release claim"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Release gate",
+   "relation": "depends_on",
+   "target": "regression the decider cannot tolerate",
+   "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the regression is the binding input to the release gate."
+  },
+  {
+   "source": "Grader uncertainty",
+   "relation": "contrasts_with",
+   "target": "Sampling interval",
+   "quote": "Grader uncertainty: model-grader and human-label disagreement stays a separate uncertainty source, calibrated by slice, not folded into the sampling interval.",
+   "verifier": "supported",
+   "verifier_reason": "Grader uncertainty is kept separate, not folded into sampling interval."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Release gate",
+   "relation": "contrasts_with",
+   "target": "fixed trial count",
+   "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count.",
+   "verifier": "co_mention",
+   "verifier_reason": "Contrast is between regression and fixed trial count, not release gate itself."
+  },
+  {
+   "source": "Leakage control",
+   "relation": "depends_on",
+   "target": "Confirmation set",
+   "quote": "Leakage control: freeze the dataset, baseline, candidate, grader, and analysis plan, then reserve a fresh or tightly controlled confirmation set for the release claim",
+   "verifier": "co_mention",
+   "verifier_reason": "Confirmation set is reserved for release claim, not stated as needed by leakage control."
+  }
+ ]
+}

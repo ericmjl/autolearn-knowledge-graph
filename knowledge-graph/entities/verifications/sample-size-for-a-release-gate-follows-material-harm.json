@@ -1,0 +1,46 @@
+{
+ "note": "sample-size-for-a-release-gate-follows-material-harm",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1009,
+ "completion_tokens": 772,
+ "reasoning_tokens": 602,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.3,
+ "completion_tokens_all": 772,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Release gate",
+   "relation": "depends_on",
+   "target": "regression the decider cannot tolerate",
+   "verdict": "supported",
+   "reason": "Quote states the regression is the binding input to the release gate."
+  },
+  {
+   "id": 1,
+   "source": "Release gate",
+   "relation": "contrasts_with",
+   "target": "fixed trial count",
+   "verdict": "co_mention",
+   "reason": "Contrast is between regression and fixed trial count, not release gate itself."
+  },
+  {
+   "id": 2,
+   "source": "Grader uncertainty",
+   "relation": "contrasts_with",
+   "target": "Sampling interval",
+   "verdict": "supported",
+   "reason": "Grader uncertainty is kept separate, not folded into sampling interval."
+  },
+  {
+   "id": 3,
+   "source": "Leakage control",
+   "relation": "depends_on",
+   "target": "Confirmation set",
+   "verdict": "co_mention",
+   "reason": "Confirmation set is reserved for release claim, not stated as needed by leakage control."
+  }
+ ]
+}

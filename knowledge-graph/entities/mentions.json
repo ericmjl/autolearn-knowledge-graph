@@ -19239,7 +19239,7 @@
   "type": "Tool",
   "quote": "ext, a safe self-improving agent harness inspired by eBPF",
   "id": "ext",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-harnesses-need-their-ebpf",
@@ -19248,7 +19248,7 @@
   "type": "Tool",
   "quote": "asks Z3 whether any valid input violates a rule",
   "id": "z3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-harnesses-need-their-ebpf",
@@ -19293,7 +19293,7 @@
   "type": "Metric",
   "quote": "long-horizon success from 92% to 100%",
   "id": "long-horizon-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-harnesses-need-their-ebpf",
@@ -19302,7 +19302,7 @@
   "type": "Dataset",
   "quote": "multi-hop research QA full success from 33% to 53%",
   "id": "multi-hop-research-qa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-harnesses-need-their-ebpf",
@@ -19311,7 +19311,7 @@
   "type": "Metric",
   "quote": "Opus coding solves from 14/27 to 22/27",
   "id": "opus-coding-solves",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-harnesses-need-their-ebpf",
@@ -26926,6 +26926,249 @@
   "quote": "plus LLM summarization",
   "id": "llm-summarization",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Confidence Intervals",
+  "type": "Concept",
+  "quote": "Confidence Intervals for LLM Eval Release Gates",
+  "id": "confidence-intervals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Confidence Intervals for LLM Eval Release Gates",
+  "type": "Paper",
+  "quote": "# Notes on: Confidence Intervals for LLM Eval Release Gates",
+  "id": "confidence-intervals-for-llm-eval-release-gates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Release gate",
+  "type": "Concept",
+  "quote": "A release gate compares point estimates only and turns ordinary sampling variation into false confidence.",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Sampling variation",
+  "type": "Concept",
+  "quote": "A release gate compares point estimates only and turns ordinary sampling variation into false confidence.",
+  "id": "sampling-variation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Grader bundle",
+  "type": "Concept",
+  "quote": "binds each run to a frozen dataset, candidate, baseline, grader bundle, and analysis plan",
+  "id": "grader-bundle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Analysis plan",
+  "type": "Concept",
+  "quote": "binds each run to a frozen dataset, candidate, baseline, grader bundle, and analysis plan",
+  "id": "analysis-plan",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Sampling uncertainty",
+  "type": "Concept",
+  "quote": "keeps grader and annotation uncertainty separate from sampling uncertainty",
+  "id": "sampling-uncertainty",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Grader and annotation uncertainty",
+  "type": "Concept",
+  "quote": "keeps grader and annotation uncertainty separate from sampling uncertainty",
+  "id": "grader-and-annotation-uncertainty",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Predeclared critical slices",
+  "type": "Concept",
+  "quote": "protects predeclared critical slices",
+  "id": "predeclared-critical-slices",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Point estimates",
+  "type": "Concept",
+  "quote": "Point estimates on LLM eval scores are not release evidence",
+  "id": "point-estimates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Cluster-level resampling",
+  "type": "Method",
+  "quote": "cluster identifiers and cluster-level resampling keep a large conversation from creating an artificially narrow interval",
+  "id": "cluster-level-resampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Cluster identifiers",
+  "type": "Concept",
+  "quote": "cluster identifiers and cluster-level resampling keep a large conversation from creating an artificially narrow interval",
+  "id": "cluster-identifiers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Leakage",
+  "type": "Concept",
+  "quote": "Leakage must be controlled before precision is estimated",
+  "id": "leakage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Precision",
+  "type": "Metric",
+  "quote": "Leakage must be controlled before precision is estimated",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Material harm",
+  "type": "Concept",
+  "quote": "Sample size should be planned around material harm, not case counts",
+  "id": "material-harm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Sample size",
+  "type": "Concept",
+  "quote": "Sample size should be planned around material harm, not case counts",
+  "id": "sample-size",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Example identity",
+  "type": "Concept",
+  "quote": "pair by example identity rather than row order",
+  "id": "example-identity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Row order",
+  "type": "Concept",
+  "quote": "pair by example identity rather than row order",
+  "id": "row-order",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "annotation uncertainty",
+  "type": "Concept",
+  "quote": "Grader and annotation uncertainty stays separate from sampling uncertainty.",
+  "id": "annotation-uncertainty",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "sensitivity analysis",
+  "type": "Method",
+  "quote": "run sensitivity analysis that recomputes the candidate-baseline effect after plausible disputed labels are reversed.",
+  "id": "sensitivity-analysis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "non-inferiority margin",
+  "type": "Concept",
+  "quote": "Use an interval against a predeclared non-inferiority margin or minimum improvement",
+  "id": "non-inferiority-margin",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Critical slices",
+  "type": "Concept",
+  "quote": "Critical slices get their own intervals and cannot hide inside a narrow top line.",
+  "id": "critical-slices",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "abstentions",
+  "type": "Concept",
+  "quote": "preserve abstentions",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "model graders",
+  "type": "Tool",
+  "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
+  "id": "model-graders",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "Deterministic graders",
+  "type": "Tool",
+  "quote": "Deterministic graders handle exact properties",
+  "id": "deterministic-graders",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "narrow rubrics",
+  "type": "Method",
+  "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
+  "id": "narrow-rubrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+  "kind": "source-note",
+  "surface": "human calibration",
+  "type": "Method",
+  "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
+  "id": "human-calibration",
+  "how": "new"
  },
  {
   "note": "notes-on-confidence-thresholds-for-model-escalation-routing",
@@ -59127,7 +59370,7 @@
   "type": "Tool",
   "quote": "a Z3 verifier proves each policy",
   "id": "z3-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
@@ -59136,7 +59379,7 @@
   "type": "Method",
   "quote": "the agent writes only narrow typed-hook policies in a restricted DSL",
   "id": "typed-hook-policies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
@@ -59145,7 +59388,7 @@
   "type": "Tool",
   "quote": "the agent writes only narrow typed-hook policies in a restricted DSL",
   "id": "restricted-dsl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
@@ -59154,7 +59397,7 @@
   "type": "Method",
   "quote": "yet naive pinning still lifts to 17%",
   "id": "naive-pinning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
@@ -59163,7 +59406,7 @@
   "type": "Method",
   "quote": "provenance hardening only halves the residual to 10%",
   "id": "provenance-hardening",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
@@ -59181,7 +59424,7 @@
   "type": "Tool",
   "quote": "host-side logs across 556 runs",
   "id": "host-side-logs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
@@ -59190,7 +59433,7 @@
   "type": "Concept",
   "quote": "add the missing enforcement layer: host-side logs",
   "id": "enforcement-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
@@ -59199,7 +59442,7 @@
   "type": "Concept",
   "quote": "route every execution decision through a verified harness-side interface rather than through prompt text",
   "id": "verified-harness-side-interface",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
@@ -59208,7 +59451,7 @@
   "type": "Concept",
   "quote": "route every execution decision through a verified harness-side interface rather than through prompt text",
   "id": "prompt-text",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",
@@ -64042,6 +64285,96 @@
   "quote": "According to the lethal-trifecta source, architectural separation of private data, untrusted content, and external communication is needed",
   "id": "lethal-trifecta",
   "how": "alias"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "Release gate",
+  "type": "Concept",
+  "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count.",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "regression the decider cannot tolerate",
+  "type": "Concept",
+  "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count.",
+  "id": "regression-the-decider-cannot-tolerate",
+  "how": "new"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "fixed trial count",
+  "type": "Concept",
+  "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count.",
+  "id": "fixed-trial-count",
+  "how": "new"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "Paired trials",
+  "type": "Method",
+  "quote": "Paired trials, a practical regression margin, a bounded inconclusive policy, and a tracked inconclusive rate make up the discipline of the paired-trials note.",
+  "id": "paired-trials",
+  "how": "alias"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "Leakage control",
+  "type": "Method",
+  "quote": "Leakage control: freeze the dataset, baseline, candidate, grader, and analysis plan, then reserve a fresh or tightly controlled confirmation set for the release claim instead of re-querying the same holdout while prompts get re-tuned.",
+  "id": "leakage-control",
+  "how": "new"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "Grader uncertainty",
+  "type": "Concept",
+  "quote": "Grader uncertainty: model-grader and human-label disagreement stays a separate uncertainty source, calibrated by slice, not folded into the sampling interval.",
+  "id": "grader-uncertainty",
+  "how": "new"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "Critical slices",
+  "type": "Concept",
+  "quote": "Critical slices: report estimate, interval, denominator, abstentions, and integrity status per predeclared slice, because a wide interval on the top line and a confirmed event on a critical slice both mean review, never a pass.",
+  "id": "critical-slices",
+  "how": "alias"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "Inconclusive rate",
+  "type": "Metric",
+  "quote": "a tracked inconclusive rate make up the discipline of the paired-trials note",
+  "id": "inconclusive-rate",
+  "how": "alias"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "Sampling interval",
+  "type": "Concept",
+  "quote": "not folded into the sampling interval",
+  "id": "sampling-interval",
+  "how": "new"
+ },
+ {
+  "note": "sample-size-for-a-release-gate-follows-material-harm",
+  "kind": "evergreen",
+  "surface": "Confirmation set",
+  "type": "Concept",
+  "quote": "reserve a fresh or tightly controlled confirmation set for the release claim",
+  "id": "confirmation-set",
+  "how": "new"
  },
  {
   "note": "scale-sets-the-wiki-versus-rag-crossover",
