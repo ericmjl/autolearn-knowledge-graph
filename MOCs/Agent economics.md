@@ -18,6 +18,7 @@
 - [[notes-on-a-token-is-not-a-unit-of-work|A token is not a unit of work]]
 - [[notes-on-llm-model-routing-cost-optimization-without-the-quality-hit|LLM Model Routing: Cost Optimization Without the Quality Hit]]
 - [[notes-on-harness-affects-cost-more-than-correctness|Harness affects cost more than correctness]]
+- [[notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by|My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps — Enforced by Hooks, Not Dashboards]]
 
 ## Notes
 

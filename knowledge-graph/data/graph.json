@@ -21901,6 +21901,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sample-size-for-a-release-gate-follows-material-harm.md"
+    },
+    {
+      "id": "raw-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "type": "RawArticle",
+      "label": "My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps \u2014 Enforced by Hooks, Not Dashboards",
+      "title": "My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps \u2014 Enforced by Hooks, Not Dashboards",
+      "url": "https://dev.to/haoli/my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by-hooks-not-9e0",
+      "hash_sha256": "ae3e4662c03cf287",
+      "fetched_at": "2026-12-09T01:02:31Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by.md",
+      "created_at": "2026-12-09T01:06:30Z"
+    },
+    {
+      "id": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "type": "SourceNote",
+      "label": "Notes on: My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps \u2014 Enforced by Hooks, Not Dashboards",
+      "title": "Notes on: My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps \u2014 Enforced by Hooks, Not Dashboards",
+      "raw": "my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "url": "https://dev.to/haoli/my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by-hooks-not-9e0",
+      "created_at": "2026-12-09T01:03:14Z",
+      "updated_at": "2026-12-09T01:03:14Z",
+      "path": "source-notes/notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by.md"
     }
   ],
   "edges": [
@@ -33359,6 +33383,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "raw-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
       "target": "raw-naive-retries-are-quietly-wrecking-your-production-agent"
     },
@@ -39651,6 +39680,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
