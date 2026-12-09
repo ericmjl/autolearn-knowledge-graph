@@ -21852,6 +21852,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/pinning-in-context-constraints-is-necessary-but-not-sufficient.md"
+    },
+    {
+      "id": "raw-confidence-intervals-for-llm-eval-release-gates",
+      "type": "RawArticle",
+      "label": "Confidence Intervals for LLM Eval Release Gates",
+      "title": "Confidence Intervals for LLM Eval Release Gates",
+      "url": "https://qabattle.com/blog/confidence-intervals-llm-eval-release-gates",
+      "hash_sha256": "469f618077e42e5e",
+      "fetched_at": "2026-12-09T00:01:40Z",
+      "fetch_status": "ok",
+      "domain": "qabattle.com",
+      "path": "raw/confidence-intervals-for-llm-eval-release-gates.md",
+      "created_at": "2026-12-09T00:07:27Z"
+    },
+    {
+      "id": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+      "type": "SourceNote",
+      "label": "Notes on: Confidence Intervals for LLM Eval Release Gates",
+      "title": "Notes on: Confidence Intervals for LLM Eval Release Gates",
+      "raw": "confidence-intervals-for-llm-eval-release-gates",
+      "url": "https://qabattle.com/blog/confidence-intervals-llm-eval-release-gates",
+      "created_at": "2026-12-09T00:02:26Z",
+      "updated_at": "2026-12-09T00:02:26Z",
+      "path": "source-notes/notes-on-confidence-intervals-for-llm-eval-release-gates.md"
+    },
+    {
+      "id": "sample-size-for-a-release-gate-follows-material-harm",
+      "type": "EvergreenNote",
+      "label": "Sample size for a release gate follows material harm",
+      "title": "Sample size for a release gate follows material harm",
+      "slug": "sample-size-for-a-release-gate-follows-material-harm",
+      "inputs": [
+        "notes-on-confidence-intervals-for-llm-eval-release-gates",
+        "repeated-paired-trials-beat-single-run-release-gates"
+      ],
+      "provenance_urls": [
+        "https://qabattle.com/blog/confidence-intervals-llm-eval-release-gates",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-09T00:06:28Z",
+      "updated_at": "2026-12-09T00:06:28Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sample-size-for-a-release-gate-follows-material-harm.md"
     }
   ],
   "edges": [
@@ -32120,6 +32169,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-harnesses-need-their-ebpf",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-harnesses-need-their-ebpf",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32548,6 +32611,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-compaction",
       "target": "raw-compaction"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+      "target": "raw-confidence-intervals-for-llm-eval-release-gates"
     },
     {
       "type": "SUMMARIZES",
@@ -38268,6 +38336,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sample-size-for-a-release-gate-follows-material-harm",
+      "target": "notes-on-confidence-intervals-for-llm-eval-release-gates"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sample-size-for-a-release-gate-follows-material-harm",
+      "target": "repeated-paired-trials-beat-single-run-release-gates"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "scale-sets-the-wiki-versus-rag-crossover",
       "target": "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality"
     },
@@ -39573,20 +39651,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-harnesses-need-their-ebpf",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-harnesses-need-their-ebpf",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

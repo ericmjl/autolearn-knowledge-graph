@@ -162,6 +162,7 @@
 - [[notes-on-calibrating-your-llm-judge-before-it-gates-anything|Calibrating your LLM judge before it gates anything]]
 - [[notes-on-automated-regression-testing-for-custom-llms-in-2026-divinci-ai|Automated Regression Testing for Custom LLMs in 2026 | Divinci AI]]
 - [[notes-on-agent-harnesses-need-their-ebpf|Agent Harnesses Need Their eBPF]]
+- [[notes-on-confidence-intervals-for-llm-eval-release-gates|Confidence Intervals for LLM Eval Release Gates]]
 
 ## Notes
 
@@ -342,6 +343,7 @@
 - [[a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports|A calibrated judge gates only the decisions its measured precision supports]]
 - [[shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift|Shadow-mode disagreements and F1 gaps catch SLM judge drift]]
 - [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]
+- [[sample-size-for-a-release-gate-follows-material-harm|Sample size for a release gate follows material harm]]
 
 ## Open questions
 
