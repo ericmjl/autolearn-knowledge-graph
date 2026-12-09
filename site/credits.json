@@ -531,6 +531,13 @@
   "publication": "Amazon Web Services",
   "date": "2026-10-16"
  },
+ "calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy": {
+  "title": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy",
+  "url": "https://groundy.com/articles/calibrated-llm-monitoring-conformal-prediction-with-drift-detection/",
+  "authors": "Berry Mingus",
+  "publication": "Groundy",
+  "date": "2026-07-28"
+ },
  "calibrating-your-llm-judge-before-it-gates-anything": {
   "title": "Calibrating your LLM judge before it gates anything",
   "url": "https://agentreliability.dev/k/calibrating-your-llm-judge",
