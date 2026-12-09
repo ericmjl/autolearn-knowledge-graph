@@ -426,6 +426,13 @@
   "publication": "arXiv",
   "date": "2010-12-03"
  },
+ "bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering": {
+  "title": "Bias in the Loop: Auditing LLM-as-a-Judge for Software Engineering",
+  "url": "https://arxiv.org/html/2604.16790",
+  "authors": "Zixiao Zhao email zixiaosh ubc ca Affiliation University, Kelowna, BC, Canada",
+  "publication": "arXiv",
+  "date": "2025-07-03"
+ },
  "breaking-claude-code-opus-5-auto-mode": {
   "title": "Breaking Claude Code Opus 5 Auto Mode",
   "url": "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
@@ -600,6 +607,13 @@
   "authors": "",
   "publication": "Pydantic Docs",
   "date": "2025-01-01"
+ },
+ "compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes": {
+  "title": "Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes — and How to Defend Your Codex CLI Workflows",
+  "url": "https://codex.danielvaughan.com/2026/07/16/compaction-as-epistemic-failure-fabricated-results-killed-processes-codex-cli-auto-compact-posttooluse-verification/",
+  "authors": "Daniel Vaughan",
+  "publication": "Codex Knowledge Base",
+  "date": "2026-07-16"
  },
  "compaction-laundering-provenance-destruction-in-context-compacting-coding-agents": {
   "title": "Compaction Laundering: Provenance Destruction in Context-Compacting Coding Agents",
