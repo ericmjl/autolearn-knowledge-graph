@@ -1602,6 +1602,78 @@
   "how": "alias"
  },
  {
+  "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+  "kind": "evergreen",
+  "surface": "single agent loop",
+  "type": "Concept",
+  "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
+  "id": "single-agent-loop",
+  "how": "new"
+ },
+ {
+  "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+  "kind": "evergreen",
+  "surface": "orchestrated subagent graph",
+  "type": "Concept",
+  "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
+  "id": "orchestrated-subagent-graph",
+  "how": "new"
+ },
+ {
+  "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+  "kind": "evergreen",
+  "surface": "progressively disclosed skills",
+  "type": "Method",
+  "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
+  "id": "progressively-disclosed-skills",
+  "how": "new"
+ },
+ {
+  "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+  "kind": "evergreen",
+  "surface": "context window",
+  "type": "Concept",
+  "quote": "whenever the task fits in one context window",
+  "id": "context-window",
+  "how": "new"
+ },
+ {
+  "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+  "kind": "evergreen",
+  "surface": "single-agent baseline",
+  "type": "Concept",
+  "quote": "Measure the single-agent baseline first, fold against a task-completion eval",
+  "id": "single-agent-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+  "kind": "evergreen",
+  "surface": "task-completion eval",
+  "type": "Concept",
+  "quote": "Measure the single-agent baseline first, fold against a task-completion eval",
+  "id": "task-completion-eval",
+  "how": "new"
+ },
+ {
+  "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+  "kind": "evergreen",
+  "surface": "Subagents",
+  "type": "Concept",
+  "quote": "Subagents stay the right choice for verification, parallel work with fresh context windows, and modular permissioning.",
+  "id": "subagents",
+  "how": "alias"
+ },
+ {
+  "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+  "kind": "evergreen",
+  "surface": "fold",
+  "type": "Method",
+  "quote": "fold against a task-completion eval",
+  "id": "fold",
+  "how": "new"
+ },
+ {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
   "kind": "evergreen",
   "surface": "vendor refresh",
@@ -24867,6 +24939,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's Applied AI team argues that in many enterprise deployments, subagents should be folded into a single main agent loop",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "single agent with skills",
+  "type": "Concept",
+  "quote": "A single agent with skills often beats orchestrated subagents on quality.",
+  "id": "single-agent-with-skills",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "one-prompt-for-everything design",
+  "type": "Concept",
+  "quote": "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality",
+  "id": "one-prompt-for-everything-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "subagent design",
+  "type": "Concept",
+  "quote": "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality",
+  "id": "subagent-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "orchestrated subagents",
+  "type": "Concept",
+  "quote": "A single agent with skills often beats orchestrated subagents on quality.",
+  "id": "orchestrated-subagents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "single main agent loop",
+  "type": "Concept",
+  "quote": "single main agent loop with progressively disclosed context and tools",
+  "id": "single-main-agent-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "progressively disclosed context and tools",
+  "type": "Concept",
+  "quote": "single main agent loop with progressively disclosed context and tools",
+  "id": "progressively-disclosed-context-and-tools",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "end-to-end eval",
+  "type": "Dataset",
+  "quote": "Migration uses a small end-to-end eval, then one-at-a-time folding.",
+  "id": "end-to-end-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+  "kind": "source-note",
+  "surface": "migration",
+  "type": "Concept",
+  "quote": "Migration uses a small end-to-end eval, then one-at-a-time folding.",
+  "id": "migration",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-building-effective-agents-anthropic",
   "kind": "source-note",
   "surface": "simple, composable patterns",
@@ -26934,7 +27087,7 @@
   "type": "Concept",
   "quote": "Confidence Intervals for LLM Eval Release Gates",
   "id": "confidence-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -26943,7 +27096,7 @@
   "type": "Paper",
   "quote": "# Notes on: Confidence Intervals for LLM Eval Release Gates",
   "id": "confidence-intervals-for-llm-eval-release-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -26961,7 +27114,7 @@
   "type": "Concept",
   "quote": "A release gate compares point estimates only and turns ordinary sampling variation into false confidence.",
   "id": "sampling-variation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -26970,7 +27123,7 @@
   "type": "Concept",
   "quote": "binds each run to a frozen dataset, candidate, baseline, grader bundle, and analysis plan",
   "id": "grader-bundle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -26979,7 +27132,7 @@
   "type": "Concept",
   "quote": "binds each run to a frozen dataset, candidate, baseline, grader bundle, and analysis plan",
   "id": "analysis-plan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -26988,7 +27141,7 @@
   "type": "Concept",
   "quote": "keeps grader and annotation uncertainty separate from sampling uncertainty",
   "id": "sampling-uncertainty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -26997,7 +27150,7 @@
   "type": "Concept",
   "quote": "keeps grader and annotation uncertainty separate from sampling uncertainty",
   "id": "grader-and-annotation-uncertainty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27006,7 +27159,7 @@
   "type": "Concept",
   "quote": "protects predeclared critical slices",
   "id": "predeclared-critical-slices",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27015,7 +27168,7 @@
   "type": "Concept",
   "quote": "Point estimates on LLM eval scores are not release evidence",
   "id": "point-estimates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27024,7 +27177,7 @@
   "type": "Method",
   "quote": "cluster identifiers and cluster-level resampling keep a large conversation from creating an artificially narrow interval",
   "id": "cluster-level-resampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27033,7 +27186,7 @@
   "type": "Concept",
   "quote": "cluster identifiers and cluster-level resampling keep a large conversation from creating an artificially narrow interval",
   "id": "cluster-identifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27042,7 +27195,7 @@
   "type": "Concept",
   "quote": "Leakage must be controlled before precision is estimated",
   "id": "leakage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27060,7 +27213,7 @@
   "type": "Concept",
   "quote": "Sample size should be planned around material harm, not case counts",
   "id": "material-harm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27069,7 +27222,7 @@
   "type": "Concept",
   "quote": "Sample size should be planned around material harm, not case counts",
   "id": "sample-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27078,7 +27231,7 @@
   "type": "Concept",
   "quote": "pair by example identity rather than row order",
   "id": "example-identity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27087,7 +27240,7 @@
   "type": "Concept",
   "quote": "pair by example identity rather than row order",
   "id": "row-order",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27096,7 +27249,7 @@
   "type": "Concept",
   "quote": "Grader and annotation uncertainty stays separate from sampling uncertainty.",
   "id": "annotation-uncertainty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27105,7 +27258,7 @@
   "type": "Method",
   "quote": "run sensitivity analysis that recomputes the candidate-baseline effect after plausible disputed labels are reversed.",
   "id": "sensitivity-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27114,7 +27267,7 @@
   "type": "Concept",
   "quote": "Use an interval against a predeclared non-inferiority margin or minimum improvement",
   "id": "non-inferiority-margin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27123,7 +27276,7 @@
   "type": "Concept",
   "quote": "Critical slices get their own intervals and cannot hide inside a narrow top line.",
   "id": "critical-slices",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27141,7 +27294,7 @@
   "type": "Tool",
   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
   "id": "model-graders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27150,7 +27303,7 @@
   "type": "Tool",
   "quote": "Deterministic graders handle exact properties",
   "id": "deterministic-graders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27159,7 +27312,7 @@
   "type": "Method",
   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
   "id": "narrow-rubrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-intervals-for-llm-eval-release-gates",
@@ -27168,7 +27321,7 @@
   "type": "Method",
   "quote": "model graders use narrow rubrics, frozen configurations, and independent human calibration.",
   "id": "human-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-confidence-thresholds-for-model-escalation-routing",
@@ -64302,7 +64455,7 @@
   "type": "Concept",
   "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count.",
   "id": "regression-the-decider-cannot-tolerate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sample-size-for-a-release-gate-follows-material-harm",
@@ -64311,7 +64464,7 @@
   "type": "Concept",
   "quote": "The binding input to a release gate is the regression the decider cannot tolerate, not a fixed trial count.",
   "id": "fixed-trial-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sample-size-for-a-release-gate-follows-material-harm",
@@ -64329,7 +64482,7 @@
   "type": "Method",
   "quote": "Leakage control: freeze the dataset, baseline, candidate, grader, and analysis plan, then reserve a fresh or tightly controlled confirmation set for the release claim instead of re-querying the same holdout while prompts get re-tuned.",
   "id": "leakage-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sample-size-for-a-release-gate-follows-material-harm",
@@ -64338,7 +64491,7 @@
   "type": "Concept",
   "quote": "Grader uncertainty: model-grader and human-label disagreement stays a separate uncertainty source, calibrated by slice, not folded into the sampling interval.",
   "id": "grader-uncertainty",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sample-size-for-a-release-gate-follows-material-harm",
@@ -64365,7 +64518,7 @@
   "type": "Concept",
   "quote": "not folded into the sampling interval",
   "id": "sampling-interval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sample-size-for-a-release-gate-follows-material-harm",
@@ -64374,7 +64527,7 @@
   "type": "Concept",
   "quote": "reserve a fresh or tightly controlled confirmation set for the release claim",
   "id": "confirmation-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "scale-sets-the-wiki-versus-rag-crossover",

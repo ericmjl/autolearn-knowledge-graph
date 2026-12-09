@@ -1,0 +1,54 @@
+{
+ "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1008,
+ "completion_tokens": 733,
+ "reasoning_tokens": 534,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 733,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "single agent loop",
+   "relation": "improves_on",
+   "target": "orchestrated subagent graph",
+   "verdict": "supported",
+   "reason": "Quote says single agent loop beats orchestrated subagent graph."
+  },
+  {
+   "id": 1,
+   "source": "single agent loop",
+   "relation": "uses",
+   "target": "progressively disclosed skills",
+   "verdict": "supported",
+   "reason": "Quote describes single agent loop with progressively disclosed skills."
+  },
+  {
+   "id": 2,
+   "source": "single agent loop",
+   "relation": "depends_on",
+   "target": "context window",
+   "verdict": "co_mention",
+   "reason": "Context window is a condition for beating, not a dependency."
+  },
+  {
+   "id": 3,
+   "source": "Subagents",
+   "relation": "uses",
+   "target": "context window",
+   "verdict": "supported",
+   "reason": "Subagents are right choice for parallel work with fresh context windows."
+  },
+  {
+   "id": 4,
+   "source": "fold",
+   "relation": "uses",
+   "target": "task-completion eval",
+   "verdict": "wrong_type",
+   "reason": "Quote says fold against eval, implying evaluation, not use."
+  }
+ ]
+}

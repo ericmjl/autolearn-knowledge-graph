@@ -1,0 +1,124 @@
+{
+ "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "75dde01e71ebcbbc",
+ "extracted_at": "2026-12-08T21:11:12-05:00",
+ "prompt_tokens": 1432,
+ "completion_tokens": 5324,
+ "reasoning_tokens": 4554,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 156.6,
+ "completion_tokens_all": 5324,
+ "entities": [
+  {
+   "name": "single agent loop",
+   "type": "Concept",
+   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window"
+  },
+  {
+   "name": "orchestrated subagent graph",
+   "type": "Concept",
+   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window"
+  },
+  {
+   "name": "progressively disclosed skills",
+   "type": "Method",
+   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window"
+  },
+  {
+   "name": "context window",
+   "type": "Concept",
+   "quote": "whenever the task fits in one context window"
+  },
+  {
+   "name": "single-agent baseline",
+   "type": "Concept",
+   "quote": "Measure the single-agent baseline first, fold against a task-completion eval"
+  },
+  {
+   "name": "task-completion eval",
+   "type": "Concept",
+   "quote": "Measure the single-agent baseline first, fold against a task-completion eval"
+  },
+  {
+   "name": "Subagents",
+   "type": "Concept",
+   "quote": "Subagents stay the right choice for verification, parallel work with fresh context windows, and modular permissioning."
+  },
+  {
+   "name": "fold",
+   "type": "Method",
+   "quote": "fold against a task-completion eval"
+  }
+ ],
+ "relations": [
+  {
+   "source": "single agent loop",
+   "relation": "improves_on",
+   "target": "orchestrated subagent graph",
+   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
+   "verifier": "supported",
+   "verifier_reason": "Quote says single agent loop beats orchestrated subagent graph."
+  },
+  {
+   "source": "single agent loop",
+   "relation": "uses",
+   "target": "progressively disclosed skills",
+   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes single agent loop with progressively disclosed skills.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Subagents",
+   "relation": "uses",
+   "target": "context window",
+   "quote": "Subagents stay the right choice for verification, parallel work with fresh context windows, and modular permissioning.",
+   "verifier": "supported",
+   "verifier_reason": "Subagents are right choice for parallel work with fresh context windows.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "single-agent baseline",
+    "relation": "evaluated_on",
+    "target": "task-completion eval",
+    "quote": "Measure the single-agent baseline first, fold against a task-completion eval that checks the right skill loaded or the right tool called"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "single agent loop",
+   "relation": "depends_on",
+   "target": "context window",
+   "quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
+   "verifier": "co_mention",
+   "verifier_reason": "Context window is a condition for beating, not a dependency."
+  },
+  {
+   "source": "fold",
+   "relation": "uses",
+   "target": "task-completion eval",
+   "quote": "fold against a task-completion eval",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says fold against eval, implying evaluation, not use."
+  }
+ ]
+}

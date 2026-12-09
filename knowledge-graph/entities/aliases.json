@@ -30951,6 +30951,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "single-agent-loop": {
+   "name": "single agent loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestrated-subagent-graph": {
+   "name": "orchestrated subagent graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progressively-disclosed-skills": {
+   "name": "progressively disclosed skills",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-window": {
+   "name": "context window",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-completion-eval": {
+   "name": "task-completion eval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fold": {
+   "name": "fold",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-agent-with-skills": {
+   "name": "single agent with skills",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-prompt-for-everything-design": {
+   "name": "one-prompt-for-everything design",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagent-design": {
+   "name": "subagent design",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestrated-subagents": {
+   "name": "orchestrated subagents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-main-agent-loop": {
+   "name": "single main agent loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "progressively-disclosed-context-and-tools": {
+   "name": "progressively disclosed context and tools",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-to-end-eval": {
+   "name": "end-to-end eval",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -44196,6 +44274,76 @@
    "string": 0.857,
    "cosine": 0.851,
    "note": "sample-size-for-a-release-gate-follows-material-harm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single agent loop",
+   "b": "agent loop",
+   "b_id": "agent-loop",
+   "string": 0.741,
+   "cosine": 0.906,
+   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "progressively disclosed skills",
+   "b": "Progressive disclosure",
+   "b_id": "progressive-disclosure",
+   "string": 0.784,
+   "cosine": 0.743,
+   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context window",
+   "b": "Context binding",
+   "b_id": "context-binding",
+   "string": 0.759,
+   "cosine": 0.807,
+   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "subagent design",
+   "b": "subagent delegation",
+   "b_id": "subagent-delegation",
+   "string": 0.765,
+   "cosine": 0.781,
+   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "orchestrated subagents",
+   "b": "orchestrated subagent graph",
+   "b_id": "orchestrated-subagent-graph",
+   "string": 0.875,
+   "cosine": 0.881,
+   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single main agent loop",
+   "b": "single agent loop",
+   "b_id": "single-agent-loop",
+   "string": 0.872,
+   "cosine": 0.918,
+   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "progressively disclosed context and tools",
+   "b": "progressively disclosed skills",
+   "b_id": "progressively-disclosed-skills",
+   "string": 0.725,
+   "cosine": 0.875,
+   "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

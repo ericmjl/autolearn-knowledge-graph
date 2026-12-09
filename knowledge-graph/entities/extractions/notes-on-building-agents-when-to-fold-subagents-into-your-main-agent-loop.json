@@ -1,0 +1,124 @@
+{
+ "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2e9b32c3a3357397",
+ "extracted_at": "2026-12-08T21:10:48-05:00",
+ "prompt_tokens": 1620,
+ "completion_tokens": 4896,
+ "reasoning_tokens": 4042,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.0,
+ "completion_tokens_all": 4896,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's Applied AI team argues that in many enterprise deployments, subagents should be folded into a single main agent loop"
+  },
+  {
+   "name": "single agent with skills",
+   "type": "Concept",
+   "quote": "A single agent with skills often beats orchestrated subagents on quality."
+  },
+  {
+   "name": "one-prompt-for-everything design",
+   "type": "Concept",
+   "quote": "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality"
+  },
+  {
+   "name": "subagent design",
+   "type": "Concept",
+   "quote": "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality"
+  },
+  {
+   "name": "orchestrated subagents",
+   "type": "Concept",
+   "quote": "A single agent with skills often beats orchestrated subagents on quality."
+  },
+  {
+   "name": "single main agent loop",
+   "type": "Concept",
+   "quote": "single main agent loop with progressively disclosed context and tools"
+  },
+  {
+   "name": "progressively disclosed context and tools",
+   "type": "Concept",
+   "quote": "single main agent loop with progressively disclosed context and tools"
+  },
+  {
+   "name": "end-to-end eval",
+   "type": "Dataset",
+   "quote": "Migration uses a small end-to-end eval, then one-at-a-time folding."
+  },
+  {
+   "name": "migration",
+   "type": "Concept",
+   "quote": "Migration uses a small end-to-end eval, then one-at-a-time folding."
+  }
+ ],
+ "relations": [
+  {
+   "source": "single agent with skills",
+   "relation": "improves_on",
+   "target": "one-prompt-for-everything design",
+   "quote": "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality",
+   "verifier": "supported",
+   "verifier_reason": "Quote says single agent with skills outperformed one-prompt-for-everything design."
+  },
+  {
+   "source": "single agent with skills",
+   "relation": "improves_on",
+   "target": "subagent design",
+   "quote": "a single agent with skills frequently outperformed both the one-prompt-for-everything design and the subagent design on quality",
+   "verifier": "supported",
+   "verifier_reason": "Quote says single agent with skills outperformed subagent design."
+  },
+  {
+   "source": "single agent with skills",
+   "relation": "improves_on",
+   "target": "orchestrated subagents",
+   "quote": "A single agent with skills often beats orchestrated subagents on quality.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says single agent with skills beats orchestrated subagents."
+  },
+  {
+   "source": "single main agent loop",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's Applied AI team argues that in many enterprise deployments, subagents should be folded into a single main agent loop",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic's Applied AI team argues for folding subagents into a single main agent loop."
+  },
+  {
+   "source": "single main agent loop",
+   "relation": "uses",
+   "target": "progressively disclosed context and tools",
+   "quote": "single main agent loop with progressively disclosed context and tools",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes single main agent loop with progressively disclosed context and tools.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "end-to-end eval",
+   "relation": "part_of",
+   "target": "migration",
+   "quote": "Migration uses a small end-to-end eval, then one-at-a-time folding.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says migration uses the eval, not that the eval is part of migration."
+  }
+ ]
+}

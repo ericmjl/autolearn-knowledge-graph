@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1068,
+ "completion_tokens": 1192,
+ "reasoning_tokens": 942,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.0,
+ "completion_tokens_all": 1192,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "single agent with skills",
+   "relation": "improves_on",
+   "target": "one-prompt-for-everything design",
+   "verdict": "supported",
+   "reason": "Quote says single agent with skills outperformed one-prompt-for-everything design."
+  },
+  {
+   "id": 1,
+   "source": "single agent with skills",
+   "relation": "improves_on",
+   "target": "subagent design",
+   "verdict": "supported",
+   "reason": "Quote says single agent with skills outperformed subagent design."
+  },
+  {
+   "id": 2,
+   "source": "single agent with skills",
+   "relation": "improves_on",
+   "target": "orchestrated subagents",
+   "verdict": "supported",
+   "reason": "Quote says single agent with skills beats orchestrated subagents."
+  },
+  {
+   "id": 3,
+   "source": "single main agent loop",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Anthropic's Applied AI team argues for folding subagents into a single main agent loop."
+  },
+  {
+   "id": 4,
+   "source": "single main agent loop",
+   "relation": "uses",
+   "target": "progressively disclosed context and tools",
+   "verdict": "supported",
+   "reason": "Quote describes single main agent loop with progressively disclosed context and tools."
+  },
+  {
+   "id": 5,
+   "source": "end-to-end eval",
+   "relation": "part_of",
+   "target": "migration",
+   "verdict": "wrong_type",
+   "reason": "Quote says migration uses the eval, not that the eval is part of migration."
+  }
+ ]
+}

@@ -15023,6 +15023,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states context truncation is the top failure mode and needs token budgeting."
   },
+  "context-window": {
+   "evidence_quote": "whenever the task fits in one context window",
+   "generated_at": "2026-12-08T21:23:02-05:00",
+   "input_hash": "ec66c4e3df177a0f",
+   "model": "inkling-2-mini",
+   "name": "context window",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+   ],
+   "text": "A context window is the space in which an agent loop holds a task; work that fits in one window avoids the lossy handoffs and separate windows of a subagent graph.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly implies the window holds the task and that fitting in one avoids lossy handoffs and separate windows."
+  },
   "context_management": {
    "evidence_quote": "automatic compaction through context_management emits a fresh update after the compaction item",
    "generated_at": "2026-12-05T10:33:56-05:00",
@@ -21738,6 +21753,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states end-to-end benchmarks run the full system multiple times, every result verified by hand to build intuition for mistakes."
   },
+  "end-to-end-eval": {
+   "evidence_quote": "A central team builds an end-to-end eval set of even 10 golden examples",
+   "generated_at": "2026-12-08T21:23:02-05:00",
+   "input_hash": "6ecb95c6713688b6",
+   "model": "inkling-2-mini",
+   "name": "end-to-end eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+   ],
+   "text": "An end-to-end eval is a small set of golden examples used to score folded agent configurations, such as a central team building one with even 10 examples before folding subagents one at a time.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a small end-to-end eval set of even 10 golden examples is built before one-at-a-time folding and used to score folding."
+  },
   "end-to-end-latency": {
    "evidence_quote": "cutting end-to-end latency from 18 to 42 seconds to under 6 seconds",
    "generated_at": "2026-12-04T19:33:35-05:00",
@@ -26376,6 +26406,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it is the metric that tells which tokens carry signal."
+  },
+  "fold": {
+   "evidence_quote": "fold against a task-completion eval that checks the right skill loaded or the right tool called",
+   "generated_at": "2026-12-08T21:23:02-05:00",
+   "input_hash": "d490ee2da424c9b2",
+   "model": "inkling-2-mini",
+   "name": "fold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+   ],
+   "text": "Fold is the technique of combining agent pieces and measuring the result against a task-completion eval that checks the right skill loaded or the right tool called.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says fold against a task-completion eval checking the right skill loaded or right tool called; folding combines agent pieces."
   },
   "forbidden-exposure": {
    "evidence_quote": "0.017 forbidden exposure, 0.983 admissible rate",
@@ -42954,18 +42999,19 @@
   },
   "migration": {
    "evidence_quote": "A migration is complete only when the old dependency is removed.",
-   "generated_at": "2026-12-04T23:38:34-05:00",
-   "input_hash": "a3b51874f83ea83c",
+   "generated_at": "2026-12-08T21:22:40-05:00",
+   "input_hash": "0202a79b55311511",
    "model": "inkling-2-mini",
    "name": "migration",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-brownfield-agentic-engineering"
+    "notes-on-brownfield-agentic-engineering",
+    "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
    ],
-   "text": "A migration is a change from an old dependency or approach to a replacement; it is complete only when the old dependency is removed, and half-finished migrations confuse agents.",
+   "text": "A migration is a change from an old dependency to a replacement that is complete only when the old dependency is removed; it is checked with a small end-to-end eval and one-at-a-time folding.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states completion requires old dependency removal and that half-finished migrations confuse agents; replacement/old-approach framing is implied."
+   "verifier_reason": "Passages state a migration is complete only when the old dependency is removed and uses a small end-to-end eval then one-at-a-time folding."
   },
   "migration-protocol": {
    "evidence_quote": "Re-score the entire frozen anchor set with both the old judge and the new one.",
@@ -46889,6 +46935,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "one-prompt-for-everything-design": {
+   "generated_at": "2026-12-08T21:23:02-05:00",
+   "input_hash": "f07a132948b8c0b5",
+   "model": "inkling-2-mini",
+   "name": "one-prompt-for-everything design",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "one-recipe-many-harnesses": {
    "generated_at": "2026-12-05T08:38:40-05:00",
    "input_hash": "98d0b3230bed7cf2",
@@ -48012,6 +48072,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states OrcaRouter auto mode ships Cheapest, Balanced (default), Quality, and Adaptive policies, with grading under 1ms and total added latency under 50ms."
+  },
+  "orchestrated-subagent-graph": {
+   "evidence_quote": "every split boundary costs a lossy handoff and a separate context window",
+   "generated_at": "2026-12-08T21:23:22-05:00",
+   "input_hash": "d4e5070638347102",
+   "model": "inkling-2-mini",
+   "name": "orchestrated subagent graph",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+   ],
+   "text": "An orchestrated subagent graph is a multi-agent setup that splits work across separate context windows, where every split boundary costs a lossy handoff.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes split boundaries costing lossy handoffs and separate context windows; implies work split across windows."
+  },
+  "orchestrated-subagents": {
+   "evidence_quote": "agents with their own context window, tools, and instructions orchestrated by a coordinator",
+   "generated_at": "2026-12-08T21:23:22-05:00",
+   "input_hash": "0f9578649a07d3c9",
+   "model": "inkling-2-mini",
+   "name": "orchestrated subagents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+   ],
+   "text": "Orchestrated subagents are agents with their own context window, tools, and instructions, orchestrated by a coordinator, and are effective at verification, parallel work, and modular permissioning.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines them and lists verification, parallel work, and modular permissioning as effective uses."
   },
   "orchestration-maturity": {
    "evidence_quote": "the gap is orchestration maturity (coordinating, observing, governing), not model capability",
@@ -53081,6 +53171,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes layer-by-layer assembly of context informing next decisions, keeping only necessary items in working memory."
   },
+  "progressively-disclosed-context-and-tools": {
+   "evidence_quote": "a single main agent loop with progressively disclosed context and tools",
+   "generated_at": "2026-12-08T21:23:22-05:00",
+   "input_hash": "61463eb1bccd2250",
+   "model": "inkling-2-mini",
+   "name": "progressively disclosed context and tools",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+   ],
+   "text": "Progressively disclosed context and tools is a design in which context and tools are disclosed progressively to a single main agent loop.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes folding subagents into a single main agent loop with progressively disclosed context and tools."
+  },
+  "progressively-disclosed-skills": {
+   "evidence_quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph",
+   "generated_at": "2026-12-08T21:23:22-05:00",
+   "input_hash": "739607bdad81120e",
+   "model": "inkling-2-mini",
+   "name": "progressively disclosed skills",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+   ],
+   "text": "Progressively disclosed skills are skills disclosed progressively to a single agent loop, which beats an orchestrated subagent graph when the task fits in one context window.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states a single agent loop with progressively disclosed skills beats the graph when the task fits one context window."
+  },
   "project-ape": {
    "evidence_quote": "Project APE (Social Catalyst Lab and University of Zurich) quantifies how reliable LLM-powered verifiers are",
    "generated_at": "2026-12-05T15:41:33-05:00",
@@ -57897,23 +58017,23 @@
   },
   "release-gate": {
    "evidence_quote": "Release gates consume statistical consistency and calibrated judgment, not one green run",
-   "generated_at": "2026-12-05T17:27:07-05:00",
-   "input_hash": "064ccaae3b3e7954",
+   "generated_at": "2026-12-08T21:22:40-05:00",
+   "input_hash": "c91f5fcee1ae5e5a",
    "model": "inkling-2-mini",
    "name": "Release gate",
    "prompt_version": "d4",
    "source_notes": [
     "fresh-state-bound-receipts-gate-release-not-green-tests",
+    "notes-on-confidence-intervals-for-llm-eval-release-gates",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
     "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
     "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
-    "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run",
-    "release-gates-need-pass-k-and-cost-per-successful-task-not-one-run-success"
+    "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run"
    ],
-   "text": "A release gate is the binary check that decides whether a candidate can be promoted, using statistical consistency, calibrated judgment, and metrics such as Pass^k and cost per successful task rather than one green run.",
+   "text": "A release gate is a check that decides whether a candidate can be promoted, consuming statistical consistency and calibrated judgment rather than one green run; it is often binary, with a red gate blocking the promote.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state release gates are binary, block promotion, consume statistical consistency and calibrated judgment, and need Pass^k and cost per successful task rather than one green run."
+   "verifier_reason": "Passages state release gates decide promotion, consume statistical consistency and calibrated judgment rather than one green run, and are binary with a red gate blocking promote."
   },
   "release-rule": {
    "evidence_quote": "The release rule is registered before any number moves",
@@ -64539,20 +64659,21 @@
    "verifier_reason": "Passages support one agent handling a task with same tools/context, matching or beating multi-agent on 64% of tasks, and remaining the baseline until a binding constraint appears."
   },
   "single-agent-baseline": {
-   "evidence_quote": "first measure the single-agent baseline",
-   "generated_at": "2026-12-07T15:23:53-05:00",
-   "input_hash": "e62aea421b7fc9e3",
+   "evidence_quote": "Measure the single-agent baseline first",
+   "generated_at": "2026-12-08T21:22:40-05:00",
+   "input_hash": "4e3c13a8a0534c33",
    "model": "inkling-2-mini",
    "name": "single-agent baseline",
    "prompt_version": "d4",
    "source_notes": [
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
     "coordination-pays-only-below-the-45-saturation-line",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition"
    ],
-   "text": "The single-agent baseline is the single-agent result that is measured first before adding coordination.",
+   "text": "The single-agent baseline is the performance of a single agent loop, measured first against a task-completion eval before adding coordination or subagents.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages say to measure the single-agent baseline first, before adding coordination."
+   "verifier_reason": "Passages say to measure the single-agent baseline first against a task-completion eval before adding coordination or subagents."
   },
   "single-agent-baseline-performance": {
    "evidence_quote": "single-agent baseline performance emerges as the most robust predictor of whether coordination helps or hurts",
@@ -64569,6 +64690,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says single-agent baseline performance is the most robust predictor of whether coordination helps or hurts."
   },
+  "single-agent-loop": {
+   "evidence_quote": "A single agent loop with progressively disclosed skills beats an orchestrated subagent graph whenever the task fits in one context window",
+   "generated_at": "2026-12-08T21:23:42-05:00",
+   "input_hash": "a52ba7a228c50fc5",
+   "model": "inkling-2-mini",
+   "name": "single agent loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+   ],
+   "text": "A single agent loop is an agent design with progressively disclosed skills that handles a task fitting in one context window, avoiding the lossy handoffs and separate context windows of an orchestrated subagent graph.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as a single agent loop with progressively disclosed skills for tasks fitting one context window, avoiding lossy handoffs and separate windows."
+  },
   "single-agent-saturation-line": {
    "evidence_quote": "Coordination yields diminishing or negative returns above the ~45% single-agent saturation line.",
    "generated_at": "2026-12-07T15:24:28-05:00",
@@ -64583,6 +64719,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines the ~45% single-agent saturation line as the threshold above which coordination yields diminishing or negative returns."
+  },
+  "single-agent-with-skills": {
+   "evidence_quote": "A single agent with skills often beats orchestrated subagents on quality",
+   "generated_at": "2026-12-08T21:23:42-05:00",
+   "input_hash": "13603a033babf92c",
+   "model": "inkling-2-mini",
+   "name": "single agent with skills",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+   ],
+   "text": "A single agent with skills is an agent design that often beats orchestrated subagents on quality, frequently outperforming both one-prompt-for-everything and subagent designs at lower cost and latency per task.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it often beats orchestrated subagents on quality and frequently outperforms both one-prompt-for-everything and subagent designs at lower cost and latency."
   },
   "single-answer-scoring": {
    "evidence_quote": "whole-task evaluation over single-answer scoring",
@@ -64715,6 +64866,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states single-judge pipelines show a below-25% true negative floor."
+  },
+  "single-main-agent-loop": {
+   "evidence_quote": "subagents should be folded into a single main agent loop with progressively disclosed context and tools",
+   "generated_at": "2026-12-08T21:23:42-05:00",
+   "input_hash": "fc93e6eac4c8ae69",
+   "model": "inkling-2-mini",
+   "name": "single main agent loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+   ],
+   "text": "A single main agent loop is a design that folds subagents into one loop with progressively disclosed context and tools, often beating other designs on quality at lower cost and latency.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes folding subagents into a single main agent loop with progressively disclosed context and tools, beating other designs on quality at lower cost and latency."
   },
   "single-mean-cutoffs": {
    "evidence_quote": "Single mean cutoffs oscillate and get replaced by a decision policy.",
@@ -68274,6 +68440,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage links subagent delegation to file-touch coverage and misleading reporting; pattern is implied by name."
   },
+  "subagent-design": {
+   "evidence_quote": "Subagents, defined as agents with their own context window, tools, and instructions orchestrated by a coordinator",
+   "generated_at": "2026-12-08T21:23:42-05:00",
+   "input_hash": "1795c6c0f0d58c34",
+   "model": "inkling-2-mini",
+   "name": "subagent design",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+   ],
+   "text": "Subagent design is an architecture of agents with their own context window, tools, and instructions orchestrated by a coordinator, effective at verification, parallel work, and modular permissioning.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines subagents as agents with their own context window, tools, and instructions orchestrated by a coordinator, effective at verification, parallel work, and modular permissioning."
+  },
   "subagent-report": {
    "evidence_quote": "Subagent reports are the unit of commitment that crosses the delegation boundary",
    "generated_at": "2026-12-06T17:21:42-05:00",
@@ -68291,18 +68472,20 @@
    "verifier_reason": "Passages state it is the atomic unit of commitment crossing the delegation boundary, reused by the main agent, with usually false claims checked against the transcript."
   },
   "subagents": {
-   "generated_at": "2026-12-06T17:23:06-05:00",
-   "input_hash": "3c375d0648010c4e",
+   "evidence_quote": "Subagents stay the right choice for verification, parallel work with fresh context windows, and modular permissioning.",
+   "generated_at": "2026-12-08T21:22:40-05:00",
+   "input_hash": "3ca4749b4ec87f3c",
    "model": "inkling-2-mini",
    "name": "subagents",
    "prompt_version": "d4",
    "source_notes": [
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
     "subagent-reports-are-auditable-only-against-the-transcript"
    ],
-   "text": "",
+   "text": "Subagents are delegated agents that remain the right choice for verification, parallel work with fresh context windows, and modular permissioning.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passage states subagents stay the right choice for verification, parallel work with fresh context windows, and modular permissioning."
   },
   "subsampling": {
    "evidence_quote": "subsampling 1% of traffic hides exactly the rare and segment-correlated failures that matter",
@@ -69627,6 +69810,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage treats it as a measure lowered by unchecked agent drift, implying how well agents complete tasks."
+  },
+  "task-completion-eval": {
+   "evidence_quote": "a task-completion eval that checks the right skill loaded or the right tool called",
+   "generated_at": "2026-12-08T21:24:01-05:00",
+   "input_hash": "0117b192272a796d",
+   "model": "inkling-2-mini",
+   "name": "task-completion eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+   ],
+   "text": "A task-completion eval is an evaluation that checks whether the right skill is loaded or the right tool is called.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as an eval checking whether the right skill loaded or the right tool was called."
   },
   "task-conditioned-recall": {
    "evidence_quote": "prefer task-conditioned recall on labeled intents over average similarity when stakeholders want one number",
@@ -78052,5 +78250,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-08T19:31:28-05:00"
+ "updated_at": "2026-12-08T21:24:07-05:00"
 }
