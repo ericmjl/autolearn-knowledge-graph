@@ -412,6 +412,13 @@
   "publication": "patronus.ai",
   "date": "2026-01-27"
  },
+ "benchmarks-are-surprisingly-compaction-friendly": {
+  "title": "Benchmarks Are Surprisingly Compaction-Friendly",
+  "url": "https://arxiv.org/html/2610.31778v1",
+  "authors": "Hardik Bhatnagar † † thanks Equal contribution Affiliation Tübingen AI Center Affiliation University",
+  "publication": "arXiv",
+  "date": "2026-04-05"
+ },
  "beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents": {
   "title": "Beyond pass@1: A Reliability Science Framework for Long-Horizon LLM Agents",
   "url": "https://arxiv.org/html/2603.29231v1",
