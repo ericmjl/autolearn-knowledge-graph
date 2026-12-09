@@ -3282,7 +3282,7 @@
   "type": "Concept",
   "quote": "Aggregate checkpoint metrics hide localized reward hacking",
   "id": "localized-reward-hacking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
@@ -3291,7 +3291,7 @@
   "type": "Method",
   "quote": "aggressive PPO produces the clearest localized reward-hacking signal (14.45% of row-level transitions)",
   "id": "ppo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
@@ -3318,7 +3318,7 @@
   "type": "Concept",
   "quote": "Pre-state features (previous judge score, KL, length, diversity, repetition) reach ROC-AUC 0.821 on future localized reward hacking",
   "id": "pre-state-features",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
@@ -3327,7 +3327,7 @@
   "type": "Concept",
   "quote": "the best frontier monitor at 64.88 F1 for command localization",
   "id": "frontier-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
@@ -3336,7 +3336,7 @@
   "type": "Concept",
   "quote": "one anchor judge defines the main taxonomy",
   "id": "anchor-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
@@ -3345,7 +3345,7 @@
   "type": "Concept",
   "quote": "one comparison judge holds disagreement as a distinct diagnostic",
   "id": "comparison-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
@@ -3363,7 +3363,7 @@
   "type": "Method",
   "quote": "Run flagged prompts and checkpoints through multi-judge or human review rather than gating on one number.",
   "id": "multi-judge-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
@@ -42039,6 +42039,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "multi-agent coordination patterns",
+  "type": "Paper",
+  "quote": "Notes on: Multi-agent coordination patterns: Five approaches and when to use them",
+  "id": "multi-agent-coordination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's essay on the five multi-agent coordination patterns",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "orchestrator-subagent",
+  "type": "Method",
+  "quote": "the orchestrator-subagent pattern puts one lead agent in charge",
+  "id": "orchestrator-subagent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "shared-state",
+  "type": "Method",
+  "quote": "the shared-state pattern removes the intermediary",
+  "id": "shared-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "agent teams",
+  "type": "Method",
+  "quote": "agent teams for sustained, multi-step work",
+  "id": "agent-teams",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "message bus",
+  "type": "Method",
+  "quote": "message bus for event-driven workflows that vary",
+  "id": "message-bus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "information bottleneck",
+  "type": "Concept",
+  "quote": "The orchestrator becomes an information bottleneck.",
+  "id": "information-bottleneck",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "first-class termination conditions",
+  "type": "Concept",
+  "quote": "Shared-state systems need first-class termination conditions.",
+  "id": "first-class-termination-conditions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "reactive loops",
+  "type": "Concept",
+  "quote": "Reactive loops, where agent A writes a finding",
+  "id": "reactive-loops",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code dispatches subagents in the background",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-multi-agent-handoff-patterns-that-actually-work",
   "kind": "source-note",
   "surface": "structured baton-pass",
@@ -55563,7 +55653,7 @@
   "type": "Concept",
   "quote": "judge disagreement is a separate diagnostic rather than an average to fold away",
   "id": "judge-disagreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
@@ -55581,7 +55671,7 @@
   "type": "Method",
   "quote": "UP-PPO reduces but does not eliminate it (to 11.33% and 10.94%)",
   "id": "up-ppo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
@@ -55590,7 +55680,7 @@
   "type": "Method",
   "quote": "A pre-state-only logistic model using previous proxy reward, judge scores, uncertainty, KL, judge disagreement, length, diversity and repetition reaches ROC-AUC 0.821",
   "id": "pre-state-only-logistic-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
@@ -55599,7 +55689,7 @@
   "type": "Method",
   "quote": "random forest 0.813",
   "id": "random-forest",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
@@ -55617,7 +55707,7 @@
   "type": "Paper",
   "quote": "Notes on: When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement",
   "id": "when-rlhf-fails",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
@@ -69190,6 +69280,69 @@
   "quote": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
   "id": "context-rot",
   "how": "alias"
+ },
+ {
+  "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+  "kind": "evergreen",
+  "surface": "supervisor pattern",
+  "type": "Concept",
+  "quote": "The supervisor pattern buys a legible interface, not an omniscient record",
+  "id": "supervisor-pattern",
+  "how": "alias"
+ },
+ {
+  "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+  "kind": "evergreen",
+  "surface": "orchestrator-subagent",
+  "type": "Concept",
+  "quote": "the same shape generalizes into orchestrator-subagent: the lead plans, delegates, and synthesizes",
+  "id": "orchestrator-subagent",
+  "how": "alias"
+ },
+ {
+  "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+  "kind": "evergreen",
+  "surface": "shared state",
+  "type": "Concept",
+  "quote": "Shared state removes the intermediary: no central coordinator, no single point of failure",
+  "id": "shared-state",
+  "how": "alias"
+ },
+ {
+  "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+  "kind": "evergreen",
+  "surface": "unstructured dialogue",
+  "type": "Concept",
+  "quote": "According to the unstructured dialogue note, open-ended natural-language exchange makes coordination emergent and flexible",
+  "id": "unstructured-dialogue",
+  "how": "new"
+ },
+ {
+  "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+  "kind": "evergreen",
+  "surface": "information bottleneck",
+  "type": "Concept",
+  "quote": "The orchestrator becomes an information bottleneck, because when a subagent uncovers something relevant to another subagent's work",
+  "id": "information-bottleneck",
+  "how": "alias"
+ },
+ {
+  "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+  "kind": "evergreen",
+  "surface": "termination condition",
+  "type": "Concept",
+  "quote": "unless the design carries a termination condition up front, a time budget, a convergence threshold",
+  "id": "termination-condition",
+  "how": "new"
+ },
+ {
+  "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+  "kind": "evergreen",
+  "surface": "lossy handoffs",
+  "type": "Concept",
+  "quote": "it pays with lossy handoffs on anything interdependent",
+  "id": "lossy-handoffs",
+  "how": "new"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",

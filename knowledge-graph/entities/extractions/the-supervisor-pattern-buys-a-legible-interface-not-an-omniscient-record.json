@@ -1,0 +1,87 @@
+{
+ "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "356e30850ae9c9c6",
+ "extracted_at": "2026-12-09T01:16:18-05:00",
+ "prompt_tokens": 1509,
+ "completion_tokens": 5052,
+ "reasoning_tokens": 4493,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 109.9,
+ "completion_tokens_all": 5052,
+ "entities": [
+  {
+   "name": "supervisor pattern",
+   "type": "Concept",
+   "quote": "The supervisor pattern buys a legible interface, not an omniscient record"
+  },
+  {
+   "name": "orchestrator-subagent",
+   "type": "Concept",
+   "quote": "the same shape generalizes into orchestrator-subagent: the lead plans, delegates, and synthesizes"
+  },
+  {
+   "name": "shared state",
+   "type": "Concept",
+   "quote": "Shared state removes the intermediary: no central coordinator, no single point of failure"
+  },
+  {
+   "name": "unstructured dialogue",
+   "type": "Concept",
+   "quote": "According to the unstructured dialogue note, open-ended natural-language exchange makes coordination emergent and flexible"
+  },
+  {
+   "name": "information bottleneck",
+   "type": "Concept",
+   "quote": "The orchestrator becomes an information bottleneck, because when a subagent uncovers something relevant to another subagent's work"
+  },
+  {
+   "name": "termination condition",
+   "type": "Concept",
+   "quote": "unless the design carries a termination condition up front, a time budget, a convergence threshold"
+  },
+  {
+   "name": "lossy handoffs",
+   "type": "Concept",
+   "quote": "it pays with lossy handoffs on anything interdependent"
+  }
+ ],
+ "relations": [
+  {
+   "source": "supervisor pattern",
+   "relation": "contrasts_with",
+   "target": "unstructured dialogue",
+   "quote": "The supervisor pattern is not lossless coordination. It converts unstructured dialogue into a condensed interface the lead can steer and audit",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets supervisor pattern against unstructured dialogue as a conversion/alternative."
+  },
+  {
+   "source": "orchestrator-subagent",
+   "relation": "contrasts_with",
+   "target": "shared state",
+   "quote": "That points to hybrids: orchestrator-subagent for the overall workflow, shared state reserved for collaboration-heavy subtasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts orchestrator-subagent and shared state as distinct roles."
+  },
+  {
+   "source": "shared state",
+   "relation": "depends_on",
+   "target": "termination condition",
+   "quote": "shared state reserved for collaboration-heavy subtasks, with a termination condition attached to every shared-state loop",
+   "verifier": "supported",
+   "verifier_reason": "Quote attaches a termination condition to every shared-state loop."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

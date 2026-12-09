@@ -2671,6 +2671,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "agent-teams": {
+   "evidence_quote": "agent teams for sustained, multi-step work",
+   "generated_at": "2026-12-09T01:28:07-05:00",
+   "input_hash": "2eb582cf1dc3c806",
+   "model": "inkling-2-mini",
+   "name": "agent teams",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a"
+   ],
+   "text": "Agent teams are a multi-agent coordination pattern used for sustained, multi-step work.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage places agent teams among multi-agent coordination patterns and recommends them for sustained, multi-step work."
+  },
   "agent-that-matters": {
    "evidence_quote": "An Attribution Framework for Multi-Agent LLMs",
    "generated_at": "2026-12-04T21:30:16-05:00",
@@ -25654,6 +25669,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state they isolate selection from downstream behavior and run against held-out cases before touching the model."
   },
+  "first-class-termination-conditions": {
+   "evidence_quote": "Shared-state systems need first-class termination conditions.",
+   "generated_at": "2026-12-09T01:28:07-05:00",
+   "input_hash": "d4d586a229efda24",
+   "model": "inkling-2-mini",
+   "name": "first-class termination conditions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a"
+   ],
+   "text": "First-class termination conditions are explicit stopping rules for shared-state agent loops, such as a time budget, a convergence threshold, or a designated agent deciding the store contains a sufficient answer.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says shared-state systems need first-class termination conditions, with examples like time budget, convergence threshold, or designated agent deciding sufficiency."
+  },
   "first-error-accuracy": {
    "evidence_quote": "first-error accuracy stays much lower than aggregate span F1",
    "generated_at": "2026-12-06T00:27:56-05:00",
@@ -35239,6 +35269,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines influence control as surviving control goal with the listed storage, corroboration, supersession, and outcome-credit properties."
   },
+  "information-bottleneck": {
+   "evidence_quote": "The orchestrator becomes an information bottleneck.",
+   "generated_at": "2026-12-09T01:27:43-05:00",
+   "input_hash": "8dedd3f9ee6111ff",
+   "model": "inkling-2-mini",
+   "name": "information bottleneck",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+    "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+   ],
+   "text": "An information bottleneck is a failure mode in which details between subagents must travel back through the orchestrator, so relevant findings are often summarized away across handoffs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe details between subagents traveling back through the orchestrator/lead and being summarized away across handoffs."
+  },
   "information-retrieval-capabilities": {
    "evidence_quote": "generative artificial intelligence with the addition of information retrieval capabilities.",
    "generated_at": "2026-12-05T10:36:58-05:00",
@@ -40900,6 +40946,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states lossiness is a spectrum: clearing lossless while re-callable, compaction lossy and prompt-controlled, memory lossless on saved content but judgment-dependent."
   },
+  "lossy-handoffs": {
+   "evidence_quote": "it pays with lossy handoffs on anything interdependent",
+   "generated_at": "2026-12-09T01:28:07-05:00",
+   "input_hash": "d9e421a55e02ac6c",
+   "model": "inkling-2-mini",
+   "name": "lossy handoffs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+   ],
+   "text": "Lossy handoffs are the information loss that occurs when the supervisor pattern condenses unstructured dialogue into a handoff interface, especially on interdependent work.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the supervisor pattern condenses unstructured dialogue into a condensed interface and pays with lossy handoffs on interdependent work."
+  },
   "lost-in-conversation": {
    "evidence_quote": "On Lost in Conversation, where AO is an oracle by construction",
    "generated_at": "2026-12-08T04:23:11-05:00",
@@ -42762,6 +42823,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states the message-board archive captured only what crossed the channel."
+  },
+  "message-bus": {
+   "evidence_quote": "message bus for event-driven workflows that vary",
+   "generated_at": "2026-12-09T01:28:38-05:00",
+   "input_hash": "125749476bdec32d",
+   "model": "inkling-2-mini",
+   "name": "message bus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a"
+   ],
+   "text": "A message bus is a coordination pattern for event-driven workflows that vary.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists message bus as a coordination pattern choice for event-driven workflows that vary."
   },
   "message_history": {
    "evidence_quote": "receives its own server-side history as message_history",
@@ -44782,9 +44858,9 @@
    "verifier_reason": "Passage states it compounds across the chain, with the next agent inheriting post-drift outputs and contaminated context."
   },
   "multi-agent-coordination": {
-   "evidence_quote": "multi-agent coordination dramatically improves performance on parallelizable tasks but degrades it on sequential ones",
-   "generated_at": "2026-12-06T02:25:28-05:00",
-   "input_hash": "c4bb3270fdc3a8c7",
+   "evidence_quote": "multi-agent coordination helps parallelizable work and degrades sequential tasks",
+   "generated_at": "2026-12-09T01:27:43-05:00",
+   "input_hash": "54faa0deea5a2d42",
    "model": "inkling-2-mini",
    "name": "multi-agent coordination",
    "prompt_version": "d4",
@@ -44793,13 +44869,13 @@
     "checkable-goals-replace-imperative-steps-for-agents",
     "notes-on-ai-agent-goals-how-to-define-and-test-success",
     "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab",
-    "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
-    "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts"
+    "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+    "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work"
    ],
-   "text": "Multi-agent coordination is the arrangement of multiple agents working together; it improves parallelizable tasks but degrades sequential ones, and its gains survive only with equal baseline compute and scaffold accounting.",
+   "text": "Multi-agent coordination is the use of multiple agents working together; it helps parallelizable work but degrades sequential tasks, with gains depending on equal compute, scaffold accounting, and baseline capability.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe coordination of multiple agents, its benefit on parallelizable tasks, harm on sequential tasks, and gains requiring equal baseline compute and scaffold accounting."
+   "verifier_reason": "Passages state it helps parallelizable work, degrades sequential tasks, and gains depend on equal compute, scaffold accounting, and baseline capability."
   },
   "multi-agent-debate": {
    "evidence_quote": "multi-agent debate is the mechanism that separates legitimate ambiguity from misinformation",
@@ -48411,6 +48487,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says an orchestrator contained error amplification (17.2x) to 4.4x in multi-agent systems."
+  },
+  "orchestrator-subagent": {
+   "evidence_quote": "the orchestrator-subagent pattern puts one lead agent in charge",
+   "generated_at": "2026-12-09T01:27:43-05:00",
+   "input_hash": "7d8cb980208fa416",
+   "model": "inkling-2-mini",
+   "name": "orchestrator-subagent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+    "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+   ],
+   "text": "The orchestrator-subagent pattern is a multi-agent coordination pattern where one lead agent plans, delegates, and synthesizes while subagents work in their own context windows and return distilled findings.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state one lead agent plans, delegates, and synthesizes while subagents work in their own context windows and return distilled findings."
   },
   "orchestrator-worker-pattern": {
    "evidence_quote": "a two-agent orchestrator-worker pattern, justified by quote turnaround time and not by agent count",
@@ -56836,6 +56928,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "reactive-loops": {
+   "evidence_quote": "Reactive loops, where agent A writes a finding, agent B reads it and writes a follow-up, and agent A responds, keep burning tokens without converging",
+   "generated_at": "2026-12-09T01:28:38-05:00",
+   "input_hash": "0df87225cf3d2024",
+   "model": "inkling-2-mini",
+   "name": "reactive loops",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a"
+   ],
+   "text": "Reactive loops are a shared-state pattern where agent A writes a finding, agent B reads it and writes a follow-up, and agent A responds; they keep burning tokens without converging.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes reactive loops in shared-state systems as A writing, B reading/follow-up, A responding, burning tokens without convergence."
+  },
   "reactive-monitoring": {
    "evidence_quote": "Monitoring was reactive and not purpose-built.",
    "generated_at": "2026-12-05T05:35:25-05:00",
@@ -64441,6 +64548,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states agents working together efficiently must share semantics of data elements, e.g. by publishing metadata."
   },
+  "shared-state": {
+   "evidence_quote": "letting agents coordinate through a persistent store that all can read and write",
+   "generated_at": "2026-12-09T01:28:07-05:00",
+   "input_hash": "3f296495c6df83ec",
+   "model": "inkling-2-mini",
+   "name": "shared-state",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+    "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+   ],
+   "text": "Shared state is a multi-agent coordination pattern in which agents coordinate through a persistent store that all can read and write, removing the intermediary and central coordinator.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a multi-agent coordination pattern removing the intermediary/central coordinator via a persistent store all agents read and write."
+  },
   "shared-team-credit-joint-training": {
    "evidence_quote": "joint RL with shared team credit",
    "generated_at": "2026-12-05T02:49:08-05:00",
@@ -69214,20 +69337,21 @@
    "verifier_reason": "Passages define it as sustained interventions during delegation, listing the same examples."
   },
   "supervisor-pattern": {
-   "evidence_quote": "Agents keep their own scratchpads and append only final responses to a global scratchpad, with a supervisor routing to individual agents.",
-   "generated_at": "2026-12-06T02:33:41-05:00",
-   "input_hash": "77d3bb6c1505e7bb",
+   "evidence_quote": "Supervisor pattern uses independent scratchpads.",
+   "generated_at": "2026-12-09T01:27:43-05:00",
+   "input_hash": "7f4d74f53dcf2f46",
    "model": "inkling-2-mini",
    "name": "Supervisor pattern",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-langgraph-multi-agent-workflows-langchain",
+    "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
     "unstructured-dialogue-trades-coordination-for-observability"
    ],
-   "text": "The supervisor pattern is a multi-agent workflow pattern where a supervisor routes to individual agents, each keeping an independent scratchpad and appending only final responses to a global scratchpad.",
+   "text": "The supervisor pattern is a multi-agent coordination pattern in which a supervisor routes to individual agents; each agent keeps an independent scratchpad and appends only final responses to a global scratchpad.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state the supervisor pattern routes to individual agents with independent scratchpads and only final responses appended to a global scratchpad."
+   "verifier_reason": "Passages state a supervisor routes to individual agents; agents keep independent scratchpads and append only final responses to a global scratchpad."
   },
   "supervisor-with-specialists": {
    "evidence_quote": "supervisor-with-specialists where the supervisor sees specialists as tools rather than peers",
@@ -70951,6 +71075,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly states 89 Dockerized tasks, binary pass/fail grading, 5 trials, and the listed domains."
+  },
+  "termination-condition": {
+   "evidence_quote": "unless the design carries a termination condition up front, a time budget, a convergence threshold",
+   "generated_at": "2026-12-09T01:28:38-05:00",
+   "input_hash": "dfb6566f64680888",
+   "model": "inkling-2-mini",
+   "name": "termination condition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+   ],
+   "text": "A termination condition is a front-loaded stopping rule for shared-state loops, such as a time budget, a convergence threshold, or a designated agent deciding the store contains a sufficient answer.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says design should carry a termination condition up front, e.g. time budget, convergence threshold, or designated agent deciding sufficiency."
   },
   "terminus-2": {
    "evidence_quote": "human-designed harnesses (OpenCode, Terminus-2, Codex)",
@@ -75275,6 +75414,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it manufactures false consensus on contested material rather than resolving ambiguity."
   },
+  "unstructured-dialogue": {
+   "evidence_quote": "open-ended natural-language exchange makes coordination emergent and flexible",
+   "generated_at": "2026-12-09T01:28:38-05:00",
+   "input_hash": "624d84452c3af860",
+   "model": "inkling-2-mini",
+   "name": "unstructured dialogue",
+   "prompt_version": "d4",
+   "source_notes": [
+    "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+   ],
+   "text": "Unstructured dialogue is open-ended natural-language exchange that makes coordination emergent and flexible but produces opaque dialects, semantically unintelligible token traffic, and verbose shared scratchpads.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes open-ended natural-language exchange making coordination emergent/flexible but producing opaque dialects, unintelligible token traffic, verbose scratchpads."
+  },
   "unstructured-natural-language-exchange": {
    "evidence_quote": "Unstructured natural-language exchange lets agents coordinate flexibly but produces opaque dialects and verbose shared state that obscure oversight.",
    "generated_at": "2026-12-06T02:42:58-05:00",
@@ -78686,5 +78840,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T00:29:13-05:00"
+ "updated_at": "2026-12-09T01:29:00-05:00"
 }

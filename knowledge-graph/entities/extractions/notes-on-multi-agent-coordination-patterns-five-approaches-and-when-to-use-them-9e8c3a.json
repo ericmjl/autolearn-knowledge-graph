@@ -1,0 +1,119 @@
+{
+ "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c6ec13a61a3c7cca",
+ "extracted_at": "2026-12-09T01:16:00-05:00",
+ "prompt_tokens": 1693,
+ "completion_tokens": 4073,
+ "reasoning_tokens": 3319,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 91.6,
+ "completion_tokens_all": 4073,
+ "entities": [
+  {
+   "name": "multi-agent coordination patterns",
+   "type": "Paper",
+   "quote": "Notes on: Multi-agent coordination patterns: Five approaches and when to use them"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's essay on the five multi-agent coordination patterns"
+  },
+  {
+   "name": "orchestrator-subagent",
+   "type": "Method",
+   "quote": "the orchestrator-subagent pattern puts one lead agent in charge"
+  },
+  {
+   "name": "shared-state",
+   "type": "Method",
+   "quote": "the shared-state pattern removes the intermediary"
+  },
+  {
+   "name": "agent teams",
+   "type": "Method",
+   "quote": "agent teams for sustained, multi-step work"
+  },
+  {
+   "name": "message bus",
+   "type": "Method",
+   "quote": "message bus for event-driven workflows that vary"
+  },
+  {
+   "name": "information bottleneck",
+   "type": "Concept",
+   "quote": "The orchestrator becomes an information bottleneck."
+  },
+  {
+   "name": "first-class termination conditions",
+   "type": "Concept",
+   "quote": "Shared-state systems need first-class termination conditions."
+  },
+  {
+   "name": "reactive loops",
+   "type": "Concept",
+   "quote": "Reactive loops, where agent A writes a finding"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code dispatches subagents in the background"
+  }
+ ],
+ "relations": [
+  {
+   "source": "orchestrator-subagent",
+   "relation": "contrasts_with",
+   "target": "shared-state",
+   "quote": "the orchestrator-subagent pattern puts one lead agent in charge of planning, delegation, and synthesis while each subagent runs in its own context window and returns distilled findings; the shared-state pattern removes the intermediary",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets orchestrator-subagent and shared-state patterns against each other."
+  },
+  {
+   "source": "shared-state",
+   "relation": "depends_on",
+   "target": "first-class termination conditions",
+   "quote": "Shared-state systems need first-class termination conditions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states shared-state systems need first-class termination conditions."
+  },
+  {
+   "source": "orchestrator-subagent",
+   "relation": "contrasts_with",
+   "target": "agent teams",
+   "quote": "Choose orchestrator-subagent for short, focused subtasks with clear outputs; agent teams for sustained, multi-step work",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents orchestrator-subagent and agent teams as alternatives."
+  },
+  {
+   "source": "agent teams",
+   "relation": "contrasts_with",
+   "target": "message bus",
+   "quote": "agent teams for sustained, multi-step work; message bus for event-driven workflows that vary",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents agent teams and message bus as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "multi-agent coordination patterns",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's essay on the five multi-agent coordination patterns",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Anthropic's essay on the patterns, not that Anthropic proposed them."
+  }
+ ]
+}

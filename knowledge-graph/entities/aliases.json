@@ -3106,7 +3106,9 @@
   "multi-agent-coordination": {
    "name": "multi-agent coordination",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "multi-agent coordination patterns"
+   ],
    "status": "auto"
   },
   "scaffold-tax": {
@@ -31203,6 +31205,68 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "orchestrator-subagent": {
+   "name": "orchestrator-subagent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-state": {
+   "name": "shared-state",
+   "type": "Method",
+   "aliases": [
+    "shared state"
+   ],
+   "status": "auto"
+  },
+  "agent-teams": {
+   "name": "agent teams",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "message-bus": {
+   "name": "message bus",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "information-bottleneck": {
+   "name": "information bottleneck",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "first-class-termination-conditions": {
+   "name": "first-class termination conditions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reactive-loops": {
+   "name": "reactive loops",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unstructured-dialogue": {
+   "name": "unstructured dialogue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "termination-condition": {
+   "name": "termination condition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lossy-handoffs": {
+   "name": "lossy handoffs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -44578,6 +44642,76 @@
    "string": 0.769,
    "cosine": 0.774,
    "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "orchestrator-subagent",
+   "b": "orchestrated subagents",
+   "b_id": "orchestrated-subagents",
+   "string": 0.905,
+   "cosine": 0.815,
+   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shared-state",
+   "b": "harness state",
+   "b_id": "harness-state",
+   "string": 0.8,
+   "cosine": 0.712,
+   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent teams",
+   "b": "agent evals",
+   "b_id": "agent-evals",
+   "string": 0.8,
+   "cosine": 0.747,
+   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "information bottleneck",
+   "b": "verification bottleneck",
+   "b_id": "verification-bottleneck",
+   "string": 0.8,
+   "cosine": 0.793,
+   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reactive loops",
+   "b": "Active pool",
+   "b_id": "active-pool",
+   "string": 0.75,
+   "cosine": 0.643,
+   "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "termination condition",
+   "b": "first-class termination conditions",
+   "b_id": "first-class-termination-conditions",
+   "string": 0.778,
+   "cosine": 0.83,
+   "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lossy handoffs",
+   "b": "lost-in-handoff",
+   "b_id": "lost-in-handoff",
+   "string": 0.786,
+   "cosine": 0.841,
+   "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

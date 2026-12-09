@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1035,
+ "completion_tokens": 591,
+ "reasoning_tokens": 386,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.3,
+ "completion_tokens_all": 591,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-agent coordination patterns",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Anthropic's essay on the patterns, not that Anthropic proposed them."
+  },
+  {
+   "id": 1,
+   "source": "orchestrator-subagent",
+   "relation": "contrasts_with",
+   "target": "shared-state",
+   "verdict": "supported",
+   "reason": "Quote sets orchestrator-subagent and shared-state patterns against each other."
+  },
+  {
+   "id": 2,
+   "source": "shared-state",
+   "relation": "depends_on",
+   "target": "first-class termination conditions",
+   "verdict": "supported",
+   "reason": "Quote states shared-state systems need first-class termination conditions."
+  },
+  {
+   "id": 3,
+   "source": "orchestrator-subagent",
+   "relation": "contrasts_with",
+   "target": "agent teams",
+   "verdict": "supported",
+   "reason": "Quote presents orchestrator-subagent and agent teams as alternatives."
+  },
+  {
+   "id": 4,
+   "source": "agent teams",
+   "relation": "contrasts_with",
+   "target": "message bus",
+   "verdict": "supported",
+   "reason": "Quote presents agent teams and message bus as alternatives."
+  }
+ ]
+}

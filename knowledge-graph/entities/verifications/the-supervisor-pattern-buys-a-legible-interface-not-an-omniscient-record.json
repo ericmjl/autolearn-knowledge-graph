@@ -1,0 +1,38 @@
+{
+ "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 947,
+ "completion_tokens": 413,
+ "reasoning_tokens": 287,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.7,
+ "completion_tokens_all": 413,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "supervisor pattern",
+   "relation": "contrasts_with",
+   "target": "unstructured dialogue",
+   "verdict": "supported",
+   "reason": "Quote sets supervisor pattern against unstructured dialogue as a conversion/alternative."
+  },
+  {
+   "id": 1,
+   "source": "orchestrator-subagent",
+   "relation": "contrasts_with",
+   "target": "shared state",
+   "verdict": "supported",
+   "reason": "Quote contrasts orchestrator-subagent and shared state as distinct roles."
+  },
+  {
+   "id": 2,
+   "source": "shared state",
+   "relation": "depends_on",
+   "target": "termination condition",
+   "verdict": "supported",
+   "reason": "Quote attaches a termination condition to every shared-state loop."
+  }
+ ]
+}
