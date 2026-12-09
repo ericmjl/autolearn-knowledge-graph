@@ -21925,6 +21925,53 @@
       "created_at": "2026-12-09T01:03:14Z",
       "updated_at": "2026-12-09T01:03:14Z",
       "path": "source-notes/notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by.md"
+    },
+    {
+      "id": "raw-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "type": "RawArticle",
+      "label": "Building agents: When to fold subagents into your main agent loop",
+      "title": "Building agents: When to fold subagents into your main agent loop",
+      "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "hash_sha256": "b47d7b6e81097a1c",
+      "fetched_at": "2026-12-09T02:01:38Z",
+      "fetch_status": "ok",
+      "domain": "claude.com",
+      "path": "raw/building-agents-when-to-fold-subagents-into-your-main-agent-loop.md",
+      "created_at": "2026-12-09T02:08:10Z"
+    },
+    {
+      "id": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "type": "SourceNote",
+      "label": "Notes on: Building agents: When to fold subagents into your main agent loop",
+      "title": "Notes on: Building agents: When to fold subagents into your main agent loop",
+      "raw": "building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "url": "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "created_at": "2026-12-09T02:02:14Z",
+      "updated_at": "2026-12-09T02:02:14Z",
+      "path": "source-notes/notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop.md"
+    },
+    {
+      "id": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "type": "EvergreenNote",
+      "label": "A single agent loop beats the graph when one context window holds the task",
+      "title": "A single agent loop beats the graph when one context window holds the task",
+      "slug": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "inputs": [
+        "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+        "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
+      ],
+      "provenance_urls": [
+        "https://claude.com/resources/articles/building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+        "https://www.ideabosque.com/library/multi-agent-systems-coordination-patterns-failure-modes/",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-09T02:06:55Z",
+      "updated_at": "2026-12-09T02:06:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task.md"
     }
   ],
   "edges": [
@@ -32207,6 +32254,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -32540,6 +32608,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
       "target": "raw-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "raw-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
     },
     {
       "type": "SUMMARIZES",
@@ -34419,6 +34492,16 @@
       "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
       "why": "A\u2019s live-traffic shadow set and calendar-blindness argument independently evidence B\u2019s claim that calendar re-checks are inadequate and trigger-based re-audits are needed.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
     },
     {
       "type": "SYNTHESIZES",
@@ -39683,22 +39766,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
-      "target": "token-usage",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
-      "target": "claude-code",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
-      "target": "token-counts",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "agent-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
