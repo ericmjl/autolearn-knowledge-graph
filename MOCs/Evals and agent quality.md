@@ -168,6 +168,7 @@
 - [[notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and|When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark]]
 - [[notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration|Building Human-Adjudicated Gold Sets for LLM Judge Calibration]]
 - [[notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs|GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.]]
+- [[notes-on-adversarial-code-review-what-the-term-leaves-out|Adversarial code review: what the term leaves out]]
 
 ## Notes
 
@@ -356,6 +357,7 @@
 - [[prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest|Prevalence-preserving reporting and stratified oversampling keep a gold set honest]]
 - [[elicited-only-catch-rates-overstate-monitor-strength|Elicited-only catch rates overstate monitor strength]]
 - [[a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate|A pass mark on a flaky judge hides its own false-alarm rate]]
+- [[adversarial-independence-is-three-properties-not-one-frame|Adversarial independence is three properties, not one frame]]
 
 ## Open questions
 

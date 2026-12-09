@@ -23005,6 +23005,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline.md"
+    },
+    {
+      "id": "raw-adversarial-code-review-what-the-term-leaves-out",
+      "type": "RawArticle",
+      "label": "Adversarial code review: what the term leaves out",
+      "title": "Adversarial code review: what the term leaves out",
+      "url": "https://counterproof.io/adversarial-code-review/",
+      "hash_sha256": "bdabf794892d5a36",
+      "fetched_at": "2026-12-09T17:04:00Z",
+      "fetch_status": "ok",
+      "domain": "counterproof.io",
+      "path": "raw/adversarial-code-review-what-the-term-leaves-out.md",
+      "created_at": "2026-12-09T17:19:33Z"
+    },
+    {
+      "id": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+      "type": "SourceNote",
+      "label": "Notes on: Adversarial code review: what the term leaves out",
+      "title": "Notes on: Adversarial code review: what the term leaves out",
+      "raw": "adversarial-code-review-what-the-term-leaves-out",
+      "url": "https://counterproof.io/adversarial-code-review/",
+      "created_at": "2026-12-09T17:05:42Z",
+      "updated_at": "2026-12-09T17:05:42Z",
+      "path": "source-notes/notes-on-adversarial-code-review-what-the-term-leaves-out.md"
+    },
+    {
+      "id": "adversarial-independence-is-three-properties-not-one-frame",
+      "type": "EvergreenNote",
+      "label": "Adversarial independence is three properties, not one frame",
+      "title": "Adversarial independence is three properties, not one frame",
+      "slug": "adversarial-independence-is-three-properties-not-one-frame",
+      "inputs": [
+        "notes-on-adversarial-code-review-what-the-term-leaves-out",
+        "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+      ],
+      "provenance_urls": [
+        "https://counterproof.io/adversarial-code-review/",
+        "https://hexisteme.github.io/notes/an-empty-prompt-is-not-a-blind-review.html",
+        "https://arxiv.org/html/2609.31937v1",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-09T17:15:55Z",
+      "updated_at": "2026-12-09T17:15:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/adversarial-independence-is-three-properties-not-one-frame.md"
     }
   ],
   "edges": [
@@ -33861,6 +33910,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "harness-around",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33894,6 +33985,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
       "target": "raw-acm-agentic-context-management-for-long-horizon-tasks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+      "target": "raw-adversarial-code-review-what-the-term-leaves-out"
     },
     {
       "type": "SUMMARIZES",
@@ -36452,6 +36548,16 @@
       "target": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
       "why": "Note A builds on Note B\u2019s FoT diversity-over-depth claim by adding an adaptive per-node width/depth mechanism and budget-dependent rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "adversarial-independence-is-three-properties-not-one-frame",
+      "target": "notes-on-adversarial-code-review-what-the-term-leaves-out"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "adversarial-independence-is-three-properties-not-one-frame",
+      "target": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
     },
     {
       "type": "SYNTHESIZES",
@@ -41905,43 +42011,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
-      "target": "harness-around",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
-      "target": "tool-definitions",
+      "source": "adversarial-independence-is-three-properties-not-one-frame",
+      "target": "fresh-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
