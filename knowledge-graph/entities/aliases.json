@@ -32077,6 +32077,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "within-session-drift": {
+   "name": "within-session drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-agent-per-user-baseline": {
+   "name": "per-agent/per-user baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-baselining": {
+   "name": "behavioral baselining",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "preventative-governance-enforcement": {
+   "name": "preventative governance enforcement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-rules": {
+   "name": "detection rules",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "most-conservative-literal-rule": {
+   "name": "most conservative literal rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benign-alerts-per-endpoint-per-day": {
+   "name": "benign alerts per endpoint per day",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-mix-similarity": {
+   "name": "tool-mix similarity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manifold": {
+   "name": "Manifold",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intent-drift-noise": {
+   "name": "Intent Drift Noise",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "within-session-intent-drift": {
+   "name": "within-session intent drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-user-per-agent-behavioral-baselines": {
+   "name": "per-user, per-agent behavioral baselines",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "literal-drift-rule": {
+   "name": "literal drift rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "median-tool-mix-similarity": {
+   "name": "median tool-mix similarity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "profiles": {
+   "name": "profiles",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deployment-identity": {
+   "name": "Deployment identity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prohibited-transitions": {
+   "name": "prohibited transitions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -45952,6 +46054,56 @@
    "string": 0.8,
    "cosine": 0.764,
    "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-agent/per-user baseline",
+   "b": "single-agent baseline",
+   "b_id": "single-agent-baseline",
+   "string": 0.667,
+   "cosine": 0.879,
+   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "within-session intent drift",
+   "b": "within-session drift",
+   "b_id": "within-session-drift",
+   "string": 0.851,
+   "cosine": 0.92,
+   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-user, per-agent behavioral baselines",
+   "b": "per-agent/per-user baseline",
+   "b_id": "per-agent-per-user-baseline",
+   "string": 0.8,
+   "cosine": 0.933,
+   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "median tool-mix similarity",
+   "b": "tool-mix similarity",
+   "b_id": "tool-mix-similarity",
+   "string": 0.844,
+   "cosine": 0.911,
+   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Deployment identity",
+   "b": "deployment data",
+   "b_id": "deployment-data",
+   "string": 0.765,
+   "cosine": 0.855,
+   "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

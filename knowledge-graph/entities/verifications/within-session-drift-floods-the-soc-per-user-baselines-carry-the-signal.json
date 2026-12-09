@@ -1,0 +1,38 @@
+{
+ "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 946,
+ "completion_tokens": 731,
+ "reasoning_tokens": 587,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 731,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-user, per-agent behavioral baselines",
+   "relation": "improves_on",
+   "target": "within-session intent drift",
+   "verdict": "supported",
+   "reason": "Quote says baselines are the workable replacement for the losing within-session intent drift rule."
+  },
+  {
+   "id": 1,
+   "source": "literal drift rule",
+   "relation": "measured_by",
+   "target": "benign alerts per endpoint per day",
+   "verdict": "supported",
+   "reason": "Quote reports the rule's rate of benign alerts per endpoint per day, a metric it is measured by."
+  },
+  {
+   "id": 2,
+   "source": "profiles",
+   "relation": "depends_on",
+   "target": "Deployment identity",
+   "verdict": "supported",
+   "reason": "Quote states profiles anchor to Deployment identity so they survive pod churn."
+  }
+ ]
+}

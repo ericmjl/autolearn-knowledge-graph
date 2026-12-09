@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "08f646746f3b09b7",
+ "extracted_at": "2026-12-09T13:19:52-05:00",
+ "prompt_tokens": 1695,
+ "completion_tokens": 3318,
+ "reasoning_tokens": 2614,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.5,
+ "completion_tokens_all": 3318,
+ "entities": [
+  {
+   "name": "within-session drift",
+   "type": "Concept",
+   "quote": "anomaly detection against the historical per-agent/per-user baseline is more defensible than within-session drift"
+  },
+  {
+   "name": "per-agent/per-user baseline",
+   "type": "Concept",
+   "quote": "anomaly detection against the historical per-agent/per-user baseline is more defensible than within-session drift"
+  },
+  {
+   "name": "behavioral baselining",
+   "type": "Method",
+   "quote": "The fix is behavioral baselining per user and agent over time"
+  },
+  {
+   "name": "preventative governance enforcement",
+   "type": "Concept",
+   "quote": "plus preventative governance enforcement for transitions that should not happen at all rather than detection rules for them"
+  },
+  {
+   "name": "detection rules",
+   "type": "Concept",
+   "quote": "plus preventative governance enforcement for transitions that should not happen at all rather than detection rules for them"
+  },
+  {
+   "name": "most conservative literal rule",
+   "type": "Method",
+   "quote": "The most conservative literal rule, alert when a session switches project context mid-stream"
+  },
+  {
+   "name": "benign alerts per endpoint per day",
+   "type": "Metric",
+   "quote": "produced 0.40 benign alerts per endpoint per day"
+  },
+  {
+   "name": "tool-mix similarity",
+   "type": "Metric",
+   "quote": "median tool-mix similarity 0.76 versus 0.35"
+  },
+  {
+   "name": "Manifold",
+   "type": "Organization",
+   "quote": "The Manifold source argues"
+  },
+  {
+   "name": "Intent Drift Noise",
+   "type": "Paper",
+   "quote": "Notes on: Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold"
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-agent/per-user baseline",
+   "relation": "contrasts_with",
+   "target": "within-session drift",
+   "quote": "anomaly detection against the historical per-agent/per-user baseline is more defensible than within-session drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts baseline with within-session drift as alternatives."
+  },
+  {
+   "source": "preventative governance enforcement",
+   "relation": "contrasts_with",
+   "target": "detection rules",
+   "quote": "plus preventative governance enforcement for transitions that should not happen at all rather than detection rules for them",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets preventative enforcement against detection rules."
+  },
+  {
+   "source": "most conservative literal rule",
+   "relation": "measured_by",
+   "target": "benign alerts per endpoint per day",
+   "quote": "The most conservative literal rule, alert when a session switches project context mid-stream, produced 0.40 benign alerts per endpoint per day",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports the rule's benign alerts per endpoint per day."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

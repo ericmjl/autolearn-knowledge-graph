@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 958,
+ "completion_tokens": 577,
+ "reasoning_tokens": 458,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.6,
+ "completion_tokens_all": 577,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-agent/per-user baseline",
+   "relation": "contrasts_with",
+   "target": "within-session drift",
+   "verdict": "supported",
+   "reason": "Quote contrasts baseline with within-session drift as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "preventative governance enforcement",
+   "relation": "contrasts_with",
+   "target": "detection rules",
+   "verdict": "supported",
+   "reason": "Quote sets preventative enforcement against detection rules."
+  },
+  {
+   "id": 2,
+   "source": "most conservative literal rule",
+   "relation": "measured_by",
+   "target": "benign alerts per endpoint per day",
+   "verdict": "supported",
+   "reason": "Quote reports the rule's benign alerts per endpoint per day."
+  }
+ ]
+}

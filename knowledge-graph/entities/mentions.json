@@ -2571,7 +2571,7 @@
   "type": "Concept",
   "quote": "Adversarial independence is three properties, not one frame.",
   "id": "adversarial-independence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -2580,7 +2580,7 @@
   "type": "Concept",
   "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
   "id": "task-framing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -2589,7 +2589,7 @@
   "type": "Concept",
   "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
   "id": "error-independence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -2598,7 +2598,7 @@
   "type": "Concept",
   "quote": "the word adversarial bundles the task framing, error independence between reviewers, and organizational independence of whoever signs",
   "id": "organizational-independence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -2607,7 +2607,7 @@
   "type": "Paper",
   "quote": "A study across more than 350 models, reported in the CounterProof source, finds that two models that both get something wrong agree on the same wrong answer far more often than chance",
   "id": "counterproof-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -2616,7 +2616,7 @@
   "type": "Concept",
   "quote": "The error-independence half is where two-reviewer setups fall short.",
   "id": "two-reviewer-setups",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -2625,7 +2625,7 @@
   "type": "Method",
   "quote": "The synthesis is a three-leg checklist.",
   "id": "three-leg-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -2643,7 +2643,7 @@
   "type": "Concept",
   "quote": "A blind phase satisfies one leg, so the reachable surface alone is not an audit.",
   "id": "blind-phase",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adversarial-independence-is-three-properties-not-one-frame",
@@ -2652,7 +2652,7 @@
   "type": "Person",
   "quote": "Then a named person signs, so the record names an accountable party instead of a model's verdict.",
   "id": "named-person",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
@@ -19590,7 +19590,7 @@
   "type": "Concept",
   "quote": "The authors separate four practices that go by the name adversarial code review",
   "id": "adversarial-code-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -19599,7 +19599,7 @@
   "type": "Method",
   "quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
   "id": "critic-prompt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -19608,7 +19608,7 @@
   "type": "Method",
   "quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
   "id": "two-reviewer-orchestrator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -19617,7 +19617,7 @@
   "type": "Method",
   "quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
   "id": "platform-ensemble",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -19626,7 +19626,7 @@
   "type": "Method",
   "quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
   "id": "attacker-minded-human-reviewers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -19662,7 +19662,7 @@
   "type": "Concept",
   "quote": "the brief (prompt, tools, evidence bundle, role framing)",
   "id": "brief",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -19671,7 +19671,7 @@
   "type": "Concept",
   "quote": "Blind outputs are captured before adjudication exists",
   "id": "blind-outputs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -19680,7 +19680,7 @@
   "type": "Concept",
   "quote": "Evidence rungs grade findings",
   "id": "evidence-rungs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -19689,7 +19689,7 @@
   "type": "Concept",
   "quote": "adjudication should end in a named signature over a record",
   "id": "named-signature",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
@@ -38140,6 +38140,96 @@
   "quote": "instead of only at full suite runs",
   "id": "full-suite-runs",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "within-session drift",
+  "type": "Concept",
+  "quote": "anomaly detection against the historical per-agent/per-user baseline is more defensible than within-session drift",
+  "id": "within-session-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "per-agent/per-user baseline",
+  "type": "Concept",
+  "quote": "anomaly detection against the historical per-agent/per-user baseline is more defensible than within-session drift",
+  "id": "per-agent-per-user-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "behavioral baselining",
+  "type": "Method",
+  "quote": "The fix is behavioral baselining per user and agent over time",
+  "id": "behavioral-baselining",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "preventative governance enforcement",
+  "type": "Concept",
+  "quote": "plus preventative governance enforcement for transitions that should not happen at all rather than detection rules for them",
+  "id": "preventative-governance-enforcement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "detection rules",
+  "type": "Concept",
+  "quote": "plus preventative governance enforcement for transitions that should not happen at all rather than detection rules for them",
+  "id": "detection-rules",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "most conservative literal rule",
+  "type": "Method",
+  "quote": "The most conservative literal rule, alert when a session switches project context mid-stream",
+  "id": "most-conservative-literal-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "benign alerts per endpoint per day",
+  "type": "Metric",
+  "quote": "produced 0.40 benign alerts per endpoint per day",
+  "id": "benign-alerts-per-endpoint-per-day",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "tool-mix similarity",
+  "type": "Metric",
+  "quote": "median tool-mix similarity 0.76 versus 0.35",
+  "id": "tool-mix-similarity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "Manifold",
+  "type": "Organization",
+  "quote": "The Manifold source argues",
+  "id": "manifold",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+  "kind": "source-note",
+  "surface": "Intent Drift Noise",
+  "type": "Paper",
+  "quote": "Notes on: Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold",
+  "id": "intent-drift-noise",
+  "how": "new"
  },
  {
   "note": "notes-on-introducing-advanced-tool-use-for-claude",
@@ -74517,6 +74607,87 @@
   "type": "Method",
   "quote": "Evals are product-specific checks run on a cadence, from fast unit tests on every change to human/model eval and A/B testing at higher cost",
   "id": "b-testing",
+  "how": "alias"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "within-session intent drift",
+  "type": "Concept",
+  "quote": "Within-session intent drift is a losing detection rule at scale; per-user, per-agent behavioral baselines are the workable replacement.",
+  "id": "within-session-intent-drift",
+  "how": "new"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "per-user, per-agent behavioral baselines",
+  "type": "Concept",
+  "quote": "Within-session intent drift is a losing detection rule at scale; per-user, per-agent behavioral baselines are the workable replacement.",
+  "id": "per-user-per-agent-behavioral-baselines",
+  "how": "new"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "literal drift rule",
+  "type": "Concept",
+  "quote": "the most conservative literal drift rule still fires 0.40 benign alerts per endpoint per day",
+  "id": "literal-drift-rule",
+  "how": "new"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "benign alerts per endpoint per day",
+  "type": "Metric",
+  "quote": "the most conservative literal drift rule still fires 0.40 benign alerts per endpoint per day",
+  "id": "benign-alerts-per-endpoint-per-day",
+  "how": "alias"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "median tool-mix similarity",
+  "type": "Metric",
+  "quote": "a median tool-mix similarity of 0.76 versus 0.35 across users",
+  "id": "median-tool-mix-similarity",
+  "how": "new"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "profiles",
+  "type": "Concept",
+  "quote": "profiles anchor to Deployment identity so they survive pod churn",
+  "id": "profiles",
+  "how": "new"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "Deployment identity",
+  "type": "Concept",
+  "quote": "profiles anchor to Deployment identity so they survive pod churn",
+  "id": "deployment-identity",
+  "how": "new"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "prohibited transitions",
+  "type": "Concept",
+  "quote": "block prohibited transitions, like commingling customer data in a session, by policy up front",
+  "id": "prohibited-transitions",
+  "how": "new"
+ },
+ {
+  "note": "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal",
+  "kind": "evergreen",
+  "surface": "Manifold",
+  "type": "Organization",
+  "quote": "According to the Manifold source",
+  "id": "manifold",
   "how": "alias"
  },
  {
