@@ -22218,6 +22218,55 @@
       "created_at": "2026-12-09T07:01:37Z",
       "updated_at": "2026-12-09T07:01:37Z",
       "path": "source-notes/notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes.md"
+    },
+    {
+      "id": "raw-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+      "type": "RawArticle",
+      "label": "Bias in the Loop: Auditing LLM-as-a-Judge for Software Engineering",
+      "title": "Bias in the Loop: Auditing LLM-as-a-Judge for Software Engineering",
+      "url": "https://arxiv.org/html/2604.16790",
+      "hash_sha256": "0dae9c0922eb2a44",
+      "fetched_at": "2026-12-09T08:03:28Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering.md",
+      "created_at": "2026-12-09T08:14:26Z"
+    },
+    {
+      "id": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+      "type": "SourceNote",
+      "label": "Notes on: Bias in the Loop: Auditing LLM-as-a-Judge for Software Engineering",
+      "title": "Notes on: Bias in the Loop: Auditing LLM-as-a-Judge for Software Engineering",
+      "raw": "bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+      "url": "https://arxiv.org/html/2604.16790",
+      "created_at": "2026-12-09T08:09:39Z",
+      "updated_at": "2026-12-09T08:09:39Z",
+      "path": "source-notes/notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering.md"
+    },
+    {
+      "id": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+      "type": "EvergreenNote",
+      "label": "Code judge audits need answer rate and repeatability, not accuracy alone",
+      "title": "Code judge audits need answer rate and repeatability, not accuracy alone",
+      "slug": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+      "inputs": [
+        "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+        "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.16790",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-09T08:12:59Z",
+      "updated_at": "2026-12-09T08:12:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone.md"
     }
   ],
   "edges": [
@@ -32731,6 +32780,118 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-can-compaction-summaries-be-trusted",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-compaction-summary-is-tool-output-in-a-trusted-slot",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-reports-are-auditable-only-against-the-transcript",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33034,6 +33195,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses",
       "target": "raw-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+      "target": "raw-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering"
     },
     {
       "type": "SUMMARIZES",
@@ -35788,6 +35954,16 @@
       "target": "context-signals-outrank-context-size",
       "why": "Note A builds on Note B's signal-over-size claim and adds concrete mechanisms, division of labor, and tuning details.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+      "target": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+      "target": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument"
     },
     {
       "type": "SYNTHESIZES",
@@ -40287,113 +40463,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-can-compaction-summaries-be-trusted",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-compaction-summary-is-tool-output-in-a-trusted-slot",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-out-gains-need-both-protocol-stress-and-a-reliability-tail",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "subagent-reports-are-auditable-only-against-the-transcript",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol",
-      "target": "tool-output",
+      "source": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -164,6 +164,7 @@
 - [[notes-on-agent-harnesses-need-their-ebpf|Agent Harnesses Need Their eBPF]]
 - [[notes-on-confidence-intervals-for-llm-eval-release-gates|Confidence Intervals for LLM Eval Release Gates]]
 - [[notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement|When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement]]
+- [[notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering|Bias in the Loop: Auditing LLM-as-a-Judge for Software Engineering]]
 
 ## Notes
 
@@ -346,6 +347,7 @@
 - [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]
 - [[sample-size-for-a-release-gate-follows-material-harm|Sample size for a release gate follows material harm]]
 - [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]
+- [[code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone|Code judge audits need answer rate and repeatability, not accuracy alone]]
 
 ## Open questions
 
