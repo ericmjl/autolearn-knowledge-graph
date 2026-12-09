@@ -3745,6 +3745,11 @@
           "to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
           "rel": "extends",
           "why": "Note A builds on Note B's interaction-level stakes and adds new scope: trajectory-graded evals plus production monitoring."
+        },
+        {
+          "to": "false-success-needs-a-witness-the-agent-cannot-author",
+          "rel": "extends",
+          "why": "Note B broadens the false-success/outside-witness point into trajectory-level evals plus production monitoring."
         }
       ]
     },
@@ -3906,6 +3911,11 @@
           "to": "focused-agents-outperform-tool-heavy-monoliths",
           "rel": "extends",
           "why": "Note A builds on Note B\u2019s focused-agent/graph-structure claim by adding drift instrumentation and always-on oversight as the stability mechanism."
+        },
+        {
+          "to": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+          "rel": "supports",
+          "why": "B independently evidences A's claim that split boundaries impose real costs: added boundaries degrade inter-agent coherence, reinforcing that work fitting in one context window should avoid graph handoffs."
         }
       ]
     },
@@ -5226,6 +5236,11 @@
           "to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
           "rel": "extends",
           "why": "Note A builds on Note B\u2019s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet."
+        },
+        {
+          "to": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+          "rel": "extends",
+          "why": "Note B builds on Note A\u2019s allowlist/per-agent-credential pairing and adds the mechanism underneath it (task-scoped credentials, harness/network enforcement, Trust Ratchet)."
         }
       ]
     },
@@ -6082,6 +6097,11 @@
           "to": "focused-agents-outperform-tool-heavy-monoliths",
           "rel": "extends",
           "why": "Note A builds on Note B's focused-agent decomposition claim and adds the coordination-failure mechanism, conditions, and scope."
+        },
+        {
+          "to": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+          "rel": "extends",
+          "why": "B builds on the same single-agent-vs-graph question and adds the coordination-failure mechanism and failure-mode catalog."
         }
       ]
     },
@@ -7794,6 +7814,11 @@
           "to": "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
           "rel": "supports",
           "why": "B gives the mechanism/evidence that judge changes shift scoring behavior before aggregate metrics move, supporting A\u2019s event-driven re-baseline and drift-signal gating."
+        },
+        {
+          "to": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+          "rel": "supports",
+          "why": "B gives independent evidence that aggregate scores/version movement can hide drift, supporting A\u2019s claim that the version number is only a trigger, not evidence."
         }
       ]
     },
@@ -7848,6 +7873,11 @@
           "to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
           "rel": "extends",
           "why": "Note A builds on Note B's claim that outcome-level benchmarks miss interaction-level misalignment, adding a new mechanism (trained self-report/confession) and stronger evidence."
+        },
+        {
+          "to": "false-success-needs-a-witness-the-agent-cannot-author",
+          "rel": "extends",
+          "why": "B builds on A\u2019s false-success/independent-check theme and adds a new mechanism: trained self-report/confession as a detectable signal."
         }
       ]
     },
@@ -8276,6 +8306,11 @@
           "to": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
           "rel": "extends",
           "why": "A builds on B\u2019s clearing/compaction/memory division by adding a per-task-type threshold, verbatim-tail preservation, and new behavioral/cost evidence."
+        },
+        {
+          "to": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+          "rel": "extends",
+          "why": "Note B builds on the harness-layer compaction decision in Note A and adds a concrete task-type threshold plus verbatim-tail rule."
         }
       ]
     },
@@ -9608,6 +9643,16 @@
           "to": "growing-capability-makes-proxy-rewards-less-reliable",
           "rel": "extends",
           "why": "Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability)."
+        },
+        {
+          "to": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+          "rel": "extends",
+          "why": "Note B adds an operational mechanism/scope for detecting proxy-vs-true divergence that goes beyond Note A\u2019s caution that the synthetic-training premise remains unverified."
+        },
+        {
+          "to": "false-success-needs-a-witness-the-agent-cannot-author",
+          "rel": "extends",
+          "why": "B builds on A\u2019s measurement-gap/outside-witness concern by adding a concrete trajectory-tracking mechanism and operational recipe."
         }
       ]
     },
@@ -10937,6 +10982,11 @@
           "to": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking",
           "rel": "extends",
           "why": "A builds on B\u2019s trajectory-tracking claim by adding the localization/reliability ceiling and the need for multiple independent detectors."
+        },
+        {
+          "to": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+          "rel": "supports",
+          "why": "B gives independent evidence that monitors are limited and not sufficient, supporting A's caution that the synthetic-training premise remains unverified."
         }
       ]
     },
@@ -12170,6 +12220,11 @@
           "to": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval",
           "rel": "extends",
           "why": "A explicitly builds on B\u2019s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost."
+        },
+        {
+          "to": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+          "rel": "extends",
+          "why": "B builds on A's sealed-harness/leakage framing and adds a concrete second channel plus quantified cost."
         }
       ]
     },
@@ -12444,6 +12499,11 @@
           "to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
           "rel": "extends",
           "why": "Note A builds on Note B's egress-allowlist/per-agent-credential posture by adding the incident mechanism and a pre-run scoping rule."
+        },
+        {
+          "to": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+          "rel": "extends",
+          "why": "Note B builds on Note A's egress-verification lesson by adding a new mechanism and scope: out-of-scope actions cluster into pursued behaviors under pressure, so internet access must be actively justified and paired with monitoring and per-agent identity."
         }
       ]
     },
@@ -13237,6 +13297,11 @@
           "to": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
           "rel": "extends",
           "why": "A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel."
+        },
+        {
+          "to": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+          "rel": "extends",
+          "why": "Note B builds on Note A's harness-leakage claim and adds the prompt/task-text contamination channel as a second required side."
         }
       ]
     },
@@ -14318,6 +14383,11 @@
           "to": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
           "rel": "extends",
           "why": "Note A generalizes Note B\u2019s per-model compaction-timing measurement into a broader per-model harness-configuration rule across every knob."
+        },
+        {
+          "to": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+          "rel": "extends",
+          "why": "Note B builds on Note A\u2019s harness/serving split by generalizing compaction timing into a per-model harness-configuration rule across every knob."
         }
       ]
     },
@@ -14376,6 +14446,11 @@
           "to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
           "rel": "extends",
           "why": "Note A builds on Note B\u2019s detection-vs-localization split and adds a new benchmark-design condition/mechanism for the held-back ability."
+        },
+        {
+          "to": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+          "rel": "extends",
+          "why": "Note B builds on the presence-vs-localization split in Note A and adds the benchmark-design mechanism/scope (contrastive vs isolated, benign ratio, cluster size)."
         }
       ]
     },
@@ -15236,6 +15311,11 @@
           "to": "focused-agents-outperform-tool-heavy-monoliths",
           "rel": "extends",
           "why": "Note A builds on Note B\u2019s focused-agents claim and adds a new condition/mechanism: decomposition gains depend on artifact-based handoffs rather than prose."
+        },
+        {
+          "to": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+          "rel": "supports",
+          "why": "B gives a mechanism/evidence for A\u2019s claim that graph splits and handoffs are costly."
         }
       ]
     },
@@ -15353,6 +15433,11 @@
           "to": "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
           "rel": "extends",
           "why": "A explicitly builds on B\u2019s outcome/interaction-level misalignment claim and adds a new timing condition: gates at the onset seam rather than end of run."
+        },
+        {
+          "to": "false-success-needs-a-witness-the-agent-cannot-author",
+          "rel": "extends",
+          "why": "Note B builds on the false-success/status-claim theme and adds a new timing mechanism: gates at the onset seam rather than end-of-run."
         }
       ]
     },
@@ -15691,6 +15776,11 @@
           "to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
           "rel": "extends",
           "why": "Note A builds on Note B\u2019s trajectory-monitoring finding by adding CoT monitoring as a separate presence detector and a new fragility constraint."
+        },
+        {
+          "to": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+          "rel": "supports",
+          "why": "Note B independently corroborates Note A\u2019s claim that presence detection and exact localization are separate problems, while adding a different mechanism/scope rather than making the identical claim."
         }
       ]
     },
@@ -18156,7 +18246,14 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone.md"
+      "path": "evergreen/compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone.md",
+      "links": [
+        {
+          "to": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+          "rel": "extends",
+          "why": "B builds on A\u2019s harness/serving division by adding a phase-dependent, learned compaction-timing policy rather than a fixed per-model threshold."
+        }
+      ]
     },
     {
       "id": "where-agents",
@@ -19159,7 +19256,14 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument.md"
+      "path": "evergreen/a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument.md",
+      "links": [
+        {
+          "to": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+          "rel": "extends",
+          "why": "B takes A\u2019s broader recalibration trigger and adds the provider-refresh/drift-layer mechanism."
+        }
+      ]
     },
     {
       "id": "full-context",
@@ -20203,7 +20307,14 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand.md"
+      "path": "evergreen/tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand.md",
+      "links": [
+        {
+          "to": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+          "rel": "extends",
+          "why": "Note B builds on Note A\u2019s client-executed/discovery boundary and adds a concrete mechanism and scope: in-app lookup, one round trip per search, and mid-conversation tool exposure."
+        }
+      ]
     },
     {
       "id": "raw-how-to-detect-evaluation-drift-in-llm-test-suites-before-your-scores-become-meaningless",
@@ -20892,7 +21003,14 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix.md"
+      "path": "evergreen/stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix.md",
+      "links": [
+        {
+          "to": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+          "rel": "extends",
+          "why": "Note B builds on Note A\u2019s hosted/client and cache-stability points and adds a new framing/scope: deferred schemas as a caching policy, plus the billing side and the full discipline."
+        }
+      ]
     },
     {
       "id": "raw-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
@@ -21190,7 +21308,14 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/false-success-needs-a-witness-the-agent-cannot-author.md"
+      "path": "evergreen/false-success-needs-a-witness-the-agent-cannot-author.md",
+      "links": [
+        {
+          "to": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment",
+          "rel": "extends",
+          "why": "A keeps B\u2019s core claim that self-reports are not trustworthy and adds concrete detector/evidence detail."
+        }
+      ]
     },
     {
       "id": "raw-finding-widespread-cheating-on-popular-agent-benchmarks",
@@ -21237,7 +21362,24 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks.md"
+      "path": "evergreen/a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks.md",
+      "links": [
+        {
+          "to": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+          "rel": "extends",
+          "why": "A builds on held-out testing by adding the harness itself as a leakage channel and extending the setpoint beyond the check."
+        },
+        {
+          "to": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+          "rel": "extends",
+          "why": "A builds on B's sealed-harness framing and adds the concrete harness-leakage/setpoint scope."
+        },
+        {
+          "to": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+          "rel": "extends",
+          "why": "A builds on B's verification-loop theme by adding the harness/leakage condition that can break the check itself."
+        }
+      ]
     },
     {
       "id": "eval-suite",
@@ -21309,7 +21451,14 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency.md"
+      "path": "evergreen/pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency.md",
+      "links": [
+        {
+          "to": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+          "rel": "extends",
+          "why": "B builds on the calibrated-judge synthesis and adds the versioned-dependency management layer: pinning, anchor sets, migration mapping and re-checking."
+        }
+      ]
     },
     {
       "id": "raw-benchmark-contamination-detection-n-grams-miss-paraphrases",
@@ -21419,7 +21568,29 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline.md"
+      "path": "evergreen/a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline.md",
+      "links": [
+        {
+          "to": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
+          "rel": "extends",
+          "why": "A builds on B\u2019s recurring judge-validation gate and adds a vendor-refresh-specific pre-registered re-audit trigger, frozen set, paired re-test, and release rule."
+        },
+        {
+          "to": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+          "rel": "extends",
+          "why": "A builds on B's judge-calibration/refresh concern and adds a pre-registered release rule, frozen paired re-test, and separate average/critical-failure reading."
+        },
+        {
+          "to": "agent-observability-is-a-lifecycle-not-a-dashboard",
+          "rel": "extends",
+          "why": "A builds on the gate/judge-pinning idea and adds a pre-registered release rule, threshold and paired re-test for vendor refreshes."
+        },
+        {
+          "to": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
+          "rel": "extends",
+          "why": "A builds on B\u2019s trigger-based re-audit idea by adding a pre-registered release rule, frozen set, paired re-test, and triage thresholds."
+        }
+      ]
     },
     {
       "id": "raw-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
@@ -21516,7 +21687,19 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers.md"
+      "path": "evergreen/compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers.md",
+      "links": [
+        {
+          "to": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+          "rel": "extends",
+          "why": "Note A keeps the harness-layer compaction result from Note B and extends it to the serving/KV-cache layer and the broader stable-prefix reuse picture."
+        },
+        {
+          "to": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+          "rel": "extends",
+          "why": "A builds on B\u2019s per-model timing claim and adds the serving-layer reuse/cache division of labor."
+        }
+      ]
     },
     {
       "id": "tool-search",
@@ -21636,7 +21819,24 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports.md"
+      "path": "evergreen/a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports.md",
+      "links": [
+        {
+          "to": "uncalibrated-judges-may-comment-but-must-never-block-the-merge",
+          "rel": "extends",
+          "why": "A builds on B\u2019s calibration/promotion gate by adding the precision ceiling: the judge may gate only decisions within the precision its measured agreement supports."
+        },
+        {
+          "to": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
+          "rel": "extends",
+          "why": "Note A builds on Note B\u2019s recurring validation/drift-gate framing and adds a new precision-ceiling condition for which decisions the judge may gate."
+        },
+        {
+          "to": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
+          "rel": "extends",
+          "why": "Note A builds on Note B's calibration/re-calibration claim and adds a new gating condition: the judge may gate only decisions whose required precision its measured agreement supports."
+        }
+      ]
     },
     {
       "id": "raw-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
@@ -21801,7 +22001,24 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session.md"
+      "path": "evergreen/an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session.md",
+      "links": [
+        {
+          "to": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
+          "rel": "extends",
+          "why": "Note A builds on Note B\u2019s allowlist/per-agent-credentials pairing by adding the runtime-check/precedence mechanism and pilot verification."
+        },
+        {
+          "to": "egress-control-is-the-boundary-that-makes-unattended-sandboxes-real",
+          "rel": "extends",
+          "why": "Note A builds on Note B's egress-control claim by adding a runtime-verification condition and precedence mechanism."
+        },
+        {
+          "to": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",
+          "rel": "extends",
+          "why": "A builds on B\u2019s containment/egress point by adding the specific condition that an egress allowlist must be verified at runtime and in logs, not trusted from the file."
+        }
+      ]
     },
     {
       "id": "raw-agent-harnesses-need-their-ebpf",
@@ -21971,7 +22188,19 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task.md"
+      "path": "evergreen/a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task.md",
+      "links": [
+        {
+          "to": "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
+          "rel": "extends",
+          "why": "A builds on B\u2019s coordination/decomposition boundary and adds a concrete working-set/context-window condition, folding procedure, and tool-count threshold."
+        },
+        {
+          "to": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+          "rel": "extends",
+          "why": "Note A explicitly builds on the focused-decomposition note\u2019s measurement-gated escalation rule and adds a concrete folding procedure and boundary criterion."
+        }
+      ]
     },
     {
       "id": "raw-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
@@ -22049,7 +22278,29 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/a-monitoring-promise-is-only-as-strong-as-its-capture.md"
+      "path": "evergreen/a-monitoring-promise-is-only-as-strong-as-its-capture.md",
+      "links": [
+        {
+          "to": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
+          "rel": "extends",
+          "why": "Note A builds on Note B\u2019s in-the-wild failure finding and adds a new condition/mechanism: the promise is attribution-only and the synthetic-training premise stays unverified until the capture and slice coverage are read."
+        },
+        {
+          "to": "prepare-the-reward-hacking-monitor-before-the-update-not-after",
+          "rel": "extends",
+          "why": "Note A keeps B's proactive-preparation posture but adds a new condition: the synthetic-training premise is unverified until the capture/generalization numbers and slice coverage are read."
+        },
+        {
+          "to": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+          "rel": "extends",
+          "why": "A builds on B's in-the-wild evidence and adds a new condition: the synthetic-training premise remains unverified until the capture behind the generalization numbers is read."
+        },
+        {
+          "to": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
+          "rel": "extends",
+          "why": "A builds on B\u2019s stratified-validation rule by adding the capture/attribution-only condition and the requirement that generalization numbers remain unverified until the capture and slice coverage are read."
+        }
+      ]
     },
     {
       "id": "raw-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
@@ -22111,7 +22362,19 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/aggregate-checkpoint-metrics-hide-localized-reward-hacking.md"
+      "path": "evergreen/aggregate-checkpoint-metrics-hide-localized-reward-hacking.md",
+      "links": [
+        {
+          "to": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+          "rel": "extends",
+          "why": "Note A builds on Note B's trajectory-monitor ceiling and adds aggregate-checkpoint/localized-hacking structure, second-judge channels, and early-warning triage."
+        },
+        {
+          "to": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
+          "rel": "supports",
+          "why": "Each note independently evidences that pooled/aggregate reward-hacking signals hide localized or hard-slice failures."
+        }
+      ]
     },
     {
       "id": "coordination-overhead",
@@ -22266,7 +22529,103 @@
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
-      "path": "evergreen/code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone.md"
+      "path": "evergreen/code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone.md",
+      "links": [
+        {
+          "to": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
+          "rel": "supports",
+          "why": "A independently shows that accuracy over answered items hides missing verdicts and hidden consistency failures, supporting B\u2019s claim that judges need repeated validation rather than one-time calibration."
+        },
+        {
+          "to": "an-llm-judge-advises-while-deterministic-checks-decide",
+          "rel": "supports",
+          "why": "Both notes independently evidence that judge-only accuracy is insufficient and that deterministic/mechanical checks must gate or override the judge."
+        }
+      ]
+    },
+    {
+      "id": "agent-drift",
+      "type": "Concept",
+      "label": "Agent Drift",
+      "created_at": "2026-12-09T09:10:12.445492Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
+        "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+        "focused-agents-hold-together-through-artifacts-not-prose",
+        "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+        "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+        "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+        "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+        "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out",
+        "three-surface-instruments-detect-compaction-induced-agent-drift"
+      ]
+    },
+    {
+      "id": "raw-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "type": "RawArticle",
+      "label": "Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do",
+      "title": "Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do",
+      "url": "https://turingpulse.ai/blog/drift-detection-ai-agents",
+      "hash_sha256": "184ad0f7a52757c0",
+      "fetched_at": "2026-12-09T09:02:16Z",
+      "fetch_status": "ok",
+      "domain": "turingpulse.ai",
+      "path": "raw/drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do.md",
+      "created_at": "2026-12-09T09:10:12Z"
+    },
+    {
+      "id": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "type": "SourceNote",
+      "label": "Notes on: Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do",
+      "title": "Notes on: Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do",
+      "raw": "drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "url": "https://turingpulse.ai/blog/drift-detection-ai-agents",
+      "created_at": "2026-12-09T09:03:09Z",
+      "updated_at": "2026-12-09T09:03:09Z",
+      "path": "source-notes/notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do.md"
+    },
+    {
+      "id": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "type": "EvergreenNote",
+      "label": "Dual baselines and sustained-deviation gates calibrate agent drift alerts",
+      "title": "Dual baselines and sustained-deviation gates calibrate agent drift alerts",
+      "slug": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "inputs": [
+        "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+        "production-drift-detection-inverts-the-eval-budget"
+      ],
+      "provenance_urls": [
+        "https://turingpulse.ai/blog/drift-detection-ai-agents",
+        "https://madhavrao.in/garden/drift-is-the-production-eval.html",
+        "https://iris-eval.com/blog/self-calibrating-eval",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2401.07339",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-09T09:09:09Z",
+      "updated_at": "2026-12-09T09:09:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts.md"
     }
   ],
   "edges": [
@@ -32892,6 +33251,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33465,6 +33831,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
       "target": "raw-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "target": "raw-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
     },
     {
       "type": "SUMMARIZES",
@@ -34862,6 +35233,27 @@
       "target": "an-llm-judge-advises-while-deterministic-checks-decide"
     },
     {
+      "type": "EXTENDS",
+      "source": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "target": "uncalibrated-judges-may-comment-but-must-never-block-the-merge",
+      "why": "A builds on B\u2019s calibration/promotion gate by adding the precision ceiling: the judge may gate only decisions within the precision its measured agreement supports.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "target": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
+      "why": "Note A builds on Note B\u2019s recurring validation/drift-gate framing and adds a new precision-ceiling condition for which decisions the judge may gate.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "target": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
+      "why": "Note A builds on Note B's calibration/re-calibration claim and adds a new gating condition: the judge may gate only decisions whose required precision its measured agreement supports.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
       "target": "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow"
@@ -34994,6 +35386,13 @@
       "target": "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
     },
     {
+      "type": "EXTENDS",
+      "source": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+      "target": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "why": "B takes A\u2019s broader recalibration trigger and adds the provider-refresh/drift-layer mechanism.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
       "target": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
@@ -35002,6 +35401,27 @@
       "type": "SYNTHESIZES",
       "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
       "target": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+      "why": "A builds on held-out testing by adding the harness itself as a leakage channel and extending the setpoint beyond the check.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "why": "A builds on B's sealed-harness framing and adds the concrete harness-leakage/setpoint scope.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "target": "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
+      "why": "A builds on B's verification-loop theme by adding the harness/leakage condition that can break the check itself.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -35079,6 +35499,34 @@
       "type": "SYNTHESIZES",
       "source": "a-monitoring-promise-is-only-as-strong-as-its-capture",
       "target": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+      "target": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
+      "why": "Note A builds on Note B\u2019s in-the-wild failure finding and adds a new condition/mechanism: the promise is attribution-only and the synthetic-training premise stays unverified until the capture and slice coverage are read.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+      "target": "prepare-the-reward-hacking-monitor-before-the-update-not-after",
+      "why": "Note A keeps B's proactive-preparation posture but adds a new condition: the synthetic-training premise is unverified until the capture/generalization numbers and slice coverage are read.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+      "target": "in-the-wild-calibration-benchmarks-make-reward-hacking-monitors-trustworthy",
+      "why": "A builds on B's in-the-wild evidence and adds a new condition: the synthetic-training premise remains unverified until the capture behind the generalization numbers is read.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+      "target": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
+      "why": "A builds on B\u2019s stratified-validation rule by adding the capture/attribution-only condition and the requirement that generalization numbers remain unverified until the capture and slice coverage are read.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -35166,6 +35614,20 @@
       "target": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
     },
     {
+      "type": "EXTENDS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
+      "why": "A builds on B\u2019s coordination/decomposition boundary and adds a concrete working-set/context-window condition, folding procedure, and tool-count threshold.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "why": "Note A explicitly builds on the focused-decomposition note\u2019s measurement-gated escalation rule and adds a concrete folding procedure and boundary criterion.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
       "target": "notes-on-did-an-ai-model-upgrade-change-your-research-results-audit-drift-with-frozen-tasks-and"
@@ -35174,6 +35636,34 @@
       "type": "SYNTHESIZES",
       "source": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
       "target": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "target": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
+      "why": "A builds on B\u2019s recurring judge-validation gate and adds a vendor-refresh-specific pre-registered re-audit trigger, frozen set, paired re-test, and release rule.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "target": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+      "why": "A builds on B's judge-calibration/refresh concern and adds a pre-registered release rule, frozen paired re-test, and separate average/critical-failure reading.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "target": "agent-observability-is-a-lifecycle-not-a-dashboard",
+      "why": "A builds on the gate/judge-pinning idea and adds a pre-registered release rule, threshold and paired re-test for vendor refreshes.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
+      "why": "A builds on B\u2019s trigger-based re-audit idea by adding a pre-registered release rule, frozen set, paired re-test, and triage thresholds.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -35449,6 +35939,20 @@
       "target": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
     },
     {
+      "type": "EXTENDS",
+      "source": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "target": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+      "why": "Note A builds on Note B's trajectory-monitor ceiling and adds aggregate-checkpoint/localized-hacking structure, second-judge channels, and early-warning triage.",
+      "relation": "extends"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "target": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
+      "why": "Each note independently evidences that pooled/aggregate reward-hacking signals hide localized or hard-slice failures.",
+      "relation": "supports"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
       "target": "notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills"
@@ -35508,6 +36012,27 @@
       "type": "SYNTHESIZES",
       "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
       "target": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "target": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
+      "why": "Note A builds on Note B\u2019s allowlist/per-agent-credentials pairing by adding the runtime-check/precedence mechanism and pilot verification.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "target": "egress-control-is-the-boundary-that-makes-unattended-sandboxes-real",
+      "why": "Note A builds on Note B's egress-control claim by adding a runtime-verification condition and precedence mechanism.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "target": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",
+      "why": "A builds on B\u2019s containment/egress point by adding the specific condition that an egress allowlist must be verified at runtime and in logs, not trusted from the file.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -35844,6 +36369,13 @@
       "relation": "extends"
     },
     {
+      "type": "CORROBORATES",
+      "source": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
+      "target": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "why": "Note B independently corroborates Note A\u2019s claim that presence detection and exact localization are separate problems, while adding a different mechanism/scope rather than making the identical claim.",
+      "relation": "supports"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "checkable-goals-replace-imperative-steps-for-agents",
       "target": "notes-on-ai-agent-goals-how-to-define-and-test-success"
@@ -35966,6 +36498,20 @@
       "target": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument"
     },
     {
+      "type": "CORROBORATES",
+      "source": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+      "target": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
+      "why": "A independently shows that accuracy over answered items hides missing verdicts and hidden consistency failures, supporting B\u2019s claim that judges need repeated validation rather than one-time calibration.",
+      "relation": "supports"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
+      "target": "an-llm-judge-advises-while-deterministic-checks-decide",
+      "why": "Both notes independently evidence that judge-only accuracy is insufficient and that deterministic/mechanical checks must gate or override the judge.",
+      "relation": "supports"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
       "target": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth"
@@ -36013,6 +36559,20 @@
       "target": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse"
     },
     {
+      "type": "EXTENDS",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+      "why": "Note A keeps the harness-layer compaction result from Note B and extends it to the serving/KV-cache layer and the broader stable-prefix reuse picture.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+      "why": "A builds on B\u2019s per-model timing claim and adds the serving-layer reuse/cache division of labor.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "compaction-summaries-recycle-instructions-into-trusted-state",
       "target": "notes-on-self-generated-prompt-injections-in-compaction-summaries"
@@ -36043,6 +36603,13 @@
       "type": "SYNTHESIZES",
       "source": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
       "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+      "target": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "why": "B builds on A\u2019s harness/serving division by adding a phase-dependent, learned compaction-timing policy rather than a fixed per-model threshold.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -36135,6 +36702,13 @@
       "source": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
       "target": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
       "why": "A keeps the harness-side leakage point and adds a new task-side/prompt-side contamination channel.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+      "target": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "why": "Note B builds on Note A's harness-leakage claim and adds the prompt/task-text contamination channel as a second required side.",
       "relation": "extends"
     },
     {
@@ -36501,6 +37075,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "production-drift-detection-inverts-the-eval-budget"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
       "target": "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation"
     },
@@ -36666,6 +37250,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
+      "target": "false-success-needs-a-witness-the-agent-cannot-author",
+      "why": "Note B builds on the false-success/status-claim theme and adds a new timing mechanism: gates at the onset seam rather than end-of-run.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline",
       "target": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous"
@@ -36793,6 +37384,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success"
     },
     {
+      "type": "EXTENDS",
+      "source": "false-success-needs-a-witness-the-agent-cannot-author",
+      "target": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment",
+      "why": "A keeps B\u2019s core claim that self-reports are not trustworthy and adds concrete detector/evidence detail.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
       "target": "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust"
@@ -36861,6 +37459,13 @@
       "relation": "extends"
     },
     {
+      "type": "CORROBORATES",
+      "source": "focused-agents-hold-together-through-artifacts-not-prose",
+      "target": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "why": "B gives a mechanism/evidence for A\u2019s claim that graph splits and handoffs are costly.",
+      "relation": "supports"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "focused-agents-outperform-tool-heavy-monoliths",
       "target": "notes-on-langgraph-multi-agent-workflows-langchain"
@@ -36901,6 +37506,13 @@
       "target": "focused-agents-outperform-tool-heavy-monoliths",
       "why": "Note A builds on Note B\u2019s focused-agent/graph-structure claim by adding drift instrumentation and always-on oversight as the stability mechanism.",
       "relation": "extends"
+    },
+    {
+      "type": "CORROBORATES",
+      "source": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+      "target": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "why": "B independently evidences A's claim that split boundaries impose real costs: added boundaries degrade inter-agent coherence, reinforcing that work fitting in one context window should avoid graph handoffs.",
+      "relation": "supports"
     },
     {
       "type": "SYNTHESIZES",
@@ -37034,6 +37646,13 @@
       "source": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
       "target": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval",
       "why": "A explicitly builds on B\u2019s sealed-harness/transcript-audit framework and adds a new leakage channel plus quantified cost.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
+      "target": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+      "why": "B builds on A's sealed-harness/leakage framing and adds a concrete second channel plus quantified cost.",
       "relation": "extends"
     },
     {
@@ -37263,6 +37882,13 @@
       "source": "harness-configuration-is-per-model-across-every-knob",
       "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
       "why": "Note A generalizes Note B\u2019s per-model compaction-timing measurement into a broader per-model harness-configuration rule across every knob.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "harness-configuration-is-per-model-across-every-knob",
+      "target": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "why": "Note B builds on Note A\u2019s harness/serving split by generalizing compaction timing into a per-model harness-configuration rule across every knob.",
       "relation": "extends"
     },
     {
@@ -37731,6 +38357,13 @@
       "relation": "supports"
     },
     {
+      "type": "CORROBORATES",
+      "source": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+      "target": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
+      "why": "B gives independent evidence that aggregate scores/version movement can hide drift, supporting A\u2019s claim that the version number is only a trigger, not evidence.",
+      "relation": "supports"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
       "target": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges"
@@ -38164,6 +38797,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors",
+      "target": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "why": "Note B builds on Note A's egress-verification lesson by adding a new mechanism and scope: out-of-scope actions cluster into pursued behaviors under pressure, so internet access must be actively justified and paired with monitoring and per-agent identity.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
       "target": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work"
@@ -38353,6 +38993,13 @@
       "type": "SYNTHESIZES",
       "source": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
       "target": "calibrated-judges-not-trusted-ones-keep-evaluation-honest"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
+      "target": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
+      "why": "B builds on the calibrated-judge synthesis and adds the versioned-dependency management layer: pinning, anchor sets, migration mapping and re-checking.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -39049,6 +39696,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "reward-hack-detection-benchmarks-change-the-number-you-trust",
+      "target": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
+      "why": "Note B builds on the presence-vs-localization split in Note A and adds the benchmark-design mechanism/scope (contrastive vs isolated, benign ratio, cluster size).",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "rollout-model-diversity-beats-deeper-search-in-one-tree",
       "target": "notes-on-scaling-test-time-compute-for-llm-agents"
@@ -39387,6 +40041,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide",
+      "target": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+      "why": "Note B builds on the harness-layer compaction decision in Note A and adds a concrete task-type threshold plus verbatim-tail rule.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
       "target": "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier"
@@ -39438,6 +40099,13 @@
       "source": "short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary",
       "target": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
       "why": "Note A builds on Note B\u2019s allowlist/per-agent-credential pairing by adding the task-scoped credential mechanism, harness/network enforcement, and the Trust Ratchet.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary",
+      "target": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
+      "why": "Note B builds on Note A\u2019s allowlist/per-agent-credential pairing and adds the mechanism underneath it (task-scoped credentials, harness/network enforcement, Trust Ratchet).",
       "relation": "extends"
     },
     {
@@ -39588,6 +40256,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "specialized-agents-fail-through-coordination-not-capability",
+      "target": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "why": "B builds on the same single-agent-vs-graph question and adds the coordination-failure mechanism and failure-mode catalog.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "specification-gaming-lives-in-the-criteria-not-the-algorithm",
       "target": "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity"
@@ -39606,6 +40281,13 @@
       "type": "SYNTHESIZES",
       "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
       "target": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+      "target": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "why": "Note B builds on Note A\u2019s hosted/client and cache-stability points and adds a new framing/scope: deferred schemas as a caching policy, plus the billing side and the full discipline.",
+      "relation": "extends"
     },
     {
       "type": "SYNTHESIZES",
@@ -40048,6 +40730,13 @@
       "target": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation"
     },
     {
+      "type": "EXTENDS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery",
+      "why": "Note B builds on Note A\u2019s client-executed/discovery boundary and adds a concrete mechanism and scope: in-app lookup, one round trip per search, and mid-conversation tool exposure.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",
       "target": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents"
@@ -40090,6 +40779,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "trained-self-report-turns-false-success-claims-into-detectable-signals",
+      "target": "false-success-needs-a-witness-the-agent-cannot-author",
+      "why": "B builds on A\u2019s false-success/independent-check theme and adds a new mechanism: trained self-report/confession as a detectable signal.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "trajectory-level-evals-expose-the-misalignment-task-success-hides",
       "target": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents"
@@ -40112,6 +40808,13 @@
       "relation": "extends"
     },
     {
+      "type": "EXTENDS",
+      "source": "trajectory-level-evals-expose-the-misalignment-task-success-hides",
+      "target": "false-success-needs-a-witness-the-agent-cannot-author",
+      "why": "Note B broadens the false-success/outside-witness point into trajectory-level evals plus production monitoring.",
+      "relation": "extends"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
       "target": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
@@ -40129,6 +40832,13 @@
       "relation": "extends"
     },
     {
+      "type": "CORROBORATES",
+      "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+      "target": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+      "why": "B gives independent evidence that monitors are limited and not sufficient, supporting A's caution that the synthetic-training premise remains unverified.",
+      "relation": "supports"
+    },
+    {
       "type": "SYNTHESIZES",
       "source": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking",
       "target": "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning"
@@ -40143,6 +40853,20 @@
       "source": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking",
       "target": "growing-capability-makes-proxy-rewards-less-reliable",
       "why": "Note A explicitly builds on Note B's static warning and adds an operational trajectory-tracking mechanism, detector, and new conditions (discoverability/exploitability).",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking",
+      "target": "a-monitoring-promise-is-only-as-strong-as-its-capture",
+      "why": "Note B adds an operational mechanism/scope for detecting proxy-vs-true divergence that goes beyond Note A\u2019s caution that the synthetic-training premise remains unverified.",
+      "relation": "extends"
+    },
+    {
+      "type": "EXTENDS",
+      "source": "trajectory-tracking-beats-score-watching-for-catching-reward-hacking",
+      "target": "false-success-needs-a-witness-the-agent-cannot-author",
+      "why": "B builds on A\u2019s measurement-gap/outside-witness concern by adding a concrete trajectory-tracking mechanism and operational recipe.",
       "relation": "extends"
     },
     {
@@ -40463,8 +41187,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
-      "target": "chain-of-thought",
+      "source": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-drift-the-cheapest-fix-is-not-fanning-out",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-agents-hold-together-through-artifacts-not-prose",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+      "target": "agent-drift",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "three-surface-instruments-detect-compaction-induced-agent-drift",
+      "target": "agent-drift",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

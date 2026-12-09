@@ -348,6 +348,7 @@
 - [[sample-size-for-a-release-gate-follows-material-harm|Sample size for a release gate follows material harm]]
 - [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]
 - [[code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone|Code judge audits need answer rate and repeatability, not accuracy alone]]
+- [[dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts|Dual baselines and sustained-deviation gates calibrate agent drift alerts]]
 
 ## Open questions
 

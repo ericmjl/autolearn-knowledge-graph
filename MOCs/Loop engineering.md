@@ -114,6 +114,7 @@
 - [[notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas|LLM Drift Detection: Build a Behavior Canary for Production AI - Pavel Duglas]]
 - [[notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement|When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement]]
 - [[notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes|Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes — and How to Defend Your Codex CLI Workflows]]
+- [[notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do|Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do]]
 
 ## Notes
 
@@ -216,6 +217,7 @@
 - [[pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup|Pre-warmed environments trade a 5-minute idle price for setup-free startup]]
 - [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]
 - [[aggregate-checkpoint-metrics-hide-localized-reward-hacking|Aggregate checkpoint metrics hide localized reward hacking]]
+- [[dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts|Dual baselines and sustained-deviation gates calibrate agent drift alerts]]
 
 ## Open questions
 
