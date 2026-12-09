@@ -171,6 +171,7 @@
 - [[notes-on-adversarial-code-review-what-the-term-leaves-out|Adversarial code review: what the term leaves out]]
 - [[notes-on-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough|Your LLM Judge's Secret Drift: Why 80% Agreement Isn't Enough]]
 - [[notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines|Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines]]
+- [[notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy|Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy]]
 
 ## Notes
 
@@ -361,6 +362,7 @@
 - [[a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate|A pass mark on a flaky judge hides its own false-alarm rate]]
 - [[adversarial-independence-is-three-properties-not-one-frame|Adversarial independence is three properties, not one frame]]
 - [[a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift|A frozen human-anchor e-process separates judge drift from system drift]]
+- [[conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band|Conformal set size plus a drift gate re-derive the risk band]]
 
 ## Open questions
 

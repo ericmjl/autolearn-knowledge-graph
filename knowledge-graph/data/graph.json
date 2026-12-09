@@ -23238,6 +23238,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/count-tokens-by-category-and-per-tool-to-catch-context-bloat-early.md"
+    },
+    {
+      "id": "raw-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "type": "RawArticle",
+      "label": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection \u00b7 Groundy",
+      "title": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection \u00b7 Groundy",
+      "url": "https://groundy.com/articles/calibrated-llm-monitoring-conformal-prediction-with-drift-detection/",
+      "hash_sha256": "2503949094d71c0c",
+      "fetched_at": "2026-12-09T22:02:41Z",
+      "fetch_status": "ok",
+      "domain": "groundy.com",
+      "path": "raw/calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy.md",
+      "created_at": "2026-12-09T22:14:47Z"
+    },
+    {
+      "id": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "type": "SourceNote",
+      "label": "Notes on: Calibrated LLM Monitoring: Conformal Prediction with Drift Detection \u00b7 Groundy",
+      "title": "Notes on: Calibrated LLM Monitoring: Conformal Prediction with Drift Detection \u00b7 Groundy",
+      "raw": "calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "url": "https://groundy.com/articles/calibrated-llm-monitoring-conformal-prediction-with-drift-detection/",
+      "created_at": "2026-12-09T22:04:15Z",
+      "updated_at": "2026-12-09T22:04:15Z",
+      "path": "source-notes/notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy.md"
+    },
+    {
+      "id": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+      "type": "EvergreenNote",
+      "label": "Conformal set size plus a drift gate re-derive the risk band",
+      "title": "Conformal set size plus a drift gate re-derive the risk band",
+      "slug": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+      "inputs": [
+        "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+        "escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps"
+      ],
+      "provenance_urls": [
+        "https://groundy.com/articles/calibrated-llm-monitoring-conformal-prediction-with-drift-detection/",
+        "https://aifounders.cz/ai-router-vam-srazil-ucet-na-polovinu-ted-ale-bloudi-naslepo/",
+        "https://openrouter.ai/blog/insights/confidence-thresholds-for-model-escalation-routing/",
+        "https://trueiq.si/guides/llm-judge-model",
+        "https://eugeneyan.com/writing/evals/",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-09T22:11:08Z",
+      "updated_at": "2026-12-09T22:11:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band.md"
     }
   ],
   "edges": [
@@ -34143,6 +34194,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -34521,6 +34628,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
       "target": "raw-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "target": "raw-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
     },
     {
       "type": "SUMMARIZES",
@@ -37632,6 +37744,16 @@
       "type": "SYNTHESIZES",
       "source": "compiled-wikis-beat-per-query-rag-at-moderate-scale",
       "target": "notes-on-llm-wiki-vs-rag-when-does-each-approach-win-learnai"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+      "target": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+      "target": "escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps"
     },
     {
       "type": "SYNTHESIZES",
@@ -42257,57 +42379,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
-      "target": "tool-results",
+      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "target": "costs-roughly",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
-      "target": "tool-definitions",
+      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
-      "target": "token-budget",
+      "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
-      "target": "single-agent",
+      "source": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
