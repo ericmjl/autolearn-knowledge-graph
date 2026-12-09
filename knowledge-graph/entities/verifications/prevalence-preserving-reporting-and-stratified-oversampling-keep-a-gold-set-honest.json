@@ -1,0 +1,30 @@
+{
+ "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 884,
+ "completion_tokens": 503,
+ "reasoning_tokens": 410,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 503,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gold set",
+   "relation": "uses",
+   "target": "stratified oversampling",
+   "verdict": "supported",
+   "reason": "Quote says stratified oversampling keeps a gold set honest, implying use."
+  },
+  {
+   "id": 1,
+   "source": "gold set",
+   "relation": "uses",
+   "target": "prevalence-preserving reporting",
+   "verdict": "supported",
+   "reason": "Quote says prevalence-preserving reporting keeps a gold set honest, implying use."
+  }
+ ]
+}

@@ -25668,6 +25668,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "LLM-judge",
+  "type": "Concept",
+  "quote": "The guide builds an LLM-judge gold set as a measurement asset",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "gold set",
+  "type": "Concept",
+  "quote": "A gold set is a measurement asset, not a folder of favorite examples.",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "coverage matrix",
+  "type": "Concept",
+  "quote": "a coverage matrix over production intents, known defects, policy risks, and output forms",
+  "id": "coverage-matrix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "blind independent review",
+  "type": "Method",
+  "quote": "Blind independent review with at least two labels where disagreement matters.",
+  "id": "blind-independent-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "adjudication",
+  "type": "Method",
+  "quote": "adjudication that preserves uncertainty",
+  "id": "adjudication",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "sentinel subset",
+  "type": "Concept",
+  "quote": "A fixed sentinel subset tracks reviewer and judge drift between formal releases.",
+  "id": "sentinel-subset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "versioned dataset",
+  "type": "Concept",
+  "quote": "The versioned dataset is released with checksums, rubric version, label schema, sampling notes, adjudication log, supported scope, and partition policy",
+  "id": "versioned-dataset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "natural prevalence",
+  "type": "Concept",
+  "quote": "preserve natural prevalence in one reporting view",
+  "id": "natural-prevalence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "balanced calibration set",
+  "type": "Concept",
+  "quote": "a deliberately balanced calibration set is never later presented as production incidence",
+  "id": "balanced-calibration-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "zero critical false-pass rule",
+  "type": "Concept",
+  "quote": "A zero critical false-pass rule acts as a veto, not a proof of zero risk.",
+  "id": "zero-critical-false-pass-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+  "kind": "source-note",
+  "surface": "zero risk",
+  "type": "Concept",
+  "quote": "A zero critical false-pass rule acts as a veto, not a proof of zero risk.",
+  "id": "zero-risk",
+  "how": "new"
+ },
+ {
   "note": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
   "kind": "source-note",
   "surface": "Building trust in AI agents: A production-ready evaluation framework with Amazon Bedrock AgentCore",
@@ -55905,7 +56004,7 @@
   "type": "Concept",
   "quote": "evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle",
   "id": "evaluation-harnesses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -55914,7 +56013,7 @@
   "type": "Concept",
   "quote": "evaluation harnesses as software that runs tests, generates inputs, and decides outcomes with a test oracle",
   "id": "test-oracle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -55923,7 +56022,7 @@
   "type": "Method",
   "quote": "A systematic oracle-integrity audit injects seven defect classes across three targets with five state-integrity invariants and three controls",
   "id": "oracle-integrity-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -55932,7 +56031,7 @@
   "type": "Concept",
   "quote": "A systematic oracle-integrity audit injects seven defect classes across three targets with five state-integrity invariants and three controls",
   "id": "state-integrity-invariants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -55941,7 +56040,7 @@
   "type": "Method",
   "quote": "A full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost",
   "id": "full-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -55950,7 +56049,7 @@
   "type": "Method",
   "quote": "A full suite adds 20 detections over a basic suite at 1.7-1.8x the check cost",
   "id": "basic-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -55959,7 +56058,7 @@
   "type": "Concept",
   "quote": "Upstream reports (tau-bench PR #89, issue #92) identify reward-induced state contamination",
   "id": "reward-induced-state-contamination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -55977,7 +56076,7 @@
   "type": "Method",
   "quote": "the non-uniform correction removes 24 to 34 points per agent and flips the highest-ranked agent",
   "id": "non-uniform-correction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -55986,7 +56085,7 @@
   "type": "Tool",
   "quote": "A replication package recomputes every reported statistic offline except the AppWorld probes",
   "id": "replication-package",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
@@ -56004,7 +56103,7 @@
   "type": "Method",
   "quote": "A 3,240-episode ablation links localisation of three documents to lower collapse in the tested configuration",
   "id": "localisation-of-three-documents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-debate-amplifies-risk-social-bias-vulnerabilities-in-multi-agent-safety",
@@ -59055,7 +59154,7 @@
   "type": "Concept",
   "quote": "Oracle-integrity auditing has to run per benchmark version, not once per release.",
   "id": "oracle-integrity-audit",
-  "how": "auto-merge string=0.94 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
@@ -59064,7 +59163,7 @@
   "type": "Method",
   "quote": "In the state-integrity audit source, the harness is treated as software: tests, input generators, and a test oracle.",
   "id": "state-integrity-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
@@ -59082,7 +59181,7 @@
   "type": "Concept",
   "quote": "The reward-time reset is the recurring break.",
   "id": "reward-time-reset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
@@ -59100,7 +59199,7 @@
   "type": "Concept",
   "quote": "cut database passes from 4,194 to 2,883",
   "id": "database-passes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
@@ -59109,7 +59208,7 @@
   "type": "Metric",
   "quote": "success dropped from 94.3% to 65.5%",
   "id": "success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
@@ -59145,7 +59244,7 @@
   "type": "Method",
   "quote": "The full suite catches 20 more failures than a basic check suite",
   "id": "basic-check-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
@@ -59154,7 +59253,7 @@
   "type": "Concept",
   "quote": "no check detects over-lenient numeric matching",
   "id": "over-lenient-numeric-matching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors",
@@ -60981,6 +61080,96 @@
   "type": "Concept",
   "quote": "RET is a response-level detector in one reward-hacking environment",
   "id": "response-level-detector",
+  "how": "alias"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "gold set",
+  "type": "Concept",
+  "quote": "A gold set stays honest as a governed measurement asset, not as a sizing calculation frozen at launch.",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "prevalence-preserving reporting",
+  "type": "Method",
+  "quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
+  "id": "prevalence-preserving-reporting",
+  "how": "new"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "stratified oversampling",
+  "type": "Method",
+  "quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
+  "id": "stratified-oversampling",
+  "how": "new"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "the set must be sized by the minority class because kappa's chance-correction denominator collapses as chance agreement approaches 1",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "minority class",
+  "type": "Concept",
+  "quote": "the set must be sized by the minority class because kappa's chance-correction denominator collapses as chance agreement approaches 1",
+  "id": "minority-class",
+  "how": "new"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "sentinel subset",
+  "type": "Concept",
+  "quote": "A fixed sentinel subset tracks reviewer and judge drift between releases",
+  "id": "sentinel-subset",
+  "how": "alias"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "blind labeling",
+  "type": "Method",
+  "quote": "the set needs scope, sampling rules, reviewer qualifications, blind labeling, adjudication, versioning, and a decision policy for judge errors before any label is collected",
+  "id": "blind-labeling",
+  "how": "new"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "adjudication",
+  "type": "Concept",
+  "quote": "the set needs scope, sampling rules, reviewer qualifications, blind labeling, adjudication, versioning, and a decision policy for judge errors before any label is collected",
+  "id": "adjudication",
+  "how": "alias"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "two-view cut",
+  "type": "Concept",
+  "quote": "The mechanism is a two-view cut that never collapses into one headline.",
+  "id": "two-view-cut",
+  "how": "new"
+ },
+ {
+  "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+  "kind": "evergreen",
+  "surface": "chance-corrected agreement",
+  "type": "Concept",
+  "quote": "report chance-corrected agreement alongside prevalence and confusion details",
+  "id": "chance-corrected-agreement",
   "how": "alias"
  },
  {

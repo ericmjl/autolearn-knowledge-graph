@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1083,
+ "completion_tokens": 852,
+ "reasoning_tokens": 632,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.5,
+ "completion_tokens_all": 852,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gold set",
+   "relation": "uses",
+   "target": "coverage matrix",
+   "verdict": "supported",
+   "reason": "Quote defines the gold set as a coverage matrix over intents, defects, risks, and forms."
+  },
+  {
+   "id": 1,
+   "source": "gold set",
+   "relation": "uses",
+   "target": "blind independent review",
+   "verdict": "supported",
+   "reason": "Quote lists blind independent review with at least two labels as part of the gold set."
+  },
+  {
+   "id": 2,
+   "source": "sentinel subset",
+   "relation": "part_of",
+   "target": "versioned dataset",
+   "verdict": "co_mention",
+   "reason": "Quote mentions versioned dataset and sentinel subset but does not explicitly say subset is part of it."
+  },
+  {
+   "id": 3,
+   "source": "natural prevalence",
+   "relation": "contrasts_with",
+   "target": "balanced calibration set",
+   "verdict": "supported",
+   "reason": "Quote contrasts natural prevalence reporting with a deliberately balanced calibration set."
+  },
+  {
+   "id": 4,
+   "source": "zero critical false-pass rule",
+   "relation": "contrasts_with",
+   "target": "zero risk",
+   "verdict": "supported",
+   "reason": "Quote says the rule is a veto, not proof of zero risk."
+  }
+ ]
+}

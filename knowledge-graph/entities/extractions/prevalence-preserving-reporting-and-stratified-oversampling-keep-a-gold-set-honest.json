@@ -1,0 +1,98 @@
+{
+ "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "59c96f0dfbdef79d",
+ "extracted_at": "2026-12-09T06:13:29-05:00",
+ "prompt_tokens": 1458,
+ "completion_tokens": 5229,
+ "reasoning_tokens": 4578,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 151.4,
+ "completion_tokens_all": 5229,
+ "entities": [
+  {
+   "name": "gold set",
+   "type": "Concept",
+   "quote": "A gold set stays honest as a governed measurement asset, not as a sizing calculation frozen at launch."
+  },
+  {
+   "name": "prevalence-preserving reporting",
+   "type": "Method",
+   "quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest"
+  },
+  {
+   "name": "stratified oversampling",
+   "type": "Method",
+   "quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "the set must be sized by the minority class because kappa's chance-correction denominator collapses as chance agreement approaches 1"
+  },
+  {
+   "name": "minority class",
+   "type": "Concept",
+   "quote": "the set must be sized by the minority class because kappa's chance-correction denominator collapses as chance agreement approaches 1"
+  },
+  {
+   "name": "sentinel subset",
+   "type": "Concept",
+   "quote": "A fixed sentinel subset tracks reviewer and judge drift between releases"
+  },
+  {
+   "name": "blind labeling",
+   "type": "Method",
+   "quote": "the set needs scope, sampling rules, reviewer qualifications, blind labeling, adjudication, versioning, and a decision policy for judge errors before any label is collected"
+  },
+  {
+   "name": "adjudication",
+   "type": "Concept",
+   "quote": "the set needs scope, sampling rules, reviewer qualifications, blind labeling, adjudication, versioning, and a decision policy for judge errors before any label is collected"
+  },
+  {
+   "name": "two-view cut",
+   "type": "Concept",
+   "quote": "The mechanism is a two-view cut that never collapses into one headline."
+  },
+  {
+   "name": "chance-corrected agreement",
+   "type": "Concept",
+   "quote": "report chance-corrected agreement alongside prevalence and confusion details"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gold set",
+   "relation": "uses",
+   "target": "stratified oversampling",
+   "quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
+   "verifier": "supported",
+   "verifier_reason": "Quote says stratified oversampling keeps a gold set honest, implying use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "gold set",
+   "relation": "uses",
+   "target": "prevalence-preserving reporting",
+   "quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
+   "verifier": "supported",
+   "verifier_reason": "Quote says prevalence-preserving reporting keeps a gold set honest, implying use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

@@ -1892,6 +1892,22 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passages repeatedly describe Osmani's workflows arguing LLM coding agents need plans, specs, context, supervision, verification and testing rather than push-button use."
   },
+  "adjudication": {
+   "evidence_quote": "adjudication that preserves uncertainty",
+   "generated_at": "2026-12-09T06:29:46-05:00",
+   "input_hash": "e8c5ef29a29ef45d",
+   "model": "inkling-2-mini",
+   "name": "adjudication",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+    "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
+   ],
+   "text": "Adjudication is the process of resolving disagreement among reviewers in gold-set labeling while preserving uncertainty.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe adjudication in gold-set labeling resolving disagreement while preserving uncertainty."
+  },
   "admissible-rate": {
    "evidence_quote": "0.017 forbidden exposure, 0.983 admissible rate",
    "generated_at": "2026-12-05T11:22:33-05:00",
@@ -6646,6 +6662,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes decomposing traces into balanced binary criteria for judge calibration, yielding higher kappa than a 5-class Likert scale."
   },
+  "balanced-calibration-set": {
+   "evidence_quote": "a deliberately balanced calibration set is never later presented as production incidence",
+   "generated_at": "2026-12-09T06:30:15-05:00",
+   "input_hash": "eb38b907cea9091c",
+   "model": "inkling-2-mini",
+   "name": "balanced calibration set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+   ],
+   "text": "Balanced calibration set is a deliberately balanced set that oversamples rare critical failures for diagnosis and is tagged by sampling stratum so it is not presented as production incidence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it oversamples rare critical failures for diagnosis and is tagged by stratum, not presented as production incidence."
+  },
   "balanced-csg": {
    "evidence_quote": "balanced CSG stayed admissible (0.017 forbidden exposure, 0.983 admissible rate) while preserving 0.980 utility.",
    "generated_at": "2026-12-05T11:23:13-05:00",
@@ -8000,6 +8031,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe blind scoring/evaluation of outputs, self-preference disappearing, and conflation of authorship, style, and quality."
+  },
+  "blind-independent-review": {
+   "evidence_quote": "Blind independent review with at least two labels where disagreement matters.",
+   "generated_at": "2026-12-09T06:30:15-05:00",
+   "input_hash": "02a6a5e6e05c1850",
+   "model": "inkling-2-mini",
+   "name": "blind independent review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+   ],
+   "text": "Blind independent review is a review method in which reviewers do not see the model name, candidate status, expected release outcome, or other reviewers' choices, and at least two independent judgments are made on each item where disagreement matters.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage matches: reviewers blind to model/candidate/outcome/other choices, with at least two independent judgments where disagreement matters."
+  },
+  "blind-labeling": {
+   "generated_at": "2026-12-09T06:30:15-05:00",
+   "input_hash": "88436336a25d32a1",
+   "model": "inkling-2-mini",
+   "name": "blind labeling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "blind-relabel-flip-rate": {
    "evidence_quote": "blind-relabel flip rate under 8 percent",
@@ -10375,8 +10435,8 @@
   },
   "chance-corrected-agreement": {
    "evidence_quote": "Use chance-corrected agreement, not raw accuracy",
-   "generated_at": "2026-12-05T07:27:05-05:00",
-   "input_hash": "34ec0f44cc930a9e",
+   "generated_at": "2026-12-09T06:29:46-05:00",
+   "input_hash": "865099cb88bb26a8",
    "model": "inkling-2-mini",
    "name": "chance-corrected agreement",
    "prompt_version": "d4",
@@ -10384,12 +10444,13 @@
     "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
     "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
     "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow",
-    "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai"
+    "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
+    "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
    ],
-   "text": "Chance-corrected agreement is a metric for judge and rater reliability, reported beside headline agreement instead of raw accuracy.",
+   "text": "Chance-corrected agreement is a metric that adjusts agreement for chance, reported alongside raw agreement to judge judge reliability.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages present it as a reliability measure reported beside headline agreement, not raw accuracy."
+   "verifier_reason": "Passages describe it as a metric adjusting agreement for chance, reported alongside raw agreement for judge reliability."
   },
   "chance-corrected-kappa": {
    "evidence_quote": "chance-corrected kappa, not raw accuracy, is needed because raw agreement flatters a judge that always says good on a 95%-good set",
@@ -16368,6 +16429,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages define it as fraction of corpus past staleness threshold and as leading indicator of corpus decay before stale docs surface."
+  },
+  "coverage-matrix": {
+   "evidence_quote": "a coverage matrix over production intents, known defects, policy risks, and output forms",
+   "generated_at": "2026-12-09T06:30:48-05:00",
+   "input_hash": "0a615849edb11c1f",
+   "model": "inkling-2-mini",
+   "name": "coverage matrix",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+   ],
+   "text": "A coverage matrix is the structure used to organize an LLM-judge gold set across production intents, known defects, policy risks, and output forms.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the coverage matrix as organizing an LLM-judge gold set across production intents, known defects, policy risks, and output forms."
   },
   "covert-channel": {
    "evidence_quote": "a prompt-injected sender and a receiver process on the same machine can leak data with zero network traffic",
@@ -29793,24 +29869,24 @@
    "verifier_reason": "Passage grades verifiers on these features and states they predict the trap at 0.846 AUROC."
   },
   "gold-set": {
-   "evidence_quote": "A human gold-set anchors drift detection and must be refreshed quarterly.",
-   "generated_at": "2026-12-07T18:19:40-05:00",
-   "input_hash": "0011678917eef6ad",
+   "evidence_quote": "A gold set is a measurement asset, not a folder of favorite examples.",
+   "generated_at": "2026-12-09T06:29:46-05:00",
+   "input_hash": "ac4e0510604cb20c",
    "model": "inkling-2-mini",
    "name": "gold set",
    "prompt_version": "d4",
    "source_notes": [
     "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
     "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model",
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
     "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
     "notes-on-monitoring-judge-drift",
-    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
-    "query-novelty-is-the-trigger-to-refresh-a-frozen-canary-set"
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
    ],
-   "text": "A gold set is a set of hand-labeled traces used to anchor drift detection and regression checks, kept stable across releases while refreshed from recent production traffic.",
+   "text": "A gold set is a governed, hand-labeled measurement asset used to calibrate and monitor LLM judges, seeded for canaries and drift checks, and refreshed from production traces.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a human gold set of hand-labeled traces anchoring drift detection and regression checks, kept stable across releases while refreshed from recent production traffic."
+   "verifier_reason": "Passages call it a governed measurement asset, hand-labeled, used for judge calibration/drift detection, seeded for canaries, refreshed from production traces."
   },
   "gold-set-drift": {
    "evidence_quote": "Gold set drift has three measurable signals.",
@@ -40073,9 +40149,9 @@
    "verifier_reason": "Passage says developers should start with LLM APIs directly, since frameworks obscure underlying prompts and responses."
   },
   "llm-as-a-judge": {
-   "evidence_quote": "An LLM judge advises while deterministic checks decide.",
-   "generated_at": "2026-12-07T02:25:55-05:00",
-   "input_hash": "32c4bbe34ea9b27e",
+   "evidence_quote": "an LLM judge labels each claim supported or unsupported by the retrieved context",
+   "generated_at": "2026-12-09T06:29:46-05:00",
+   "input_hash": "c8e89be0b672e292",
    "model": "inkling-2-mini",
    "name": "LLM-as-a-judge",
    "prompt_version": "d4",
@@ -40087,10 +40163,10 @@
     "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context",
     "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
    ],
-   "text": "LLM-as-a-judge is a method that uses an LLM to score or label outputs, such as claims or subjective assessments, while deterministic checks decide objective gates.",
+   "text": "LLM-as-a-judge is a technique in which a model scores or labels outputs, claims or traces, used for subjective assessments, faithfulness checks and evaluation.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe LLM-as-a-judge as a method using an LLM to score/label outputs (claims, subjective assessments), with deterministic checks deciding objective gates."
+   "verifier_reason": "Passages describe a model scoring/labeling outputs, claims, or traces for subjective assessments, faithfulness checks, and evaluation."
   },
   "llm-as-a-judge-evaluations": {
    "evidence_quote": "A statistical framework for reporting LLM-as-a-judge evaluations",
@@ -43882,6 +43958,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe MINJA as agent-memory poisoning planting corruption persisting between sessions via normal queries from a legitimate authenticated user."
   },
+  "minority-class": {
+   "evidence_quote": "the set must be sized by the minority class because kappa's chance-correction denominator collapses as chance agreement approaches 1",
+   "generated_at": "2026-12-09T06:30:48-05:00",
+   "input_hash": "006ff63b2c88ddcd",
+   "model": "inkling-2-mini",
+   "name": "minority class",
+   "prompt_version": "d4",
+   "source_notes": [
+    "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
+   ],
+   "text": "A minority class is the rarest class that sizes a gold set, because kappa's chance-correction denominator collapses as chance agreement approaches 1.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the set must be sized by the minority class because kappa's chance-correction denominator collapses as chance agreement approaches 1."
+  },
   "minority-suppression": {
    "evidence_quote": "minority suppression from 100.0% to 39.0%",
    "generated_at": "2026-12-05T15:40:07-05:00",
@@ -46334,6 +46425,21 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage states agents rarely hack in natural-hack data, observed hacks only fabrication and seed cherry-picking, making ground truth scarce."
+  },
+  "natural-prevalence": {
+   "evidence_quote": "preserve natural prevalence in one reporting view",
+   "generated_at": "2026-12-09T06:30:48-05:00",
+   "input_hash": "1c1e48f16b72829d",
+   "model": "inkling-2-mini",
+   "name": "natural prevalence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+   ],
+   "text": "Natural prevalence is the production incidence preserved in one reporting view of a gold set, while rare critical failures are oversampled for diagnosis.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to preserve natural prevalence in one reporting view while oversampling rare critical failures for diagnosis."
   },
   "natural-production-distribution": {
    "evidence_quote": "labels drawn from the natural production distribution",
@@ -53064,6 +53170,20 @@
    ],
    "text": "",
    "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "prevalence-preserving-reporting": {
+   "generated_at": "2026-12-09T06:30:48-05:00",
+   "input_hash": "10fe8cd2f58f283b",
+   "model": "inkling-2-mini",
+   "name": "prevalence-preserving reporting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
+   ],
+   "text": "",
+   "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -64128,6 +64248,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says a golden set is checked by a sentinel set on every staging deploy."
   },
+  "sentinel-subset": {
+   "evidence_quote": "A fixed sentinel subset tracks reviewer and judge drift between formal releases.",
+   "generated_at": "2026-12-09T06:30:15-05:00",
+   "input_hash": "216634719acb11e2",
+   "model": "inkling-2-mini",
+   "name": "sentinel subset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+    "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
+   ],
+   "text": "Sentinel subset is a fixed set monitored to track reviewer and judge drift between releases.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state a fixed sentinel subset is monitored to track reviewer and judge drift between releases."
+  },
   "sentinelagent": {
    "evidence_quote": "It presents SentinelAgent, a system-level anomaly detection framework that models MAS execution as a dynamic interaction graph",
    "generated_at": "2026-12-05T12:38:59-05:00",
@@ -68875,6 +69011,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it is used while restricting threshold tuning to values meeting at least 80% precision and recall during training."
+  },
+  "stratified-oversampling": {
+   "evidence_quote": "Prevalence-preserving reporting and stratified oversampling keep a gold set honest",
+   "generated_at": "2026-12-09T06:31:16-05:00",
+   "input_hash": "ee2d9c4326c7ceaa",
+   "model": "inkling-2-mini",
+   "name": "stratified oversampling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
+   ],
+   "text": "Stratified oversampling is a method that, together with prevalence-preserving reporting, keeps a gold set honest.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states stratified oversampling keeps a gold set honest together with prevalence-preserving reporting."
   },
   "stratified-risk-weighted-sampling": {
    "evidence_quote": "stratified, risk-weighted sampling spends evidence where decisions are made",
@@ -75201,6 +75352,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly describes planner agents defining goals/tasks/state and minimal workers executing one isolated task unaware of big picture."
   },
+  "two-view-cut": {
+   "evidence_quote": "The mechanism is a two-view cut that never collapses into one headline.",
+   "generated_at": "2026-12-09T06:31:16-05:00",
+   "input_hash": "2fdab2a3984cd571",
+   "model": "inkling-2-mini",
+   "name": "two-view cut",
+   "prompt_version": "d4",
+   "source_notes": [
+    "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest"
+   ],
+   "text": "A two-view cut is a reporting mechanism that keeps two views separate: one preserves natural prevalence and the other oversamples rare critical failures, tagging each case's stratum so a balanced cut is never presented as production incidence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the two-view cut mechanism with prevalence view, rare-failure oversampling, stratum tags, and no collapse into one headline."
+  },
   "two-week-pilot": {
    "evidence_quote": "a two-week pilot on a low-tier repository whose logs",
    "generated_at": "2026-12-08T17:34:06-05:00",
@@ -77471,6 +77637,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states a versioned baseline is run alongside the current set; definition adds nothing beyond that."
   },
+  "versioned-dataset": {
+   "candidate": "A versioned dataset is released with checksums, rubric version, label schema, sampling notes, adjudication log, supported scope, and partition policy.",
+   "evidence_quote": "The versioned dataset is released with checksums, rubric version, label schema, sampling notes, adjudication log, supported scope, and partition policy",
+   "generated_at": "2026-12-09T06:31:16-05:00",
+   "input_hash": "2e6043301942f654",
+   "model": "inkling-2-mini",
+   "name": "versioned dataset",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only lists release contents; it does not say what kind of thing a versioned dataset is."
+  },
   "versioned-golden-set": {
    "evidence_quote": "a pre-merge CI gate over a versioned golden set",
    "generated_at": "2026-12-04T19:19:50-05:00",
@@ -79250,6 +79432,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "zero-critical-false-pass-rule": {
+   "evidence_quote": "A zero critical false-pass rule acts as a veto, not a proof of zero risk.",
+   "generated_at": "2026-12-09T06:31:16-05:00",
+   "input_hash": "ecf32fb488bf311b",
+   "model": "inkling-2-mini",
+   "name": "zero critical false-pass rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+   ],
+   "text": "A zero critical false-pass rule acts as a veto, not a proof of zero risk; a finite sample cannot prove zero future risk, so the observed result is reported with retention of monitoring and slices lacking evidence are marked unsupported.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the rule acts as a veto, not proof of zero risk, with monitoring retention and unsupported slices marked."
+  },
   "zero-data-retention": {
    "evidence_quote": "Zero Data Retention changes storage, not the boundary",
    "generated_at": "2026-12-05T19:30:08-05:00",
@@ -79295,6 +79492,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as an agent run reporting success behind HTTP 200 with tokens spent but no usable output."
+  },
+  "zero-risk": {
+   "evidence_quote": "A zero critical false-pass rule acts as a veto, not a proof of zero risk.",
+   "generated_at": "2026-12-09T06:32:01-05:00",
+   "input_hash": "d82674f02cbfe325",
+   "model": "inkling-2-mini",
+   "name": "zero risk",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration"
+   ],
+   "text": "Zero risk is the idea that no critical false-pass occurs; a finite sample cannot prove it, so a zero critical false-pass rule acts as a veto rather than proof.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly frames zero risk as unprovable by finite sample and a zero critical false-pass rule as veto, not proof."
   },
   "zero-shot-llm-monitors": {
    "candidate": "Zero-shot LLM monitors are monitors that show the same sharp decline on naturally emerging hacking as probe-based monitors.",
@@ -79438,5 +79650,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T05:25:05-05:00"
+ "updated_at": "2026-12-09T06:32:11-05:00"
 }

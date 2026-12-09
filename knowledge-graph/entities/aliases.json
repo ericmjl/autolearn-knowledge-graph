@@ -121,7 +121,8 @@
     "LLM judges",
     "LLM judge",
     "LLM-as-judge pipeline",
-    "LLM-as-Judge"
+    "LLM-as-Judge",
+    "LLM-judge"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is LLM-as-a-judge"
@@ -31509,6 +31510,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "coverage-matrix": {
+   "name": "coverage matrix",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-independent-review": {
+   "name": "blind independent review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adjudication": {
+   "name": "adjudication",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentinel-subset": {
+   "name": "sentinel subset",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "versioned-dataset": {
+   "name": "versioned dataset",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "natural-prevalence": {
+   "name": "natural prevalence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "balanced-calibration-set": {
+   "name": "balanced calibration set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-critical-false-pass-rule": {
+   "name": "zero critical false-pass rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-risk": {
+   "name": "zero risk",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prevalence-preserving-reporting": {
+   "name": "prevalence-preserving reporting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stratified-oversampling": {
+   "name": "stratified oversampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minority-class": {
+   "name": "minority class",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-labeling": {
+   "name": "blind labeling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-view-cut": {
+   "name": "two-view cut",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -45104,6 +45189,36 @@
    "string": 0.786,
    "cosine": 0.889,
    "note": "oracle-integrity-audits-run-per-version-not-once-per-release",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sentinel subset",
+   "b": "sentinel set",
+   "b_id": "sentinel-set",
+   "string": 0.889,
+   "cosine": 0.859,
+   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "versioned dataset",
+   "b": "versioned suite",
+   "b_id": "versioned-suite",
+   "string": 0.75,
+   "cosine": 0.833,
+   "note": "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stratified oversampling",
+   "b": "stratified sampling",
+   "b_id": "stratified-sampling",
+   "string": 0.905,
+   "cosine": 0.817,
+   "note": "prevalence-preserving-reporting-and-stratified-oversampling-keep-a-gold-set-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
