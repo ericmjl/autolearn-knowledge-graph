@@ -979,6 +979,13 @@
   "publication": "GitHub",
   "date": "2026-04-05"
  },
+ "github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs": {
+  "title": "GitHub - hemanth1999k/mistrial: Is your LLM judge flaky? Re-run any evaluator across runs, judge models and rubric wordings, and get a reliability card.",
+  "url": "https://github.com/hemanth1999k/mistrial",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-10-26"
+ },
  "github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt": {
   "title": "GitHub - paradime-io/dbt-llm-evals: The warehouse-native LLM evaluation package for dbt™ - monitor AI quality without data egress",
   "url": "https://github.com/paradime-io/dbt-llm-evals",
