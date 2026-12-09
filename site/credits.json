@@ -48,6 +48,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "adversarial-code-review-what-the-term-leaves-out": {
+  "title": "Adversarial code review: what the term leaves out",
+  "url": "https://counterproof.io/adversarial-code-review/",
+  "authors": "Vincent Soons, Luuk Soons",
+  "publication": "CounterProof",
+  "date": "2026-09-14"
+ },
  "agent-assisted-data-science-with-marimo-notebooks": {
   "title": "Agent-assisted data science with marimo notebooks",
   "url": "https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/",
