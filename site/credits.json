@@ -1406,6 +1406,13 @@
   "publication": "arXiv.org",
   "date": "2026-09-02"
  },
+ "llm-as-a-judge-why-frontier-models-fail-50-bias-tests": {
+  "title": "LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+  "url": "https://www.adaline.ai/blog/llm-as-a-judge-reliability-bias",
+  "authors": "Nilesh Barla, Adaline",
+  "publication": "Adaline",
+  "date": "2026-04-08"
+ },
  "llm-as-judge-best-practices-in-2026-calibration-bias-and-cost": {
   "title": "LLM-as-Judge Best Practices in 2026: Calibration, Bias, and Cost",
   "url": "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
