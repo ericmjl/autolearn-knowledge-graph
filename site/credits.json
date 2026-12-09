@@ -804,6 +804,13 @@
   "publication": "arXiv",
   "date": "2025-10-01"
  },
+ "drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do": {
+  "title": "Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do",
+  "url": "https://turingpulse.ai/blog/drift-detection-ai-agents",
+  "authors": "TuringPulse Team",
+  "publication": "TuringPulse",
+  "date": "2026-01-31"
+ },
  "drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted": {
   "title": "Drift detection is the production eval — offline suites only catch what you predicted",
   "url": "https://madhavrao.in/garden/drift-is-the-production-eval.html",
