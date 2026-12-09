@@ -48,6 +48,7 @@
 - [[notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory|Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory]]
 - [[notes-on-tool-search-openai-api|Tool search | OpenAI API]]
 - [[notes-on-benchmarks-are-surprisingly-compaction-friendly|Benchmarks Are Surprisingly Compaction-Friendly]]
+- [[notes-on-anthropic-says-cache-misses-are-production-incidents|Anthropic Says Cache Misses Are Production Incidents]]
 
 ## Notes
 
@@ -86,6 +87,7 @@
 - [[compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers|Compaction keeps stable state cached at both the serving and harness layers]]
 - [[hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery|Hosted mode for known inventories, client-executed for state-dependent discovery]]
 - [[pinning-in-context-constraints-is-necessary-but-not-sufficient|Pinning in-context constraints is necessary but not sufficient]]
+- [[frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline|Frozen tool definitions in the prefix turn caching into a production discipline]]
 
 ## Open questions
 

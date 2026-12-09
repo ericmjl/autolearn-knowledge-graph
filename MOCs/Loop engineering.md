@@ -116,6 +116,7 @@
 - [[notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes|Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes — and How to Defend Your Codex CLI Workflows]]
 - [[notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do|Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do]]
 - [[notes-on-benchmarks-are-surprisingly-compaction-friendly|Benchmarks Are Surprisingly Compaction-Friendly]]
+- [[notes-on-anthropic-says-cache-misses-are-production-incidents|Anthropic Says Cache Misses Are Production Incidents]]
 
 ## Notes
 

@@ -22954,6 +22954,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument.md"
+    },
+    {
+      "id": "raw-anthropic-says-cache-misses-are-production-incidents",
+      "type": "RawArticle",
+      "label": "Anthropic Says Cache Misses Are Production Incidents",
+      "title": "Anthropic Says Cache Misses Are Production Incidents",
+      "url": "https://www.implicator.ai/anthropic-says-cache-misses-are-production-incidents-reveals-caching-shaped-claude-code/",
+      "hash_sha256": "5b41755fcb1f1edb",
+      "fetched_at": "2026-12-09T16:03:10Z",
+      "fetch_status": "ok",
+      "domain": "www.implicator.ai",
+      "path": "raw/anthropic-says-cache-misses-are-production-incidents.md",
+      "created_at": "2026-12-09T16:18:00Z"
+    },
+    {
+      "id": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "type": "SourceNote",
+      "label": "Notes on: Anthropic Says Cache Misses Are Production Incidents",
+      "title": "Notes on: Anthropic Says Cache Misses Are Production Incidents",
+      "raw": "anthropic-says-cache-misses-are-production-incidents",
+      "url": "https://www.implicator.ai/anthropic-says-cache-misses-are-production-incidents-reveals-caching-shaped-claude-code/",
+      "created_at": "2026-12-09T16:04:05Z",
+      "updated_at": "2026-12-09T16:04:05Z",
+      "path": "source-notes/notes-on-anthropic-says-cache-misses-are-production-incidents.md"
+    },
+    {
+      "id": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "type": "EvergreenNote",
+      "label": "Frozen tool definitions in the prefix turn caching into a production discipline",
+      "title": "Frozen tool definitions in the prefix turn caching into a production discipline",
+      "slug": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "inputs": [
+        "notes-on-anthropic-says-cache-misses-are-production-incidents",
+        "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix",
+        "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery"
+      ],
+      "provenance_urls": [
+        "https://www.implicator.ai/anthropic-says-cache-misses-are-production-incidents-reveals-caching-shaped-claude-code/",
+        "https://dev.meta.ai/docs/tool-search",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339",
+        "https://developers.openai.com/api/docs/guides/tools-tool-search"
+      ],
+      "created_at": "2026-12-09T16:14:17Z",
+      "updated_at": "2026-12-09T16:14:17Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline.md"
     }
   ],
   "edges": [
@@ -33789,6 +33840,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+      "target": "agent-starts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -34007,6 +34079,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption",
       "target": "raw-anthropic-openai-and-google-confront-stealing-ai-reasoning-traces-despite-encryption"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "raw-anthropic-says-cache-misses-are-production-incidents"
     },
     {
       "type": "SUMMARIZES",
@@ -38222,6 +38299,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "notes-on-anthropic-says-cache-misses-are-production-incidents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "stability-of-the-loaded-tool-set-preserves-the-prompt-cache-prefix"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "full-execution-traces-make-multi-agent-failure-attribution-work",
       "target": "notes-on-seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent"
     },
@@ -41813,22 +41905,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
-      "target": "tool-output",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
-      "target": "agent-starts",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "harness-around",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
-      "target": "long-horizon-agents",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-anthropic-says-cache-misses-are-production-incidents",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
