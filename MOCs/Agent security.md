@@ -145,6 +145,7 @@
 - [[a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks|A leaky harness, not a weak proxy, is what breaks held-out checks]]
 - [[an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session|An egress allowlist is inert until a runtime check confirms it reached the session]]
 - [[pinning-in-context-constraints-is-necessary-but-not-sufficient|Pinning in-context constraints is necessary but not sufficient]]
+- [[a-monitoring-promise-is-only-as-strong-as-its-capture|A monitoring promise is only as strong as its capture]]
 
 ## Open questions
 
