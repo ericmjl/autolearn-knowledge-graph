@@ -111,6 +111,7 @@
 - [[notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing|The Blind Spot Problem: When Your Agent Reports Success But Processes Nothing]]
 - [[notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk|SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk]]
 - [[notes-on-agent-harnesses-need-their-ebpf|Agent Harnesses Need Their eBPF]]
+- [[notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas|LLM Drift Detection: Build a Behavior Canary for Production AI - Pavel Duglas]]
 
 ## Notes
 

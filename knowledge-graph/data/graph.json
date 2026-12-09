@@ -21972,6 +21972,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task.md"
+    },
+    {
+      "id": "raw-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
+      "type": "RawArticle",
+      "label": "LLM Drift Detection: Build a Behavior Canary for Production AI - Pavel Duglas",
+      "title": "LLM Drift Detection: Build a Behavior Canary for Production AI - Pavel Duglas",
+      "url": "https://pavelduglas.com/en/blog/llm-behavior-canary-drift-detection",
+      "hash_sha256": "142d518a222a68bd",
+      "fetched_at": "2026-12-09T03:01:17Z",
+      "fetch_status": "ok",
+      "domain": "pavelduglas.com",
+      "path": "raw/llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas.md",
+      "created_at": "2026-12-09T03:02:00Z"
+    },
+    {
+      "id": "notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Drift Detection: Build a Behavior Canary for Production AI - Pavel Duglas",
+      "title": "Notes on: LLM Drift Detection: Build a Behavior Canary for Production AI - Pavel Duglas",
+      "raw": "llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
+      "url": "https://pavelduglas.com/en/blog/llm-behavior-canary-drift-detection",
+      "created_at": "2026-12-09T03:01:40Z",
+      "updated_at": "2026-12-09T03:01:40Z",
+      "path": "source-notes/notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas.md"
     }
   ],
   "edges": [
@@ -32275,6 +32299,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33248,6 +33370,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",
       "target": "raw-llm-confidence-scoring-and-abstention-a-practical-guide"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
+      "target": "raw-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas"
     },
     {
       "type": "SUMMARIZES",
@@ -39763,104 +39890,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
