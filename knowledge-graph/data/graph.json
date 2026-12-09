@@ -22898,6 +22898,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges.md"
+    },
+    {
+      "id": "raw-benchmarks-are-surprisingly-compaction-friendly",
+      "type": "RawArticle",
+      "label": "Benchmarks Are Surprisingly Compaction-Friendly",
+      "title": "Benchmarks Are Surprisingly Compaction-Friendly",
+      "url": "https://arxiv.org/html/2610.31778v1",
+      "hash_sha256": "e2aaacb97b3750ab",
+      "fetched_at": "2026-12-09T15:04:01Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/benchmarks-are-surprisingly-compaction-friendly.md",
+      "created_at": "2026-12-09T15:18:34Z"
+    },
+    {
+      "id": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+      "type": "SourceNote",
+      "label": "Notes on: Benchmarks Are Surprisingly Compaction-Friendly",
+      "title": "Notes on: Benchmarks Are Surprisingly Compaction-Friendly",
+      "raw": "benchmarks-are-surprisingly-compaction-friendly",
+      "url": "https://arxiv.org/html/2610.31778v1",
+      "created_at": "2026-12-09T15:05:38Z",
+      "updated_at": "2026-12-09T15:05:38Z",
+      "path": "source-notes/notes-on-benchmarks-are-surprisingly-compaction-friendly.md"
+    },
+    {
+      "id": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+      "type": "EvergreenNote",
+      "label": "Final task scores miss compaction harm; constraint preservation is the instrument",
+      "title": "Final task scores miss compaction harm; constraint preservation is the instrument",
+      "slug": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+      "inputs": [
+        "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+        "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide",
+        "compaction-erases-in-context-constraints-pinning-restores-them"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.31778v1",
+        "https://langwatch.ai/research/finding-the-optimal-context-window",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/html/2606.22528",
+        "https://www.truefoundry.com/blog/trueforge-context-compaction-explained",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://pydantic.dev/docs/ai/capabilities/compaction/"
+      ],
+      "created_at": "2026-12-09T15:15:04Z",
+      "updated_at": "2026-12-09T15:15:04Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument.md"
     }
   ],
   "edges": [
@@ -33649,6 +33705,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-token-is-not-a-unit-of-work",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-subagents",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-to-use-subagents",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-writing-effective-tools-for-ai-agents",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "target": "agent-count",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-evaluation-must-measure-more-than-accuracy",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -33942,6 +34082,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
       "target": "raw-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+      "target": "raw-benchmarks-are-surprisingly-compaction-friendly"
     },
     {
       "type": "SUMMARIZES",
@@ -37838,6 +37983,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+      "target": "notes-on-benchmarks-are-surprisingly-compaction-friendly"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+      "target": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+      "target": "compaction-erases-in-context-constraints-pinning-restores-them"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "fine-tuned-decision-models-improve-request-screening-not-answer-grading",
       "target": "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust"
     },
@@ -41653,85 +41813,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-token-is-not-a-unit-of-work",
-      "target": "token-consumption",
+      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
-      "target": "token-consumption",
+      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+      "target": "agent-starts",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-do-ai-agents-spend-your-money-analyzing-and-predicting-token-consumption-in-agentic",
-      "target": "token-consumption",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-wiki-vs-rag-the-karpathy-concept-and-enterprise-reality",
-      "target": "token-consumption",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-to-use-subagents",
-      "target": "token-consumption",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-to-use-subagents",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-writing-effective-tools-for-ai-agents",
-      "target": "token-consumption",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
-      "target": "agent-count",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
-      "target": "token-consumption",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-evaluation-must-measure-more-than-accuracy",
-      "target": "token-consumption",
+      "source": "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
+      "target": "long-horizon-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

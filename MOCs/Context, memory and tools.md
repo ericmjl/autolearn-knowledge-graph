@@ -47,6 +47,7 @@
 - [[notes-on-agentic-context-management-for-multi-turn-human-ai-conversations|Agentic Context Management for Multi-Turn Human-AI Conversations]]
 - [[notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory|Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory]]
 - [[notes-on-tool-search-openai-api|Tool search | OpenAI API]]
+- [[notes-on-benchmarks-are-surprisingly-compaction-friendly|Benchmarks Are Surprisingly Compaction-Friendly]]
 
 ## Notes
 
