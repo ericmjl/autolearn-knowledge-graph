@@ -1,0 +1,131 @@
+{
+ "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "83258156d430f4fe",
+ "extracted_at": "2026-12-09T04:14:58-05:00",
+ "prompt_tokens": 1523,
+ "completion_tokens": 4254,
+ "reasoning_tokens": 3479,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 271.6,
+ "completion_tokens_all": 16254,
+ "entities": [
+  {
+   "name": "fixed baseline",
+   "type": "Concept",
+   "quote": "the fixed baseline is a regression detector: run the agent against a verified-known-good input set"
+  },
+  {
+   "name": "rolling baseline",
+   "type": "Concept",
+   "quote": "The rolling baseline is the anomaly detector: use the last 7 to 14 days"
+  },
+  {
+   "name": "sustained deviation",
+   "type": "Concept",
+   "quote": "require sustained deviation, for example KL divergence above threshold for three consecutive measurement windows"
+  },
+  {
+   "name": "drift response playbook",
+   "type": "Method",
+   "quote": "A drift response playbook turns the alert into action"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Metric",
+   "quote": "tool-selection distribution tracked as categorical KL divergence weekly"
+  },
+  {
+   "name": "tool-selection distribution",
+   "type": "Metric",
+   "quote": "tool-selection distribution tracked as categorical KL divergence weekly"
+  },
+  {
+   "name": "median tokens per task",
+   "type": "Concept",
+   "quote": "median tokens per task on a control chart daily"
+  },
+  {
+   "name": "output similarity",
+   "type": "Metric",
+   "quote": "output similarity against a fixed eval set weekly"
+  },
+  {
+   "name": "fixed eval set",
+   "type": "Dataset",
+   "quote": "output similarity against a fixed eval set weekly"
+  },
+  {
+   "name": "verified-known-good input set",
+   "type": "Dataset",
+   "quote": "run the agent against a verified-known-good input set"
+  },
+  {
+   "name": "alert-to-incident ratios",
+   "type": "Metric",
+   "quote": "Tune thresholds quarterly against alert-to-incident ratios"
+  }
+ ],
+ "relations": [
+  {
+   "source": "fixed baseline",
+   "relation": "uses",
+   "target": "verified-known-good input set",
+   "quote": "the fixed baseline is a regression detector: run the agent against a verified-known-good input set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fixed baseline runs agent against the verified-known-good input set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "fixed baseline",
+   "relation": "contrasts_with",
+   "target": "rolling baseline",
+   "quote": "Fixed baselines catch every change, including intentional improvement, so teams that cannot manage the false-positive volume stop running them. Rolling baselines adapt to deliberate change",
+   "verifier": "supported",
+   "verifier_reason": "Fixed and rolling baselines are contrasted as alternatives with different behavior."
+  },
+  {
+   "source": "sustained deviation",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "quote": "require sustained deviation, for example KL divergence above threshold for three consecutive measurement windows",
+   "verifier": "supported",
+   "verifier_reason": "Sustained deviation is exemplified by KL divergence above threshold."
+  },
+  {
+   "source": "tool-selection distribution",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "quote": "tool-selection distribution tracked as categorical KL divergence weekly",
+   "verifier": "supported",
+   "verifier_reason": "Tool-selection distribution is tracked as categorical KL divergence."
+  },
+  {
+   "source": "output similarity",
+   "relation": "evaluated_on",
+   "target": "fixed eval set",
+   "quote": "output similarity against a fixed eval set weekly",
+   "verifier": "supported",
+   "verifier_reason": "Output similarity is measured against a fixed eval set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "median tokens per task",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -26883,7 +26883,9 @@
   "threshold": {
    "name": "threshold",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Thresholds"
+   ],
    "status": "auto"
   },
   "glm-4.5-air-style-monitor": {
@@ -31319,6 +31321,94 @@
   "cr": {
    "name": "CR",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-baseline": {
+   "name": "fixed baseline",
+   "type": "Concept",
+   "aliases": [
+    "Fixed baselines"
+   ],
+   "status": "auto"
+  },
+  "rolling-baseline": {
+   "name": "rolling baseline",
+   "type": "Concept",
+   "aliases": [
+    "Rolling baselines"
+   ],
+   "status": "auto"
+  },
+  "sustained-deviation": {
+   "name": "sustained deviation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-response-playbook": {
+   "name": "drift response playbook",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-selection-distribution": {
+   "name": "tool-selection distribution",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "median-tokens-per-task": {
+   "name": "median tokens per task",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-similarity": {
+   "name": "output similarity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-eval-set": {
+   "name": "fixed eval set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verified-known-good-input-set": {
+   "name": "verified-known-good input set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alert-to-incident-ratios": {
+   "name": "alert-to-incident ratios",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-baselines": {
+   "name": "Dual baselines",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "curated-golden-set": {
+   "name": "Curated golden set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "categorical-kl-divergence": {
+   "name": "Categorical KL divergence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-metric": {
+   "name": "Single metric",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -44786,6 +44876,66 @@
    "string": 0.882,
    "cosine": 0.938,
    "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fixed baseline",
+   "b": "re-baseline",
+   "b_id": "re-baseline",
+   "string": 0.8,
+   "cosine": 0.817,
+   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool-selection distribution",
+   "b": "tool selection precision",
+   "b_id": "tool-selection-precision",
+   "string": 0.784,
+   "cosine": 0.831,
+   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "median tokens per task",
+   "b": "tokens per task",
+   "b_id": "tokens-per-task",
+   "string": 0.811,
+   "cosine": 0.896,
+   "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Dual baselines",
+   "b": "Eval baseline",
+   "b_id": "eval-baseline",
+   "string": 0.846,
+   "cosine": 0.751,
+   "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Categorical KL divergence",
+   "b": "KL divergence",
+   "b_id": "kl-divergence",
+   "string": 0.684,
+   "cosine": 0.916,
+   "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Single metric",
+   "b": "online metrics",
+   "b_id": "online-metrics",
+   "string": 0.769,
+   "cosine": 0.805,
+   "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fdca8ccae546aea5",
+ "extracted_at": "2026-12-09T04:15:23-05:00",
+ "prompt_tokens": 1736,
+ "completion_tokens": 5861,
+ "reasoning_tokens": 4858,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 296.2,
+ "completion_tokens_all": 17861,
+ "entities": [
+  {
+   "name": "Agent drift",
+   "type": "Concept",
+   "quote": "Agent drift manifests as behavioral change: different tool choices, longer or shorter responses, more steps to finish a task, and subtly different outputs for the same input class, even with no code change."
+  },
+  {
+   "name": "Dual baselines",
+   "type": "Concept",
+   "quote": "detection requires a constellation of metrics with dual baselines: a fixed regression baseline and a rolling anomaly baseline."
+  },
+  {
+   "name": "Fixed baselines",
+   "type": "Concept",
+   "quote": "Fixed baselines on a curated golden set catch every change, including intentional improvements"
+  },
+  {
+   "name": "Rolling baselines",
+   "type": "Concept",
+   "quote": "Rolling baselines (the last 7 to 14 days) adapt to intentional change but can mask gradual drift"
+  },
+  {
+   "name": "Curated golden set",
+   "type": "Dataset",
+   "quote": "Fixed baselines on a curated golden set catch every change, including intentional improvements"
+  },
+  {
+   "name": "Tool-selection distribution",
+   "type": "Metric",
+   "quote": "Start with tool-selection distribution tracked via categorical KL divergence weekly"
+  },
+  {
+   "name": "Categorical KL divergence",
+   "type": "Metric",
+   "quote": "Start with tool-selection distribution tracked via categorical KL divergence weekly"
+  },
+  {
+   "name": "Output similarity",
+   "type": "Metric",
+   "quote": "output similarity against a fixed eval set measured weekly"
+  },
+  {
+   "name": "Fixed eval set",
+   "type": "Dataset",
+   "quote": "output similarity against a fixed eval set measured weekly"
+  },
+  {
+   "name": "Thresholds",
+   "type": "Concept",
+   "quote": "Thresholds get tuned quarterly based on alert-to-incident ratios"
+  },
+  {
+   "name": "Alert-to-incident ratios",
+   "type": "Metric",
+   "quote": "Thresholds get tuned quarterly based on alert-to-incident ratios"
+  },
+  {
+   "name": "Single metric",
+   "type": "Concept",
+   "quote": "cannot be caught by any single metric"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Dual baselines",
+   "relation": "improves_on",
+   "target": "Single metric",
+   "quote": "cannot be caught by any single metric, so detection requires a constellation of metrics with dual baselines",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts single metric failure with dual-baseline detection requirement."
+  },
+  {
+   "source": "Fixed baselines",
+   "relation": "contrasts_with",
+   "target": "Rolling baselines",
+   "quote": "Fixed baselines and rolling baselines fail in opposite directions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets fixed and rolling baselines against each other."
+  },
+  {
+   "source": "Fixed baselines",
+   "relation": "uses",
+   "target": "Curated golden set",
+   "quote": "Fixed baselines on a curated golden set catch every change, including intentional improvements",
+   "verifier": "supported",
+   "verifier_reason": "Quote says fixed baselines are on a curated golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Tool-selection distribution",
+   "relation": "measured_by",
+   "target": "Categorical KL divergence",
+   "quote": "Start with tool-selection distribution tracked via categorical KL divergence weekly",
+   "verifier": "supported",
+   "verifier_reason": "Quote says distribution is tracked via categorical KL divergence."
+  },
+  {
+   "source": "Output similarity",
+   "relation": "evaluated_on",
+   "target": "Fixed eval set",
+   "quote": "output similarity against a fixed eval set measured weekly",
+   "verifier": "supported",
+   "verifier_reason": "Quote says output similarity is measured against a fixed eval set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Thresholds",
+   "relation": "measured_by",
+   "target": "Alert-to-incident ratios",
+   "quote": "Thresholds get tuned quarterly based on alert-to-incident ratios",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says thresholds are tuned based on ratios, not measured by them."
+  },
+  {
+   "source": "Agent drift",
+   "relation": "depends_on",
+   "target": "Dual baselines",
+   "quote": "The article argues that agent drift is behavioral, spans model, data, behavioral, and configuration categories, and cannot be caught by any single metric, so detection requires a constellation of metrics with dual baselines",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links detection of drift to dual baselines, not drift itself."
+  }
+ ]
+}

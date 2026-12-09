@@ -6162,7 +6162,7 @@
   "type": "Dataset",
   "quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs, while a code-specialized Qwen returns one on about 99%",
   "id": "codegen",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -6171,7 +6171,7 @@
   "type": "Dataset",
   "quote": "CodeRepair stays relatively stable, but TestGen spreads 25.36 to 88.12 across biases for a single judge",
   "id": "testgen",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -6180,7 +6180,7 @@
   "type": "Dataset",
   "quote": "CodeRepair stays relatively stable, but TestGen spreads 25.36 to 88.12 across biases for a single judge",
   "id": "coderepair",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -6198,7 +6198,7 @@
   "type": "Metric",
   "quote": "The gates that sit alongside the three presentation floors are answer rate (a well-formed structured verdict per item) and consistency rate",
   "id": "consistency-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -6207,7 +6207,7 @@
   "type": "Concept",
   "quote": "The same repeatability gate surfaces a hidden anchoring failure: a judge with a 50.36 baseline consistency rate on TestGen posts a consistency rate of about 86 under a sentiment cue.",
   "id": "anchoring-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -6216,7 +6216,7 @@
   "type": "Method",
   "quote": "The audit that survives that gate is a five-floor protocol: presentation floors, the answer-rate floor, the repeatability floor with stratification, and escalation to compilation, tests, static analysis, or a human judge whenever repeated runs, positional swaps, or bias-versus-no-bias runs disagree.",
   "id": "five-floor-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -6225,7 +6225,7 @@
   "type": "Dataset",
   "quote": "What those floors cannot see comes from the CodeJudgeBench audit: whether the judge emits a verdict at all, whether repeats agree, and how that agreement moves across difficulty.",
   "id": "codejudgebench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-level-provenance-checks-bound-adaptive-laundering-but-do-not-price-truth",
@@ -9196,6 +9196,105 @@
   "quote": "consensus-guided expert decision (CGED) to pick the final answer",
   "id": "cged",
   "how": "alias"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "fixed baseline",
+  "type": "Concept",
+  "quote": "the fixed baseline is a regression detector: run the agent against a verified-known-good input set",
+  "id": "fixed-baseline",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "rolling baseline",
+  "type": "Concept",
+  "quote": "The rolling baseline is the anomaly detector: use the last 7 to 14 days",
+  "id": "rolling-baseline",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "sustained deviation",
+  "type": "Concept",
+  "quote": "require sustained deviation, for example KL divergence above threshold for three consecutive measurement windows",
+  "id": "sustained-deviation",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "drift response playbook",
+  "type": "Method",
+  "quote": "A drift response playbook turns the alert into action",
+  "id": "drift-response-playbook",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "KL divergence",
+  "type": "Metric",
+  "quote": "tool-selection distribution tracked as categorical KL divergence weekly",
+  "id": "kl-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "tool-selection distribution",
+  "type": "Metric",
+  "quote": "tool-selection distribution tracked as categorical KL divergence weekly",
+  "id": "tool-selection-distribution",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "median tokens per task",
+  "type": "Concept",
+  "quote": "median tokens per task on a control chart daily",
+  "id": "median-tokens-per-task",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "output similarity",
+  "type": "Metric",
+  "quote": "output similarity against a fixed eval set weekly",
+  "id": "output-similarity",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "fixed eval set",
+  "type": "Dataset",
+  "quote": "output similarity against a fixed eval set weekly",
+  "id": "fixed-eval-set",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "verified-known-good input set",
+  "type": "Dataset",
+  "quote": "run the agent against a verified-known-good input set",
+  "id": "verified-known-good-input-set",
+  "how": "new"
+ },
+ {
+  "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+  "kind": "evergreen",
+  "surface": "alert-to-incident ratios",
+  "type": "Metric",
+  "quote": "Tune thresholds quarterly against alert-to-incident ratios",
+  "id": "alert-to-incident-ratios",
+  "how": "new"
  },
  {
   "note": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
@@ -24612,7 +24711,7 @@
   "type": "Tool",
   "quote": "Qwen2.5-Coder-3B saturates on Sentiment/Refined at A and approaches floor at B",
   "id": "qwen2.5-coder-3b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
@@ -24630,7 +24729,7 @@
   "type": "Metric",
   "quote": "Qwen2.5-Coder-3B shows a baseline CR of 58.57 on CodeGen, 65.75 on CodeRepair, and 50.36 on TestGen (near-random), rising to roughly 86 under Sentiment.",
   "id": "cr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-breaking-claude-code-opus-5-auto-mode",
@@ -29788,6 +29887,114 @@
   "quote": "(64.1% sensitivity)",
   "id": "sensitivity",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Agent drift",
+  "type": "Concept",
+  "quote": "Agent drift manifests as behavioral change: different tool choices, longer or shorter responses, more steps to finish a task, and subtly different outputs for the same input class, even with no code change.",
+  "id": "agent-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Dual baselines",
+  "type": "Concept",
+  "quote": "detection requires a constellation of metrics with dual baselines: a fixed regression baseline and a rolling anomaly baseline.",
+  "id": "dual-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Fixed baselines",
+  "type": "Concept",
+  "quote": "Fixed baselines on a curated golden set catch every change, including intentional improvements",
+  "id": "fixed-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Rolling baselines",
+  "type": "Concept",
+  "quote": "Rolling baselines (the last 7 to 14 days) adapt to intentional change but can mask gradual drift",
+  "id": "rolling-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Curated golden set",
+  "type": "Dataset",
+  "quote": "Fixed baselines on a curated golden set catch every change, including intentional improvements",
+  "id": "curated-golden-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Tool-selection distribution",
+  "type": "Metric",
+  "quote": "Start with tool-selection distribution tracked via categorical KL divergence weekly",
+  "id": "tool-selection-distribution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Categorical KL divergence",
+  "type": "Metric",
+  "quote": "Start with tool-selection distribution tracked via categorical KL divergence weekly",
+  "id": "categorical-kl-divergence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Output similarity",
+  "type": "Metric",
+  "quote": "output similarity against a fixed eval set measured weekly",
+  "id": "output-similarity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Fixed eval set",
+  "type": "Dataset",
+  "quote": "output similarity against a fixed eval set measured weekly",
+  "id": "fixed-eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Thresholds",
+  "type": "Concept",
+  "quote": "Thresholds get tuned quarterly based on alert-to-incident ratios",
+  "id": "threshold",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Alert-to-incident ratios",
+  "type": "Metric",
+  "quote": "Thresholds get tuned quarterly based on alert-to-incident ratios",
+  "id": "alert-to-incident-ratios",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+  "kind": "source-note",
+  "surface": "Single metric",
+  "type": "Concept",
+  "quote": "cannot be caught by any single metric",
+  "id": "single-metric",
+  "how": "new"
  },
  {
   "note": "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",

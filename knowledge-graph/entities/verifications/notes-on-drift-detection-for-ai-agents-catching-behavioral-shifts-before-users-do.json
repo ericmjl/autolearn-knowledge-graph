@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1083,
+ "completion_tokens": 1299,
+ "reasoning_tokens": 1023,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.1,
+ "completion_tokens_all": 1299,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Dual baselines",
+   "relation": "improves_on",
+   "target": "Single metric",
+   "verdict": "supported",
+   "reason": "Quote contrasts single metric failure with dual-baseline detection requirement."
+  },
+  {
+   "id": 1,
+   "source": "Fixed baselines",
+   "relation": "contrasts_with",
+   "target": "Rolling baselines",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets fixed and rolling baselines against each other."
+  },
+  {
+   "id": 2,
+   "source": "Fixed baselines",
+   "relation": "uses",
+   "target": "Curated golden set",
+   "verdict": "supported",
+   "reason": "Quote says fixed baselines are on a curated golden set."
+  },
+  {
+   "id": 3,
+   "source": "Tool-selection distribution",
+   "relation": "measured_by",
+   "target": "Categorical KL divergence",
+   "verdict": "supported",
+   "reason": "Quote says distribution is tracked via categorical KL divergence."
+  },
+  {
+   "id": 4,
+   "source": "Output similarity",
+   "relation": "evaluated_on",
+   "target": "Fixed eval set",
+   "verdict": "supported",
+   "reason": "Quote says output similarity is measured against a fixed eval set."
+  },
+  {
+   "id": 5,
+   "source": "Thresholds",
+   "relation": "measured_by",
+   "target": "Alert-to-incident ratios",
+   "verdict": "wrong_type",
+   "reason": "Quote says thresholds are tuned based on ratios, not measured by them."
+  },
+  {
+   "id": 6,
+   "source": "Agent drift",
+   "relation": "depends_on",
+   "target": "Dual baselines",
+   "verdict": "co_mention",
+   "reason": "Quote links detection of drift to dual baselines, not drift itself."
+  }
+ ]
+}

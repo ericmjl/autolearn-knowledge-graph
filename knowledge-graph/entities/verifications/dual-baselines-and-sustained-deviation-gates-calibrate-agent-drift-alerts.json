@@ -1,0 +1,54 @@
+{
+ "note": "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 997,
+ "completion_tokens": 824,
+ "reasoning_tokens": 628,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.5,
+ "completion_tokens_all": 824,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "fixed baseline",
+   "relation": "uses",
+   "target": "verified-known-good input set",
+   "verdict": "supported",
+   "reason": "Quote says fixed baseline runs agent against the verified-known-good input set."
+  },
+  {
+   "id": 1,
+   "source": "fixed baseline",
+   "relation": "contrasts_with",
+   "target": "rolling baseline",
+   "verdict": "supported",
+   "reason": "Fixed and rolling baselines are contrasted as alternatives with different behavior."
+  },
+  {
+   "id": 2,
+   "source": "sustained deviation",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "verdict": "supported",
+   "reason": "Sustained deviation is exemplified by KL divergence above threshold."
+  },
+  {
+   "id": 3,
+   "source": "tool-selection distribution",
+   "relation": "measured_by",
+   "target": "KL divergence",
+   "verdict": "supported",
+   "reason": "Tool-selection distribution is tracked as categorical KL divergence."
+  },
+  {
+   "id": 4,
+   "source": "output similarity",
+   "relation": "evaluated_on",
+   "target": "fixed eval set",
+   "verdict": "supported",
+   "reason": "Output similarity is measured against a fixed eval set."
+  }
+ ]
+}

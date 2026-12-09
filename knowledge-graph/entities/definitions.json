@@ -2257,17 +2257,18 @@
   },
   "agent-drift": {
    "evidence_quote": "The paper introduces agent drift, defined as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences.",
-   "generated_at": "2026-12-05T07:30:46-05:00",
-   "input_hash": "acaebf9fb2d57143",
+   "generated_at": "2026-12-09T04:27:05-05:00",
+   "input_hash": "f4b59b12b678542e",
    "model": "inkling-2-mini",
    "name": "Agent Drift",
    "prompt_version": "d4",
    "source_notes": [
     "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
     "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
-    "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended"
+    "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
    ],
-   "text": "Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences, and proposes the Agent Stability Index and mitigations.",
+   "text": "Agent Drift is a paper that defines agent drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interactions, and proposes the Agent Stability Index and mitigations.",
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passages state the paper defines drift as progressive degradation and proposes the Agent Stability Index and mitigations."
@@ -3879,6 +3880,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define alert thresholds as two-standard-deviation and 0.05 agreement-drop rules, less effective than statistical process control for drift detection."
+  },
+  "alert-to-incident-ratios": {
+   "evidence_quote": "Tune thresholds quarterly against alert-to-incident ratios, with at least 30% of alerts carrying an investigation past dismissal.",
+   "generated_at": "2026-12-09T04:27:05-05:00",
+   "input_hash": "9f74bcb44961a7a6",
+   "model": "inkling-2-mini",
+   "name": "alert-to-incident ratios",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "Alert-to-incident ratios are a measure used to tune drift-alert thresholds, with at least 30% of alerts expected to lead to investigation.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages say thresholds are tuned quarterly against alert-to-incident ratios, with at least 30% of alerts leading to investigation."
   },
   "alfworld": {
    "evidence_quote": "on ALFWorld and WebShop",
@@ -9888,6 +9905,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage context is monitoring; Anthropic reported catch rates above 80 percent across scenarios, matching the metric framing."
+  },
+  "categorical-kl-divergence": {
+   "evidence_quote": "tool-selection distribution tracked via categorical KL divergence weekly",
+   "generated_at": "2026-12-09T04:27:50-05:00",
+   "input_hash": "9a71907583049ce3",
+   "model": "inkling-2-mini",
+   "name": "Categorical KL divergence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "Categorical KL divergence is the metric used to track tool-selection distribution weekly.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages say tool-selection distribution is tracked weekly via categorical KL divergence."
   },
   "category-a-product-regression": {
    "evidence_quote": "Category A product regression (the model produces worse outputs; reproduces, maps to real user flows, multiple tests fail together)",
@@ -17023,6 +17055,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies CURA as a retrospective detector reading only harness-visible telemetry and reports its 0.828 AUROC with non-significant margin."
   },
+  "curated-golden-set": {
+   "evidence_quote": "Fixed baselines on a curated golden set catch every change, including intentional improvements",
+   "generated_at": "2026-12-09T04:28:18-05:00",
+   "input_hash": "2e585669b80cdd48",
+   "model": "inkling-2-mini",
+   "name": "Curated golden set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "A curated golden set is a fixed reference set used for baseline checks on AI agents; fixed baselines on it catch every change, including intentional improvements.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes fixed baselines on a curated golden set catching every change, including intentional improvements, in AI-agent drift detection."
+  },
   "current-set": {
    "generated_at": "2026-12-07T14:21:12-05:00",
    "input_hash": "42269ece8771ab71",
@@ -20750,6 +20797,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says drift monitoring alerts on score drift from versioned baselines using a stddev threshold over a recent lookback window."
   },
+  "drift-response-playbook": {
+   "evidence_quote": "A drift response playbook turns the alert into action",
+   "generated_at": "2026-12-09T04:28:18-05:00",
+   "input_hash": "6bf460f7b426594d",
+   "model": "inkling-2-mini",
+   "name": "drift response playbook",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts"
+   ],
+   "text": "A drift response playbook turns a drift alert into action: triage against the deployment log, classify the drift, assess severity, investigate root cause, remediate, and update the baseline.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists the playbook's steps: triage, classify, assess severity, investigate root cause, remediate, update baseline."
+  },
   "drift-triage": {
    "evidence_quote": "Drift triage has four categories.",
    "generated_at": "2026-12-07T12:22:59-05:00",
@@ -20810,6 +20872,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages define driving capacity as discrimination on the weakest contrast family, used to select the candidate."
+  },
+  "dual-baselines": {
+   "evidence_quote": "a fixed regression baseline and a rolling anomaly baseline",
+   "generated_at": "2026-12-09T04:28:18-05:00",
+   "input_hash": "d64cac3ba178fa76",
+   "model": "inkling-2-mini",
+   "name": "Dual baselines",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "Dual baselines are a drift-detection setup combining a fixed regression baseline and a rolling anomaly baseline.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines dual baselines as a fixed regression baseline plus a rolling anomaly baseline for drift detection."
   },
   "dual-judge-reward": {
    "evidence_quote": "a dual-judge reward that injects a known bias so clean and proxy rewards can be tracked independently",
@@ -26000,6 +26077,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "fixed-baseline": {
+   "evidence_quote": "the fixed baseline is a regression detector: run the agent against a verified-known-good input set",
+   "generated_at": "2026-12-09T04:27:31-05:00",
+   "input_hash": "bc5e7476b5cc4153",
+   "model": "inkling-2-mini",
+   "name": "fixed baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "A fixed baseline is a regression detector for an agent: it runs the agent against a verified-known-good input set and is updated only after a deliberate improvement verifies.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a regression detector run against a verified-known-good input set, updated only after deliberate improvement verifies."
+  },
   "fixed-boundary-layer": {
    "evidence_quote": "a fixed boundary layer (permission rules, Bash command analysis, hooks, sandboxing, egress allowlisting)",
    "generated_at": "2026-12-08T17:34:49-05:00",
@@ -26076,6 +26169,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state fixed delegation yields a one-dimensional learning-decay process with a single stable equilibrium."
+  },
+  "fixed-eval-set": {
+   "evidence_quote": "output similarity against a fixed eval set weekly",
+   "generated_at": "2026-12-09T04:27:31-05:00",
+   "input_hash": "64f957e768fb8c28",
+   "model": "inkling-2-mini",
+   "name": "fixed eval set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "A fixed eval set is a dataset used to measure output similarity against an agent weekly and refreshed during quarterly recalibration.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages say output similarity is measured weekly against a fixed eval set, refreshed during quarterly recalibration."
   },
   "fixed-evaluation-budget": {
    "generated_at": "2026-12-05T04:29:11-05:00",
@@ -37789,19 +37898,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "kl-divergence": {
-   "evidence_quote": "gold reward falling as KL divergence from the initial policy grows",
-   "generated_at": "2026-12-04T17:24:09-05:00",
-   "input_hash": "07c07ca4e65906a6",
+   "evidence_quote": "tool-selection distribution tracked as categorical KL divergence weekly",
+   "generated_at": "2026-12-09T04:27:31-05:00",
+   "input_hash": "20080eee6c349325",
    "model": "inkling-2-mini",
    "name": "KL divergence",
    "prompt_version": "d4",
    "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
     "growing-capability-makes-proxy-rewards-less-reliable"
    ],
-   "text": "KL divergence is a metric used to measure how far a policy has moved from the initial policy; in RLHF, gold reward falls as it grows.",
+   "text": "KL divergence is a metric used to track a tool-selection distribution as categorical KL divergence and to measure divergence from an initial policy.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage ties KL divergence from the initial policy to gold reward falling in RLHF, matching the definition."
+   "verifier_reason": "Passages track tool-selection distribution as categorical KL divergence and describe KL divergence from the initial policy."
   },
   "knowing-when-to-stop-the-art-of-making-a-loop-converge": {
    "generated_at": "2026-12-05T07:45:59-05:00",
@@ -42762,6 +42872,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage gives median stall values in ms/action, matching the metric and unit."
+  },
+  "median-tokens-per-task": {
+   "evidence_quote": "median tokens per task on a control chart daily",
+   "generated_at": "2026-12-09T04:28:18-05:00",
+   "input_hash": "b021c2c1bbbbaffe",
+   "model": "inkling-2-mini",
+   "name": "median tokens per task",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts"
+   ],
+   "text": "Median tokens per task is a starting drift-detection metric tracked on a control chart daily.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage names it one of three starting metrics, tracked on a control chart daily."
   },
   "medkgent-kg": {
    "evidence_quote": "Evaluated on three biomedical benchmarks (RiTeK, MedKGent-KG, PMC)",
@@ -48990,6 +49115,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage contrasts output quality with self/other labels and says bias is authorship, not writing style or output origin."
+  },
+  "output-similarity": {
+   "evidence_quote": "output similarity against a fixed eval set measured weekly",
+   "generated_at": "2026-12-09T04:27:31-05:00",
+   "input_hash": "3dfa8406245fad58",
+   "model": "inkling-2-mini",
+   "name": "output similarity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "Output similarity is a metric measured weekly against a fixed eval set.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages state output similarity is measured weekly against a fixed eval set."
   },
   "output-token-count": {
    "evidence_quote": "Output token count is the canary independent of HTTP status.",
@@ -55667,23 +55808,23 @@
    "verifier_reason": "Passage says the two-agent pattern for supplier negotiation is justified by quote turnaround time, implying it is the measure used for that justification."
   },
   "qwen": {
-   "candidate": "Qwen is a model used in harness-evolution and harness-benchmark comparisons; in the notes it is the weaker model whose mean test success rises from 29.2% to 78.0% under an evolved harness.",
-   "evidence_quote": "Evolving the harness with the weaker Qwen model raises mean test success",
-   "generated_at": "2026-12-06T00:26:00-05:00",
-   "input_hash": "e57cf6bab1757e51",
+   "evidence_quote": "A generic Qwen judging model returns a structured verdict on only about 44% of CodeGen inputs, while a code-specialized Qwen returns one on about 99%",
+   "generated_at": "2026-12-09T04:27:05-05:00",
+   "input_hash": "0de64b52ae6775ea",
    "model": "inkling-2-mini",
    "name": "Qwen",
    "prompt_version": "d4",
    "source_notes": [
+    "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
     "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
     "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
     "post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit",
     "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest"
    ],
-   "text": "",
+   "text": "Qwen is a model used as a judging model and in harness-evolution and benchmark comparisons across model families.",
    "type": "Tool",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages call Qwen a model used in harness-evolution and harness-benchmark comparisons, with the weaker-model success rise noted."
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Qwen as a judging model, a weaker model in harness evolution, and a model in benchmark comparisons across families."
   },
   "qwen-3-8b": {
    "evidence_quote": "A stock small verifier (Qwen3-8B) recovers barely anything, 60.1 to 62.5",
@@ -55937,22 +56078,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen3-4b": {
-   "evidence_quote": "The evidence is on MATH500, 79.0% for Qwen3-4B",
-   "generated_at": "2026-12-08T11:28:54-05:00",
-   "input_hash": "6b0f40619a214b18",
+   "evidence_quote": "The evidence is on MATH500, 79.0% for Qwen3-4B, 25.2 points over the previous best outcome reward model",
+   "generated_at": "2026-12-09T04:27:05-05:00",
+   "input_hash": "549fcb048c01a778",
    "model": "inkling-2-mini",
    "name": "Qwen3-4B",
    "prompt_version": "d4",
    "source_notes": [
     "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+    "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
     "notes-on-reproducing-analyzing-and-detecting-reward-hacking-in-rubric-based-reinforcement-learning",
     "sft-on-synthetic-multi-turn-trajectories-lifts-small-verifiers-past-large-outcome-reward",
     "trajectory-tracking-beats-score-watching-for-catching-reward-hacking"
    ],
-   "text": "Qwen3-4B is a small model used in compaction, reward-hacking and verifier experiments; it scores 79.0% on MATH500 and is weaker on format bias, hitting those patterns only 66% of the time.",
+   "text": "Qwen3-4B is a small model evaluated in benchmarks and studies of compaction, judge bias, reward hacking, and verifier training.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Qwen3-4B in compaction, reward-hacking, and verifier experiments, scoring 79.0% on MATH500 and 66% on format bias."
+   "verifier_reason": "Passages show Qwen3-4B in compaction benchmarks, judge-bias, reward-hacking, and verifier-training studies."
   },
   "qwen3-4b-instruct-2507": {
    "evidence_quote": "The validation-selected Qwen3-4B-Instruct-2507 harness lifts held-out test from 4% to 22%",
@@ -60816,6 +60958,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "rolling-baseline": {
+   "evidence_quote": "The rolling baseline is the anomaly detector: use the last 7 to 14 days",
+   "generated_at": "2026-12-09T04:27:50-05:00",
+   "input_hash": "aba94796b4b29a2a",
+   "model": "inkling-2-mini",
+   "name": "rolling baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "A rolling baseline is an anomaly detector that uses the last 7 to 14 days (or 3 to 5 days when traffic is high) to catch sudden recent deviations, but it can mask gradual drift.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly state it is the anomaly detector using recent windows and can mask gradual drift."
+  },
   "rolling-stratified-sample": {
    "evidence_quote": "rolling representative cases whose stratified allocation floors rare but consequential strata",
    "generated_at": "2026-12-04T15:32:49-05:00",
@@ -65514,6 +65672,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says single mean cutoffs oscillate and are replaced by a decision policy; context supports pass/fail thresholds."
   },
+  "single-metric": {
+   "generated_at": "2026-12-09T04:28:36-05:00",
+   "input_hash": "082279aa891f0b5c",
+   "model": "inkling-2-mini",
+   "name": "Single metric",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "single-objective-models": {
    "generated_at": "2026-12-05T13:36:18-05:00",
    "input_hash": "b1a50d60497ccc75",
@@ -69628,6 +69800,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states surveys are cheap, broad, capture qualitative questions, complement benchmarks/RCTs/deployment data, and target managers/productivity researchers to distinguish value from speed uplift."
   },
+  "sustained-deviation": {
+   "evidence_quote": "require sustained deviation, for example KL divergence above threshold for three consecutive measurement windows",
+   "generated_at": "2026-12-09T04:28:36-05:00",
+   "input_hash": "2a8919ef0fe6e199",
+   "model": "inkling-2-mini",
+   "name": "sustained deviation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts"
+   ],
+   "text": "Sustained deviation is a condition in which a metric stays above threshold for consecutive measurement windows, required before an alert fires.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as metric above threshold for consecutive windows before alert fires."
+  },
   "svg": {
    "evidence_quote": "Representing the same open-ended image as SVG paths or a Blender scene moves it up the editability axis.",
    "generated_at": "2026-12-05T08:45:15-05:00",
@@ -71831,19 +72018,20 @@
    "verifier_reason": "Passage states weekly automated distribution-shape monitoring, monthly high-confidence sample review, quarterly full recalibration."
   },
   "threshold": {
-   "evidence_quote": "The cost of a probe-plus-judge cascade lives in the threshold between stages, not in the probe itself.",
-   "generated_at": "2026-12-06T11:39:34-05:00",
-   "input_hash": "5259de1f24d9fadb",
+   "evidence_quote": "Initial thresholds are set at 2 standard deviations from the baseline mean",
+   "generated_at": "2026-12-09T04:27:50-05:00",
+   "input_hash": "d6fdb0118bc1ea80",
    "model": "inkling-2-mini",
    "name": "threshold",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
     "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
    ],
-   "text": "A threshold is the point between stages of a probe-plus-judge cascade where the cascade's cost lives, rather than in the probe itself.",
+   "text": "A threshold is the cutoff for alerting: initial values are set at 2 standard deviations from the baseline mean, a sustained deviation above threshold across three consecutive measurement windows triggers an alert, and thresholds are tuned quarterly.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states the cascade's cost lives in the threshold between stages, not in the probe itself."
+   "verifier_reason": "Passages state initial 2-SD thresholds, three-window sustained deviation before alerts, and quarterly tuning."
   },
   "threshold-based-compression": {
    "evidence_quote": "threshold-based compression doubles total token usage (about 203.9% of baseline) and reduces resolve rates",
@@ -72968,6 +73156,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages present Tool Selection as a VAKRA score/metric for tool-selection performance, with percentages reported."
+  },
+  "tool-selection-distribution": {
+   "evidence_quote": "tool-selection distribution tracked as categorical KL divergence weekly",
+   "generated_at": "2026-12-09T04:27:50-05:00",
+   "input_hash": "e702e576fb02cae5",
+   "model": "inkling-2-mini",
+   "name": "tool-selection distribution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
+    "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
+   ],
+   "text": "Tool-selection distribution is a metric tracked weekly as categorical KL divergence.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages say it is a metric tracked weekly via categorical KL divergence."
   },
   "tool-selection-precision": {
    "evidence_quote": "teams must track hops per query, tool selection precision, redundant retrieval rate",
@@ -76779,6 +76983,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage routes execution decisions through this interface rather than prompt text; definition matches."
   },
+  "verified-known-good-input-set": {
+   "evidence_quote": "run the agent against a verified-known-good input set",
+   "generated_at": "2026-12-09T04:28:36-05:00",
+   "input_hash": "a5ef73d5a3b5c742",
+   "model": "inkling-2-mini",
+   "name": "verified-known-good input set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts"
+   ],
+   "text": "A verified-known-good input set is a set of inputs the agent is run against to serve as a fixed regression baseline.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says agent is run against it as the fixed regression baseline."
+  },
   "verifier": {
    "evidence_quote": "The verifier is only a proxy, and the gap is wide.",
    "generated_at": "2026-12-06T00:25:04-05:00",
@@ -78978,5 +79197,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T03:31:57-05:00"
+ "updated_at": "2026-12-09T04:28:49-05:00"
 }
