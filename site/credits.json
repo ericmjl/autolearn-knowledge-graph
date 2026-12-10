@@ -2001,6 +2001,13 @@
   "publication": "developers.openai.com",
   "date": ""
  },
+ "preventing-train-test-leakage-in-private-llm-evaluation-sets": {
+  "title": "Preventing Train-Test Leakage in Private LLM Evaluation Sets",
+  "url": "https://qabattle.com/blog/preventing-leakage-private-llm-evaluation-sets",
+  "authors": "The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-07-11"
+ },
  "proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via": {
   "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
   "url": "https://arxiv.org/html/2611.37159v1",
