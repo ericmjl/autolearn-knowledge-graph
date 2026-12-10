@@ -24007,6 +24007,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work.md"
+    },
+    {
+      "id": "raw-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "type": "RawArticle",
+      "label": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+      "title": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+      "url": "https://hub.valency.io/works/W_938rdgm8",
+      "hash_sha256": "c33deb6e8682621d",
+      "fetched_at": "2026-12-10T12:03:57Z",
+      "fetch_status": "ok",
+      "domain": "hub.valency.io",
+      "path": "raw/monitorability-is-trainable-post-training-for-chain-of-thought-monitorability.md",
+      "created_at": "2026-12-10T12:22:59Z"
+    },
+    {
+      "id": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "type": "SourceNote",
+      "label": "Notes on: Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+      "title": "Notes on: Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+      "raw": "monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "url": "https://hub.valency.io/works/W_938rdgm8",
+      "created_at": "2026-12-10T12:06:14Z",
+      "updated_at": "2026-12-10T12:06:14Z",
+      "path": "source-notes/notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability.md"
+    },
+    {
+      "id": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "type": "EvergreenNote",
+      "label": "Monitorability is a trainable attribute of a policy",
+      "title": "Monitorability is a trainable attribute of a policy",
+      "slug": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "inputs": [
+        "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+        "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent"
+      ],
+      "provenance_urls": [
+        "https://hub.valency.io/works/W_938rdgm8",
+        "https://openai.com/index/chain-of-thought-monitoring/",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-10T12:19:28Z",
+      "updated_at": "2026-12-10T12:19:28Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/monitorability-is-a-trainable-attribute-of-a-policy.md"
     }
   ],
   "edges": [
@@ -35248,6 +35300,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-in-agent-frameworks",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-managing-context-compaction",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-should-the-model-decide-when-to-compact-its-context",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trueforge-context-compaction-explained",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -36476,6 +36605,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
       "target": "raw-monitor-for-prompt-drift-ai-evaluation-monitoring"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "raw-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
     },
     {
       "type": "SUMMARIZES",
@@ -40983,6 +41117,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "target": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "target": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
       "target": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
     },
@@ -43577,78 +43721,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
-      "target": "context-compaction",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-in-agent-frameworks",
-      "target": "context-compaction",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
-      "target": "context-compaction",
+      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-managing-context-compaction",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-should-the-model-decide-when-to-compact-its-context",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trueforge-context-compaction-explained",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
-      "target": "lower-cost",
+      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
