@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "efc87ee7115a9d7e",
+ "extracted_at": "2026-12-09T19:19:44-05:00",
+ "prompt_tokens": 1821,
+ "completion_tokens": 4327,
+ "reasoning_tokens": 3457,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 148.3,
+ "completion_tokens_all": 4327,
+ "entities": [
+  {
+   "name": "rubric-based LLM judge",
+   "type": "Concept",
+   "quote": "A rubric-based LLM judge's reported agreement number is a measurement protocol, not a statistic"
+  },
+  {
+   "name": "protocol choices",
+   "type": "Concept",
+   "quote": "Protocol choices can move reported accuracy by tens of points."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Protocol choices can move reported accuracy by tens of points."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Cohen's kappa equals q(pi, pi_hat) times phi"
+  },
+  {
+   "name": "phi",
+   "type": "Metric",
+   "quote": "Pearson's r, Spearman's rho, Kendall's tau-b, the phi coefficient, and the Matthews correlation coefficient"
+  },
+  {
+   "name": "micro-kappa",
+   "type": "Metric",
+   "quote": "Pooling every covered decision gives micro-kappa 0.040 while per-criterion macro-averaging gives 0.009"
+  },
+  {
+   "name": "macro-averaging",
+   "type": "Method",
+   "quote": "Pooling every covered decision gives micro-kappa 0.040 while per-criterion macro-averaging gives 0.009"
+  },
+  {
+   "name": "abstention rate",
+   "type": "Metric",
+   "quote": "Tracked over time, the abstention rate is often the first observable symptom of prompt instability or distribution shift"
+  },
+  {
+   "name": "covered accuracy",
+   "type": "Metric",
+   "quote": "covered accuracy must never be reported without joint coverage"
+  },
+  {
+   "name": "joint coverage",
+   "type": "Metric",
+   "quote": "covered accuracy must never be reported without joint coverage"
+  },
+  {
+   "name": "Krippendorff's alpha",
+   "type": "Metric",
+   "quote": "Krippendorff's alpha and Fleiss' kappa determine each other exactly"
+  },
+  {
+   "name": "Fleiss' kappa",
+   "type": "Metric",
+   "quote": "Krippendorff's alpha and Fleiss' kappa determine each other exactly"
+  }
+ ],
+ "relations": [
+  {
+   "source": "accuracy",
+   "relation": "depends_on",
+   "target": "protocol choices",
+   "quote": "Protocol choices can move reported accuracy by tens of points.",
+   "verifier": "supported",
+   "verifier_reason": "Protocol choices move reported accuracy, implying dependence."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "depends_on",
+   "target": "phi",
+   "quote": "Cohen's kappa equals q(pi, pi_hat) times phi",
+   "verifier": "supported",
+   "verifier_reason": "Kappa is defined as q times phi, so it depends on phi."
+  },
+  {
+   "source": "micro-kappa",
+   "relation": "contrasts_with",
+   "target": "macro-averaging",
+   "quote": "Pooling every covered decision gives micro-kappa 0.040 while per-criterion macro-averaging gives 0.009",
+   "verifier": "supported",
+   "verifier_reason": "Micro-kappa and macro-averaging are set against each other."
+  },
+  {
+   "source": "abstention rate",
+   "relation": "contrasts_with",
+   "target": "covered accuracy",
+   "quote": "abstention rate should be tracked separately from covered accuracy as a canary",
+   "verifier": "supported",
+   "verifier_reason": "Abstention rate is tracked separately from covered accuracy."
+  },
+  {
+   "source": "covered accuracy",
+   "relation": "depends_on",
+   "target": "joint coverage",
+   "quote": "covered accuracy must never be reported without joint coverage",
+   "verifier": "supported",
+   "verifier_reason": "Covered accuracy must not be reported without joint coverage."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

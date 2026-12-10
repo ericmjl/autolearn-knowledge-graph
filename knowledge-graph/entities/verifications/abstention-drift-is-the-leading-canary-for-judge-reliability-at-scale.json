@@ -1,0 +1,54 @@
+{
+ "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1087,
+ "completion_tokens": 1379,
+ "reasoning_tokens": 1160,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.4,
+ "completion_tokens_all": 1379,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Abstention drift",
+   "relation": "uses",
+   "target": "abstention share",
+   "verdict": "co_mention",
+   "reason": "Both appear, but quote does not say abstention drift uses abstention share."
+  },
+  {
+   "id": 1,
+   "source": "Abstention drift",
+   "relation": "contrasts_with",
+   "target": "held-out score",
+   "verdict": "co_mention",
+   "reason": "Held-out score is contrasted with abstention share, not abstention drift."
+  },
+  {
+   "id": 2,
+   "source": "abstention share",
+   "relation": "contrasts_with",
+   "target": "holdout",
+   "verdict": "supported",
+   "reason": "Abstention share is explicitly the falsifier of the holdout's claim."
+  },
+  {
+   "id": 3,
+   "source": "reported accuracy",
+   "relation": "evaluated_on",
+   "target": "2,007 rubric verdicts",
+   "verdict": "supported",
+   "reason": "Reported accuracy is measured on the same 2,007 rubric verdicts."
+  },
+  {
+   "id": 4,
+   "source": "prompt instability",
+   "relation": "contrasts_with",
+   "target": "distribution shift",
+   "verdict": "supported",
+   "reason": "Prompt instability and distribution shift are presented as alternatives."
+  }
+ ]
+}

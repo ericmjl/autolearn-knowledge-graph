@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 985,
+ "completion_tokens": 524,
+ "reasoning_tokens": 332,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 524,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "accuracy",
+   "relation": "depends_on",
+   "target": "protocol choices",
+   "verdict": "supported",
+   "reason": "Protocol choices move reported accuracy, implying dependence."
+  },
+  {
+   "id": 1,
+   "source": "Cohen's kappa",
+   "relation": "depends_on",
+   "target": "phi",
+   "verdict": "supported",
+   "reason": "Kappa is defined as q times phi, so it depends on phi."
+  },
+  {
+   "id": 2,
+   "source": "micro-kappa",
+   "relation": "contrasts_with",
+   "target": "macro-averaging",
+   "verdict": "supported",
+   "reason": "Micro-kappa and macro-averaging are set against each other."
+  },
+  {
+   "id": 3,
+   "source": "abstention rate",
+   "relation": "contrasts_with",
+   "target": "covered accuracy",
+   "verdict": "supported",
+   "reason": "Abstention rate is tracked separately from covered accuracy."
+  },
+  {
+   "id": 4,
+   "source": "covered accuracy",
+   "relation": "depends_on",
+   "target": "joint coverage",
+   "verdict": "supported",
+   "reason": "Covered accuracy must not be reported without joint coverage."
+  }
+ ]
+}

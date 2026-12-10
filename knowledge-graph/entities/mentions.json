@@ -1185,7 +1185,7 @@
   "type": "Concept",
   "quote": "The mechanism is edge-case failure.",
   "id": "edge-case-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
@@ -1203,7 +1203,7 @@
   "type": "Dataset",
   "quote": "the RAND Judge Reliability Harness found no judge uniformly reliable across safety, persuasion, misuse, and agentic benchmarks",
   "id": "agentic-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
@@ -1221,7 +1221,7 @@
   "type": "Method",
   "quote": "then run structured decomposition with temperature-0, claim-scoped verdicts",
   "id": "structured-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
@@ -1239,7 +1239,7 @@
   "type": "Method",
   "quote": "prefer a meta-judge over a debate-style ensemble",
   "id": "meta-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
@@ -1248,7 +1248,7 @@
   "type": "Method",
   "quote": "prefer a meta-judge over a debate-style ensemble",
   "id": "debate-style-ensemble",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
@@ -1257,7 +1257,7 @@
   "type": "Concept",
   "quote": "The synthesis is a two-stage honesty loop.",
   "id": "two-stage-honesty-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
@@ -1266,7 +1266,7 @@
   "type": "Concept",
   "quote": "The post-launch half is a recalibration discipline",
   "id": "recalibration-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
@@ -1275,7 +1275,7 @@
   "type": "Concept",
   "quote": "needs domain calibration, stress-testing, and family separation",
   "id": "family-separation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
@@ -1284,7 +1284,7 @@
   "type": "Metric",
   "quote": "The 80% aggregate-agreement finding describes strong judges on well-structured tasks",
   "id": "80-aggregate-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
@@ -2202,6 +2202,105 @@
   "type": "Organization",
   "quote": "When Your Evals Disagree: A Signal Hierarchy for the Week the Numbers Contradict Each Other - TianPan.co",
   "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "Abstention drift",
+  "type": "Concept",
+  "quote": "Abstention drift is the leading canary for a judge at scale",
+  "id": "abstention-drift",
+  "how": "new"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "abstention share",
+  "type": "Metric",
+  "quote": "tracked over time, the abstention share is often the first observable symptom",
+  "id": "abstention-share",
+  "how": "alias"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "held-out score",
+  "type": "Metric",
+  "quote": "it answers a different question than a held-out score",
+  "id": "held-out-score",
+  "how": "new"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "covered accuracy",
+  "type": "Metric",
+  "quote": "a judge answering 60% of cases at 0.90 covered accuracy guarantees only 0.54 on the full set",
+  "id": "covered-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "full-set accuracy",
+  "type": "Metric",
+  "quote": "coverage at gamma pins full-set accuracy only to an interval as wide as 1 - gamma",
+  "id": "full-set-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "2,007 rubric verdicts",
+  "type": "Dataset",
+  "quote": "On the same 2,007 rubric verdicts, those four choices moved reported accuracy from 0.551 to 0.899",
+  "id": "2-007-rubric-verdicts",
+  "how": "new"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "reported accuracy",
+  "type": "Metric",
+  "quote": "those four choices moved reported accuracy from 0.551 to 0.899",
+  "id": "reported-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "holdout",
+  "type": "Concept",
+  "quote": "The holdout certifies a reliability question, not whether the judge's inputs carry the evidence",
+  "id": "holdout",
+  "how": "alias"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "judge cascade",
+  "type": "Dataset",
+  "quote": "on the judge cascade, exclusion versus recoding versus three-class handling alone moved one number by 34 points",
+  "id": "judge-cascade",
+  "how": "new"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "prompt instability",
+  "type": "Concept",
+  "quote": "the abstention share is often the first observable symptom of prompt instability or distribution shift",
+  "id": "prompt-instability",
+  "how": "new"
+ },
+ {
+  "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+  "kind": "evergreen",
+  "surface": "distribution shift",
+  "type": "Concept",
+  "quote": "the abstention share is often the first observable symptom of prompt instability or distribution shift",
+  "id": "distribution-shift",
   "how": "alias"
  },
  {
@@ -22581,6 +22680,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "rubric-based LLM judge",
+  "type": "Concept",
+  "quote": "A rubric-based LLM judge's reported agreement number is a measurement protocol, not a statistic",
+  "id": "rubric-based-llm-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "protocol choices",
+  "type": "Concept",
+  "quote": "Protocol choices can move reported accuracy by tens of points.",
+  "id": "protocol-choices",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Protocol choices can move reported accuracy by tens of points.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Cohen's kappa equals q(pi, pi_hat) times phi",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "phi",
+  "type": "Metric",
+  "quote": "Pearson's r, Spearman's rho, Kendall's tau-b, the phi coefficient, and the Matthews correlation coefficient",
+  "id": "phi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "micro-kappa",
+  "type": "Metric",
+  "quote": "Pooling every covered decision gives micro-kappa 0.040 while per-criterion macro-averaging gives 0.009",
+  "id": "micro-kappa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "macro-averaging",
+  "type": "Method",
+  "quote": "Pooling every covered decision gives micro-kappa 0.040 while per-criterion macro-averaging gives 0.009",
+  "id": "macro-averaging",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "abstention rate",
+  "type": "Metric",
+  "quote": "Tracked over time, the abstention rate is often the first observable symptom of prompt instability or distribution shift",
+  "id": "abstention-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "covered accuracy",
+  "type": "Metric",
+  "quote": "covered accuracy must never be reported without joint coverage",
+  "id": "covered-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "joint coverage",
+  "type": "Metric",
+  "quote": "covered accuracy must never be reported without joint coverage",
+  "id": "joint-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "Krippendorff's alpha",
+  "type": "Metric",
+  "quote": "Krippendorff's alpha and Fleiss' kappa determine each other exactly",
+  "id": "krippendorff-s-alpha",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+  "kind": "source-note",
+  "surface": "Fleiss' kappa",
+  "type": "Metric",
+  "quote": "Krippendorff's alpha and Fleiss' kappa determine each other exactly",
+  "id": "fleiss-kappa",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
   "kind": "source-note",
   "surface": "Levy Street",
@@ -40272,7 +40479,7 @@
   "type": "Paper",
   "quote": "Notes on: LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
   "id": "llm-as-a-judge-why-frontier-models-fail-50-+-bias-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -40299,7 +40506,7 @@
   "type": "Concept",
   "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)",
   "id": "adaptivity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -40308,7 +40515,7 @@
   "type": "Concept",
   "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)",
   "id": "non-semantic-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -40317,7 +40524,7 @@
   "type": "Concept",
   "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)",
   "id": "cross-mode-inconsistency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -40326,7 +40533,7 @@
   "type": "Concept",
   "quote": "four documented bias types (position, verbosity, self-preference, family)",
   "id": "position",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -40362,7 +40569,7 @@
   "type": "Method",
   "quote": "domain calibration against human spot checks",
   "id": "domain-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -40371,7 +40578,7 @@
   "type": "Method",
   "quote": "reference-guided grading",
   "id": "reference-guided-grading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -40380,7 +40587,7 @@
   "type": "Method",
   "quote": "meta-judge over debate ensembles",
   "id": "meta-judge-over-debate-ensembles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
@@ -40407,7 +40614,7 @@
   "type": "Method",
   "quote": "prefer meta-judge approaches over debate ensembles",
   "id": "debate-ensembles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",

@@ -32644,6 +32644,90 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "abstention-drift": {
+   "name": "Abstention drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-score": {
+   "name": "held-out score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "covered-accuracy": {
+   "name": "covered accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-set-accuracy": {
+   "name": "full-set accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "2-007-rubric-verdicts": {
+   "name": "2,007 rubric verdicts",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reported-accuracy": {
+   "name": "reported accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-cascade": {
+   "name": "judge cascade",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-instability": {
+   "name": "prompt instability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric-based-llm-judge": {
+   "name": "rubric-based LLM judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protocol-choices": {
+   "name": "protocol choices",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "phi": {
+   "name": "phi",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "micro-kappa": {
+   "name": "micro-kappa",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "macro-averaging": {
+   "name": "macro-averaging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "joint-coverage": {
+   "name": "joint coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -46909,6 +46993,56 @@
    "string": 0.833,
    "cosine": 0.922,
    "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Abstention drift",
+   "b": "Abstention rate",
+   "b_id": "abstention-rate",
+   "string": 0.839,
+   "cosine": 0.811,
+   "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out score",
+   "b": "held-out solve rates",
+   "b_id": "held-out-solve-rates",
+   "string": 0.788,
+   "cosine": 0.857,
+   "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rubric-based LLM judge",
+   "b": "rubric-based model judges",
+   "b_id": "rubric-based-model-judges",
+   "string": 0.87,
+   "cosine": 0.848,
+   "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "protocol choices",
+   "b": "protocol change",
+   "b_id": "protocol-change",
+   "string": 0.8,
+   "cosine": 0.818,
+   "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "phi",
+   "b": "pi",
+   "b_id": "pi",
+   "string": 0.8,
+   "cosine": 0.827,
+   "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,136 @@
+{
+ "note": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f7e97d78ff5f677a",
+ "extracted_at": "2026-12-09T19:19:46-05:00",
+ "prompt_tokens": 1388,
+ "completion_tokens": 4627,
+ "reasoning_tokens": 3626,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 150.3,
+ "completion_tokens_all": 4627,
+ "entities": [
+  {
+   "name": "Abstention drift",
+   "type": "Concept",
+   "quote": "Abstention drift is the leading canary for a judge at scale"
+  },
+  {
+   "name": "abstention share",
+   "type": "Metric",
+   "quote": "tracked over time, the abstention share is often the first observable symptom"
+  },
+  {
+   "name": "held-out score",
+   "type": "Metric",
+   "quote": "it answers a different question than a held-out score"
+  },
+  {
+   "name": "covered accuracy",
+   "type": "Metric",
+   "quote": "a judge answering 60% of cases at 0.90 covered accuracy guarantees only 0.54 on the full set"
+  },
+  {
+   "name": "full-set accuracy",
+   "type": "Metric",
+   "quote": "coverage at gamma pins full-set accuracy only to an interval as wide as 1 - gamma"
+  },
+  {
+   "name": "2,007 rubric verdicts",
+   "type": "Dataset",
+   "quote": "On the same 2,007 rubric verdicts, those four choices moved reported accuracy from 0.551 to 0.899"
+  },
+  {
+   "name": "reported accuracy",
+   "type": "Metric",
+   "quote": "those four choices moved reported accuracy from 0.551 to 0.899"
+  },
+  {
+   "name": "holdout",
+   "type": "Concept",
+   "quote": "The holdout certifies a reliability question, not whether the judge's inputs carry the evidence"
+  },
+  {
+   "name": "judge cascade",
+   "type": "Dataset",
+   "quote": "on the judge cascade, exclusion versus recoding versus three-class handling alone moved one number by 34 points"
+  },
+  {
+   "name": "prompt instability",
+   "type": "Concept",
+   "quote": "the abstention share is often the first observable symptom of prompt instability or distribution shift"
+  },
+  {
+   "name": "distribution shift",
+   "type": "Concept",
+   "quote": "the abstention share is often the first observable symptom of prompt instability or distribution shift"
+  }
+ ],
+ "relations": [
+  {
+   "source": "abstention share",
+   "relation": "contrasts_with",
+   "target": "holdout",
+   "quote": "The holdout certifies a reliability question, not whether the judge's inputs carry the evidence, and the abstention share is the falsifier of the holdout's claim.",
+   "verifier": "supported",
+   "verifier_reason": "Abstention share is explicitly the falsifier of the holdout's claim."
+  },
+  {
+   "source": "reported accuracy",
+   "relation": "evaluated_on",
+   "target": "2,007 rubric verdicts",
+   "quote": "On the same 2,007 rubric verdicts, those four choices moved reported accuracy from 0.551 to 0.899",
+   "verifier": "supported",
+   "verifier_reason": "Reported accuracy is measured on the same 2,007 rubric verdicts."
+  },
+  {
+   "source": "prompt instability",
+   "relation": "contrasts_with",
+   "target": "distribution shift",
+   "quote": "the abstention share is often the first observable symptom of prompt instability or distribution shift",
+   "verifier": "supported",
+   "verifier_reason": "Prompt instability and distribution shift are presented as alternatives."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "full-set accuracy",
+    "relation": "depends_on",
+    "target": "covered accuracy",
+    "quote": "a judge answering 60% of cases at 0.90 covered accuracy guarantees only 0.54 on the full set"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Abstention drift",
+   "relation": "uses",
+   "target": "abstention share",
+   "quote": "Abstention drift is the leading canary for a judge at scale: tracked over time, the abstention share is often the first observable symptom",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear, but quote does not say abstention drift uses abstention share.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Abstention drift",
+   "relation": "contrasts_with",
+   "target": "held-out score",
+   "quote": "Abstention drift is the leading canary for a judge at scale: tracked over time, the abstention share is often the first observable symptom of prompt instability or distribution shift, and it answers a different question than a held-out score.",
+   "verifier": "co_mention",
+   "verifier_reason": "Held-out score is contrasted with abstention share, not abstention drift."
+  }
+ ]
+}
