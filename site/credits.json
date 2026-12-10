@@ -699,6 +699,13 @@
   "publication": "CrabTalk",
   "date": "2026-03-11"
  },
+ "context-compaction-is-a-decision-not-a-threshold": {
+  "title": "Context Compaction Is a Decision, Not a Threshold",
+  "url": "https://blakecrosley.com/blog/agent-context-compaction",
+  "authors": "Blake Crosley",
+  "publication": "Blake Crosley",
+  "date": "2026-06-23"
+ },
  "context-engineering-memory-compaction-and-tool-clearing-claude-cookbook": {
   "title": "Context engineering: memory, compaction, and tool clearing | Claude Cookbook",
   "url": "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
