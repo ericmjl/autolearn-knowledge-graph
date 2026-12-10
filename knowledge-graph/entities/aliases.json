@@ -33984,6 +33984,92 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "swarmresearch": {
+   "name": "SwarmResearch",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shepherd-agent": {
+   "name": "Shepherd Agent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "search-agents": {
+   "name": "Search Agents",
+   "type": "Concept",
+   "aliases": [
+    "Search Agent"
+   ],
+   "status": "auto"
+  },
+  "explorer-search-agents": {
+   "name": "Explorer Search Agents",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "optimizer-search-agents": {
+   "name": "Optimizer Search Agents",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coral": {
+   "name": "CORAL",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evox": {
+   "name": "EvoX",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "open-ended-optimization-tasks": {
+   "name": "open-ended optimization tasks",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-accumulation": {
+   "name": "context accumulation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "greedy-local-search": {
+   "name": "greedy local search",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "branch-based-versioning": {
+   "name": "branch-based versioning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestrator-guided-scaling": {
+   "name": "orchestrator-guided scaling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "findings.md": {
+   "name": "findings.md",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "optimal-fixed-scaling": {
+   "name": "optimal fixed scaling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -49079,6 +49165,26 @@
    "string": 0.774,
    "cosine": 0.777,
    "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SwarmResearch",
+   "b": "Research",
+   "b_id": "research",
+   "string": 0.762,
+   "cosine": 0.672,
+   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context accumulation",
+   "b": "prompt accumulation",
+   "b_id": "prompt-accumulation",
+   "string": 0.769,
+   "cosine": 0.849,
+   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

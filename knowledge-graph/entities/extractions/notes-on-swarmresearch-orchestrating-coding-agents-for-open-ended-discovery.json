@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "16f0f389b263f069",
+ "extracted_at": "2026-12-10T12:19:43-05:00",
+ "prompt_tokens": 1729,
+ "completion_tokens": 5393,
+ "reasoning_tokens": 4393,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.2,
+ "completion_tokens_all": 5393,
+ "entities": [
+  {
+   "name": "SwarmResearch",
+   "type": "Tool",
+   "quote": "SwarmResearch is an orchestrator-subagent harness for open-ended optimization problems."
+  },
+  {
+   "name": "Shepherd Agent",
+   "type": "Method",
+   "quote": "A Shepherd Agent keeps global context over all Search Agent activity"
+  },
+  {
+   "name": "Search Agents",
+   "type": "Concept",
+   "quote": "steers a population of Search Agents through parent selection"
+  },
+  {
+   "name": "Explorer Search Agents",
+   "type": "Method",
+   "quote": "Explorer Search Agents start with fresh context windows"
+  },
+  {
+   "name": "Optimizer Search Agents",
+   "type": "Method",
+   "quote": "Optimizer Search Agents inherit their parent's conversation history"
+  },
+  {
+   "name": "CORAL",
+   "type": "Tool",
+   "quote": "In CORAL, agents see that another agent found a stronger solution"
+  },
+  {
+   "name": "EvoX",
+   "type": "Method",
+   "quote": "SwarmResearch exceeds or matches LLM-guided evolution (EvoX) and the multi-agent baseline CORAL on 13/15 tasks"
+  },
+  {
+   "name": "open-ended optimization tasks",
+   "type": "Dataset",
+   "quote": "Across 15 open-ended optimization tasks, SwarmResearch exceeds or matches"
+  },
+  {
+   "name": "context accumulation",
+   "type": "Concept",
+   "quote": "context accumulation that traps agents in one high-level approach"
+  },
+  {
+   "name": "greedy local search",
+   "type": "Concept",
+   "quote": "A single editable program state turns search into greedy local search"
+  },
+  {
+   "name": "branch-based versioning",
+   "type": "Method",
+   "quote": "Branch-based versioning preserves competing approaches"
+  },
+  {
+   "name": "orchestrator-guided scaling",
+   "type": "Method",
+   "quote": "Orchestrator-guided scaling beats optimal fixed scaling"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SwarmResearch",
+   "relation": "uses",
+   "target": "Shepherd Agent",
+   "quote": "SwarmResearch is an orchestrator-subagent harness for open-ended optimization problems. A Shepherd Agent keeps global context over all Search Agent activity and steers a population of Search Agents through parent selection, search agent type, and prompts.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes SwarmResearch as an orchestrator-subagent harness using a Shepherd Agent to steer Search Agents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SwarmResearch",
+   "relation": "evaluated_on",
+   "target": "open-ended optimization tasks",
+   "quote": "Across 15 open-ended optimization tasks, SwarmResearch exceeds or matches state-of-the-art LLM-guided evolution and multi-agent baselines on 13/15 tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SwarmResearch is evaluated across 15 open-ended optimization tasks."
+  },
+  {
+   "source": "SwarmResearch",
+   "relation": "improves_on",
+   "target": "CORAL",
+   "quote": "SwarmResearch exceeds or matches LLM-guided evolution (EvoX) and the multi-agent baseline CORAL on 13/15 tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SwarmResearch exceeds or matches CORAL on 13/15 tasks."
+  },
+  {
+   "source": "SwarmResearch",
+   "relation": "improves_on",
+   "target": "EvoX",
+   "quote": "SwarmResearch exceeds or matches LLM-guided evolution (EvoX) and the multi-agent baseline CORAL on 13/15 tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SwarmResearch exceeds or matches EvoX on 13/15 tasks."
+  },
+  {
+   "source": "Explorer Search Agents",
+   "relation": "contrasts_with",
+   "target": "Optimizer Search Agents",
+   "quote": "Explorer Search Agents start with fresh context windows, Optimizer Search Agents inherit their parent's conversation history",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts fresh context windows vs inherited parent history."
+  },
+  {
+   "source": "SwarmResearch",
+   "relation": "contrasts_with",
+   "target": "CORAL",
+   "quote": "In CORAL, agents see that another agent found a stronger solution, so they decide to improve the best solution and abandon independent directions. SwarmResearch restricts Search Agent context to their direct lineage to avoid this collapse.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts CORAL's shared-solution collapse with SwarmResearch's lineage restriction."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

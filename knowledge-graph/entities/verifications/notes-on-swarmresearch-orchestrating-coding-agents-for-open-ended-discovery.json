@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1147,
+ "completion_tokens": 907,
+ "reasoning_tokens": 642,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 907,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SwarmResearch",
+   "relation": "uses",
+   "target": "Shepherd Agent",
+   "verdict": "supported",
+   "reason": "Quote describes SwarmResearch as an orchestrator-subagent harness using a Shepherd Agent to steer Search Agents."
+  },
+  {
+   "id": 1,
+   "source": "SwarmResearch",
+   "relation": "evaluated_on",
+   "target": "open-ended optimization tasks",
+   "verdict": "supported",
+   "reason": "Quote says SwarmResearch is evaluated across 15 open-ended optimization tasks."
+  },
+  {
+   "id": 2,
+   "source": "SwarmResearch",
+   "relation": "improves_on",
+   "target": "CORAL",
+   "verdict": "supported",
+   "reason": "Quote says SwarmResearch exceeds or matches CORAL on 13/15 tasks."
+  },
+  {
+   "id": 3,
+   "source": "SwarmResearch",
+   "relation": "improves_on",
+   "target": "EvoX",
+   "verdict": "supported",
+   "reason": "Quote says SwarmResearch exceeds or matches EvoX on 13/15 tasks."
+  },
+  {
+   "id": 4,
+   "source": "Explorer Search Agents",
+   "relation": "contrasts_with",
+   "target": "Optimizer Search Agents",
+   "verdict": "supported",
+   "reason": "Quote contrasts fresh context windows vs inherited parent history."
+  },
+  {
+   "id": 5,
+   "source": "SwarmResearch",
+   "relation": "contrasts_with",
+   "target": "CORAL",
+   "verdict": "supported",
+   "reason": "Quote contrasts CORAL's shared-solution collapse with SwarmResearch's lineage restriction."
+  }
+ ]
+}

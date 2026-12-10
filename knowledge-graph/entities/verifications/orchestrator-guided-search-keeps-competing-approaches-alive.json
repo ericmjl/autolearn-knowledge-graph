@@ -1,0 +1,54 @@
+{
+ "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1054,
+ "completion_tokens": 462,
+ "reasoning_tokens": 253,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.7,
+ "completion_tokens_all": 462,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Shepherd Agent",
+   "relation": "part_of",
+   "target": "SwarmResearch",
+   "verdict": "supported",
+   "reason": "Shepherd Agent described as part of the SwarmResearch source."
+  },
+  {
+   "id": 1,
+   "source": "Explorer Search Agents",
+   "relation": "contrasts_with",
+   "target": "Optimizer Search Agents",
+   "verdict": "supported",
+   "reason": "Quote sets Explorer and Optimizer Search Agents against each other."
+  },
+  {
+   "id": 2,
+   "source": "Search Agent",
+   "relation": "uses",
+   "target": "findings.md",
+   "verdict": "supported",
+   "reason": "Search Agents append summaries to findings.md lineage log."
+  },
+  {
+   "id": 3,
+   "source": "SwarmResearch",
+   "relation": "evaluated_on",
+   "target": "open-ended optimization tasks",
+   "verdict": "supported",
+   "reason": "SwarmResearch harness tested across 15 open-ended optimization tasks."
+  },
+  {
+   "id": 4,
+   "source": "orchestrator-guided scaling",
+   "relation": "improves_on",
+   "target": "optimal fixed scaling",
+   "verdict": "supported",
+   "reason": "Orchestrator-guided scaling beats optimal fixed scaling on 4 of 5 tasks."
+  }
+ ]
+}

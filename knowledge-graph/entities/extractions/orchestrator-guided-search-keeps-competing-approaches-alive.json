@@ -1,0 +1,115 @@
+{
+ "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a7574901dd361c04",
+ "extracted_at": "2026-12-10T12:19:05-05:00",
+ "prompt_tokens": 1588,
+ "completion_tokens": 3277,
+ "reasoning_tokens": 2457,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 68.2,
+ "completion_tokens_all": 3277,
+ "entities": [
+  {
+   "name": "SwarmResearch",
+   "type": "Tool",
+   "quote": "In the SwarmResearch source, a Shepherd Agent keeps global context over all Search Agent activity"
+  },
+  {
+   "name": "Shepherd Agent",
+   "type": "Concept",
+   "quote": "a Shepherd Agent keeps global context over all Search Agent activity and steers a population of Search Agents"
+  },
+  {
+   "name": "Search Agent",
+   "type": "Concept",
+   "quote": "Each Search Agent also appends a short summary of its approach and evaluation score to a findings.md lineage log"
+  },
+  {
+   "name": "Explorer Search Agents",
+   "type": "Method",
+   "quote": "Explorer Search Agents start with fresh context windows and use only their worktree contents"
+  },
+  {
+   "name": "Optimizer Search Agents",
+   "type": "Method",
+   "quote": "Optimizer Search Agents fork their parent's conversation history"
+  },
+  {
+   "name": "findings.md",
+   "type": "Tool",
+   "quote": "appends a short summary of its approach and evaluation score to a findings.md lineage log"
+  },
+  {
+   "name": "orchestrator-guided scaling",
+   "type": "Method",
+   "quote": "Orchestrator-guided scaling, which varies width and depth against a fixed budget, beats optimal fixed scaling on 4 of 5 tasks"
+  },
+  {
+   "name": "optimal fixed scaling",
+   "type": "Method",
+   "quote": "beats optimal fixed scaling on 4 of 5 tasks"
+  },
+  {
+   "name": "open-ended optimization tasks",
+   "type": "Dataset",
+   "quote": "Across 15 open-ended optimization tasks, the SwarmResearch harness exceeds or matches the state of the art on 13 of them"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Shepherd Agent",
+   "relation": "part_of",
+   "target": "SwarmResearch",
+   "quote": "In the SwarmResearch source, a Shepherd Agent keeps global context over all Search Agent activity",
+   "verifier": "supported",
+   "verifier_reason": "Shepherd Agent described as part of the SwarmResearch source."
+  },
+  {
+   "source": "Explorer Search Agents",
+   "relation": "contrasts_with",
+   "target": "Optimizer Search Agents",
+   "quote": "Explorer Search Agents start with fresh context windows and use only their worktree contents, keeping them unanchored to prior work. Optimizer Search Agents fork their parent's conversation history",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Explorer and Optimizer Search Agents against each other."
+  },
+  {
+   "source": "Search Agent",
+   "relation": "uses",
+   "target": "findings.md",
+   "quote": "Each Search Agent also appends a short summary of its approach and evaluation score to a findings.md lineage log",
+   "verifier": "supported",
+   "verifier_reason": "Search Agents append summaries to findings.md lineage log.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SwarmResearch",
+   "relation": "evaluated_on",
+   "target": "open-ended optimization tasks",
+   "quote": "Across 15 open-ended optimization tasks, the SwarmResearch harness exceeds or matches the state of the art on 13 of them",
+   "verifier": "supported",
+   "verifier_reason": "SwarmResearch harness tested across 15 open-ended optimization tasks."
+  },
+  {
+   "source": "orchestrator-guided scaling",
+   "relation": "improves_on",
+   "target": "optimal fixed scaling",
+   "quote": "Orchestrator-guided scaling, which varies width and depth against a fixed budget, beats optimal fixed scaling on 4 of 5 tasks",
+   "verifier": "supported",
+   "verifier_reason": "Orchestrator-guided scaling beats optimal fixed scaling on 4 of 5 tasks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

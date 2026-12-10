@@ -20445,7 +20445,7 @@
   "type": "Concept",
   "quote": "The loss comes from correlated errors, not from the averaging rule",
   "id": "correlated-errors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -20454,7 +20454,7 @@
   "type": "Concept",
   "quote": "the 9-judge panel across 7 families on three NLI datasets with 100 human annotations per item landed 8-22 percentage points below independent voting",
   "id": "9-judge-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -20463,7 +20463,7 @@
   "type": "Concept",
   "quote": "the 9-judge panel across 7 families on three NLI datasets with 100 human annotations per item landed 8-22 percentage points below independent voting",
   "id": "independent-voting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -20472,7 +20472,7 @@
   "type": "Concept",
   "quote": "the best single judge matched or beat the full panel in every condition",
   "id": "best-single-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -20481,7 +20481,7 @@
   "type": "Concept",
   "quote": "the best single judge matched or beat the full panel in every condition",
   "id": "full-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -20490,7 +20490,7 @@
   "type": "Method",
   "quote": "The measurement uses the Kish effective sample size against a Condorcet null model",
   "id": "kish-effective-sample-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -20499,7 +20499,7 @@
   "type": "Method",
   "quote": "The measurement uses the Kish effective sample size against a Condorcet null model",
   "id": "condorcet-null-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -20517,7 +20517,7 @@
   "type": "Organization",
   "quote": "According to the Apple source",
   "id": "apple",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -48102,7 +48102,7 @@
   "type": "Paper",
   "quote": "Notes on: Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
   "id": "nine-judges-two-effective-votes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
@@ -48111,7 +48111,7 @@
   "type": "Organization",
   "quote": "A 2026 Apple Machine Learning Research note on correlated errors in LLM-as-a-judge panels.",
   "id": "apple-machine-learning-research",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
@@ -48138,7 +48138,7 @@
   "type": "Concept",
   "quote": "Roughly three-quarters of a panel's nominal independence is lost to correlated mistakes.",
   "id": "nominal-independence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
@@ -48147,7 +48147,7 @@
   "type": "Concept",
   "quote": "Roughly three-quarters of a panel's nominal independence is lost to correlated mistakes.",
   "id": "correlated-mistakes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
@@ -48156,7 +48156,7 @@
   "type": "Concept",
   "quote": "Panel accuracy falls 8-22 percentage points short of independent voting.",
   "id": "panel-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
@@ -55771,6 +55771,114 @@
   "quote": "SURE-RAG 0.3343 vs GPT-4o 0.7389 unsafe-F1",
   "id": "unsafe-f1",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "SwarmResearch",
+  "type": "Tool",
+  "quote": "SwarmResearch is an orchestrator-subagent harness for open-ended optimization problems.",
+  "id": "swarmresearch",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "Shepherd Agent",
+  "type": "Method",
+  "quote": "A Shepherd Agent keeps global context over all Search Agent activity",
+  "id": "shepherd-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "Search Agents",
+  "type": "Concept",
+  "quote": "steers a population of Search Agents through parent selection",
+  "id": "search-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "Explorer Search Agents",
+  "type": "Method",
+  "quote": "Explorer Search Agents start with fresh context windows",
+  "id": "explorer-search-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "Optimizer Search Agents",
+  "type": "Method",
+  "quote": "Optimizer Search Agents inherit their parent's conversation history",
+  "id": "optimizer-search-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "CORAL",
+  "type": "Tool",
+  "quote": "In CORAL, agents see that another agent found a stronger solution",
+  "id": "coral",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "EvoX",
+  "type": "Method",
+  "quote": "SwarmResearch exceeds or matches LLM-guided evolution (EvoX) and the multi-agent baseline CORAL on 13/15 tasks",
+  "id": "evox",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "open-ended optimization tasks",
+  "type": "Dataset",
+  "quote": "Across 15 open-ended optimization tasks, SwarmResearch exceeds or matches",
+  "id": "open-ended-optimization-tasks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "context accumulation",
+  "type": "Concept",
+  "quote": "context accumulation that traps agents in one high-level approach",
+  "id": "context-accumulation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "greedy local search",
+  "type": "Concept",
+  "quote": "A single editable program state turns search into greedy local search",
+  "id": "greedy-local-search",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "branch-based versioning",
+  "type": "Method",
+  "quote": "Branch-based versioning preserves competing approaches",
+  "id": "branch-based-versioning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+  "kind": "source-note",
+  "surface": "orchestrator-guided scaling",
+  "type": "Method",
+  "quote": "Orchestrator-guided scaling beats optimal fixed scaling",
+  "id": "orchestrator-guided-scaling",
+  "how": "new"
  },
  {
   "note": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
@@ -64914,6 +65022,87 @@
   "type": "Concept",
   "quote": "no check detects over-lenient numeric matching",
   "id": "over-lenient-numeric-matching",
+  "how": "alias"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "SwarmResearch",
+  "type": "Tool",
+  "quote": "In the SwarmResearch source, a Shepherd Agent keeps global context over all Search Agent activity",
+  "id": "swarmresearch",
+  "how": "alias"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "Shepherd Agent",
+  "type": "Concept",
+  "quote": "a Shepherd Agent keeps global context over all Search Agent activity and steers a population of Search Agents",
+  "id": "shepherd-agent",
+  "how": "alias"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "Search Agent",
+  "type": "Concept",
+  "quote": "Each Search Agent also appends a short summary of its approach and evaluation score to a findings.md lineage log",
+  "id": "search-agents",
+  "how": "alias"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "Explorer Search Agents",
+  "type": "Method",
+  "quote": "Explorer Search Agents start with fresh context windows and use only their worktree contents",
+  "id": "explorer-search-agents",
+  "how": "alias"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "Optimizer Search Agents",
+  "type": "Method",
+  "quote": "Optimizer Search Agents fork their parent's conversation history",
+  "id": "optimizer-search-agents",
+  "how": "alias"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "findings.md",
+  "type": "Tool",
+  "quote": "appends a short summary of its approach and evaluation score to a findings.md lineage log",
+  "id": "findings.md",
+  "how": "new"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "orchestrator-guided scaling",
+  "type": "Method",
+  "quote": "Orchestrator-guided scaling, which varies width and depth against a fixed budget, beats optimal fixed scaling on 4 of 5 tasks",
+  "id": "orchestrator-guided-scaling",
+  "how": "alias"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "optimal fixed scaling",
+  "type": "Method",
+  "quote": "beats optimal fixed scaling on 4 of 5 tasks",
+  "id": "optimal-fixed-scaling",
+  "how": "new"
+ },
+ {
+  "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
+  "kind": "evergreen",
+  "surface": "open-ended optimization tasks",
+  "type": "Dataset",
+  "quote": "Across 15 open-ended optimization tasks, the SwarmResearch harness exceeds or matches the state of the art on 13 of them",
+  "id": "open-ended-optimization-tasks",
   "how": "alias"
  },
  {
