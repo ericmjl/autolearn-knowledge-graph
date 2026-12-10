@@ -24457,6 +24457,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact.md"
+    },
+    {
+      "id": "raw-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+      "type": "RawArticle",
+      "label": "Knowledge Database or Poison Base? Detecting RAG Poisoning Attack through LLM Activations Thanks: *Corresponding Authors: Profs. Ping Chen and Xiaoyan Sun.",
+      "title": "Knowledge Database or Poison Base? Detecting RAG Poisoning Attack through LLM Activations Thanks: *Corresponding Authors: Profs. Ping Chen and Xiaoyan Sun.",
+      "url": "https://arxiv.org/html/2411.18948v1",
+      "hash_sha256": "ba552b4e37809a95",
+      "fetched_at": "2026-12-10T20:02:08Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations.md",
+      "created_at": "2026-12-10T20:13:24Z"
+    },
+    {
+      "id": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+      "type": "SourceNote",
+      "label": "Notes on: Knowledge Database or Poison Base? Detecting RAG Poisoning Attack through LLM Activations Thanks: *Corresponding Authors: Profs. Ping Chen and Xiaoyan Sun.",
+      "title": "Notes on: Knowledge Database or Poison Base? Detecting RAG Poisoning Attack through LLM Activations Thanks: *Corresponding Authors: Profs. Ping Chen and Xiaoyan Sun.",
+      "raw": "knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+      "url": "https://arxiv.org/html/2411.18948v1",
+      "created_at": "2026-12-10T20:03:08Z",
+      "updated_at": "2026-12-10T20:03:08Z",
+      "path": "source-notes/notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations.md"
+    },
+    {
+      "id": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+      "type": "EvergreenNote",
+      "label": "Activation patterns expose RAG poisoning that retrieval filters miss",
+      "title": "Activation patterns expose RAG poisoning that retrieval filters miss",
+      "slug": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+      "inputs": [
+        "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+        "rag-poisoning-is-a-corpus-attack-not-a-model-failure"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2411.18948v1",
+        "https://aithinkerlab.com/rag-poisoning-attacks-risks-defenses/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-10T20:10:11Z",
+      "updated_at": "2026-12-10T20:10:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss.md"
     }
   ],
   "edges": [
@@ -36104,6 +36151,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "target": "context-size",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -37122,6 +37211,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
       "target": "raw-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+      "target": "raw-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations"
     },
     {
       "type": "SUMMARIZES",
@@ -38825,6 +38919,16 @@
       "type": "SYNTHESIZES",
       "source": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
       "target": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+      "target": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+      "target": "rag-poisoning-is-a-corpus-attack-not-a-model-failure"
     },
     {
       "type": "SYNTHESIZES",
@@ -44553,43 +44657,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
-      "target": "context-size",
+      "source": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+      "target": "rag-poisoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
-      "target": "token-cost",
+      "source": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+      "target": "rag-poisoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

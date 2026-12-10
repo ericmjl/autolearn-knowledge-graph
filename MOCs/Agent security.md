@@ -78,6 +78,7 @@
 - [[notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold|Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold]]
 - [[notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval|Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval]]
 - [[notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai|Your compaction summary is untrusted input the model wrote itself, Blog, SygentAI]]
+- [[notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations|Knowledge Database or Poison Base? Detecting RAG Poisoning Attack through LLM Activations Thanks: *Corresponding Authors: Profs. Ping Chen and Xiaoyan Sun.]]
 
 ## Notes
 
@@ -155,6 +156,7 @@
 - [[an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts|An MCP gateway must be more reliable than the servers it fronts]]
 - [[compaction-re-derives-state-at-every-window-boundary|Compaction re-derives state at every window boundary]]
 - [[compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening|Compaction summaries need provenance labels, session logging, and class-level screening]]
+- [[activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss|Activation patterns expose RAG poisoning that retrieval filters miss]]
 
 ## Open questions
 
