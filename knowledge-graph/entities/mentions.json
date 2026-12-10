@@ -7308,6 +7308,114 @@
   "how": "alias"
  },
  {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "Compaction",
+  "type": "Concept",
+  "quote": "Compaction re-derives state at every window boundary instead of binding it once.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "standalone compact endpoint",
+  "type": "Tool",
+  "quote": "The standalone compact endpoint is fully stateless and ZDR-friendly",
+  "id": "standalone-compact-endpoint",
+  "how": "new"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "configuration_update",
+  "type": "Concept",
+  "quote": "the API emits a fresh configuration_update right after the compaction item",
+  "id": "configuration_update",
+  "how": "new"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "additional_tools",
+  "type": "Concept",
+  "quote": "Automatic compaction saves developer-added additional_tools declarations in order inside the encrypted item",
+  "id": "additional_tools",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "compaction_trigger",
+  "type": "Method",
+  "quote": "The explicit compaction_trigger path does not carry them",
+  "id": "compaction_trigger",
+  "how": "new"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "MCP servers",
+  "type": "Tool",
+  "quote": "Hosted MCP servers persist only as a server_label",
+  "id": "mcp-servers",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "server_label",
+  "type": "Concept",
+  "quote": "Hosted MCP servers persist only as a server_label",
+  "id": "server_label",
+  "how": "new"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "oracle risk",
+  "type": "Concept",
+  "quote": "stateless compaction bounds the oracle risk to the window boundary it re-derives at",
+  "id": "oracle-risk",
+  "how": "new"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "fresh perimeter",
+  "type": "Concept",
+  "quote": "treat every compaction window as a fresh perimeter",
+  "id": "fresh-perimeter",
+  "how": "new"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "encrypted blob",
+  "type": "Concept",
+  "quote": "not to a class invariant over the encrypted blob",
+  "id": "encrypted-blob",
+  "how": "new"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "automatic compaction",
+  "type": "Method",
+  "quote": "Automatic compaction saves developer-added additional_tools declarations",
+  "id": "automatic-compaction",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-re-derives-state-at-every-window-boundary",
+  "kind": "evergreen",
+  "surface": "stateless compaction",
+  "type": "Method",
+  "quote": "stateless compaction bounds the oracle risk to the window boundary it re-derives at",
+  "id": "stateless-compaction",
+  "how": "new"
+ },
+ {
   "note": "compaction-summaries-recycle-instructions-into-trusted-state",
   "kind": "evergreen",
   "surface": "Compaction summaries",
@@ -11652,7 +11760,7 @@
   "type": "Concept",
   "quote": "Executable artifacts need cumulative executable checks, not byte comparison",
   "id": "executable-artifacts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
@@ -11661,7 +11769,7 @@
   "type": "Method",
   "quote": "Executable artifacts need cumulative executable checks, not byte comparison",
   "id": "cumulative-executable-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
@@ -11670,7 +11778,7 @@
   "type": "Concept",
   "quote": "Executable artifacts need cumulative executable checks, not byte comparison",
   "id": "byte-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
@@ -11679,7 +11787,7 @@
   "type": "Concept",
   "quote": "Byte-level artifact comparison is the wrong instrument for executable artifacts.",
   "id": "byte-level-artifact-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
@@ -11688,7 +11796,7 @@
   "type": "Paper",
   "quote": "According to the FeatureLoop source, the suite is what separates local repair from cumulative progress",
   "id": "featureloop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
@@ -11697,7 +11805,7 @@
   "type": "Method",
   "quote": "Iteration is a check-then-repair loop with cumulative preservation, not disappearance of the latest symptom.",
   "id": "check-then-repair-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
@@ -11706,7 +11814,7 @@
   "type": "Concept",
   "quote": "Corrective feedback also costs more: it raises average reported tokens per run by 47.2%.",
   "id": "average-reported-tokens-per-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
@@ -29583,6 +29691,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "OpenAI compaction guide",
+  "type": "Tool",
+  "quote": "The OpenAI compaction guide covers two ways to compress the conversation window for long-running interactions",
+  "id": "openai-compaction-guide",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "server-side compaction",
+  "type": "Method",
+  "quote": "server-side compaction, enabled by setting context_management with compact_threshold on a /responses create request",
+  "id": "server-side-compaction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "/responses/compact endpoint",
+  "type": "Tool",
+  "quote": "the standalone /responses/compact endpoint, which is fully stateless and ZDR-friendly",
+  "id": "responses-compact-endpoint",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "compaction item",
+  "type": "Concept",
+  "quote": "the API returns a compacted context window that includes one encrypted compaction item",
+  "id": "compaction-item",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "configuration_update",
+  "type": "Concept",
+  "quote": "Automatic compaction emits a fresh configuration_update immediately after the compaction item",
+  "id": "configuration_update",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "additional_tools",
+  "type": "Concept",
+  "quote": "A developer can add tools mid-conversation with an additional_tools input item",
+  "id": "additional_tools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "compaction_trigger",
+  "type": "Method",
+  "quote": "To compact now, the caller appends a compaction_trigger as the last input item",
+  "id": "compaction_trigger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Hosted MCP servers are saved as a server_label only",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "reasoning.effort",
+  "type": "Concept",
+  "quote": "carrying the latest explicitly set value for each updated field, reasoning.effort and text.format",
+  "id": "reasoning.effort",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "text.format",
+  "type": "Concept",
+  "quote": "carrying the latest explicitly set value for each updated field, reasoning.effort and text.format",
+  "id": "text.format",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-compaction-openai-api",
+  "kind": "source-note",
+  "surface": "/responses create request",
+  "type": "Tool",
+  "quote": "on a /responses create request",
+  "id": "responses-create-request",
+  "how": "new"
+ },
+ {
   "note": "notes-on-compaction",
   "kind": "source-note",
   "surface": "compaction",
@@ -33414,7 +33621,7 @@
   "type": "Concept",
   "quote": "The authors of the FeatureLoop benchmark evaluate how coding agents handle evolving requirements in a persistent workspace.",
   "id": "evolving-requirements",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33432,7 +33639,7 @@
   "type": "Concept",
   "quote": "each task combines executable evidence with a human acceptance review",
   "id": "human-acceptance-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33441,7 +33648,7 @@
   "type": "Method",
   "quote": "independent Test/Reference authoring",
   "id": "independent-test-reference-authoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33450,7 +33657,7 @@
   "type": "Metric",
   "quote": "four models tie on final completion — 43 deliveries",
   "id": "final-completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33459,7 +33666,7 @@
   "type": "Metric",
   "quote": "their path scores, feedback-discounted completion and corrective message counts",
   "id": "feedback-discounted-completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33468,7 +33675,7 @@
   "type": "Metric",
   "quote": "their path scores, feedback-discounted completion and corrective message counts",
   "id": "corrective-message-counts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33477,7 +33684,7 @@
   "type": "Concept",
   "quote": "Enabling corrective feedback raises average reported agent tokens per run by 47.2%",
   "id": "corrective-feedback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33486,7 +33693,7 @@
   "type": "Concept",
   "quote": "Enabling corrective feedback raises average reported agent tokens per run by 47.2%",
   "id": "tokens-per-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33495,7 +33702,7 @@
   "type": "Tool",
   "quote": "The benchmark builds Test packages and Reference checkpoints in separate workspaces",
   "id": "test-packages",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
@@ -33504,7 +33711,7 @@
   "type": "Tool",
   "quote": "The benchmark builds Test packages and Reference checkpoints in separate workspaces",
   "id": "reference-checkpoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",

@@ -33221,6 +33221,84 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "standalone-compact-endpoint": {
+   "name": "standalone compact endpoint",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "configuration_update": {
+   "name": "configuration_update",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction_trigger": {
+   "name": "compaction_trigger",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "server_label": {
+   "name": "server_label",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oracle-risk": {
+   "name": "oracle risk",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-perimeter": {
+   "name": "fresh perimeter",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "encrypted-blob": {
+   "name": "encrypted blob",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stateless-compaction": {
+   "name": "stateless compaction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-compaction-guide": {
+   "name": "OpenAI compaction guide",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "server-side-compaction": {
+   "name": "server-side compaction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-item": {
+   "name": "compaction item",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "text.format": {
+   "name": "text.format",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "responses-create-request": {
+   "name": "/responses create request",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -47816,6 +47894,76 @@
    "string": 0.759,
    "cosine": 0.859,
    "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "standalone compact endpoint",
+   "b": "/responses/compact endpoint",
+   "b_id": "responses-compact-endpoint",
+   "string": 0.792,
+   "cosine": 0.805,
+   "note": "compaction-re-derives-state-at-every-window-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "oracle risk",
+   "b": "oracle rot",
+   "b_id": "oracle-rot",
+   "string": 0.762,
+   "cosine": 0.797,
+   "note": "compaction-re-derives-state-at-every-window-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fresh perimeter",
+   "b": "perimeter",
+   "b_id": "perimeter",
+   "string": 0.75,
+   "cosine": 0.828,
+   "note": "compaction-re-derives-state-at-every-window-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "encrypted blob",
+   "b": "encrypted reasoning blocks",
+   "b_id": "encrypted-reasoning-blocks",
+   "string": 0.897,
+   "cosine": 0.806,
+   "note": "compaction-re-derives-state-at-every-window-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stateless compaction",
+   "b": "Stale action",
+   "b_id": "stale-action",
+   "string": 0.75,
+   "cosine": 0.582,
+   "note": "compaction-re-derives-state-at-every-window-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction item",
+   "b": "Compaction",
+   "b_id": "compaction",
+   "string": 0.8,
+   "cosine": 0.917,
+   "note": "notes-on-compaction-openai-api",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "text.format",
+   "b": "format",
+   "b_id": "format",
+   "string": 0.706,
+   "cosine": 0.902,
+   "note": "notes-on-compaction-openai-api",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

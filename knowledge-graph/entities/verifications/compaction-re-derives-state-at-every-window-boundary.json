@@ -1,0 +1,38 @@
+{
+ "note": "compaction-re-derives-state-at-every-window-boundary",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 956,
+ "completion_tokens": 576,
+ "reasoning_tokens": 443,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.9,
+ "completion_tokens_all": 576,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "automatic compaction",
+   "relation": "contrasts_with",
+   "target": "compaction_trigger",
+   "verdict": "supported",
+   "reason": "Quote contrasts automatic compaction with explicit compaction_trigger path."
+  },
+  {
+   "id": 1,
+   "source": "stateless compaction",
+   "relation": "contrasts_with",
+   "target": "encrypted blob",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts risk bounds, not stateless compaction vs encrypted blob."
+  },
+  {
+   "id": 2,
+   "source": "MCP servers",
+   "relation": "uses",
+   "target": "server_label",
+   "verdict": "co_mention",
+   "reason": "Quote says servers persist as server_label, not that they use it."
+  }
+ ]
+}

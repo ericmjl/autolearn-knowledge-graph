@@ -1,0 +1,113 @@
+{
+ "note": "compaction-re-derives-state-at-every-window-boundary",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "17804bb2fc2bd8f8",
+ "extracted_at": "2026-12-10T02:22:29-05:00",
+ "prompt_tokens": 1494,
+ "completion_tokens": 4734,
+ "reasoning_tokens": 3984,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.6,
+ "completion_tokens_all": 4734,
+ "entities": [
+  {
+   "name": "Compaction",
+   "type": "Concept",
+   "quote": "Compaction re-derives state at every window boundary instead of binding it once."
+  },
+  {
+   "name": "standalone compact endpoint",
+   "type": "Tool",
+   "quote": "The standalone compact endpoint is fully stateless and ZDR-friendly"
+  },
+  {
+   "name": "configuration_update",
+   "type": "Concept",
+   "quote": "the API emits a fresh configuration_update right after the compaction item"
+  },
+  {
+   "name": "additional_tools",
+   "type": "Concept",
+   "quote": "Automatic compaction saves developer-added additional_tools declarations in order inside the encrypted item"
+  },
+  {
+   "name": "compaction_trigger",
+   "type": "Method",
+   "quote": "The explicit compaction_trigger path does not carry them"
+  },
+  {
+   "name": "MCP servers",
+   "type": "Tool",
+   "quote": "Hosted MCP servers persist only as a server_label"
+  },
+  {
+   "name": "server_label",
+   "type": "Concept",
+   "quote": "Hosted MCP servers persist only as a server_label"
+  },
+  {
+   "name": "oracle risk",
+   "type": "Concept",
+   "quote": "stateless compaction bounds the oracle risk to the window boundary it re-derives at"
+  },
+  {
+   "name": "fresh perimeter",
+   "type": "Concept",
+   "quote": "treat every compaction window as a fresh perimeter"
+  },
+  {
+   "name": "encrypted blob",
+   "type": "Concept",
+   "quote": "not to a class invariant over the encrypted blob"
+  },
+  {
+   "name": "automatic compaction",
+   "type": "Method",
+   "quote": "Automatic compaction saves developer-added additional_tools declarations"
+  },
+  {
+   "name": "stateless compaction",
+   "type": "Method",
+   "quote": "stateless compaction bounds the oracle risk to the window boundary it re-derives at"
+  }
+ ],
+ "relations": [
+  {
+   "source": "automatic compaction",
+   "relation": "contrasts_with",
+   "target": "compaction_trigger",
+   "quote": "Automatic compaction saves developer-added additional_tools declarations in order inside the encrypted item so they survive repeated compaction. The explicit compaction_trigger path does not carry them",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts automatic compaction with explicit compaction_trigger path."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "stateless compaction",
+   "relation": "contrasts_with",
+   "target": "encrypted blob",
+   "quote": "stateless compaction bounds the oracle risk to the window boundary it re-derives at, not to a class invariant over the encrypted blob",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts risk bounds, not stateless compaction vs encrypted blob."
+  },
+  {
+   "source": "MCP servers",
+   "relation": "uses",
+   "target": "server_label",
+   "quote": "Hosted MCP servers persist only as a server_label",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says servers persist as server_label, not that they use it."
+  }
+ ]
+}

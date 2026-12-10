@@ -1,0 +1,164 @@
+{
+ "note": "notes-on-compaction-openai-api",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b52c79517ab6bb0a",
+ "extracted_at": "2026-12-10T02:27:19-05:00",
+ "prompt_tokens": 1989,
+ "completion_tokens": 6980,
+ "reasoning_tokens": 5744,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 421.9,
+ "completion_tokens_all": 18980,
+ "entities": [
+  {
+   "name": "OpenAI compaction guide",
+   "type": "Tool",
+   "quote": "The OpenAI compaction guide covers two ways to compress the conversation window for long-running interactions"
+  },
+  {
+   "name": "server-side compaction",
+   "type": "Method",
+   "quote": "server-side compaction, enabled by setting context_management with compact_threshold on a /responses create request"
+  },
+  {
+   "name": "/responses/compact endpoint",
+   "type": "Tool",
+   "quote": "the standalone /responses/compact endpoint, which is fully stateless and ZDR-friendly"
+  },
+  {
+   "name": "compaction item",
+   "type": "Concept",
+   "quote": "the API returns a compacted context window that includes one encrypted compaction item"
+  },
+  {
+   "name": "configuration_update",
+   "type": "Concept",
+   "quote": "Automatic compaction emits a fresh configuration_update immediately after the compaction item"
+  },
+  {
+   "name": "additional_tools",
+   "type": "Concept",
+   "quote": "A developer can add tools mid-conversation with an additional_tools input item"
+  },
+  {
+   "name": "compaction_trigger",
+   "type": "Method",
+   "quote": "To compact now, the caller appends a compaction_trigger as the last input item"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Hosted MCP servers are saved as a server_label only"
+  },
+  {
+   "name": "reasoning.effort",
+   "type": "Concept",
+   "quote": "carrying the latest explicitly set value for each updated field, reasoning.effort and text.format"
+  },
+  {
+   "name": "text.format",
+   "type": "Concept",
+   "quote": "carrying the latest explicitly set value for each updated field, reasoning.effort and text.format"
+  },
+  {
+   "name": "/responses create request",
+   "type": "Tool",
+   "quote": "on a /responses create request"
+  }
+ ],
+ "relations": [
+  {
+   "source": "server-side compaction",
+   "relation": "uses",
+   "target": "/responses create request",
+   "quote": "server-side compaction, enabled by setting context_management with compact_threshold on a /responses create request",
+   "verifier": "supported",
+   "verifier_reason": "Server-side compaction is enabled by setting context_management on a /responses create request.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "server-side compaction",
+   "relation": "contrasts_with",
+   "target": "/responses/compact endpoint",
+   "quote": "The OpenAI compaction guide covers two ways to compress the conversation window for long-running interactions: server-side compaction, enabled by setting context_management with compact_threshold on a /responses create request, and the standalone /responses/compact endpoint",
+   "verifier": "supported",
+   "verifier_reason": "The two are presented as alternative ways to compress the conversation window."
+  },
+  {
+   "source": "additional_tools",
+   "relation": "part_of",
+   "target": "compaction item",
+   "quote": "A developer can add tools mid-conversation with an additional_tools input item. Automatic compaction saves these declarations in order inside the encrypted compaction item",
+   "verifier": "supported",
+   "verifier_reason": "Automatic compaction saves additional_tools declarations inside the encrypted compaction item."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "ZDR",
+    "type": "Concept",
+    "quote": "The standalone compact endpoint is fully stateless and ZDR-friendly"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "reasoning.effort",
+    "relation": "part_of",
+    "target": "configuration_update",
+    "quote": "Automatic compaction emits a fresh configuration_update immediately after the compaction item, carrying the latest explicitly set value for each updated field, reasoning.effort and text.format"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "text.format",
+    "relation": "part_of",
+    "target": "configuration_update",
+    "quote": "Automatic compaction emits a fresh configuration_update immediately after the compaction item, carrying the latest explicitly set value for each updated field, reasoning.effort and text.format"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAI compaction guide",
+   "relation": "uses",
+   "target": "/responses/compact endpoint",
+   "quote": "The OpenAI compaction guide covers two ways to compress the conversation window for long-running interactions: server-side compaction, enabled by setting context_management with compact_threshold on a /responses create request, and the standalone /responses/compact endpoint",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide covers the endpoint as one of two ways; it does not say it uses it."
+  },
+  {
+   "source": "OpenAI compaction guide",
+   "relation": "uses",
+   "target": "server-side compaction",
+   "quote": "The OpenAI compaction guide covers two ways to compress the conversation window for long-running interactions: server-side compaction, enabled by setting context_management with compact_threshold on a /responses create request, and the standalone /responses/compact endpoint",
+   "verifier": "co_mention",
+   "verifier_reason": "Guide covers server-side compaction as one of two ways; no active use asserted."
+  },
+  {
+   "source": "compaction_trigger",
+   "relation": "depends_on",
+   "target": "configuration_update",
+   "quote": "To compact now, the caller appends a compaction_trigger as the last input item and leaves earlier configuration_update items in place; their settings apply while the model produces the summary.",
+   "verifier": "co_mention",
+   "verifier_reason": "compaction_trigger is appended while earlier configuration_update items remain; no dependency stated."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-compaction-openai-api",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1192,
+ "completion_tokens": 840,
+ "reasoning_tokens": 572,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.4,
+ "completion_tokens_all": 840,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI compaction guide",
+   "relation": "uses",
+   "target": "/responses/compact endpoint",
+   "verdict": "co_mention",
+   "reason": "Guide covers the endpoint as one of two ways; it does not say it uses it."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI compaction guide",
+   "relation": "uses",
+   "target": "server-side compaction",
+   "verdict": "co_mention",
+   "reason": "Guide covers server-side compaction as one of two ways; no active use asserted."
+  },
+  {
+   "id": 2,
+   "source": "server-side compaction",
+   "relation": "uses",
+   "target": "/responses create request",
+   "verdict": "supported",
+   "reason": "Server-side compaction is enabled by setting context_management on a /responses create request."
+  },
+  {
+   "id": 3,
+   "source": "server-side compaction",
+   "relation": "contrasts_with",
+   "target": "/responses/compact endpoint",
+   "verdict": "supported",
+   "reason": "The two are presented as alternative ways to compress the conversation window."
+  },
+  {
+   "id": 4,
+   "source": "additional_tools",
+   "relation": "part_of",
+   "target": "compaction item",
+   "verdict": "supported",
+   "reason": "Automatic compaction saves additional_tools declarations inside the encrypted compaction item."
+  },
+  {
+   "id": 5,
+   "source": "compaction_trigger",
+   "relation": "depends_on",
+   "target": "configuration_update",
+   "verdict": "co_mention",
+   "reason": "compaction_trigger is appended while earlier configuration_update items remain; no dependency stated."
+  }
+ ]
+}
