@@ -24408,6 +24408,55 @@
       "created_at": "2026-12-10T18:02:51Z",
       "updated_at": "2026-12-10T18:02:51Z",
       "path": "source-notes/notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and.md"
+    },
+    {
+      "id": "raw-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "type": "RawArticle",
+      "label": "Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering",
+      "title": "Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering",
+      "url": "https://www.ketankhairnar.com/deep-dives/production-agents/04_cost_control_token_budgets/",
+      "hash_sha256": "99e86bef5cea47a6",
+      "fetched_at": "2026-12-10T19:02:37Z",
+      "fetch_status": "ok",
+      "domain": "www.ketankhairnar.com",
+      "path": "raw/cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering.md",
+      "created_at": "2026-12-10T19:15:26Z"
+    },
+    {
+      "id": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "type": "SourceNote",
+      "label": "Notes on: Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering",
+      "title": "Notes on: Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering",
+      "raw": "cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "url": "https://www.ketankhairnar.com/deep-dives/production-agents/04_cost_control_token_budgets/",
+      "created_at": "2026-12-10T19:03:53Z",
+      "updated_at": "2026-12-10T19:03:53Z",
+      "path": "source-notes/notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering.md"
+    },
+    {
+      "id": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "type": "EvergreenNote",
+      "label": "Atomic reserve-before-spend keeps fan-out agent budgets intact",
+      "title": "Atomic reserve-before-spend keeps fan-out agent budgets intact",
+      "slug": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "inputs": [
+        "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+        "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",
+        "agents-underestimate-their-own-token-cost-before-execution"
+      ],
+      "provenance_urls": [
+        "https://www.ketankhairnar.com/deep-dives/production-agents/04_cost_control_token_budgets/",
+        "https://lenvanderhof.com/en/blog/agent-runtime-budget/",
+        "https://arxiv.org/html/2604.22750v3",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-10T19:11:46Z",
+      "updated_at": "2026-12-10T19:11:46Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact.md"
     }
   ],
   "edges": [
@@ -35992,6 +36041,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-question-decomposition-for-retrieval-augmented-generation",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "set-level-sufficiency-gates-built-from-construction-metadata",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sufficiency-gates-bound-multi-hop-retrieval-loops",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -36520,6 +36632,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
       "target": "raw-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "target": "raw-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
     },
     {
       "type": "SUMMARIZES",
@@ -39146,6 +39263,21 @@
       "type": "SYNTHESIZES",
       "source": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
       "target": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "agents-underestimate-their-own-token-cost-before-execution"
     },
     {
       "type": "SYNTHESIZES",
@@ -44421,64 +44553,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
-      "target": "multi-hop-retrieval",
+      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "target": "context-size",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-question-decomposition-for-retrieval-augmented-generation",
-      "target": "multi-hop-retrieval",
+      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "target": "token-budget",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
-      "target": "retrieval-augmented-generation",
+      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
-      "target": "multi-hop-retrieval",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "token-budget",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-      "target": "multi-hop-retrieval",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
-      "target": "multi-hop-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level",
-      "target": "multi-hop-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "set-level-sufficiency-gates-built-from-construction-metadata",
-      "target": "multi-hop-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "sufficiency-gates-bound-multi-hop-retrieval-loops",
-      "target": "multi-hop-retrieval",
+      "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

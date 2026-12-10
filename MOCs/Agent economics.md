@@ -19,6 +19,7 @@
 - [[notes-on-llm-model-routing-cost-optimization-without-the-quality-hit|LLM Model Routing: Cost Optimization Without the Quality Hit]]
 - [[notes-on-harness-affects-cost-more-than-correctness|Harness affects cost more than correctness]]
 - [[notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by|My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps — Enforced by Hooks, Not Dashboards]]
+- [[notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering|Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering]]
 
 ## Notes
 
@@ -42,6 +43,7 @@
 - [[pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup|Pre-warmed environments trade a 5-minute idle price for setup-free startup]]
 - [[compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers|Compaction keeps stable state cached at both the serving and harness layers]]
 - [[semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work|Semantic compaction boundaries move the trigger from the counter into the work]]
+- [[atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact|Atomic reserve-before-spend keeps fan-out agent budgets intact]]
 
 ## Open questions
 
