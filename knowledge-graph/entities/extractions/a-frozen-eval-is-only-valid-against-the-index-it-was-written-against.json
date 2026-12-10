@@ -1,0 +1,138 @@
+{
+ "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "df8c3b55052b8368",
+ "extracted_at": "2026-12-10T09:27:48-05:00",
+ "seconds": 429.2,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4764,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "frozen eval",
+   "type": "Concept",
+   "quote": "A frozen eval is only valid against the index it was written against"
+  },
+  {
+   "name": "index",
+   "type": "Concept",
+   "quote": "A frozen eval is only valid against the index it was written against"
+  },
+  {
+   "name": "paragraph-group chunking",
+   "type": "Method",
+   "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits"
+  },
+  {
+   "name": "fixed-length splits",
+   "type": "Method",
+   "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits"
+  },
+  {
+   "name": "nDCG@5",
+   "type": "Metric",
+   "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits"
+  },
+  {
+   "name": "faithfulness",
+   "type": "Metric",
+   "quote": "Adding 5,000 support documents drops faithfulness from 0.89 to 0.79"
+  },
+  {
+   "name": "retrieval fingerprint",
+   "type": "Method",
+   "quote": "snapshot the top-5 retrieved document IDs per eval query as a retrieval fingerprint at index creation"
+  },
+  {
+   "name": "docs_index_prod",
+   "type": "Tool",
+   "quote": "version the index (docs_index_prod points at a dated name)"
+  },
+  {
+   "name": "McNemar comparison",
+   "type": "Method",
+   "quote": "120 tasks, three calls each, majority pass, McNemar comparison"
+  },
+  {
+   "name": "paired re-test",
+   "type": "Method",
+   "quote": "the paired re-test runs on a frozen set: 120 tasks, three calls each, majority pass, McNemar comparison"
+  },
+  {
+   "name": "release rule",
+   "type": "Concept",
+   "quote": "Pre-register the release rule against the substrate, not just the model"
+  },
+  {
+   "name": "substrate",
+   "type": "Concept",
+   "quote": "Pre-register the release rule against the substrate, not just the model"
+  },
+  {
+   "name": "The RAG Eval Invalidation Paradox",
+   "type": "Paper",
+   "quote": "The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co"
+  }
+ ],
+ "relations": [
+  {
+   "source": "frozen eval",
+   "relation": "depends_on",
+   "target": "index",
+   "quote": "A frozen eval is only valid against the index it was written against",
+   "verifier": "supported",
+   "verifier_reason": "Quote says frozen eval is valid only against the index it was written against."
+  },
+  {
+   "source": "paragraph-group chunking",
+   "relation": "improves_on",
+   "target": "fixed-length splits",
+   "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts ~59% vs ~40%, showing improvement over fixed-length splits."
+  },
+  {
+   "source": "paragraph-group chunking",
+   "relation": "measured_by",
+   "target": "nDCG@5",
+   "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
+   "verifier": "supported",
+   "verifier_reason": "Quote says paragraph-group chunking scores nDCG@5 around 59%."
+  },
+  {
+   "source": "paired re-test",
+   "relation": "uses",
+   "target": "McNemar comparison",
+   "quote": "the paired re-test runs on a frozen set: 120 tasks, three calls each, majority pass, McNemar comparison",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists McNemar comparison as part of the paired re-test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "release rule",
+   "relation": "depends_on",
+   "target": "substrate",
+   "quote": "Pre-register the release rule against the substrate, not just the model",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pre-register the release rule against the substrate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 14,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

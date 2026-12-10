@@ -1,0 +1,54 @@
+{
+ "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1017,
+ "completion_tokens": 563,
+ "reasoning_tokens": 351,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.7,
+ "completion_tokens_all": 563,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "frozen eval",
+   "relation": "depends_on",
+   "target": "index",
+   "verdict": "supported",
+   "reason": "Quote says frozen eval is valid only against the index it was written against."
+  },
+  {
+   "id": 1,
+   "source": "paragraph-group chunking",
+   "relation": "improves_on",
+   "target": "fixed-length splits",
+   "verdict": "supported",
+   "reason": "Quote contrasts ~59% vs ~40%, showing improvement over fixed-length splits."
+  },
+  {
+   "id": 2,
+   "source": "paragraph-group chunking",
+   "relation": "measured_by",
+   "target": "nDCG@5",
+   "verdict": "supported",
+   "reason": "Quote says paragraph-group chunking scores nDCG@5 around 59%."
+  },
+  {
+   "id": 3,
+   "source": "paired re-test",
+   "relation": "uses",
+   "target": "McNemar comparison",
+   "verdict": "supported",
+   "reason": "Quote lists McNemar comparison as part of the paired re-test."
+  },
+  {
+   "id": 4,
+   "source": "release rule",
+   "relation": "depends_on",
+   "target": "substrate",
+   "verdict": "supported",
+   "reason": "Quote says pre-register the release rule against the substrate."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1203,
+ "completion_tokens": 1190,
+ "reasoning_tokens": 919,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.4,
+ "completion_tokens_all": 1190,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "paragraph-group chunking",
+   "relation": "improves_on",
+   "target": "fixed-length splits",
+   "verdict": "supported",
+   "reason": "Quote contrasts 59% vs ~40%, asserting improvement over fixed-length splits."
+  },
+  {
+   "id": 1,
+   "source": "paragraph-group chunking",
+   "relation": "measured_by",
+   "target": "nDCG@5",
+   "verdict": "supported",
+   "reason": "Quote states paragraph-group chunking achieves nDCG@5 ~59%, i.e. scored by that metric."
+  },
+  {
+   "id": 2,
+   "source": "eval anchoring",
+   "relation": "uses",
+   "target": "anchor check",
+   "verdict": "supported",
+   "reason": "Quote instructs to run an anchor check as part of eval anchoring."
+  },
+  {
+   "id": 3,
+   "source": "anchor check",
+   "relation": "part_of",
+   "target": "eval anchoring",
+   "verdict": "supported",
+   "reason": "Anchor check is a step within the eval anchoring procedure described."
+  },
+  {
+   "id": 4,
+   "source": "frozen eval",
+   "relation": "measured_by",
+   "target": "context recall",
+   "verdict": "co_mention",
+   "reason": "Context recall is only an example metric drift, not the eval's defining measure."
+  },
+  {
+   "id": 5,
+   "source": "incremental document additions",
+   "relation": "part_of",
+   "target": "corpus update",
+   "verdict": "wrong_type",
+   "reason": "Quote says incremental additions are a kind of corpus update, not a component of it."
+  }
+ ]
+}

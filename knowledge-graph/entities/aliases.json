@@ -33731,6 +33731,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "frozen-eval": {
+   "name": "frozen eval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "index": {
+   "name": "index",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paragraph-group-chunking": {
+   "name": "paragraph-group chunking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-length-splits": {
+   "name": "fixed-length splits",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ndcg-5": {
+   "name": "nDCG@5",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-fingerprint": {
+   "name": "retrieval fingerprint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "docs_index_prod": {
+   "name": "docs_index_prod",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcnemar-comparison": {
+   "name": "McNemar comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "substrate": {
+   "name": "substrate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-eval-invalidation-paradox": {
+   "name": "The RAG Eval Invalidation Paradox",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-anchoring": {
+   "name": "eval anchoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "metric-drift": {
+   "name": "metric drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-recall": {
+   "name": "context recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-model-migration": {
+   "name": "embedding model migration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "incremental-document-additions": {
+   "name": "incremental document additions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-check": {
+   "name": "anchor check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "corpus-update": {
+   "name": "corpus update",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -48726,6 +48828,26 @@
    "string": 0.812,
    "cosine": 0.887,
    "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frozen eval",
+   "b": "frozen set",
+   "b_id": "frozen-set",
+   "string": 0.762,
+   "cosine": 0.698,
+   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "metric drift",
+   "b": "traffic drift",
+   "b_id": "traffic-drift",
+   "string": 0.8,
+   "cosine": 0.814,
+   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

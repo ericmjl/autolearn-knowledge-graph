@@ -864,6 +864,132 @@
   "how": "alias"
  },
  {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "frozen eval",
+  "type": "Concept",
+  "quote": "A frozen eval is only valid against the index it was written against",
+  "id": "frozen-eval",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "index",
+  "type": "Concept",
+  "quote": "A frozen eval is only valid against the index it was written against",
+  "id": "index",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "paragraph-group chunking",
+  "type": "Method",
+  "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
+  "id": "paragraph-group-chunking",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "fixed-length splits",
+  "type": "Method",
+  "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
+  "id": "fixed-length-splits",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "nDCG@5",
+  "type": "Metric",
+  "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
+  "id": "ndcg-5",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "faithfulness",
+  "type": "Metric",
+  "quote": "Adding 5,000 support documents drops faithfulness from 0.89 to 0.79",
+  "id": "faithfulness",
+  "how": "alias"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "retrieval fingerprint",
+  "type": "Method",
+  "quote": "snapshot the top-5 retrieved document IDs per eval query as a retrieval fingerprint at index creation",
+  "id": "retrieval-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "docs_index_prod",
+  "type": "Tool",
+  "quote": "version the index (docs_index_prod points at a dated name)",
+  "id": "docs_index_prod",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "McNemar comparison",
+  "type": "Method",
+  "quote": "120 tasks, three calls each, majority pass, McNemar comparison",
+  "id": "mcnemar-comparison",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "paired re-test",
+  "type": "Method",
+  "quote": "the paired re-test runs on a frozen set: 120 tasks, three calls each, majority pass, McNemar comparison",
+  "id": "paired-re-test",
+  "how": "alias"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "release rule",
+  "type": "Concept",
+  "quote": "Pre-register the release rule against the substrate, not just the model",
+  "id": "release-rule",
+  "how": "alias"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "substrate",
+  "type": "Concept",
+  "quote": "Pre-register the release rule against the substrate, not just the model",
+  "id": "substrate",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "The RAG Eval Invalidation Paradox",
+  "type": "Paper",
+  "quote": "The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co",
+  "id": "rag-eval-invalidation-paradox",
+  "how": "new"
+ },
+ {
+  "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+  "kind": "evergreen",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
   "kind": "evergreen",
   "surface": "held-out gain",
@@ -1662,7 +1788,7 @@
   "type": "Concept",
   "quote": "partitioning the set into a stable regression core and a rolling fresh slice",
   "id": "stable-regression-core",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
@@ -1671,7 +1797,7 @@
   "type": "Concept",
   "quote": "feed the rolling slice from the weekly triage",
   "id": "rolling-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
@@ -1680,7 +1806,7 @@
   "type": "Method",
   "quote": "feed the rolling slice from the weekly triage",
   "id": "weekly-triage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
@@ -1689,7 +1815,7 @@
   "type": "Method",
   "quote": "a monthly versioned refresh into the rolling slice",
   "id": "monthly-versioned-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
@@ -1698,7 +1824,7 @@
   "type": "Method",
   "quote": "a quarterly audit of a sample of old labels against the current standard",
   "id": "quarterly-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
@@ -1707,7 +1833,7 @@
   "type": "Method",
   "quote": "A deliberate core change is a schema migration",
   "id": "schema-migration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
@@ -1716,7 +1842,7 @@
   "type": "Concept",
   "quote": "bump the dataset version, document what changed and why",
   "id": "dataset-versioning",
-  "how": "auto-merge string=0.91 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
@@ -1752,7 +1878,7 @@
   "type": "Concept",
   "quote": "a refresh of the rolling slice is free while a core change is a declared event",
   "id": "core-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
@@ -36069,7 +36195,7 @@
   "type": "Concept",
   "quote": "version a refresh monthly into a rolling fresh slice",
   "id": "rolling-fresh-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
@@ -36087,7 +36213,7 @@
   "type": "Concept",
   "quote": "The defining examples come from production traffic or a closed beta with real humans and instrumented logging.",
   "id": "closed-beta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
@@ -36096,7 +36222,7 @@
   "type": "Concept",
   "quote": "The failure mode is a frozen green dashboard nobody believes.",
   "id": "frozen-green-dashboard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
@@ -36105,7 +36231,7 @@
   "type": "Concept",
   "quote": "Pull 50 recent thumbs-downs and check how many the eval set would have caught.",
   "id": "thumbs-downs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
@@ -57400,6 +57526,114 @@
   "quote": "Calibration is a recurring cadence against human labels, not a launch checklist.",
   "id": "launch-checklist",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "The RAG Eval Invalidation Paradox",
+  "type": "Paper",
+  "quote": "Notes on: The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co",
+  "id": "rag-eval-invalidation-paradox",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "eval anchoring",
+  "type": "Concept",
+  "quote": "The fix is eval anchoring: version the index and the eval set as a matched pair",
+  "id": "eval-anchoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "frozen eval",
+  "type": "Concept",
+  "quote": "A frozen eval keeps running and producing plausible metrics while becoming meaningless.",
+  "id": "frozen-eval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "metric drift",
+  "type": "Concept",
+  "quote": "The only signal of invalidity is metric drift that does not correlate to any model or infrastructure change",
+  "id": "metric-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "paragraph-group chunking",
+  "type": "Method",
+  "quote": "paragraph-group chunking achieves nDCG@5 around 59% vs ~40% for naive fixed-length splits",
+  "id": "paragraph-group-chunking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "fixed-length splits",
+  "type": "Method",
+  "quote": "naive fixed-length splits",
+  "id": "fixed-length-splits",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "nDCG@5",
+  "type": "Metric",
+  "quote": "nDCG@5 around 59%",
+  "id": "ndcg-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "context recall",
+  "type": "Metric",
+  "quote": "context recall dropped from 0.87 to 0.71",
+  "id": "context-recall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "embedding model migration",
+  "type": "Concept",
+  "quote": "Embedding model migration creates a category error in calibration.",
+  "id": "embedding-model-migration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "incremental document additions",
+  "type": "Concept",
+  "quote": "Incremental document additions are the most dangerous corpus update.",
+  "id": "incremental-document-additions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "anchor check",
+  "type": "Method",
+  "quote": "run an anchor check after every corpus update",
+  "id": "anchor-check",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+  "kind": "source-note",
+  "surface": "corpus update",
+  "type": "Concept",
+  "quote": "Incremental document additions are the most dangerous corpus update.",
+  "id": "corpus-update",
+  "how": "new"
  },
  {
   "note": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",

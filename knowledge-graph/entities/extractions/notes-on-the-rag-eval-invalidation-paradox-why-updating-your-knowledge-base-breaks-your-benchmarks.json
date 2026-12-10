@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3abb6391ed2b1e04",
+ "extracted_at": "2026-12-10T09:22:41-05:00",
+ "prompt_tokens": 1933,
+ "completion_tokens": 5294,
+ "reasoning_tokens": 4210,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 128.4,
+ "completion_tokens_all": 5294,
+ "entities": [
+  {
+   "name": "The RAG Eval Invalidation Paradox",
+   "type": "Paper",
+   "quote": "Notes on: The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co"
+  },
+  {
+   "name": "eval anchoring",
+   "type": "Concept",
+   "quote": "The fix is eval anchoring: version the index and the eval set as a matched pair"
+  },
+  {
+   "name": "frozen eval",
+   "type": "Concept",
+   "quote": "A frozen eval keeps running and producing plausible metrics while becoming meaningless."
+  },
+  {
+   "name": "metric drift",
+   "type": "Concept",
+   "quote": "The only signal of invalidity is metric drift that does not correlate to any model or infrastructure change"
+  },
+  {
+   "name": "paragraph-group chunking",
+   "type": "Method",
+   "quote": "paragraph-group chunking achieves nDCG@5 around 59% vs ~40% for naive fixed-length splits"
+  },
+  {
+   "name": "fixed-length splits",
+   "type": "Method",
+   "quote": "naive fixed-length splits"
+  },
+  {
+   "name": "nDCG@5",
+   "type": "Metric",
+   "quote": "nDCG@5 around 59%"
+  },
+  {
+   "name": "context recall",
+   "type": "Metric",
+   "quote": "context recall dropped from 0.87 to 0.71"
+  },
+  {
+   "name": "embedding model migration",
+   "type": "Concept",
+   "quote": "Embedding model migration creates a category error in calibration."
+  },
+  {
+   "name": "incremental document additions",
+   "type": "Concept",
+   "quote": "Incremental document additions are the most dangerous corpus update."
+  },
+  {
+   "name": "anchor check",
+   "type": "Method",
+   "quote": "run an anchor check after every corpus update"
+  },
+  {
+   "name": "corpus update",
+   "type": "Concept",
+   "quote": "Incremental document additions are the most dangerous corpus update."
+  }
+ ],
+ "relations": [
+  {
+   "source": "paragraph-group chunking",
+   "relation": "improves_on",
+   "target": "fixed-length splits",
+   "quote": "paragraph-group chunking achieves nDCG@5 around 59% vs ~40% for naive fixed-length splits",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts 59% vs ~40%, asserting improvement over fixed-length splits."
+  },
+  {
+   "source": "paragraph-group chunking",
+   "relation": "measured_by",
+   "target": "nDCG@5",
+   "quote": "paragraph-group chunking achieves nDCG@5 around 59% vs ~40% for naive fixed-length splits",
+   "verifier": "supported",
+   "verifier_reason": "Quote states paragraph-group chunking achieves nDCG@5 ~59%, i.e. scored by that metric."
+  },
+  {
+   "source": "eval anchoring",
+   "relation": "uses",
+   "target": "anchor check",
+   "quote": "Eval anchoring pairs the index and the eval set as versions. Version the index with explicit names (docs_index_prod pointing to docs_index_v5_2026-04-01), record every eval run with the index version it used, run an anchor check after every corpus update",
+   "verifier": "supported",
+   "verifier_reason": "Quote instructs to run an anchor check as part of eval anchoring.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "anchor check",
+   "relation": "part_of",
+   "target": "eval anchoring",
+   "quote": "Eval anchoring pairs the index and the eval set as versions. Version the index with explicit names (docs_index_prod pointing to docs_index_v5_2026-04-01), record every eval run with the index version it used, run an anchor check after every corpus update",
+   "verifier": "supported",
+   "verifier_reason": "Anchor check is a step within the eval anchoring procedure described."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "frozen eval",
+   "relation": "measured_by",
+   "target": "context recall",
+   "quote": "A frozen eval keeps running and producing plausible metrics while becoming meaningless. The only signal of invalidity is metric drift that does not correlate to any model or infrastructure change, easily explained away; e.g. context recall dropped from 0.87 to 0.71 after a deployment whose prompt template was innocent because a corpus update displaced the documents the eval queries depended on.",
+   "verifier": "co_mention",
+   "verifier_reason": "Context recall is only an example metric drift, not the eval's defining measure."
+  },
+  {
+   "source": "incremental document additions",
+   "relation": "part_of",
+   "target": "corpus update",
+   "quote": "Incremental document additions are the most dangerous corpus update.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says incremental additions are a kind of corpus update, not a component of it."
+  }
+ ]
+}
