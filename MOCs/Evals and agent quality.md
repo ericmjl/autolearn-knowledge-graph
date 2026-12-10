@@ -185,6 +185,7 @@
 - [[notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks|The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co]]
 - [[notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation|When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation]]
 - [[notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels|Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels]]
+- [[notes-on-llm-as-a-judge-consistency-is-not-validity|LLM-as-a-Judge: Consistency Is Not Validity]]
 
 ## Notes
 
@@ -389,6 +390,7 @@
 - [[a-frozen-eval-is-only-valid-against-the-index-it-was-written-against|A frozen eval is only valid against the index it was written against]]
 - [[evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative|Evaluation instruments decay with age and exposure, and refresh restores discriminative power]]
 - [[nine-correlated-judges-carry-about-two-votes-of-information|Nine correlated judges carry about two votes of information]]
+- [[judge-re-validation-runs-on-change-events-not-on-a-calendar|Judge re-validation runs on change events, not on a calendar]]
 
 ## Open questions
 

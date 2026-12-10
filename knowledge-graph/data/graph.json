@@ -24504,6 +24504,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss.md"
+    },
+    {
+      "id": "test-retest-reliability",
+      "type": "Concept",
+      "label": "Test-retest Reliability",
+      "created_at": "2026-12-10T21:13:19.927520Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
+        "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+        "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+        "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+        "notes-on-llm-as-a-judge-consistency-is-not-validity",
+        "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+        "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow",
+        "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
+      ]
+    },
+    {
+      "id": "raw-llm-as-a-judge-consistency-is-not-validity",
+      "type": "RawArticle",
+      "label": "LLM-as-a-Judge: Consistency Is Not Validity",
+      "title": "LLM-as-a-Judge: Consistency Is Not Validity",
+      "url": "https://aidevbuilds.hashnode.dev/llm-judge-consistency-is-not-validity",
+      "hash_sha256": "d9b2be5c632e764b",
+      "fetched_at": "2026-12-10T21:01:50Z",
+      "fetch_status": "ok",
+      "domain": "aidevbuilds.hashnode.dev",
+      "path": "raw/llm-as-a-judge-consistency-is-not-validity.md",
+      "created_at": "2026-12-10T21:13:19Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-Judge: Consistency Is Not Validity",
+      "title": "Notes on: LLM-as-a-Judge: Consistency Is Not Validity",
+      "raw": "llm-as-a-judge-consistency-is-not-validity",
+      "url": "https://aidevbuilds.hashnode.dev/llm-judge-consistency-is-not-validity",
+      "created_at": "2026-12-10T21:02:47Z",
+      "updated_at": "2026-12-10T21:02:47Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-consistency-is-not-validity.md"
+    },
+    {
+      "id": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+      "type": "EvergreenNote",
+      "label": "Judge re-validation runs on change events, not on a calendar",
+      "title": "Judge re-validation runs on change events, not on a calendar",
+      "slug": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+      "inputs": [
+        "notes-on-llm-as-a-judge-consistency-is-not-validity",
+        "claim-level-judges-need-repeated-re-validation-not-one-time-calibration"
+      ],
+      "provenance_urls": [
+        "https://aidevbuilds.hashnode.dev/llm-judge-consistency-is-not-validity",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-10T21:09:55Z",
+      "updated_at": "2026-12-10T21:09:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-re-validation-runs-on-change-events-not-on-a-calendar.md"
     }
   ],
   "edges": [
@@ -36193,6 +36259,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+      "target": "rag-poisoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+      "target": "rag-poisoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -37241,6 +37321,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
       "target": "raw-llm-agent-evals-graders-metrics-and-release-gates"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+      "target": "raw-llm-as-a-judge-consistency-is-not-validity"
     },
     {
       "type": "SUMMARIZES",
@@ -41745,6 +41830,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+      "target": "notes-on-llm-as-a-judge-consistency-is-not-validity"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+      "target": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
       "target": "notes-on-judge-calibration-meta-evaluation"
     },
@@ -44657,15 +44752,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
-      "target": "rag-poisoning",
+      "source": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+      "target": "test-retest-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
-      "target": "rag-poisoning",
+      "source": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
+      "target": "test-retest-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+      "target": "test-retest-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
