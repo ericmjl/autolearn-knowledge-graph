@@ -1,0 +1,105 @@
+{
+ "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2de316620820c705",
+ "extracted_at": "2026-12-10T11:16:24-05:00",
+ "prompt_tokens": 1584,
+ "completion_tokens": 4887,
+ "reasoning_tokens": 4139,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 120.4,
+ "completion_tokens_all": 4887,
+ "entities": [
+  {
+   "name": "Nine Judges, Two Effective Votes",
+   "type": "Paper",
+   "quote": "Notes on: Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels"
+  },
+  {
+   "name": "Apple Machine Learning Research",
+   "type": "Organization",
+   "quote": "A 2026 Apple Machine Learning Research note on correlated errors in LLM-as-a-judge panels."
+  },
+  {
+   "name": "correlated errors",
+   "type": "Concept",
+   "quote": "A 2026 Apple Machine Learning Research note on correlated errors in LLM-as-a-judge panels."
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "A 2026 Apple Machine Learning Research note on correlated errors in LLM-as-a-judge panels."
+  },
+  {
+   "name": "nominal independence",
+   "type": "Concept",
+   "quote": "Roughly three-quarters of a panel's nominal independence is lost to correlated mistakes."
+  },
+  {
+   "name": "correlated mistakes",
+   "type": "Concept",
+   "quote": "Roughly three-quarters of a panel's nominal independence is lost to correlated mistakes."
+  },
+  {
+   "name": "panel accuracy",
+   "type": "Concept",
+   "quote": "Panel accuracy falls 8-22 percentage points short of independent voting."
+  },
+  {
+   "name": "independent voting",
+   "type": "Concept",
+   "quote": "Panel accuracy falls 8-22 percentage points short of independent voting."
+  },
+  {
+   "name": "Kish effective sample size",
+   "type": "Metric",
+   "quote": "The deficit is measured with the Kish effective sample size (n_eff) and a Condorcet null model"
+  },
+  {
+   "name": "Condorcet null model",
+   "type": "Concept",
+   "quote": "The deficit is measured with the Kish effective sample size (n_eff) and a Condorcet null model"
+  },
+  {
+   "name": "chain-of-thought",
+   "type": "Method",
+   "quote": "Results hold across prompt variants, temperatures, chain-of-thought reasoning, and a pairwise preference task (RewardBench)."
+  },
+  {
+   "name": "RewardBench",
+   "type": "Dataset",
+   "quote": "Results hold across prompt variants, temperatures, chain-of-thought reasoning, and a pairwise preference task (RewardBench)."
+  }
+ ],
+ "relations": [
+  {
+   "source": "panel accuracy",
+   "relation": "contrasts_with",
+   "target": "independent voting",
+   "quote": "Panel accuracy falls 8-22 percentage points short of independent voting.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets panel accuracy against independent voting, saying it falls short."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "nominal independence",
+   "relation": "contrasts_with",
+   "target": "correlated mistakes",
+   "quote": "Roughly three-quarters of a panel's nominal independence is lost to correlated mistakes.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says nominal independence is lost to correlated mistakes, not that they contrast."
+  }
+ ]
+}

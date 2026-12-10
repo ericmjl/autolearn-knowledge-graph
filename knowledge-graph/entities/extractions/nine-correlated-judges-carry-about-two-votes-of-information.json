@@ -1,0 +1,112 @@
+{
+ "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cd4bbb76344fa7ed",
+ "extracted_at": "2026-12-10T11:18:45-05:00",
+ "prompt_tokens": 1409,
+ "completion_tokens": 4894,
+ "reasoning_tokens": 4148,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 258.3,
+ "completion_tokens_all": 16894,
+ "entities": [
+  {
+   "name": "correlated errors",
+   "type": "Concept",
+   "quote": "The loss comes from correlated errors, not from the averaging rule"
+  },
+  {
+   "name": "9-judge panel",
+   "type": "Concept",
+   "quote": "the 9-judge panel across 7 families on three NLI datasets with 100 human annotations per item landed 8-22 percentage points below independent voting"
+  },
+  {
+   "name": "independent voting",
+   "type": "Concept",
+   "quote": "the 9-judge panel across 7 families on three NLI datasets with 100 human annotations per item landed 8-22 percentage points below independent voting"
+  },
+  {
+   "name": "best single judge",
+   "type": "Concept",
+   "quote": "the best single judge matched or beat the full panel in every condition"
+  },
+  {
+   "name": "full panel",
+   "type": "Concept",
+   "quote": "the best single judge matched or beat the full panel in every condition"
+  },
+  {
+   "name": "Kish effective sample size",
+   "type": "Method",
+   "quote": "The measurement uses the Kish effective sample size against a Condorcet null model"
+  },
+  {
+   "name": "Condorcet null model",
+   "type": "Method",
+   "quote": "The measurement uses the Kish effective sample size against a Condorcet null model"
+  },
+  {
+   "name": "RewardBench",
+   "type": "Dataset",
+   "quote": "a pairwise preference task (RewardBench)"
+  },
+  {
+   "name": "Apple",
+   "type": "Organization",
+   "quote": "According to the Apple source"
+  },
+  {
+   "name": "n_eff",
+   "type": "Metric",
+   "quote": "Read the panel's n_eff"
+  },
+  {
+   "name": "family separation",
+   "type": "Concept",
+   "quote": "family separation lowers correlation but leaves three-quarters of the votes lost"
+  },
+  {
+   "name": "chain-of-thought",
+   "type": "Method",
+   "quote": "temperatures, chain-of-thought, and a pairwise preference task"
+  }
+ ],
+ "relations": [
+  {
+   "source": "9-judge panel",
+   "relation": "contrasts_with",
+   "target": "independent voting",
+   "quote": "the 9-judge panel across 7 families on three NLI datasets with 100 human annotations per item landed 8-22 percentage points below independent voting",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets panel below independent voting, contrasting the two."
+  },
+  {
+   "source": "best single judge",
+   "relation": "improves_on",
+   "target": "full panel",
+   "quote": "the best single judge matched or beat the full panel in every condition",
+   "verifier": "supported",
+   "verifier_reason": "Best single judge matched or beat full panel in every condition."
+  },
+  {
+   "source": "Kish effective sample size",
+   "relation": "contrasts_with",
+   "target": "Condorcet null model",
+   "quote": "The measurement uses the Kish effective sample size against a Condorcet null model",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Kish ESS is used against a Condorcet null model."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

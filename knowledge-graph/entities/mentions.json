@@ -12111,7 +12111,7 @@
   "type": "Concept",
   "quote": "An evaluation instrument decays.",
   "id": "evaluation-instrument",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
@@ -12120,7 +12120,7 @@
   "type": "Concept",
   "quote": "29 of 60 benchmarks show high or very high saturation",
   "id": "benchmark-saturation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
@@ -12138,7 +12138,7 @@
   "type": "Dataset",
   "quote": "with ARC-AGI and BIG-Bench Hard remaining unsaturated despite prolonged exposure.",
   "id": "big-bench-hard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
@@ -12147,7 +12147,7 @@
   "type": "Method",
   "quote": "a Bayesian regression (R2 = 0.884) assigns the signal most strongly to age and test-set scale.",
   "id": "bayesian-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
@@ -12165,7 +12165,7 @@
   "type": "Method",
   "quote": "public test sets, closed-ended formats, and templated construction do not prevent the loss, while expert curation does",
   "id": "expert-curation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
@@ -12174,7 +12174,7 @@
   "type": "Concept",
   "quote": "public test sets, closed-ended formats, and templated construction do not prevent the loss, while expert curation does",
   "id": "public-test-sets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
@@ -12192,7 +12192,7 @@
   "type": "Concept",
   "quote": "the principled trigger for a refresh is the loss of statistical separation",
   "id": "refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
@@ -12201,7 +12201,7 @@
   "type": "Concept",
   "quote": "the principled trigger for a refresh is the loss of statistical separation",
   "id": "loss-of-statistical-separation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
@@ -20436,6 +20436,114 @@
   "type": "Organization",
   "quote": "Wei et al., Google, 2022",
   "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "correlated errors",
+  "type": "Concept",
+  "quote": "The loss comes from correlated errors, not from the averaging rule",
+  "id": "correlated-errors",
+  "how": "new"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "9-judge panel",
+  "type": "Concept",
+  "quote": "the 9-judge panel across 7 families on three NLI datasets with 100 human annotations per item landed 8-22 percentage points below independent voting",
+  "id": "9-judge-panel",
+  "how": "new"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "independent voting",
+  "type": "Concept",
+  "quote": "the 9-judge panel across 7 families on three NLI datasets with 100 human annotations per item landed 8-22 percentage points below independent voting",
+  "id": "independent-voting",
+  "how": "new"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "best single judge",
+  "type": "Concept",
+  "quote": "the best single judge matched or beat the full panel in every condition",
+  "id": "best-single-judge",
+  "how": "new"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "full panel",
+  "type": "Concept",
+  "quote": "the best single judge matched or beat the full panel in every condition",
+  "id": "full-panel",
+  "how": "new"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "Kish effective sample size",
+  "type": "Method",
+  "quote": "The measurement uses the Kish effective sample size against a Condorcet null model",
+  "id": "kish-effective-sample-size",
+  "how": "new"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "Condorcet null model",
+  "type": "Method",
+  "quote": "The measurement uses the Kish effective sample size against a Condorcet null model",
+  "id": "condorcet-null-model",
+  "how": "new"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "RewardBench",
+  "type": "Dataset",
+  "quote": "a pairwise preference task (RewardBench)",
+  "id": "rewardbench",
+  "how": "alias"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "Apple",
+  "type": "Organization",
+  "quote": "According to the Apple source",
+  "id": "apple",
+  "how": "new"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "n_eff",
+  "type": "Metric",
+  "quote": "Read the panel's n_eff",
+  "id": "n_eff",
+  "how": "alias"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "family separation",
+  "type": "Concept",
+  "quote": "family separation lowers correlation but leaves three-quarters of the votes lost",
+  "id": "family-separation",
+  "how": "alias"
+ },
+ {
+  "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+  "kind": "evergreen",
+  "surface": "chain-of-thought",
+  "type": "Method",
+  "quote": "temperatures, chain-of-thought, and a pairwise preference task",
+  "id": "chain-of-thought-2",
   "how": "alias"
  },
  {
@@ -47988,6 +48096,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "Nine Judges, Two Effective Votes",
+  "type": "Paper",
+  "quote": "Notes on: Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
+  "id": "nine-judges-two-effective-votes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "Apple Machine Learning Research",
+  "type": "Organization",
+  "quote": "A 2026 Apple Machine Learning Research note on correlated errors in LLM-as-a-judge panels.",
+  "id": "apple-machine-learning-research",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "correlated errors",
+  "type": "Concept",
+  "quote": "A 2026 Apple Machine Learning Research note on correlated errors in LLM-as-a-judge panels.",
+  "id": "correlated-errors",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "A 2026 Apple Machine Learning Research note on correlated errors in LLM-as-a-judge panels.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "nominal independence",
+  "type": "Concept",
+  "quote": "Roughly three-quarters of a panel's nominal independence is lost to correlated mistakes.",
+  "id": "nominal-independence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "correlated mistakes",
+  "type": "Concept",
+  "quote": "Roughly three-quarters of a panel's nominal independence is lost to correlated mistakes.",
+  "id": "correlated-mistakes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "panel accuracy",
+  "type": "Concept",
+  "quote": "Panel accuracy falls 8-22 percentage points short of independent voting.",
+  "id": "panel-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "independent voting",
+  "type": "Concept",
+  "quote": "Panel accuracy falls 8-22 percentage points short of independent voting.",
+  "id": "independent-voting",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "Kish effective sample size",
+  "type": "Metric",
+  "quote": "The deficit is measured with the Kish effective sample size (n_eff) and a Condorcet null model",
+  "id": "kish-effective-sample-size",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "Condorcet null model",
+  "type": "Concept",
+  "quote": "The deficit is measured with the Kish effective sample size (n_eff) and a Condorcet null model",
+  "id": "condorcet-null-model",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "chain-of-thought",
+  "type": "Method",
+  "quote": "Results hold across prompt variants, temperatures, chain-of-thought reasoning, and a pairwise preference task (RewardBench).",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+  "kind": "source-note",
+  "surface": "RewardBench",
+  "type": "Dataset",
+  "quote": "Results hold across prompt variants, temperatures, chain-of-thought reasoning, and a pairwise preference task (RewardBench).",
+  "id": "rewardbench",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
   "kind": "source-note",
   "surface": "One Recipe, Many Harnesses",
@@ -61017,7 +61233,7 @@
   "type": "Paper",
   "quote": "Notes on: When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
   "id": "when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
@@ -61035,7 +61251,7 @@
   "type": "Metric",
   "quote": "measures it with an uncertainty-aware saturation index computed from leaderboard data",
   "id": "uncertainty-aware-saturation-index",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
@@ -61053,7 +61269,7 @@
   "type": "Metric",
   "quote": "A Bayesian regression (R^2_Bayes = 0.884 +/- 0.012) finds benchmark age and test-set size the most consistent effects",
   "id": "r-2_bayes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
@@ -61062,7 +61278,7 @@
   "type": "Concept",
   "quote": "Expert-curated benchmarks show lower saturation at comparable ages",
   "id": "expert-curated-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",

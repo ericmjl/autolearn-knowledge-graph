@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 886,
+ "completion_tokens": 933,
+ "reasoning_tokens": 843,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.3,
+ "completion_tokens_all": 933,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "panel accuracy",
+   "relation": "contrasts_with",
+   "target": "independent voting",
+   "verdict": "supported",
+   "reason": "Quote sets panel accuracy against independent voting, saying it falls short."
+  },
+  {
+   "id": 1,
+   "source": "nominal independence",
+   "relation": "contrasts_with",
+   "target": "correlated mistakes",
+   "verdict": "co_mention",
+   "reason": "Quote says nominal independence is lost to correlated mistakes, not that they contrast."
+  }
+ ]
+}

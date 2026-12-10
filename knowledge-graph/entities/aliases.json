@@ -33906,6 +33906,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "correlated-errors": {
+   "name": "correlated errors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "9-judge-panel": {
+   "name": "9-judge panel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-voting": {
+   "name": "independent voting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best-single-judge": {
+   "name": "best single judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-panel": {
+   "name": "full panel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kish-effective-sample-size": {
+   "name": "Kish effective sample size",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "condorcet-null-model": {
+   "name": "Condorcet null model",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "apple": {
+   "name": "Apple",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nine-judges-two-effective-votes": {
+   "name": "Nine Judges, Two Effective Votes",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "apple-machine-learning-research": {
+   "name": "Apple Machine Learning Research",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nominal-independence": {
+   "name": "nominal independence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "correlated-mistakes": {
+   "name": "correlated mistakes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "panel-accuracy": {
+   "name": "panel accuracy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -48951,6 +49029,56 @@
    "string": 0.737,
    "cosine": 0.887,
    "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "independent voting",
+   "b": "independent retesting",
+   "b_id": "independent-retesting",
+   "string": 0.821,
+   "cosine": 0.773,
+   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "best single judge",
+   "b": "Single-judge pipelines",
+   "b_id": "single-judge-pipelines",
+   "string": 0.828,
+   "cosine": 0.801,
+   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nominal independence",
+   "b": "organizational independence",
+   "b_id": "organizational-independence",
+   "string": 0.766,
+   "cosine": 0.798,
+   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "correlated mistakes",
+   "b": "correlated errors",
+   "b_id": "correlated-errors",
+   "string": 0.706,
+   "cosine": 0.907,
+   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "panel accuracy",
+   "b": "headline accuracy",
+   "b_id": "headline-accuracy",
+   "string": 0.774,
+   "cosine": 0.777,
+   "note": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

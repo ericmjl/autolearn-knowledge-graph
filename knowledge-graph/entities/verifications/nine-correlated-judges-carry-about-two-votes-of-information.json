@@ -1,0 +1,38 @@
+{
+ "note": "nine-correlated-judges-carry-about-two-votes-of-information",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 941,
+ "completion_tokens": 644,
+ "reasoning_tokens": 522,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 644,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "9-judge panel",
+   "relation": "contrasts_with",
+   "target": "independent voting",
+   "verdict": "supported",
+   "reason": "Quote sets panel below independent voting, contrasting the two."
+  },
+  {
+   "id": 1,
+   "source": "best single judge",
+   "relation": "improves_on",
+   "target": "full panel",
+   "verdict": "supported",
+   "reason": "Best single judge matched or beat full panel in every condition."
+  },
+  {
+   "id": 2,
+   "source": "Kish effective sample size",
+   "relation": "contrasts_with",
+   "target": "Condorcet null model",
+   "verdict": "supported",
+   "reason": "Quote says Kish ESS is used against a Condorcet null model."
+  }
+ ]
+}
