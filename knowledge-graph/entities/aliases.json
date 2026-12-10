@@ -24489,7 +24489,9 @@
   "semantic-gates": {
    "name": "Semantic gates",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "semantic gate"
+   ],
    "status": "auto"
   },
   "semantic-half": {
@@ -33297,6 +33299,78 @@
   "responses-create-request": {
    "name": "/responses create request",
    "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standing-calibration": {
+   "name": "standing calibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transportability-audit": {
+   "name": "transportability audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "isotonic-mapping": {
+   "name": "isotonic mapping",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-ranking-accuracy": {
+   "name": "pairwise ranking accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "actual-coverage": {
+   "name": "actual coverage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delta_max": {
+   "name": "delta_max",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oracle-labels": {
+   "name": "oracle labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "5-oracle-labels": {
+   "name": "5% oracle labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causal-judge-evaluation": {
+   "name": "Causal Judge Evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "isotonic-regression": {
+   "name": "isotonic regression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "importance-weighting": {
+   "name": "importance weighting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit_transportability": {
+   "name": "audit_transportability",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -47964,6 +48038,86 @@
    "string": 0.706,
    "cosine": 0.902,
    "note": "notes-on-compaction-openai-api",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "standing calibration",
+   "b": "isotonic calibration",
+   "b_id": "isotonic-calibration",
+   "string": 0.8,
+   "cosine": 0.735,
+   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "isotonic mapping",
+   "b": "isotonic",
+   "b_id": "isotonic",
+   "string": 0.667,
+   "cosine": 0.863,
+   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pairwise ranking accuracy",
+   "b": "Pairwise accuracy",
+   "b_id": "pairwise-accuracy",
+   "string": 0.81,
+   "cosine": 0.887,
+   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "actual coverage",
+   "b": "coverage",
+   "b_id": "coverage",
+   "string": 0.696,
+   "cosine": 0.872,
+   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "5% oracle labels",
+   "b": "oracle labels",
+   "b_id": "oracle-labels",
+   "string": 0.923,
+   "cosine": 0.841,
+   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Causal Judge Evaluation",
+   "b": "LLM-as-a-judge evaluations",
+   "b_id": "llm-as-a-judge-evaluations",
+   "string": 0.833,
+   "cosine": 0.752,
+   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "isotonic regression",
+   "b": "logistic regression",
+   "b_id": "logistic-regression",
+   "string": 0.842,
+   "cosine": 0.783,
+   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "audit_transportability",
+   "b": "transportability audit",
+   "b_id": "transportability-audit",
+   "string": 0.727,
+   "cosine": 0.958,
+   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

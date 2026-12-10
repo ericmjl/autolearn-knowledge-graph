@@ -1,0 +1,46 @@
+{
+ "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 993,
+ "completion_tokens": 809,
+ "reasoning_tokens": 633,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.7,
+ "completion_tokens_all": 809,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "transportability audit",
+   "relation": "depends_on",
+   "target": "oracle labels",
+   "verdict": "supported",
+   "reason": "Audit grades gap against oracle labels, so it needs them."
+  },
+  {
+   "id": 1,
+   "source": "transportability audit",
+   "relation": "uses",
+   "target": "delta_max",
+   "verdict": "supported",
+   "reason": "Audit grades confidence interval against the declared delta_max margin."
+  },
+  {
+   "id": 2,
+   "source": "5% oracle labels",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "verdict": "co_mention",
+   "reason": "Quote mentions HealthBench and 5% oracle labels together, not evaluation of labels."
+  },
+  {
+   "id": 3,
+   "source": "Chatbot Arena",
+   "relation": "measured_by",
+   "target": "pairwise ranking accuracy",
+   "verdict": "co_mention",
+   "reason": "Quote mentions Chatbot Arena prompts and pairwise ranking accuracy, not measurement of Arena."
+  }
+ ]
+}

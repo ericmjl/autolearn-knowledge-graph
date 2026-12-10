@@ -1,0 +1,147 @@
+{
+ "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "242125f8c0f92233",
+ "extracted_at": "2026-12-10T03:25:42-05:00",
+ "prompt_tokens": 1818,
+ "completion_tokens": 3723,
+ "reasoning_tokens": 2715,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 354.8,
+ "completion_tokens_all": 15723,
+ "entities": [
+  {
+   "name": "Causal Judge Evaluation",
+   "type": "Method",
+   "quote": "Causal Judge Evaluation fits an isotonic regression from judge scores to oracle labels on a 5-25% slice"
+  },
+  {
+   "name": "isotonic regression",
+   "type": "Method",
+   "quote": "Causal Judge Evaluation fits an isotonic regression from judge scores to oracle labels on a 5-25% slice"
+  },
+  {
+   "name": "HealthBench",
+   "type": "Dataset",
+   "quote": "On the HealthBench meta-evaluation subset (29,511 physician-labeled criterion judgments), two judges overconfident by 13 and 24.5 points converged to ground truth after CJE"
+  },
+  {
+   "name": "Chatbot Arena",
+   "type": "Dataset",
+   "quote": "On 5,000 Chatbot Arena prompts, CJE reached 94% pairwise ranking accuracy"
+  },
+  {
+   "name": "pairwise ranking accuracy",
+   "type": "Metric",
+   "quote": "On 5,000 Chatbot Arena prompts, CJE reached 94% pairwise ranking accuracy"
+  },
+  {
+   "name": "importance weighting",
+   "type": "Method",
+   "quote": "Calibrated judge ranking beats importance weighting."
+  },
+  {
+   "name": "audit_transportability",
+   "type": "Method",
+   "quote": "Periodically label 40-60 fresh samples and run audit_transportability with a predeclared margin"
+  },
+  {
+   "name": "delta_max",
+   "type": "Metric",
+   "quote": "run audit_transportability with a predeclared margin (delta_max in business-outcome units)"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "switching judges (GPT-4o to Claude) changes the numbers without changing the product"
+  },
+  {
+   "name": "Claude",
+   "type": "Tool",
+   "quote": "switching judges (GPT-4o to Claude) changes the numbers without changing the product"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Causal Judge Evaluation",
+   "relation": "uses",
+   "target": "isotonic regression",
+   "quote": "Causal Judge Evaluation fits an isotonic regression from judge scores to oracle labels on a 5-25% slice",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the evaluation fits an isotonic regression.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "Claude",
+   "quote": "switching judges (GPT-4o to Claude) changes the numbers without changing the product",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets GPT-4o and Claude as switchable judge alternatives."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Causal Judge Evaluation",
+    "relation": "evaluated_on",
+    "target": "HealthBench",
+    "quote": "On the HealthBench meta-evaluation subset (29,511 physician-labeled criterion judgments), two judges overconfident by 13 and 24.5 points converged to ground truth after CJE"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Causal Judge Evaluation",
+    "relation": "evaluated_on",
+    "target": "Chatbot Arena",
+    "quote": "On 5,000 Chatbot Arena prompts, CJE reached 94% pairwise ranking accuracy"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Causal Judge Evaluation",
+    "relation": "measured_by",
+    "target": "pairwise ranking accuracy",
+    "quote": "On 5,000 Chatbot Arena prompts, CJE reached 94% pairwise ranking accuracy"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Causal Judge Evaluation",
+    "relation": "improves_on",
+    "target": "importance weighting",
+    "quote": "Calibrated judge ranking beats importance weighting. On 5,000 Chatbot Arena prompts, CJE reached 94% pairwise ranking accuracy"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "audit_transportability",
+   "relation": "uses",
+   "target": "delta_max",
+   "quote": "run audit_transportability with a predeclared margin (delta_max in business-outcome units)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run audit_transportability with delta_max as margin.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 937,
+ "completion_tokens": 487,
+ "reasoning_tokens": 364,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.8,
+ "completion_tokens_all": 487,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Causal Judge Evaluation",
+   "relation": "uses",
+   "target": "isotonic regression",
+   "verdict": "supported",
+   "reason": "Quote says the evaluation fits an isotonic regression."
+  },
+  {
+   "id": 1,
+   "source": "audit_transportability",
+   "relation": "uses",
+   "target": "delta_max",
+   "verdict": "supported",
+   "reason": "Quote says run audit_transportability with delta_max as margin."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "Claude",
+   "verdict": "supported",
+   "reason": "Quote sets GPT-4o and Claude as switchable judge alternatives."
+  }
+ ]
+}

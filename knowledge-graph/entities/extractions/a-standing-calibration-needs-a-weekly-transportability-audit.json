@@ -1,0 +1,118 @@
+{
+ "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "adecc50d434f4a34",
+ "extracted_at": "2026-12-10T03:26:31-05:00",
+ "prompt_tokens": 1543,
+ "completion_tokens": 5293,
+ "reasoning_tokens": 4363,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 403.7,
+ "completion_tokens_all": 17293,
+ "entities": [
+  {
+   "name": "standing calibration",
+   "type": "Concept",
+   "quote": "A standing calibration is a claim that drift has not yet broken it, while the audit is the instrument that tests the claim on a weekly cadence instead of after a stakeholder notices a score move."
+  },
+  {
+   "name": "transportability audit",
+   "type": "Method",
+   "quote": "a team periodically labels 40-60 fresh samples and runs a transportability audit that grades the confidence interval for the mean gap between calibrated predictions and oracle labels against a margin declared in advance"
+  },
+  {
+   "name": "isotonic mapping",
+   "type": "Method",
+   "quote": "score broadly with the judge, label a 5-25% slice with the oracle, learn an isotonic mapping from score to outcome"
+  },
+  {
+   "name": "HealthBench",
+   "type": "Dataset",
+   "quote": "two judges overconfident by 13 and 24.5 points on the HealthBench meta-evaluation converged to physician ground truth with 5% oracle labels"
+  },
+  {
+   "name": "Chatbot Arena",
+   "type": "Dataset",
+   "quote": "on 5,000 Chatbot Arena prompts the same 5% slice yielded 94% pairwise ranking accuracy with confidence intervals that reached roughly 95% actual coverage"
+  },
+  {
+   "name": "pairwise ranking accuracy",
+   "type": "Metric",
+   "quote": "on 5,000 Chatbot Arena prompts the same 5% slice yielded 94% pairwise ranking accuracy with confidence intervals that reached roughly 95% actual coverage"
+  },
+  {
+   "name": "actual coverage",
+   "type": "Metric",
+   "quote": "with confidence intervals that reached roughly 95% actual coverage"
+  },
+  {
+   "name": "delta_max",
+   "type": "Concept",
+   "quote": "against a margin declared in advance (delta_max, in business-outcome units, with 0.05 on a 0-1 scale as the worked example)"
+  },
+  {
+   "name": "oracle labels",
+   "type": "Concept",
+   "quote": "with 5% oracle labels (aggregates 0.692 and 0.685)"
+  },
+  {
+   "name": "5% oracle labels",
+   "type": "Concept",
+   "quote": "converged to physician ground truth with 5% oracle labels (aggregates 0.692 and 0.685)"
+  },
+  {
+   "name": "semantic gate",
+   "type": "Concept",
+   "quote": "The boundary of the semantic gate comes from the sampled gates note"
+  }
+ ],
+ "relations": [
+  {
+   "source": "transportability audit",
+   "relation": "depends_on",
+   "target": "oracle labels",
+   "quote": "runs a transportability audit that grades the confidence interval for the mean gap between calibrated predictions and oracle labels",
+   "verifier": "supported",
+   "verifier_reason": "Audit grades gap against oracle labels, so it needs them."
+  },
+  {
+   "source": "transportability audit",
+   "relation": "uses",
+   "target": "delta_max",
+   "quote": "runs a transportability audit that grades the confidence interval for the mean gap between calibrated predictions and oracle labels against a margin declared in advance (delta_max",
+   "verifier": "supported",
+   "verifier_reason": "Audit grades confidence interval against the declared delta_max margin.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "5% oracle labels",
+   "relation": "evaluated_on",
+   "target": "HealthBench",
+   "quote": "on the HealthBench meta-evaluation converged to physician ground truth with 5% oracle labels",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions HealthBench and 5% oracle labels together, not evaluation of labels."
+  },
+  {
+   "source": "Chatbot Arena",
+   "relation": "measured_by",
+   "target": "pairwise ranking accuracy",
+   "quote": "on 5,000 Chatbot Arena prompts the same 5% slice yielded 94% pairwise ranking accuracy",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions Chatbot Arena prompts and pairwise ranking accuracy, not measurement of Arena."
+  }
+ ]
+}

@@ -2178,6 +2178,105 @@
   "how": "alias"
  },
  {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "standing calibration",
+  "type": "Concept",
+  "quote": "A standing calibration is a claim that drift has not yet broken it, while the audit is the instrument that tests the claim on a weekly cadence instead of after a stakeholder notices a score move.",
+  "id": "standing-calibration",
+  "how": "new"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "transportability audit",
+  "type": "Method",
+  "quote": "a team periodically labels 40-60 fresh samples and runs a transportability audit that grades the confidence interval for the mean gap between calibrated predictions and oracle labels against a margin declared in advance",
+  "id": "transportability-audit",
+  "how": "new"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "isotonic mapping",
+  "type": "Method",
+  "quote": "score broadly with the judge, label a 5-25% slice with the oracle, learn an isotonic mapping from score to outcome",
+  "id": "isotonic-mapping",
+  "how": "new"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "HealthBench",
+  "type": "Dataset",
+  "quote": "two judges overconfident by 13 and 24.5 points on the HealthBench meta-evaluation converged to physician ground truth with 5% oracle labels",
+  "id": "healthbench",
+  "how": "alias"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "Chatbot Arena",
+  "type": "Dataset",
+  "quote": "on 5,000 Chatbot Arena prompts the same 5% slice yielded 94% pairwise ranking accuracy with confidence intervals that reached roughly 95% actual coverage",
+  "id": "chatbot-arena",
+  "how": "alias"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "pairwise ranking accuracy",
+  "type": "Metric",
+  "quote": "on 5,000 Chatbot Arena prompts the same 5% slice yielded 94% pairwise ranking accuracy with confidence intervals that reached roughly 95% actual coverage",
+  "id": "pairwise-ranking-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "actual coverage",
+  "type": "Metric",
+  "quote": "with confidence intervals that reached roughly 95% actual coverage",
+  "id": "actual-coverage",
+  "how": "new"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "delta_max",
+  "type": "Concept",
+  "quote": "against a margin declared in advance (delta_max, in business-outcome units, with 0.05 on a 0-1 scale as the worked example)",
+  "id": "delta_max",
+  "how": "new"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "oracle labels",
+  "type": "Concept",
+  "quote": "with 5% oracle labels (aggregates 0.692 and 0.685)",
+  "id": "oracle-labels",
+  "how": "new"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "5% oracle labels",
+  "type": "Concept",
+  "quote": "converged to physician ground truth with 5% oracle labels (aggregates 0.692 and 0.685)",
+  "id": "5-oracle-labels",
+  "how": "new"
+ },
+ {
+  "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
+  "kind": "evergreen",
+  "surface": "semantic gate",
+  "type": "Concept",
+  "quote": "The boundary of the semantic gate comes from the sampled gates note",
+  "id": "semantic-gates",
+  "how": "alias"
+ },
+ {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
   "kind": "evergreen",
   "surface": "vendor refresh",
@@ -7323,7 +7422,7 @@
   "type": "Tool",
   "quote": "The standalone compact endpoint is fully stateless and ZDR-friendly",
   "id": "standalone-compact-endpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -7332,7 +7431,7 @@
   "type": "Concept",
   "quote": "the API emits a fresh configuration_update right after the compaction item",
   "id": "configuration_update",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -7350,7 +7449,7 @@
   "type": "Method",
   "quote": "The explicit compaction_trigger path does not carry them",
   "id": "compaction_trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -7368,7 +7467,7 @@
   "type": "Concept",
   "quote": "Hosted MCP servers persist only as a server_label",
   "id": "server_label",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -7377,7 +7476,7 @@
   "type": "Concept",
   "quote": "stateless compaction bounds the oracle risk to the window boundary it re-derives at",
   "id": "oracle-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -7386,7 +7485,7 @@
   "type": "Concept",
   "quote": "treat every compaction window as a fresh perimeter",
   "id": "fresh-perimeter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -7395,7 +7494,7 @@
   "type": "Concept",
   "quote": "not to a class invariant over the encrypted blob",
   "id": "encrypted-blob",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -7413,7 +7512,7 @@
   "type": "Method",
   "quote": "stateless compaction bounds the oracle risk to the window boundary it re-derives at",
   "id": "stateless-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-recycle-instructions-into-trusted-state",
@@ -28134,6 +28233,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "Causal Judge Evaluation",
+  "type": "Method",
+  "quote": "Causal Judge Evaluation fits an isotonic regression from judge scores to oracle labels on a 5-25% slice",
+  "id": "causal-judge-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "isotonic regression",
+  "type": "Method",
+  "quote": "Causal Judge Evaluation fits an isotonic regression from judge scores to oracle labels on a 5-25% slice",
+  "id": "isotonic-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "HealthBench",
+  "type": "Dataset",
+  "quote": "On the HealthBench meta-evaluation subset (29,511 physician-labeled criterion judgments), two judges overconfident by 13 and 24.5 points converged to ground truth after CJE",
+  "id": "healthbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "Chatbot Arena",
+  "type": "Dataset",
+  "quote": "On 5,000 Chatbot Arena prompts, CJE reached 94% pairwise ranking accuracy",
+  "id": "chatbot-arena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "pairwise ranking accuracy",
+  "type": "Metric",
+  "quote": "On 5,000 Chatbot Arena prompts, CJE reached 94% pairwise ranking accuracy",
+  "id": "pairwise-ranking-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "importance weighting",
+  "type": "Method",
+  "quote": "Calibrated judge ranking beats importance weighting.",
+  "id": "importance-weighting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "audit_transportability",
+  "type": "Method",
+  "quote": "Periodically label 40-60 fresh samples and run audit_transportability with a predeclared margin",
+  "id": "audit_transportability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "delta_max",
+  "type": "Metric",
+  "quote": "run audit_transportability with a predeclared margin (delta_max in business-outcome units)",
+  "id": "delta_max",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "switching judges (GPT-4o to Claude) changes the numbers without changing the product",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+  "kind": "source-note",
+  "surface": "Claude",
+  "type": "Tool",
+  "quote": "switching judges (GPT-4o to Claude) changes the numbers without changing the product",
+  "id": "claude",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
   "kind": "source-note",
   "surface": "judge",
@@ -29697,7 +29886,7 @@
   "type": "Tool",
   "quote": "The OpenAI compaction guide covers two ways to compress the conversation window for long-running interactions",
   "id": "openai-compaction-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-openai-api",
@@ -29706,7 +29895,7 @@
   "type": "Method",
   "quote": "server-side compaction, enabled by setting context_management with compact_threshold on a /responses create request",
   "id": "server-side-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-openai-api",
@@ -29724,7 +29913,7 @@
   "type": "Concept",
   "quote": "the API returns a compacted context window that includes one encrypted compaction item",
   "id": "compaction-item",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-openai-api",
@@ -29778,7 +29967,7 @@
   "type": "Concept",
   "quote": "carrying the latest explicitly set value for each updated field, reasoning.effort and text.format",
   "id": "text.format",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction-openai-api",
@@ -29787,7 +29976,7 @@
   "type": "Tool",
   "quote": "on a /responses create request",
   "id": "responses-create-request",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-compaction",
