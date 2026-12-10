@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1058,
+ "completion_tokens": 778,
+ "reasoning_tokens": 527,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 778,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Budgets",
+   "relation": "contrasts_with",
+   "target": "circuit breakers",
+   "verdict": "supported",
+   "reason": "Quote sets budgets (spend cap) against circuit breakers (time cap)."
+  },
+  {
+   "id": 1,
+   "source": "Max-step limits",
+   "relation": "contrasts_with",
+   "target": "Budgets",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts catastrophic-stop max-step limits with proportional-stop budgets."
+  },
+  {
+   "id": 2,
+   "source": "atomic reserve-before-spend",
+   "relation": "uses",
+   "target": "Redis",
+   "verdict": "supported",
+   "reason": "Quote says atomic reserve-before-spend is via INCRBY against Redis."
+  },
+  {
+   "id": 3,
+   "source": "pricing",
+   "relation": "depends_on",
+   "target": "billing-API",
+   "verdict": "supported",
+   "reason": "Quote says pricing should be loaded from a billing-API source of truth."
+  },
+  {
+   "id": 4,
+   "source": "Haiku",
+   "relation": "contrasts_with",
+   "target": "flagship models",
+   "verdict": "supported",
+   "reason": "Quote contrasts small Haiku/Mini-class models with flagship models."
+  },
+  {
+   "id": 5,
+   "source": "Loop detection",
+   "relation": "uses",
+   "target": "max iterations",
+   "verdict": "supported",
+   "reason": "Quote says loop detection works via max iterations."
+  }
+ ]
+}

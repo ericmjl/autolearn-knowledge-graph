@@ -5490,6 +5490,114 @@
   "how": "alias"
  },
  {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "reserve before you spend",
+  "type": "Method",
+  "quote": "the rule that reserve before you spend",
+  "id": "reserve-before-you-spend",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "fan-out burst",
+  "type": "Concept",
+  "quote": "The atomic counter says whether it survives a fan-out burst.",
+  "id": "fan-out-burst",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "boundary ceiling",
+  "type": "Concept",
+  "quote": "The boundary ceiling and the atomic counter answer different questions.",
+  "id": "boundary-ceiling",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "atomic counter",
+  "type": "Concept",
+  "quote": "The atomic counter says whether it survives a fan-out burst.",
+  "id": "atomic-counter",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "Redis",
+  "type": "Tool",
+  "quote": "a single counter in Redis or a durable execution framework's state",
+  "id": "redis",
+  "how": "alias"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "durable execution framework",
+  "type": "Tool",
+  "quote": "a single counter in Redis or a durable execution framework's state",
+  "id": "durable-execution-framework",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "per-task token budget",
+  "type": "Concept",
+  "quote": "A per-task token budget holds only when the accounting is atomic.",
+  "id": "per-task-token-budget",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "Max-step limits",
+  "type": "Method",
+  "quote": "Max-step limits are the catastrophic-stop, token budgets are the proportional-stop.",
+  "id": "max-step-limits",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "token budgets",
+  "type": "Concept",
+  "quote": "Max-step limits are the catastrophic-stop, token budgets are the proportional-stop.",
+  "id": "token-budget",
+  "how": "alias"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "rate-of-change",
+  "type": "Method",
+  "quote": "alert on rate-of-change rather than absolute spend: hourly cost above three times the average fires the investigation",
+  "id": "rate-of-change",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "stale number",
+  "type": "Concept",
+  "quote": "An agent that reads a stale number and spends anyway is the failure mode that neither the boundary nor the counter catches alone.",
+  "id": "stale-number",
+  "how": "new"
+ },
+ {
+  "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+  "kind": "evergreen",
+  "surface": "circuit breakers",
+  "type": "Tool",
+  "quote": "Budgets cap spend and circuit breakers cap time and repetition.",
+  "id": "circuit-breaker",
+  "how": "alias"
+ },
+ {
   "note": "audit-benchmark-instructions-and-graders-before-trusting-scores",
   "kind": "evergreen",
   "surface": "benchmark score",
@@ -10086,7 +10194,7 @@
   "type": "Concept",
   "quote": "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG",
   "id": "chunk-level-gating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
@@ -31678,6 +31786,105 @@
   "quote": "CORTEX adds a contextual residual c_i = delta-h_i - sum of attention-weighted delta-h_j over preceding tokens",
   "id": "contextual-residual",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "Budgets",
+  "type": "Concept",
+  "quote": "Budgets cap spend and circuit breakers cap time.",
+  "id": "budget",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "circuit breakers",
+  "type": "Concept",
+  "quote": "Budgets cap spend and circuit breakers cap time.",
+  "id": "circuit-breaker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "Max-step limits",
+  "type": "Concept",
+  "quote": "Max-step limits are the catastrophic-stop; budgets are the proportional-stop.",
+  "id": "max-step-limits",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "atomic reserve-before-spend",
+  "type": "Method",
+  "quote": "The fix is atomic reserve-before-spend, via INCRBY against Redis or a durable execution framework's state",
+  "id": "atomic-reserve-before-spend",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "Redis",
+  "type": "Tool",
+  "quote": "The fix is atomic reserve-before-spend, via INCRBY against Redis or a durable execution framework's state",
+  "id": "redis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "pricing",
+  "type": "Concept",
+  "quote": "Production code should load pricing from a billing-API source of truth at startup and refresh hourly",
+  "id": "pricing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "billing-API",
+  "type": "Tool",
+  "quote": "Production code should load pricing from a billing-API source of truth at startup and refresh hourly",
+  "id": "billing-api",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "Haiku",
+  "type": "Tool",
+  "quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A; flagship models reserve for hard reasoning, code and long-horizon planning.",
+  "id": "haiku",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "flagship models",
+  "type": "Tool",
+  "quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A; flagship models reserve for hard reasoning, code and long-horizon planning.",
+  "id": "flagship-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "Loop detection",
+  "type": "Concept",
+  "quote": "Loop detection works via max iterations, same-action repeats, progress tracking and wall-clock limits.",
+  "id": "loop-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+  "kind": "source-note",
+  "surface": "max iterations",
+  "type": "Concept",
+  "quote": "Loop detection works via max iterations, same-action repeats, progress tracking and wall-clock limits.",
+  "id": "max-iterations",
+  "how": "new"
  },
  {
   "note": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",

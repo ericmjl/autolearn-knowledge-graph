@@ -1,0 +1,54 @@
+{
+ "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1000,
+ "completion_tokens": 896,
+ "reasoning_tokens": 685,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.1,
+ "completion_tokens_all": 896,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "reserve before you spend",
+   "relation": "uses",
+   "target": "Redis",
+   "verdict": "supported",
+   "reason": "Quote ties the reserve-before-you-spend rule to a single counter in Redis."
+  },
+  {
+   "id": 1,
+   "source": "reserve before you spend",
+   "relation": "uses",
+   "target": "durable execution framework",
+   "verdict": "supported",
+   "reason": "Quote ties the rule to a durable execution framework's state as an alternative."
+  },
+  {
+   "id": 2,
+   "source": "fan-out burst",
+   "relation": "depends_on",
+   "target": "atomic counter",
+   "verdict": "co_mention",
+   "reason": "Atomic counter is mentioned as judging survival of fan-out burst, not as dependency."
+  },
+  {
+   "id": 3,
+   "source": "boundary ceiling",
+   "relation": "contrasts_with",
+   "target": "atomic counter",
+   "verdict": "supported",
+   "reason": "Quote says boundary ceiling and atomic counter answer different questions."
+  },
+  {
+   "id": 4,
+   "source": "Max-step limits",
+   "relation": "contrasts_with",
+   "target": "token budgets",
+   "verdict": "supported",
+   "reason": "Quote contrasts catastrophic-stop vs proportional-stop."
+  }
+ ]
+}

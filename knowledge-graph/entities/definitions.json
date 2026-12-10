@@ -5874,6 +5874,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages attribute to Atlan a guide arguing RAG failures are freshness failures and an analysis framing wiki and RAG as answers at different scales."
   },
+  "atomic-counter": {
+   "evidence_quote": "The atomic counter says whether it survives a fan-out burst.",
+   "generated_at": "2026-12-10T14:46:15-05:00",
+   "input_hash": "9a423a9ce5746647",
+   "model": "inkling-2-mini",
+   "name": "atomic counter",
+   "prompt_version": "d4",
+   "source_notes": [
+    "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact"
+   ],
+   "text": "An atomic counter is the accounting mechanism that shows whether a budget cap survives a fan-out burst.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says atomic counter/accounting shows whether the cap survives a fan-out burst."
+  },
   "atomic-question-benchmarks": {
    "generated_at": "2026-12-05T18:31:23-05:00",
    "input_hash": "250b1347a359774a",
@@ -5887,6 +5902,21 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "atomic-reserve-before-spend": {
+   "evidence_quote": "The fix is atomic reserve-before-spend, via INCRBY against Redis or a durable execution framework's state",
+   "generated_at": "2026-12-10T14:46:15-05:00",
+   "input_hash": "bb39a8c7d47bb2da",
+   "model": "inkling-2-mini",
+   "name": "atomic reserve-before-spend",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
+   ],
+   "text": "Atomic reserve-before-spend is a technique that reserves budget atomically before spending, rolling back if the reservation would breach the cap.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes reserving budget atomically (INCRBY/durable state) with rollback if the reservation would breach the cap."
   },
   "attack-graph-services": {
    "generated_at": "2026-12-05T09:26:08-05:00",
@@ -8273,6 +8303,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists BigQuery Vertex AI as a warehouse-native AI function used for LLM evaluation of AI-generated content in the warehouse."
   },
+  "billing-api": {
+   "evidence_quote": "Production code should load pricing from a billing-API source of truth at startup and refresh hourly",
+   "generated_at": "2026-12-10T14:46:39-05:00",
+   "input_hash": "8b6b3597b7251245",
+   "model": "inkling-2-mini",
+   "name": "billing-API",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
+   ],
+   "text": "A billing-API is a source of truth for pricing that production code loads at startup and refreshes hourly.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states production code should load pricing from a billing-API source of truth at startup and refresh hourly."
+  },
   "binary-criteria": {
    "evidence_quote": "Ordinal scales hide the problem; decompose into binary criteria.",
    "generated_at": "2026-12-04T23:27:03-05:00",
@@ -9008,6 +9053,22 @@
    "verdict": "unsupported",
    "verifier_reason": "Passage only says the boundary lives outside the agent's reach; it does not say anything inside must be removed or fenced off."
   },
+  "boundary-ceiling": {
+   "candidate": "A boundary ceiling is a per-task limit on tokens, money, wall-clock and tool calls that every retry, fallback and sub-agent draws from; it says whether cost control is enforced at all.",
+   "evidence_quote": "The ceiling says whether cost control is enforced at all.",
+   "generated_at": "2026-12-10T14:46:39-05:00",
+   "input_hash": "c631e7d9af16aa85",
+   "model": "inkling-2-mini",
+   "name": "boundary ceiling",
+   "prompt_version": "d4",
+   "source_notes": [
+    "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "unsupported",
+   "verifier_reason": "Passage only says the ceiling indicates whether cost control is enforced; it does not support the per-task token/money/time/tool-call limit details."
+  },
   "boundary-failure": {
    "evidence_quote": "let a boundary failure block acceptance instead of averaging away over a fluent answer",
    "generated_at": "2026-12-05T00:30:01-05:00",
@@ -9407,18 +9468,19 @@
   },
   "budget": {
    "evidence_quote": "production systems need a budget and a stop contract",
-   "generated_at": "2026-12-04T21:31:38-05:00",
-   "input_hash": "db220e69d046bec9",
+   "generated_at": "2026-12-10T14:45:25-05:00",
+   "input_hash": "1b30ae86efcba6c5",
    "model": "inkling-2-mini",
    "name": "budget",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon"
+    "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
    ],
-   "text": "Budget is the runtime-owned limit on agentic retrieval that, with a stop contract, keeps the loop from running until the model feels done.",
+   "text": "A budget is a spend cap owned by the runtime, paired with a stop contract, that prevents agents from looping or spending past limits.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says production systems need a budget and stop contract; runtime owns budget, preventing loop until model feels done."
+   "verifier_reason": "Passages state budgets cap spend, are owned by the runtime, and pair with a stop contract."
   },
   "budget-caps": {
    "generated_at": "2026-12-06T02:35:40-05:00",
@@ -11888,21 +11950,23 @@
    "verifier_reason": "Passage directly describes the check: executes reference solution script in sandbox, pushes through scoring pipeline, flags likely misconfiguration below perfect score."
   },
   "circuit-breaker": {
-   "evidence_quote": "a dollar-denominated circuit breaker",
-   "generated_at": "2026-12-05T23:24:37-05:00",
-   "input_hash": "fedc2f4ccf2638e4",
+   "evidence_quote": "Budgets cap spend and circuit breakers cap time and repetition.",
+   "generated_at": "2026-12-10T14:45:25-05:00",
+   "input_hash": "9da492070f0f9408",
    "model": "inkling-2-mini",
    "name": "Circuit breaker",
    "prompt_version": "d4",
    "source_notes": [
+    "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
     "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
     "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk",
     "specialized-agents-fail-through-coordination-not-capability"
    ],
-   "text": "A circuit breaker is a stop condition that halts retries or escalation when a budget is exhausted or a systemic failure is detected.",
+   "text": "A circuit breaker is a control that caps time, repetition or retry spend so a stuck or failing agent stops, escalates or falls back instead of looping.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe circuit breakers as stopping retry spend/escalation when budgets are exhausted or systemic failure is detected."
+   "verifier_reason": "Passages state circuit breakers cap time/repetition/retry spend and trigger stop, escalation or fallback."
   },
   "citation-drift": {
    "evidence_quote": "citation drift when a claim no longer matches the source it cites",
@@ -22926,6 +22990,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage implies durable behavior is what agents should learn instead of benchmark-specific shortcuts when holdout sets are weak or absent."
   },
+  "durable-execution-framework": {
+   "generated_at": "2026-12-10T14:46:39-05:00",
+   "input_hash": "cd8281d17912d8b8",
+   "model": "inkling-2-mini",
+   "name": "durable execution framework",
+   "prompt_version": "d4",
+   "source_notes": [
+    "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "durable-research-memo": {
    "evidence_quote": "a durable research memo that outlives the session",
    "generated_at": "2026-12-06T03:29:53-05:00",
@@ -27616,6 +27694,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe keeping judge in a different family from generator; lowers correlation but is a heuristic, not a guarantee."
   },
+  "fan-out-burst": {
+   "generated_at": "2026-12-10T14:46:39-05:00",
+   "input_hash": "f4226c2a081fc202",
+   "model": "inkling-2-mini",
+   "name": "fan-out burst",
+   "prompt_version": "d4",
+   "source_notes": [
+    "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "fast-check": {
    "evidence_quote": "fast-check for JS/TS",
    "generated_at": "2026-12-05T22:28:08-05:00",
@@ -28970,6 +29062,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage links flagged traces to traces the run itself flags and to Ari investigations into them."
   },
+  "flagship-models": {
+   "evidence_quote": "flagship models reserve for hard reasoning, code and long-horizon planning",
+   "generated_at": "2026-12-10T14:46:58-05:00",
+   "input_hash": "ae18c21c3b8c5d98",
+   "model": "inkling-2-mini",
+   "name": "flagship models",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
+   ],
+   "text": "Flagship models are reserved for hard reasoning, code and long-horizon planning.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states flagship models are reserved for hard reasoning, code and long-horizon planning."
+  },
   "flake": {
    "evidence_quote": "A flake corrupts the loop in four ways.",
    "generated_at": "2026-12-05T02:44:23-05:00",
@@ -29333,6 +29440,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says fold against a task-completion eval checking the right skill loaded or right tool called; folding combines agent pieces."
+  },
+  "fold-boundary": {
+   "evidence_quote": "a per-task audit tied to the fold boundary",
+   "generated_at": "2026-12-10T14:46:58-05:00",
+   "input_hash": "1ff0551465c50b47",
+   "model": "inkling-2-mini",
+   "name": "fold boundary",
+   "prompt_version": "d4",
+   "source_notes": [
+    "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early"
+   ],
+   "text": "The fold boundary is the point where a task no longer fits one window, tied to a per-task audit and a re-run of the test set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties the fold boundary to a per-task audit, folding when a task no longer fits one window, and re-running the test set."
   },
   "forbidden-exposure": {
    "evidence_quote": "0.017 forbidden exposure, 0.983 admissible rate",
@@ -29996,6 +30118,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists fresh-context review among deliberate supervision patterns to counter comprehension debt and maintain supervision quality."
   },
+  "fresh-human-labels": {
+   "evidence_quote": "re-measures it against fresh human labels with chance-corrected agreement",
+   "generated_at": "2026-12-10T14:46:58-05:00",
+   "input_hash": "fec43bec16195dbf",
+   "model": "inkling-2-mini",
+   "name": "fresh human labels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest"
+   ],
+   "text": "Fresh human labels are used to re-measure a calibrated judge with chance-corrected agreement as the eval task drifts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a calibrated judge is re-measured against fresh human labels with chance-corrected agreement as the eval task drifts."
+  },
   "fresh-measurement": {
    "candidate": "Fresh measurement is a method of re-deriving an escalation band from a new measurement whenever the model or traffic changes.",
    "evidence_quote": "the band must be re-derived from a fresh measurement whenever the model or traffic changes",
@@ -30011,6 +30148,21 @@
    "type": "Method",
    "verdict": "wrong",
    "verifier_reason": "Passage says the band is re-derived from a fresh measurement; fresh measurement is the new measurement, not the re-deriving method."
+  },
+  "fresh-perimeter": {
+   "evidence_quote": "treat every compaction window as a fresh perimeter",
+   "generated_at": "2026-12-10T14:46:58-05:00",
+   "input_hash": "89f2afac8664fb34",
+   "model": "inkling-2-mini",
+   "name": "fresh perimeter",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-re-derives-state-at-every-window-boundary"
+   ],
+   "text": "A fresh perimeter is each compaction window, treated as a new boundary where configuration, tools and MCP credentials are re-established rather than assumed to replay.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage treats every compaction window as a fresh perimeter where configuration, tools and MCP credentials are re-established, not assumed to replay."
   },
   "fresh-state-bound-receipts": {
    "evidence_quote": "an admissible receipt carries the command, arguments, working directory, exit code, output digest, and a binding of materialHash/headHash/storyFilesHash/policyHash/commandSetHash",
@@ -30213,6 +30365,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says OpenAI shared findings through the Forum so other developers and public-sector partners could look for similar activity."
   },
+  "frontier-model-judge": {
+   "evidence_quote": "a frontier-model judge scores a stratified 5-10% sample for recalibration and gold-set extension",
+   "generated_at": "2026-12-10T14:47:23-05:00",
+   "input_hash": "1b8bdc0d61efce31",
+   "model": "inkling-2-mini",
+   "name": "frontier-model judge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judge-calibration-meta-evaluation"
+   ],
+   "text": "A frontier-model judge scores a stratified 5-10% sample of production traces for recalibration and gold-set extension.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it scores a stratified 5-10% sample for recalibration and gold-set extension."
+  },
   "frontier-models": {
    "evidence_quote": "Keep a frontier model as the main agent",
    "generated_at": "2026-12-05T07:35:25-05:00",
@@ -30396,6 +30563,21 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "frozen-green-dashboard": {
+   "evidence_quote": "The failure mode is a frozen green dashboard nobody believes.",
+   "generated_at": "2026-12-10T14:47:23-05:00",
+   "input_hash": "1256f4644ba0117d",
+   "model": "inkling-2-mini",
+   "name": "frozen green dashboard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest"
+   ],
+   "text": "A frozen green dashboard is a failure mode where a team keeps a green dashboard while users get worse, so engineers stop looking at it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the failure mode where a frozen set keeps a green dashboard while users worsen and engineers stop looking."
   },
   "frozen-harness": {
    "evidence_quote": "the harness encodes how an action is executed, not what a step does",
@@ -30730,6 +30912,66 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages present it as the comparison point in compaction studies; the added claim about AutoCompact-SFT is directly supported."
+  },
+  "full-method": {
+   "evidence_quote": "the full method retains 37.4% recall, cuts the false-positive rate to 3.9% (close to the base 2.9%), and raises the true-pass rate from 11.2% to 48.6%",
+   "generated_at": "2026-12-10T14:47:23-05:00",
+   "input_hash": "372792fcc6580bf9",
+   "model": "inkling-2-mini",
+   "name": "full method",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
+   ],
+   "text": "The full method is a monitorability post-training approach that, on MBPP, retains 37.4% recall, cuts the false-positive rate to 3.9%, and raises the true-pass rate from 11.2% to 48.6%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties the full method to monitorability post-training and gives the MBPP recall, false-positive, and true-pass figures."
+  },
+  "full-panel": {
+   "evidence_quote": "the best single judge matched or beat the full panel in every condition",
+   "generated_at": "2026-12-10T14:47:23-05:00",
+   "input_hash": "cef391f56ad37885",
+   "model": "inkling-2-mini",
+   "name": "full panel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "nine-correlated-judges-carry-about-two-votes-of-information"
+   ],
+   "text": "A full panel is a multi-judge panel whose correlated errors land it 8-22 percentage points below independent voting, with the best single judge matching or beating it in every condition.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes the full panel as a multi-judge panel below independent voting, with best single judge matching or beating it."
+  },
+  "full-set-accuracy": {
+   "evidence_quote": "coverage at gamma pins full-set accuracy only to an interval as wide as 1 - gamma",
+   "generated_at": "2026-12-10T14:47:57-05:00",
+   "input_hash": "4bf378055deb8c56",
+   "model": "inkling-2-mini",
+   "name": "full-set accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale"
+   ],
+   "text": "Full-set accuracy is the accuracy over the full set, pinned by coverage at gamma only to an interval as wide as 1 - gamma.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states coverage at gamma pins full-set accuracy only to an interval as wide as 1 - gamma."
+  },
+  "full-strong-judging": {
+   "evidence_quote": "strong-evaluating every item, versus 1.0 for full evaluation",
+   "generated_at": "2026-12-10T14:47:57-05:00",
+   "input_hash": "9965381021f8aa42",
+   "model": "inkling-2-mini",
+   "name": "full strong-judging",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+   ],
+   "text": "Full strong-judging is strong-evaluating every item, the full evaluation baseline at cost-fraction 1.0.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage equates full strong-judging with strong-evaluating every item at cost-fraction 1.0, the full evaluation baseline."
   },
   "full-suite": {
    "evidence_quote": "The full suite catches 20 more failures than a basic check suite",
@@ -33543,6 +33785,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the attacks target RAG systems and that attack success varies dramatically by model and corpus."
   },
+  "gradient-masking": {
+   "evidence_quote": "gradient masking keeping the mutual-information gradient on the CoT tokens and the divergence gradient on the output tokens",
+   "generated_at": "2026-12-10T14:47:57-05:00",
+   "input_hash": "7644d126f2e59292",
+   "model": "inkling-2-mini",
+   "name": "gradient masking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monitorability-is-a-trainable-attribute-of-a-policy"
+   ],
+   "text": "Gradient masking is a technique that keeps the mutual-information gradient on chain-of-thought tokens and the divergence gradient on output tokens.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states gradient masking keeps the mutual-information gradient on CoT tokens and the divergence gradient on output tokens."
+  },
   "grading-rules": {
    "evidence_quote": "A benchmark score is only as trustworthy as the instructions and grading rules behind it",
    "generated_at": "2026-12-04T14:34:32-05:00",
@@ -33616,6 +33873,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state GRASP is a query-adaptive graph retrieval framework for multi-hop biomedical QA coordinating edge scoring, termination, and path-level sufficiency."
+  },
+  "greedy-local-search": {
+   "evidence_quote": "A single editable program state turns search into greedy local search",
+   "generated_at": "2026-12-10T14:47:57-05:00",
+   "input_hash": "d0c699ca8563259c",
+   "model": "inkling-2-mini",
+   "name": "greedy local search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery"
+   ],
+   "text": "Greedy local search is a search pattern in which a single editable program state commits improvements and reverts regressions, so the search proceeds from the current best implementation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes greedy local search as committing improvements, reverting regressions, and proceeding from the current best implementation."
   },
   "greedy-pass": {
    "evidence_quote": "not when the system is judged against a single greedy pass",
@@ -33849,6 +34121,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the taxonomy's categories and its use in turning incidents into a balanced dataset."
   },
+  "groundy": {
+   "generated_at": "2026-12-10T14:48:19-05:00",
+   "input_hash": "3dde14375963251e",
+   "model": "inkling-2-mini",
+   "name": "Groundy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "group-level-diversity-metrics": {
    "evidence_quote": "Group-level diversity metrics, not per-agent identity probes, are the drift signal",
    "generated_at": "2026-12-04T16:48:27-05:00",
@@ -33979,6 +34265,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe GUARD as stabilizing recursive self-improvement via pre-execution checklists of atomic binary predicates ranked by paired directional regret."
   },
+  "guard-window-rule": {
+   "evidence_quote": "a guard-window rule combines the two stopping times into a verdict of none, system, or judge",
+   "generated_at": "2026-12-10T14:48:19-05:00",
+   "input_hash": "5e0ead1c870de85c",
+   "model": "inkling-2-mini",
+   "name": "guard-window rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+   ],
+   "text": "A guard-window rule combines two stopping times into a verdict of none, system, or judge.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it combines two stopping times into a verdict of none, system, or judge."
+  },
   "guardrail-models": {
    "evidence_quote": "a separate guardrail model",
    "generated_at": "2026-12-05T02:45:06-05:00",
@@ -34079,6 +34380,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state Gwet's AC2 tracks agreement better than Cohen's kappa or Krippendorff's alpha on skewed score distributions."
   },
+  "hack-recall": {
+   "evidence_quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%",
+   "generated_at": "2026-12-10T14:48:19-05:00",
+   "input_hash": "6f0ecdfbe1d1c193",
+   "model": "inkling-2-mini",
+   "name": "hack recall",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
+   ],
+   "text": "Hack recall is a metric reported as a percentage alongside false-positive rate and true-pass rate in monitorability post-training.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports hack recall as a percentage alongside false-positive rate and true-pass rate in monitorability post-training."
+  },
   "hackbench": {
    "evidence_quote": "HackBench, from Meta AI's RAM team, measures how well LLM monitors detect and localize reward hacking in full autoresearch trajectories.",
    "generated_at": "2026-12-06T02:32:01-05:00",
@@ -34125,22 +34441,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "haiku": {
-   "evidence_quote": "a smaller Haiku flake-verifier subagent polls reruns and filters noise",
-   "generated_at": "2026-12-08T18:24:19-05:00",
-   "input_hash": "b79c0a509b56313b",
+   "evidence_quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A",
+   "generated_at": "2026-12-10T14:45:25-05:00",
+   "input_hash": "67ece1e86ddfacba",
    "model": "inkling-2-mini",
    "name": "Haiku",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agent-harnesses-need-their-ebpf",
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
     "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
     "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
     "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
    ],
-   "text": "Haiku is a smaller, cheaper model used as a verifier or subagent and assigned a low cost multiplier.",
+   "text": "Haiku is a small model used for lightweight work such as formatting, classification, simple Q&A and verification, including polling reruns and filtering noise.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Haiku as a smaller/cheaper model used as verifier/subagent with a low cost multiplier (0.25x)."
+   "verifier_reason": "Passages describe Haiku as a small model for formatting, classification, simple Q&A and verification/polling reruns."
   },
   "haiku-4.5": {
    "evidence_quote": "Haiku 4.5 in the Claude ecosystem",
@@ -34597,6 +34914,20 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passages identify Harness-Bench as a paper evaluating agent harnesses, reporting 274 general tasks and 1,408 scored modules."
+  },
+  "harness-boundary": {
+   "generated_at": "2026-12-10T14:48:19-05:00",
+   "input_hash": "bfb771f6614d5163",
+   "model": "inkling-2-mini",
+   "name": "harness boundary",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "harness-changes": {
    "generated_at": "2026-12-05T03:25:25-05:00",
@@ -35198,6 +35529,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state held-out evaluation tells whether the harness improved, gates deployment, stays inaccessible while layered in-loop checks guide search."
   },
+  "held-out-gain": {
+   "evidence_quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split.",
+   "generated_at": "2026-12-10T14:48:41-05:00",
+   "input_hash": "050a0fb6bf331d05",
+   "model": "inkling-2-mini",
+   "name": "held-out gain",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline"
+   ],
+   "text": "A held-out gain is a gain from an evolved harness that earns trust only once it clears a matched-budget test-time scaling baseline on the same split.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the definition almost verbatim: trust only once the evolved harness clears a matched-budget test-time scaling baseline on the same split."
+  },
   "held-out-golden-set": {
    "evidence_quote": "track evaluator accuracy against a held-out golden set",
    "generated_at": "2026-12-05T08:32:14-05:00",
@@ -35275,6 +35621,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes deployment-gating partition separate from in-loop checks and notes merely inaccessible partitions share task distribution, repos, failure modes."
+  },
+  "held-out-score": {
+   "generated_at": "2026-12-10T14:48:41-05:00",
+   "input_hash": "eeaf0e5f589b3245",
+   "model": "inkling-2-mini",
+   "name": "held-out score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "held-out-scorer": {
    "evidence_quote": "the held-out scorer moves from the driver of adaptation to a post-selection check",
@@ -35424,6 +35784,20 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "helpsteer2": {
+   "generated_at": "2026-12-10T14:48:41-05:00",
+   "input_hash": "d3683d4325f1c653",
+   "model": "inkling-2-mini",
+   "name": "HelpSteer2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+   ],
+   "text": "",
+   "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -36377,6 +36751,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "human-acceptance-review": {
+   "evidence_quote": "each task combines executable evidence with a human acceptance review",
+   "generated_at": "2026-12-10T14:48:41-05:00",
+   "input_hash": "17053e7de869603d",
+   "model": "inkling-2-mini",
+   "name": "human acceptance review",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements"
+   ],
+   "text": "A human acceptance review is the human review component paired with executable evidence in each task.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says each task combines executable evidence with a human acceptance review, matching the proposed definition."
+  },
   "human-agreement": {
    "evidence_quote": "Human agreement on a frozen label set",
    "generated_at": "2026-12-06T05:21:27-05:00",
@@ -36575,6 +36964,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says human feedback rewards can be gamed, e.g. agent fooling human evaluator."
+  },
+  "human-gold-set": {
+   "evidence_quote": "The operating floor is 85-90% agreement with a human gold set.",
+   "generated_at": "2026-12-10T14:49:00-05:00",
+   "input_hash": "f814466f5636dd50",
+   "model": "inkling-2-mini",
+   "name": "Human gold set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judge-calibration-meta-evaluation"
+   ],
+   "text": "A human gold set is a reference set of human labels used to measure agreement with a judge model.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage frames it as the reference for agreement with a judge model; human labels/agreement are implied."
   },
   "human-in-the-loop-loop": {
    "evidence_quote": "a weekly human-in-the-loop loop that samples about 300 generated explanations",
@@ -36796,6 +37200,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state the human panel is an eval signal measuring whether humans see a difference on a weekly production sample."
+  },
+  "human-ratings": {
+   "evidence_quote": "the scale has been calibrated against human ratings",
+   "generated_at": "2026-12-10T14:49:00-05:00",
+   "input_hash": "4be496e908a54d25",
+   "model": "inkling-2-mini",
+   "name": "human ratings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship"
+   ],
+   "text": "Human ratings are human-provided scores used to calibrate an LLM judge's scale.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says judge scale is calibrated against human ratings and discusses human-scale misalignment."
   },
   "human-reference": {
    "evidence_quote": "measure agreement with a human reference",
@@ -37033,6 +37452,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says it re-ranks by exact term overlap, which the gradient-guided optimizer cannot control."
+  },
+  "hybrid-recompilation": {
+   "evidence_quote": "the hybrid keeps high-authority sources event-driven, everything else on a schedule, and adds a continuous staleness check",
+   "generated_at": "2026-12-10T14:49:00-05:00",
+   "input_hash": "807a017af7fe9ed5",
+   "model": "inkling-2-mini",
+   "name": "Hybrid recompilation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rag-is-read-only-memory"
+   ],
+   "text": "Hybrid recompilation is a recompilation strategy that keeps high-authority sources event-driven, schedules the rest, and adds a continuous staleness check.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly describes hybrid recompilation as event-driven high-authority sources, scheduled rest, plus continuous staleness check."
   },
   "hybrid-retrieval": {
    "evidence_quote": "BM25 plus vector, RRF fusion, optional cross-encoder reranking",
@@ -37573,6 +38007,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage contrasts prompts/imperative steps telling an agent what to do with a checkable goal defining the end state."
   },
+  "importance-weighting": {
+   "evidence_quote": "importance-weighted approaches came in near-random because LLM output policies have near-zero overlap",
+   "generated_at": "2026-12-10T14:49:00-05:00",
+   "input_hash": "7aa4f5e9e844d3c5",
+   "model": "inkling-2-mini",
+   "name": "importance weighting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrating-llm-judges-to-business-value-cimo-labs"
+   ],
+   "text": "Importance weighting is a weighting approach for judge ranking that came in near-random when LLM output policies have near-zero overlap.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as an importance-weighted approach for judge ranking and reports near-random performance under near-zero policy overlap."
+  },
   "impossiblebench": {
    "generated_at": "2026-12-05T10:29:19-05:00",
    "input_hash": "1ce0118dd4932ade",
@@ -37840,6 +38289,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states incorrect verification marks runs that will not recover."
   },
+  "incremental-document-additions": {
+   "evidence_quote": "Incremental document additions are the most dangerous corpus update.",
+   "generated_at": "2026-12-10T14:49:29-05:00",
+   "input_hash": "e5f378139a0df58b",
+   "model": "inkling-2-mini",
+   "name": "incremental document additions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks"
+   ],
+   "text": "Incremental document additions are corpus updates that add or update documents and displace the documents an eval queries depended on, so queries can match multiple conflicting candidates and results may no longer be comparable to the original baseline.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes corpus updates that displace depended-on documents, causing conflicting matches and incomparable results."
+  },
   "independence": {
    "evidence_quote": "Independence is a property of the reachable surface, not of the prompt, the model class, or the harness.",
    "generated_at": "2026-12-07T01:24:00-05:00",
@@ -38054,6 +38518,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state the supervisor pattern keeps independent scratchpads, with agents appending only final responses to a global scratchpad, keeping coordination free while the record stays clean."
   },
+  "independent-test-reference-authoring": {
+   "evidence_quote": "independent Test/Reference authoring",
+   "generated_at": "2026-12-10T14:49:29-05:00",
+   "input_hash": "6f19d5102ee8f95e",
+   "model": "inkling-2-mini",
+   "name": "independent Test/Reference authoring",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements"
+   ],
+   "text": "Independent Test/Reference authoring is a method used in benchmark tasks, alongside executable evidence and human acceptance review, for authoring tests and references independently.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage places independent Test/Reference authoring alongside executable evidence and human acceptance review in benchmark tasks."
+  },
   "independent-vendor-review": {
    "evidence_quote": "independent-vendor review catches defects the author's own green tests miss",
    "generated_at": "2026-12-05T09:31:25-05:00",
@@ -38115,6 +38594,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages compare panel accuracy against independent voting, with panel falling 8-22 points short."
+  },
+  "index": {
+   "evidence_quote": "A frozen eval is only valid against the index it was written against",
+   "generated_at": "2026-12-10T14:49:29-05:00",
+   "input_hash": "834eac364fa4b8f1",
+   "model": "inkling-2-mini",
+   "name": "index",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against"
+   ],
+   "text": "An index is the corpus state a frozen eval was written against; once the corpus moves, the eval measures something other than what it was built to test.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines the index as the state a frozen eval was written against; corpus movement invalidates it."
   },
   "index.md": {
    "evidence_quote": "index.md avoids embedding-based RAG at moderate scale.",
@@ -38740,6 +39234,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states intent drift is a change in the agent's goals visible only in correlated action chains (tool invocation -> data access -> external egress)."
+  },
+  "intent-drift-noise": {
+   "evidence_quote": "Intent Drift Noise: Why session-level intent drift falls apart in production",
+   "generated_at": "2026-12-10T14:49:29-05:00",
+   "input_hash": "6015d1794644dc7d",
+   "model": "inkling-2-mini",
+   "name": "Intent Drift Noise",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold"
+   ],
+   "text": "Intent Drift Noise is a note/paper about why session-level intent drift falls apart in production.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage title identifies it as a note on why session-level intent drift falls apart in production."
   },
   "intentional-learning-stance": {
    "evidence_quote": "Deploy AI with an intentional-learning stance: let it handle repetitive calls, reserve new-skill work for error-encounter with verification questions",
@@ -45046,6 +45555,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says CORTEX uses max-pooling token scores for answer-level aggregation, competitive but not best-in-class."
+  },
+  "max-step-limits": {
+   "evidence_quote": "Hard max-step and max-tool-call ceilings prevent catastrophic runaway",
+   "generated_at": "2026-12-10T14:46:15-05:00",
+   "input_hash": "d3053ceb7e1dd8ee",
+   "model": "inkling-2-mini",
+   "name": "Max-step limits",
+   "prompt_version": "d4",
+   "source_notes": [
+    "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
+   ],
+   "text": "Max-step limits are hard ceilings on iterations and tool calls that stop catastrophic runaway, complementing token budgets.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages define max-step limits as catastrophic-stop ceilings on iterations/tool calls, complementing token budgets."
   },
   "max_failures": {
    "evidence_quote": "stops after MAX_FAILURES consecutive failures",
@@ -61431,20 +61956,22 @@
    "verifier_reason": "Passages link red-teaming to probing misalignment-relevant behavior and to testing infrastructure weaknesses with frontier-model agent teams."
   },
   "redis": {
-   "evidence_quote": "hierarchical state storage (Redis, PostgreSQL) in real time preserve fidelity without violating budgets",
-   "generated_at": "2026-12-06T02:33:41-05:00",
-   "input_hash": "40bf642b1796665f",
+   "evidence_quote": "Hard token limits per handoff boundary plus hierarchical state storage (Redis, PostgreSQL) in real time preserve fidelity without violating budgets",
+   "generated_at": "2026-12-10T14:45:25-05:00",
+   "input_hash": "b15222eeaeeb1b95",
    "model": "inkling-2-mini",
    "name": "Redis",
    "prompt_version": "d4",
    "source_notes": [
+    "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
     "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
     "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts"
    ],
-   "text": "Redis is a tool used for hierarchical state storage in real time, helping preserve fidelity and prevent multi-agent failures.",
+   "text": "Redis is a state-storage tool used for counters and hierarchical state storage, including atomic reserve-before-spend budget reservations and real-time handoff state.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Redis as hierarchical state storage in real time preserving fidelity and preventing multi-agent failures."
+   "verifier_reason": "Passages cite Redis for counters, atomic reserve-before-spend, and real-time hierarchical state storage."
   },
   "redpajama-data-1t": {
    "evidence_quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
@@ -76117,18 +76644,20 @@
    "verifier_reason": "Passage equates the token bill with reporting token spend and says cost per accepted unit of work should replace it."
   },
   "token-budget": {
-   "generated_at": "2026-12-05T01:45:21-05:00",
-   "input_hash": "6bf8f72adbd0a234",
+   "evidence_quote": "Max-step limits are the catastrophic-stop, token budgets are the proportional-stop.",
+   "generated_at": "2026-12-10T14:46:15-05:00",
+   "input_hash": "6f196cb30034db3c",
    "model": "inkling-2-mini",
    "name": "token budget",
    "prompt_version": "d4",
    "source_notes": [
+    "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
     "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token"
    ],
-   "text": "",
+   "text": "A token budget is a cap on token spend that stops gradual overspend; failed tool calls burn it.",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe token budgets as proportional-stop caps stopping gradual overspend; failed tool calls burn the budget."
   },
   "token-budgeting": {
    "evidence_quote": "Context truncation is the top failure mode and needs token budgeting.",
@@ -83039,5 +83568,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T13:50:21-05:00"
+ "updated_at": "2026-12-10T14:50:12-05:00"
 }

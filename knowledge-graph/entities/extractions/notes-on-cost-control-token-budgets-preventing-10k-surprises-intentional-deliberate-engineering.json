@@ -1,0 +1,135 @@
+{
+ "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0448edf81314bad2",
+ "extracted_at": "2026-12-10T14:20:58-05:00",
+ "prompt_tokens": 1747,
+ "completion_tokens": 4529,
+ "reasoning_tokens": 3573,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 298.4,
+ "completion_tokens_all": 16529,
+ "entities": [
+  {
+   "name": "Budgets",
+   "type": "Concept",
+   "quote": "Budgets cap spend and circuit breakers cap time."
+  },
+  {
+   "name": "circuit breakers",
+   "type": "Concept",
+   "quote": "Budgets cap spend and circuit breakers cap time."
+  },
+  {
+   "name": "Max-step limits",
+   "type": "Concept",
+   "quote": "Max-step limits are the catastrophic-stop; budgets are the proportional-stop."
+  },
+  {
+   "name": "atomic reserve-before-spend",
+   "type": "Method",
+   "quote": "The fix is atomic reserve-before-spend, via INCRBY against Redis or a durable execution framework's state"
+  },
+  {
+   "name": "Redis",
+   "type": "Tool",
+   "quote": "The fix is atomic reserve-before-spend, via INCRBY against Redis or a durable execution framework's state"
+  },
+  {
+   "name": "pricing",
+   "type": "Concept",
+   "quote": "Production code should load pricing from a billing-API source of truth at startup and refresh hourly"
+  },
+  {
+   "name": "billing-API",
+   "type": "Tool",
+   "quote": "Production code should load pricing from a billing-API source of truth at startup and refresh hourly"
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A; flagship models reserve for hard reasoning, code and long-horizon planning."
+  },
+  {
+   "name": "flagship models",
+   "type": "Tool",
+   "quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A; flagship models reserve for hard reasoning, code and long-horizon planning."
+  },
+  {
+   "name": "Loop detection",
+   "type": "Concept",
+   "quote": "Loop detection works via max iterations, same-action repeats, progress tracking and wall-clock limits."
+  },
+  {
+   "name": "max iterations",
+   "type": "Concept",
+   "quote": "Loop detection works via max iterations, same-action repeats, progress tracking and wall-clock limits."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Budgets",
+   "relation": "contrasts_with",
+   "target": "circuit breakers",
+   "quote": "Budgets cap spend and circuit breakers cap time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets budgets (spend cap) against circuit breakers (time cap)."
+  },
+  {
+   "source": "Max-step limits",
+   "relation": "contrasts_with",
+   "target": "Budgets",
+   "quote": "Max-step limits are the catastrophic-stop; budgets are the proportional-stop.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts catastrophic-stop max-step limits with proportional-stop budgets."
+  },
+  {
+   "source": "atomic reserve-before-spend",
+   "relation": "uses",
+   "target": "Redis",
+   "quote": "The fix is atomic reserve-before-spend, via INCRBY against Redis or a durable execution framework's state",
+   "verifier": "supported",
+   "verifier_reason": "Quote says atomic reserve-before-spend is via INCRBY against Redis.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "pricing",
+   "relation": "depends_on",
+   "target": "billing-API",
+   "quote": "Production code should load pricing from a billing-API source of truth at startup and refresh hourly",
+   "verifier": "supported",
+   "verifier_reason": "Quote says pricing should be loaded from a billing-API source of truth."
+  },
+  {
+   "source": "Haiku",
+   "relation": "contrasts_with",
+   "target": "flagship models",
+   "quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A; flagship models reserve for hard reasoning, code and long-horizon planning.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts small Haiku/Mini-class models with flagship models."
+  },
+  {
+   "source": "Loop detection",
+   "relation": "uses",
+   "target": "max iterations",
+   "quote": "Loop detection works via max iterations, same-action repeats, progress tracking and wall-clock limits.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says loop detection works via max iterations.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

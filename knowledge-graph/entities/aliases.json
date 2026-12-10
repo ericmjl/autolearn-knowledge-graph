@@ -10276,7 +10276,9 @@
   "budget": {
    "name": "budget",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Budgets"
+   ],
    "status": "auto"
   },
   "stop-contract": {
@@ -13142,7 +13144,9 @@
   "token-budget": {
    "name": "token budget",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "token budgets"
+   ],
    "status": "auto"
   },
   "agentic-systems": {
@@ -13247,7 +13251,8 @@
    "name": "Circuit breaker",
    "type": "Concept",
    "aliases": [
-    "Circuit breakers"
+    "Circuit breakers",
+    "circuit breakers"
    ],
    "status": "auto"
   },
@@ -34058,6 +34063,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "reserve-before-you-spend": {
+   "name": "reserve before you spend",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fan-out-burst": {
+   "name": "fan-out burst",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "boundary-ceiling": {
+   "name": "boundary ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "atomic-counter": {
+   "name": "atomic counter",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "durable-execution-framework": {
+   "name": "durable execution framework",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-task-token-budget": {
+   "name": "per-task token budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "max-step-limits": {
+   "name": "Max-step limits",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rate-of-change": {
+   "name": "rate-of-change",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-number": {
+   "name": "stale number",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "atomic-reserve-before-spend": {
+   "name": "atomic reserve-before-spend",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pricing": {
+   "name": "pricing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "billing-api": {
+   "name": "billing-API",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flagship-models": {
+   "name": "flagship models",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loop-detection": {
+   "name": "Loop detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "max-iterations": {
+   "name": "max iterations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -49183,6 +49278,46 @@
    "string": 0.706,
    "cosine": 0.877,
    "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-task token budget",
+   "b": "token budget",
+   "b_id": "token-budget",
+   "string": 0.727,
+   "cosine": 0.867,
+   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "atomic reserve-before-spend",
+   "b": "reserve before you spend",
+   "b_id": "reserve-before-you-spend",
+   "string": 0.784,
+   "cosine": 0.877,
+   "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Loop detection",
+   "b": "loop-trap detection",
+   "b_id": "loop-trap-detection",
+   "string": 0.848,
+   "cosine": 0.893,
+   "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "max iterations",
+   "b": "prompt iteration",
+   "b_id": "prompt-iteration",
+   "string": 0.759,
+   "cosine": 0.751,
+   "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
