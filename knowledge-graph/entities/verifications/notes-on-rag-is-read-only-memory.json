@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-rag-is-read-only-memory",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1083,
+ "completion_tokens": 1239,
+ "reasoning_tokens": 985,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.2,
+ "completion_tokens_all": 1239,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compiled LLM wiki",
+   "relation": "improves_on",
+   "target": "RAG",
+   "verdict": "supported",
+   "reason": "Quote contrasts RAG's repeated rediscovery with compiled wiki's once-compiled, kept-current knowledge."
+  },
+  {
+   "id": 1,
+   "source": "personal wiki",
+   "relation": "proposed_by",
+   "target": "Karpathy",
+   "verdict": "co_mention",
+   "reason": "Quote names Karpathy with the personal wiki but does not say he introduced it."
+  },
+  {
+   "id": 2,
+   "source": "compilation",
+   "relation": "contrasts_with",
+   "target": "fine-tuning",
+   "verdict": "supported",
+   "reason": "Quote explicitly says compilation contrasts with fine-tuning."
+  },
+  {
+   "id": 3,
+   "source": "compilation",
+   "relation": "contrasts_with",
+   "target": "Retrieval",
+   "verdict": "supported",
+   "reason": "Quote contrasts compilation-time contradiction detection with retrieval-time failure."
+  },
+  {
+   "id": 4,
+   "source": "compilation",
+   "relation": "depends_on",
+   "target": "Proposition-level provenance",
+   "verdict": "supported",
+   "reason": "Quote says claim-level recompilation requires proposition-level provenance."
+  },
+  {
+   "id": 5,
+   "source": "compiler",
+   "relation": "uses",
+   "target": "rankings",
+   "verdict": "wrong_type",
+   "reason": "Quote says compiler needs rankings, indicating dependence rather than active use."
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "note": "notes-on-rag-is-read-only-memory",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "1a0a3cf7e4c9d661",
+ "extracted_at": "2026-12-10T00:38:44-05:00",
+ "seconds": 931.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 8376,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "RAG",
+   "type": "Concept",
+   "quote": "Notes on: RAG Is Read-Only Memory"
+  },
+  {
+   "name": "RAG Is Read-Only Memory",
+   "type": "Paper",
+   "quote": "# Notes on: RAG Is Read-Only Memory"
+  },
+  {
+   "name": "compiled LLM wiki",
+   "type": "Concept",
+   "quote": "a compiled LLM wiki keeps raw sources immutable and maintains compiled pages with the LLM"
+  },
+  {
+   "name": "personal wiki",
+   "type": "Concept",
+   "quote": "It extends the personal wiki (Karpathy) to the enterprise scale"
+  },
+  {
+   "name": "Karpathy",
+   "type": "Person",
+   "quote": "It extends the personal wiki (Karpathy) to the enterprise scale"
+  },
+  {
+   "name": "compilation",
+   "type": "Concept",
+   "quote": "It also contrasts compilation with fine-tuning, which locks knowledge into the model"
+  },
+  {
+   "name": "fine-tuning",
+   "type": "Method",
+   "quote": "It also contrasts compilation with fine-tuning, which locks knowledge into the model and cannot update without retraining"
+  },
+  {
+   "name": "Data Bill of Materials",
+   "type": "Concept",
+   "quote": "proposition-level provenance like a Data Bill of Materials"
+  },
+  {
+   "name": "freshness SLO",
+   "type": "Metric",
+   "quote": "hybrid with a staleness check against a freshness SLO"
+  },
+  {
+   "name": "Retrieval",
+   "type": "Concept",
+   "quote": "Compilation notices contradictions between new data and existing knowledge during compilation, not during retrieval"
+  },
+  {
+   "name": "Drift",
+   "type": "Concept",
+   "quote": "Drift becomes visible at write time."
+  },
+  {
+   "name": "Hybrid recompilation",
+   "type": "Method",
+   "quote": "Hybrid recompilation is the production answer."
+  },
+  {
+   "name": "Proposition-level provenance",
+   "type": "Concept",
+   "quote": "which requires proposition-level provenance that tracks which raw sources produced which claims"
+  },
+  {
+   "name": "SLSA-style attestations",
+   "type": "Concept",
+   "quote": "SLSA-style attestations applied to data"
+  },
+  {
+   "name": "compiler",
+   "type": "Tool",
+   "quote": "The compiler must live where the data lives"
+  },
+  {
+   "name": "rankings",
+   "type": "Concept",
+   "quote": "the compiler needs explicit rankings so that when sources conflict it knows which one wins"
+  }
+ ],
+ "relations": [
+  {
+   "source": "compiled LLM wiki",
+   "relation": "improves_on",
+   "target": "RAG",
+   "quote": "RAG rediscovers knowledge from scratch on every query with no accumulation, while a compiled LLM wiki keeps raw sources immutable and maintains compiled pages with the LLM, so knowledge is compiled once and kept current",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts RAG's repeated rediscovery with compiled wiki's once-compiled, kept-current knowledge."
+  },
+  {
+   "source": "compilation",
+   "relation": "contrasts_with",
+   "target": "fine-tuning",
+   "quote": "It also contrasts compilation with fine-tuning, which locks knowledge into the model and cannot update without retraining",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says compilation contrasts with fine-tuning."
+  },
+  {
+   "source": "compilation",
+   "relation": "contrasts_with",
+   "target": "Retrieval",
+   "quote": "Compilation notices contradictions between new data and existing knowledge during compilation, not during retrieval, so drift surfaces at write time instead of failing silently at read time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts compilation-time contradiction detection with retrieval-time failure."
+  },
+  {
+   "source": "compilation",
+   "relation": "depends_on",
+   "target": "Proposition-level provenance",
+   "quote": "compilation must work at claim level: when source X changes, only pages citing X recompile, plus pages backlinking to them, which requires proposition-level provenance",
+   "verifier": "supported",
+   "verifier_reason": "Quote says claim-level recompilation requires proposition-level provenance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "personal wiki",
+   "relation": "proposed_by",
+   "target": "Karpathy",
+   "quote": "It extends the personal wiki (Karpathy) to the enterprise scale",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names Karpathy with the personal wiki but does not say he introduced it."
+  },
+  {
+   "source": "compiler",
+   "relation": "uses",
+   "target": "rankings",
+   "quote": "the compiler needs explicit rankings so that when sources conflict it knows which one wins",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says compiler needs rankings, indicating dependence rather than active use."
+  }
+ ]
+}

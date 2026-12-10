@@ -1,0 +1,54 @@
+{
+ "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1067,
+ "completion_tokens": 1279,
+ "reasoning_tokens": 1079,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 60.0,
+ "completion_tokens_all": 1279,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compiled wiki",
+   "relation": "uses",
+   "target": "compilation",
+   "verdict": "supported",
+   "reason": "Quote says compiled wiki stays current by recompiling claims."
+  },
+  {
+   "id": 1,
+   "source": "compilation",
+   "relation": "contrasts_with",
+   "target": "fine-tuning",
+   "verdict": "supported",
+   "reason": "Fine-tuning is contrasted with compilation as alternatives."
+  },
+  {
+   "id": 2,
+   "source": "compilation",
+   "relation": "uses",
+   "target": "authority graph",
+   "verdict": "co_mention",
+   "reason": "Compilation carries the authority graph; not clearly uses it."
+  },
+  {
+   "id": 3,
+   "source": "claim-level provenance",
+   "relation": "depends_on",
+   "target": "compilation",
+   "verdict": "co_mention",
+   "reason": "Provenance is recorded at compilation time, not shown to depend on it."
+  },
+  {
+   "id": 4,
+   "source": "stratified authority",
+   "relation": "depends_on",
+   "target": "explicit rankings",
+   "verdict": "co_mention",
+   "reason": "Compiler needs rankings when sources carry stratified authority."
+  }
+ ]
+}

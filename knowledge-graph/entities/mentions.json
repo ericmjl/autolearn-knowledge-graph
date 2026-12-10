@@ -486,6 +486,96 @@
   "how": "alias"
  },
  {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "compiled wiki",
+  "type": "Concept",
+  "quote": "A compiled wiki stays current by recompiling the claims whose sources changed",
+  "id": "compiled-wiki",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "compilation",
+  "type": "Method",
+  "quote": "so the compilation step reads, synthesizes, and integrates new information into a standing structure",
+  "id": "compilation",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "fine-tuning",
+  "type": "Method",
+  "quote": "Fine-tuning locks current facts into the model and cannot update without retraining",
+  "id": "fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "authority graph",
+  "type": "Concept",
+  "quote": "pair it with compilation, which carries current facts and the authority graph",
+  "id": "authority-graph",
+  "how": "new"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "claim-level provenance",
+  "type": "Concept",
+  "quote": "The write-time visibility needs claim-level provenance.",
+  "id": "claim-level-provenance",
+  "how": "new"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "Data Bill of Materials",
+  "type": "Concept",
+  "quote": "like a Data Bill of Materials for data",
+  "id": "data-bill-of-materials",
+  "how": "new"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "freshness SLO",
+  "type": "Metric",
+  "quote": "a continuous check flags anything that drifts past its freshness SLO",
+  "id": "freshness-slo",
+  "how": "new"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "stratified authority",
+  "type": "Concept",
+  "quote": "When sources carry stratified authority, the compiler needs explicit rankings",
+  "id": "stratified-authority",
+  "how": "new"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "explicit rankings",
+  "type": "Concept",
+  "quote": "the compiler needs explicit rankings so that a page records both the winning claim and the losing one",
+  "id": "explicit-rankings",
+  "how": "new"
+ },
+ {
+  "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+  "kind": "evergreen",
+  "surface": "RAG",
+  "type": "Method",
+  "quote": "the wiki moves RAG's per-query work into a one-time ingest and maintenance pass",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
   "note": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
   "kind": "evergreen",
   "surface": "failure-mode taxonomy",
@@ -17340,7 +17430,7 @@
   "type": "Concept",
   "quote": "Judge recalibration runs on named alarms and a pinned rollback, not on meetings.",
   "id": "judge-recalibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
@@ -17349,7 +17439,7 @@
   "type": "Concept",
   "quote": "A rolling seven-day window of judge-vs-gold agreement measured with Cohen's kappa below 0.85 pages on-call",
   "id": "judge-vs-gold-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
@@ -17367,7 +17457,7 @@
   "type": "Tool",
   "quote": "a cheap judge (Prometheus 2 class, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every trace",
   "id": "prometheus-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
@@ -17376,7 +17466,7 @@
   "type": "Concept",
   "quote": "the divergence alarm catches meta-evaluation collapse, where judge and gold set drift together",
   "id": "meta-evaluation-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
@@ -17385,7 +17475,7 @@
   "type": "Concept",
   "quote": "the kappa floor catches classical judge-model regressions",
   "id": "judge-model-regressions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
@@ -17394,7 +17484,7 @@
   "type": "Concept",
   "quote": "both alarms carry a pinned rollback target",
   "id": "pinned-rollback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
@@ -39660,7 +39750,7 @@
   "type": "Concept",
   "quote": "Notes on: Judge Calibration & Meta-Evaluation",
   "id": "judge-calibration-meta-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39696,7 +39786,7 @@
   "type": "Concept",
   "quote": "a monthly recalibration cadence",
   "id": "monthly-recalibration-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39714,7 +39804,7 @@
   "type": "Concept",
   "quote": "named alarms for judge drift and score-vs-complaints divergence",
   "id": "score-vs-complaints-divergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39723,7 +39813,7 @@
   "type": "Concept",
   "quote": "a pinned rollback configuration",
   "id": "pinned-rollback-configuration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39732,7 +39822,7 @@
   "type": "Concept",
   "quote": "the gold set, the floor, the cadence, the alarms, and the separation of owners are the five commitments",
   "id": "five-commitments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39750,7 +39840,7 @@
   "type": "Concept",
   "quote": "The operating floor is 85-90% agreement with a human gold set.",
   "id": "operating-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39768,7 +39858,7 @@
   "type": "Metric",
   "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy.",
   "id": "class-balanced-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39786,7 +39876,7 @@
   "type": "Dataset",
   "quote": "The operating floor is 85-90% agreement with a human gold set.",
   "id": "human-gold-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39795,7 +39885,7 @@
   "type": "Method",
   "quote": "A monthly cadence catches vendor-side model updates and prompt drift before they compound at roughly twelve rounds per year, and weekly recalibration costs four times as much for little benefit.",
   "id": "weekly-recalibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39831,7 +39921,7 @@
   "type": "Concept",
   "quote": "A two-judge pipeline splits cheap drift monitoring from expensive diagnosis.",
   "id": "two-judge-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39849,7 +39939,7 @@
   "type": "Concept",
   "quote": "while a frontier-model judge scores a stratified 5-10% sample for recalibration and gold-set extension",
   "id": "frontier-model-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39858,7 +39948,7 @@
   "type": "Concept",
   "quote": "Agreement-below-floor: rolling seven-day judge-vs-gold agreement under 0.85 pages on-call and blocks any eval-gated deployment.",
   "id": "agreement-below-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39867,7 +39957,7 @@
   "type": "Concept",
   "quote": "Score-drift-against-complaints: a rolling 14-day window where the eval score trend and the user complaint trend diverge by more than 15% in either direction pages and opens a recalibration.",
   "id": "score-drift-against-complaints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39894,7 +39984,7 @@
   "type": "Tool",
   "quote": "RubricEval gives per-dimension breakdowns",
   "id": "rubriceval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39903,7 +39993,7 @@
   "type": "Concept",
   "quote": "Rollback targets a pinned judge configuration, not a status quo.",
   "id": "pinned-judge-configuration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judge-calibration-meta-evaluation",
@@ -39912,7 +40002,7 @@
   "type": "Dataset",
   "quote": "JudgeBench measures raw discriminative ability on known preference pairs",
   "id": "known-preference-pairs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
@@ -48958,6 +49048,150 @@
   "quote": "versus naive RAG at 31.3 F1 / 25.4 EM",
   "id": "naive-rag",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "RAG",
+  "type": "Concept",
+  "quote": "Notes on: RAG Is Read-Only Memory",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "RAG Is Read-Only Memory",
+  "type": "Paper",
+  "quote": "# Notes on: RAG Is Read-Only Memory",
+  "id": "rag-is-read-only-memory",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "compiled LLM wiki",
+  "type": "Concept",
+  "quote": "a compiled LLM wiki keeps raw sources immutable and maintains compiled pages with the LLM",
+  "id": "compiled-llm-wiki",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "personal wiki",
+  "type": "Concept",
+  "quote": "It extends the personal wiki (Karpathy) to the enterprise scale",
+  "id": "personal-wiki",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "Karpathy",
+  "type": "Person",
+  "quote": "It extends the personal wiki (Karpathy) to the enterprise scale",
+  "id": "karpathy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "compilation",
+  "type": "Concept",
+  "quote": "It also contrasts compilation with fine-tuning, which locks knowledge into the model",
+  "id": "compilation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "fine-tuning",
+  "type": "Method",
+  "quote": "It also contrasts compilation with fine-tuning, which locks knowledge into the model and cannot update without retraining",
+  "id": "fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "Data Bill of Materials",
+  "type": "Concept",
+  "quote": "proposition-level provenance like a Data Bill of Materials",
+  "id": "data-bill-of-materials",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "freshness SLO",
+  "type": "Metric",
+  "quote": "hybrid with a staleness check against a freshness SLO",
+  "id": "freshness-slo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "Retrieval",
+  "type": "Concept",
+  "quote": "Compilation notices contradictions between new data and existing knowledge during compilation, not during retrieval",
+  "id": "retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "Drift",
+  "type": "Concept",
+  "quote": "Drift becomes visible at write time.",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "Hybrid recompilation",
+  "type": "Method",
+  "quote": "Hybrid recompilation is the production answer.",
+  "id": "hybrid-recompilation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "Proposition-level provenance",
+  "type": "Concept",
+  "quote": "which requires proposition-level provenance that tracks which raw sources produced which claims",
+  "id": "proposition-level-provenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "SLSA-style attestations",
+  "type": "Concept",
+  "quote": "SLSA-style attestations applied to data",
+  "id": "slsa-style-attestations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "compiler",
+  "type": "Tool",
+  "quote": "The compiler must live where the data lives",
+  "id": "compiler",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rag-is-read-only-memory",
+  "kind": "source-note",
+  "surface": "rankings",
+  "type": "Concept",
+  "quote": "the compiler needs explicit rankings so that when sources conflict it knows which one wins",
+  "id": "rankings",
+  "how": "new"
  },
  {
   "note": "notes-on-rag-wikipedia",

@@ -1,0 +1,121 @@
+{
+ "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0773a5bd4f72f01d",
+ "extracted_at": "2026-12-10T00:34:29-05:00",
+ "prompt_tokens": 1504,
+ "completion_tokens": 8550,
+ "reasoning_tokens": 7722,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 679.4,
+ "completion_tokens_all": 20550,
+ "entities": [
+  {
+   "name": "compiled wiki",
+   "type": "Concept",
+   "quote": "A compiled wiki stays current by recompiling the claims whose sources changed"
+  },
+  {
+   "name": "compilation",
+   "type": "Method",
+   "quote": "so the compilation step reads, synthesizes, and integrates new information into a standing structure"
+  },
+  {
+   "name": "fine-tuning",
+   "type": "Method",
+   "quote": "Fine-tuning locks current facts into the model and cannot update without retraining"
+  },
+  {
+   "name": "authority graph",
+   "type": "Concept",
+   "quote": "pair it with compilation, which carries current facts and the authority graph"
+  },
+  {
+   "name": "claim-level provenance",
+   "type": "Concept",
+   "quote": "The write-time visibility needs claim-level provenance."
+  },
+  {
+   "name": "Data Bill of Materials",
+   "type": "Concept",
+   "quote": "like a Data Bill of Materials for data"
+  },
+  {
+   "name": "freshness SLO",
+   "type": "Metric",
+   "quote": "a continuous check flags anything that drifts past its freshness SLO"
+  },
+  {
+   "name": "stratified authority",
+   "type": "Concept",
+   "quote": "When sources carry stratified authority, the compiler needs explicit rankings"
+  },
+  {
+   "name": "explicit rankings",
+   "type": "Concept",
+   "quote": "the compiler needs explicit rankings so that a page records both the winning claim and the losing one"
+  },
+  {
+   "name": "RAG",
+   "type": "Method",
+   "quote": "the wiki moves RAG's per-query work into a one-time ingest and maintenance pass"
+  }
+ ],
+ "relations": [
+  {
+   "source": "compiled wiki",
+   "relation": "uses",
+   "target": "compilation",
+   "quote": "A compiled wiki stays current by recompiling the claims whose sources changed, not the whole corpus. Raw sources stay immutable inputs and the wiki pages stay derived outputs, so the compilation step reads, synthesizes, and integrates new information into a standing structure rather than re-deriving it on every query.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says compiled wiki stays current by recompiling claims.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "compilation",
+   "relation": "contrasts_with",
+   "target": "fine-tuning",
+   "quote": "Fine-tuning locks current facts into the model and cannot update without retraining; pair it with compilation, which carries current facts and the authority graph",
+   "verifier": "supported",
+   "verifier_reason": "Fine-tuning is contrasted with compilation as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "compilation",
+   "relation": "uses",
+   "target": "authority graph",
+   "quote": "pair it with compilation, which carries current facts and the authority graph",
+   "verifier": "co_mention",
+   "verifier_reason": "Compilation carries the authority graph; not clearly uses it."
+  },
+  {
+   "source": "claim-level provenance",
+   "relation": "depends_on",
+   "target": "compilation",
+   "quote": "The write-time visibility needs claim-level provenance. According to the new source, every proposition should record which source files produced it and their content hashes at compilation time",
+   "verifier": "co_mention",
+   "verifier_reason": "Provenance is recorded at compilation time, not shown to depend on it."
+  },
+  {
+   "source": "stratified authority",
+   "relation": "depends_on",
+   "target": "explicit rankings",
+   "quote": "When sources carry stratified authority, the compiler needs explicit rankings so that a page records both the winning claim and the losing one",
+   "verifier": "co_mention",
+   "verifier_reason": "Compiler needs rankings when sources carry stratified authority."
+  }
+ ]
+}

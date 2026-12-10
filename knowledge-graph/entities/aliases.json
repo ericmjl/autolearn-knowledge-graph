@@ -33035,6 +33035,90 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "authority-graph": {
+   "name": "authority graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claim-level-provenance": {
+   "name": "claim-level provenance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "data-bill-of-materials": {
+   "name": "Data Bill of Materials",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "freshness-slo": {
+   "name": "freshness SLO",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stratified-authority": {
+   "name": "stratified authority",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "explicit-rankings": {
+   "name": "explicit rankings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-is-read-only-memory": {
+   "name": "RAG Is Read-Only Memory",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compiled-llm-wiki": {
+   "name": "compiled LLM wiki",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "personal-wiki": {
+   "name": "personal wiki",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hybrid-recompilation": {
+   "name": "Hybrid recompilation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proposition-level-provenance": {
+   "name": "Proposition-level provenance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slsa-style-attestations": {
+   "name": "SLSA-style attestations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compiler": {
+   "name": "compiler",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rankings": {
+   "name": "rankings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -47540,6 +47624,56 @@
    "string": 0.764,
    "cosine": 0.758,
    "note": "notes-on-judge-calibration-meta-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authority graph",
+   "b": "authority signals",
+   "b_id": "authority-signals",
+   "string": 0.774,
+   "cosine": 0.764,
+   "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "claim-level provenance",
+   "b": "code-level provenance checks",
+   "b_id": "code-level-provenance-checks",
+   "string": 0.735,
+   "cosine": 0.864,
+   "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compiled LLM wiki",
+   "b": "Compiled wiki",
+   "b_id": "compiled-wiki",
+   "string": 0.867,
+   "cosine": 0.812,
+   "note": "notes-on-rag-is-read-only-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Proposition-level provenance",
+   "b": "Transition-level governance",
+   "b_id": "transition-level-governance",
+   "string": 0.8,
+   "cosine": 0.63,
+   "note": "notes-on-rag-is-read-only-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rankings",
+   "b": "reasoning",
+   "b_id": "reasoning",
+   "string": 0.75,
+   "cosine": 0.711,
+   "note": "notes-on-rag-is-read-only-memory",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
