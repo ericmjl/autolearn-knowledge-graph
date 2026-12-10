@@ -23595,6 +23595,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline.md"
+    },
+    {
+      "id": "raw-judge-calibration-meta-evaluation",
+      "type": "RawArticle",
+      "label": "Judge Calibration & Meta-Evaluation",
+      "title": "Judge Calibration & Meta-Evaluation",
+      "url": "https://menuagentic.com/deep-dives/evaluating-agents/judge-calibration-and-meta-evaluation/",
+      "hash_sha256": "38912b0193325bda",
+      "fetched_at": "2026-12-10T04:03:27Z",
+      "fetch_status": "ok",
+      "domain": "menuagentic.com",
+      "path": "raw/judge-calibration-meta-evaluation.md",
+      "created_at": "2026-12-10T04:23:37Z"
+    },
+    {
+      "id": "notes-on-judge-calibration-meta-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: Judge Calibration & Meta-Evaluation",
+      "title": "Notes on: Judge Calibration & Meta-Evaluation",
+      "raw": "judge-calibration-meta-evaluation",
+      "url": "https://menuagentic.com/deep-dives/evaluating-agents/judge-calibration-and-meta-evaluation/",
+      "created_at": "2026-12-10T04:05:25Z",
+      "updated_at": "2026-12-10T04:05:25Z",
+      "path": "source-notes/notes-on-judge-calibration-meta-evaluation.md"
+    },
+    {
+      "id": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+      "type": "EvergreenNote",
+      "label": "Judge recalibration runs on named alarms and a pinned rollback",
+      "title": "Judge recalibration runs on named alarms and a pinned rollback",
+      "slug": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+      "inputs": [
+        "notes-on-judge-calibration-meta-evaluation",
+        "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest"
+      ],
+      "provenance_urls": [
+        "https://menuagentic.com/deep-dives/evaluating-agents/judge-calibration-and-meta-evaluation/",
+        "https://tianpan.co/blog/2026/05/02/eval-automation-trap-pipeline-drift-human-judgment",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression"
+      ],
+      "created_at": "2026-12-10T04:20:02Z",
+      "updated_at": "2026-12-10T04:20:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback.md"
     }
   ],
   "edges": [
@@ -34724,6 +34775,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35692,6 +35771,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-investigating-unintended-model-actions-in-our-evaluations-and-internal-use",
       "target": "raw-investigating-unintended-model-actions-in-our-evaluations-and-internal-use"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-judge-calibration-meta-evaluation",
+      "target": "raw-judge-calibration-meta-evaluation"
     },
     {
       "type": "SUMMARIZES",
@@ -40066,6 +40150,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+      "target": "notes-on-judge-calibration-meta-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+      "target": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
       "target": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges"
     },
@@ -42925,34 +43019,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
-      "target": "evolved-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
-      "target": "harness-evolution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
-      "target": "overfitting",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
-      "target": "evolved-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
