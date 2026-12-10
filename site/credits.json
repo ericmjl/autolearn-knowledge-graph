@@ -937,6 +937,13 @@
   "publication": "Strands Agents",
   "date": "2026-10-16"
  },
+ "featureloop-benchmarking-coding-agents-under-evolving-requirements": {
+  "title": "FeatureLoop: Benchmarking Coding Agents under Evolving Requirements",
+  "url": "https://hub.valency.io/works/W_7cbpscc6_v1",
+  "authors": "JF AW CG Jia Feng, Alyssa Wu, Cuiyun Gao",
+  "publication": "Valency Hub",
+  "date": "2026-10-28"
+ },
  "finding-widespread-cheating-on-popular-agent-benchmarks": {
   "title": "Finding Widespread Cheating on Popular Agent Benchmarks",
   "url": "https://debugml.github.io/cheating-agents/",
