@@ -545,6 +545,13 @@
   "publication": "Groundy",
   "date": "2026-07-28"
  },
+ "calibrating-llm-judges-to-business-value-cimo-labs": {
+  "title": "Calibrating LLM Judges to Business Value | CIMO Labs",
+  "url": "https://cimolabs.com/blog/calibrating-judges-to-business-value",
+  "authors": "Eddie Landesberg, CIMO Labs",
+  "publication": "CIMO Labs",
+  "date": "2026-03-25"
+ },
  "calibrating-your-llm-judge-before-it-gates-anything": {
   "title": "Calibrating your LLM judge before it gates anything",
   "url": "https://agentreliability.dev/k/calibrating-your-llm-judge",
