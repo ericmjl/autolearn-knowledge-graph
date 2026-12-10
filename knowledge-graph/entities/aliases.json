@@ -32858,6 +32858,48 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "held-out-gain": {
+   "name": "held-out gain",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "matched-budget-test-time-scaling-baseline": {
+   "name": "matched-budget test-time scaling baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regret-audit": {
+   "name": "regret audit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rethinking-the-evaluation-of-harness-evolution-for-agents": {
+   "name": "Rethinking the Evaluation of Harness Evolution for Agents",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automatic-harness-evolution": {
+   "name": "automatic harness evolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-time-scaling-baselines": {
+   "name": "test-time scaling baselines",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unit-test-feedback": {
+   "name": "unit test feedback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -47243,6 +47285,46 @@
    "string": 0.812,
    "cosine": 0.856,
    "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out gain",
+   "b": "Held-out partition",
+   "b_id": "held-out-partition",
+   "string": 0.774,
+   "cosine": 0.82,
+   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regret audit",
+   "b": "three audits",
+   "b_id": "three-audits",
+   "string": 0.783,
+   "cosine": 0.687,
+   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automatic harness evolution",
+   "b": "harness evolution",
+   "b_id": "harness-evolution",
+   "string": 0.773,
+   "cosine": 0.903,
+   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "test-time scaling baselines",
+   "b": "test-time scaling",
+   "b_id": "test-time-scaling",
+   "string": 0.791,
+   "cosine": 0.922,
+   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

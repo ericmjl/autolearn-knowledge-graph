@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3411812f46e2dc84",
+ "extracted_at": "2026-12-09T22:29:05-05:00",
+ "prompt_tokens": 1394,
+ "completion_tokens": 2328,
+ "reasoning_tokens": 1482,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 83.7,
+ "completion_tokens_all": 2328,
+ "entities": [
+  {
+   "name": "Rethinking the Evaluation of Harness Evolution for Agents",
+   "type": "Paper",
+   "quote": "Notes on: Paper page - Rethinking the Evaluation of Harness Evolution for Agents"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines"
+  },
+  {
+   "name": "automatic harness evolution",
+   "type": "Method",
+   "quote": "On Terminal-Bench 2.1, automatic harness evolution does not consistently outperform simple test-time scaling methods"
+  },
+  {
+   "name": "test-time scaling baselines",
+   "type": "Method",
+   "quote": "the evolved harness does not consistently beat simple test-time scaling baselines"
+  },
+  {
+   "name": "unit test feedback",
+   "type": "Concept",
+   "quote": "automatic harness evolution does not consistently outperform simple test-time scaling methods, either with or without unit test feedback"
+  },
+  {
+   "name": "held-out tasks",
+   "type": "Concept",
+   "quote": "With search and evaluation tasks separated, gains on held-out tasks stay marginal"
+  }
+ ],
+ "relations": [
+  {
+   "source": "automatic harness evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "On Terminal-Bench 2.1, automatic harness evolution does not consistently outperform simple test-time scaling methods",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places automatic harness evolution on Terminal-Bench 2.1."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "automatic harness evolution",
+    "relation": "contrasts_with",
+    "target": "test-time scaling baselines",
+    "quote": "automatic harness evolution does not consistently outperform simple test-time scaling methods"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "automatic harness evolution",
+    "relation": "contrasts_with",
+    "target": "held-out tasks",
+    "quote": "With search and evaluation tasks separated, gains on held-out tasks stay marginal"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-5.4 is mentioned with the benchmark, but the quote evaluates the evolved harness, not GPT-5.4."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
+   "verifier": "co_mention",
+   "verifier_reason": "Claude Opus 4.6 is mentioned with the benchmark, but the quote evaluates the evolved harness, not Claude Opus 4.6."
+  }
+ ]
+}

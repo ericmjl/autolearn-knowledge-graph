@@ -1,0 +1,142 @@
+{
+ "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ccba2364e6472e6c",
+ "extracted_at": "2026-12-09T22:29:57-05:00",
+ "prompt_tokens": 1383,
+ "completion_tokens": 4235,
+ "reasoning_tokens": 3204,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.0,
+ "completion_tokens_all": 4235,
+ "entities": [
+  {
+   "name": "held-out gain",
+   "type": "Concept",
+   "quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split."
+  },
+  {
+   "name": "matched-budget test-time scaling baseline",
+   "type": "Concept",
+   "quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split."
+  },
+  {
+   "name": "evolved harness",
+   "type": "Concept",
+   "quote": "the evolved harness trails Parallel Sampling"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "on Terminal-Bench 2.1 the evolved harness trails Parallel Sampling"
+  },
+  {
+   "name": "Parallel Sampling",
+   "type": "Method",
+   "quote": "Parallel Sampling (67.4 pass@1 against 72.3)"
+  },
+  {
+   "name": "Sequential Refinement",
+   "type": "Method",
+   "quote": "Sequential Refinement at pass@5 (79.0 against 87.1)"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "67.4 pass@1 against 72.3"
+  },
+  {
+   "name": "pass@5",
+   "type": "Metric",
+   "quote": "at pass@5 (79.0 against 87.1)"
+  },
+  {
+   "name": "regret audit",
+   "type": "Concept",
+   "quote": "the regret audit places the judge at a 50.0% harness"
+  },
+  {
+   "name": "oracle",
+   "type": "Concept",
+   "quote": "where an oracle over the same candidates reaches 64.0%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "held-out gain",
+   "relation": "depends_on",
+   "target": "matched-budget test-time scaling baseline",
+   "quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split.",
+   "verifier": "supported",
+   "verifier_reason": "Held-out gain only earns trust once the harness clears the matched-budget baseline."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "quote": "on Terminal-Bench 2.1 the evolved harness trails Parallel Sampling",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the evolved harness on Terminal-Bench 2.1."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "contrasts_with",
+   "target": "Parallel Sampling",
+   "quote": "the evolved harness trails Parallel Sampling (67.4 pass@1 against 72.3)",
+   "verifier": "supported",
+   "verifier_reason": "Evolved harness trails Parallel Sampling, a direct comparison."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "contrasts_with",
+   "target": "Sequential Refinement",
+   "quote": "the evolved harness trails Parallel Sampling (67.4 pass@1 against 72.3) and Sequential Refinement at pass@5 (79.0 against 87.1)",
+   "verifier": "supported",
+   "verifier_reason": "Evolved harness trails Sequential Refinement at pass@5."
+  },
+  {
+   "source": "evolved harness",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "the evolved harness trails Parallel Sampling (67.4 pass@1 against 72.3)",
+   "verifier": "supported",
+   "verifier_reason": "Evolved harness is scored with pass@1 in the comparison."
+  },
+  {
+   "source": "Parallel Sampling",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "Parallel Sampling (67.4 pass@1 against 72.3)",
+   "verifier": "supported",
+   "verifier_reason": "Parallel Sampling is placed in a pass@1 comparison."
+  },
+  {
+   "source": "Sequential Refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "quote": "Sequential Refinement at pass@5 (79.0 against 87.1)",
+   "verifier": "supported",
+   "verifier_reason": "Sequential Refinement is explicitly at pass@5."
+  },
+  {
+   "source": "regret audit",
+   "relation": "contrasts_with",
+   "target": "oracle",
+   "quote": "the regret audit places the judge at a 50.0% harness where an oracle over the same candidates reaches 64.0%",
+   "verifier": "supported",
+   "verifier_reason": "Regret audit/judge is set against oracle performance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

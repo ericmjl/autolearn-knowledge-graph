@@ -1,0 +1,78 @@
+{
+ "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1172,
+ "completion_tokens": 1843,
+ "reasoning_tokens": 1525,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 58.1,
+ "completion_tokens_all": 1843,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "held-out gain",
+   "relation": "depends_on",
+   "target": "matched-budget test-time scaling baseline",
+   "verdict": "supported",
+   "reason": "Held-out gain only earns trust once the harness clears the matched-budget baseline."
+  },
+  {
+   "id": 1,
+   "source": "evolved harness",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote places the evolved harness on Terminal-Bench 2.1."
+  },
+  {
+   "id": 2,
+   "source": "evolved harness",
+   "relation": "contrasts_with",
+   "target": "Parallel Sampling",
+   "verdict": "supported",
+   "reason": "Evolved harness trails Parallel Sampling, a direct comparison."
+  },
+  {
+   "id": 3,
+   "source": "evolved harness",
+   "relation": "contrasts_with",
+   "target": "Sequential Refinement",
+   "verdict": "supported",
+   "reason": "Evolved harness trails Sequential Refinement at pass@5."
+  },
+  {
+   "id": 4,
+   "source": "evolved harness",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Evolved harness is scored with pass@1 in the comparison."
+  },
+  {
+   "id": 5,
+   "source": "Parallel Sampling",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Parallel Sampling is placed in a pass@1 comparison."
+  },
+  {
+   "id": 6,
+   "source": "Sequential Refinement",
+   "relation": "measured_by",
+   "target": "pass@5",
+   "verdict": "supported",
+   "reason": "Sequential Refinement is explicitly at pass@5."
+  },
+  {
+   "id": 7,
+   "source": "regret audit",
+   "relation": "contrasts_with",
+   "target": "oracle",
+   "verdict": "supported",
+   "reason": "Regret audit/judge is set against oracle performance."
+  }
+ ]
+}

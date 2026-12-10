@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 991,
+ "completion_tokens": 587,
+ "reasoning_tokens": 425,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.8,
+ "completion_tokens_all": 587,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "automatic harness evolution",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "supported",
+   "reason": "Quote explicitly places automatic harness evolution on Terminal-Bench 2.1."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "co_mention",
+   "reason": "GPT-5.4 is mentioned with the benchmark, but the quote evaluates the evolved harness, not GPT-5.4."
+  },
+  {
+   "id": 2,
+   "source": "Claude Opus 4.6",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench 2.1",
+   "verdict": "co_mention",
+   "reason": "Claude Opus 4.6 is mentioned with the benchmark, but the quote evaluates the evolved harness, not Claude Opus 4.6."
+  }
+ ]
+}

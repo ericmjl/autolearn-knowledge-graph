@@ -774,6 +774,96 @@
   "how": "alias"
  },
  {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "held-out gain",
+  "type": "Concept",
+  "quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split.",
+  "id": "held-out-gain",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "matched-budget test-time scaling baseline",
+  "type": "Concept",
+  "quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split.",
+  "id": "matched-budget-test-time-scaling-baseline",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "evolved harness",
+  "type": "Concept",
+  "quote": "the evolved harness trails Parallel Sampling",
+  "id": "evolved-harness",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "on Terminal-Bench 2.1 the evolved harness trails Parallel Sampling",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "Parallel Sampling",
+  "type": "Method",
+  "quote": "Parallel Sampling (67.4 pass@1 against 72.3)",
+  "id": "parallel-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "Sequential Refinement",
+  "type": "Method",
+  "quote": "Sequential Refinement at pass@5 (79.0 against 87.1)",
+  "id": "sequential-refinement",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "67.4 pass@1 against 72.3",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "pass@5",
+  "type": "Metric",
+  "quote": "at pass@5 (79.0 against 87.1)",
+  "id": "pass-5",
+  "how": "alias"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "regret audit",
+  "type": "Concept",
+  "quote": "the regret audit places the judge at a 50.0% harness",
+  "id": "regret-audit",
+  "how": "new"
+ },
+ {
+  "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+  "kind": "evergreen",
+  "surface": "oracle",
+  "type": "Concept",
+  "quote": "where an oracle over the same candidates reaches 64.0%",
+  "id": "oracle",
+  "how": "alias"
+ },
+ {
   "note": "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
   "kind": "evergreen",
   "surface": "Harness overfitting",
@@ -43998,7 +44088,7 @@
   "type": "Method",
   "quote": "LLMmap (USENIX Security 2025) achieves over 95% accuracy identifying 42 different LLM versions",
   "id": "llmmap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
@@ -44016,7 +44106,7 @@
   "type": "Concept",
   "quote": "embedding centroid drift (daily embeddings, PCA to 64 dimensions, cosine < 0.82 vs baseline, ~11 day lead, ~7% false positive rate, ~$0.30/day)",
   "id": "embedding-centroid-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
@@ -44025,7 +44115,7 @@
   "type": "Concept",
   "quote": "refusal rate fingerprinting (refusal frequency by category, alert on changes exceeding 5 percentage points over the 7-day baseline, fastest signal at 3-5 day lead, ~2% false positive rate)",
   "id": "refusal-rate-fingerprinting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
@@ -44088,7 +44178,7 @@
   "type": "Method",
   "quote": "with a two-sample Kolmogorov-Smirnov test that detects mixture differences as small as 3%",
   "id": "kolmogorov-smirnov-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
@@ -46671,6 +46761,78 @@
   "type": "Organization",
   "quote": "Auditors are overseen through registration, inspection, standard setting and enforcement (Public Company Accounting Oversight Board)",
   "id": "public-company-accounting-oversight-board",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "kind": "source-note",
+  "surface": "Rethinking the Evaluation of Harness Evolution for Agents",
+  "type": "Paper",
+  "quote": "Notes on: Paper page - Rethinking the Evaluation of Harness Evolution for Agents",
+  "id": "rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "kind": "source-note",
+  "surface": "automatic harness evolution",
+  "type": "Method",
+  "quote": "On Terminal-Bench 2.1, automatic harness evolution does not consistently outperform simple test-time scaling methods",
+  "id": "automatic-harness-evolution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "kind": "source-note",
+  "surface": "test-time scaling baselines",
+  "type": "Method",
+  "quote": "the evolved harness does not consistently beat simple test-time scaling baselines",
+  "id": "test-time-scaling-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "kind": "source-note",
+  "surface": "unit test feedback",
+  "type": "Concept",
+  "quote": "automatic harness evolution does not consistently outperform simple test-time scaling methods, either with or without unit test feedback",
+  "id": "unit-test-feedback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+  "kind": "source-note",
+  "surface": "held-out tasks",
+  "type": "Concept",
+  "quote": "With search and evaluation tasks separated, gains on held-out tasks stay marginal",
+  "id": "held-out-tasks",
   "how": "alias"
  },
  {
@@ -70224,7 +70386,7 @@
   "type": "Concept",
   "quote": "Silent provider-side model swaps hide from code-level and infrastructure monitoring",
   "id": "silent-provider-side-model-swaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
@@ -70233,7 +70395,7 @@
   "type": "Method",
   "quote": "three continuous production signals carry the detection gain",
   "id": "continuous-production-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
@@ -70260,7 +70422,7 @@
   "type": "Metric",
   "quote": "cosine < 0.82 against baseline",
   "id": "cosine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
@@ -70269,7 +70431,7 @@
   "type": "Method",
   "quote": "The fingerprint signals cover the model-side half, and a judge that drifts in kappa cannot see a swap under a byte-identical prompt.",
   "id": "fingerprint-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
@@ -70314,7 +70476,7 @@
   "type": "Paper",
   "quote": "Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co",
   "id": "model-fingerprinting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
