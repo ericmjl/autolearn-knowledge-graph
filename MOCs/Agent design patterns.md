@@ -58,6 +58,7 @@
 - [[notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a|Multi-agent coordination patterns: Five approaches and when to use them]]
 - [[notes-on-when-to-use-subagents|When to Use Subagents]]
 - [[notes-on-context-compaction-is-a-decision-not-a-threshold|Context Compaction Is a Decision, Not a Threshold]]
+- [[notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery|SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery]]
 
 ## Notes
 
@@ -94,6 +95,7 @@
 - [[decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges|Decomposition pays off where the dependency graph exposes sparse bridge edges]]
 - [[within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal|Within-session drift floods the SOC; per-user baselines carry the signal]]
 - [[semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work|Semantic compaction boundaries move the trigger from the counter into the work]]
+- [[orchestrator-guided-search-keeps-competing-approaches-alive|Orchestrator-guided search keeps competing approaches alive]]
 
 ## Open questions
 

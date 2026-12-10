@@ -24299,6 +24299,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/nine-correlated-judges-carry-about-two-votes-of-information.md"
+    },
+    {
+      "id": "agent-context",
+      "type": "Concept",
+      "label": "Agent Context",
+      "created_at": "2026-12-10T17:17:27.707765Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+        "group-diversity-not-identity-probes-is-the-drift-signal",
+        "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+        "notes-on-sentinel-preneurialworks-research",
+        "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+        "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+        "notes-on-writing-effective-tools-for-ai-agents",
+        "orchestrator-guided-search-keeps-competing-approaches-alive"
+      ]
+    },
+    {
+      "id": "raw-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "type": "RawArticle",
+      "label": "SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery",
+      "title": "SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery",
+      "url": "https://arxiv.org/html/2607.02807",
+      "hash_sha256": "1801b605996ab334",
+      "fetched_at": "2026-12-10T17:02:42Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/swarmresearch-orchestrating-coding-agents-for-open-ended-discovery.md",
+      "created_at": "2026-12-10T17:17:27Z"
+    },
+    {
+      "id": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "type": "SourceNote",
+      "label": "Notes on: SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery",
+      "title": "Notes on: SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery",
+      "raw": "swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "url": "https://arxiv.org/html/2607.02807",
+      "created_at": "2026-12-10T17:03:18Z",
+      "updated_at": "2026-12-10T17:03:18Z",
+      "path": "source-notes/notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery.md"
+    },
+    {
+      "id": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "type": "EvergreenNote",
+      "label": "Orchestrator-guided search keeps competing approaches alive",
+      "title": "Orchestrator-guided search keeps competing approaches alive",
+      "slug": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "inputs": [
+        "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+        "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2607.02807",
+        "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-10T17:13:41Z",
+      "updated_at": "2026-12-10T17:13:41Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/orchestrator-guided-search-keeps-competing-approaches-alive.md"
     }
   ],
   "edges": [
@@ -35792,6 +35857,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "nine-correlated-judges-carry-about-two-votes-of-information",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -37490,6 +37569,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval",
       "target": "raw-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "raw-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery"
     },
     {
       "type": "SUMMARIZES",
@@ -41750,6 +41834,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "out-of-scope-agent-actions-cluster-into-a-few-pursued-behaviors",
       "target": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing-aisi-work"
     },
@@ -44196,15 +44290,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
-      "target": "chain-of-thought",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "agent-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "nine-correlated-judges-carry-about-two-votes-of-information",
-      "target": "chain-of-thought",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "group-diversity-not-identity-probes-is-the-drift-signal",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "fresh-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

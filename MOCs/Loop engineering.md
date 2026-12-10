@@ -121,6 +121,7 @@
 - [[notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your|Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co]]
 - [[notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements|FeatureLoop: Benchmarking Coding Agents under Evolving Requirements]]
 - [[notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability|Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability]]
+- [[notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery|SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery]]
 
 ## Notes
 
