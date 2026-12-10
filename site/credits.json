@@ -1721,6 +1721,13 @@
   "publication": "ShiftQuality",
   "date": "2026-07-08"
  },
+ "monitorability-is-trainable-post-training-for-chain-of-thought-monitorability": {
+  "title": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+  "url": "https://hub.valency.io/works/W_938rdgm8",
+  "authors": "UA TB CL Usman Anwar, Tim Bakker, Christos Louizos",
+  "publication": "Valency Hub",
+  "date": "2026-10-21"
+ },
  "monitoring-and-discovering-reward-hacking-with-internal-representations-during-llm": {
   "title": "Monitoring and Discovering Reward Hacking with Internal Representations during LLM Evaluations",
   "url": "https://arxiv.org/html/2609.19101v2",
