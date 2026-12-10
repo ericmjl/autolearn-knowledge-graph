@@ -2659,6 +2659,13 @@
   "publication": "ACL Anthology",
   "date": "2026-10-01"
  },
+ "verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and": {
+  "title": "Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It",
+  "url": "https://arxiv.org/html/2608.00585v1",
+  "authors": "Randhir Kumar Affiliation Independent Researcher randhir",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks": {
   "title": "Verifier–Harness Co-Evolution for Training-Free Self-Improvement on Open-Ended Tasks",
   "url": "https://arxiv.org/html/2610.17609v1",
