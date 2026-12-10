@@ -2379,6 +2379,13 @@
   "publication": "arXiv",
   "date": "2026-05-01"
  },
+ "swarmresearch-orchestrating-coding-agents-for-open-ended-discovery": {
+  "title": "SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery",
+  "url": "https://arxiv.org/html/2607.02807",
+  "authors": "Yuvraj Virk",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for": {
   "title": "SWE-MeM and the Case for Learned Compaction: What Adaptive Memory Management Means for Codex CLI Sessions",
   "url": "https://codex.danielvaughan.com/2026/07/17/swe-mem-adaptive-memory-management-coding-agents-codex-cli-compaction-learned-compression-grpo/",
