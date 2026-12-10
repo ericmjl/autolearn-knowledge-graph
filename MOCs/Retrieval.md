@@ -53,6 +53,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases|Benchmark Contamination Detection: N-grams Miss Paraphrases]]
 - [[notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory|Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory]]
 - [[notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong|Reward hacking behavior can generalize across tasks — LessWrong]]
+- [[notes-on-rag-is-read-only-memory|RAG Is Read-Only Memory]]
 
 ## Notes
 
@@ -96,6 +97,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[corpus-growth-re-gates-a-fused-retriever|Corpus growth re-gates a fused retriever]]
 - [[tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand|Tool retrieval keeps names and descriptions visible while schemas load on demand]]
 - [[surface-matching-cannot-certify-a-rewritten-benchmark-prompt|Surface matching cannot certify a rewritten benchmark prompt]]
+- [[a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed|A compiled wiki stays current by recompiling the claims whose sources changed]]
 
 ## See also
 

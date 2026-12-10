@@ -23646,6 +23646,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback.md"
+    },
+    {
+      "id": "raw-rag-is-read-only-memory",
+      "type": "RawArticle",
+      "label": "RAG Is Read-Only Memory",
+      "title": "RAG Is Read-Only Memory",
+      "url": "https://dev.to/david_aronchick_ea415de50/rag-is-read-only-memory-d80",
+      "hash_sha256": "851eaed6d9ac305e",
+      "fetched_at": "2026-12-10T05:03:31Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/rag-is-read-only-memory.md",
+      "created_at": "2026-12-10T05:22:28Z"
+    },
+    {
+      "id": "notes-on-rag-is-read-only-memory",
+      "type": "SourceNote",
+      "label": "Notes on: RAG Is Read-Only Memory",
+      "title": "Notes on: RAG Is Read-Only Memory",
+      "raw": "rag-is-read-only-memory",
+      "url": "https://dev.to/david_aronchick_ea415de50/rag-is-read-only-memory-d80",
+      "created_at": "2026-12-10T05:05:19Z",
+      "updated_at": "2026-12-10T05:05:19Z",
+      "path": "source-notes/notes-on-rag-is-read-only-memory.md"
+    },
+    {
+      "id": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+      "type": "EvergreenNote",
+      "label": "A compiled wiki stays current by recompiling the claims whose sources changed",
+      "title": "A compiled wiki stays current by recompiling the claims whose sources changed",
+      "slug": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+      "inputs": [
+        "notes-on-rag-is-read-only-memory",
+        "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge"
+      ],
+      "provenance_urls": [
+        "https://dev.to/david_aronchick_ea415de50/rag-is-read-only-memory-d80",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+      ],
+      "created_at": "2026-12-10T05:18:31Z",
+      "updated_at": "2026-12-10T05:18:31Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed.md"
     }
   ],
   "edges": [
@@ -36214,6 +36260,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-rag-is-read-only-memory",
+      "target": "raw-rag-is-read-only-memory"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co",
       "target": "raw-rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co"
     },
@@ -36953,6 +37004,16 @@
       "target": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge",
       "why": "Note A builds on Note B's compiled-wiki/persistence framing and adds a new mechanism: confidence scoring, supersession, retention decay, and consolidation tiers.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+      "target": "notes-on-rag-is-read-only-memory"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+      "target": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge"
     },
     {
       "type": "SYNTHESIZES",
@@ -43019,6 +43080,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-is-read-only-memory",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
