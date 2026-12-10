@@ -437,22 +437,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "2wikimultihopqa": {
-   "candidate": "2WikiMultiHopQA is a multi-hop question-answering dataset used to test retrieval, entailment and readout methods, including cases where edit-dominance patterns fail to replicate.",
-   "evidence_quote": "Edit dominance does not replicate on 2WikiMultiHopQA.",
-   "generated_at": "2026-12-06T04:26:51-05:00",
-   "input_hash": "429ed02e3c5a194a",
+   "evidence_quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
+   "generated_at": "2026-12-10T13:48:05-05:00",
+   "input_hash": "1569a038f5dfca55",
    "model": "inkling-2-mini",
    "name": "2WikiMultiHopQA",
    "prompt_version": "d4",
    "source_notes": [
     "a-passing-sufficiency-gate-can-be-an-edit-detector",
+    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
     "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to",
-    "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag"
+    "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+    "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
    ],
-   "text": "",
+   "text": "2WikiMultiHopQA is a multi-hop question-answering dataset used to evaluate retrieval and verification; entailment separates gold from distractor at 0.523 AUC on it.",
    "type": "Dataset",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages support entailment and readout/edit-dominance testing, but do not explicitly say it tests retrieval methods."
+   "verdict": "supported",
+   "verifier_reason": "Passages identify it as a multi-hop dataset and report entailment separating gold from distractor at 0.523 AUC on it."
   },
   "3.5-flash": {
    "evidence_quote": "A silent gemini-3.1-pro to 3.5-flash bump is detected as judge drift",
@@ -6286,9 +6287,9 @@
    "verifier_reason": "Passages describe OpenAI's August fix tying reasoning blocks to their originating model, stopping cross-model replay, bypassed by compaction smuggling."
   },
   "auroc": {
-   "evidence_quote": "scores 0.72 AUROC on confidence discrimination",
-   "generated_at": "2026-12-08T05:20:03-05:00",
-   "input_hash": "68958126979e161d",
+   "evidence_quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA",
+   "generated_at": "2026-12-10T13:47:20-05:00",
+   "input_hash": "818bcb5887a35ea0",
    "model": "inkling-2-mini",
    "name": "AUROC",
    "prompt_version": "d4",
@@ -6296,14 +6297,14 @@
     "a-passing-sufficiency-gate-can-be-an-edit-detector",
     "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
     "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
+    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
     "false-success-needs-a-witness-the-agent-cannot-author",
-    "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers",
-    "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to"
+    "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers"
    ],
-   "text": "AUROC (AUC) is a metric used to score discrimination, reported as nominal AUC, confidence discrimination, task-disjoint AUROC, or mean AUROC.",
+   "text": "AUROC (AUC) is a metric used to score how well a scorer separates classes, such as gold from distractor or confidence discrimination.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly report AUC/AUROC as a discrimination score (nominal AUC, confidence discrimination, task-disjoint AUROC, mean AUROC)."
+   "verifier_reason": "Passages repeatedly use AUROC/AUC as a score for separating classes (gold vs distractor, confidence discrimination, backend verification)."
   },
   "authchain": {
    "evidence_quote": "The paper presents AuthChain, a single-document poisoning attack against Retrieval-Augmented Generation systems.",
@@ -7974,22 +7975,6 @@
    "type": "Person",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports his argument about measuring retrieval quality, not what kind of person/entity he is."
-  },
-  "berry-mingus": {
-   "candidate": "Berry Mingus is a person who argues for routing decomposition by question structure: single-hop lookups go direct, comparisons go parallel, chained questions go sequential, and suspect decomposition falls back to direct retrieval.",
-   "evidence_quote": "Berry Mingus argues for routing decomposition by question structure",
-   "generated_at": "2026-12-06T04:27:45-05:00",
-   "input_hash": "6794184b664153ba",
-   "model": "inkling-2-mini",
-   "name": "Berry Mingus",
-   "prompt_version": "d4",
-   "source_notes": [
-    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag"
-   ],
-   "text": "",
-   "type": "Person",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: lists what the person or organization reported instead of saying what it is; verifier: Passage states Berry Mingus argues for routing decomposition by question structure, with direct, parallel, sequential, and fallback-to-direct handling."
   },
   "bert-stochastic-checker": {
    "evidence_quote": "A BERT stochastic checker detects hallucinations by comparing the original answer against N stochastic resamples.",
@@ -11724,6 +11709,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states payload packed into chunk+XOR+gzip blobs with per-campaign key, evading byte-level checks."
+  },
+  "chunk-level-gating": {
+   "generated_at": "2026-12-10T13:48:42-05:00",
+   "input_hash": "89d23683813041fc",
+   "model": "inkling-2-mini",
+   "name": "Chunk-level gating",
+   "prompt_version": "d4",
+   "source_notes": [
+    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "chunk-relevance": {
    "evidence_quote": "Chunk Relevance tells you which retrieved chunks actually contained useful information",
@@ -19755,9 +19754,9 @@
    "verifier_reason": "Passage ties the coordination boundary to decomposability, tool density and baseline headroom, adding coordination only where tasks decompose and baseline leaves room."
   },
   "decomposition": {
-   "evidence_quote": "The mechanism is decomposition: each agent gets its own prompt, LLM, tools, and custom code",
-   "generated_at": "2026-12-06T04:26:14-05:00",
-   "input_hash": "8c2b7c5832c229c3",
+   "evidence_quote": "DeFT-RAG packages decomposition as self-contained sub-questions",
+   "generated_at": "2026-12-10T13:47:20-05:00",
+   "input_hash": "29b3ea6355ae6a8f",
    "model": "inkling-2-mini",
    "name": "decomposition",
    "prompt_version": "d4",
@@ -19766,12 +19765,13 @@
     "decomposition-transfers-to-real-rag-only-with-a-precision-filter",
     "focused-agents-outperform-tool-heavy-monoliths",
     "multi-agent-graphs-bottleneck-at-coordination-not-at-decomposition",
-    "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy"
+    "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
+    "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
    ],
-   "text": "Decomposition is the splitting of a task into smaller parts, such as sub-questions or focused agents, used to improve retrieval, reasoning, and evaluation.",
+   "text": "Decomposition is the splitting of a task into smaller parts, such as self-contained sub-questions or focused agents, so each part can be handled and evaluated separately.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe decomposition as splitting tasks into sub-questions or focused agents to improve retrieval, reasoning, and evaluation."
+   "verifier_reason": "Passages describe splitting tasks into self-contained sub-questions or focused agents so parts can be handled/evaluated separately."
   },
   "decomposition-before-retries": {
    "evidence_quote": "The mechanism is decomposition before retries.",
@@ -19790,8 +19790,8 @@
   },
   "decomposition-conditioned-verification": {
    "evidence_quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval.",
-   "generated_at": "2026-12-05T08:31:18-05:00",
-   "input_hash": "0295da5608899f0c",
+   "generated_at": "2026-12-10T13:48:05-05:00",
+   "input_hash": "969d23479ec9ba4b",
    "model": "inkling-2-mini",
    "name": "Decomposition-conditioned verification",
    "prompt_version": "d4",
@@ -19799,10 +19799,10 @@
     "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
     "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag"
    ],
-   "text": "Decomposition-conditioned verification is a method for multi-hop retrieval that uses a decomposition instead of treating one chunk as a sufficient premise, restoring accuracy lost by per-chunk filtering.",
+   "text": "Decomposition-conditioned verification is a method that conditions verification on a decomposition of a multi-hop question to restore accuracy lost by per-chunk filtering; with gold decomposition it lifts later-hop entailment from 0.546 to 0.840.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a method for multi-hop retrieval using decomposition rather than one chunk as sufficient premise, restoring accuracy lost by per-chunk filtering."
+   "verifier_reason": "Passages describe it as conditioning verification on decomposition to restore accuracy, lifting later-hop entailment from 0.546 to 0.840."
   },
   "decontamination": {
    "evidence_quote": "decontamination lives on both sides",
@@ -24272,19 +24272,19 @@
    "verifier_reason": "Passages describe ensembles of members/judges for scoring, winning through diversity, and disagreement as an uncertainty signal for high-stakes scoring."
   },
   "entailment": {
-   "evidence_quote": "so entailment drops to 0.643 on HotpotQA, 0.523 on 2WikiMultihopQA and 0.560 on MuSiQue",
-   "generated_at": "2026-12-06T04:27:45-05:00",
-   "input_hash": "37d28ce86e2b2dcc",
+   "evidence_quote": "entailment separates gold from distractor",
+   "generated_at": "2026-12-10T13:48:42-05:00",
+   "input_hash": "6dcd0cee46393c69",
    "model": "inkling-2-mini",
    "name": "entailment",
    "prompt_version": "d4",
    "source_notes": [
     "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag"
    ],
-   "text": "Entailment is a metric reported for retrieval and verification settings, including multi-hop benchmarks and single-hop SQuAD.",
+   "text": "Entailment is a metric that separates gold from distractor passages.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage reports entailment scores on HotpotQA, 2WikiMultihopQA, MuSiQue, and single-hop SQuAD in retrieval/verification context."
+   "verifier_reason": "Passage says entailment separates gold from distractor passages, with AUC values reported."
   },
   "entailment-scoring": {
    "evidence_quote": "Entailment scoring collapses on multi-hop.",
@@ -25899,6 +25899,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "evox": {
+   "evidence_quote": "LLM-guided evolution (EvoX)",
+   "generated_at": "2026-12-10T13:48:42-05:00",
+   "input_hash": "836f1d1e292f3fe4",
+   "model": "inkling-2-mini",
+   "name": "EvoX",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery"
+   ],
+   "text": "EvoX is an LLM-guided evolution method.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies EvoX as LLM-guided evolution and compares it as a baseline."
+  },
   "ewma": {
    "generated_at": "2026-12-08T00:32:38-05:00",
    "input_hash": "a94b3446f13c0e77",
@@ -26071,6 +26086,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as the mechanism for judge changes, with uneven grading shifts making trend lines two trends."
   },
+  "exchangeability": {
+   "evidence_quote": "the exchangeability that makes those guarantees valid stops holding",
+   "generated_at": "2026-12-10T13:49:04-05:00",
+   "input_hash": "58c922f442539ad0",
+   "model": "inkling-2-mini",
+   "name": "exchangeability",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+   ],
+   "text": "Exchangeability is the condition that makes conformal prediction coverage guarantees valid; when it stops holding, those guarantees no longer hold.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly ties exchangeability to validity of conformal coverage guarantees and their loss when it stops holding."
+  },
+  "executable-artifacts": {
+   "evidence_quote": "Executable artifacts need cumulative executable checks, not byte comparison",
+   "generated_at": "2026-12-10T13:49:04-05:00",
+   "input_hash": "944b65a485ce90dd",
+   "model": "inkling-2-mini",
+   "name": "executable artifacts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison"
+   ],
+   "text": "Executable artifacts are artifacts that need behavioral re-execution rather than byte-level comparison, checked by a cumulative executable suite.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states executable artifacts need behavioral re-execution, not byte comparison, via a cumulative executable suite."
+  },
   "execution": {
    "evidence_quote": "the discovery half losing accuracy as the catalog grows while execution and invocation stay intact",
    "generated_at": "2026-12-07T11:21:38-05:00",
@@ -26101,6 +26146,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state calibration bounds a judge but never makes it deterministic, so gates needing reproducible verdicts stay on execution-based grading."
+  },
+  "execution-drift": {
+   "evidence_quote": "the same criteria handed back with different boundaries is execution drift",
+   "generated_at": "2026-12-10T13:49:04-05:00",
+   "input_hash": "04d4d726ecb1c2df",
+   "model": "inkling-2-mini",
+   "name": "execution drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest"
+   ],
+   "text": "Execution drift is when the same criteria are handed back with different boundaries.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines execution drift as the same criteria handed back with different boundaries."
   },
   "execution-feedback": {
    "evidence_quote": "Execution feedback guides harness rewrites",
@@ -26224,6 +26284,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists the exact definition: a procedure carried out to test a hypothesis."
   },
+  "expert-curated-benchmarks": {
+   "candidate": "Expert-curated benchmarks show lower saturation at comparable ages, and several remain unsaturated despite prolonged exposure.",
+   "evidence_quote": "Expert-curated benchmarks show lower saturation at comparable ages",
+   "generated_at": "2026-12-10T13:49:04-05:00",
+   "input_hash": "b247209816a6c21f",
+   "model": "inkling-2-mini",
+   "name": "expert-curated benchmarks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports saturation findings about expert-curated benchmarks, not what they are."
+  },
+  "expert-curation": {
+   "evidence_quote": "public test sets, closed-ended formats, and templated construction do not prevent the loss, while expert curation does",
+   "generated_at": "2026-12-10T13:49:26-05:00",
+   "input_hash": "496198618b2edf3c",
+   "model": "inkling-2-mini",
+   "name": "expert curation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
+   ],
+   "text": "Expert curation is a method that helps benchmarks avoid saturation despite prolonged exposure, unlike public test sets, closed-ended formats, or templated construction.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states expert curation prevents saturation despite prolonged exposure, unlike public test sets, closed-ended formats, or templated construction."
+  },
   "explain-then-code": {
    "evidence_quote": "explain-then-code (ask the agent to explain the approach before requesting implementation)",
    "generated_at": "2026-12-05T12:36:40-05:00",
@@ -26254,6 +26345,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes it as a control restricting agents to tightly governed conditions, reducing action on manipulated instructions at cost of flexibility."
+  },
+  "explicit-rankings": {
+   "evidence_quote": "the compiler needs explicit rankings so that a page records both the winning claim and the losing one",
+   "generated_at": "2026-12-10T13:49:26-05:00",
+   "input_hash": "b2f6a2b19fc28846",
+   "model": "inkling-2-mini",
+   "name": "explicit rankings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed"
+   ],
+   "text": "Explicit rankings are rankings that let a wiki page record both the winning claim and the losing one, so auditors can see what was overruled and why.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states explicit rankings let a page record both winning and losing claims so auditors can see what was overruled and why."
   },
   "explicit-typed-state-schemas": {
    "evidence_quote": "a five-step design protocol: explicit typed state schemas, token budgeting with hierarchical state storage",
@@ -26981,6 +27087,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as grouping issues (prompt problems, tool design, model limitations, tool failures, data gaps) to classify incidents, cluster failures, and score hallucination per mode."
   },
+  "fairness-and-drift-services": {
+   "generated_at": "2026-12-10T13:49:26-05:00",
+   "input_hash": "5db1d3a3089de270",
+   "model": "inkling-2-mini",
+   "name": "Fairness and drift services",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "faithdetector": {
    "evidence_quote": "FaithDetector checks claims against that record at 93.06% macro-F1",
    "generated_at": "2026-12-05T20:31:25-05:00",
@@ -27622,6 +27742,21 @@
    "verdict": "unsupported",
    "verifier_reason": "Passage supports feedback as benchmark input and execution-level feedback read/summarized by AI Studio, but categories are shaped by beta user testing and dogfooding, not feedback."
   },
+  "feedback-discounted-completion": {
+   "evidence_quote": "their path scores, feedback-discounted completion and corrective message counts",
+   "generated_at": "2026-12-10T13:49:26-05:00",
+   "input_hash": "568927a0fb493407",
+   "model": "inkling-2-mini",
+   "name": "feedback-discounted completion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements"
+   ],
+   "text": "Feedback-discounted completion is a path score that separates models that tie on final completion by how much correction they need.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says feedback-discounted completion is a path score that separates models tying on final completion by correction needed."
+  },
   "feedback-loop": {
    "evidence_quote": "agents let LLMs dynamically direct their own processes and tool use in a feedback loop",
    "generated_at": "2026-12-06T03:26:32-05:00",
@@ -27834,6 +27969,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a harness configuration for handing over the final answer via strict output format, deterministic cleanup, and retry gates."
   },
+  "final-completion": {
+   "evidence_quote": "four models tie on final completion - 43 deliveries",
+   "generated_at": "2026-12-10T13:49:56-05:00",
+   "input_hash": "b497aae446385985",
+   "model": "inkling-2-mini",
+   "name": "final completion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements"
+   ],
+   "text": "Final completion is a metric that counts deliveries; it does not describe how much correction an agent needs.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties final completion to deliveries (43 deliveries) and contrasts it with correction needs."
+  },
   "final-evaluation": {
    "evidence_quote": "is reserved for final evaluation on the promoted checkpoint",
    "generated_at": "2026-12-05T08:36:51-05:00",
@@ -27968,6 +28118,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "findings.md": {
+   "evidence_quote": "appends a short summary of its approach and evaluation score to a findings.md lineage log",
+   "generated_at": "2026-12-10T13:49:56-05:00",
+   "input_hash": "8025055d906b6b57",
+   "model": "inkling-2-mini",
+   "name": "findings.md",
+   "prompt_version": "d4",
+   "source_notes": [
+    "orchestrator-guided-search-keeps-competing-approaches-alive"
+   ],
+   "text": "findings.md is a lineage log that Search Agents append a short summary of their approach and evaluation score to.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states Search Agents append a short summary of approach and evaluation score to a findings.md lineage log."
+  },
   "fine-grained-network-controls": {
    "evidence_quote": "AISI will build fine-grained network controls into its cyber ranges",
    "generated_at": "2026-12-05T17:30:18-05:00",
@@ -28003,6 +28168,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it locks facts into the model, cannot update without retraining, improves in-domain accuracy, suits syntax/style/rules, and generalizes worse beyond training tasks."
+  },
+  "fingerprint-signals": {
+   "evidence_quote": "Run at least one distributional fingerprint signal alongside the kappa/PSI loop",
+   "generated_at": "2026-12-10T13:49:56-05:00",
+   "input_hash": "c926883d614cc25a",
+   "model": "inkling-2-mini",
+   "name": "fingerprint signals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output"
+   ],
+   "text": "Fingerprint signals are distributional checks covering the model-side half of drift detection, run alongside the kappa/PSI loop with alerts on KL >= 0.15, cosine < 0.82 or a refusal-rate delta above 5 points.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says fingerprint signals cover the model-side half, run with kappa/PSI, with KL/cosine/refusal-rate alerts."
   },
   "fingerprinting": {
    "evidence_quote": "Fingerprinting and binding close the same threat surface from opposite layers",
@@ -28294,6 +28474,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a leakage channel where ten failures are edited into a prompt until they pass, fitted by hand."
+  },
+  "five-commitments": {
+   "evidence_quote": "the gold set, the floor, the cadence, the alarms, and the separation of owners are the five commitments",
+   "generated_at": "2026-12-10T13:49:56-05:00",
+   "input_hash": "9d29bfbfc3000b16",
+   "model": "inkling-2-mini",
+   "name": "five commitments",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judge-calibration-meta-evaluation"
+   ],
+   "text": "The five commitments are the gold set, the floor, the cadence, the alarms, and the separation of owners, which keep meta-evaluation collapse from happening.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly names the gold set, floor, cadence, alarms, and separation of owners as the five commitments."
   },
   "five-floor-protocol": {
    "evidence_quote": "presentation floors, the answer-rate floor, the repeatability floor with stratification, and escalation to compilation, tests, static analysis, or a human judge whenever repeated runs, positional swaps, or bias-versus-no-bias runs disagree",
@@ -35966,8 +36161,8 @@
   },
   "hotpotqa": {
    "evidence_quote": "HotpotQA (multi-hop QA, grounded by web retrieval)",
-   "generated_at": "2026-12-06T04:26:14-05:00",
-   "input_hash": "5bd254dc6fdb21dc",
+   "generated_at": "2026-12-10T13:47:20-05:00",
+   "input_hash": "8401788ad4e61567",
    "model": "inkling-2-mini",
    "name": "HotpotQA",
    "prompt_version": "d4",
@@ -35979,10 +36174,10 @@
     "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
     "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier"
    ],
-   "text": "HotpotQA is a multi-hop question-answering dataset used to evaluate retrieval, reasoning, verification, and agentic systems.",
+   "text": "HotpotQA is a multi-hop question-answering dataset used to test retrieval, reasoning, and verification, including web-retrieval-grounded QA.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe HotpotQA as a multi-hop QA dataset used in retrieval, verification, reasoning, and agentic-system evaluations."
+   "verifier_reason": "Passages describe HotpotQA as a multi-hop QA dataset used for retrieval, reasoning, verification, and web-retrieval-grounded QA."
   },
   "hotpotqa-rag-v3": {
    "evidence_quote": "HotpotQA-RAG v3 isolates controlled evidence-sufficiency conditions.",
@@ -48490,8 +48685,8 @@
   },
   "musique": {
    "evidence_quote": "MuSiQue 4-hop",
-   "generated_at": "2026-12-06T04:26:14-05:00",
-   "input_hash": "06dc73a27494477d",
+   "generated_at": "2026-12-10T13:47:20-05:00",
+   "input_hash": "34267da5acef61cf",
    "model": "inkling-2-mini",
    "name": "MuSiQue",
    "prompt_version": "d4",
@@ -48503,10 +48698,10 @@
     "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
     "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal"
    ],
-   "text": "MuSiQue is a multi-hop question-answering dataset used to evaluate decomposition, retrieval, verification, and multi-agent reasoning.",
+   "text": "MuSiQue is a multi-hop question-answering dataset used to test decomposition, retrieval, and reasoning, including 4-hop settings.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe MuSiQue as a multi-hop QA dataset used for decomposition, retrieval, verification, and multi-agent reasoning evaluations."
+   "verifier_reason": "Passages describe MuSiQue as a multi-hop QA dataset (including 4-hop settings) used to test decomposition, retrieval, and reasoning."
   },
   "musique-4-hop": {
    "generated_at": "2026-12-05T23:31:27-05:00",
@@ -53803,19 +53998,19 @@
   },
   "per-chunk-filtering": {
    "evidence_quote": "Per-chunk filtering is structurally wrong for multi-hop.",
-   "generated_at": "2026-12-06T04:27:26-05:00",
-   "input_hash": "3a54ca75fe7c8157",
+   "generated_at": "2026-12-10T13:48:42-05:00",
+   "input_hash": "370edf0da4551fc2",
    "model": "inkling-2-mini",
    "name": "Per-Chunk Filtering",
    "prompt_version": "d4",
    "source_notes": [
-    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-    "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag"
+    "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+    "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
    ],
-   "text": "Per-Chunk Filtering is a technique that treats one retrieved chunk as a sufficient premise for an answer; it is structurally wrong for multi-hop retrieval.",
+   "text": "Per-Chunk Filtering is a method that scores each chunk as a sufficient premise for an answer; it is structurally wrong for multi-hop questions.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state per-chunk filtering/scoring treats one chunk as a sufficient premise and is structurally wrong for multi-hop."
+   "verifier_reason": "Passage states per-chunk scoring assumes one chunk is a sufficient premise and is structurally wrong for multi-hop."
   },
   "per-chunk-gating": {
    "candidate": "Per-chunk gating is a filtering control that is significantly worse than not filtering at all in every cell, with the penalty growing as generator capability rises.",
@@ -59097,20 +59292,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen2.5-7b": {
-   "evidence_quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph",
-   "generated_at": "2026-12-06T04:27:26-05:00",
-   "input_hash": "2527379583bf0a51",
+   "evidence_quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637 and captures 31% of that ceiling",
+   "generated_at": "2026-12-10T13:48:05-05:00",
+   "input_hash": "c1aa84c9cf80357a",
    "model": "inkling-2-mini",
    "name": "Qwen2.5-7B",
    "prompt_version": "d4",
    "source_notes": [
     "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-    "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag"
+    "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+    "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
    ],
-   "text": "Qwen2.5-7B is an off-the-shelf model used as a decomposer, given the question and the top retrieved paragraph.",
+   "text": "Qwen2.5-7B is a model used as an off-the-shelf decomposer for multi-hop questions; given the question and top retrieved paragraph, it reaches 0.637 and captures 31% of the gold-decomposition ceiling, only at two hops.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe an off-the-shelf Qwen2.5-7B decomposer given the question and top retrieved paragraph."
+   "verifier_reason": "Passages state it is an off-the-shelf decomposer reaching 0.637, capturing 31% of the ceiling, only at two hops."
   },
   "qwen2.5-coder-1.5b": {
    "generated_at": "2026-12-06T00:34:20-05:00",
@@ -64468,21 +64664,6 @@
    "verdict": "supported",
    "verifier_reason": "Passage states routing code sends requests below a threshold to a stronger model."
   },
-  "routing-decomposition-by-question-structure": {
-   "evidence_quote": "single-hop lookups go direct, comparisons go parallel with self-contained sub-questions, chained questions go sequential with answers feeding the next hop, and suspect decomposition quality falls back to direct retrieval",
-   "generated_at": "2026-12-06T04:28:20-05:00",
-   "input_hash": "6094aea3dffccd96",
-   "model": "inkling-2-mini",
-   "name": "routing decomposition by question structure",
-   "prompt_version": "d4",
-   "source_notes": [
-    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag"
-   ],
-   "text": "Routing decomposition by question structure is a method that sends single-hop lookups direct, comparisons parallel with self-contained sub-questions, chained questions sequential with answers feeding the next hop, and falls back to direct retrieval when decomposition quality is suspect.",
-   "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passage directly states the routing rules for single-hop, comparison, chained questions and suspect-quality fallback."
-  },
   "routing-savings": {
    "generated_at": "2026-12-04T15:33:13-05:00",
    "input_hash": "ede7d4814a15f3f5",
@@ -68193,21 +68374,6 @@
    "verdict": "supported",
    "verifier_reason": "Passage states exactly that shared-key reasoning blocks let one model's chain of thought be decoded by a weaker sibling."
   },
-  "shared-qa-cache": {
-   "evidence_quote": "A shared QA cache stores intermediate answers so later questions reuse them",
-   "generated_at": "2026-12-06T04:28:34-05:00",
-   "input_hash": "0a00c4cd2e0106df",
-   "model": "inkling-2-mini",
-   "name": "Shared QA cache",
-   "prompt_version": "d4",
-   "source_notes": [
-    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag"
-   ],
-   "text": "A shared QA cache is a tool that stores intermediate answers so later questions can reuse them.",
-   "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passage states the cache stores intermediate answers so later questions reuse them, matching the definition."
-  },
   "shared-scratchpad": {
    "evidence_quote": "everything visible to all agents is verbose and hard to audit",
    "generated_at": "2026-12-04T18:46:33-05:00",
@@ -70657,19 +70823,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "squad": {
-   "evidence_quote": "against 0.951 on single-hop SQuAD",
-   "generated_at": "2026-12-06T04:28:34-05:00",
-   "input_hash": "5142f68fd037c94c",
+   "evidence_quote": "the same pipeline reaches 0.951 on single-hop SQuAD",
+   "generated_at": "2026-12-10T13:48:05-05:00",
+   "input_hash": "161f5c28b184b889",
    "model": "inkling-2-mini",
    "name": "SQuAD",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag"
+    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+    "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+    "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
    ],
-   "text": "SQuAD is a single-hop dataset used as a comparison point for entailment scoring.",
+   "text": "SQuAD is a single-hop question-answering dataset; the same entailment pipeline reaches 0.951 AUC on it.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage contrasts multi-hop datasets with single-hop SQuAD in entailment scoring, implying it is a single-hop comparison point."
+   "verifier_reason": "Passages call SQuAD single-hop and report the same entailment pipeline reaching 0.951 AUC on it."
   },
   "srb-legal-rag": {
    "generated_at": "2026-12-05T02:49:30-05:00",
@@ -82871,5 +83039,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T12:50:13-05:00"
+ "updated_at": "2026-12-10T13:50:21-05:00"
 }

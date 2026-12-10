@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1164,
+ "completion_tokens": 892,
+ "reasoning_tokens": 677,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.4,
+ "completion_tokens_all": 892,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote reports AUC on HotpotQA."
+  },
+  {
+   "id": 1,
+   "source": "2WikiMultihopQA",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote reports AUC on 2WikiMultihopQA."
+  },
+  {
+   "id": 2,
+   "source": "MuSiQue",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote reports embedding AUC on MuSiQue."
+  },
+  {
+   "id": 3,
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "Exact Match",
+   "verdict": "supported",
+   "reason": "Quote reports Exact Match on HotpotQA."
+  },
+  {
+   "id": 4,
+   "source": "MuSiQue",
+   "relation": "measured_by",
+   "target": "Exact Match",
+   "verdict": "supported",
+   "reason": "Quote reports Exact Match on MuSiQue."
+  },
+  {
+   "id": 5,
+   "source": "Decomposition",
+   "relation": "improves_on",
+   "target": "Per-chunk filtering",
+   "verdict": "supported",
+   "reason": "Title says decomposition repairs per-chunk filtering."
+  }
+ ]
+}

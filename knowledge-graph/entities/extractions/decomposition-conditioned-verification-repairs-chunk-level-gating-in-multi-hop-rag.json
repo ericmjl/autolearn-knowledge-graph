@@ -4,25 +4,25 @@
  "prompt_version": "e3",
  "model": "inkling-2-mini",
  "mode": "whole",
- "note_sha": "490a747217aab5dc",
- "extracted_at": "2026-12-06T04:16:02-05:00",
- "prompt_tokens": 1839,
- "completion_tokens": 5328,
- "reasoning_tokens": 4394,
+ "note_sha": "ca394db42a1603a6",
+ "extracted_at": "2026-12-10T13:23:20-05:00",
+ "prompt_tokens": 2008,
+ "completion_tokens": 6225,
+ "reasoning_tokens": 4947,
  "finish_reason": "stop",
  "attempts": 2,
- "seconds": 275.8,
- "completion_tokens_all": 17328,
+ "seconds": 373.8,
+ "completion_tokens_all": 18225,
  "entities": [
   {
    "name": "Decomposition-conditioned verification",
    "type": "Method",
-   "quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval."
+   "quote": "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG"
   },
   {
-   "name": "Per-chunk filtering",
+   "name": "Chunk-level gating",
    "type": "Concept",
-   "quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval."
+   "quote": "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG"
   },
   {
    "name": "Multi-hop RAG",
@@ -30,9 +30,19 @@
    "quote": "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG"
   },
   {
+   "name": "Entailment",
+   "type": "Method",
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue"
+  },
+  {
+   "name": "Qwen2.5-7B",
+   "type": "Tool",
+   "quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637 and captures 31% of that ceiling"
+  },
+  {
    "name": "HotpotQA",
    "type": "Dataset",
-   "quote": "so entailment drops to 0.643 on HotpotQA, 0.523 on 2WikiMultihopQA and 0.560 on MuSiQue"
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue"
   },
   {
    "name": "MuSiQue",
@@ -40,89 +50,85 @@
    "quote": "With MuSiQue's gold decomposition, entailment on a later hop rises from 0.546, chance, to 0.840"
   },
   {
-   "name": "Entailment",
+   "name": "SQuAD",
+   "type": "Dataset",
+   "quote": "the same pipeline reaches 0.951 on single-hop SQuAD"
+  },
+  {
+   "name": "2WikiMultihopQA",
+   "type": "Dataset",
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue"
+  },
+  {
+   "name": "AUC",
    "type": "Metric",
-   "quote": "so entailment drops to 0.643 on HotpotQA, 0.523 on 2WikiMultihopQA and 0.560 on MuSiQue"
-  },
-  {
-   "name": "Qwen2.5-7B",
-   "type": "Tool",
-   "quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637"
-  },
-  {
-   "name": "Berry Mingus",
-   "type": "Person",
-   "quote": "Berry Mingus argues for routing decomposition by question structure"
-  },
-  {
-   "name": "routing decomposition by question structure",
-   "type": "Method",
-   "quote": "Berry Mingus argues for routing decomposition by question structure"
-  },
-  {
-   "name": "RT-RAG",
-   "type": "Paper",
-   "quote": "Decomposition fails in two ways (RT-RAG)"
-  },
-  {
-   "name": "Shared QA cache",
-   "type": "Tool",
-   "quote": "A shared QA cache stores intermediate answers so later questions reuse them"
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA"
   }
  ],
  "relations": [
   {
    "source": "Decomposition-conditioned verification",
    "relation": "improves_on",
-   "target": "Per-chunk filtering",
-   "quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval.",
+   "target": "Chunk-level gating",
+   "quote": "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG",
    "verifier": "supported",
-   "verifier_reason": "Quote says it restores accuracy that per-chunk filtering destroys."
+   "verifier_reason": "Quote says decomposition-conditioned verification repairs chunk-level gating."
   },
   {
-   "source": "routing decomposition by question structure",
-   "relation": "proposed_by",
-   "target": "Berry Mingus",
-   "quote": "Berry Mingus argues for routing decomposition by question structure",
+   "source": "Entailment",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
    "verifier": "supported",
-   "verifier_reason": "Quote says Berry Mingus argues for routing decomposition by question structure."
-  }
- ],
- "dropped": [
-  {
-   "kind": "entity",
-   "item": {
-    "name": "Per-chunk verification",
-    "type": "Concept",
-    "quote": "Per-chunk verification treats one chunk as a sufficient premise, but a multi-hop answer never has one, so entailment drops to 0.643 on HotpotQA"
-   },
-   "reason": "quote not in note"
+   "verifier_reason": "Quote reports entailment AUC on HotpotQA."
   },
   {
-   "kind": "relation",
-   "item": {
-    "source": "Per-chunk verification",
-    "relation": "evaluated_on",
-    "target": "HotpotQA",
-    "quote": "Per-chunk verification treats one chunk as a sufficient premise, but a multi-hop answer never has one, so entailment drops to 0.643 on HotpotQA"
-   },
-   "reason": "endpoint not an extracted entity"
+   "source": "Entailment",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports entailment AUC on MuSiQue."
+  },
+  {
+   "source": "Entailment",
+   "relation": "evaluated_on",
+   "target": "2WikiMultihopQA",
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports entailment AUC on 2WikiMultihopQA."
+  },
+  {
+   "source": "Entailment",
+   "relation": "evaluated_on",
+   "target": "SQuAD",
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, while the same pipeline reaches 0.951 on single-hop SQuAD",
+   "verifier": "supported",
+   "verifier_reason": "Quote says same pipeline reaches 0.951 on single-hop SQuAD."
+  },
+  {
+   "source": "Entailment",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA",
+   "verifier": "supported",
+   "verifier_reason": "Quote scores entailment with AUC."
+  },
+  {
+   "source": "Qwen2.5-7B",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "With MuSiQue's gold decomposition, entailment on a later hop rises from 0.546, chance, to 0.840, a paired lift of +0.355 with interval [0.331, 0.382], and hop count stops mattering: 0.848, 0.849 and 0.804 at two, three and four hops. An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637 and captures 31% of that ceiling, and only at two hops.",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Qwen2.5-7B decomposer performance in MuSiQue context."
   }
  ],
+ "dropped": [],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 12,
-  "relations": 4
+  "entities": 10,
+  "relations": 7
  },
- "rejected_by_verifier": [
-  {
-   "source": "MuSiQue",
-   "relation": "measured_by",
-   "target": "Entailment",
-   "quote": "With MuSiQue's gold decomposition, entailment on a later hop rises from 0.546, chance, to 0.840",
-   "verifier": "co_mention",
-   "verifier_reason": "Quote mentions MuSiQue and entailment but does not assert MuSiQue is measured by entailment."
-  }
- ]
+ "rejected_by_verifier": []
 }

@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "042e348131627931",
+ "extracted_at": "2026-12-10T13:20:09-05:00",
+ "prompt_tokens": 1731,
+ "completion_tokens": 4895,
+ "reasoning_tokens": 3752,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 186.1,
+ "completion_tokens_all": 4895,
+ "entities": [
+  {
+   "name": "Verification Without Sufficiency",
+   "type": "Paper",
+   "quote": "Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "Entailment reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD"
+  },
+  {
+   "name": "2WikiMultihopQA",
+   "type": "Dataset",
+   "quote": "Entailment reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD"
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "On MuSiQue, embedding AUC falls monotonically from 0.819 at two hops to 0.677 at four."
+  },
+  {
+   "name": "SQuAD",
+   "type": "Dataset",
+   "quote": "against 0.951 on single-hop SQuAD"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "Entailment reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD"
+  },
+  {
+   "name": "Exact Match",
+   "type": "Metric",
+   "quote": "per-chunk gating is significantly worse than not filtering (-13.4 Exact Match on HotpotQA, -6.2 on 2Wiki, -11.2 on MuSiQue)"
+  },
+  {
+   "name": "Per-chunk filtering",
+   "type": "Method",
+   "quote": "Per-Chunk Filtering Fails on Multi-Hop RAG"
+  },
+  {
+   "name": "Decomposition",
+   "type": "Method",
+   "quote": "Decomposition Repairs It"
+  },
+  {
+   "name": "Qwen2.5-7B",
+   "type": "Tool",
+   "quote": "an off-the-shelf Qwen2.5-7B decomposer reaches 0.637"
+  }
+ ],
+ "relations": [
+  {
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Entailment reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AUC on HotpotQA."
+  },
+  {
+   "source": "2WikiMultihopQA",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Entailment reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AUC on 2WikiMultihopQA."
+  },
+  {
+   "source": "MuSiQue",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "On MuSiQue, embedding AUC falls monotonically from 0.819 at two hops to 0.677 at four.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports embedding AUC on MuSiQue."
+  },
+  {
+   "source": "HotpotQA",
+   "relation": "measured_by",
+   "target": "Exact Match",
+   "quote": "per-chunk gating is significantly worse than not filtering (-13.4 Exact Match on HotpotQA, -6.2 on 2Wiki, -11.2 on MuSiQue)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Exact Match on HotpotQA."
+  },
+  {
+   "source": "MuSiQue",
+   "relation": "measured_by",
+   "target": "Exact Match",
+   "quote": "per-chunk gating is significantly worse than not filtering (-13.4 Exact Match on HotpotQA, -6.2 on 2Wiki, -11.2 on MuSiQue)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Exact Match on MuSiQue."
+  },
+  {
+   "source": "Decomposition",
+   "relation": "improves_on",
+   "target": "Per-chunk filtering",
+   "quote": "Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It",
+   "verifier": "supported",
+   "verifier_reason": "Title says decomposition repairs per-chunk filtering."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "SQuAD",
+    "relation": "measured_by",
+    "target": "AUC",
+    "quote": "against 0.951 on single-hop SQuAD"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

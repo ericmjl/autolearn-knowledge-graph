@@ -10075,18 +10075,18 @@
   "kind": "evergreen",
   "surface": "Decomposition-conditioned verification",
   "type": "Method",
-  "quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval.",
+  "quote": "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG",
   "id": "decomposition-conditioned-verification",
   "how": "alias"
  },
  {
   "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
   "kind": "evergreen",
-  "surface": "Per-chunk filtering",
+  "surface": "Chunk-level gating",
   "type": "Concept",
-  "quote": "Decomposition-conditioned verification restores the accuracy that per-chunk filtering destroys in multi-hop retrieval.",
-  "id": "per-chunk-filtering",
-  "how": "alias"
+  "quote": "Decomposition-conditioned verification repairs chunk-level gating in multi-hop RAG",
+  "id": "chunk-level-gating",
+  "how": "new"
  },
  {
   "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
@@ -10100,9 +10100,27 @@
  {
   "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
   "kind": "evergreen",
+  "surface": "Entailment",
+  "type": "Method",
+  "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
+  "id": "entailment",
+  "how": "alias"
+ },
+ {
+  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+  "kind": "evergreen",
+  "surface": "Qwen2.5-7B",
+  "type": "Tool",
+  "quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637 and captures 31% of that ceiling",
+  "id": "qwen2.5-7b",
+  "how": "alias"
+ },
+ {
+  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+  "kind": "evergreen",
   "surface": "HotpotQA",
   "type": "Dataset",
-  "quote": "so entailment drops to 0.643 on HotpotQA, 0.523 on 2WikiMultihopQA and 0.560 on MuSiQue",
+  "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
   "id": "hotpotqa",
   "how": "alias"
  },
@@ -10118,55 +10136,28 @@
  {
   "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
   "kind": "evergreen",
-  "surface": "Entailment",
+  "surface": "SQuAD",
+  "type": "Dataset",
+  "quote": "the same pipeline reaches 0.951 on single-hop SQuAD",
+  "id": "squad",
+  "how": "alias"
+ },
+ {
+  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+  "kind": "evergreen",
+  "surface": "2WikiMultihopQA",
+  "type": "Dataset",
+  "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
+  "id": "2wikimultihopqa",
+  "how": "alias"
+ },
+ {
+  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+  "kind": "evergreen",
+  "surface": "AUC",
   "type": "Metric",
-  "quote": "so entailment drops to 0.643 on HotpotQA, 0.523 on 2WikiMultihopQA and 0.560 on MuSiQue",
-  "id": "entailment",
-  "how": "alias"
- },
- {
-  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-  "kind": "evergreen",
-  "surface": "Qwen2.5-7B",
-  "type": "Tool",
-  "quote": "An off-the-shelf Qwen2.5-7B decomposer, given the question and the top retrieved paragraph, reaches 0.637",
-  "id": "qwen2.5-7b",
-  "how": "alias"
- },
- {
-  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-  "kind": "evergreen",
-  "surface": "Berry Mingus",
-  "type": "Person",
-  "quote": "Berry Mingus argues for routing decomposition by question structure",
-  "id": "berry-mingus",
-  "how": "alias"
- },
- {
-  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-  "kind": "evergreen",
-  "surface": "routing decomposition by question structure",
-  "type": "Method",
-  "quote": "Berry Mingus argues for routing decomposition by question structure",
-  "id": "routing-decomposition-by-question-structure",
-  "how": "alias"
- },
- {
-  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-  "kind": "evergreen",
-  "surface": "RT-RAG",
-  "type": "Paper",
-  "quote": "Decomposition fails in two ways (RT-RAG)",
-  "id": "rt-rag",
-  "how": "alias"
- },
- {
-  "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-  "kind": "evergreen",
-  "surface": "Shared QA cache",
-  "type": "Tool",
-  "quote": "A shared QA cache stores intermediate answers so later questions reuse them",
-  "id": "shared-qa-cache",
+  "quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA",
+  "id": "auroc",
   "how": "alias"
  },
  {
@@ -55779,7 +55770,7 @@
   "type": "Tool",
   "quote": "SwarmResearch is an orchestrator-subagent harness for open-ended optimization problems.",
   "id": "swarmresearch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55788,7 +55779,7 @@
   "type": "Method",
   "quote": "A Shepherd Agent keeps global context over all Search Agent activity",
   "id": "shepherd-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55797,7 +55788,7 @@
   "type": "Concept",
   "quote": "steers a population of Search Agents through parent selection",
   "id": "search-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55806,7 +55797,7 @@
   "type": "Method",
   "quote": "Explorer Search Agents start with fresh context windows",
   "id": "explorer-search-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55815,7 +55806,7 @@
   "type": "Method",
   "quote": "Optimizer Search Agents inherit their parent's conversation history",
   "id": "optimizer-search-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55824,7 +55815,7 @@
   "type": "Tool",
   "quote": "In CORAL, agents see that another agent found a stronger solution",
   "id": "coral",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55833,7 +55824,7 @@
   "type": "Method",
   "quote": "SwarmResearch exceeds or matches LLM-guided evolution (EvoX) and the multi-agent baseline CORAL on 13/15 tasks",
   "id": "evox",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55842,7 +55833,7 @@
   "type": "Dataset",
   "quote": "Across 15 open-ended optimization tasks, SwarmResearch exceeds or matches",
   "id": "open-ended-optimization-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55851,7 +55842,7 @@
   "type": "Concept",
   "quote": "context accumulation that traps agents in one high-level approach",
   "id": "context-accumulation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55860,7 +55851,7 @@
   "type": "Concept",
   "quote": "A single editable program state turns search into greedy local search",
   "id": "greedy-local-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55869,7 +55860,7 @@
   "type": "Method",
   "quote": "Branch-based versioning preserves competing approaches",
   "id": "branch-based-versioning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
@@ -55878,7 +55869,7 @@
   "type": "Method",
   "quote": "Orchestrator-guided scaling beats optimal fixed scaling",
   "id": "orchestrator-guided-scaling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
@@ -60162,6 +60153,96 @@
   "type": "Method",
   "quote": "verifier-written tests inherit the premise-level blind spot",
   "id": "verifier-written-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "Verification Without Sufficiency",
+  "type": "Paper",
+  "quote": "Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It",
+  "id": "verification-without-sufficiency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "Entailment reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "2WikiMultihopQA",
+  "type": "Dataset",
+  "quote": "Entailment reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD",
+  "id": "2wikimultihopqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "On MuSiQue, embedding AUC falls monotonically from 0.819 at two hops to 0.677 at four.",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "SQuAD",
+  "type": "Dataset",
+  "quote": "against 0.951 on single-hop SQuAD",
+  "id": "squad",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "Entailment reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue, against 0.951 on single-hop SQuAD",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "Exact Match",
+  "type": "Metric",
+  "quote": "per-chunk gating is significantly worse than not filtering (-13.4 Exact Match on HotpotQA, -6.2 on 2Wiki, -11.2 on MuSiQue)",
+  "id": "exact-match",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "Per-chunk filtering",
+  "type": "Method",
+  "quote": "Per-Chunk Filtering Fails on Multi-Hop RAG",
+  "id": "per-chunk-filtering",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "Decomposition",
+  "type": "Method",
+  "quote": "Decomposition Repairs It",
+  "id": "decomposition",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+  "kind": "source-note",
+  "surface": "Qwen2.5-7B",
+  "type": "Tool",
+  "quote": "an off-the-shelf Qwen2.5-7B decomposer reaches 0.637",
+  "id": "qwen2.5-7b",
   "how": "alias"
  },
  {
@@ -65076,7 +65157,7 @@
   "type": "Tool",
   "quote": "appends a short summary of its approach and evaluation score to a findings.md lineage log",
   "id": "findings.md",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "orchestrator-guided-search-keeps-competing-approaches-alive",
@@ -65094,7 +65175,7 @@
   "type": "Method",
   "quote": "beats optimal fixed scaling on 4 of 5 tasks",
   "id": "optimal-fixed-scaling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "orchestrator-guided-search-keeps-competing-approaches-alive",

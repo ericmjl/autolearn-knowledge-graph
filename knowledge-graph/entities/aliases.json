@@ -26403,27 +26403,9 @@
    "aliases": [],
    "status": "auto"
   },
-  "berry-mingus": {
-   "name": "Berry Mingus",
-   "type": "Person",
-   "aliases": [],
-   "status": "auto"
-  },
-  "routing-decomposition-by-question-structure": {
-   "name": "routing decomposition by question structure",
-   "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
   "rt-rag": {
    "name": "RT-RAG",
    "type": "Paper",
-   "aliases": [],
-   "status": "auto"
-  },
-  "shared-qa-cache": {
-   "name": "Shared QA cache",
-   "type": "Tool",
    "aliases": [],
    "status": "auto"
   },
@@ -34068,6 +34050,12 @@
   "optimal-fixed-scaling": {
    "name": "optimal fixed scaling",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chunk-level-gating": {
+   "name": "Chunk-level gating",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -49185,6 +49173,16 @@
    "string": 0.769,
    "cosine": 0.849,
    "note": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Chunk-level gating",
+   "b": "per-chunk gating",
+   "b_id": "per-chunk-gating",
+   "string": 0.706,
+   "cosine": 0.877,
+   "note": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
