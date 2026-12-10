@@ -1647,6 +1647,114 @@
   "how": "alias"
  },
  {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Golden set",
+  "type": "Concept",
+  "quote": "A golden set keeps its pass rate comparable across refreshes",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Stable regression core",
+  "type": "Concept",
+  "quote": "partitioning the set into a stable regression core and a rolling fresh slice",
+  "id": "stable-regression-core",
+  "how": "new"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Rolling slice",
+  "type": "Concept",
+  "quote": "feed the rolling slice from the weekly triage",
+  "id": "rolling-slice",
+  "how": "new"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Weekly triage",
+  "type": "Method",
+  "quote": "feed the rolling slice from the weekly triage",
+  "id": "weekly-triage",
+  "how": "new"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Monthly versioned refresh",
+  "type": "Method",
+  "quote": "a monthly versioned refresh into the rolling slice",
+  "id": "monthly-versioned-refresh",
+  "how": "new"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Quarterly audit",
+  "type": "Method",
+  "quote": "a quarterly audit of a sample of old labels against the current standard",
+  "id": "quarterly-audit",
+  "how": "new"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Schema migration",
+  "type": "Method",
+  "quote": "A deliberate core change is a schema migration",
+  "id": "schema-migration",
+  "how": "new"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Dataset version",
+  "type": "Concept",
+  "quote": "bump the dataset version, document what changed and why",
+  "id": "dataset-versioning",
+  "how": "auto-merge string=0.91 cos=0.93"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Pass rate",
+  "type": "Metric",
+  "quote": "A golden set keeps its pass rate comparable across refreshes",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Production traffic",
+  "type": "Concept",
+  "quote": "the set should come from production traffic",
+  "id": "production-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Git history",
+  "type": "Tool",
+  "quote": "so the Git history makes a pass-rate move attributable",
+  "id": "git-history",
+  "how": "alias"
+ },
+ {
+  "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+  "kind": "evergreen",
+  "surface": "Core change",
+  "type": "Concept",
+  "quote": "a refresh of the rolling slice is free while a core change is a declared event",
+  "id": "core-change",
+  "how": "new"
+ },
+ {
   "note": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
   "kind": "evergreen",
   "surface": "false-alarm rate",
@@ -19428,7 +19536,7 @@
   "type": "Concept",
   "quote": "Monitorability is a trainable attribute of a policy, not a fixed property of the model.",
   "id": "monitorability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -19437,7 +19545,7 @@
   "type": "Method",
   "quote": "the repair is an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75)",
   "id": "lcvar-objective",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -19446,7 +19554,7 @@
   "type": "Concept",
   "quote": "an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75)",
   "id": "mutual-information",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -19455,7 +19563,7 @@
   "type": "Method",
   "quote": "plus a conditional chi-squared divergence constraint that penalizes arbitrary re-mappings between CoT and output",
   "id": "conditional-chi-squared-divergence-constraint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -19464,7 +19572,7 @@
   "type": "Method",
   "quote": "with gradient masking keeping the mutual-information gradient on the CoT tokens and the divergence gradient on the output tokens",
   "id": "gradient-masking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -19500,7 +19608,7 @@
   "type": "Metric",
   "quote": "an obfuscating policy on MBPP regains a true-pass rate of 48.6 percent",
   "id": "true-pass-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -19509,7 +19617,7 @@
   "type": "Metric",
   "quote": "recovers 56.3 percent of the mean monitorability loss",
   "id": "monitorability-loss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -19518,7 +19626,7 @@
   "type": "Dataset",
   "quote": "across HarmBench, StrongREJECT and SORRY-Bench",
   "id": "harmbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
@@ -19527,7 +19635,7 @@
   "type": "Metric",
   "quote": "safe-class F1 and balanced accuracy improve for both CoT monitors and an activation probe across HarmBench",
   "id": "safe-class-f1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
@@ -35937,6 +36045,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+  "kind": "source-note",
+  "surface": "Golden eval datasets",
+  "type": "Concept",
+  "quote": "golden eval datasets rot silently within months",
+  "id": "golden-eval-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+  "kind": "source-note",
+  "surface": "stable regression core",
+  "type": "Concept",
+  "quote": "Partition the set into a stable regression core and a rolling fresh slice.",
+  "id": "stable-regression-core",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+  "kind": "source-note",
+  "surface": "rolling fresh slice",
+  "type": "Concept",
+  "quote": "version a refresh monthly into a rolling fresh slice",
+  "id": "rolling-fresh-slice",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+  "kind": "source-note",
+  "surface": "production traffic",
+  "type": "Concept",
+  "quote": "The defining examples come from production traffic or a closed beta with real humans and instrumented logging.",
+  "id": "production-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+  "kind": "source-note",
+  "surface": "closed beta",
+  "type": "Concept",
+  "quote": "The defining examples come from production traffic or a closed beta with real humans and instrumented logging.",
+  "id": "closed-beta",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+  "kind": "source-note",
+  "surface": "frozen green dashboard",
+  "type": "Concept",
+  "quote": "The failure mode is a frozen green dashboard nobody believes.",
+  "id": "frozen-green-dashboard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+  "kind": "source-note",
+  "surface": "thumbs-downs",
+  "type": "Concept",
+  "quote": "Pull 50 recent thumbs-downs and check how many the eval set would have caught.",
+  "id": "thumbs-downs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+  "kind": "source-note",
+  "surface": "production incident",
+  "type": "Concept",
+  "quote": "Every production incident becomes a golden case before it is closed.",
+  "id": "production-incidents",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
   "kind": "source-note",
   "surface": "ConstraintRot",
@@ -45978,7 +46158,7 @@
   "type": "Paper",
   "quote": "Notes on: Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
   "id": "monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
@@ -45996,7 +46176,7 @@
   "type": "Method",
   "quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%",
   "id": "mi-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
@@ -46005,7 +46185,7 @@
   "type": "Method",
   "quote": "the full method retains 37.4% recall, cuts the false-positive rate to 3.9% (close to the base 2.9%), and raises the true-pass rate from 11.2% to 48.6%",
   "id": "full-method",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
@@ -46014,7 +46194,7 @@
   "type": "Concept",
   "quote": "CoT monitorability degrades during training through compression, monitor pressure, and synthetic-document obfuscation.",
   "id": "cot-monitorability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
@@ -46059,7 +46239,7 @@
   "type": "Metric",
   "quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%",
   "id": "hack-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",

@@ -1,0 +1,96 @@
+{
+ "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "67d8c67cd1b3eaeb",
+ "extracted_at": "2026-12-10T08:17:22-05:00",
+ "prompt_tokens": 1593,
+ "completion_tokens": 4191,
+ "reasoning_tokens": 3656,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 183.7,
+ "completion_tokens_all": 4191,
+ "entities": [
+  {
+   "name": "Golden eval datasets",
+   "type": "Concept",
+   "quote": "golden eval datasets rot silently within months"
+  },
+  {
+   "name": "stable regression core",
+   "type": "Concept",
+   "quote": "Partition the set into a stable regression core and a rolling fresh slice."
+  },
+  {
+   "name": "rolling fresh slice",
+   "type": "Concept",
+   "quote": "version a refresh monthly into a rolling fresh slice"
+  },
+  {
+   "name": "production traffic",
+   "type": "Concept",
+   "quote": "The defining examples come from production traffic or a closed beta with real humans and instrumented logging."
+  },
+  {
+   "name": "closed beta",
+   "type": "Concept",
+   "quote": "The defining examples come from production traffic or a closed beta with real humans and instrumented logging."
+  },
+  {
+   "name": "frozen green dashboard",
+   "type": "Concept",
+   "quote": "The failure mode is a frozen green dashboard nobody believes."
+  },
+  {
+   "name": "thumbs-downs",
+   "type": "Concept",
+   "quote": "Pull 50 recent thumbs-downs and check how many the eval set would have caught."
+  },
+  {
+   "name": "production incident",
+   "type": "Concept",
+   "quote": "Every production incident becomes a golden case before it is closed."
+  }
+ ],
+ "relations": [
+  {
+   "source": "production traffic",
+   "relation": "contrasts_with",
+   "target": "closed beta",
+   "quote": "The defining examples come from production traffic or a closed beta with real humans and instrumented logging.",
+   "verifier": "supported",
+   "verifier_reason": "Quote presents production traffic and closed beta as alternatives (\"or\")."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "eval set",
+    "type": "Concept",
+    "quote": "Eval sets belong in the same repo as prompts, under the same review."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "thumbs-downs",
+    "relation": "evaluated_on",
+    "target": "eval set",
+    "quote": "Pull 50 recent thumbs-downs and check how many the eval set would have caught."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

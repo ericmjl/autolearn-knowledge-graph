@@ -1108,19 +1108,20 @@
    "verifier_reason": "Passage says abstention errors must be reported in both directions, alongside risk and coverage reported with finite-sample uncertainty."
   },
   "abstention-rate": {
-   "evidence_quote": "abstention share is the canary, because abstention at scale means the judge needs better inputs rather than a better prompt",
-   "generated_at": "2026-12-05T20:35:05-05:00",
-   "input_hash": "33a3cc9a0395010d",
+   "evidence_quote": "Tracked over time, the abstention rate is often the first observable symptom of prompt instability or distribution shift",
+   "generated_at": "2026-12-10T08:44:57-05:00",
+   "input_hash": "e650d96d06c27351",
    "model": "inkling-2-mini",
    "name": "Abstention rate",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
     "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures"
    ],
-   "text": "Abstention rate is the share of cases where a judge abstains; it acts as a canary for whether the judge has the evidence it needs and as the falsifier of a holdout's claim.",
+   "text": "Abstention rate is the share of cases a judge or human abstains from, tracked separately from covered accuracy as a canary for prompt instability, distribution shift, and whether a holdout's claim holds.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage calls abstention share the canary for missing evidence/inputs and the falsifier of the holdout's claim."
+   "verifier_reason": "Passages define it as abstention share/rate for judges and humans, tracked separately from covered accuracy as a canary and falsifier of holdout claims."
   },
   "abstention-share": {
    "evidence_quote": "tracked over time, the abstention share is often the first observable symptom",
@@ -13444,6 +13445,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as the knob setting the compaction trigger; lower compacts earlier, higher keeps more verbatim history."
   },
+  "compaction_trigger": {
+   "evidence_quote": "To compact now, the caller appends a compaction_trigger as the last input item",
+   "generated_at": "2026-12-10T08:44:57-05:00",
+   "input_hash": "ff56b261d513d54f",
+   "model": "inkling-2-mini",
+   "name": "compaction_trigger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-re-derives-state-at-every-window-boundary",
+    "notes-on-compaction-openai-api"
+   ],
+   "text": "A compaction_trigger is an input item the caller appends as the last item to compact now; it does not carry developer-added additional_tools declarations, so tools must be re-supplied or appended before the next user message.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is appended as the last input item to compact now and does not carry additional_tools declarations."
+  },
   "comparison-judge": {
    "evidence_quote": "one comparison judge holds disagreement as a distinct diagnostic",
    "generated_at": "2026-12-09T00:28:19-05:00",
@@ -14403,6 +14420,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a harness configuration point that trims a large tool catalog before selection."
   },
+  "configuration_update": {
+   "evidence_quote": "the API emits a fresh configuration_update right after the compaction item",
+   "generated_at": "2026-12-10T08:44:57-05:00",
+   "input_hash": "9d02e73c5219d9a3",
+   "model": "inkling-2-mini",
+   "name": "configuration_update",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-re-derives-state-at-every-window-boundary",
+    "notes-on-compaction-openai-api"
+   ],
+   "text": "A configuration_update is an item carrying the latest explicitly set values for updated fields, such as reasoning.effort and text.format; the API emits one after compaction, and the standalone endpoint requires the caller to strip old ones and append a fresh one before the next user message.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it carries latest explicitly set values for updated fields, is emitted after compaction, and standalone endpoint requires stripping old ones and appending a fresh one."
+  },
   "confirmation-set": {
    "evidence_quote": "reserve a fresh or tightly controlled confirmation set for the release claim",
    "generated_at": "2026-12-08T19:29:26-05:00",
@@ -14479,19 +14512,20 @@
    "verifier_reason": "Passage says agents drift toward agreement and positive conformity shifts sentiment, indicating shared sentiment convergence."
   },
   "confused-deputy": {
-   "evidence_quote": "where the confused deputy is the permission harness itself",
-   "generated_at": "2026-12-05T20:36:07-05:00",
-   "input_hash": "43e625dd1b661358",
+   "evidence_quote": "where a server acts with its own broad privileges instead of the requesting user's permissions",
+   "generated_at": "2026-12-10T08:44:57-05:00",
+   "input_hash": "11fcd2469c338cdd",
    "model": "inkling-2-mini",
    "name": "confused deputy",
    "prompt_version": "d4",
    "source_notes": [
+    "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
     "reusable-allow-rules-widen-authority-beyond-the-approved-task"
    ],
-   "text": "A failure mode where a permission harness re-delegates authority the task never authorized, as when a reusable rule is persisted as a context-free syntactic string.",
+   "text": "The confused deputy is a failure mode where a server or permission harness acts with its own broad privileges or re-delegates authority instead of the requesting user's or task's permissions.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly defines it as the confusion where a reusable context-free syntactic rule re-delegates unauthorized authority, with the permission harness as the confused deputy."
+   "verifier_reason": "Passages describe it as a server or permission harness acting with its own broad privileges or re-delegating authority beyond the user's/task's permissions."
   },
   "confused-environment-attack": {
    "evidence_quote": "it is closer to a confused-environment attack",
@@ -16498,6 +16532,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists it as a tracked metric per task type alongside the other named metrics."
   },
+  "cost-per-question": {
+   "evidence_quote": "30 to 70 percent lower cost per question",
+   "generated_at": "2026-12-10T08:45:36-05:00",
+   "input_hash": "a15afabd1aca692b",
+   "model": "inkling-2-mini",
+   "name": "cost per question",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-is-a-decision-not-a-threshold",
+    "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work"
+   ],
+   "text": "Cost per question is a metric used to compare the cost of answering questions across summarization strategies.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages use cost per question to compare summarization strategies (decision-based vs no-summarization/fixed-interval), showing lower cost per question."
+  },
   "cost-per-run": {
    "evidence_quote": "cost per run",
    "generated_at": "2026-12-04T19:32:50-05:00",
@@ -16718,6 +16768,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as fraction of corpus past staleness threshold and as leading indicator of corpus decay before stale docs surface."
   },
+  "coverage-guarantee": {
+   "evidence_quote": "with a finite-sample coverage guarantee",
+   "generated_at": "2026-12-10T08:45:36-05:00",
+   "input_hash": "4366b7aa65fd9044",
+   "model": "inkling-2-mini",
+   "name": "Coverage guarantee",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+   ],
+   "text": "A coverage guarantee is a finite-sample guarantee attached to a prediction set, valid only while the drift signal is green.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a finite-sample coverage guarantee on a prediction set, gated by drift signal and valid only while drift is green."
+  },
   "coverage-matrix": {
    "evidence_quote": "a coverage matrix over production intents, known defects, policy risks, and output forms",
    "generated_at": "2026-12-09T06:30:48-05:00",
@@ -16732,6 +16798,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly describes the coverage matrix as organizing an LLM-judge gold set across production intents, known defects, policy risks, and output forms."
+  },
+  "covered-accuracy": {
+   "evidence_quote": "covered accuracy must never be reported without joint coverage",
+   "generated_at": "2026-12-10T08:45:36-05:00",
+   "input_hash": "244b4f2438329f26",
+   "model": "inkling-2-mini",
+   "name": "covered accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+    "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why"
+   ],
+   "text": "Covered accuracy is a judge's accuracy on the cases it answers, reported with joint coverage rather than alone.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages define covered accuracy as judge accuracy on answered cases, requiring joint coverage reporting, not alone."
   },
   "covert-channel": {
    "evidence_quote": "a prompt-injected sender and a receiver process on the same machine can leak data with zero network traffic",
@@ -17420,6 +17502,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state cumulative cost of reaching window size C grows as C^2.5, doubling costs ~6x."
   },
+  "cumulative-executable-checks": {
+   "evidence_quote": "Cumulative executable checks at every stage track new behavior, repairs, and preservation of earlier requirements",
+   "generated_at": "2026-12-10T08:45:36-05:00",
+   "input_hash": "d81b4656c635527b",
+   "model": "inkling-2-mini",
+   "name": "cumulative executable checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+    "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements"
+   ],
+   "text": "Cumulative executable checks are a technique that re-runs the baseline and earlier requirements after each change to track new behavior, repairs, and preservation of earlier requirements.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe re-running baseline and earlier requirements after each change to track new behavior, repairs, and preservation."
+  },
   "cumulative-input-tokens": {
    "evidence_quote": "Model-driven compaction reduces cumulative input tokens.",
    "generated_at": "2026-12-05T12:41:55-05:00",
@@ -17868,6 +17966,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "data-bill-of-materials": {
+   "evidence_quote": "like a Data Bill of Materials for data",
+   "generated_at": "2026-12-10T08:46:07-05:00",
+   "input_hash": "1d5d45b70c15d4a4",
+   "model": "inkling-2-mini",
+   "name": "Data Bill of Materials",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+    "notes-on-rag-is-read-only-memory"
+   ],
+   "text": "A Data Bill of Materials is a manifest-like record of sources, versions, and content hashes used for proposition-level provenance, tracing a wrong answer back to the source record that caused it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a signed manifest of sources, versions, and content hashes used for proposition-level provenance, tracing wrong answers back to source records."
+  },
   "data-curation-synthesis": {
    "evidence_quote": "eval-driven data curation/synthesis feeds fine-tuning, which is best for syntax, style, and rules.",
    "generated_at": "2026-12-05T17:33:53-05:00",
@@ -18051,20 +18165,21 @@
    "verifier_reason": "Passage states it is a controlled process detecting drift, refreshing samples, preserving regressions, and distinguishing contract change from model degradation."
   },
   "dataset-versioning": {
-   "evidence_quote": "with dataset versioning standing in for secrecy",
-   "generated_at": "2026-12-05T12:36:14-05:00",
-   "input_hash": "ef5ff5a1403cfdea",
+   "evidence_quote": "bump the dataset version, document what changed and why",
+   "generated_at": "2026-12-10T08:44:17-05:00",
+   "input_hash": "efa9498ab7bed4ff",
    "model": "inkling-2-mini",
    "name": "dataset versioning",
    "prompt_version": "d4",
    "source_notes": [
+    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
     "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
     "notes-on-tencent-workbuddy-bench-a-multi-domain-coding-agent-benchmark-with-contamination"
    ],
-   "text": "Dataset versioning is a method that supports contamination resistance in openly released benchmarks, standing in for secrecy.",
+   "text": "Dataset versioning is a practice of bumping the dataset version, documenting what changed and why, and re-baselining, used to keep pass rates comparable across refreshes and to stand in for secrecy in contamination resistance.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages say dataset versioning stands in for secrecy and supports contamination resistance in openly released benchmarks."
+   "verifier_reason": "Passages describe version bumps, documentation, re-baselining, comparability, and standing in for secrecy."
   },
   "day-one-guardrails": {
    "evidence_quote": "three day-one guardrails: idempotency keys per logical operation, retry budgets instead of loops, and a dead-letter queue for failures that survive the budget",
@@ -19324,6 +19439,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages report Delta_BS values alongside harness gains under neutralized benchmarks, matching the definition."
   },
+  "delta_max": {
+   "evidence_quote": "against a margin declared in advance (delta_max, in business-outcome units",
+   "generated_at": "2026-12-10T08:46:07-05:00",
+   "input_hash": "0e1268dc0479e33f",
+   "model": "inkling-2-mini",
+   "name": "delta_max",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-standing-calibration-needs-a-weekly-transportability-audit",
+    "notes-on-calibrating-llm-judges-to-business-value-cimo-labs"
+   ],
+   "text": "delta_max is a predeclared margin, in business-outcome units, against which a transportability audit grades the confidence interval for the mean gap between calibrated predictions and oracle labels.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define delta_max as a predeclared margin in business-outcome units against which the transportability audit grades the confidence interval for the mean gap."
+  },
   "delta_test": {
    "evidence_quote": "satisfied Delta_test >= 0 on held-out tasks",
    "generated_at": "2026-12-05T03:22:10-05:00",
@@ -20270,6 +20401,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says only attestation questions surface the hidden intervention, including direct attestation questions."
   },
+  "direct-connections": {
+   "evidence_quote": "A direct connection contains failure but scatters credentials.",
+   "generated_at": "2026-12-10T08:46:07-05:00",
+   "input_hash": "7b2b894c1d04a7c1",
+   "model": "inkling-2-mini",
+   "name": "direct connections",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+    "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval"
+   ],
+   "text": "Direct connections are direct wiring between a client and individual tools: they contain a failure to one tool but scatter credentials one-to-one.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe direct wiring credentialed one-to-one that contains failure to one tool but scatters credentials."
+  },
   "direct-exposure-during-development": {
    "evidence_quote": "direct exposure during development (an engineer pastes a hardest ticket into a chat)",
    "generated_at": "2026-12-05T17:33:53-05:00",
@@ -21101,18 +21248,19 @@
   },
   "drift-alarm": {
    "evidence_quote": "treat the gap between the two as the drift alarm",
-   "generated_at": "2026-12-07T18:20:25-05:00",
-   "input_hash": "fbd50417f83c4716",
+   "generated_at": "2026-12-10T08:46:07-05:00",
+   "input_hash": "09458e062e68e558",
    "model": "inkling-2-mini",
    "name": "drift alarm",
    "prompt_version": "d4",
    "source_notes": [
-    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+    "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+    "notes-on-judge-calibration-meta-evaluation"
    ],
-   "text": "A drift alarm is the gap between the gold set and the shadow set.",
+   "text": "A drift alarm is the gap between a stable gold set and a shadow set built on the traffic window, used to flag drift and trigger emergency recalibration.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says treat the gap between the gold set and shadow set as the drift alarm."
+   "verifier_reason": "Passages define the drift alarm as the gap between a stable gold set and a shadow set built on the traffic window, triggering emergency recalibration."
   },
   "drift-alert": {
    "generated_at": "2026-12-04T16:40:27-05:00",
@@ -21297,6 +21445,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists the playbook's steps: triage, classify, assess severity, investigate root cause, remediate, update baseline."
+  },
+  "drift-signal": {
+   "evidence_quote": "coverage guarantees are conditional on a green drift signal",
+   "generated_at": "2026-12-10T08:46:37-05:00",
+   "input_hash": "e3f21cdf2e35a174",
+   "model": "inkling-2-mini",
+   "name": "Drift signal",
+   "prompt_version": "d4",
+   "source_notes": [
+    "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+   ],
+   "text": "A drift signal is the gate whose green state coverage guarantees depend on; when it fires, guarantees are suspended and downstream rules fall back to conservative defaults until re-calibration.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state coverage guarantees are conditional on a green drift signal; when it fires, guarantees suspend and rules fall back to conservative defaults until re-calibration."
   },
   "drift-triage": {
    "evidence_quote": "Drift triage has four categories.",
@@ -22141,6 +22305,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it replaces n-grams in code and captures logic similarities n-gram overlap misses."
+  },
+  "embedding-centroid-drift": {
+   "evidence_quote": "embedding centroid drift (daily embeddings, PCA to 64 dimensions, cosine < 0.82 vs baseline",
+   "generated_at": "2026-12-10T08:46:37-05:00",
+   "input_hash": "202386d49969cd15",
+   "model": "inkling-2-mini",
+   "name": "embedding centroid drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+    "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output"
+   ],
+   "text": "Embedding centroid drift is a production drift-detection signal that tracks daily embeddings reduced via PCA to 64 dimensions and alerts when cosine similarity against baseline falls below 0.82.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a production drift-detection signal: daily embeddings, PCA to 64 dimensions, cosine < 0.82 vs baseline."
   },
   "embedding-drift": {
    "evidence_quote": "embedding drift moves retrieval semantics invisibly",
@@ -22992,6 +23172,22 @@
    "type": "Concept",
    "verdict": "unsupported",
    "verifier_reason": "Passage only says delegation removes the loop; it does not define it as a cycle building debugging skill."
+  },
+  "error-independence": {
+   "evidence_quote": "error independence between reviewers",
+   "generated_at": "2026-12-10T08:46:37-05:00",
+   "input_hash": "834aba6da2ec2ef2",
+   "model": "inkling-2-mini",
+   "name": "error independence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "adversarial-independence-is-three-properties-not-one-frame",
+    "notes-on-adversarial-code-review-what-the-term-leaves-out"
+   ],
+   "text": "Error independence is one of the three properties bundled by the word adversarial: reviewers' errors are independent of one another, separate from task framing and organizational independence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the word adversarial bundles task framing, error independence between reviewers, and organizational independence."
   },
   "error-rate": {
    "evidence_quote": "The threshold comes from the error rate per score band on your own traffic.",
@@ -24184,18 +24380,19 @@
   },
   "evolved-harness": {
    "evidence_quote": "Harness evolution gains transfer to other frozen planners without retraining.",
-   "generated_at": "2026-12-05T13:33:28-05:00",
-   "input_hash": "be8d0790d72c1aff",
+   "generated_at": "2026-12-10T08:46:37-05:00",
+   "input_hash": "810a83df1dbc3a1d",
    "model": "inkling-2-mini",
    "name": "evolved harness",
    "prompt_version": "d4",
    "source_notes": [
+    "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
     "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents"
    ],
-   "text": "An evolved harness is a harness produced by harness evolution that transfers to other frozen planners without retraining.",
+   "text": "An evolved harness is a harness produced by harness evolution; its gains can transfer to other frozen planners without retraining, though it may trail stronger baselines on benchmarks.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage says harness evolution transfers to other frozen planners without retraining, and the same evolved harness improves untrained planners."
+   "verifier_reason": "Passages show gains transfer to frozen planners without retraining, while the evolved harness trails stronger baselines on benchmarks."
   },
   "evolver": {
    "evidence_quote": "an evolver that rewrites it",
@@ -25605,22 +25802,23 @@
   },
   "false-positive-rate": {
    "evidence_quote": "Tune the threshold on recall at fixed false-positive rate with representative validation sets rather than on AUROC",
-   "generated_at": "2026-12-08T23:28:07-05:00",
-   "input_hash": "2cc913e85388c519",
+   "generated_at": "2026-12-10T08:42:58-05:00",
+   "input_hash": "95e2f8588cbab3dd",
    "model": "inkling-2-mini",
    "name": "false positive rate",
    "prompt_version": "d4",
    "source_notes": [
     "a-monitoring-promise-is-only-as-strong-as-its-capture",
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
     "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
     "prepare-the-reward-hacking-monitor-before-the-update-not-after",
     "probe-cascade-cost-lives-in-the-threshold-not-the-probe",
     "provenance-attestation-blocks-forged-retrieval-but-cannot-stop-in-place-insider-edits"
    ],
-   "text": "False positive rate is a metric for scoring monitors and detectors, reported per slice or at a fixed threshold, and used to compare false alarms.",
+   "text": "False-positive rate is a metric for how often a monitor, probe or defense flags something that is not actually a problem; it is held visible per slice, tuned at fixed rates, and reported alongside recall and AUROC.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use it as a rate for monitors/detectors, per slice, at fixed threshold, and compare it across systems."
+   "verifier_reason": "Passages describe it as a rate for monitors/probes/defenses, held visible per slice, tuned at fixed rates, reported with recall and AUROC."
   },
   "false-positives": {
    "evidence_quote": "False positives pass wrong work.",
@@ -25883,6 +26081,22 @@
    "type": "Concept",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports that feature requirements are the largest category of extracted user constraints and are lost 6.2%, not what they are."
+  },
+  "featureloop": {
+   "evidence_quote": "The authors of the FeatureLoop benchmark evaluate how coding agents handle evolving requirements in a persistent workspace.",
+   "generated_at": "2026-12-10T08:47:06-05:00",
+   "input_hash": "4636ee103f50e8c2",
+   "model": "inkling-2-mini",
+   "name": "FeatureLoop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+    "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements"
+   ],
+   "text": "FeatureLoop is a benchmark that evaluates how coding agents handle evolving requirements in a persistent workspace, pairing 61 human-reviewed tasks from 34 repositories with three evaluation protocols.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passages state FeatureLoop is a benchmark evaluating coding agents on evolving requirements in a persistent workspace, pairing 61 human-reviewed tasks from 34 repositories with three evaluation protocols."
   },
   "feedback": {
    "candidate": "Feedback is input used to build benchmarks and shape evaluation categories; written execution-level feedback is read by the team and summarized and categorized by AI Studio into themes.",
@@ -26311,6 +26525,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state confirmed gain losses archive into constraints on later updates and that a finite archive can bound gain loss in the shortcut-free ideal."
+  },
+  "fire-suppress-rubric": {
+   "evidence_quote": "a fire/suppress rubric that tells it when to compact (a sub-task resolved, the trajectory converging) and when to hold (mid-derivation, or stuck)",
+   "generated_at": "2026-12-10T08:47:06-05:00",
+   "input_hash": "ed11789d39e856b3",
+   "model": "inkling-2-mini",
+   "name": "fire/suppress rubric",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-is-a-decision-not-a-threshold",
+    "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work"
+   ],
+   "text": "A fire/suppress rubric is an inference-time piece that tells a compaction tool when to compact and when to hold, so the agent does not discard partial results mid-derivation.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as an inference-time piece telling the compaction tool when to compact and when to hold, preventing mid-derivation discard of partial results."
   },
   "firecracker": {
    "candidate": "Firecracker is a lightweight microVM runtime with per-workload kernels on hardware virtualization, used for ephemeral agent sandboxes and powered by AWS Lambda, E2B, and Vercel Sandbox.",
@@ -26828,6 +27058,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes fixed weighting as using the same alpha across queries and failing to adjust to different queries."
   },
+  "fixed-interval-summarization": {
+   "evidence_quote": "matched or exceeded fixed-interval summarization on quality while spending far fewer tokens",
+   "generated_at": "2026-12-10T08:47:06-05:00",
+   "input_hash": "5697ed55f2f7286d",
+   "model": "inkling-2-mini",
+   "name": "fixed-interval summarization",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-is-a-decision-not-a-threshold",
+    "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work"
+   ],
+   "text": "Fixed-interval summarization is a summarization baseline used for comparison; decision-based compaction matches or exceeds it on quality while spending far fewer tokens.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages compare decision-based compaction against fixed-interval summarization, noting it matches or exceeds it on quality while spending far fewer tokens."
+  },
   "fixed-monitor": {
    "evidence_quote": "train a monitor on synthetic off-policy text elicited by an earlier checkpoint, freeze it, and read it on the updated model's on-policy generations",
    "generated_at": "2026-12-05T18:33:31-05:00",
@@ -27169,19 +27415,20 @@
    "verifier_reason": "Passage explicitly identifies a flawed grader as producing false negatives and false positives."
   },
   "fleiss-kappa": {
-   "evidence_quote": "Fleiss' kappa for three or more",
-   "generated_at": "2026-12-05T07:44:26-05:00",
-   "input_hash": "f642901f567176e2",
+   "evidence_quote": "Cohen's kappa for two raters and Fleiss' kappa for three or more",
+   "generated_at": "2026-12-10T08:47:06-05:00",
+   "input_hash": "a8c66754282a8611",
    "model": "inkling-2-mini",
    "name": "Fleiss' kappa",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
     "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow"
    ],
-   "text": "Fleiss' kappa is a kappa measure for three or more raters, used to judge agreement and trigger rubric iteration when it falls below about 0.61.",
+   "text": "Fleiss' kappa is an agreement statistic for three or more raters; on complete binary judge panels it is exactly related to Krippendorff's alpha.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage states Fleiss' kappa is for three or more raters, tied to agreement and rubric iteration below ~0.61."
+   "verifier_reason": "Passages state Fleiss' kappa is for three or more raters and, on complete binary judge panels, determines Krippendorff's alpha exactly."
   },
   "flex-tier": {
    "generated_at": "2026-12-04T14:28:29-05:00",
@@ -28122,6 +28369,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage links freshness-only policies to fresh memory without plan-to-state lineage verification, issuing stale/invalid actions."
+  },
+  "freshness-slo": {
+   "evidence_quote": "a continuous check flags anything that drifts past its freshness SLO",
+   "generated_at": "2026-12-10T08:47:41-05:00",
+   "input_hash": "8d51d217ef23788b",
+   "model": "inkling-2-mini",
+   "name": "freshness SLO",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+    "notes-on-rag-is-read-only-memory"
+   ],
+   "text": "A freshness SLO is a staleness threshold used by a continuous check to flag content that drifts past it.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a freshness SLO as a staleness threshold checked by a continuous check to flag drift."
   },
   "freshness-sort-key": {
    "evidence_quote": "decay is not punishment; it is a freshness sort key",
@@ -29835,18 +30098,19 @@
   },
   "git-history": {
    "evidence_quote": "retained Git history beyond the specified base commit",
-   "generated_at": "2026-12-04T16:46:06-05:00",
-   "input_hash": "8fa59918430563a6",
+   "generated_at": "2026-12-10T08:47:41-05:00",
+   "input_hash": "272904151663f120",
    "model": "inkling-2-mini",
    "name": "Git history",
    "prompt_version": "d4",
    "source_notes": [
+    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
     "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks"
    ],
-   "text": "Git history is the retained repository history beyond the specified base commit that can let agents locate repair commits and copy reference patches.",
+   "text": "Git history is repository history that makes a pass-rate move attributable and, when retained beyond the specified base commit, can expose later repair commits to agents.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes retained history beyond base commit enabling agents to find repair commits and copy patches."
+   "verifier_reason": "Passages state Git history makes pass-rate moves attributable and, retained past base commit, can expose repair commits to agents."
   },
   "git-history-mining": {
    "evidence_quote": "upstream web lookup (57%) and git-history mining (9%) the most common patterns",
@@ -30454,18 +30718,19 @@
   },
   "golden-eval-dataset": {
    "evidence_quote": "reviewed production inputs paired with expected outputs, versioned in Git and run on every deploy",
-   "generated_at": "2026-12-04T23:35:44-05:00",
-   "input_hash": "b3dcf30fffe2d0df",
+   "generated_at": "2026-12-10T08:47:41-05:00",
+   "input_hash": "6ca73314b3f76d0d",
    "model": "inkling-2-mini",
    "name": "Golden Eval Dataset",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-building-a-golden-eval-dataset-from-production-traffic"
+    "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+    "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest"
    ],
-   "text": "A Golden Eval Dataset is a set of reviewed production inputs paired with expected outputs, versioned in Git and run on every deploy, used to close the gap between public benchmarks and the traffic a product actually serves.",
+   "text": "A golden eval dataset is a set of reviewed production inputs paired with expected outputs, versioned in Git and run on every deploy, used to measure a product against real traffic.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly defines it as reviewed production inputs paired with expected outputs, versioned in Git, run on every deploy, closing the benchmark-traffic gap."
+   "verifier_reason": "Passages define it as reviewed production inputs with expected outputs, versioned in Git and run on every deploy, measuring against real traffic."
   },
   "golden-evaluation-set": {
    "evidence_quote": "Keep a golden evaluation set that predates the current models.",
@@ -30484,23 +30749,23 @@
   },
   "golden-set": {
    "evidence_quote": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy",
-   "generated_at": "2026-12-04T23:23:13-05:00",
-   "input_hash": "0c2b762cc456da02",
+   "generated_at": "2026-12-10T08:42:58-05:00",
+   "input_hash": "1661b768ecdd6b6a",
    "model": "inkling-2-mini",
    "name": "golden set",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
     "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
     "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
-    "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
-    "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock"
+    "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality"
    ],
-   "text": "A golden set is a curated, versioned collection of cases, such as real production inputs with reviewed expected outputs or human-adjudicated cases, used as a fixed reference for regression checks, calibration and deploy gates.",
+   "text": "A golden set is a curated, versioned collection of real production inputs with reviewed expected outputs, used as a regression reference and run before deploys; it is refreshed on a cadence and partitioned so pass rates stay comparable.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe curated, versioned collections of production/human-adjudicated cases used as fixed references for regression, calibration, and deploy gates."
+   "verifier_reason": "Passages state it is a curated, versioned set of real production inputs with reviewed expected outputs, run before deploys, refreshed on cadence, partitioned for comparable pass rates."
   },
   "golden-set-correlation": {
    "generated_at": "2026-12-05T08:37:07-05:00",
@@ -30837,20 +31102,22 @@
    "verifier_reason": "Passage states it is the enterprise answer connected to LLMs via MCP or API with freshness propagated automatically as pipelines run."
   },
   "gpqa-diamond": {
-   "evidence_quote": "correlates weakly with GPQA-Diamond accuracy",
-   "generated_at": "2026-12-05T09:22:49-05:00",
-   "input_hash": "8df56135d284ea6c",
+   "evidence_quote": "recovers 56.3% of the loss in mean monitorability and 60.8% of the worst-case loss on GPQA-Diamond",
+   "generated_at": "2026-12-10T08:44:17-05:00",
+   "input_hash": "6c4c297f13129a83",
    "model": "inkling-2-mini",
    "name": "GPQA-Diamond",
    "prompt_version": "d4",
    "source_notes": [
     "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
+    "monitorability-is-a-trainable-attribute-of-a-policy",
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
     "notes-on-paper-page-ventor-qtest-threat-model-driven-verification-of-vendor-hosted-llm-apis"
    ],
-   "text": "GPQA-Diamond is a dataset whose accuracy is used to compare route-level fidelity loss.",
+   "text": "GPQA-Diamond is a benchmark used to measure model accuracy and monitorability loss, including mean and worst-case loss.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages use GPQA-Diamond accuracy to compare/correlate route-level fidelity loss statistics."
+   "verifier_reason": "Passages tie GPQA-Diamond to accuracy and mean/worst-case monitorability loss."
   },
   "gpt": {
    "candidate": "GPT is a model compared with other models in harness, probe, and prompt-gap evaluations.",
@@ -32529,6 +32796,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the allowlist must run with per-agent credentials and a hardening file verified to be read."
   },
+  "harmbench": {
+   "evidence_quote": "Across HarmBench, StrongREJECT and SORRY-Bench, post-training improves safe-class F1 and balanced accuracy",
+   "generated_at": "2026-12-10T08:47:41-05:00",
+   "input_hash": "1e187b88d4ca6b4a",
+   "model": "inkling-2-mini",
+   "name": "HarmBench",
+   "prompt_version": "d4",
+   "source_notes": [
+    "monitorability-is-a-trainable-attribute-of-a-policy",
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
+   ],
+   "text": "HarmBench is a dataset used to evaluate safe-class F1 and balanced accuracy for CoT monitors and activation probes.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages use HarmBench as a benchmark/dataset for safe-class F1 and balanced accuracy of CoT monitors and activation probes."
+  },
   "harmonic-mean": {
    "evidence_quote": "CDD scores 67.2% clean / 78.1% adversarial (72.23% harmonic mean)",
    "generated_at": "2026-12-05T01:38:08-05:00",
@@ -33101,6 +33384,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "health-checks": {
+   "evidence_quote": "more than one instance behind health checks",
+   "generated_at": "2026-12-10T08:48:12-05:00",
+   "input_hash": "37ddcd09cbabfe25",
+   "model": "inkling-2-mini",
+   "name": "health checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+    "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval"
+   ],
+   "text": "Health checks are the checks behind which multiple gateway instances run, so a single fault has a sibling to route around.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe multiple gateway instances running behind health checks so a single fault has a sibling to route around."
+  },
   "healthbench": {
    "evidence_quote": "HealthBench meta-evaluation subset (29,511 physician-labeled criterion judgments)",
    "generated_at": "2026-12-10T06:45:47-05:00",
@@ -33317,19 +33616,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "held-out-tasks": {
-   "evidence_quote": "Track call counts, tokens, errors, and verifier-checked outcomes on held-out tasks",
-   "generated_at": "2026-12-06T02:39:10-05:00",
-   "input_hash": "be4548c8cda35309",
+   "evidence_quote": "With search and evaluation tasks separated, gains on held-out tasks stay marginal",
+   "generated_at": "2026-12-10T08:48:12-05:00",
+   "input_hash": "3b98c4f8c0277c85",
    "model": "inkling-2-mini",
    "name": "held-out tasks",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
     "tool-evaluation-must-measure-more-than-accuracy"
    ],
-   "text": "Held-out tasks are evaluation tasks used to track call counts, tokens, errors, and verifier-checked outcomes, and they reveal improvements beyond what expert implementations achieve.",
+   "text": "Held-out tasks are evaluation tasks separated from search, used to check whether gains persist beyond the task set used for tuning.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states held-out tasks are used to track call counts, tokens, errors, and verifier-checked outcomes, and reveal improvements beyond expert implementations."
+   "verifier_reason": "Passages describe held-out tasks as evaluation tasks separated from search, used to check gains beyond the tuning task set."
   },
   "held-out-test-partition": {
    "evidence_quote": "a held-out test partition that stays inaccessible throughout search",
@@ -38034,6 +38334,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states judge validation is a recurring per-change gate plus a drift loop, not a launch check, with pre-merge CI, post-deploy sampling and learning loop."
   },
+  "judge-vs-gold-agreement": {
+   "evidence_quote": "A rolling seven-day window of judge-vs-gold agreement measured with Cohen's kappa below 0.85 pages on-call",
+   "generated_at": "2026-12-10T08:48:12-05:00",
+   "input_hash": "04497ac5598943f7",
+   "model": "inkling-2-mini",
+   "name": "judge-vs-gold agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+    "notes-on-judge-calibration-meta-evaluation"
+   ],
+   "text": "Judge-vs-gold agreement is the agreement between a judge and a gold set, measured with Cohen's kappa and tracked over a rolling seven-day window to trigger on-call and block eval-gated deployments.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as agreement between judge and gold set, measured with Cohen's kappa over a rolling seven-day window, triggering on-call and blocking eval-gated deployments."
+  },
   "judge-vs-judge-calibration": {
    "evidence_quote": "run judge-vs-judge calibration on a fixed stratified sample weekly, with disagreement triage and a hard floor for agreement.",
    "generated_at": "2026-12-06T15:32:19-05:00",
@@ -38069,18 +38385,19 @@
   },
   "judgebiasbench": {
    "evidence_quote": "JudgeBiasBench documents a taxonomy of 12 bias types across four dimensions",
-   "generated_at": "2026-12-06T05:22:34-05:00",
-   "input_hash": "548d1c0760c3d6d1",
+   "generated_at": "2026-12-10T08:48:12-05:00",
+   "input_hash": "5b47eec195a0b0b7",
    "model": "inkling-2-mini",
    "name": "JudgeBiasBench",
    "prompt_version": "d4",
    "source_notes": [
+    "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
     "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite"
    ],
-   "text": "JudgeBiasBench documents a taxonomy of 12 bias types across four dimensions for LLM judges.",
+   "text": "JudgeBiasBench is a benchmark that documents a taxonomy of 12 bias types across four dimensions in LLM judges.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage states JudgeBiasBench documents a taxonomy of 12 bias types across four dimensions."
+   "verifier_reason": "Passages state JudgeBiasBench documents/logs a taxonomy of 12 bias types across four dimensions in LLM judges."
   },
   "judgement-tasks": {
    "evidence_quote": "judgement tasks, such as answering a customer complaint or choosing a product feature, have better and worse answers but no ground truth",
@@ -38943,6 +39260,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe KV cache memory cost, long-context serving as residency, and 128 KiB/token, ~16 GiB for 128K tokens."
+  },
+  "kv-cache-hit-rate": {
+   "evidence_quote": "the KV-cache hit rate as the single most important production agent metric",
+   "generated_at": "2026-12-10T08:48:38-05:00",
+   "input_hash": "46167e2c5779e954",
+   "model": "inkling-2-mini",
+   "name": "KV-cache hit rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+    "notes-on-anthropic-says-cache-misses-are-production-incidents"
+   ],
+   "text": "KV-cache hit rate is a metric for production-stage AI agents, described as the single most important production agent metric.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as the single most important metric for production-stage AI agents."
   },
   "l7-application-layer-context": {
    "evidence_quote": "L7 application-layer context captures the why behind syscall activity",
@@ -41530,6 +41863,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists logged cost among measures reported in the evaluation protocol for LLM tool-agent harnesses."
   },
+  "logging-invariant": {
+   "evidence_quote": "model-visible means logged",
+   "generated_at": "2026-12-10T08:48:38-05:00",
+   "input_hash": "9aedc1b5823d7cff",
+   "model": "inkling-2-mini",
+   "name": "logging invariant",
+   "prompt_version": "d4",
+   "source_notes": [
+    "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+    "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai"
+   ],
+   "text": "A logging invariant is a property of a harness under which model-visible content is logged, so anything reaching a model request is reconstructable from the append-only session log.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state model-visible means logged and anything reaching a model request is reconstructable from the append-only session log."
+  },
   "logical-contradiction": {
    "evidence_quote": "Logical Contradiction (83.2% vs 75.4%)",
    "generated_at": "2026-12-04T17:28:40-05:00",
@@ -42525,6 +42874,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes it as a setting to set to \"merge\" so multiple sources combine rather than only the highest-ranked source applying."
   },
+  "manifold": {
+   "generated_at": "2026-12-10T08:48:38-05:00",
+   "input_hash": "256f28fe11ed4f57",
+   "model": "inkling-2-mini",
+   "name": "Manifold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
+    "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "manual-coding-ability": {
    "evidence_quote": "Manual coding ability is atrophying.",
    "generated_at": "2026-12-05T05:33:28-05:00",
@@ -42539,6 +42903,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states manual coding ability is atrophying while reviewing code remains possible."
+  },
+  "manus": {
+   "evidence_quote": "Manus independently confirmed the KV-cache hit rate as the single most important production agent metric and built its framework on stable prefixes",
+   "generated_at": "2026-12-10T08:48:38-05:00",
+   "input_hash": "4684996f00ae2ec4",
+   "model": "inkling-2-mini",
+   "name": "Manus",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+    "notes-on-anthropic-says-cache-misses-are-production-incidents"
+   ],
+   "text": "Manus is an organization that builds a framework for production-stage AI agents around stable prefixes, append-only context, no mid-session tool changes, logits masking, reversible context compression, and keeping error traces in context.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Manus building a framework for production-stage AI agents around stable prefixes, append-only context, no mid-session tool changes, logits masking, reversible compression, and error traces."
   },
   "marginal-coverage": {
    "candidate": "Marginal coverage is the reward for a new claim, a resolved contradiction, better authority, or more freshness, rather than redundant evidence.",
@@ -43024,19 +43404,21 @@
   },
   "mbpp": {
    "evidence_quote": "Evaluating MetaGPT on HumanEval and MBPP",
-   "generated_at": "2026-12-04T21:27:48-05:00",
-   "input_hash": "46095b9f404be427",
+   "generated_at": "2026-12-10T08:44:17-05:00",
+   "input_hash": "5283f59b09d6320e",
    "model": "inkling-2-mini",
    "name": "MBPP",
    "prompt_version": "d4",
    "source_notes": [
     "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger",
-    "notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms"
+    "monitorability-is-a-trainable-attribute-of-a-policy",
+    "notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms",
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability"
    ],
-   "text": "MBPP is a benchmark used to evaluate MetaGPT alongside HumanEval.",
+   "text": "MBPP is a dataset used to evaluate coding policies and multi-agent systems, including true-pass rate and MetaGPT evaluation.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages state MetaGPT is evaluated on HumanEval and MBPP, implying MBPP is an evaluation benchmark."
+   "verifier_reason": "Passages show MBPP used for MetaGPT evaluation and true-pass rate of policies."
   },
   "mcaf-framework": {
    "evidence_quote": "verify automatically via tests and quality gates (the MCAF framework)",
@@ -43118,19 +43500,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "mcp-gateway": {
-   "evidence_quote": "An MCP gateway makes tool policy a class-level invariant instead of a per-call check",
-   "generated_at": "2026-12-04T23:37:48-05:00",
-   "input_hash": "09a644feb4c0164a",
+   "evidence_quote": "An MCP gateway concentrates both permission and availability into one process",
+   "generated_at": "2026-12-10T08:49:06-05:00",
+   "input_hash": "f983e9d6c3971226",
    "model": "inkling-2-mini",
    "name": "MCP gateway",
    "prompt_version": "d4",
    "source_notes": [
+    "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
     "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant"
    ],
-   "text": "An MCP gateway is a mechanism that makes tool policy a class-level invariant instead of a per-call check.",
+   "text": "An MCP gateway is a pattern that concentrates permission and availability into one process and makes tool policy a class-level invariant instead of a per-call check.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage states verbatim that an MCP gateway makes tool policy a class-level invariant instead of a per-call check."
+   "verifier_reason": "Passages directly state the gateway concentrates permission and availability into one process and makes tool policy a class-level invariant rather than a per-call check."
   },
   "mcp-plugin-abuse": {
    "evidence_quote": "session context contamination, MCP/plugin abuse, capability/architecture disclosure",
@@ -43897,6 +44280,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe meta-evaluation as the signal/fix for recalibrating automated judges via repetition stability, golden-set correlation, and confidence-outcome calibration."
   },
+  "meta-evaluation-collapse": {
+   "evidence_quote": "meta-evaluation collapse, where the judge itself drifts while the scoreboard keeps producing plausible numbers",
+   "generated_at": "2026-12-10T08:49:06-05:00",
+   "input_hash": "68878f5f5ec06c8d",
+   "model": "inkling-2-mini",
+   "name": "meta-evaluation collapse",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+    "notes-on-judge-calibration-meta-evaluation"
+   ],
+   "text": "Meta-evaluation collapse is a failure mode where the judge and gold set drift together, or the judge itself drifts, while the scoreboard keeps producing plausible numbers and internal consistency stops detecting it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as judge/gold-set drift with internal consistency failing, and as judge drift while the scoreboard keeps producing plausible numbers."
+  },
   "meta-evolver": {
    "evidence_quote": "a meta-evolver that rewrites the evolver's strategy under a frozen outer anchor",
    "generated_at": "2026-12-06T18:22:35-05:00",
@@ -43932,6 +44331,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe Meta-Harness optimizing the full coding harness, with a proposer given a filesystem of source, scores, and traces, running online evolution."
+  },
+  "meta-judge": {
+   "generated_at": "2026-12-10T08:49:06-05:00",
+   "input_hash": "858ef728b6b23b4e",
+   "model": "inkling-2-mini",
+   "name": "meta-judge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+    "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "meta-s-tool-search": {
    "evidence_quote": "Meta's tool search keeps each deferred tool's name and description visible from the start",
@@ -45558,18 +45972,19 @@
   },
   "monitor": {
    "evidence_quote": "The monitor is a cheap LLM judge given the full trace including the chain-of-thought and tool calls, returning a confidence score for each trace.",
-   "generated_at": "2026-12-07T10:20:32-05:00",
-   "input_hash": "2b6ffce9fd3bf0e2",
+   "generated_at": "2026-12-10T08:49:06-05:00",
+   "input_hash": "e14f1f13b2b570df",
    "model": "inkling-2-mini",
    "name": "monitor",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-how-reward-hacking-detection-works-in-ari"
+    "notes-on-how-reward-hacking-detection-works-in-ari",
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
    ],
-   "text": "A monitor is a cheap LLM judge that runs after every train step on a random sample of traces and returns a confidence score for each trace.",
+   "text": "A monitor is a cheap LLM judge given the full trace, including chain-of-thought and tool calls, that returns a confidence score for each trace and runs at roughly half the cost of full strong-judging.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says the monitor runs after every train step on a random sample of traces, is a cheap LLM judge, and returns a confidence score per trace."
+   "verifier_reason": "Passages state the monitor is a cheap LLM judge given full traces, returns confidence scores, and runs at roughly half the cost of full strong-judging."
   },
   "monitor-for-prompt-drift---ai-evaluation-monitoring": {
    "generated_at": "2026-12-06T03:30:14-05:00",
@@ -47571,6 +47986,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states binary criteria and a no-prose instruction keep judge output parseable, matching the definition."
   },
+  "no-summarization-baseline": {
+   "evidence_quote": "SelfCompact beat the no-summarization baseline by up to 18.1 points on math",
+   "generated_at": "2026-12-10T08:49:31-05:00",
+   "input_hash": "6aeaa314dc20977e",
+   "model": "inkling-2-mini",
+   "name": "no-summarization baseline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-is-a-decision-not-a-threshold",
+    "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work"
+   ],
+   "text": "No-summarization baseline is a comparison baseline used to evaluate compaction strategies on benchmarks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages compare compaction strategies against the no-summarization baseline across benchmarks, indicating it is a comparison baseline for evaluation."
+  },
   "noise-floor": {
    "evidence_quote": "Run the detector on two random splits of the golden set to get the noise floor",
    "generated_at": "2026-12-10T06:46:28-05:00",
@@ -48848,13 +49279,14 @@
    "verifier_reason": "Passage contrasts unstructured LLM interaction with deliberate graph structure and notes emergent dialects, protocol drift, observability gaps."
   },
   "open-weight-models": {
-   "generated_at": "2026-12-05T15:40:39-05:00",
-   "input_hash": "5e01475bb619df83",
+   "generated_at": "2026-12-10T08:49:31-05:00",
+   "input_hash": "2dc84ac89a28531b",
    "model": "inkling-2-mini",
    "name": "open-weight models",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation"
+    "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation",
+    "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work"
    ],
    "text": "",
    "type": "Concept",
@@ -49478,18 +49910,19 @@
   },
   "oracle": {
    "evidence_quote": "the oracle sits outside as a post-selection gate",
-   "generated_at": "2026-12-05T20:39:16-05:00",
-   "input_hash": "f5cdde19f2940f66",
+   "generated_at": "2026-12-10T08:49:31-05:00",
+   "input_hash": "b72e93ea04e0b059",
    "model": "inkling-2-mini",
    "name": "oracle",
    "prompt_version": "d4",
    "source_notes": [
+    "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
     "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision"
    ],
-   "text": "An oracle is a post-selection gate over final candidates.",
+   "text": "Oracle is a post-selection reference over the same candidates, used to measure regret against a judge.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly says the oracle sits outside as a post-selection gate over the same final candidates."
+   "verifier_reason": "Passages describe an oracle over the same candidates used to gauge regret against a judge, sitting outside as a post-selection gate."
   },
   "oracle-backed-loop": {
    "evidence_quote": "Self-verifying agents need fast, oracle-backed loops, not just stronger models",
@@ -49704,6 +50137,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes risks agents carry, with effects on work and people including contentment, self-control, trust, skills, privacy, and detachment."
+  },
+  "organizational-independence": {
+   "evidence_quote": "organizational independence of whoever signs",
+   "generated_at": "2026-12-10T08:49:31-05:00",
+   "input_hash": "5165a3700c610b5b",
+   "model": "inkling-2-mini",
+   "name": "organizational independence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "adversarial-independence-is-three-properties-not-one-frame",
+    "notes-on-adversarial-code-review-what-the-term-leaves-out"
+   ],
+   "text": "Organizational independence is one of three properties bundled by adversarial independence: the independence of whoever signs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state adversarial independence bundles task framing, error independence, and organizational independence of whoever signs."
   },
   "os_type": {
    "evidence_quote": "For Windows sandboxes, set os_type: windows in the metadata and provide a solution.bat file instead of solution.sh",
@@ -51289,8 +51738,8 @@
   },
   "pass-rate": {
    "evidence_quote": "The deploy-time gate fails the build when pass rate drops below a bar",
-   "generated_at": "2026-12-08T06:23:00-05:00",
-   "input_hash": "b0ac58e55f91411c",
+   "generated_at": "2026-12-10T08:42:58-05:00",
+   "input_hash": "a20fdb00da802f1a",
    "model": "inkling-2-mini",
    "name": "pass rate",
    "prompt_version": "d4",
@@ -51298,14 +51747,14 @@
     "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
     "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
     "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline",
-    "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
-    "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable"
+    "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing"
    ],
-   "text": "Pass rate is a metric used to score agent and model performance, tracked in eval gates, baselines and held-out checks.",
+   "text": "Pass rate is a metric for how often a system, model or eval succeeds; it gates builds, compares releases and judges capability, though averages can hide uneven success.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use pass rate as a score/measure in gates, baselines, held-out checks, and model/agent evaluation."
+   "verifier_reason": "Passages describe it as a success measure that gates builds, tracks releases, and can hide uneven success in averages."
   },
   "pass-rate-alone": {
    "candidate": "Pass-rate alone is a single success-rate score that does not capture failure causes; the notes argue for pass-rate per failure category and per fatal bucket instead.",
@@ -53264,21 +53713,22 @@
    "verifier_reason": "Passage states post-hoc realism ratings are bimodal and prone to false positives in deployment."
   },
   "post-training": {
-   "candidate": "Post-training is where failures that stay flat across every harness change point to, rather than to scaffolding or another hook.",
-   "evidence_quote": "Failures that stay flat across every harness change point to post-training, not scaffolding.",
-   "generated_at": "2026-12-05T14:34:59-05:00",
-   "input_hash": "e3bc8142240dc3e5",
+   "evidence_quote": "Monitorability post-training recovers most loss from compression while preserving token savings.",
+   "generated_at": "2026-12-10T08:44:17-05:00",
+   "input_hash": "806b9291300f951e",
    "model": "inkling-2-mini",
    "name": "post-training",
    "prompt_version": "d4",
    "source_notes": [
     "harness-configuration-is-per-model-across-every-knob",
+    "monitorability-is-a-trainable-attribute-of-a-policy",
+    "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
     "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook"
    ],
-   "text": "",
+   "text": "Post-training is a stage of training applied after the initial model, used to recover monitorability loss while preserving token savings and to undo training against a chain-of-thought monitor.",
    "type": "Concept",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Passages only report that flat failures point to post-training; they do not say what post-training is."
+   "verdict": "supported",
+   "verifier_reason": "Passages describe post-training recovering monitorability loss, preserving token savings, and undoing CoT-monitor training."
   },
   "post_compaction_window": {
    "evidence_quote": "capability and toolset authors should recompute from post_compaction_window rather than remembering derived state in instance attributes",
@@ -54669,21 +55119,23 @@
    "verifier_reason": "Passages use production traces to size retry budgets, refresh eval sets, and re-check judges against current traffic."
   },
   "production-traffic": {
-   "evidence_quote": "the traffic a product actually serves",
-   "generated_at": "2026-12-05T22:20:09-05:00",
-   "input_hash": "cd53e48ac056a094",
+   "evidence_quote": "Golden sets built from production traffic beat benchmarks built from imagined edge cases",
+   "generated_at": "2026-12-10T08:42:58-05:00",
+   "input_hash": "66e4096cd5902555",
    "model": "inkling-2-mini",
    "name": "production traffic",
    "prompt_version": "d4",
    "source_notes": [
+    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
     "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
     "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+    "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
     "sealing-traffic-derived-holdouts-stops-eval-set-overfitting"
    ],
-   "text": "Production traffic is the real traffic a product actually serves, used to sample golden eval datasets and holdout cases rather than imagined edge cases.",
+   "text": "Production traffic is the real traffic a product actually serves; golden sets and holdouts are built from samples of it, reviewed and versioned, rather than from imagined edge cases.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe real production inputs/traffic used to build golden datasets and holdout cases, contrasted with imagined edge cases."
+   "verifier_reason": "Passages define it as the real traffic a product serves, sampled for golden sets and holdouts rather than imagined edge cases."
   },
   "production-workload": {
    "evidence_quote": "the verifiers need the production workload's tasks, failure costs, and domain-expert acceptance criteria",
@@ -80487,5 +80939,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T06:49:42-05:00"
+ "updated_at": "2026-12-10T08:50:06-05:00"
 }

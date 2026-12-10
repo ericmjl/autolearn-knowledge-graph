@@ -1,0 +1,129 @@
+{
+ "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "efb25a99784476da",
+ "extracted_at": "2026-12-10T08:17:48-05:00",
+ "prompt_tokens": 1371,
+ "completion_tokens": 6074,
+ "reasoning_tokens": 5289,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 209.5,
+ "completion_tokens_all": 6074,
+ "entities": [
+  {
+   "name": "Golden set",
+   "type": "Concept",
+   "quote": "A golden set keeps its pass rate comparable across refreshes"
+  },
+  {
+   "name": "Stable regression core",
+   "type": "Concept",
+   "quote": "partitioning the set into a stable regression core and a rolling fresh slice"
+  },
+  {
+   "name": "Rolling slice",
+   "type": "Concept",
+   "quote": "feed the rolling slice from the weekly triage"
+  },
+  {
+   "name": "Weekly triage",
+   "type": "Method",
+   "quote": "feed the rolling slice from the weekly triage"
+  },
+  {
+   "name": "Monthly versioned refresh",
+   "type": "Method",
+   "quote": "a monthly versioned refresh into the rolling slice"
+  },
+  {
+   "name": "Quarterly audit",
+   "type": "Method",
+   "quote": "a quarterly audit of a sample of old labels against the current standard"
+  },
+  {
+   "name": "Schema migration",
+   "type": "Method",
+   "quote": "A deliberate core change is a schema migration"
+  },
+  {
+   "name": "Dataset version",
+   "type": "Concept",
+   "quote": "bump the dataset version, document what changed and why"
+  },
+  {
+   "name": "Pass rate",
+   "type": "Metric",
+   "quote": "A golden set keeps its pass rate comparable across refreshes"
+  },
+  {
+   "name": "Production traffic",
+   "type": "Concept",
+   "quote": "the set should come from production traffic"
+  },
+  {
+   "name": "Git history",
+   "type": "Tool",
+   "quote": "so the Git history makes a pass-rate move attributable"
+  },
+  {
+   "name": "Core change",
+   "type": "Concept",
+   "quote": "a refresh of the rolling slice is free while a core change is a declared event"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Stable regression core",
+   "relation": "part_of",
+   "target": "Golden set",
+   "quote": "A golden set keeps its pass rate comparable across refreshes by partitioning the set into a stable regression core and a rolling fresh slice",
+   "verifier": "supported",
+   "verifier_reason": "Golden set is partitioned into stable regression core and rolling slice."
+  },
+  {
+   "source": "Golden set",
+   "relation": "measured_by",
+   "target": "Pass rate",
+   "quote": "A golden set keeps its pass rate comparable across refreshes",
+   "verifier": "supported",
+   "verifier_reason": "Quote says golden set keeps its pass rate comparable across refreshes."
+  },
+  {
+   "source": "Rolling slice",
+   "relation": "depends_on",
+   "target": "Weekly triage",
+   "quote": "feed the rolling slice from the weekly triage",
+   "verifier": "supported",
+   "verifier_reason": "Rolling slice is fed from weekly triage."
+  },
+  {
+   "source": "Rolling slice",
+   "relation": "contrasts_with",
+   "target": "Core change",
+   "quote": "a refresh of the rolling slice is free while a core change is a declared event with its own version boundary",
+   "verifier": "supported",
+   "verifier_reason": "Rolling slice refresh is contrasted with core change."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Schema migration",
+   "relation": "part_of",
+   "target": "Core change",
+   "quote": "A deliberate core change is a schema migration",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote equates core change with schema migration, not part_of."
+  }
+ ]
+}

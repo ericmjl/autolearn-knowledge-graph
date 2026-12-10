@@ -4180,7 +4180,9 @@
   "dataset-versioning": {
    "name": "dataset versioning",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Dataset version"
+   ],
    "status": "auto"
   },
   "harness-side-leak": {
@@ -11365,7 +11367,9 @@
   "golden-eval-dataset": {
    "name": "Golden Eval Dataset",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Golden eval datasets"
+   ],
    "status": "auto"
   },
   "public-benchmarks": {
@@ -31939,7 +31943,9 @@
   "production-incidents": {
    "name": "Production Incidents",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "production incident"
+   ],
    "status": "auto"
   },
   "prefix": {
@@ -33657,6 +33663,72 @@
   "hack-recall": {
    "name": "hack recall",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stable-regression-core": {
+   "name": "Stable regression core",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-slice": {
+   "name": "Rolling slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-triage": {
+   "name": "Weekly triage",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monthly-versioned-refresh": {
+   "name": "Monthly versioned refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-audit": {
+   "name": "Quarterly audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "schema-migration": {
+   "name": "Schema migration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "core-change": {
+   "name": "Core change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rolling-fresh-slice": {
+   "name": "rolling fresh slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "closed-beta": {
+   "name": "closed beta",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-green-dashboard": {
+   "name": "frozen green dashboard",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thumbs-downs": {
+   "name": "thumbs-downs",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -48604,6 +48676,56 @@
    "string": 0.875,
    "cosine": 0.782,
    "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Rolling slice",
+   "b": "rolling baseline",
+   "b_id": "rolling-baseline",
+   "string": 0.828,
+   "cosine": 0.775,
+   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Weekly triage",
+   "b": "weekly strata",
+   "b_id": "weekly-strata",
+   "string": 0.769,
+   "cosine": 0.765,
+   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Monthly versioned refresh",
+   "b": "versioned refresh cycle",
+   "b_id": "versioned-refresh-cycle",
+   "string": 0.708,
+   "cosine": 0.869,
+   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Schema migration",
+   "b": "schema validation",
+   "b_id": "schema-validation",
+   "string": 0.788,
+   "cosine": 0.797,
+   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rolling fresh slice",
+   "b": "Rolling slice",
+   "b_id": "rolling-slice",
+   "string": 0.812,
+   "cosine": 0.887,
+   "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

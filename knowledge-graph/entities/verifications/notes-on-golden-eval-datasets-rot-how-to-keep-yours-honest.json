@@ -1,0 +1,22 @@
+{
+ "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 854,
+ "completion_tokens": 261,
+ "reasoning_tokens": 208,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.3,
+ "completion_tokens_all": 261,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "production traffic",
+   "relation": "contrasts_with",
+   "target": "closed beta",
+   "verdict": "supported",
+   "reason": "Quote presents production traffic and closed beta as alternatives (\"or\")."
+  }
+ ]
+}

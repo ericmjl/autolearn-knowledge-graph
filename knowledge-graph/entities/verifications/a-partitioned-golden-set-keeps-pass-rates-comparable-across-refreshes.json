@@ -1,0 +1,54 @@
+{
+ "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 986,
+ "completion_tokens": 1155,
+ "reasoning_tokens": 958,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.0,
+ "completion_tokens_all": 1155,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Stable regression core",
+   "relation": "part_of",
+   "target": "Golden set",
+   "verdict": "supported",
+   "reason": "Golden set is partitioned into stable regression core and rolling slice."
+  },
+  {
+   "id": 1,
+   "source": "Golden set",
+   "relation": "measured_by",
+   "target": "Pass rate",
+   "verdict": "supported",
+   "reason": "Quote says golden set keeps its pass rate comparable across refreshes."
+  },
+  {
+   "id": 2,
+   "source": "Rolling slice",
+   "relation": "depends_on",
+   "target": "Weekly triage",
+   "verdict": "supported",
+   "reason": "Rolling slice is fed from weekly triage."
+  },
+  {
+   "id": 3,
+   "source": "Rolling slice",
+   "relation": "contrasts_with",
+   "target": "Core change",
+   "verdict": "supported",
+   "reason": "Rolling slice refresh is contrasted with core change."
+  },
+  {
+   "id": 4,
+   "source": "Schema migration",
+   "relation": "part_of",
+   "target": "Core change",
+   "verdict": "wrong_type",
+   "reason": "Quote equates core change with schema migration, not part_of."
+  }
+ ]
+}
