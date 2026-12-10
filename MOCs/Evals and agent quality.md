@@ -187,6 +187,7 @@
 - [[notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels|Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels]]
 - [[notes-on-llm-as-a-judge-consistency-is-not-validity|LLM-as-a-Judge: Consistency Is Not Validity]]
 - [[notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets|Preventing Train-Test Leakage in Private LLM Evaluation Sets]]
+- [[notes-on-detecting-safety-violations-across-many-agent-traces|Detecting Safety Violations Across Many Agent Traces]]
 
 ## Notes
 
@@ -393,6 +394,7 @@
 - [[nine-correlated-judges-carry-about-two-votes-of-information|Nine correlated judges carry about two votes of information]]
 - [[judge-re-validation-runs-on-change-events-not-on-a-calendar|Judge re-validation runs on change events, not on a calendar]]
 - [[sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed|Sealed holdouts stay honest only while every adaptation channel stays sealed]]
+- [[corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals|Corpus-level clustered audits, not per-trace pass rates, gate agent evals]]
 
 ## Open questions
 

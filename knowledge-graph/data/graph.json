@@ -24647,6 +24647,90 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed.md"
+    },
+    {
+      "id": "reasoning-tokens",
+      "type": "Concept",
+      "label": "Reasoning Tokens",
+      "created_at": "2026-12-10T23:16:35.539680Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+        "notes-on-detecting-safety-violations-across-many-agent-traces",
+        "notes-on-frontier-risk-report-february-to-march-2026",
+        "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+        "notes-on-reasoning-models-openai-api",
+        "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
+        "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
+        "vendor-reasoning-trace-fixes-leave-the-weakness-class-open"
+      ]
+    },
+    {
+      "id": "agent-reasoning",
+      "type": "Concept",
+      "label": "Agent Reasoning",
+      "created_at": "2026-12-10T23:16:35.539680Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+        "notes-on-agent-observability-splunk",
+        "notes-on-agent-observability-splunk-ca1da2",
+        "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity",
+        "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+        "notes-on-detecting-safety-violations-across-many-agent-traces",
+        "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
+        "notes-on-multi-agent-handoff-patterns-that-actually-work"
+      ]
+    },
+    {
+      "id": "raw-detecting-safety-violations-across-many-agent-traces",
+      "type": "RawArticle",
+      "label": "Detecting Safety Violations Across Many Agent Traces",
+      "title": "Detecting Safety Violations Across Many Agent Traces",
+      "url": "https://arxiv.org/html/2604.11806v1",
+      "hash_sha256": "a615625aaa911eec",
+      "fetched_at": "2026-12-10T23:03:38Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/detecting-safety-violations-across-many-agent-traces.md",
+      "created_at": "2026-12-10T23:16:35Z"
+    },
+    {
+      "id": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "type": "SourceNote",
+      "label": "Notes on: Detecting Safety Violations Across Many Agent Traces",
+      "title": "Notes on: Detecting Safety Violations Across Many Agent Traces",
+      "raw": "detecting-safety-violations-across-many-agent-traces",
+      "url": "https://arxiv.org/html/2604.11806v1",
+      "created_at": "2026-12-10T23:04:53Z",
+      "updated_at": "2026-12-10T23:04:53Z",
+      "path": "source-notes/notes-on-detecting-safety-violations-across-many-agent-traces.md"
+    },
+    {
+      "id": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "type": "EvergreenNote",
+      "label": "Corpus-level clustered audits, not per-trace pass rates, gate agent evals",
+      "title": "Corpus-level clustered audits, not per-trace pass rates, gate agent evals",
+      "slug": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "inputs": [
+        "notes-on-detecting-safety-violations-across-many-agent-traces",
+        "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.11806v1",
+        "https://debugml.github.io/cheating-agents/",
+        "https://a16z.com/knowing-when-to-stop-the-art-of-making-a-loop-converge/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-10T23:12:39Z",
+      "updated_at": "2026-12-10T23:12:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals.md"
     }
   ],
   "edges": [
@@ -36413,6 +36497,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -37011,6 +37172,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests",
       "target": "raw-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "raw-detecting-safety-violations-across-many-agent-traces"
     },
     {
       "type": "SUMMARIZES",
@@ -40344,6 +40510,16 @@
       "type": "SYNTHESIZES",
       "source": "corpus-growth-re-gates-a-fused-retriever",
       "target": "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "notes-on-detecting-safety-violations-across-many-agent-traces"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
     },
     {
       "type": "SYNTHESIZES",
@@ -44912,78 +45088,106 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
-      "target": "final-evaluation",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "agent-reasoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
-      "target": "final-evaluation",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
-      "target": "final-evaluation",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "agent-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
-      "target": "final-evaluation",
+      "source": "notes-on-frontier-risk-report-february-to-march-2026",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
-      "target": "final-evaluation",
+      "source": "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
+      "target": "agent-reasoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
-      "target": "overfitting",
+      "source": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
-      "target": "eval-set",
+      "source": "notes-on-reasoning-models-openai-api",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
-      "target": "final-evaluation",
+      "source": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop",
-      "target": "final-evaluation",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
-      "target": "final-evaluation",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
-      "target": "harness-evolution",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
