@@ -1,0 +1,135 @@
+{
+ "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bd16c45b2e4fdb71",
+ "extracted_at": "2026-12-10T06:15:08-05:00",
+ "prompt_tokens": 1707,
+ "completion_tokens": 4093,
+ "reasoning_tokens": 3154,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 86.5,
+ "completion_tokens_all": 4093,
+ "entities": [
+  {
+   "name": "context compaction",
+   "type": "Concept",
+   "quote": "context compaction should be a judgment call, not a counter"
+  },
+  {
+   "name": "token counter",
+   "type": "Concept",
+   "quote": "a token counter cannot tell the difference"
+  },
+  {
+   "name": "SelfCompact",
+   "type": "Method",
+   "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric"
+  },
+  {
+   "name": "compaction tool",
+   "type": "Tool",
+   "quote": "a compaction tool the model can invoke"
+  },
+  {
+   "name": "fire/suppress rubric",
+   "type": "Method",
+   "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric"
+  },
+  {
+   "name": "Self-Compacting Language Model Agents",
+   "type": "Paper",
+   "quote": "The June 2026 Self-Compacting Language Model Agents paper moves the compaction decision into the model"
+  },
+  {
+   "name": "no-summarization baseline",
+   "type": "Concept",
+   "quote": "SelfCompact beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search"
+  },
+  {
+   "name": "cost per question",
+   "type": "Metric",
+   "quote": "30 to 70 percent lower cost per question"
+  },
+  {
+   "name": "mid-derivation",
+   "type": "Concept",
+   "quote": "firing mid-derivation throws away partial results"
+  },
+  {
+   "name": "re-derivation",
+   "type": "Concept",
+   "quote": "treat re-derivation after a compaction as a bug in the trigger"
+  },
+  {
+   "name": "fixed-interval summarization",
+   "type": "Method",
+   "quote": "matched or exceeded fixed-interval summarization"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SelfCompact",
+   "relation": "uses",
+   "target": "compaction tool",
+   "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SelfCompact pairs with a compaction tool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SelfCompact",
+   "relation": "uses",
+   "target": "fire/suppress rubric",
+   "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SelfCompact pairs with a fire/suppress rubric.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SelfCompact",
+   "relation": "depends_on",
+   "target": "fire/suppress rubric",
+   "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric, and neither half works alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote says neither half works alone, implying dependence."
+  },
+  {
+   "source": "SelfCompact",
+   "relation": "improves_on",
+   "target": "no-summarization baseline",
+   "quote": "SelfCompact beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SelfCompact beat the no-summarization baseline."
+  },
+  {
+   "source": "SelfCompact",
+   "relation": "measured_by",
+   "target": "cost per question",
+   "quote": "SelfCompact beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search, at 30 to 70 percent lower cost per question",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SelfCompact at lower cost per question."
+  },
+  {
+   "source": "SelfCompact",
+   "relation": "improves_on",
+   "target": "fixed-interval summarization",
+   "quote": "SelfCompact beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search, at 30 to 70 percent lower cost per question, and matched or exceeded fixed-interval summarization",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SelfCompact matched or exceeded fixed-interval summarization."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

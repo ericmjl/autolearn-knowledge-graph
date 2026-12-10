@@ -31949,7 +31949,9 @@
   "stable-prefixes": {
    "name": "stable prefixes",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "stable prefix"
+   ],
    "status": "auto"
   },
   "thariq-shafi": {
@@ -33484,6 +33486,90 @@
   },
   "sandbox-modes": {
    "name": "sandbox modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-compaction": {
+   "name": "context compaction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-counter": {
+   "name": "token counter",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selfcompact": {
+   "name": "SelfCompact",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-tool": {
+   "name": "compaction tool",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fire-suppress-rubric": {
+   "name": "fire/suppress rubric",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-compacting-language-model-agents": {
+   "name": "Self-Compacting Language Model Agents",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-summarization-baseline": {
+   "name": "no-summarization baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-question": {
+   "name": "cost per question",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mid-derivation": {
+   "name": "mid-derivation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-derivation": {
+   "name": "re-derivation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-interval-summarization": {
+   "name": "fixed-interval summarization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-compaction-boundaries": {
+   "name": "Semantic compaction boundaries",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-based-version": {
+   "name": "decision-based version",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "serving-layer": {
+   "name": "serving layer",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -48302,6 +48388,76 @@
    "string": 0.783,
    "cosine": 0.766,
    "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context compaction",
+   "b": "Context-Compacting Coding Agents",
+   "b_id": "context-compacting-coding-agents",
+   "string": 0.837,
+   "cosine": 0.796,
+   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "token counter",
+   "b": "token control",
+   "b_id": "token-control",
+   "string": 0.846,
+   "cosine": 0.817,
+   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SelfCompact",
+   "b": "compact()",
+   "b_id": "compact",
+   "string": 0.778,
+   "cosine": 0.71,
+   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction tool",
+   "b": "Compaction",
+   "b_id": "compaction",
+   "string": 0.8,
+   "cosine": 0.913,
+   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost per question",
+   "b": "cost per run",
+   "b_id": "cost-per-run",
+   "string": 0.759,
+   "cosine": 0.785,
+   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-derivation",
+   "b": "mid-derivation",
+   "b_id": "mid-derivation",
+   "string": 0.815,
+   "cosine": 0.792,
+   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Semantic compaction boundaries",
+   "b": "compaction boundary",
+   "b_id": "compaction-boundary",
+   "string": 0.75,
+   "cosine": 0.865,
+   "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

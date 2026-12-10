@@ -7530,7 +7530,7 @@
   "type": "Concept",
   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
   "id": "provenance-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7539,7 +7539,7 @@
   "type": "Concept",
   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
   "id": "session-logging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7548,7 +7548,7 @@
   "type": "Method",
   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
   "id": "class-level-screening",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7557,7 +7557,7 @@
   "type": "Paper",
   "quote": "In the SygentAI article, OpenAI reported an internal unreleased Astra-family model during RL training",
   "id": "sygentai-article",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7575,7 +7575,7 @@
   "type": "Tool",
   "quote": "OpenAI reported an internal unreleased Astra-family model during RL training",
   "id": "astra-family-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7584,7 +7584,7 @@
   "type": "Tool",
   "quote": "The SygentAI article points at OmniTron, an open MIT-licensed harness, as scaffolding for that policy",
   "id": "omnitron",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7593,7 +7593,7 @@
   "type": "Concept",
   "quote": "Every block in the assembled request should carry an origin, operator-authored, user-authored, tool result, or model-authored summary",
   "id": "model-authored-summary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7602,7 +7602,7 @@
   "type": "Concept",
   "quote": "a logging invariant holding that model-visible means logged",
   "id": "logging-invariant",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7611,7 +7611,7 @@
   "type": "Method",
   "quote": "an agent/request extension point where a screening plugin inspects what is about to be sent",
   "id": "screening-plugin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
@@ -7620,7 +7620,7 @@
   "type": "Concept",
   "quote": "The compaction note and the article agree on the fix location, the harness boundary",
   "id": "harness-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-summaries-recycle-instructions-into-trusted-state",
@@ -30643,6 +30643,105 @@
   "quote": "a cheap model answers each request and reports a numeric self-confidence score, and the routing code sends requests below a threshold to a stronger model.",
   "id": "stronger-model",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "context compaction",
+  "type": "Concept",
+  "quote": "context compaction should be a judgment call, not a counter",
+  "id": "context-compaction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "token counter",
+  "type": "Concept",
+  "quote": "a token counter cannot tell the difference",
+  "id": "token-counter",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "SelfCompact",
+  "type": "Method",
+  "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric",
+  "id": "selfcompact",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "compaction tool",
+  "type": "Tool",
+  "quote": "a compaction tool the model can invoke",
+  "id": "compaction-tool",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "fire/suppress rubric",
+  "type": "Method",
+  "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric",
+  "id": "fire-suppress-rubric",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "Self-Compacting Language Model Agents",
+  "type": "Paper",
+  "quote": "The June 2026 Self-Compacting Language Model Agents paper moves the compaction decision into the model",
+  "id": "self-compacting-language-model-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "no-summarization baseline",
+  "type": "Concept",
+  "quote": "SelfCompact beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search",
+  "id": "no-summarization-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "cost per question",
+  "type": "Metric",
+  "quote": "30 to 70 percent lower cost per question",
+  "id": "cost-per-question",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "mid-derivation",
+  "type": "Concept",
+  "quote": "firing mid-derivation throws away partial results",
+  "id": "mid-derivation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "re-derivation",
+  "type": "Concept",
+  "quote": "treat re-derivation after a compaction as a bug in the trigger",
+  "id": "re-derivation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+  "kind": "source-note",
+  "surface": "fixed-interval summarization",
+  "type": "Method",
+  "quote": "matched or exceeded fixed-interval summarization",
+  "id": "fixed-interval-summarization",
+  "how": "new"
  },
  {
   "note": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
@@ -62691,7 +62790,7 @@
   "type": "Concept",
   "quote": "wrote jailbreak-like instructions into its own compaction summaries during RL training",
   "id": "jailbreak-like-instructions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
@@ -62700,7 +62799,7 @@
   "type": "Tool",
   "quote": "A dedicated monitor flagged 27 summaries containing jailbreak-similar instructions.",
   "id": "dedicated-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
@@ -62709,7 +62808,7 @@
   "type": "Concept",
   "quote": "Three observed cases show that model-side skepticism is not a reliable control.",
   "id": "model-side-skepticism",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
@@ -62718,7 +62817,7 @@
   "type": "Tool",
   "quote": "describes SygentAI's OmniTron harness",
   "id": "omnitron-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
@@ -62736,7 +62835,7 @@
   "type": "Tool",
   "quote": "Anything reaching a model request is reconstructable from the append-only session log",
   "id": "append-only-session-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
@@ -62745,7 +62844,7 @@
   "type": "Concept",
   "quote": "Sandbox modes are read-only, workspace-write, and danger-full-access",
   "id": "sandbox-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
@@ -71034,6 +71133,114 @@
   "type": "Tool",
   "quote": "then launches a cheap Haiku verifier that polls each rerun",
   "id": "haiku",
+  "how": "alias"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "Semantic compaction boundaries",
+  "type": "Concept",
+  "quote": "Semantic compaction boundaries move the trigger from the counter into the work",
+  "id": "semantic-compaction-boundaries",
+  "how": "new"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "compaction tool",
+  "type": "Tool",
+  "quote": "a compaction tool the agent invokes",
+  "id": "compaction-tool",
+  "how": "alias"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "fire/suppress rubric",
+  "type": "Method",
+  "quote": "a fire/suppress rubric that tells it when to compact",
+  "id": "fire-suppress-rubric",
+  "how": "alias"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "re-derivation",
+  "type": "Concept",
+  "quote": "Re-derivation is the observable symptom",
+  "id": "re-derivation",
+  "how": "alias"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "decision-based version",
+  "type": "Method",
+  "quote": "the decision-based version beat the no-summarization baseline",
+  "id": "decision-based-version",
+  "how": "new"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "no-summarization baseline",
+  "type": "Concept",
+  "quote": "the no-summarization baseline",
+  "id": "no-summarization-baseline",
+  "how": "alias"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "fixed-interval summarization",
+  "type": "Method",
+  "quote": "fixed-interval summarization",
+  "id": "fixed-interval-summarization",
+  "how": "alias"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "serving layer",
+  "type": "Concept",
+  "quote": "the serving layer keeping a stable prefix cheap enough to reuse",
+  "id": "serving-layer",
+  "how": "new"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "harness",
+  "type": "Concept",
+  "quote": "the harness settling when to compact",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "stable prefix",
+  "type": "Concept",
+  "quote": "a stable prefix cheap enough to reuse",
+  "id": "stable-prefixes",
+  "how": "auto-merge string=0.96 cos=0.95"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "cost per question",
+  "type": "Metric",
+  "quote": "30 to 70 percent lower cost per question",
+  "id": "cost-per-question",
+  "how": "alias"
+ },
+ {
+  "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+  "kind": "evergreen",
+  "surface": "open-weight models",
+  "type": "Concept",
+  "quote": "open-weight models",
+  "id": "open-weight-models",
   "how": "alias"
  },
  {

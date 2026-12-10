@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1113,
+ "completion_tokens": 1354,
+ "reasoning_tokens": 1123,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.1,
+ "completion_tokens_all": 1354,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SelfCompact",
+   "relation": "uses",
+   "target": "compaction tool",
+   "verdict": "supported",
+   "reason": "Quote says SelfCompact pairs with a compaction tool."
+  },
+  {
+   "id": 1,
+   "source": "SelfCompact",
+   "relation": "uses",
+   "target": "fire/suppress rubric",
+   "verdict": "supported",
+   "reason": "Quote says SelfCompact pairs with a fire/suppress rubric."
+  },
+  {
+   "id": 2,
+   "source": "SelfCompact",
+   "relation": "depends_on",
+   "target": "fire/suppress rubric",
+   "verdict": "supported",
+   "reason": "Quote says neither half works alone, implying dependence."
+  },
+  {
+   "id": 3,
+   "source": "SelfCompact",
+   "relation": "improves_on",
+   "target": "no-summarization baseline",
+   "verdict": "supported",
+   "reason": "Quote says SelfCompact beat the no-summarization baseline."
+  },
+  {
+   "id": 4,
+   "source": "SelfCompact",
+   "relation": "measured_by",
+   "target": "cost per question",
+   "verdict": "supported",
+   "reason": "Quote reports SelfCompact at lower cost per question."
+  },
+  {
+   "id": 5,
+   "source": "SelfCompact",
+   "relation": "improves_on",
+   "target": "fixed-interval summarization",
+   "verdict": "supported",
+   "reason": "Quote says SelfCompact matched or exceeded fixed-interval summarization."
+  }
+ ]
+}

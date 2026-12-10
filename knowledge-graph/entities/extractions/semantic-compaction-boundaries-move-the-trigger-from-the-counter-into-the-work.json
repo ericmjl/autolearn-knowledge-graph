@@ -1,0 +1,131 @@
+{
+ "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6a991fed08380331",
+ "extracted_at": "2026-12-10T06:15:45-05:00",
+ "prompt_tokens": 1444,
+ "completion_tokens": 5230,
+ "reasoning_tokens": 4369,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 123.6,
+ "completion_tokens_all": 5230,
+ "entities": [
+  {
+   "name": "Semantic compaction boundaries",
+   "type": "Concept",
+   "quote": "Semantic compaction boundaries move the trigger from the counter into the work"
+  },
+  {
+   "name": "compaction tool",
+   "type": "Tool",
+   "quote": "a compaction tool the agent invokes"
+  },
+  {
+   "name": "fire/suppress rubric",
+   "type": "Method",
+   "quote": "a fire/suppress rubric that tells it when to compact"
+  },
+  {
+   "name": "re-derivation",
+   "type": "Concept",
+   "quote": "Re-derivation is the observable symptom"
+  },
+  {
+   "name": "decision-based version",
+   "type": "Method",
+   "quote": "the decision-based version beat the no-summarization baseline"
+  },
+  {
+   "name": "no-summarization baseline",
+   "type": "Concept",
+   "quote": "the no-summarization baseline"
+  },
+  {
+   "name": "fixed-interval summarization",
+   "type": "Method",
+   "quote": "fixed-interval summarization"
+  },
+  {
+   "name": "serving layer",
+   "type": "Concept",
+   "quote": "the serving layer keeping a stable prefix cheap enough to reuse"
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "the harness settling when to compact"
+  },
+  {
+   "name": "stable prefix",
+   "type": "Concept",
+   "quote": "a stable prefix cheap enough to reuse"
+  },
+  {
+   "name": "cost per question",
+   "type": "Metric",
+   "quote": "30 to 70 percent lower cost per question"
+  },
+  {
+   "name": "open-weight models",
+   "type": "Concept",
+   "quote": "open-weight models"
+  }
+ ],
+ "relations": [
+  {
+   "source": "decision-based version",
+   "relation": "improves_on",
+   "target": "no-summarization baseline",
+   "quote": "the decision-based version beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search",
+   "verifier": "supported",
+   "verifier_reason": "Quote says decision-based version beat the no-summarization baseline."
+  },
+  {
+   "source": "decision-based version",
+   "relation": "measured_by",
+   "target": "cost per question",
+   "quote": "the decision-based version beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search at 30 to 70 percent lower cost per question",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports lower cost per question for the decision-based version."
+  },
+  {
+   "source": "decision-based version",
+   "relation": "contrasts_with",
+   "target": "fixed-interval summarization",
+   "quote": "the decision-based version beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search at 30 to 70 percent lower cost per question, and matched or exceeded fixed-interval summarization on quality while spending far fewer tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets decision-based version against fixed-interval summarization on quality/tokens."
+  },
+  {
+   "source": "serving layer",
+   "relation": "uses",
+   "target": "stable prefix",
+   "quote": "the serving layer keeping a stable prefix cheap enough to reuse",
+   "verifier": "supported",
+   "verifier_reason": "Quote says serving layer keeps a stable prefix cheap enough to reuse.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "serving layer",
+   "relation": "contrasts_with",
+   "target": "harness",
+   "quote": "the serving layer keeping a stable prefix cheap enough to reuse and the harness settling when to compact",
+   "verifier": "co_mention",
+   "verifier_reason": "Serving layer and harness are mentioned together with no contrast asserted."
+  }
+ ]
+}
