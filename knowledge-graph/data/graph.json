@@ -24250,6 +24250,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative.md"
+    },
+    {
+      "id": "raw-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+      "type": "RawArticle",
+      "label": "Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
+      "title": "Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
+      "url": "https://machinelearning.apple.com/research/correlated-llm-evaluation-panels",
+      "hash_sha256": "b0836bba31f3b46a",
+      "fetched_at": "2026-12-10T16:01:47Z",
+      "fetch_status": "ok",
+      "domain": "machinelearning.apple.com",
+      "path": "raw/nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels.md",
+      "created_at": "2026-12-10T16:13:54Z"
+    },
+    {
+      "id": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+      "type": "SourceNote",
+      "label": "Notes on: Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
+      "title": "Notes on: Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
+      "raw": "nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+      "url": "https://machinelearning.apple.com/research/correlated-llm-evaluation-panels",
+      "created_at": "2026-12-10T16:02:14Z",
+      "updated_at": "2026-12-10T16:02:14Z",
+      "path": "source-notes/notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels.md"
+    },
+    {
+      "id": "nine-correlated-judges-carry-about-two-votes-of-information",
+      "type": "EvergreenNote",
+      "label": "Nine correlated judges carry about two votes of information",
+      "title": "Nine correlated judges carry about two votes of information",
+      "slug": "nine-correlated-judges-carry-about-two-votes-of-information",
+      "inputs": [
+        "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+        "a-live-production-judge-needs-calibration-stress-testing-and-family-separation"
+      ],
+      "provenance_urls": [
+        "https://machinelearning.apple.com/research/correlated-llm-evaluation-panels",
+        "https://www.adaline.ai/blog/llm-as-a-judge-reliability-bias",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-10T16:10:27Z",
+      "updated_at": "2026-12-10T16:10:27Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/nine-correlated-judges-carry-about-two-votes-of-information.md"
     }
   ],
   "edges": [
@@ -37064,6 +37113,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+      "target": "raw-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
       "target": "raw-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models"
     },
@@ -41644,6 +41698,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "nine-correlated-judges-carry-about-two-votes-of-information",
+      "target": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "nine-correlated-judges-carry-about-two-votes-of-information",
+      "target": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
       "target": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models"
     },
@@ -44129,6 +44193,20 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "nine-correlated-judges-carry-about-two-votes-of-information",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
