@@ -119,6 +119,7 @@
 - [[notes-on-anthropic-says-cache-misses-are-production-incidents|Anthropic Says Cache Misses Are Production Incidents]]
 - [[notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold|Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold]]
 - [[notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your|Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co]]
+- [[notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements|FeatureLoop: Benchmarking Coding Agents under Evolving Requirements]]
 
 ## Notes
 

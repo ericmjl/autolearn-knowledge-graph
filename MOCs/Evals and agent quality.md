@@ -177,6 +177,7 @@
 - [[notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your|Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co]]
 - [[notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents|Paper page - Rethinking the Evaluation of Harness Evolution for Agents]]
 - [[notes-on-judge-calibration-meta-evaluation|Judge Calibration & Meta-Evaluation]]
+- [[notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements|FeatureLoop: Benchmarking Coding Agents under Evolving Requirements]]
 
 ## Notes
 
@@ -373,6 +374,7 @@
 - [[silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output|Silent model swaps hide from infrastructure metrics; production fingerprints output distributions]]
 - [[a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline|A held-out gain counts only if it clears a matched-budget baseline]]
 - [[judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback|Judge recalibration runs on named alarms and a pinned rollback]]
+- [[executable-artifacts-need-cumulative-executable-checks-not-byte-comparison|Executable artifacts need cumulative executable checks, not byte comparison]]
 
 ## Open questions
 

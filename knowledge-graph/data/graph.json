@@ -23692,6 +23692,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed.md"
+    },
+    {
+      "id": "raw-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+      "type": "RawArticle",
+      "label": "FeatureLoop: Benchmarking Coding Agents under Evolving Requirements",
+      "title": "FeatureLoop: Benchmarking Coding Agents under Evolving Requirements",
+      "url": "https://hub.valency.io/works/W_7cbpscc6_v1",
+      "hash_sha256": "9890efff16ff55f6",
+      "fetched_at": "2026-12-10T06:07:24Z",
+      "fetch_status": "ok",
+      "domain": "hub.valency.io",
+      "path": "raw/featureloop-benchmarking-coding-agents-under-evolving-requirements.md",
+      "created_at": "2026-12-10T06:33:25Z"
+    },
+    {
+      "id": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+      "type": "SourceNote",
+      "label": "Notes on: FeatureLoop: Benchmarking Coding Agents under Evolving Requirements",
+      "title": "Notes on: FeatureLoop: Benchmarking Coding Agents under Evolving Requirements",
+      "raw": "featureloop-benchmarking-coding-agents-under-evolving-requirements",
+      "url": "https://hub.valency.io/works/W_7cbpscc6_v1",
+      "created_at": "2026-12-10T06:16:46Z",
+      "updated_at": "2026-12-10T06:16:46Z",
+      "path": "source-notes/notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements.md"
+    },
+    {
+      "id": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+      "type": "EvergreenNote",
+      "label": "Executable artifacts need cumulative executable checks, not byte comparison",
+      "title": "Executable artifacts need cumulative executable checks, not byte comparison",
+      "slug": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+      "inputs": [
+        "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+        "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment"
+      ],
+      "provenance_urls": [
+        "https://hub.valency.io/works/W_7cbpscc6_v1",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-10T06:29:17Z",
+      "updated_at": "2026-12-10T06:29:17Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/executable-artifacts-need-cumulative-executable-checks-not-byte-comparison.md"
     }
   ],
   "edges": [
@@ -34849,6 +34897,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-rag-is-read-only-memory",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35517,6 +35572,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-faithfulness-evaluator",
       "target": "raw-faithfulness-evaluator"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+      "target": "raw-featureloop-benchmarking-coding-agents-under-evolving-requirements"
     },
     {
       "type": "SUMMARIZES",
@@ -39142,6 +39202,16 @@
       "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
       "why": "A builds on B\u2019s finding that batch-specific evolved harnesses transfer across models by adding the frozen-harness-state mechanism and compact-student distillation scope.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+      "target": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+      "target": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment"
     },
     {
       "type": "SYNTHESIZES",
@@ -43083,8 +43153,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rag-is-read-only-memory",
-      "target": "inference-cost",
+      "source": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
