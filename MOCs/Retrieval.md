@@ -54,6 +54,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory|Shreyansh Singh | KV Cache Compaction and Compression: From Attention Sinks to Learned Memory]]
 - [[notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong|Reward hacking behavior can generalize across tasks — LessWrong]]
 - [[notes-on-rag-is-read-only-memory|RAG Is Read-Only Memory]]
+- [[notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and|Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]]
 
 ## Notes
 

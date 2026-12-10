@@ -13068,7 +13068,8 @@
       "inputs": [
         "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
         "set-level-sufficiency-gates-built-from-construction-metadata",
-        "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy"
+        "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
+        "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
       ],
       "provenance_urls": [
         "https://huggingface.co/papers/2608.00585",
@@ -13077,10 +13078,11 @@
         "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
         "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
         "https://en.wikipedia.org/wiki/Large_language_model",
-        "https://groundy.com/articles/multi-hop-rag-when-decomposing-questions-beats-retrieving-once/"
+        "https://groundy.com/articles/multi-hop-rag-when-decomposing-questions-beats-retrieving-once/",
+        "https://arxiv.org/html/2608.00585v1"
       ],
       "created_at": "2026-12-02T07:02:05Z",
-      "updated_at": "2026-12-06T09:09:56Z",
+      "updated_at": "2026-12-10T18:12:38Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -24364,6 +24366,48 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/orchestrator-guided-search-keeps-competing-approaches-alive.md"
+    },
+    {
+      "id": "multi-hop-retrieval",
+      "type": "Concept",
+      "label": "Multi-hop Retrieval",
+      "created_at": "2026-12-10T18:16:31.375226Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+        "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+        "notes-on-question-decomposition-for-retrieval-augmented-generation",
+        "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+        "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+        "path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level",
+        "set-level-sufficiency-gates-built-from-construction-metadata",
+        "sufficiency-gates-bound-multi-hop-retrieval-loops"
+      ]
+    },
+    {
+      "id": "raw-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+      "type": "RawArticle",
+      "label": "Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It",
+      "title": "Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It",
+      "url": "https://arxiv.org/html/2608.00585v1",
+      "hash_sha256": "7774f20b3cafc4f4",
+      "fetched_at": "2026-12-10T18:01:53Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and.md",
+      "created_at": "2026-12-10T18:16:31Z"
+    },
+    {
+      "id": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+      "type": "SourceNote",
+      "label": "Notes on: Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It",
+      "title": "Notes on: Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It",
+      "raw": "verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+      "url": "https://arxiv.org/html/2608.00585v1",
+      "created_at": "2026-12-10T18:02:51Z",
+      "updated_at": "2026-12-10T18:02:51Z",
+      "path": "source-notes/notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and.md"
     }
   ],
   "edges": [
@@ -35871,6 +35915,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "group-diversity-not-identity-probes-is-the-drift-signal",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -37769,6 +37890,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code",
       "target": "raw-verification-trap-understanding-test-time-selection-failures-under-false-premises-in-code"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+      "target": "raw-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
     },
     {
       "type": "SUMMARIZES",
@@ -39922,6 +40048,11 @@
       "type": "SYNTHESIZES",
       "source": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
       "target": "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+      "target": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
     },
     {
       "type": "EXTENDS",
@@ -44290,78 +44421,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
-      "target": "agent-context",
+      "source": "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
-      "target": "agent-context",
+      "source": "notes-on-question-decomposition-for-retrieval-augmented-generation",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
-      "target": "output-tokens",
+      "source": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+      "target": "retrieval-augmented-generation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
-      "target": "fresh-context",
+      "source": "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
-      "target": "agent-context",
+      "source": "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
-      "target": "coding-agents",
+      "source": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
-      "target": "multi-agent-systems",
+      "source": "path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "group-diversity-not-identity-probes-is-the-drift-signal",
-      "target": "agent-context",
+      "source": "set-level-sufficiency-gates-built-from-construction-metadata",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
-      "target": "output-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
-      "target": "agent-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
-      "target": "fresh-context",
+      "source": "sufficiency-gates-bound-multi-hop-retrieval-loops",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
