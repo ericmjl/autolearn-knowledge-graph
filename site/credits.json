@@ -1427,6 +1427,13 @@
   "publication": "Andreessen Horowitz",
   "date": "2026-08-06"
  },
+ "knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations": {
+  "title": "Knowledge Database or Poison Base? Detecting RAG Poisoning Attack through LLM Activations Thanks: *Corresponding Authors: Profs. Ping Chen and Xiaoyan Sun.",
+  "url": "https://arxiv.org/html/2411.18948v1",
+  "authors": "Ping Chen, Xiaoyan Sun",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "langgraph-multi-agent-workflows-langchain": {
   "title": "LangGraph: Multi-Agent Workflows (LangChain)",
   "url": "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
