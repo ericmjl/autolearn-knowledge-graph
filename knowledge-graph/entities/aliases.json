@@ -33119,6 +33119,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "executable-artifacts": {
+   "name": "executable artifacts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cumulative-executable-checks": {
+   "name": "cumulative executable checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "byte-comparison": {
+   "name": "byte comparison",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "byte-level-artifact-comparison": {
+   "name": "byte-level artifact comparison",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "featureloop": {
+   "name": "FeatureLoop",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "check-then-repair-loop": {
+   "name": "check-then-repair loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average-reported-tokens-per-run": {
+   "name": "average reported tokens per run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evolving-requirements": {
+   "name": "evolving requirements",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-acceptance-review": {
+   "name": "human acceptance review",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-test-reference-authoring": {
+   "name": "independent Test/Reference authoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-completion": {
+   "name": "final completion",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "feedback-discounted-completion": {
+   "name": "feedback-discounted completion",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "corrective-message-counts": {
+   "name": "corrective message counts",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "corrective-feedback": {
+   "name": "corrective feedback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tokens-per-run": {
+   "name": "tokens per run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-packages": {
+   "name": "Test packages",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reference-checkpoints": {
+   "name": "Reference checkpoints",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -47674,6 +47776,46 @@
    "string": 0.75,
    "cosine": 0.711,
    "note": "notes-on-rag-is-read-only-memory",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "byte comparison",
+   "b": "paired comparison",
+   "b_id": "paired-comparison",
+   "string": 0.75,
+   "cosine": 0.772,
+   "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "byte-level artifact comparison",
+   "b": "byte-level artifact verification",
+   "b_id": "byte-level-artifact-verification",
+   "string": 0.774,
+   "cosine": 0.897,
+   "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human acceptance review",
+   "b": "human review",
+   "b_id": "human-review",
+   "string": 0.686,
+   "cosine": 0.861,
+   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tokens per run",
+   "b": "tokens per task",
+   "b_id": "tokens-per-task",
+   "string": 0.759,
+   "cosine": 0.859,
+   "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

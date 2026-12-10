@@ -1,0 +1,135 @@
+{
+ "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9cbd21d61bff927a",
+ "extracted_at": "2026-12-10T01:37:31-05:00",
+ "prompt_tokens": 1612,
+ "completion_tokens": 6213,
+ "reasoning_tokens": 5313,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 219.1,
+ "completion_tokens_all": 6213,
+ "entities": [
+  {
+   "name": "FeatureLoop",
+   "type": "Dataset",
+   "quote": "The authors of the FeatureLoop benchmark evaluate how coding agents handle evolving requirements in a persistent workspace."
+  },
+  {
+   "name": "evolving requirements",
+   "type": "Concept",
+   "quote": "The authors of the FeatureLoop benchmark evaluate how coding agents handle evolving requirements in a persistent workspace."
+  },
+  {
+   "name": "cumulative executable checks",
+   "type": "Method",
+   "quote": "Cumulative executable checks at every stage track new behavior, repairs, and preservation of earlier requirements"
+  },
+  {
+   "name": "human acceptance review",
+   "type": "Concept",
+   "quote": "each task combines executable evidence with a human acceptance review"
+  },
+  {
+   "name": "independent Test/Reference authoring",
+   "type": "Method",
+   "quote": "independent Test/Reference authoring"
+  },
+  {
+   "name": "final completion",
+   "type": "Metric",
+   "quote": "four models tie on final completion — 43 deliveries"
+  },
+  {
+   "name": "feedback-discounted completion",
+   "type": "Metric",
+   "quote": "their path scores, feedback-discounted completion and corrective message counts"
+  },
+  {
+   "name": "corrective message counts",
+   "type": "Metric",
+   "quote": "their path scores, feedback-discounted completion and corrective message counts"
+  },
+  {
+   "name": "corrective feedback",
+   "type": "Concept",
+   "quote": "Enabling corrective feedback raises average reported agent tokens per run by 47.2%"
+  },
+  {
+   "name": "tokens per run",
+   "type": "Concept",
+   "quote": "Enabling corrective feedback raises average reported agent tokens per run by 47.2%"
+  },
+  {
+   "name": "Test packages",
+   "type": "Tool",
+   "quote": "The benchmark builds Test packages and Reference checkpoints in separate workspaces"
+  },
+  {
+   "name": "Reference checkpoints",
+   "type": "Tool",
+   "quote": "The benchmark builds Test packages and Reference checkpoints in separate workspaces"
+  }
+ ],
+ "relations": [
+  {
+   "source": "final completion",
+   "relation": "contrasts_with",
+   "target": "feedback-discounted completion",
+   "quote": "The authors report that four models tie on final completion — 43 deliveries — while their path scores, feedback-discounted completion and corrective message counts (fewer than two to about four per task) separate.",
+   "verifier": "supported",
+   "verifier_reason": "Final completion ties while feedback-discounted completion separates the models."
+  },
+  {
+   "source": "final completion",
+   "relation": "contrasts_with",
+   "target": "corrective message counts",
+   "quote": "The authors report that four models tie on final completion — 43 deliveries — while their path scores, feedback-discounted completion and corrective message counts (fewer than two to about four per task) separate.",
+   "verifier": "supported",
+   "verifier_reason": "Final completion ties while corrective message counts separate the models."
+  },
+  {
+   "source": "Test packages",
+   "relation": "contrasts_with",
+   "target": "Reference checkpoints",
+   "quote": "The benchmark builds Test packages and Reference checkpoints in separate workspaces with separate model families",
+   "verifier": "supported",
+   "verifier_reason": "Test packages and Reference checkpoints are built in separate workspaces and model families."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens per run",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "corrective feedback",
+   "relation": "measured_by",
+   "target": "tokens per run",
+   "quote": "Enabling corrective feedback raises average reported agent tokens per run by 47.2%",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports tokens per run affected by corrective feedback, not measurement of it."
+  },
+  {
+   "source": "FeatureLoop",
+   "relation": "uses",
+   "target": "evolving requirements",
+   "quote": "The authors of the FeatureLoop benchmark evaluate how coding agents handle evolving requirements in a persistent workspace.",
+   "verifier": "co_mention",
+   "verifier_reason": "FeatureLoop evaluates handling of evolving requirements; it does not say it uses them."
+  }
+ ]
+}

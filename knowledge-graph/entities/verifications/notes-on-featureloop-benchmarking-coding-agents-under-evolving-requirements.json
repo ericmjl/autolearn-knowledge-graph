@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1053,
+ "completion_tokens": 1028,
+ "reasoning_tokens": 817,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.5,
+ "completion_tokens_all": 1028,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "corrective feedback",
+   "relation": "measured_by",
+   "target": "tokens per run",
+   "verdict": "co_mention",
+   "reason": "Quote reports tokens per run affected by corrective feedback, not measurement of it."
+  },
+  {
+   "id": 1,
+   "source": "final completion",
+   "relation": "contrasts_with",
+   "target": "feedback-discounted completion",
+   "verdict": "supported",
+   "reason": "Final completion ties while feedback-discounted completion separates the models."
+  },
+  {
+   "id": 2,
+   "source": "final completion",
+   "relation": "contrasts_with",
+   "target": "corrective message counts",
+   "verdict": "supported",
+   "reason": "Final completion ties while corrective message counts separate the models."
+  },
+  {
+   "id": 3,
+   "source": "Test packages",
+   "relation": "contrasts_with",
+   "target": "Reference checkpoints",
+   "verdict": "supported",
+   "reason": "Test packages and Reference checkpoints are built in separate workspaces and model families."
+  },
+  {
+   "id": 4,
+   "source": "FeatureLoop",
+   "relation": "uses",
+   "target": "evolving requirements",
+   "verdict": "co_mention",
+   "reason": "FeatureLoop evaluates handling of evolving requirements; it does not say it uses them."
+  }
+ ]
+}

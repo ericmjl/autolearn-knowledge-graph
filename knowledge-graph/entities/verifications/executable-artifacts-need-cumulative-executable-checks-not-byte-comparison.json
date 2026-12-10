@@ -1,0 +1,38 @@
+{
+ "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 915,
+ "completion_tokens": 612,
+ "reasoning_tokens": 483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.3,
+ "completion_tokens_all": 612,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "executable artifacts",
+   "relation": "uses",
+   "target": "cumulative executable checks",
+   "verdict": "wrong_type",
+   "reason": "Quote says artifacts need checks, indicating dependence, not active use."
+  },
+  {
+   "id": 1,
+   "source": "cumulative executable checks",
+   "relation": "contrasts_with",
+   "target": "byte comparison",
+   "verdict": "supported",
+   "reason": "Quote sets cumulative executable checks against byte comparison with \"not\"."
+  },
+  {
+   "id": 2,
+   "source": "executable artifacts",
+   "relation": "contrasts_with",
+   "target": "byte-level artifact comparison",
+   "verdict": "supported",
+   "reason": "Quote contrasts byte-level comparison as wrong for executable artifacts."
+  }
+ ]
+}

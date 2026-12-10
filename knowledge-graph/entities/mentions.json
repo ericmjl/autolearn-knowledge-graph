@@ -519,7 +519,7 @@
   "type": "Concept",
   "quote": "pair it with compilation, which carries current facts and the authority graph",
   "id": "authority-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
@@ -528,7 +528,7 @@
   "type": "Concept",
   "quote": "The write-time visibility needs claim-level provenance.",
   "id": "claim-level-provenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
@@ -537,7 +537,7 @@
   "type": "Concept",
   "quote": "like a Data Bill of Materials for data",
   "id": "data-bill-of-materials",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
@@ -546,7 +546,7 @@
   "type": "Metric",
   "quote": "a continuous check flags anything that drifts past its freshness SLO",
   "id": "freshness-slo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
@@ -555,7 +555,7 @@
   "type": "Concept",
   "quote": "When sources carry stratified authority, the compiler needs explicit rankings",
   "id": "stratified-authority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
@@ -564,7 +564,7 @@
   "type": "Concept",
   "quote": "the compiler needs explicit rankings so that a page records both the winning claim and the losing one",
   "id": "explicit-rankings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
@@ -11644,6 +11644,69 @@
   "quote": "stays within 2.4 pp of a 552B planner",
   "id": "552b-planner",
   "how": "alias"
+ },
+ {
+  "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+  "kind": "evergreen",
+  "surface": "executable artifacts",
+  "type": "Concept",
+  "quote": "Executable artifacts need cumulative executable checks, not byte comparison",
+  "id": "executable-artifacts",
+  "how": "new"
+ },
+ {
+  "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+  "kind": "evergreen",
+  "surface": "cumulative executable checks",
+  "type": "Method",
+  "quote": "Executable artifacts need cumulative executable checks, not byte comparison",
+  "id": "cumulative-executable-checks",
+  "how": "new"
+ },
+ {
+  "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+  "kind": "evergreen",
+  "surface": "byte comparison",
+  "type": "Concept",
+  "quote": "Executable artifacts need cumulative executable checks, not byte comparison",
+  "id": "byte-comparison",
+  "how": "new"
+ },
+ {
+  "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+  "kind": "evergreen",
+  "surface": "byte-level artifact comparison",
+  "type": "Concept",
+  "quote": "Byte-level artifact comparison is the wrong instrument for executable artifacts.",
+  "id": "byte-level-artifact-comparison",
+  "how": "new"
+ },
+ {
+  "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+  "kind": "evergreen",
+  "surface": "FeatureLoop",
+  "type": "Paper",
+  "quote": "According to the FeatureLoop source, the suite is what separates local repair from cumulative progress",
+  "id": "featureloop",
+  "how": "new"
+ },
+ {
+  "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+  "kind": "evergreen",
+  "surface": "check-then-repair loop",
+  "type": "Method",
+  "quote": "Iteration is a check-then-repair loop with cumulative preservation, not disappearance of the latest symptom.",
+  "id": "check-then-repair-loop",
+  "how": "new"
+ },
+ {
+  "note": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+  "kind": "evergreen",
+  "surface": "average reported tokens per run",
+  "type": "Concept",
+  "quote": "Corrective feedback also costs more: it raises average reported tokens per run by 47.2%.",
+  "id": "average-reported-tokens-per-run",
+  "how": "new"
  },
  {
   "note": "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing",
@@ -33336,6 +33399,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "FeatureLoop",
+  "type": "Dataset",
+  "quote": "The authors of the FeatureLoop benchmark evaluate how coding agents handle evolving requirements in a persistent workspace.",
+  "id": "featureloop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "evolving requirements",
+  "type": "Concept",
+  "quote": "The authors of the FeatureLoop benchmark evaluate how coding agents handle evolving requirements in a persistent workspace.",
+  "id": "evolving-requirements",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "cumulative executable checks",
+  "type": "Method",
+  "quote": "Cumulative executable checks at every stage track new behavior, repairs, and preservation of earlier requirements",
+  "id": "cumulative-executable-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "human acceptance review",
+  "type": "Concept",
+  "quote": "each task combines executable evidence with a human acceptance review",
+  "id": "human-acceptance-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "independent Test/Reference authoring",
+  "type": "Method",
+  "quote": "independent Test/Reference authoring",
+  "id": "independent-test-reference-authoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "final completion",
+  "type": "Metric",
+  "quote": "four models tie on final completion — 43 deliveries",
+  "id": "final-completion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "feedback-discounted completion",
+  "type": "Metric",
+  "quote": "their path scores, feedback-discounted completion and corrective message counts",
+  "id": "feedback-discounted-completion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "corrective message counts",
+  "type": "Metric",
+  "quote": "their path scores, feedback-discounted completion and corrective message counts",
+  "id": "corrective-message-counts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "corrective feedback",
+  "type": "Concept",
+  "quote": "Enabling corrective feedback raises average reported agent tokens per run by 47.2%",
+  "id": "corrective-feedback",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "tokens per run",
+  "type": "Concept",
+  "quote": "Enabling corrective feedback raises average reported agent tokens per run by 47.2%",
+  "id": "tokens-per-run",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "Test packages",
+  "type": "Tool",
+  "quote": "The benchmark builds Test packages and Reference checkpoints in separate workspaces",
+  "id": "test-packages",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+  "kind": "source-note",
+  "surface": "Reference checkpoints",
+  "type": "Tool",
+  "quote": "The benchmark builds Test packages and Reference checkpoints in separate workspaces",
+  "id": "reference-checkpoints",
+  "how": "new"
+ },
+ {
   "note": "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
   "kind": "source-note",
   "surface": "Harness-level cheating",
@@ -49065,7 +49236,7 @@
   "type": "Paper",
   "quote": "# Notes on: RAG Is Read-Only Memory",
   "id": "rag-is-read-only-memory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-is-read-only-memory",
@@ -49074,7 +49245,7 @@
   "type": "Concept",
   "quote": "a compiled LLM wiki keeps raw sources immutable and maintains compiled pages with the LLM",
   "id": "compiled-llm-wiki",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-is-read-only-memory",
@@ -49083,7 +49254,7 @@
   "type": "Concept",
   "quote": "It extends the personal wiki (Karpathy) to the enterprise scale",
   "id": "personal-wiki",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-is-read-only-memory",
@@ -49155,7 +49326,7 @@
   "type": "Method",
   "quote": "Hybrid recompilation is the production answer.",
   "id": "hybrid-recompilation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-is-read-only-memory",
@@ -49164,7 +49335,7 @@
   "type": "Concept",
   "quote": "which requires proposition-level provenance that tracks which raw sources produced which claims",
   "id": "proposition-level-provenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-is-read-only-memory",
@@ -49173,7 +49344,7 @@
   "type": "Concept",
   "quote": "SLSA-style attestations applied to data",
   "id": "slsa-style-attestations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-is-read-only-memory",
@@ -49182,7 +49353,7 @@
   "type": "Tool",
   "quote": "The compiler must live where the data lives",
   "id": "compiler",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-is-read-only-memory",
@@ -49191,7 +49362,7 @@
   "type": "Concept",
   "quote": "the compiler needs explicit rankings so that when sources conflict it knows which one wins",
   "id": "rankings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rag-wikipedia",
