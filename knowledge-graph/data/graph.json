@@ -24200,6 +24200,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-frozen-eval-is-only-valid-against-the-index-it-was-written-against.md"
+    },
+    {
+      "id": "raw-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+      "type": "RawArticle",
+      "label": "When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+      "title": "When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+      "url": "https://arxiv.org/html/2602.16763v4",
+      "hash_sha256": "f3589b9bf633e131",
+      "fetched_at": "2026-12-10T15:04:47Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation.md",
+      "created_at": "2026-12-10T15:19:49Z"
+    },
+    {
+      "id": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+      "type": "SourceNote",
+      "label": "Notes on: When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+      "title": "Notes on: When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+      "raw": "when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+      "url": "https://arxiv.org/html/2602.16763v4",
+      "created_at": "2026-12-10T15:05:53Z",
+      "updated_at": "2026-12-10T15:05:53Z",
+      "path": "source-notes/notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation.md"
+    },
+    {
+      "id": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+      "type": "EvergreenNote",
+      "label": "Evaluation instruments decay with age and exposure, and refresh restores discriminative power",
+      "title": "Evaluation instruments decay with age and exposure, and refresh restores discriminative power",
+      "slug": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+      "inputs": [
+        "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+        "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2602.16763v4",
+        "https://www.codexical.com/posts/2026-06-18-llm-production-drift-reference-dataset",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-10T15:15:58Z",
+      "updated_at": "2026-12-10T15:15:58Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative.md"
     }
   ],
   "edges": [
@@ -35553,6 +35603,146 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-token-is-not-a-unit-of-work",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-judge-calibration-meta-evaluation",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "two-config-files-make-sandboxed-cyber-evals-reproducible",
+      "target": "every-eval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -37486,6 +37676,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and",
       "target": "raw-when-agent-evaluation-becomes-unreliable-an-empirical-study-of-oracle-failures-and"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+      "target": "raw-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
     },
     {
       "type": "SUMMARIZES",
@@ -39929,6 +40124,16 @@
       "target": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
       "why": "B independently evidences A\u2019s claim that fixed/gold sets miss live drift.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+      "target": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+      "target": "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch"
     },
     {
       "type": "SYNTHESIZES",
@@ -43924,146 +44129,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-a-token-is-not-a-unit-of-work",
-      "target": "evaluation-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
-      "target": "evaluation-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
-      "target": "evaluation-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-judge-calibration-meta-evaluation",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
-      "target": "evaluation-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co-6f0943",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
-      "target": "evaluation-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
-      "target": "evaluation-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
-      "target": "evaluation-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "judge-drift-is-caught-by-strategic-sampling-over-component-level-traces",
-      "target": "evaluation-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "two-config-files-make-sandboxed-cyber-evals-reproducible",
-      "target": "every-eval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

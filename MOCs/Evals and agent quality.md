@@ -183,6 +183,7 @@
 - [[notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability|Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability]]
 - [[notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest|Golden Eval Datasets Rot: How to Keep Yours Honest]]
 - [[notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks|The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co]]
+- [[notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation|When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation]]
 
 ## Notes
 
@@ -385,6 +386,7 @@
 - [[monitorability-is-a-trainable-attribute-of-a-policy|Monitorability is a trainable attribute of a policy]]
 - [[a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes|A partitioned golden set keeps pass rates comparable across refreshes]]
 - [[a-frozen-eval-is-only-valid-against-the-index-it-was-written-against|A frozen eval is only valid against the index it was written against]]
+- [[evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative|Evaluation instruments decay with age and exposure, and refresh restores discriminative power]]
 
 ## Open questions
 
