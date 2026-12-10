@@ -1469,6 +1469,13 @@
   "publication": "Igor Yakushev",
   "date": "2026-06-09"
  },
+ "llm-as-a-judge-consistency-is-not-validity": {
+  "title": "LLM-as-a-Judge: Consistency Is Not Validity",
+  "url": "https://aidevbuilds.hashnode.dev/llm-judge-consistency-is-not-validity",
+  "authors": "AIDevBuilds",
+  "publication": "AIDevBuilds",
+  "date": "2026-10-31"
+ },
  "llm-as-a-judge-fails-when-the-rubric-can-drift-selfship": {
   "title": "LLM as a Judge Fails When the Rubric Can Drift · Selfship",
   "url": "https://selfship.ai/blog/llm-as-a-judge/",
