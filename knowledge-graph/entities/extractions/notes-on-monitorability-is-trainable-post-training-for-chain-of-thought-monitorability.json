@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6c42b74b7e93285a",
+ "extracted_at": "2026-12-10T07:27:19-05:00",
+ "prompt_tokens": 1962,
+ "completion_tokens": 7661,
+ "reasoning_tokens": 6426,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 231.3,
+ "completion_tokens_all": 7661,
+ "entities": [
+  {
+   "name": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+   "type": "Paper",
+   "quote": "Notes on: Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability"
+  },
+  {
+   "name": "post-training",
+   "type": "Method",
+   "quote": "Monitorability post-training recovers most loss from compression while preserving token savings."
+  },
+  {
+   "name": "MI training",
+   "type": "Method",
+   "quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%"
+  },
+  {
+   "name": "full method",
+   "type": "Method",
+   "quote": "the full method retains 37.4% recall, cuts the false-positive rate to 3.9% (close to the base 2.9%), and raises the true-pass rate from 11.2% to 48.6%"
+  },
+  {
+   "name": "CoT monitorability",
+   "type": "Concept",
+   "quote": "CoT monitorability degrades during training through compression, monitor pressure, and synthetic-document obfuscation."
+  },
+  {
+   "name": "GPQA-Diamond",
+   "type": "Dataset",
+   "quote": "From the 200-step compressed checkpoint, the method at epsilon 1 recovers 56.3% of the loss in mean monitorability and 60.8% of the worst-case loss on GPQA-Diamond"
+  },
+  {
+   "name": "MBPP",
+   "type": "Dataset",
+   "quote": "On MBPP, from an obfuscating policy trained to pass revealed tests while evading the monitor, MI training without the divergence term raises hack recall from 1.4% to 54.5%"
+  },
+  {
+   "name": "HarmBench",
+   "type": "Dataset",
+   "quote": "Across HarmBench, StrongREJECT and SORRY-Bench, post-training improves safe-class F1 and balanced accuracy"
+  },
+  {
+   "name": "safe-class F1",
+   "type": "Metric",
+   "quote": "post-training improves safe-class F1 and balanced accuracy for both CoT monitors and an activation probe"
+  },
+  {
+   "name": "hack recall",
+   "type": "Metric",
+   "quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%"
+  },
+  {
+   "name": "false-positive rate",
+   "type": "Metric",
+   "quote": "the full method retains 37.4% recall, cuts the false-positive rate to 3.9%"
+  },
+  {
+   "name": "true-pass rate",
+   "type": "Metric",
+   "quote": "raises the true-pass rate from 11.2% to 48.6%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "post-training",
+   "relation": "evaluated_on",
+   "target": "GPQA-Diamond",
+   "quote": "Monitorability post-training recovers most loss from compression while preserving token savings. From the 200-step compressed checkpoint, the method at epsilon 1 recovers 56.3% of the loss in mean monitorability and 60.8% of the worst-case loss on GPQA-Diamond",
+   "verifier": "supported",
+   "verifier_reason": "Quote states recovery on GPQA-Diamond, indicating evaluation there."
+  },
+  {
+   "source": "post-training",
+   "relation": "evaluated_on",
+   "target": "HarmBench",
+   "quote": "Across HarmBench, StrongREJECT and SORRY-Bench, post-training improves safe-class F1 and balanced accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote places post-training improvement across HarmBench and related benchmarks."
+  },
+  {
+   "source": "post-training",
+   "relation": "measured_by",
+   "target": "safe-class F1",
+   "quote": "Across HarmBench, StrongREJECT and SORRY-Bench, post-training improves safe-class F1 and balanced accuracy for both CoT monitors and an activation probe",
+   "verifier": "supported",
+   "verifier_reason": "Quote says post-training improves safe-class F1."
+  },
+  {
+   "source": "MI training",
+   "relation": "evaluated_on",
+   "target": "MBPP",
+   "quote": "On MBPP, from an obfuscating policy trained to pass revealed tests while evading the monitor, MI training without the divergence term raises hack recall from 1.4% to 54.5%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MI training effect is reported on MBPP."
+  },
+  {
+   "source": "MI training",
+   "relation": "measured_by",
+   "target": "hack recall",
+   "quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly reports hack recall change for MI training."
+  },
+  {
+   "source": "full method",
+   "relation": "measured_by",
+   "target": "false-positive rate",
+   "quote": "the full method retains 37.4% recall, cuts the false-positive rate to 3.9%",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly reports false-positive rate for full method."
+  },
+  {
+   "source": "full method",
+   "relation": "measured_by",
+   "target": "true-pass rate",
+   "quote": "the full method retains 37.4% recall, cuts the false-positive rate to 3.9% (close to the base 2.9%), and raises the true-pass rate from 11.2% to 48.6%",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly reports true-pass rate change for full method."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

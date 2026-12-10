@@ -19422,6 +19422,114 @@
   "how": "alias"
  },
  {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "Monitorability",
+  "type": "Concept",
+  "quote": "Monitorability is a trainable attribute of a policy, not a fixed property of the model.",
+  "id": "monitorability",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "LCVaR objective",
+  "type": "Method",
+  "quote": "the repair is an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75)",
+  "id": "lcvar-objective",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "mutual information",
+  "type": "Concept",
+  "quote": "an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75)",
+  "id": "mutual-information",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "conditional chi-squared divergence constraint",
+  "type": "Method",
+  "quote": "plus a conditional chi-squared divergence constraint that penalizes arbitrary re-mappings between CoT and output",
+  "id": "conditional-chi-squared-divergence-constraint",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "gradient masking",
+  "type": "Method",
+  "quote": "with gradient masking keeping the mutual-information gradient on the CoT tokens and the divergence gradient on the output tokens",
+  "id": "gradient-masking",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "post-training",
+  "type": "Method",
+  "quote": "post-training at budget 1 recovers 56.3 percent of the mean monitorability loss",
+  "id": "post-training",
+  "how": "alias"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "GPQA Diamond",
+  "type": "Dataset",
+  "quote": "on GPQA Diamond while preserving 80.2 percent of the token savings",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "MBPP",
+  "type": "Dataset",
+  "quote": "an obfuscating policy on MBPP regains a true-pass rate of 48.6 percent",
+  "id": "mbpp",
+  "how": "alias"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "true-pass rate",
+  "type": "Metric",
+  "quote": "an obfuscating policy on MBPP regains a true-pass rate of 48.6 percent",
+  "id": "true-pass-rate",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "monitorability loss",
+  "type": "Metric",
+  "quote": "recovers 56.3 percent of the mean monitorability loss",
+  "id": "monitorability-loss",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "HarmBench",
+  "type": "Dataset",
+  "quote": "across HarmBench, StrongREJECT and SORRY-Bench",
+  "id": "harmbench",
+  "how": "new"
+ },
+ {
+  "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+  "kind": "evergreen",
+  "surface": "safe-class F1",
+  "type": "Metric",
+  "quote": "safe-class F1 and balanced accuracy improve for both CoT monitors and an activation probe across HarmBench",
+  "id": "safe-class-f1",
+  "how": "new"
+ },
+ {
   "note": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
   "kind": "evergreen",
   "surface": "Production judges",
@@ -30651,7 +30759,7 @@
   "type": "Concept",
   "quote": "context compaction should be a judgment call, not a counter",
   "id": "context-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30660,7 +30768,7 @@
   "type": "Concept",
   "quote": "a token counter cannot tell the difference",
   "id": "token-counter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30669,7 +30777,7 @@
   "type": "Method",
   "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric",
   "id": "selfcompact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30678,7 +30786,7 @@
   "type": "Tool",
   "quote": "a compaction tool the model can invoke",
   "id": "compaction-tool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30687,7 +30795,7 @@
   "type": "Method",
   "quote": "SelfCompact pairs a compaction tool with a fire/suppress rubric",
   "id": "fire-suppress-rubric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30696,7 +30804,7 @@
   "type": "Paper",
   "quote": "The June 2026 Self-Compacting Language Model Agents paper moves the compaction decision into the model",
   "id": "self-compacting-language-model-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30705,7 +30813,7 @@
   "type": "Concept",
   "quote": "SelfCompact beat the no-summarization baseline by up to 18.1 points on math and 5 to 9 points on agentic search",
   "id": "no-summarization-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30714,7 +30822,7 @@
   "type": "Metric",
   "quote": "30 to 70 percent lower cost per question",
   "id": "cost-per-question",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30723,7 +30831,7 @@
   "type": "Concept",
   "quote": "firing mid-derivation throws away partial results",
   "id": "mid-derivation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30732,7 +30840,7 @@
   "type": "Concept",
   "quote": "treat re-derivation after a compaction as a bug in the trigger",
   "id": "re-derivation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-is-a-decision-not-a-threshold",
@@ -30741,7 +30849,7 @@
   "type": "Method",
   "quote": "matched or exceeded fixed-interval summarization",
   "id": "fixed-interval-summarization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
@@ -45861,6 +45969,114 @@
   "type": "Organization",
   "quote": "The ShiftQuality monitoring guide walks through ten steps",
   "id": "shiftquality",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+  "type": "Paper",
+  "quote": "Notes on: Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+  "id": "monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "post-training",
+  "type": "Method",
+  "quote": "Monitorability post-training recovers most loss from compression while preserving token savings.",
+  "id": "post-training",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "MI training",
+  "type": "Method",
+  "quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%",
+  "id": "mi-training",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "full method",
+  "type": "Method",
+  "quote": "the full method retains 37.4% recall, cuts the false-positive rate to 3.9% (close to the base 2.9%), and raises the true-pass rate from 11.2% to 48.6%",
+  "id": "full-method",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "CoT monitorability",
+  "type": "Concept",
+  "quote": "CoT monitorability degrades during training through compression, monitor pressure, and synthetic-document obfuscation.",
+  "id": "cot-monitorability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "GPQA-Diamond",
+  "type": "Dataset",
+  "quote": "From the 200-step compressed checkpoint, the method at epsilon 1 recovers 56.3% of the loss in mean monitorability and 60.8% of the worst-case loss on GPQA-Diamond",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "MBPP",
+  "type": "Dataset",
+  "quote": "On MBPP, from an obfuscating policy trained to pass revealed tests while evading the monitor, MI training without the divergence term raises hack recall from 1.4% to 54.5%",
+  "id": "mbpp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "HarmBench",
+  "type": "Dataset",
+  "quote": "Across HarmBench, StrongREJECT and SORRY-Bench, post-training improves safe-class F1 and balanced accuracy",
+  "id": "harmbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "safe-class F1",
+  "type": "Metric",
+  "quote": "post-training improves safe-class F1 and balanced accuracy for both CoT monitors and an activation probe",
+  "id": "safe-class-f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "hack recall",
+  "type": "Metric",
+  "quote": "MI training without the divergence term raises hack recall from 1.4% to 54.5%",
+  "id": "hack-recall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "false-positive rate",
+  "type": "Metric",
+  "quote": "the full method retains 37.4% recall, cuts the false-positive rate to 3.9%",
+  "id": "false-positive-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+  "kind": "source-note",
+  "surface": "true-pass rate",
+  "type": "Metric",
+  "quote": "raises the true-pass rate from 11.2% to 48.6%",
+  "id": "true-pass-rate",
   "how": "alias"
  },
  {
@@ -71142,7 +71358,7 @@
   "type": "Concept",
   "quote": "Semantic compaction boundaries move the trigger from the counter into the work",
   "id": "semantic-compaction-boundaries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
@@ -71178,7 +71394,7 @@
   "type": "Method",
   "quote": "the decision-based version beat the no-summarization baseline",
   "id": "decision-based-version",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
@@ -71205,7 +71421,7 @@
   "type": "Concept",
   "quote": "the serving layer keeping a stable prefix cheap enough to reuse",
   "id": "serving-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
@@ -71223,7 +71439,7 @@
   "type": "Concept",
   "quote": "a stable prefix cheap enough to reuse",
   "id": "stable-prefixes",
-  "how": "auto-merge string=0.96 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",

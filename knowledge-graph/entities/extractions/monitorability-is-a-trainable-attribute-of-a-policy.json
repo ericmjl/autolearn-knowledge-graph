@@ -1,0 +1,150 @@
+{
+ "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cf8f5c858c1607a1",
+ "extracted_at": "2026-12-10T07:30:38-05:00",
+ "prompt_tokens": 1628,
+ "completion_tokens": 6751,
+ "reasoning_tokens": 5634,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 426.5,
+ "completion_tokens_all": 18751,
+ "entities": [
+  {
+   "name": "Monitorability",
+   "type": "Concept",
+   "quote": "Monitorability is a trainable attribute of a policy, not a fixed property of the model."
+  },
+  {
+   "name": "LCVaR objective",
+   "type": "Method",
+   "quote": "the repair is an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75)"
+  },
+  {
+   "name": "mutual information",
+   "type": "Concept",
+   "quote": "an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75)"
+  },
+  {
+   "name": "conditional chi-squared divergence constraint",
+   "type": "Method",
+   "quote": "plus a conditional chi-squared divergence constraint that penalizes arbitrary re-mappings between CoT and output"
+  },
+  {
+   "name": "gradient masking",
+   "type": "Method",
+   "quote": "with gradient masking keeping the mutual-information gradient on the CoT tokens and the divergence gradient on the output tokens"
+  },
+  {
+   "name": "post-training",
+   "type": "Method",
+   "quote": "post-training at budget 1 recovers 56.3 percent of the mean monitorability loss"
+  },
+  {
+   "name": "GPQA Diamond",
+   "type": "Dataset",
+   "quote": "on GPQA Diamond while preserving 80.2 percent of the token savings"
+  },
+  {
+   "name": "MBPP",
+   "type": "Dataset",
+   "quote": "an obfuscating policy on MBPP regains a true-pass rate of 48.6 percent"
+  },
+  {
+   "name": "true-pass rate",
+   "type": "Metric",
+   "quote": "an obfuscating policy on MBPP regains a true-pass rate of 48.6 percent"
+  },
+  {
+   "name": "monitorability loss",
+   "type": "Metric",
+   "quote": "recovers 56.3 percent of the mean monitorability loss"
+  },
+  {
+   "name": "HarmBench",
+   "type": "Dataset",
+   "quote": "across HarmBench, StrongREJECT and SORRY-Bench"
+  },
+  {
+   "name": "safe-class F1",
+   "type": "Metric",
+   "quote": "safe-class F1 and balanced accuracy improve for both CoT monitors and an activation probe across HarmBench"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LCVaR objective",
+   "relation": "uses",
+   "target": "mutual information",
+   "quote": "an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LCVaR objective is over mutual information between CoT and output.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LCVaR objective",
+   "relation": "uses",
+   "target": "conditional chi-squared divergence constraint",
+   "quote": "the repair is an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75), plus a conditional chi-squared divergence constraint",
+   "verifier": "supported",
+   "verifier_reason": "Quote says repair is LCVaR objective plus a conditional chi-squared divergence constraint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LCVaR objective",
+   "relation": "uses",
+   "target": "gradient masking",
+   "quote": "the repair is an LCVaR objective over the mutual information between the chain of thought and the output (alpha 0.75), plus a conditional chi-squared divergence constraint that penalizes arbitrary re-mappings between CoT and output, with gradient masking",
+   "verifier": "supported",
+   "verifier_reason": "Quote attaches gradient masking to the repair/constraint built into the LCVaR objective.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "post-training",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "quote": "post-training at budget 1 recovers 56.3 percent of the mean monitorability loss and 60.8 percent of the worst-case loss on GPQA Diamond",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports post-training recovery of loss on GPQA Diamond."
+  },
+  {
+   "source": "post-training",
+   "relation": "measured_by",
+   "target": "monitorability loss",
+   "quote": "post-training at budget 1 recovers 56.3 percent of the mean monitorability loss",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports post-training recovering mean monitorability loss."
+  },
+  {
+   "source": "MBPP",
+   "relation": "measured_by",
+   "target": "true-pass rate",
+   "quote": "an obfuscating policy on MBPP regains a true-pass rate of 48.6 percent",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports true-pass rate of 48.6 percent on MBPP."
+  },
+  {
+   "source": "HarmBench",
+   "relation": "measured_by",
+   "target": "safe-class F1",
+   "quote": "safe-class F1 and balanced accuracy improve for both CoT monitors and an activation probe across HarmBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports safe-class F1 improving across HarmBench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

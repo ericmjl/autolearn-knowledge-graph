@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1220,
+ "completion_tokens": 634,
+ "reasoning_tokens": 370,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.7,
+ "completion_tokens_all": 634,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "post-training",
+   "relation": "evaluated_on",
+   "target": "GPQA-Diamond",
+   "verdict": "supported",
+   "reason": "Quote states recovery on GPQA-Diamond, indicating evaluation there."
+  },
+  {
+   "id": 1,
+   "source": "post-training",
+   "relation": "evaluated_on",
+   "target": "HarmBench",
+   "verdict": "supported",
+   "reason": "Quote places post-training improvement across HarmBench and related benchmarks."
+  },
+  {
+   "id": 2,
+   "source": "post-training",
+   "relation": "measured_by",
+   "target": "safe-class F1",
+   "verdict": "supported",
+   "reason": "Quote says post-training improves safe-class F1."
+  },
+  {
+   "id": 3,
+   "source": "MI training",
+   "relation": "evaluated_on",
+   "target": "MBPP",
+   "verdict": "supported",
+   "reason": "Quote says MI training effect is reported on MBPP."
+  },
+  {
+   "id": 4,
+   "source": "MI training",
+   "relation": "measured_by",
+   "target": "hack recall",
+   "verdict": "supported",
+   "reason": "Quote directly reports hack recall change for MI training."
+  },
+  {
+   "id": 5,
+   "source": "full method",
+   "relation": "measured_by",
+   "target": "false-positive rate",
+   "verdict": "supported",
+   "reason": "Quote directly reports false-positive rate for full method."
+  },
+  {
+   "id": 6,
+   "source": "full method",
+   "relation": "measured_by",
+   "target": "true-pass rate",
+   "verdict": "supported",
+   "reason": "Quote directly reports true-pass rate change for full method."
+  }
+ ]
+}

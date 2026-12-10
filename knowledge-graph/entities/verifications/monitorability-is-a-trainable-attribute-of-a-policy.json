@@ -1,0 +1,70 @@
+{
+ "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1164,
+ "completion_tokens": 1254,
+ "reasoning_tokens": 962,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.4,
+ "completion_tokens_all": 1254,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LCVaR objective",
+   "relation": "uses",
+   "target": "mutual information",
+   "verdict": "supported",
+   "reason": "Quote says LCVaR objective is over mutual information between CoT and output."
+  },
+  {
+   "id": 1,
+   "source": "LCVaR objective",
+   "relation": "uses",
+   "target": "conditional chi-squared divergence constraint",
+   "verdict": "supported",
+   "reason": "Quote says repair is LCVaR objective plus a conditional chi-squared divergence constraint."
+  },
+  {
+   "id": 2,
+   "source": "LCVaR objective",
+   "relation": "uses",
+   "target": "gradient masking",
+   "verdict": "supported",
+   "reason": "Quote attaches gradient masking to the repair/constraint built into the LCVaR objective."
+  },
+  {
+   "id": 3,
+   "source": "post-training",
+   "relation": "evaluated_on",
+   "target": "GPQA Diamond",
+   "verdict": "supported",
+   "reason": "Quote reports post-training recovery of loss on GPQA Diamond."
+  },
+  {
+   "id": 4,
+   "source": "post-training",
+   "relation": "measured_by",
+   "target": "monitorability loss",
+   "verdict": "supported",
+   "reason": "Quote reports post-training recovering mean monitorability loss."
+  },
+  {
+   "id": 5,
+   "source": "MBPP",
+   "relation": "measured_by",
+   "target": "true-pass rate",
+   "verdict": "supported",
+   "reason": "Quote reports true-pass rate of 48.6 percent on MBPP."
+  },
+  {
+   "id": 6,
+   "source": "HarmBench",
+   "relation": "measured_by",
+   "target": "safe-class F1",
+   "verdict": "supported",
+   "reason": "Quote reports safe-class F1 improving across HarmBench."
+  }
+ ]
+}

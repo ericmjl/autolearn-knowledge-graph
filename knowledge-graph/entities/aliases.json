@@ -5499,7 +5499,9 @@
   "gpqa-diamond": {
    "name": "GPQA-Diamond",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "GPQA Diamond"
+   ],
    "status": "auto"
   },
   "perplexity": {
@@ -33573,6 +33575,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "monitorability": {
+   "name": "Monitorability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lcvar-objective": {
+   "name": "LCVaR objective",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mutual-information": {
+   "name": "mutual information",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conditional-chi-squared-divergence-constraint": {
+   "name": "conditional chi-squared divergence constraint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gradient-masking": {
+   "name": "gradient masking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "true-pass-rate": {
+   "name": "true-pass rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitorability-loss": {
+   "name": "monitorability loss",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harmbench": {
+   "name": "HarmBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "safe-class-f1": {
+   "name": "safe-class F1",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitorability-is-trainable-post-training-for-chain-of-thought-monitorability": {
+   "name": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mi-training": {
+   "name": "MI training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-method": {
+   "name": "full method",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cot-monitorability": {
+   "name": "CoT monitorability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hack-recall": {
+   "name": "hack recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -48458,6 +48544,66 @@
    "string": 0.75,
    "cosine": 0.865,
    "note": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "mutual information",
+   "b": "misinformation",
+   "b_id": "misinformation",
+   "string": 0.75,
+   "cosine": 0.772,
+   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "gradient masking",
+   "b": "credential masking",
+   "b_id": "credential-masking",
+   "string": 0.765,
+   "cosine": 0.791,
+   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "true-pass rate",
+   "b": "mean pass rate",
+   "b_id": "mean-pass-rate",
+   "string": 0.786,
+   "cosine": 0.855,
+   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HarmBench",
+   "b": "HackBench",
+   "b_id": "hackbench",
+   "string": 0.778,
+   "cosine": 0.788,
+   "note": "monitorability-is-a-trainable-attribute-of-a-policy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MI training",
+   "b": "retraining",
+   "b_id": "retraining",
+   "string": 0.762,
+   "cosine": 0.718,
+   "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CoT monitorability",
+   "b": "Monitorability",
+   "b_id": "monitorability",
+   "string": 0.875,
+   "cosine": 0.782,
+   "note": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
