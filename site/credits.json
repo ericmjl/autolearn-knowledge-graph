@@ -230,6 +230,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why": {
+  "title": "Agreement Measurement for Rubric-based LLM Judges: What to Report and Why",
+  "url": "https://arxiv.org/html/2606.00093",
+  "authors": "Delip Rao † † thanks Corresponding author Chris Callison-Burch",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "ai-agent-evaluations-task-suites-and-pass-criteria": {
   "title": "AI Agent Evaluations: Task Suites and Pass Criteria",
   "url": "https://levystreet.com/engineering/ai-agent-evaluations/",
