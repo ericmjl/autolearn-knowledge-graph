@@ -23337,6 +23337,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-live-production-judge-needs-calibration-stress-testing-and-family-separation.md"
+    },
+    {
+      "id": "judge-reliability",
+      "type": "Concept",
+      "label": "Judge Reliability",
+      "created_at": "2026-12-10T00:16:46.186743Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+        "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+        "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+        "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+        "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+        "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+        "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+        "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite"
+      ]
+    },
+    {
+      "id": "raw-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+      "type": "RawArticle",
+      "label": "Agreement Measurement for Rubric-based LLM Judges: What to Report and Why",
+      "title": "Agreement Measurement for Rubric-based LLM Judges: What to Report and Why",
+      "url": "https://arxiv.org/html/2606.00093",
+      "hash_sha256": "fc068a56ed4cb58d",
+      "fetched_at": "2026-12-10T00:02:25Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why.md",
+      "created_at": "2026-12-10T00:16:46Z"
+    },
+    {
+      "id": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+      "type": "SourceNote",
+      "label": "Notes on: Agreement Measurement for Rubric-based LLM Judges: What to Report and Why",
+      "title": "Notes on: Agreement Measurement for Rubric-based LLM Judges: What to Report and Why",
+      "raw": "agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+      "url": "https://arxiv.org/html/2606.00093",
+      "created_at": "2026-12-10T00:03:50Z",
+      "updated_at": "2026-12-10T00:03:50Z",
+      "path": "source-notes/notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why.md"
+    },
+    {
+      "id": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+      "type": "EvergreenNote",
+      "label": "Abstention drift is the leading canary for judge reliability at scale",
+      "title": "Abstention drift is the leading canary for judge reliability at scale",
+      "slug": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+      "inputs": [
+        "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+        "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.00093",
+        "https://arxiv.org/html/2611.09291v1",
+        "https://mlflow.org/articles/llm-judge-calibration/",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-10T00:13:16Z",
+      "updated_at": "2026-12-10T00:13:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale.md"
     }
   ],
   "edges": [
@@ -34492,6 +34559,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+      "target": "raw-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
       "target": "raw-ai-agent-evaluations-task-suites-and-pass-criteria"
     },
@@ -36887,6 +36959,16 @@
       "target": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
       "why": "Note A builds on the judge/golden-set calibration concern in Note B and adds a new mechanism: a frozen calibration slice plus a written signal hierarchy.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+      "target": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+      "target": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures"
     },
     {
       "type": "SYNTHESIZES",
@@ -42467,6 +42549,76 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
