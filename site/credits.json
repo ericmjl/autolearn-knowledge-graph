@@ -741,6 +741,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering": {
+  "title": "Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering",
+  "url": "https://www.ketankhairnar.com/deep-dives/production-agents/04_cost_control_token_budgets/",
+  "authors": "Ketan Khairnar",
+  "publication": "ketankhairnar.com",
+  "date": "2015-03-04"
+ },
  "cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings": {
   "title": "Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings",
   "url": "https://jianyuh.github.io/security/llm/2026/08/15/Cracking-The-Vault-Encrypted-Reasoning-Extraction.html",
