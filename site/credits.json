@@ -1973,6 +1973,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "rag-is-read-only-memory": {
+  "title": "RAG Is Read-Only Memory",
+  "url": "https://dev.to/david_aronchick_ea415de50/rag-is-read-only-memory-d80",
+  "authors": "David Aronchick",
+  "publication": "DEV Community",
+  "date": "2026-05-05"
+ },
  "rag-knowledge-base-freshness-the-staleness-problem-teams-solve-last-tianpan-co": {
   "title": "RAG Knowledge Base Freshness: The Staleness Problem Teams Solve Last - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/20/rag-knowledge-base-freshness-index-rot",
