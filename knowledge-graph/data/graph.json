@@ -23792,6 +23792,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compaction-re-derives-state-at-every-window-boundary.md"
+    },
+    {
+      "id": "raw-calibrating-llm-judges-to-business-value-cimo-labs",
+      "type": "RawArticle",
+      "label": "Calibrating LLM Judges to Business Value | CIMO Labs",
+      "title": "Calibrating LLM Judges to Business Value | CIMO Labs",
+      "url": "https://cimolabs.com/blog/calibrating-judges-to-business-value",
+      "hash_sha256": "b333c7bb7456f842",
+      "fetched_at": "2026-12-10T08:03:48Z",
+      "fetch_status": "ok",
+      "domain": "cimolabs.com",
+      "path": "raw/calibrating-llm-judges-to-business-value-cimo-labs.md",
+      "created_at": "2026-12-10T08:19:26Z"
+    },
+    {
+      "id": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+      "type": "SourceNote",
+      "label": "Notes on: Calibrating LLM Judges to Business Value | CIMO Labs",
+      "title": "Notes on: Calibrating LLM Judges to Business Value | CIMO Labs",
+      "raw": "calibrating-llm-judges-to-business-value-cimo-labs",
+      "url": "https://cimolabs.com/blog/calibrating-judges-to-business-value",
+      "created_at": "2026-12-10T08:05:19Z",
+      "updated_at": "2026-12-10T08:05:19Z",
+      "path": "source-notes/notes-on-calibrating-llm-judges-to-business-value-cimo-labs.md"
+    },
+    {
+      "id": "a-standing-calibration-needs-a-weekly-transportability-audit",
+      "type": "EvergreenNote",
+      "label": "A standing calibration needs a weekly transportability audit",
+      "title": "A standing calibration needs a weekly transportability audit",
+      "slug": "a-standing-calibration-needs-a-weekly-transportability-audit",
+      "inputs": [
+        "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+        "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check"
+      ],
+      "provenance_urls": [
+        "https://cimolabs.com/blog/calibrating-judges-to-business-value",
+        "https://www.desplega.ai/blog/deep-dive-ai-agent-quality-gates",
+        "https://arxiv.org/html/2609.31937v1",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-10T08:15:51Z",
+      "updated_at": "2026-12-10T08:15:51Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-standing-calibration-needs-a-weekly-transportability-audit.md"
     }
   ],
   "edges": [
@@ -34970,6 +35019,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-openai-api",
+      "target": "context-size",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-openai-api",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-openai-api",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-re-derives-state-at-every-window-boundary",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-re-derives-state-at-every-window-boundary",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35358,6 +35442,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
       "target": "raw-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+      "target": "raw-calibrating-llm-judges-to-business-value-cimo-labs"
     },
     {
       "type": "SUMMARIZES",
@@ -37503,6 +37592,16 @@
       "target": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
       "why": "Note A explicitly builds on the focused-decomposition note\u2019s measurement-gated escalation rule and adds a concrete folding procedure and boundary criterion.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-standing-calibration-needs-a-weekly-transportability-audit",
+      "target": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-standing-calibration-needs-a-weekly-transportability-audit",
+      "target": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check"
     },
     {
       "type": "SYNTHESIZES",
@@ -43236,41 +43335,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-openai-api",
-      "target": "context-size",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-openai-api",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-openai-api",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-re-derives-state-at-every-window-boundary",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-re-derives-state-at-every-window-boundary",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
