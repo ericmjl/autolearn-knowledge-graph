@@ -1847,6 +1847,13 @@
   "publication": "Wikipedia",
   "date": "2005-11-09"
  },
+ "paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents": {
+  "title": "Paper page - Rethinking the Evaluation of Harness Evolution for Agents",
+  "url": "https://huggingface.co/papers/2607.12227",
+  "authors": "Yike Wang",
+  "publication": "Huggingface",
+  "date": "2026-07-18"
+ },
  "paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective": {
   "title": "Paper page - The Ringelmann Effect in Multi-Agent LLM Systems: A Scaling Law for Effective Team Size",
   "url": "https://huggingface.co/papers/2606.02646",
