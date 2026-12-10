@@ -23474,6 +23474,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts.md"
+    },
+    {
+      "id": "raw-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+      "type": "RawArticle",
+      "label": "Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co",
+      "title": "Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/04/10/model-fingerprinting-detecting-silent-llm-swaps",
+      "hash_sha256": "d9d6d3fb26f17f07",
+      "fetched_at": "2026-12-10T02:02:11Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your.md",
+      "created_at": "2026-12-10T02:15:21Z"
+    },
+    {
+      "id": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+      "type": "SourceNote",
+      "label": "Notes on: Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co",
+      "title": "Notes on: Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co",
+      "raw": "model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+      "url": "https://tianpan.co/blog/2026/04/10/model-fingerprinting-detecting-silent-llm-swaps",
+      "created_at": "2026-12-10T02:03:16Z",
+      "updated_at": "2026-12-10T02:03:16Z",
+      "path": "source-notes/notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your.md"
+    },
+    {
+      "id": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+      "type": "EvergreenNote",
+      "label": "Silent model swaps hide from infrastructure metrics; production fingerprints output distributions",
+      "title": "Silent model swaps hide from infrastructure metrics; production fingerprints output distributions",
+      "slug": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+      "inputs": [
+        "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+        "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/04/10/model-fingerprinting-detecting-silent-llm-swaps",
+        "https://futureagi.com/blog/llm-as-judge-best-practices-2026/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://tianpan.co/blog/2026/04/23/llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/",
+        "https://www.evidentlyai.com/blog/how-to-align-llm-judge-with-human-labels",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4"
+      ],
+      "created_at": "2026-12-10T02:11:40Z",
+      "updated_at": "2026-12-10T02:11:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output.md"
     }
   ],
   "edges": [
@@ -34533,6 +34598,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-llm-judge-advises-while-deterministic-checks-decide",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35711,6 +35839,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
       "target": "raw-mitigating-conversational-inertia-in-multi-turn-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+      "target": "raw-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your"
     },
     {
       "type": "SUMMARIZES",
@@ -41620,6 +41753,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+      "target": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+      "target": "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "simple-benchmark-scores-overstate-real-world-agent-reliability",
       "target": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
     },
@@ -42707,64 +42850,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
-      "target": "mcp-server",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-llm-judge-advises-while-deterministic-checks-decide",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
-      "target": "every-tool",
+      "source": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

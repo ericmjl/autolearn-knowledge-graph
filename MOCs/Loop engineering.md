@@ -118,6 +118,7 @@
 - [[notes-on-benchmarks-are-surprisingly-compaction-friendly|Benchmarks Are Surprisingly Compaction-Friendly]]
 - [[notes-on-anthropic-says-cache-misses-are-production-incidents|Anthropic Says Cache Misses Are Production Incidents]]
 - [[notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold|Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold]]
+- [[notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your|Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co]]
 
 ## Notes
 
@@ -225,6 +226,7 @@
 - [[within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal|Within-session drift floods the SOC; per-user baselines carry the signal]]
 - [[a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift|A frozen human-anchor e-process separates judge drift from system drift]]
 - [[conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band|Conformal set size plus a drift gate re-derive the risk band]]
+- [[silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output|Silent model swaps hide from infrastructure metrics; production fingerprints output distributions]]
 
 ## Open questions
 
