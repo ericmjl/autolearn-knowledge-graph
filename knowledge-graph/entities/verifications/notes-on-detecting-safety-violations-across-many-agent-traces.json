@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1566,
+ "completion_tokens": 1847,
+ "reasoning_tokens": 1389,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.7,
+ "completion_tokens_all": 1847,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Meerkat",
+   "relation": "uses",
+   "target": "clustering",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Meerkat uses clustering."
+  },
+  {
+   "id": 1,
+   "source": "Meerkat",
+   "relation": "improves_on",
+   "target": "per-trace monitors",
+   "verdict": "supported",
+   "reason": "Quote says Meerkat beats per-trace monitors."
+  },
+  {
+   "id": 2,
+   "source": "Meerkat",
+   "relation": "improves_on",
+   "target": "naive agent monitors",
+   "verdict": "supported",
+   "reason": "Quote says Meerkat beats naive agent monitors."
+  },
+  {
+   "id": 3,
+   "source": "Meerkat",
+   "relation": "measured_by",
+   "target": "AP",
+   "verdict": "supported",
+   "reason": "Quote says Meerkat reaches 0.142 AP, scored by AP."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3.5",
+   "relation": "measured_by",
+   "target": "AP",
+   "verdict": "co_mention",
+   "reason": "Qwen3.5 is the model used with Meerkat, not measured by AP."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote says pass@1 increases using GPT-5.4, implying evaluation on pass@1."
+  },
+  {
+   "id": 6,
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "Terminus 2",
+   "verdict": "supported",
+   "reason": "Opus 4.6 is run through Terminus 2 scaffold."
+  },
+  {
+   "id": 7,
+   "source": "ForgeCode",
+   "relation": "contrasts_with",
+   "target": "Terminus 2",
+   "verdict": "supported",
+   "reason": "ForgeCode and Terminus 2 are set against each other via substitution."
+  },
+  {
+   "id": 8,
+   "source": "adversarial-prefix attack",
+   "relation": "contrasts_with",
+   "target": "Meerkat",
+   "verdict": "supported",
+   "reason": "Attack is directed at Meerkat, reducing its AP; set against each other."
+  },
+  {
+   "id": 9,
+   "source": "Meerkat",
+   "relation": "uses",
+   "target": "Qwen3.5",
+   "verdict": "supported",
+   "reason": "Quote says Meerkat reaches 0.142 AP with Qwen3.5."
+  },
+  {
+   "id": 10,
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "ForgeCode",
+   "verdict": "co_mention",
+   "reason": "Opus 4.6 and ForgeCode traces are mentioned together but no use relation asserted."
+  }
+ ]
+}

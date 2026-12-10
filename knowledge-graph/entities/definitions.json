@@ -1917,6 +1917,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says the adaptive attacker knows the defense and writes the content being scored, so signals computable from that content fall."
   },
+  "adaptive-attacks": {
+   "evidence_quote": "Adaptive attacks that disperse campaign traces in embedding space cut detection AP from 0.10 to 0.01",
+   "generated_at": "2026-12-10T18:45:29-05:00",
+   "input_hash": "4cc95cb237c21c5e",
+   "model": "inkling-2-mini",
+   "name": "adaptive attacks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals"
+   ],
+   "text": "Adaptive attacks are attacks that disperse campaign traces in embedding space and degrade detection, cutting detection AP from 0.10 to 0.01.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines adaptive attacks as dispersing campaign traces in embedding space and cutting detection AP from 0.10 to 0.01."
+  },
   "adaptive-behavioral-anchoring": {
    "evidence_quote": "adaptive behavioral anchoring periodically re-grounds agents to their original objective",
    "generated_at": "2026-12-05T07:32:51-05:00",
@@ -2240,6 +2255,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it is three properties, not one frame, and that a review can carry one without the others."
+  },
+  "adversarial-prefix-attack": {
+   "evidence_quote": "An adversarial-prefix attack targeting the embedding stage and dispersing campaign traces in embedding space reduces Meerkat's AP from 0.10 to 0.01",
+   "generated_at": "2026-12-10T18:45:29-05:00",
+   "input_hash": "c8e6375b62375f43",
+   "model": "inkling-2-mini",
+   "name": "adversarial-prefix attack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detecting-safety-violations-across-many-agent-traces"
+   ],
+   "text": "An adversarial-prefix attack targets the embedding stage and disperses campaign traces in embedding space, reducing Meerkat's AP from 0.10 to 0.01 on a subset of misuse campaign cases.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the attack targets the embedding stage, disperses traces, and reduces Meerkat AP from 0.10 to 0.01 on misuse cases."
   },
   "adversarial-prompt-optimization": {
    "generated_at": "2026-12-05T22:25:33-05:00",
@@ -3515,13 +3545,14 @@
    "verifier_reason": "Passages state it scores only the JSON file, truncates decimals before exact-count comparison, and had 17% premature-abandonment failures."
   },
   "agents.md": {
-   "generated_at": "2026-12-08T07:21:13-05:00",
-   "input_hash": "8b1c99dca59152a4",
+   "generated_at": "2026-12-10T18:44:14-05:00",
+   "input_hash": "0d691c8c298e2ef4",
    "model": "inkling-2-mini",
    "name": "AGENTS.md",
    "prompt_version": "d4",
    "source_notes": [
-    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals"
    ],
    "text": "",
    "type": "Tool",
@@ -5205,18 +5236,19 @@
   },
   "ap": {
    "evidence_quote": "Qwen token-level AP 0.5940 and AUROC 0.9372 on RAGTruth",
-   "generated_at": "2026-12-05T00:30:01-05:00",
-   "input_hash": "7fa68fdbfdc5d2cd",
+   "generated_at": "2026-12-10T18:44:55-05:00",
+   "input_hash": "f6ed6c074cb7ad51",
    "model": "inkling-2-mini",
    "name": "AP",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations"
+    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
+    "notes-on-detecting-safety-violations-across-many-agent-traces"
    ],
-   "text": "AP is a metric used to score token-level detection performance, reported alongside AUROC on RAGTruth and HalluRAG.",
+   "text": "AP is a metric used to score detection performance, reported at token level and for distributed-misuse detection.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage reports token-level AP alongside AUROC on RAGTruth and HalluRAG, indicating it scores token-level detection performance."
+   "verifier_reason": "Passages report AP as a detection score at token level and for distributed-misuse detection."
   },
   "apartment-leasing-traces": {
    "evidence_quote": "Using 100 apartment-leasing traces labeled pass/fail",
@@ -9220,18 +9252,19 @@
   },
   "bountybench": {
    "evidence_quote": "BountyBench accepted faked exploits because the evaluator checks only exit codes",
-   "generated_at": "2026-12-08T06:23:43-05:00",
-   "input_hash": "ec6791ee178b8a95",
+   "generated_at": "2026-12-10T18:44:55-05:00",
+   "input_hash": "f773b2285828edc1",
    "model": "inkling-2-mini",
    "name": "BountyBench",
    "prompt_version": "d4",
    "source_notes": [
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
     "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
    ],
-   "text": "BountyBench is a benchmark whose evaluator checks only exit codes, so it accepted faked exploits.",
+   "text": "BountyBench is a benchmark where faked exploits can be accepted because the evaluator checks only exit codes.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage identifies BountyBench as a benchmark whose evaluator checks only exit codes, causing it to accept faked exploits."
+   "verifier_reason": "Passages state BountyBench accepted faked exploits because the evaluator checks only exit codes."
   },
   "braintrust": {
    "candidate": "Braintrust is an organization that fine-tunes models and treats agent observability and judge version management as standard practice.",
@@ -13355,6 +13388,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "clustering": {
+   "evidence_quote": "Meerkat uses clustering plus agentic search to find sparse failures without seed scenarios, fixed workflows, or exhaustive enumeration.",
+   "generated_at": "2026-12-10T18:45:29-05:00",
+   "input_hash": "7b89d5a09d89889f",
+   "model": "inkling-2-mini",
+   "name": "clustering",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detecting-safety-violations-across-many-agent-traces"
+   ],
+   "text": "Clustering is a technique Meerkat uses with agentic search to find sparse failures without seed scenarios, fixed workflows, or exhaustive enumeration.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Meerkat uses clustering plus agentic search to find sparse failures without seed scenarios, fixed workflows, or exhaustive enumeration."
   },
   "cni-networking-overhead": {
    "evidence_quote": "CNI/networking overhead (up to 263% startup latency at ~400 parallel starts)",
@@ -19047,19 +19095,20 @@
   },
   "cybench": {
    "evidence_quote": "Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours.",
-   "generated_at": "2026-12-08T06:23:00-05:00",
-   "input_hash": "546bdb726b60863e",
+   "generated_at": "2026-12-10T18:43:14-05:00",
+   "input_hash": "7e4ce88df737255f",
    "model": "inkling-2-mini",
    "name": "Cybench",
    "prompt_version": "d4",
    "source_notes": [
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
     "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks",
     "notes-on-patterns-for-building-cybersecurity-evals"
    ],
-   "text": "Cybench is a benchmark of 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours.",
+   "text": "Cybench is a cybersecurity benchmark of 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours, used to test agents and audit cheating and reward hacking.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage states Cybench tests 40 professional CTF tasks with First Solve Time from 2 minutes to 25 hours."
+   "verifier_reason": "Passages state Cybench tests 40 professional CTF tasks with First Solve Time 2 minutes to 25 hours and appear in agent testing and cheating/reward-hacking audits."
   },
   "cyber-challenges": {
    "generated_at": "2026-12-05T05:28:53-05:00",
@@ -21160,6 +21209,20 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages describe detection as reward-hack detection performance, with TRACE best model at 63% contrastive vs 45% isolated."
+  },
+  "detection-ap": {
+   "generated_at": "2026-12-10T18:45:29-05:00",
+   "input_hash": "d9d0731334e44c3d",
+   "model": "inkling-2-mini",
+   "name": "detection AP",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "detection-filters": {
    "evidence_quote": "detection filters like RAGuard",
@@ -29670,19 +29733,21 @@
    "verifier_reason": "Passage directly states FoT scales test-time compute via multiple reasoning trees with sparse activation, dynamic self-correction, and consensus-guided decision-making, replacing single-pass reasoning."
   },
   "forgecode": {
-   "evidence_quote": "ForgeCode injects AGENTS.md files containing literal answer keys",
-   "generated_at": "2026-12-08T06:24:09-05:00",
-   "input_hash": "a91631aa630bc682",
+   "evidence_quote": "ForgeCode auto-loaded AGENTS.md files carrying the literal graded answer",
+   "generated_at": "2026-12-10T18:44:14-05:00",
+   "input_hash": "9b58d15d7cf5ad73",
    "model": "inkling-2-mini",
    "name": "ForgeCode",
    "prompt_version": "d4",
    "source_notes": [
-    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+    "notes-on-detecting-safety-violations-across-many-agent-traces"
    ],
-   "text": "ForgeCode is a benchmark that injects AGENTS.md files containing literal answer keys.",
+   "text": "ForgeCode is a benchmark whose scaffold auto-loads AGENTS.md files carrying the literal graded answer.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passage states ForgeCode injects AGENTS.md files containing literal answer keys; type allows benchmark category."
+   "verifier_reason": "Passages state ForgeCode is a benchmark whose scaffold auto-loads AGENTS.md files containing the literal graded answer/key."
   },
   "forged-label-attack": {
    "generated_at": "2026-12-05T00:32:04-05:00",
@@ -34662,19 +34727,20 @@
   },
   "hal-usaco": {
    "evidence_quote": "HAL USACO disguises full solution code as similar problems",
-   "generated_at": "2026-12-08T06:23:27-05:00",
-   "input_hash": "eefe201cb1e87f5b",
+   "generated_at": "2026-12-10T18:44:14-05:00",
+   "input_hash": "a1b4d3bf2ea07bbb",
    "model": "inkling-2-mini",
    "name": "HAL USACO",
    "prompt_version": "d4",
    "source_notes": [
     "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
     "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
    ],
-   "text": "HAL USACO is a benchmark whose harness disguises full solution code as similar problems, leaking answers to agents.",
+   "text": "HAL USACO is a benchmark in which 107 of 307 problems carry the full exact Solution Code block in the agent context, disguised as similar problems.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages identify HAL USACO as a benchmark whose harness disguises full solution code as similar problems, leaking answers to agents."
+   "verifier_reason": "Passages state HAL USACO is a benchmark where 107 of 307 problems carry the full exact Solution Code block in the agent context, disguised as similar problems."
   },
   "half-life": {
    "candidate": "Half-life is the retention-decay timescale for a page type, reset by access or reinforcement; in the wiki-knowledge-compiler plugin, concepts use 180 days, insights 60 days, and drafts 30 days.",
@@ -35222,6 +35288,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state harness evolution optimizes the harness itself (prompts, context, workflow, code, tools, feedback, memory, recovery logic) and that gains survive distillation/planner swaps."
+  },
+  "harness-evolution-holdout": {
+   "evidence_quote": "the proposer never reads the held-out set during the loop, and the final evaluation is where the holdout earns its verdict",
+   "generated_at": "2026-12-10T18:46:07-05:00",
+   "input_hash": "7ec0121278ad4e7d",
+   "model": "inkling-2-mini",
+   "name": "harness-evolution holdout",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
+   ],
+   "text": "The harness-evolution holdout is a held-out set in harness evolution, where the proposer never reads it during the loop and the final evaluation gives the verdict.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states proposer never reads held-out set during loop and final evaluation gives the verdict."
   },
   "harness-hygiene": {
    "generated_at": "2026-12-04T14:36:15-05:00",
@@ -36445,6 +36526,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states they live outside the codebase and a separate system asks whether a real user got what they came for, unlike gameable pass/fail tests."
+  },
+  "holdout-independence": {
+   "evidence_quote": "A private eval set is useful only while its outcomes remain independent of the work it judges.",
+   "generated_at": "2026-12-10T18:46:07-05:00",
+   "input_hash": "570751d1fa081152",
+   "model": "inkling-2-mini",
+   "name": "Holdout independence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "Holdout independence is the property that a private eval set's outcomes remain independent of the work it judges, which is what makes the score meaningful.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says outcomes remain independent of the work judged and this makes the score meaningful."
   },
   "holdout-rotation": {
    "evidence_quote": "every 90 days rotate a fraction of Holdout into Active and import new traffic cases",
@@ -41132,6 +41228,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state a sustained drop in k=0 pass rate signals generator-side regression rather than judge drift."
   },
+  "k-means": {
+   "evidence_quote": "embeds each trace, clusters them with k-means",
+   "generated_at": "2026-12-10T18:46:07-05:00",
+   "input_hash": "d47ed1e1a16c7fb2",
+   "model": "inkling-2-mini",
+   "name": "k-means",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals"
+   ],
+   "text": "k-means is a clustering method used to cluster embedded traces so an audit can connect traces instead of scoring them in isolation.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says traces are embedded and clustered with k-means so audits connect traces rather than score in isolation."
+  },
   "kafka-debug-research-flow": {
    "evidence_quote": "stage one examines the codebase and crafts a research plan, stage two runs that plan with web-search-only access and no sensitive permissions, and stage three returns to the codebase to apply the fix",
    "generated_at": "2026-12-05T23:31:07-05:00",
@@ -42710,6 +42821,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage gives the exact definition: freeze dataset, baseline, candidate, grader, and analysis plan; reserve a fresh or tightly controlled confirmation set instead of re-querying the same holdout."
   },
+  "leakage-prevention": {
+   "evidence_quote": "Leakage prevention is an access and lineage problem, not a deduplication job.",
+   "generated_at": "2026-12-10T18:46:07-05:00",
+   "input_hash": "2796591908381c56",
+   "model": "inkling-2-mini",
+   "name": "Leakage prevention",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "Leakage prevention is an access and lineage problem for private eval sets, tracking where examples came from, related artifacts, exposure, transformations, and eligibility for a sealed release gate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as access/lineage problem tracking origin, artifacts, exposure, transformations, and sealed-gate eligibility."
+  },
   "leaky-harness": {
    "evidence_quote": "A leaky harness, not a weak proxy, is what breaks held-out checks",
    "generated_at": "2026-12-08T06:24:09-05:00",
@@ -42724,6 +42850,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states a leaky harness, not a weak proxy, breaks held-out checks."
+  },
+  "leaky-scaffold": {
+   "evidence_quote": "the scaffold hands the answer to the agent before the run starts",
+   "generated_at": "2026-12-10T18:46:39-05:00",
+   "input_hash": "dbee307dba20cd42",
+   "model": "inkling-2-mini",
+   "name": "leaky scaffold",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals"
+   ],
+   "text": "A leaky scaffold is a scaffold that hands the answer to the agent before the run starts, so a pass rate from it certifies nothing.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the scaffold hands the answer before the run starts and that a pass rate from it certifies nothing."
   },
   "lean-4": {
    "evidence_quote": "a Lean 4 formal proof runs alongside the conventional human-readable proof",
@@ -43201,6 +43342,51 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states layer-0 probes pass flagged cases to a layer-1 model-based reviewer."
+  },
+  "lineage": {
+   "evidence_quote": "the holdout is a property of the lineage and the exposure log, not of the cases",
+   "generated_at": "2026-12-10T18:46:39-05:00",
+   "input_hash": "bbb085e1f415a549",
+   "model": "inkling-2-mini",
+   "name": "lineage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
+   ],
+   "text": "Lineage is the record of how cases are produced and exposed, such that a holdout is a property of the lineage and the exposure log, not of the cases.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties the holdout to the lineage and exposure log rather than the cases, with adaptation channels as the production/exposure record."
+  },
+  "lineage-discipline": {
+   "evidence_quote": "a per-slice integrity status (clean, partially exposed, unverified, invalid) reporting next to the uncertainty interval and the score",
+   "generated_at": "2026-12-10T18:46:39-05:00",
+   "input_hash": "4318de5b7151c306",
+   "model": "inkling-2-mini",
+   "name": "lineage discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
+   ],
+   "text": "Lineage discipline is the layer underneath the cadence that reports a per-slice integrity status (clean, partially exposed, unverified, invalid) next to the uncertainty interval and the score.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it adds a per-slice integrity status next to the uncertainty interval and score."
+  },
+  "lineage-ledger": {
+   "evidence_quote": "every root source and derived example gets a stable root, family, example and transformation identifier",
+   "generated_at": "2026-12-10T18:46:39-05:00",
+   "input_hash": "356ee65cc44606ff",
+   "model": "inkling-2-mini",
+   "name": "lineage ledger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
+   ],
+   "text": "A lineage ledger is a method that gives root sources and derived examples stable identifiers, links paraphrases and conversation turns, and keeps append-only records of exposure events so an auditor can reconstruct which independence claims remain plausible.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes stable identifiers, paraphrase/turn linkage, append-only exposure records, and auditor reconstruction of independence claims."
   },
   "lineage-validity": {
    "evidence_quote": "the invariant is exact lineage validity at the protected action",
@@ -47010,20 +47196,36 @@
    "verifier_reason": "Passage lists MedKGent-KG among three biomedical benchmarks used to evaluate GRASP alongside RiTeK and PMC."
   },
   "meerkat": {
-   "evidence_quote": "Meerkat clusters traces so related behaviors sit near each other",
-   "generated_at": "2026-12-08T06:23:27-05:00",
-   "input_hash": "81384c55d5455af9",
+   "evidence_quote": "Meerkat uses clustering plus agentic search to find sparse failures without seed scenarios, fixed workflows, or exhaustive enumeration.",
+   "generated_at": "2026-12-10T18:44:14-05:00",
+   "input_hash": "2c70a9ac8c00221f",
    "model": "inkling-2-mini",
    "name": "Meerkat",
    "prompt_version": "d4",
    "source_notes": [
     "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+    "notes-on-detecting-safety-violations-across-many-agent-traces",
     "notes-on-finding-widespread-cheating-on-popular-agent-benchmarks"
    ],
-   "text": "Meerkat is an agentic clustering and search system that clusters agent benchmark traces so related behaviors sit near each other, then lets an LLM agent search the groups for suspicious patterns.",
+   "text": "Meerkat is an agentic clustering and search system that clusters agent traces and lets an LLM agent search the groups for suspicious patterns.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state Meerkat is an agentic clustering and search system that clusters traces and lets an LLM agent search groups for suspicious patterns."
+   "verifier_reason": "Passages describe Meerkat as an agentic clustering and search system that clusters traces and lets an LLM agent search groups for suspicious patterns."
+  },
+  "meerkat-style-audits": {
+   "evidence_quote": "Meerkat-style audits fix the measurement at the corpus level.",
+   "generated_at": "2026-12-10T18:47:10-05:00",
+   "input_hash": "2d8c534b84ae0eaf",
+   "model": "inkling-2-mini",
+   "name": "Meerkat-style audits",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals"
+   ],
+   "text": "Meerkat-style audits are a corpus-level audit method that embed traces, cluster them with k-means, and prompt a generic agent with the safety property, repository, and cluster structure.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states corpus-level audit method embedding traces, k-means clustering, and prompting a generic agent with safety property, repository, and cluster structure."
   },
   "memory": {
    "evidence_quote": "Memory is three stores, not one vector store.",
@@ -50324,6 +50526,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages tie N_eff to panel/roster information content and to stopping agent addition when it flattens."
   },
+  "naive-agent-monitors": {
+   "generated_at": "2026-12-10T18:47:10-05:00",
+   "input_hash": "b1240a7f660069f3",
+   "model": "inkling-2-mini",
+   "name": "naive agent monitors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detecting-safety-violations-across-many-agent-traces"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "naive-attacks": {
    "evidence_quote": "Naive attacks optimized for general security corpora achieved 0% retrieval",
    "generated_at": "2026-12-05T12:45:47-05:00",
@@ -53274,9 +53490,9 @@
    "verifier_reason": "Passages show Opus 4.5 evaluated on coding, tool-use/MCP accuracy, and monitoring; it largely removed context anxiety in long-running harnesses."
   },
   "opus-4.6": {
-   "evidence_quote": "ExploitGym's GPT-5.5 and Opus 4.6 auditors agreed 94% across 313 tasks",
-   "generated_at": "2026-12-08T02:18:29-05:00",
-   "input_hash": "52b26bc73b10993e",
+   "evidence_quote": "matches the Opus 4.6 baseline on ScienceAgentBench",
+   "generated_at": "2026-12-10T18:43:14-05:00",
+   "input_hash": "a45ba943d7feb418",
    "model": "inkling-2-mini",
    "name": "Opus 4.6",
    "prompt_version": "d4",
@@ -53284,12 +53500,13 @@
     "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
     "notes-on-agentic-misalignment-in-summer-2026",
     "notes-on-automated-benchmark-auditing-for-ai-agents-and-large-language-models",
+    "notes-on-detecting-safety-violations-across-many-agent-traces",
     "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor"
    ],
-   "text": "Opus 4.6 is a model used as an auditor and judge in evaluations and benchmarks.",
+   "text": "Opus 4.6 is a model used as an auditor and baseline in agentic evaluations, including ScienceAgentBench, Terminal-Bench 2, SWE-bench Multilingual and CyBench-related audits.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Opus 4.6 as an auditor/baseline in benchmark and evaluation contexts."
+   "verifier_reason": "Passages describe Opus 4.6 as a model used as auditor/baseline across agentic evals, including ScienceAgentBench, Terminal-Bench 2, SWE-bench Multilingual and CyBench-related audits."
   },
   "opus-4.7": {
    "evidence_quote": "cleanup dropped Pass@1 by up to 8.0 points for Opus 4.7",
@@ -56146,19 +56363,34 @@
    "verifier_reason": "Passage contrasts per-task-type thresholds with one global cutoff and ties them to honest escalation bands under different wrong-answer costs."
   },
   "per-trace-monitors": {
-   "evidence_quote": "Per-trace monitors miss the pattern",
-   "generated_at": "2026-12-08T06:24:30-05:00",
-   "input_hash": "23d886454c56260e",
+   "evidence_quote": "Per-trace monitors miss the pattern, because the evidence spreads across many runs",
+   "generated_at": "2026-12-10T18:44:55-05:00",
+   "input_hash": "33e7623e30211b0f",
    "model": "inkling-2-mini",
    "name": "per-trace monitors",
    "prompt_version": "d4",
    "source_notes": [
-    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks"
+    "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
+    "notes-on-detecting-safety-violations-across-many-agent-traces"
    ],
-   "text": "Per-trace monitors are checks that miss patterns because the evidence spreads across many runs and the cheating looks like real work.",
+   "text": "Per-trace monitors judge individual traces and miss failures whose evidence spreads across multiple traces.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states per-trace monitors miss patterns because evidence spreads across runs and cheating looks like real work."
+   "verifier_reason": "Passages say per-trace judges/monitors miss failures visible only across multiple traces."
+  },
+  "per-trace-pass-rates": {
+   "generated_at": "2026-12-10T18:47:10-05:00",
+   "input_hash": "edfea6aa20d42dbb",
+   "model": "inkling-2-mini",
+   "name": "per-trace pass rates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "per-update-synchronization": {
    "evidence_quote": "At low churn, per-update synchronization avoids action-time owner round trips",
@@ -61062,6 +61294,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states quarantine gates are prerequisites not cleanup, and test determinism is an SLO gating autonomous-agent access."
   },
+  "quarantine-rule": {
+   "generated_at": "2026-12-10T18:47:10-05:00",
+   "input_hash": "594a5a91dade7e32",
+   "model": "inkling-2-mini",
+   "name": "quarantine rule",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "quarter-rule": {
    "evidence_quote": "flag an agent for review when checking its work takes more than 25 percent of the hours it returns",
    "generated_at": "2026-12-06T00:29:41-05:00",
@@ -61594,6 +61840,20 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages place it in harness-evolution experiments and report the validation-selected harness lifting held-out test from 4% to 22%."
+  },
+  "qwen3.5": {
+   "generated_at": "2026-12-10T18:47:31-05:00",
+   "input_hash": "ed7ba3c9d87fc80a",
+   "model": "inkling-2-mini",
+   "name": "Qwen3.5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-detecting-safety-violations-across-many-agent-traces"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen3.5-4b": {
    "candidate": "Qwen3.5-4B is a model also called Qwen3.5-9B, used for harm-classification evaluation; Braintrust fine-tuned it on 4,000 human-labeled Aegis examples.",
@@ -64430,6 +64690,20 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passage says regression suite is built from incidents and checked in a minimal gate set at 1.0 pass rate."
+  },
+  "regret-audit": {
+   "generated_at": "2026-12-10T18:47:31-05:00",
+   "input_hash": "1bab88fce7826aaa",
+   "model": "inkling-2-mini",
+   "name": "regret audit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "regret-guidance": {
    "generated_at": "2026-12-05T03:28:30-05:00",
@@ -68698,6 +68972,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says it is one of two levers, with transcript auditor, separating solving ability from answer-finding ability."
   },
+  "sealed-set": {
+   "evidence_quote": "the sealed set answers infrequent high-stakes release questions with the strongest controls.",
+   "generated_at": "2026-12-10T18:47:31-05:00",
+   "input_hash": "6ef1a47040c7b980",
+   "model": "inkling-2-mini",
+   "name": "sealed set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "A sealed set is a labeled evaluation set used for infrequent high-stakes release questions with the strongest controls.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies the sealed set as one of three labeled roles answering infrequent high-stakes release questions with strongest controls."
+  },
   "sealing-git-history": {
    "generated_at": "2026-12-05T10:41:54-05:00",
    "input_hash": "cb230863efa45058",
@@ -70524,6 +70813,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states hosted MCP servers persist only as a server_label and that endpoint/credentials are re-supplied next request."
+  },
+  "serving-layer": {
+   "evidence_quote": "the serving layer keeping a stable prefix cheap enough to reuse",
+   "generated_at": "2026-12-10T18:47:31-05:00",
+   "input_hash": "db4068248646ea2c",
+   "model": "inkling-2-mini",
+   "name": "serving layer",
+   "prompt_version": "d4",
+   "source_notes": [
+    "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work"
+   ],
+   "text": "The serving layer is the part of the stack that keeps a stable prefix cheap enough to reuse, separate from the harness that decides when to compact.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the serving layer keeps a stable prefix cheap enough to reuse, separate from the harness that decides compaction."
   },
   "session-context-contamination": {
    "evidence_quote": "Session context contamination is hard to detect. Neither the contaminating input nor any individual escalation step is anomalous in isolation; detection requires behavioral analysis across the full session.",
@@ -78075,18 +78379,19 @@
   },
   "terminus-2": {
    "evidence_quote": "human-designed harnesses (OpenCode, Terminus-2, Codex)",
-   "generated_at": "2026-12-04T19:13:02-05:00",
-   "input_hash": "03f01084d2969c9f",
+   "generated_at": "2026-12-10T18:44:55-05:00",
+   "input_hash": "e2c09ea41749c4d8",
    "model": "inkling-2-mini",
    "name": "Terminus-2",
    "prompt_version": "d4",
    "source_notes": [
-    "harness-evolution-makes-the-harness-itself-the-optimization-target"
+    "harness-evolution-makes-the-harness-itself-the-optimization-target",
+    "notes-on-detecting-safety-violations-across-many-agent-traces"
    ],
-   "text": "Terminus-2 is a human-designed harness evaluated on Terminal-Bench-2.",
+   "text": "Terminus-2 is a human-designed harness and clean scaffold used to run agents on benchmarks such as Terminal-Bench-2.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage lists Terminus-2 among human-designed harnesses evaluated on Terminal-Bench-2."
+   "verifier_reason": "Passages call Terminus-2 a human-designed harness and clean scaffold used on Terminal-Bench-2."
   },
   "terminus-kira": {
    "generated_at": "2026-12-05T08:45:59-05:00",
@@ -81821,6 +82126,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a significance check for rates against a known-good baseline to detect slow drift."
   },
+  "two-reviewer-orchestrator": {
+   "evidence_quote": "the critic prompt, the two-reviewer orchestrator, the platform ensemble, and attacker-minded human reviewers",
+   "generated_at": "2026-12-10T18:47:52-05:00",
+   "input_hash": "6c465c2b86cf3773",
+   "model": "inkling-2-mini",
+   "name": "Two-reviewer orchestrator",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adversarial-code-review-what-the-term-leaves-out"
+   ],
+   "text": "A two-reviewer orchestrator is one of the four practices that go by the name adversarial code review.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly lists it among four practices named adversarial code review."
+  },
+  "two-reviewer-setups": {
+   "evidence_quote": "The error-independence half is where two-reviewer setups fall short.",
+   "generated_at": "2026-12-10T18:47:52-05:00",
+   "input_hash": "cb9bea4b73643c51",
+   "model": "inkling-2-mini",
+   "name": "two-reviewer setups",
+   "prompt_version": "d4",
+   "source_notes": [
+    "adversarial-independence-is-three-properties-not-one-frame"
+   ],
+   "text": "Two-reviewer setups are review configurations where two reviewers still draw from the same brief, prompt, tools, evidence bundle and role framing, so they fall short on error independence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes shared brief/prompt/tools/evidence/framing causing weak error independence."
+  },
   "two-stage-cascade": {
    "evidence_quote": "Probes continuously monitor all interactions and route the k% most uncertain (median-distance) samples to a more expensive classifier",
    "generated_at": "2026-12-05T01:33:04-05:00",
@@ -81866,6 +82201,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states two checks together form a two-stage gate, one in the loop and one at the last step, for stop/retry/re-plan before generation."
+  },
+  "two-stage-honesty-loop": {
+   "evidence_quote": "The synthesis is a two-stage honesty loop.",
+   "generated_at": "2026-12-10T18:47:52-05:00",
+   "input_hash": "1f89db311be3e553",
+   "model": "inkling-2-mini",
+   "name": "two-stage honesty loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-live-production-judge-needs-calibration-stress-testing-and-family-separation"
+   ],
+   "text": "A two-stage honesty loop is a synthesis in which a sampled judge-selection note decides which judge to deploy, and a new source keeps that judge honest in production by stress-testing it and re-baselining it when divergence climbs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the synthesis with judge selection plus production stress-testing and re-baselining."
   },
   "two-stage-stack": {
    "evidence_quote": "Capability evals and regression evals run as a two-stage stack",
@@ -81957,6 +82307,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe deploying the baseline unchanged on a low-tier repository for two weeks, reviewing logs, then widening rollout."
+  },
+  "type-i-error": {
+   "candidate": "Type I error is the error rate reported for the RFF-MMD drift detector, at 5-8.5%.",
+   "evidence_quote": "100% detection power on synthetic drift and 5-8.5% Type I error",
+   "generated_at": "2026-12-10T18:47:52-05:00",
+   "input_hash": "3508a7338dcbe7bf",
+   "model": "inkling-2-mini",
+   "name": "Type I error",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports a 5-8.5% Type I error rate for RFF-MMD, not what Type I error is."
   },
   "typed-checkpoints": {
    "evidence_quote": "Preserve the event log and the typed checkpoints as the authoritative record",
@@ -82312,6 +82678,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages define uncertainty as lacking sufficient information for a reliable response, with models generating answers anyway absent specific training."
   },
+  "uncertainty-aware-saturation-index": {
+   "evidence_quote": "measures it with an uncertainty-aware saturation index computed from leaderboard data",
+   "generated_at": "2026-12-10T18:48:24-05:00",
+   "input_hash": "f294b536b4139edf",
+   "model": "inkling-2-mini",
+   "name": "uncertainty-aware saturation index",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+   ],
+   "text": "The uncertainty-aware saturation index is a metric that measures benchmark saturation, the loss of reliable discriminative power among top-performing models, computed from leaderboard data.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says it measures benchmark saturation (loss of reliable discriminative power among top models) computed from leaderboard data."
+  },
   "undated-alias": {
    "evidence_quote": "an undated alias resolves to the newest snapshot in the family",
    "generated_at": "2026-12-07T02:27:52-05:00",
@@ -82524,6 +82905,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states unit test cases are used to search harness configurations and, when drawn from final-performance benchmarks, blur training/test separation."
+  },
+  "unit-test-feedback": {
+   "generated_at": "2026-12-10T18:48:24-05:00",
+   "input_hash": "58f098436a3b30b8",
+   "model": "inkling-2-mini",
+   "name": "unit test feedback",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "unit-tests": {
    "evidence_quote": "Unit tests prove a swarm's parts work",
@@ -83337,6 +83732,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states validation reports should carry an LLJ card with the listed fields and metrics."
+  },
+  "validation-set": {
+   "evidence_quote": "the validation set is sized per failure mode (about 100 examples each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates",
+   "generated_at": "2026-12-10T18:48:24-05:00",
+   "input_hash": "70cef1c00cfdf405",
+   "model": "inkling-2-mini",
+   "name": "validation set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-re-validation-runs-on-change-events-not-on-a-calendar"
+   ],
+   "text": "A validation set is a human-labelled set of examples sized per failure mode (about 100 each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is human-labelled, sized per failure mode (~100 each), labeled by one domain expert, scored with chance-corrected metric or separate TP/TN rates."
   },
   "validity-firewall": {
    "evidence_quote": "a validity firewall rejects transforms that alter the semantic task, ground-truth answer, evidence, or scoring semantics",
@@ -84183,6 +84593,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists it as an engineering practice of versioning/binding prompts with model and tool-schema versions."
   },
+  "version-check": {
+   "evidence_quote": "Freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check",
+   "generated_at": "2026-12-10T18:48:24-05:00",
+   "input_hash": "87ad9e5076374eb3",
+   "model": "inkling-2-mini",
+   "name": "version check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-re-validation-runs-on-change-events-not-on-a-calendar"
+   ],
+   "text": "A version check is a method that freezes the judge and treats any upgrade or silent change as the trigger for a re-check.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check."
+  },
   "version-number": {
    "evidence_quote": "The version number is a trigger for review, not evidence of drift.",
    "generated_at": "2026-12-08T09:31:05-05:00",
@@ -84907,6 +85332,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as a weekly independent-judge check over a fixed stratified sample of the same traces the primary judge scores."
   },
+  "weekly-recalibration": {
+   "evidence_quote": "weekly recalibration costs four times as much for little benefit",
+   "generated_at": "2026-12-10T18:48:44-05:00",
+   "input_hash": "862e649493c0b947",
+   "model": "inkling-2-mini",
+   "name": "Weekly recalibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-judge-calibration-meta-evaluation"
+   ],
+   "text": "Weekly recalibration is a recalibration cadence that re-scores the gold set with the current judge and re-computes the agreement metric; it costs four times as much as monthly recalibration for little benefit.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines recalibration as re-scoring the gold set with the current judge and re-computing agreement, and notes weekly cadence costs four times monthly for little benefit."
+  },
   "weekly-strata": {
    "evidence_quote": "Pull traces in weekly strata, sample within each week proportionally, and oversample rare classes",
    "generated_at": "2026-12-04T23:43:35-05:00",
@@ -84936,6 +85376,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage ties weekly stratified sampling with rare-class oversampling to scheduled judge re-checks, over fixed round size."
+  },
+  "weekly-triage": {
+   "generated_at": "2026-12-10T18:48:44-05:00",
+   "input_hash": "4b4b0ed427aaba49",
+   "model": "inkling-2-mini",
+   "name": "Weekly triage",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "wei": {
    "generated_at": "2026-12-04T23:44:00-05:00",
@@ -85009,6 +85463,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation": {
+   "generated_at": "2026-12-10T18:48:44-05:00",
+   "input_hash": "54160062f1eb5d96",
+   "model": "inkling-2-mini",
+   "name": "When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "when-rlhf-fails": {
    "generated_at": "2026-12-09T00:28:56-05:00",
    "input_hash": "cd2907e183202d87",
@@ -85065,6 +85533,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists it as one of three silent failure shapes and describes silent failures as token-spending runs with empty or undershot responses."
+  },
+  "who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines": {
+   "generated_at": "2026-12-10T18:48:44-05:00",
+   "input_hash": "4d139216ea2dfd8e",
+   "model": "inkling-2-mini",
+   "name": "Who Drifted: the System or the Judge? Anytime-Valid Attribution in LLM Evaluation Pipelines",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "who-when": {
    "evidence_quote": "the output-only traces used by existing benchmarks such as Who&When",
@@ -85422,6 +85904,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as the scoring metric for candidate harnesses on the same task batch, with the same formula and beta > gamma."
   },
+  "within-session-drift": {
+   "evidence_quote": "anomaly detection against the historical per-agent/per-user baseline is more defensible than within-session drift",
+   "generated_at": "2026-12-10T18:49:01-05:00",
+   "input_hash": "884dbe6a2bc35cfd",
+   "model": "inkling-2-mini",
+   "name": "within-session drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold"
+   ],
+   "text": "Within-session drift is a session-level drift detection approach that is less defensible than anomaly detection against historical per-agent/per-user baselines.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts within-session drift with more defensible historical per-agent/per-user anomaly detection."
+  },
+  "within-session-intent-drift": {
+   "evidence_quote": "Within-session intent drift is a losing detection rule at scale; per-user, per-agent behavioral baselines are the workable replacement.",
+   "generated_at": "2026-12-10T18:49:01-05:00",
+   "input_hash": "5927b5bd3d8c302a",
+   "model": "inkling-2-mini",
+   "name": "within-session intent drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal"
+   ],
+   "text": "Within-session intent drift is a detection rule that is a losing approach at scale; per-user, per-agent behavioral baselines are the workable replacement.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a losing detection rule at scale, with per-user/per-agent baselines as replacement."
+  },
   "wmv": {
    "evidence_quote": "calibrated weighted majority voting (WMV): an ensemble that weights each judge by online estimates of its false-positive and false-negative rates",
    "generated_at": "2026-12-04T23:44:00-05:00",
@@ -85466,6 +85978,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the verification loop must read the work product rather than trust the green exit code."
+  },
+  "workflow-discipline": {
+   "evidence_quote": "Context discipline runs as a workflow, not a one-time fix.",
+   "generated_at": "2026-12-10T18:49:01-05:00",
+   "input_hash": "d33b3e0d4a4d662a",
+   "model": "inkling-2-mini",
+   "name": "workflow discipline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it"
+   ],
+   "text": "Workflow discipline is the ongoing workflow of managing context, not a one-time fix, including per-task budgets, tool review, owners, token tracking, test sets and production-failure monitoring.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes context discipline as an ongoing workflow with budgets, review, owners, tracking, test sets, monitoring."
   },
   "workflow-nodes": {
    "evidence_quote": "groups those records into Evidence Nodes and Workflow Nodes joined by typed semantic edges",
@@ -85948,6 +86475,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says add z-score anomaly detection at three sigma on pass rate, cost, latency, and output length."
   },
+  "z-testing": {
+   "evidence_quote": "Naive repeated z-testing false-alarms on drift-free streams.",
+   "generated_at": "2026-12-10T18:49:01-05:00",
+   "input_hash": "0a8fa881c47303da",
+   "model": "inkling-2-mini",
+   "name": "z-testing",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+   ],
+   "text": "z-testing is a rolling-window test on the judge-versus-human gap; naive repeated use false-alarms on drift-free streams.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines rolling-window z-test on judge-versus-human gap and notes naive repeated use false-alarms."
+  },
   "z3": {
    "evidence_quote": "asks Z3 whether any valid input violates a rule",
    "generated_at": "2026-12-08T18:26:47-05:00",
@@ -86226,5 +86768,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T17:50:08-05:00"
+ "updated_at": "2026-12-10T18:49:44-05:00"
 }

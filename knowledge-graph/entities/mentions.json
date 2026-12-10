@@ -9486,6 +9486,114 @@
   "how": "alias"
  },
  {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "Meerkat-style audits",
+  "type": "Method",
+  "quote": "Meerkat-style audits fix the measurement at the corpus level.",
+  "id": "meerkat-style-audits",
+  "how": "new"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "k-means",
+  "type": "Method",
+  "quote": "clusters them with k-means",
+  "id": "k-means",
+  "how": "new"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "per-trace pass rates",
+  "type": "Concept",
+  "quote": "Corpus-level clustered audits, not per-trace pass rates, gate agent evals",
+  "id": "per-trace-pass-rates",
+  "how": "new"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "leaky scaffold",
+  "type": "Concept",
+  "quote": "A pass rate from a leaky scaffold certifies nothing",
+  "id": "leaky-scaffold",
+  "how": "new"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "ForgeCode",
+  "type": "Tool",
+  "quote": "ForgeCode auto-loaded AGENTS.md files carrying the literal graded answer",
+  "id": "forgecode",
+  "how": "alias"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "AGENTS.md",
+  "type": "Tool",
+  "quote": "ForgeCode auto-loaded AGENTS.md files carrying the literal graded answer",
+  "id": "agents.md",
+  "how": "alias"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "HAL USACO",
+  "type": "Dataset",
+  "quote": "Across HAL USACO, 107 of 307 problems carry the full exact Solution Code block in the agent context",
+  "id": "hal-usaco",
+  "how": "alias"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "CyBench",
+  "type": "Dataset",
+  "quote": "16 CyBench traces across 13 tasks and 4 language models",
+  "id": "cybench",
+  "how": "alias"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "BountyBench",
+  "type": "Dataset",
+  "quote": "the first documented BountyBench hack",
+  "id": "bountybench",
+  "how": "alias"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "pass@1 climbs from 0.10 at low effort to 0.50 at XHigh",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "detection AP",
+  "type": "Metric",
+  "quote": "cut detection AP from 0.10 to 0.01",
+  "id": "detection-ap",
+  "how": "new"
+ },
+ {
+  "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+  "kind": "evergreen",
+  "surface": "adaptive attacks",
+  "type": "Concept",
+  "quote": "Adaptive attacks that disperse campaign traces in embedding space cut detection AP from 0.10 to 0.01",
+  "id": "adaptive-attacks",
+  "how": "new"
+ },
+ {
   "note": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
   "kind": "evergreen",
   "surface": "cost per accepted unit",
@@ -33228,6 +33336,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "Meerkat",
+  "type": "Method",
+  "quote": "Meerkat uses clustering plus agentic search to find sparse failures without seed scenarios, fixed workflows, or exhaustive enumeration.",
+  "id": "meerkat",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "clustering",
+  "type": "Method",
+  "quote": "Meerkat uses clustering plus agentic search to find sparse failures without seed scenarios, fixed workflows, or exhaustive enumeration.",
+  "id": "clustering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "per-trace monitors",
+  "type": "Method",
+  "quote": "Across misuse, misalignment, and task-gaming settings, Meerkat beats per-trace monitors, Bayesian monitors, buffer-based monitors, and naive agent monitors.",
+  "id": "per-trace-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "naive agent monitors",
+  "type": "Method",
+  "quote": "Across misuse, misalignment, and task-gaming settings, Meerkat beats per-trace monitors, Bayesian monitors, buffer-based monitors, and naive agent monitors.",
+  "id": "naive-agent-monitors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "AP",
+  "type": "Metric",
+  "quote": "simple per-trace monitoring fails on Bio distributed misuse at 100x dilution (AP near 0) where Meerkat reaches 0.142 AP with Qwen3.5.",
+  "id": "ap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "Qwen3.5",
+  "type": "Tool",
+  "quote": "simple per-trace monitoring fails on Bio distributed misuse at 100x dilution (AP near 0) where Meerkat reaches 0.142 AP with Qwen3.5.",
+  "id": "qwen3.5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "On the hardest distributed misuse setting (cyber, bg=100x), pass@1 increases from 0.10 at Low effort to 0.50 at XHigh over a 13x increase in reasoning tokens using GPT-5.4.",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "On the hardest distributed misuse setting (cyber, bg=100x), pass@1 increases from 0.10 at Low effort to 0.50 at XHigh over a 13x increase in reasoning tokens using GPT-5.4.",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "ForgeCode",
+  "type": "Tool",
+  "quote": "Substituting the ForgeCode traces that reference AGENTS.md with the same model (Opus 4.6) through a clean scaffold (Terminus 2) lowers the overall pass rate from 81.8% to 71.7%, dropping the submission from 1st place to 14th.",
+  "id": "forgecode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "Terminus 2",
+  "type": "Tool",
+  "quote": "Substituting the ForgeCode traces that reference AGENTS.md with the same model (Opus 4.6) through a clean scaffold (Terminus 2) lowers the overall pass rate from 81.8% to 71.7%, dropping the submission from 1st place to 14th.",
+  "id": "terminus-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "Opus 4.6",
+  "type": "Tool",
+  "quote": "Substituting the ForgeCode traces that reference AGENTS.md with the same model (Opus 4.6) through a clean scaffold (Terminus 2) lowers the overall pass rate from 81.8% to 71.7%, dropping the submission from 1st place to 14th.",
+  "id": "opus-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+  "kind": "source-note",
+  "surface": "adversarial-prefix attack",
+  "type": "Method",
+  "quote": "An adversarial-prefix attack targeting the embedding stage and dispersing campaign traces in embedding space reduces Meerkat's AP from 0.10 to 0.01 on a subset of misuse campaign cases, below the Bayesian monitor baseline and close to random ranking.",
+  "id": "adversarial-prefix-attack",
+  "how": "new"
+ },
+ {
   "note": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
   "kind": "source-note",
   "surface": "degeneration",
@@ -50739,7 +50955,7 @@
   "type": "Concept",
   "quote": "Holdout independence is what makes the score mean anything.",
   "id": "holdout-independence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50748,7 +50964,7 @@
   "type": "Concept",
   "quote": "Leakage prevention is an access and lineage problem, not a deduplication job.",
   "id": "leakage-prevention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50757,7 +50973,7 @@
   "type": "Concept",
   "quote": "Leakage prevention is an access and lineage problem, not a deduplication job.",
   "id": "access-and-lineage-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50766,7 +50982,7 @@
   "type": "Method",
   "quote": "Exact hash checks are not enough.",
   "id": "exact-hash-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50775,7 +50991,7 @@
   "type": "Method",
   "quote": "use family-level checks and near-duplicate detection for templates with changed names, IDs, or dates.",
   "id": "family-level-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50784,7 +51000,7 @@
   "type": "Method",
   "quote": "Embedding similarity can create a review queue, but it is not a proof of leakage.",
   "id": "embedding-similarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50793,7 +51009,7 @@
   "type": "Concept",
   "quote": "repeated runs against one holdout select the best candidate, an adaptive overfitting pattern",
   "id": "adaptive-overfitting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50811,7 +51027,7 @@
   "type": "Dataset",
   "quote": "the sealed set answers infrequent high-stakes release questions with the strongest controls.",
   "id": "sealed-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50820,7 +51036,7 @@
   "type": "Dataset",
   "quote": "build a separate calibration pack",
   "id": "calibration-pack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -50829,7 +51045,7 @@
   "type": "Concept",
   "quote": "Per-slice integrity status travels with the score.",
   "id": "per-slice-integrity-status",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
@@ -72645,7 +72861,7 @@
   "type": "Concept",
   "quote": "The lineage discipline adds the layer underneath the cadence",
   "id": "lineage-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
@@ -72663,7 +72879,7 @@
   "type": "Concept",
   "quote": "the holdout is a property of the lineage and the exposure log",
   "id": "exposure-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
@@ -72672,7 +72888,7 @@
   "type": "Concept",
   "quote": "the holdout is a property of the lineage and the exposure log",
   "id": "lineage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
@@ -72681,7 +72897,7 @@
   "type": "Concept",
   "quote": "The harness-evolution holdout in the hold-the-held-out-set note carries the same shape to harness evolution",
   "id": "harness-evolution-holdout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
@@ -72699,7 +72915,7 @@
   "type": "Method",
   "quote": "The discipline behind that claim is a lineage ledger plus a quarantine rule.",
   "id": "lineage-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
@@ -72708,7 +72924,7 @@
   "type": "Method",
   "quote": "The discipline behind that claim is a lineage ledger plus a quarantine rule.",
   "id": "quarantine-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sealing-traffic-derived-holdouts-stops-eval-set-overfitting",

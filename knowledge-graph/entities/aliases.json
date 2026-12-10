@@ -7046,7 +7046,9 @@
   "terminus-2": {
    "name": "Terminus-2",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Terminus 2"
+   ],
    "status": "auto"
   },
   "reward-hacks": {
@@ -34363,6 +34365,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "meerkat-style-audits": {
+   "name": "Meerkat-style audits",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "k-means": {
+   "name": "k-means",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-trace-pass-rates": {
+   "name": "per-trace pass rates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leaky-scaffold": {
+   "name": "leaky scaffold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-ap": {
+   "name": "detection AP",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-attacks": {
+   "name": "adaptive attacks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clustering": {
+   "name": "clustering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-agent-monitors": {
+   "name": "naive agent monitors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3.5": {
+   "name": "Qwen3.5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-prefix-attack": {
+   "name": "adversarial-prefix attack",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -49728,6 +49790,66 @@
    "string": 0.815,
    "cosine": 0.774,
    "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "leaky scaffold",
+   "b": "clean scaffold",
+   "b_id": "clean-scaffold",
+   "string": 0.857,
+   "cosine": 0.816,
+   "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detection AP",
+   "b": "detection",
+   "b_id": "detection",
+   "string": 0.857,
+   "cosine": 0.882,
+   "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive attacks",
+   "b": "adaptive attacker",
+   "b_id": "adaptive-attacker",
+   "string": 0.938,
+   "cosine": 0.919,
+   "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "clustering",
+   "b": "Clearing",
+   "b_id": "clearing",
+   "string": 0.778,
+   "cosine": 0.735,
+   "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "naive agent monitors",
+   "b": "Event Monitor",
+   "b_id": "event-monitor",
+   "string": 0.75,
+   "cosine": 0.692,
+   "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3.5",
+   "b": "Qwen2.5-7B",
+   "b_id": "qwen2.5-7b",
+   "string": 0.706,
+   "cosine": 0.877,
+   "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

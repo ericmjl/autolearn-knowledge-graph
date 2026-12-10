@@ -1,0 +1,38 @@
+{
+ "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 941,
+ "completion_tokens": 1146,
+ "reasoning_tokens": 1017,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.6,
+ "completion_tokens_all": 1146,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Meerkat-style audits",
+   "relation": "uses",
+   "target": "k-means",
+   "verdict": "supported",
+   "reason": "Quote says Meerkat source clusters traces with k-means."
+  },
+  {
+   "id": 1,
+   "source": "ForgeCode",
+   "relation": "uses",
+   "target": "AGENTS.md",
+   "verdict": "supported",
+   "reason": "Quote says ForgeCode auto-loaded AGENTS.md files."
+  },
+  {
+   "id": 2,
+   "source": "adaptive attacks",
+   "relation": "measured_by",
+   "target": "detection AP",
+   "verdict": "supported",
+   "reason": "Quote ties adaptive attacks to detection AP change from 0.10 to 0.01."
+  }
+ ]
+}

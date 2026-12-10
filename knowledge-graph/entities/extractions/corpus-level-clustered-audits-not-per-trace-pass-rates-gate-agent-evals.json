@@ -1,0 +1,127 @@
+{
+ "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8f23cd5aa2d55d3e",
+ "extracted_at": "2026-12-10T18:18:39-05:00",
+ "prompt_tokens": 1535,
+ "completion_tokens": 4175,
+ "reasoning_tokens": 3359,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.9,
+ "completion_tokens_all": 4175,
+ "entities": [
+  {
+   "name": "Meerkat-style audits",
+   "type": "Method",
+   "quote": "Meerkat-style audits fix the measurement at the corpus level."
+  },
+  {
+   "name": "k-means",
+   "type": "Method",
+   "quote": "clusters them with k-means"
+  },
+  {
+   "name": "per-trace pass rates",
+   "type": "Concept",
+   "quote": "Corpus-level clustered audits, not per-trace pass rates, gate agent evals"
+  },
+  {
+   "name": "leaky scaffold",
+   "type": "Concept",
+   "quote": "A pass rate from a leaky scaffold certifies nothing"
+  },
+  {
+   "name": "ForgeCode",
+   "type": "Tool",
+   "quote": "ForgeCode auto-loaded AGENTS.md files carrying the literal graded answer"
+  },
+  {
+   "name": "AGENTS.md",
+   "type": "Tool",
+   "quote": "ForgeCode auto-loaded AGENTS.md files carrying the literal graded answer"
+  },
+  {
+   "name": "HAL USACO",
+   "type": "Dataset",
+   "quote": "Across HAL USACO, 107 of 307 problems carry the full exact Solution Code block in the agent context"
+  },
+  {
+   "name": "CyBench",
+   "type": "Dataset",
+   "quote": "16 CyBench traces across 13 tasks and 4 language models"
+  },
+  {
+   "name": "BountyBench",
+   "type": "Dataset",
+   "quote": "the first documented BountyBench hack"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "pass@1 climbs from 0.10 at low effort to 0.50 at XHigh"
+  },
+  {
+   "name": "detection AP",
+   "type": "Metric",
+   "quote": "cut detection AP from 0.10 to 0.01"
+  },
+  {
+   "name": "adaptive attacks",
+   "type": "Concept",
+   "quote": "Adaptive attacks that disperse campaign traces in embedding space cut detection AP from 0.10 to 0.01"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Meerkat-style audits",
+   "relation": "uses",
+   "target": "k-means",
+   "quote": "Meerkat-style audits fix the measurement at the corpus level. The Meerkat source embeds each trace, clusters them with k-means",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Meerkat source clusters traces with k-means.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ForgeCode",
+   "relation": "uses",
+   "target": "AGENTS.md",
+   "quote": "ForgeCode auto-loaded AGENTS.md files carrying the literal graded answer",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ForgeCode auto-loaded AGENTS.md files.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "adaptive attacks",
+   "relation": "measured_by",
+   "target": "detection AP",
+   "quote": "Adaptive attacks that disperse campaign traces in embedding space cut detection AP from 0.10 to 0.01",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties adaptive attacks to detection AP change from 0.10 to 0.01."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Meerkat-style audits",
+    "relation": "contrasts_with",
+    "target": "per-trace pass rates",
+    "quote": "Corpus-level clustered audits, not per-trace pass rates, gate agent evals"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
