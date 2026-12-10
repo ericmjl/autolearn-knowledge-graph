@@ -2491,6 +2491,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-05-17"
  },
+ "the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks": {
+  "title": "The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/05/07/rag-eval-invalidation-corpus-update-paradox",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-05-07"
+ },
  "the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token": {
   "title": "The Retry Storm Problem in Agentic Systems: Why Every Failed Tool Call Burns Your Token Budget - TianPan.co",
   "url": "https://tianpan.co/blog/2026/04/10/retry-storm-problem-agentic-systems",
