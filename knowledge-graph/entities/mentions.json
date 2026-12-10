@@ -2832,7 +2832,7 @@
   "type": "Method",
   "quote": "RevPRAG reads that signal with a Siamese triplet network over normalized activations",
   "id": "revprag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
@@ -2841,7 +2841,7 @@
   "type": "Method",
   "quote": "RevPRAG reads that signal with a Siamese triplet network over normalized activations",
   "id": "siamese-triplet-network",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
@@ -2850,7 +2850,7 @@
   "type": "Concept",
   "quote": "RevPRAG reads that signal with a Siamese triplet network over normalized activations",
   "id": "normalized-activations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
@@ -2886,7 +2886,7 @@
   "type": "Tool",
   "quote": "98.7% TPR on NQ with a 0.8% FPR for Llama3-8B",
   "id": "llama3-8b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
@@ -18439,6 +18439,105 @@
   "quote": "Wire production traffic into an Evaluation API so recent queries are scored continuously",
   "id": "evaluation-api",
   "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "re-validation",
+  "type": "Concept",
+  "quote": "Re-validation of a claim-level judge is event-driven, not calendar-driven.",
+  "id": "re-validation",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "claim-level judge",
+  "type": "Concept",
+  "quote": "Re-validation of a claim-level judge is event-driven, not calendar-driven.",
+  "id": "claim-level-judges",
+  "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "GPT-4 fell from 84% to 51% accuracy on prime-number identification across three months of the same model name",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "GPT-4 fell from 84% to 51% accuracy on prime-number identification across three months of the same model name",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "production traces",
+  "type": "Dataset",
+  "quote": "error analysis on production traces runs at least every few weeks (100 traces, continued until new traces stop revealing new failure modes)",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "error-analysis pass",
+  "type": "Method",
+  "quote": "The triggers are a version or prompt change, a silent provider update, and the recurring error-analysis pass over production traces",
+  "id": "error-analysis-pass",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "validation set",
+  "type": "Dataset",
+  "quote": "the validation set is sized per failure mode (about 100 examples each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates.",
+  "id": "validation-set",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "chance-corrected metric",
+  "type": "Metric",
+  "quote": "the validation set is sized per failure mode (about 100 examples each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates.",
+  "id": "chance-corrected-metric",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "version check",
+  "type": "Method",
+  "quote": "Freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check.",
+  "id": "version-check",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "human-labelled set",
+  "type": "Dataset",
+  "quote": "re-check the human-labelled set before the new scores count",
+  "id": "human-labeled-set",
+  "how": "auto-merge string=0.97 cos=0.97"
+ },
+ {
+  "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+  "kind": "evergreen",
+  "surface": "re-check",
+  "type": "Concept",
+  "quote": "Freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check.",
+  "id": "re-check",
+  "how": "new"
  },
  {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
@@ -42153,7 +42252,7 @@
   "type": "Concept",
   "quote": "The authors introduce RevPRAG, a pipeline that reads LLM activations to tell whether a RAG system's response is correct or poisoned.",
   "id": "llm-activations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
@@ -42207,7 +42306,7 @@
   "type": "Method",
   "quote": "against input-based baselines such as MDP (FPR up to 37.2%)",
   "id": "mdp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
@@ -42216,7 +42315,7 @@
   "type": "Method",
   "quote": "unlike filter-and-best-effort defenses (SELF-RAG, INSTRUCTRAG, RobustRAG)",
   "id": "self-rag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-langgraph-multi-agent-workflows-langchain",
@@ -42838,6 +42937,96 @@
   "quote": "Failed sessions, escalations, and anomalous trajectory lengths become new regression tasks",
   "id": "regression-tasks",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge",
+  "type": "Concept",
+  "quote": "Notes on: LLM-as-a-Judge: Consistency Is Not Validity",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "Krippendorff's alpha",
+  "type": "Metric",
+  "quote": "Qwen 3 8B reproduced its scores almost perfectly (test-retest reliability 0.992, Krippendorff's alpha)",
+  "id": "krippendorff-s-alpha",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "Scott's pi",
+  "type": "Metric",
+  "quote": "two humans agreed at a chance-corrected level of 0.96 (Scott's pi)",
+  "id": "scott-s-pi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "Microsoft Learn suggests 50 to 100 expert-labelled interactions with a kappa above 0.7 treated as good agreement",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "Qwen 3 8B",
+  "type": "Tool",
+  "quote": "Qwen 3 8B reproduced its scores almost perfectly (test-retest reliability 0.992, Krippendorff's alpha)",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "70B Llama-3",
+  "type": "Tool",
+  "quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87",
+  "id": "70b-llama-3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "GPT-4 Turbo",
+  "type": "Tool",
+  "quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87",
+  "id": "gpt-4-turbo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "Llama-3 8B",
+  "type": "Tool",
+  "quote": "the small Llama-3 8B scored 0.59 despite raw percent agreement well above 80%",
+  "id": "llama3-8b",
+  "how": "auto-merge string=0.95 cos=0.95"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "Microsoft Learn",
+  "type": "Paper",
+  "quote": "Microsoft Learn suggests 50 to 100 expert-labelled interactions with a kappa above 0.7 treated as good agreement",
+  "id": "microsoft-learn",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+  "kind": "source-note",
+  "surface": "Judging the Judges",
+  "type": "Paper",
+  "quote": "The ACL 2025 Judging the Judges paper compared thirteen judges against humans",
+  "id": "judging-the-judges",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",

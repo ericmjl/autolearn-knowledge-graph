@@ -1,0 +1,147 @@
+{
+ "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9763b41e17685908",
+ "extracted_at": "2026-12-10T16:15:36-05:00",
+ "prompt_tokens": 1388,
+ "completion_tokens": 5743,
+ "reasoning_tokens": 4669,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 117.0,
+ "completion_tokens_all": 5743,
+ "entities": [
+  {
+   "name": "re-validation",
+   "type": "Concept",
+   "quote": "Re-validation of a claim-level judge is event-driven, not calendar-driven."
+  },
+  {
+   "name": "claim-level judge",
+   "type": "Concept",
+   "quote": "Re-validation of a claim-level judge is event-driven, not calendar-driven."
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "GPT-4 fell from 84% to 51% accuracy on prime-number identification across three months of the same model name"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "GPT-4 fell from 84% to 51% accuracy on prime-number identification across three months of the same model name"
+  },
+  {
+   "name": "production traces",
+   "type": "Dataset",
+   "quote": "error analysis on production traces runs at least every few weeks (100 traces, continued until new traces stop revealing new failure modes)"
+  },
+  {
+   "name": "error-analysis pass",
+   "type": "Method",
+   "quote": "The triggers are a version or prompt change, a silent provider update, and the recurring error-analysis pass over production traces"
+  },
+  {
+   "name": "validation set",
+   "type": "Dataset",
+   "quote": "the validation set is sized per failure mode (about 100 examples each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates."
+  },
+  {
+   "name": "chance-corrected metric",
+   "type": "Metric",
+   "quote": "the validation set is sized per failure mode (about 100 examples each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates."
+  },
+  {
+   "name": "version check",
+   "type": "Method",
+   "quote": "Freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check."
+  },
+  {
+   "name": "human-labelled set",
+   "type": "Dataset",
+   "quote": "re-check the human-labelled set before the new scores count"
+  },
+  {
+   "name": "re-check",
+   "type": "Concept",
+   "quote": "Freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check."
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "GPT-4 fell from 84% to 51% accuracy on prime-number identification across three months of the same model name",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-4 accuracy fell from 84% to 51%, i.e. measured by accuracy."
+  },
+  {
+   "source": "error-analysis pass",
+   "relation": "uses",
+   "target": "production traces",
+   "quote": "The triggers are a version or prompt change, a silent provider update, and the recurring error-analysis pass over production traces",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes the error-analysis pass as running over production traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "validation set",
+   "relation": "measured_by",
+   "target": "chance-corrected metric",
+   "quote": "the validation set is sized per failure mode (about 100 examples each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the validation set is scored with a chance-corrected metric."
+  },
+  {
+   "source": "re-check",
+   "relation": "depends_on",
+   "target": "version check",
+   "quote": "Freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties the re-check to version-check triggers/upgrades."
+  },
+  {
+   "source": "re-check",
+   "relation": "uses",
+   "target": "human-labelled set",
+   "quote": "re-check the human-labelled set before the new scores count",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to re-check the human-labelled set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "calendar",
+    "type": "Concept",
+    "quote": "Re-validation of a claim-level judge is event-driven, not calendar-driven."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "re-validation",
+    "relation": "contrasts_with",
+    "target": "calendar",
+    "quote": "Re-validation of a claim-level judge is event-driven, not calendar-driven."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

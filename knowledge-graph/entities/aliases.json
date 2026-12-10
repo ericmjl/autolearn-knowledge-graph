@@ -3626,7 +3626,9 @@
   "claim-level-judges": {
    "name": "claim-level judges",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "claim-level judge"
+   ],
    "status": "auto"
   },
   "one-time-calibration": {
@@ -29847,7 +29849,9 @@
   "human-labeled-set": {
    "name": "human-labeled set",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "human-labelled set"
+   ],
    "status": "auto"
   },
   "production-gate": {
@@ -34175,7 +34179,9 @@
   "llama3-8b": {
    "name": "Llama3-8B",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Llama-3 8B"
+   ],
    "status": "auto"
   },
   "llm-activations": {
@@ -34193,6 +34199,72 @@
   "self-rag": {
    "name": "SELF-RAG",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-validation": {
+   "name": "re-validation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-analysis-pass": {
+   "name": "error-analysis pass",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "validation-set": {
+   "name": "validation set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chance-corrected-metric": {
+   "name": "chance-corrected metric",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "version-check": {
+   "name": "version check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-check": {
+   "name": "re-check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scott-s-pi": {
+   "name": "Scott's pi",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "70b-llama-3": {
+   "name": "70B Llama-3",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-4-turbo": {
+   "name": "GPT-4 Turbo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "microsoft-learn": {
+   "name": "Microsoft Learn",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judging-the-judges": {
+   "name": "Judging the Judges",
+   "type": "Paper",
    "aliases": [],
    "status": "auto"
   }
@@ -49390,6 +49462,96 @@
    "string": 0.8,
    "cosine": 0.74,
    "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-validation",
+   "b": "re-validation loop",
+   "b_id": "re-validation-loop",
+   "string": 0.839,
+   "cosine": 0.908,
+   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "error-analysis pass",
+   "b": "error analysis",
+   "b_id": "error-analysis",
+   "string": 0.812,
+   "cosine": 0.899,
+   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "validation set",
+   "b": "calibration set",
+   "b_id": "calibration-set",
+   "string": 0.828,
+   "cosine": 0.792,
+   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chance-corrected metric",
+   "b": "chance-corrected agreement",
+   "b_id": "chance-corrected-agreement",
+   "string": 0.816,
+   "cosine": 0.862,
+   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "version check",
+   "b": "regression check",
+   "b_id": "regression-check",
+   "string": 0.828,
+   "cosine": 0.781,
+   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-check",
+   "b": "PR checks",
+   "b_id": "pr-checks",
+   "string": 0.875,
+   "cosine": 0.768,
+   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Scott's pi",
+   "b": "Scott's π",
+   "b_id": "scott-s-π",
+   "string": 0.842,
+   "cosine": 0.924,
+   "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "70B Llama-3",
+   "b": "Llama-3",
+   "b_id": "llama-3",
+   "string": 0.778,
+   "cosine": 0.863,
+   "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT-4 Turbo",
+   "b": "GPT-3.5 Turbo",
+   "b_id": "gpt-3.5-turbo",
+   "string": 0.833,
+   "cosine": 0.905,
+   "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

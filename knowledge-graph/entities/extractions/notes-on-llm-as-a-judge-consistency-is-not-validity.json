@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8eb6572ae15d9ade",
+ "extracted_at": "2026-12-10T16:15:42-05:00",
+ "prompt_tokens": 1895,
+ "completion_tokens": 6230,
+ "reasoning_tokens": 5049,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 123.6,
+ "completion_tokens_all": 6230,
+ "entities": [
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Concept",
+   "quote": "Notes on: LLM-as-a-Judge: Consistency Is Not Validity"
+  },
+  {
+   "name": "Krippendorff's alpha",
+   "type": "Metric",
+   "quote": "Qwen 3 8B reproduced its scores almost perfectly (test-retest reliability 0.992, Krippendorff's alpha)"
+  },
+  {
+   "name": "Scott's pi",
+   "type": "Metric",
+   "quote": "two humans agreed at a chance-corrected level of 0.96 (Scott's pi)"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "Microsoft Learn suggests 50 to 100 expert-labelled interactions with a kappa above 0.7 treated as good agreement"
+  },
+  {
+   "name": "Qwen 3 8B",
+   "type": "Tool",
+   "quote": "Qwen 3 8B reproduced its scores almost perfectly (test-retest reliability 0.992, Krippendorff's alpha)"
+  },
+  {
+   "name": "70B Llama-3",
+   "type": "Tool",
+   "quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87"
+  },
+  {
+   "name": "GPT-4 Turbo",
+   "type": "Tool",
+   "quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87"
+  },
+  {
+   "name": "Llama-3 8B",
+   "type": "Tool",
+   "quote": "the small Llama-3 8B scored 0.59 despite raw percent agreement well above 80%"
+  },
+  {
+   "name": "Microsoft Learn",
+   "type": "Paper",
+   "quote": "Microsoft Learn suggests 50 to 100 expert-labelled interactions with a kappa above 0.7 treated as good agreement"
+  },
+  {
+   "name": "Judging the Judges",
+   "type": "Paper",
+   "quote": "The ACL 2025 Judging the Judges paper compared thirteen judges against humans"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen 3 8B",
+   "relation": "measured_by",
+   "target": "Krippendorff's alpha",
+   "quote": "Qwen 3 8B reproduced its scores almost perfectly (test-retest reliability 0.992, Krippendorff's alpha)",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Qwen 3 8B test-retest reliability 0.992 as Krippendorff's alpha."
+  },
+  {
+   "source": "70B Llama-3",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "quote": "two humans agreed at a chance-corrected level of 0.96 (Scott's pi), 70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87",
+   "verifier": "supported",
+   "verifier_reason": "Quote places 70B Llama-3's 0.88 in the Scott's pi comparison."
+  },
+  {
+   "source": "GPT-4 Turbo",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "quote": "two humans agreed at a chance-corrected level of 0.96 (Scott's pi), 70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87",
+   "verifier": "supported",
+   "verifier_reason": "Quote places GPT-4 Turbo's 0.87 in the Scott's pi comparison."
+  },
+  {
+   "source": "Llama-3 8B",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "quote": "two humans agreed at a chance-corrected level of 0.96 (Scott's pi), 70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87, while the small Llama-3 8B scored 0.59 despite raw percent agreement well above 80%",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives small Llama-3 8B score 0.59 in the same Scott's pi context."
+  },
+  {
+   "source": "70B Llama-3",
+   "relation": "contrasts_with",
+   "target": "Llama-3 8B",
+   "quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87, while the small Llama-3 8B scored 0.59",
+   "verifier": "supported",
+   "verifier_reason": "“while” contrasts 70B Llama-3 with small Llama-3 8B."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Judging the Judges",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "quote": "The ACL 2025 Judging the Judges paper compared thirteen judges against humans: two humans agreed at a chance-corrected level of 0.96 (Scott's pi)",
+   "verifier": "co_mention",
+   "verifier_reason": "Paper reports Scott's pi agreement; it is not itself measured by it."
+  },
+  {
+   "source": "Microsoft Learn",
+   "relation": "uses",
+   "target": "kappa",
+   "quote": "Microsoft Learn suggests 50 to 100 expert-labelled interactions with a kappa above 0.7 treated as good agreement",
+   "verifier": "supported",
+   "verifier_reason": "Microsoft Learn suggests kappa above 0.7 as good agreement.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

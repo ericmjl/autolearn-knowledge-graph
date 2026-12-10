@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1274,
+ "completion_tokens": 1406,
+ "reasoning_tokens": 1076,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.2,
+ "completion_tokens_all": 1406,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen 3 8B",
+   "relation": "measured_by",
+   "target": "Krippendorff's alpha",
+   "verdict": "supported",
+   "reason": "Quote gives Qwen 3 8B test-retest reliability 0.992 as Krippendorff's alpha."
+  },
+  {
+   "id": 1,
+   "source": "70B Llama-3",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "verdict": "supported",
+   "reason": "Quote places 70B Llama-3's 0.88 in the Scott's pi comparison."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4 Turbo",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "verdict": "supported",
+   "reason": "Quote places GPT-4 Turbo's 0.87 in the Scott's pi comparison."
+  },
+  {
+   "id": 3,
+   "source": "Llama-3 8B",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "verdict": "supported",
+   "reason": "Quote gives small Llama-3 8B score 0.59 in the same Scott's pi context."
+  },
+  {
+   "id": 4,
+   "source": "Judging the Judges",
+   "relation": "measured_by",
+   "target": "Scott's pi",
+   "verdict": "co_mention",
+   "reason": "Paper reports Scott's pi agreement; it is not itself measured by it."
+  },
+  {
+   "id": 5,
+   "source": "Microsoft Learn",
+   "relation": "uses",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Microsoft Learn suggests kappa above 0.7 as good agreement."
+  },
+  {
+   "id": 6,
+   "source": "70B Llama-3",
+   "relation": "contrasts_with",
+   "target": "Llama-3 8B",
+   "verdict": "supported",
+   "reason": "“while” contrasts 70B Llama-3 with small Llama-3 8B."
+  }
+ ]
+}

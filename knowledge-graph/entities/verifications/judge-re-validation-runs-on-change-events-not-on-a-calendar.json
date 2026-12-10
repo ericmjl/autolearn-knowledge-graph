@@ -1,0 +1,54 @@
+{
+ "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1041,
+ "completion_tokens": 864,
+ "reasoning_tokens": 651,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.3,
+ "completion_tokens_all": 864,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states GPT-4 accuracy fell from 84% to 51%, i.e. measured by accuracy."
+  },
+  {
+   "id": 1,
+   "source": "error-analysis pass",
+   "relation": "uses",
+   "target": "production traces",
+   "verdict": "supported",
+   "reason": "Quote describes the error-analysis pass as running over production traces."
+  },
+  {
+   "id": 2,
+   "source": "validation set",
+   "relation": "measured_by",
+   "target": "chance-corrected metric",
+   "verdict": "supported",
+   "reason": "Quote says the validation set is scored with a chance-corrected metric."
+  },
+  {
+   "id": 3,
+   "source": "re-check",
+   "relation": "depends_on",
+   "target": "version check",
+   "verdict": "supported",
+   "reason": "Quote ties the re-check to version-check triggers/upgrades."
+  },
+  {
+   "id": 4,
+   "source": "re-check",
+   "relation": "uses",
+   "target": "human-labelled set",
+   "verdict": "supported",
+   "reason": "Quote says to re-check the human-labelled set."
+  }
+ ]
+}
