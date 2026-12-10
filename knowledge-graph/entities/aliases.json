@@ -8152,7 +8152,8 @@
    "name": "evals",
    "type": "Method",
    "aliases": [
-    "eval"
+    "eval",
+    "eval pipeline"
    ],
    "status": "auto"
   },
@@ -29062,7 +29063,9 @@
   "drift-alarm": {
    "name": "drift alarm",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Drift alarms"
+   ],
    "status": "auto"
   },
   "your-gold-eval-set-has-drifted": {
@@ -32898,6 +32901,138 @@
   "unit-test-feedback": {
    "name": "unit test feedback",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-recalibration": {
+   "name": "Judge recalibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-vs-gold-agreement": {
+   "name": "judge-vs-gold agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prometheus-2": {
+   "name": "Prometheus 2",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meta-evaluation-collapse": {
+   "name": "meta-evaluation collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-model-regressions": {
+   "name": "judge-model regressions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-rollback": {
+   "name": "pinned rollback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-calibration-meta-evaluation": {
+   "name": "Judge Calibration & Meta-Evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monthly-recalibration-cadence": {
+   "name": "monthly recalibration cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "score-vs-complaints-divergence": {
+   "name": "score-vs-complaints divergence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-rollback-configuration": {
+   "name": "pinned rollback configuration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-commitments": {
+   "name": "five commitments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operating-floor": {
+   "name": "Operating floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "class-balanced-accuracy": {
+   "name": "Class-balanced accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-gold-set": {
+   "name": "Human gold set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-recalibration": {
+   "name": "Weekly recalibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-judge-pipeline": {
+   "name": "two-judge pipeline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frontier-model-judge": {
+   "name": "frontier-model judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agreement-below-floor": {
+   "name": "Agreement-below-floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "score-drift-against-complaints": {
+   "name": "Score-drift-against-complaints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubriceval": {
+   "name": "RubricEval",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-judge-configuration": {
+   "name": "pinned judge configuration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "known-preference-pairs": {
+   "name": "known preference pairs",
+   "type": "Dataset",
    "aliases": [],
    "status": "auto"
   }
@@ -47325,6 +47460,86 @@
    "string": 0.791,
    "cosine": 0.922,
    "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Judge recalibration",
+   "b": "judge calibration",
+   "b_id": "judge-calibration",
+   "string": 0.944,
+   "cosine": 0.845,
+   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-vs-gold agreement",
+   "b": "judge-vs-anchor disagreement",
+   "b_id": "judge-vs-anchor-disagreement",
+   "string": 0.784,
+   "cosine": 0.788,
+   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "meta-evaluation collapse",
+   "b": "Meta-evaluation",
+   "b_id": "meta-evaluation",
+   "string": 0.769,
+   "cosine": 0.856,
+   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "monthly recalibration cadence",
+   "b": "calibration cadence",
+   "b_id": "calibration-cadence",
+   "string": 0.792,
+   "cosine": 0.825,
+   "note": "notes-on-judge-calibration-meta-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pinned rollback configuration",
+   "b": "pinned rollback",
+   "b_id": "pinned-rollback",
+   "string": 0.682,
+   "cosine": 0.921,
+   "note": "notes-on-judge-calibration-meta-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Human gold set",
+   "b": "human-labeled set",
+   "b_id": "human-labeled-set",
+   "string": 0.774,
+   "cosine": 0.756,
+   "note": "notes-on-judge-calibration-meta-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Weekly recalibration",
+   "b": "recalibration",
+   "b_id": "recalibration",
+   "string": 0.788,
+   "cosine": 0.901,
+   "note": "notes-on-judge-calibration-meta-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pinned judge configuration",
+   "b": "pinned rollback configuration",
+   "b_id": "pinned-rollback-configuration",
+   "string": 0.764,
+   "cosine": 0.758,
+   "note": "notes-on-judge-calibration-meta-evaluation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

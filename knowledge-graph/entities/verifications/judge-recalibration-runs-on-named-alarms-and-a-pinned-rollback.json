@@ -1,0 +1,38 @@
+{
+ "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 949,
+ "completion_tokens": 523,
+ "reasoning_tokens": 380,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.7,
+ "completion_tokens_all": 523,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge-vs-gold agreement",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "verdict": "wrong_type",
+   "reason": "Quote says agreement is measured with Cohen's kappa, not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "meta-evaluation collapse",
+   "relation": "contrasts_with",
+   "target": "judge-model regressions",
+   "verdict": "supported",
+   "reason": "Quote contrasts judge-model regressions with meta-evaluation collapse via \"while\"."
+  },
+  {
+   "id": 2,
+   "source": "Judge recalibration",
+   "relation": "uses",
+   "target": "pinned rollback",
+   "verdict": "supported",
+   "reason": "Quote says Judge recalibration runs on named alarms and a pinned rollback."
+  }
+ ]
+}

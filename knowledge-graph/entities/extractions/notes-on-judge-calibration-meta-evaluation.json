@@ -1,0 +1,299 @@
+{
+ "note": "notes-on-judge-calibration-meta-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "d7a8953c87fc95c5",
+ "extracted_at": "2026-12-09T23:42:40-05:00",
+ "seconds": 1097.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 12977,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Judge Calibration & Meta-Evaluation",
+   "type": "Concept",
+   "quote": "Notes on: Judge Calibration & Meta-Evaluation"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "production discipline for LLM-as-judge evaluation"
+  },
+  {
+   "name": "meta-evaluation collapse",
+   "type": "Concept",
+   "quote": "meta-evaluation collapse, where the judge itself drifts while the scoreboard keeps producing plausible numbers"
+  },
+  {
+   "name": "gold set",
+   "type": "Concept",
+   "quote": "calibration against a versioned human-labeled gold set"
+  },
+  {
+   "name": "monthly recalibration cadence",
+   "type": "Concept",
+   "quote": "a monthly recalibration cadence"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "named alarms for judge drift"
+  },
+  {
+   "name": "score-vs-complaints divergence",
+   "type": "Concept",
+   "quote": "named alarms for judge drift and score-vs-complaints divergence"
+  },
+  {
+   "name": "pinned rollback configuration",
+   "type": "Concept",
+   "quote": "a pinned rollback configuration"
+  },
+  {
+   "name": "five commitments",
+   "type": "Concept",
+   "quote": "the gold set, the floor, the cadence, the alarms, and the separation of owners are the five commitments"
+  },
+  {
+   "name": "eval pipeline",
+   "type": "Concept",
+   "quote": "every eval pipeline must instrument against"
+  },
+  {
+   "name": "Operating floor",
+   "type": "Concept",
+   "quote": "The operating floor is 85-90% agreement with a human gold set."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy."
+  },
+  {
+   "name": "Class-balanced accuracy",
+   "type": "Metric",
+   "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy."
+  },
+  {
+   "name": "Raw accuracy",
+   "type": "Metric",
+   "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy."
+  },
+  {
+   "name": "Human gold set",
+   "type": "Dataset",
+   "quote": "The operating floor is 85-90% agreement with a human gold set."
+  },
+  {
+   "name": "Weekly recalibration",
+   "type": "Method",
+   "quote": "A monthly cadence catches vendor-side model updates and prompt drift before they compound at roughly twelve rounds per year, and weekly recalibration costs four times as much for little benefit."
+  },
+  {
+   "name": "Drift alarms",
+   "type": "Concept",
+   "quote": "Recalibrate monthly, on a scheduled cadence, with an emergency trigger on drift alarms."
+  },
+  {
+   "name": "Position bias",
+   "type": "Concept",
+   "quote": "those are the items where a judge with hidden position bias looks fine on an all-agree set."
+  },
+  {
+   "name": "Noise floor",
+   "type": "Concept",
+   "quote": "Below 85%, the noise floor is too high to rank two systems separated by a couple of points"
+  },
+  {
+   "name": "two-judge pipeline",
+   "type": "Concept",
+   "quote": "A two-judge pipeline splits cheap drift monitoring from expensive diagnosis."
+  },
+  {
+   "name": "Prometheus 2",
+   "type": "Tool",
+   "quote": "A cheap Prometheus 2 judge (7B and 8x7B, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every production trace"
+  },
+  {
+   "name": "frontier-model judge",
+   "type": "Concept",
+   "quote": "while a frontier-model judge scores a stratified 5-10% sample for recalibration and gold-set extension"
+  },
+  {
+   "name": "Agreement-below-floor",
+   "type": "Concept",
+   "quote": "Agreement-below-floor: rolling seven-day judge-vs-gold agreement under 0.85 pages on-call and blocks any eval-gated deployment."
+  },
+  {
+   "name": "Score-drift-against-complaints",
+   "type": "Concept",
+   "quote": "Score-drift-against-complaints: a rolling 14-day window where the eval score trend and the user complaint trend diverge by more than 15% in either direction pages and opens a recalibration."
+  },
+  {
+   "name": "judge-vs-gold agreement",
+   "type": "Metric",
+   "quote": "rolling seven-day judge-vs-gold agreement under 0.85"
+  },
+  {
+   "name": "JudgeBench",
+   "type": "Tool",
+   "quote": "JudgeBench measures raw discriminative ability on known preference pairs"
+  },
+  {
+   "name": "RubricEval",
+   "type": "Tool",
+   "quote": "RubricEval gives per-dimension breakdowns"
+  },
+  {
+   "name": "pinned judge configuration",
+   "type": "Concept",
+   "quote": "Rollback targets a pinned judge configuration, not a status quo."
+  },
+  {
+   "name": "known preference pairs",
+   "type": "Dataset",
+   "quote": "JudgeBench measures raw discriminative ability on known preference pairs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gold set",
+   "relation": "part_of",
+   "target": "five commitments",
+   "quote": "the gold set, the floor, the cadence, the alarms, and the separation of owners are the five commitments that keep it from happening",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists the gold set among the five commitments."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "Raw accuracy",
+   "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says track Cohen's kappa, not raw accuracy."
+  },
+  {
+   "source": "Class-balanced accuracy",
+   "relation": "contrasts_with",
+   "target": "Raw accuracy",
+   "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says track class-balanced accuracy, not raw accuracy."
+  },
+  {
+   "source": "Operating floor",
+   "relation": "uses",
+   "target": "Human gold set",
+   "quote": "The operating floor is 85-90% agreement with a human gold set.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines the floor as agreement with a human gold set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "two-judge pipeline",
+   "relation": "uses",
+   "target": "Prometheus 2",
+   "quote": "A two-judge pipeline splits cheap drift monitoring from expensive diagnosis. A cheap Prometheus 2 judge (7B and 8x7B, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every production trace for the rolling dashboard",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a cheap Prometheus 2 judge scores every production trace.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "two-judge pipeline",
+   "relation": "uses",
+   "target": "frontier-model judge",
+   "quote": "A two-judge pipeline splits cheap drift monitoring from expensive diagnosis. A cheap Prometheus 2 judge (7B and 8x7B, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every production trace for the rolling dashboard, while a frontier-model judge scores a stratified 5-10% sample for recalibration and gold-set extension.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a frontier-model judge scores a stratified sample.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "JudgeBench",
+   "relation": "evaluated_on",
+   "target": "known preference pairs",
+   "quote": "JudgeBench measures raw discriminative ability on known preference pairs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says JudgeBench measures ability on known preference pairs."
+  },
+  {
+   "source": "Prometheus 2",
+   "relation": "contrasts_with",
+   "target": "frontier-model judge",
+   "quote": "A cheap Prometheus 2 judge (7B and 8x7B, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every production trace for the rolling dashboard, while a frontier-model judge scores a stratified 5-10% sample for recalibration and gold-set extension.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts cheap Prometheus 2 judge with frontier-model judge."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Monthly recalibration",
+    "type": "Method",
+    "quote": "Recalibrate monthly, on a scheduled cadence, with an emergency trigger on drift alarms."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "monthly recalibration cadence",
+    "relation": "part_of",
+    "target": "five commitments",
+    "quote": "the gold set, the floor, the cadence, the alarms, and the separation of owners are the five commitments that keep it from happening"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Monthly recalibration",
+    "relation": "contrasts_with",
+    "target": "Weekly recalibration",
+    "quote": "A monthly cadence catches vendor-side model updates and prompt drift before they compound at roughly twelve rounds per year, and weekly recalibration costs four times as much for little benefit."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Monthly recalibration",
+    "relation": "uses",
+    "target": "Drift alarms",
+    "quote": "Recalibrate monthly, on a scheduled cadence, with an emergency trigger on drift alarms."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 34,
+  "relations": 13
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Judge Calibration & Meta-Evaluation",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "quote": "Judge Calibration & Meta-Evaluation lays out the 2026 production discipline for LLM-as-judge evaluation",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions LLM-as-judge evaluation as the discipline's subject, not an active use."
+  },
+  {
+   "source": "Agreement-below-floor",
+   "relation": "uses",
+   "target": "judge-vs-gold agreement",
+   "quote": "Agreement-below-floor: rolling seven-day judge-vs-gold agreement under 0.85 pages on-call and blocks any eval-gated deployment.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote defines the condition via judge-vs-gold agreement metric, not active use.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

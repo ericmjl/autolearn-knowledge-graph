@@ -1,0 +1,107 @@
+{
+ "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "58ab125863c6cbae",
+ "extracted_at": "2026-12-09T23:32:39-05:00",
+ "prompt_tokens": 1466,
+ "completion_tokens": 2941,
+ "reasoning_tokens": 2253,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 500.3,
+ "completion_tokens_all": 14941,
+ "entities": [
+  {
+   "name": "Judge recalibration",
+   "type": "Concept",
+   "quote": "Judge recalibration runs on named alarms and a pinned rollback, not on meetings."
+  },
+  {
+   "name": "judge-vs-gold agreement",
+   "type": "Concept",
+   "quote": "A rolling seven-day window of judge-vs-gold agreement measured with Cohen's kappa below 0.85 pages on-call"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "A rolling seven-day window of judge-vs-gold agreement measured with Cohen's kappa below 0.85 pages on-call"
+  },
+  {
+   "name": "Prometheus 2",
+   "type": "Tool",
+   "quote": "a cheap judge (Prometheus 2 class, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every trace"
+  },
+  {
+   "name": "meta-evaluation collapse",
+   "type": "Concept",
+   "quote": "the divergence alarm catches meta-evaluation collapse, where judge and gold set drift together"
+  },
+  {
+   "name": "judge-model regressions",
+   "type": "Concept",
+   "quote": "the kappa floor catches classical judge-model regressions"
+  },
+  {
+   "name": "pinned rollback",
+   "type": "Concept",
+   "quote": "both alarms carry a pinned rollback target"
+  },
+  {
+   "name": "gold set",
+   "type": "Dataset",
+   "quote": "a versioned gold set of 100-300 items per rubric dimension"
+  }
+ ],
+ "relations": [
+  {
+   "source": "meta-evaluation collapse",
+   "relation": "contrasts_with",
+   "target": "judge-model regressions",
+   "quote": "the kappa floor catches classical judge-model regressions, while the divergence alarm catches meta-evaluation collapse",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts judge-model regressions with meta-evaluation collapse via \"while\"."
+  },
+  {
+   "source": "Judge recalibration",
+   "relation": "uses",
+   "target": "pinned rollback",
+   "quote": "Judge recalibration runs on named alarms and a pinned rollback, not on meetings.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Judge recalibration runs on named alarms and a pinned rollback.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Prometheus 2",
+    "relation": "uses",
+    "target": "gold set",
+    "quote": "a cheap judge (Prometheus 2 class, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every trace"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judge-vs-gold agreement",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "quote": "A rolling seven-day window of judge-vs-gold agreement measured with Cohen's kappa below 0.85 pages on-call",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says agreement is measured with Cohen's kappa, not that it uses it.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

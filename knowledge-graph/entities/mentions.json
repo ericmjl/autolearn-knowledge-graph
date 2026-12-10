@@ -780,7 +780,7 @@
   "type": "Concept",
   "quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split.",
   "id": "held-out-gain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
@@ -789,7 +789,7 @@
   "type": "Concept",
   "quote": "A held-out gain only earns trust once the evolved harness clears a matched-budget test-time scaling baseline on the same split.",
   "id": "matched-budget-test-time-scaling-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
@@ -852,7 +852,7 @@
   "type": "Concept",
   "quote": "the regret audit places the judge at a 50.0% harness",
   "id": "regret-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
@@ -17331,6 +17331,78 @@
   "type": "Tool",
   "quote": "Wire production traffic into an Evaluation API so recent queries are scored continuously",
   "id": "evaluation-api",
+  "how": "alias"
+ },
+ {
+  "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+  "kind": "evergreen",
+  "surface": "Judge recalibration",
+  "type": "Concept",
+  "quote": "Judge recalibration runs on named alarms and a pinned rollback, not on meetings.",
+  "id": "judge-recalibration",
+  "how": "new"
+ },
+ {
+  "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+  "kind": "evergreen",
+  "surface": "judge-vs-gold agreement",
+  "type": "Concept",
+  "quote": "A rolling seven-day window of judge-vs-gold agreement measured with Cohen's kappa below 0.85 pages on-call",
+  "id": "judge-vs-gold-agreement",
+  "how": "new"
+ },
+ {
+  "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "A rolling seven-day window of judge-vs-gold agreement measured with Cohen's kappa below 0.85 pages on-call",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+  "kind": "evergreen",
+  "surface": "Prometheus 2",
+  "type": "Tool",
+  "quote": "a cheap judge (Prometheus 2 class, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every trace",
+  "id": "prometheus-2",
+  "how": "new"
+ },
+ {
+  "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+  "kind": "evergreen",
+  "surface": "meta-evaluation collapse",
+  "type": "Concept",
+  "quote": "the divergence alarm catches meta-evaluation collapse, where judge and gold set drift together",
+  "id": "meta-evaluation-collapse",
+  "how": "new"
+ },
+ {
+  "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+  "kind": "evergreen",
+  "surface": "judge-model regressions",
+  "type": "Concept",
+  "quote": "the kappa floor catches classical judge-model regressions",
+  "id": "judge-model-regressions",
+  "how": "new"
+ },
+ {
+  "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+  "kind": "evergreen",
+  "surface": "pinned rollback",
+  "type": "Concept",
+  "quote": "both alarms carry a pinned rollback target",
+  "id": "pinned-rollback",
+  "how": "new"
+ },
+ {
+  "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+  "kind": "evergreen",
+  "surface": "gold set",
+  "type": "Dataset",
+  "quote": "a versioned gold set of 100-300 items per rubric dimension",
+  "id": "gold-set",
   "how": "alias"
  },
  {
@@ -39582,6 +39654,267 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Judge Calibration & Meta-Evaluation",
+  "type": "Concept",
+  "quote": "Notes on: Judge Calibration & Meta-Evaluation",
+  "id": "judge-calibration-meta-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "production discipline for LLM-as-judge evaluation",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "meta-evaluation collapse",
+  "type": "Concept",
+  "quote": "meta-evaluation collapse, where the judge itself drifts while the scoreboard keeps producing plausible numbers",
+  "id": "meta-evaluation-collapse",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "gold set",
+  "type": "Concept",
+  "quote": "calibration against a versioned human-labeled gold set",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "monthly recalibration cadence",
+  "type": "Concept",
+  "quote": "a monthly recalibration cadence",
+  "id": "monthly-recalibration-cadence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "named alarms for judge drift",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "score-vs-complaints divergence",
+  "type": "Concept",
+  "quote": "named alarms for judge drift and score-vs-complaints divergence",
+  "id": "score-vs-complaints-divergence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "pinned rollback configuration",
+  "type": "Concept",
+  "quote": "a pinned rollback configuration",
+  "id": "pinned-rollback-configuration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "five commitments",
+  "type": "Concept",
+  "quote": "the gold set, the floor, the cadence, the alarms, and the separation of owners are the five commitments",
+  "id": "five-commitments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "eval pipeline",
+  "type": "Concept",
+  "quote": "every eval pipeline must instrument against",
+  "id": "evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Operating floor",
+  "type": "Concept",
+  "quote": "The operating floor is 85-90% agreement with a human gold set.",
+  "id": "operating-floor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy.",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Class-balanced accuracy",
+  "type": "Metric",
+  "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy.",
+  "id": "class-balanced-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Raw accuracy",
+  "type": "Metric",
+  "quote": "Track Cohen's kappa or class-balanced accuracy, not raw accuracy.",
+  "id": "raw-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Human gold set",
+  "type": "Dataset",
+  "quote": "The operating floor is 85-90% agreement with a human gold set.",
+  "id": "human-gold-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Weekly recalibration",
+  "type": "Method",
+  "quote": "A monthly cadence catches vendor-side model updates and prompt drift before they compound at roughly twelve rounds per year, and weekly recalibration costs four times as much for little benefit.",
+  "id": "weekly-recalibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Drift alarms",
+  "type": "Concept",
+  "quote": "Recalibrate monthly, on a scheduled cadence, with an emergency trigger on drift alarms.",
+  "id": "drift-alarm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Position bias",
+  "type": "Concept",
+  "quote": "those are the items where a judge with hidden position bias looks fine on an all-agree set.",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Noise floor",
+  "type": "Concept",
+  "quote": "Below 85%, the noise floor is too high to rank two systems separated by a couple of points",
+  "id": "noise-floor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "two-judge pipeline",
+  "type": "Concept",
+  "quote": "A two-judge pipeline splits cheap drift monitoring from expensive diagnosis.",
+  "id": "two-judge-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Prometheus 2",
+  "type": "Tool",
+  "quote": "A cheap Prometheus 2 judge (7B and 8x7B, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every production trace",
+  "id": "prometheus-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "frontier-model judge",
+  "type": "Concept",
+  "quote": "while a frontier-model judge scores a stratified 5-10% sample for recalibration and gold-set extension",
+  "id": "frontier-model-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Agreement-below-floor",
+  "type": "Concept",
+  "quote": "Agreement-below-floor: rolling seven-day judge-vs-gold agreement under 0.85 pages on-call and blocks any eval-gated deployment.",
+  "id": "agreement-below-floor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "Score-drift-against-complaints",
+  "type": "Concept",
+  "quote": "Score-drift-against-complaints: a rolling 14-day window where the eval score trend and the user complaint trend diverge by more than 15% in either direction pages and opens a recalibration.",
+  "id": "score-drift-against-complaints",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "judge-vs-gold agreement",
+  "type": "Metric",
+  "quote": "rolling seven-day judge-vs-gold agreement under 0.85",
+  "id": "judge-vs-gold-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "JudgeBench",
+  "type": "Tool",
+  "quote": "JudgeBench measures raw discriminative ability on known preference pairs",
+  "id": "judgebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "RubricEval",
+  "type": "Tool",
+  "quote": "RubricEval gives per-dimension breakdowns",
+  "id": "rubriceval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "pinned judge configuration",
+  "type": "Concept",
+  "quote": "Rollback targets a pinned judge configuration, not a status quo.",
+  "id": "pinned-judge-configuration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-judge-calibration-meta-evaluation",
+  "kind": "source-note",
+  "surface": "known preference pairs",
+  "type": "Dataset",
+  "quote": "JudgeBench measures raw discriminative ability on known preference pairs",
+  "id": "known-preference-pairs",
+  "how": "new"
+ },
+ {
   "note": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
   "kind": "source-note",
   "surface": "Andrew Ng",
@@ -46770,7 +47103,7 @@
   "type": "Paper",
   "quote": "Notes on: Paper page - Rethinking the Evaluation of Harness Evolution for Agents",
   "id": "rethinking-the-evaluation-of-harness-evolution-for-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
@@ -46806,7 +47139,7 @@
   "type": "Method",
   "quote": "On Terminal-Bench 2.1, automatic harness evolution does not consistently outperform simple test-time scaling methods",
   "id": "automatic-harness-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
@@ -46815,7 +47148,7 @@
   "type": "Method",
   "quote": "the evolved harness does not consistently beat simple test-time scaling baselines",
   "id": "test-time-scaling-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
@@ -46824,7 +47157,7 @@
   "type": "Concept",
   "quote": "automatic harness evolution does not consistently outperform simple test-time scaling methods, either with or without unit test feedback",
   "id": "unit-test-feedback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",

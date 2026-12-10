@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-judge-calibration-meta-evaluation",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1366,
+ "completion_tokens": 1297,
+ "reasoning_tokens": 900,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 41.0,
+ "completion_tokens_all": 1297,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Judge Calibration & Meta-Evaluation",
+   "relation": "uses",
+   "target": "LLM-as-judge",
+   "verdict": "co_mention",
+   "reason": "Quote mentions LLM-as-judge evaluation as the discipline's subject, not an active use."
+  },
+  {
+   "id": 1,
+   "source": "gold set",
+   "relation": "part_of",
+   "target": "five commitments",
+   "verdict": "supported",
+   "reason": "Quote lists the gold set among the five commitments."
+  },
+  {
+   "id": 2,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "Raw accuracy",
+   "verdict": "supported",
+   "reason": "Quote says track Cohen's kappa, not raw accuracy."
+  },
+  {
+   "id": 3,
+   "source": "Class-balanced accuracy",
+   "relation": "contrasts_with",
+   "target": "Raw accuracy",
+   "verdict": "supported",
+   "reason": "Quote says track class-balanced accuracy, not raw accuracy."
+  },
+  {
+   "id": 4,
+   "source": "Operating floor",
+   "relation": "uses",
+   "target": "Human gold set",
+   "verdict": "supported",
+   "reason": "Quote defines the floor as agreement with a human gold set."
+  },
+  {
+   "id": 5,
+   "source": "two-judge pipeline",
+   "relation": "uses",
+   "target": "Prometheus 2",
+   "verdict": "supported",
+   "reason": "Quote says a cheap Prometheus 2 judge scores every production trace."
+  },
+  {
+   "id": 6,
+   "source": "two-judge pipeline",
+   "relation": "uses",
+   "target": "frontier-model judge",
+   "verdict": "supported",
+   "reason": "Quote says a frontier-model judge scores a stratified sample."
+  },
+  {
+   "id": 7,
+   "source": "Agreement-below-floor",
+   "relation": "uses",
+   "target": "judge-vs-gold agreement",
+   "verdict": "co_mention",
+   "reason": "Quote defines the condition via judge-vs-gold agreement metric, not active use."
+  },
+  {
+   "id": 8,
+   "source": "JudgeBench",
+   "relation": "evaluated_on",
+   "target": "known preference pairs",
+   "verdict": "supported",
+   "reason": "Quote says JudgeBench measures ability on known preference pairs."
+  },
+  {
+   "id": 9,
+   "source": "Prometheus 2",
+   "relation": "contrasts_with",
+   "target": "frontier-model judge",
+   "verdict": "supported",
+   "reason": "Quote contrasts cheap Prometheus 2 judge with frontier-model judge."
+  }
+ ]
+}
