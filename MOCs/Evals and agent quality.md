@@ -179,6 +179,7 @@
 - [[notes-on-judge-calibration-meta-evaluation|Judge Calibration & Meta-Evaluation]]
 - [[notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements|FeatureLoop: Benchmarking Coding Agents under Evolving Requirements]]
 - [[notes-on-calibrating-llm-judges-to-business-value-cimo-labs|Calibrating LLM Judges to Business Value | CIMO Labs]]
+- [[notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship|LLM as a Judge Fails When the Rubric Can Drift · Selfship]]
 
 ## Notes
 
@@ -377,6 +378,7 @@
 - [[judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback|Judge recalibration runs on named alarms and a pinned rollback]]
 - [[executable-artifacts-need-cumulative-executable-checks-not-byte-comparison|Executable artifacts need cumulative executable checks, not byte comparison]]
 - [[a-standing-calibration-needs-a-weekly-transportability-audit|A standing calibration needs a weekly transportability audit]]
+- [[fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest|Fresh human labels and kappa keep a calibrated judge honest]]
 
 ## Open questions
 

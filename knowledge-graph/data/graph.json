@@ -23841,6 +23841,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-standing-calibration-needs-a-weekly-transportability-audit.md"
+    },
+    {
+      "id": "raw-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+      "type": "RawArticle",
+      "label": "LLM as a Judge Fails When the Rubric Can Drift \u00b7 Selfship",
+      "title": "LLM as a Judge Fails When the Rubric Can Drift \u00b7 Selfship",
+      "url": "https://selfship.ai/blog/llm-as-a-judge/",
+      "hash_sha256": "a04d642ed04890af",
+      "fetched_at": "2026-12-10T09:02:42Z",
+      "fetch_status": "ok",
+      "domain": "selfship.ai",
+      "path": "raw/llm-as-a-judge-fails-when-the-rubric-can-drift-selfship.md",
+      "created_at": "2026-12-10T09:18:51Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+      "type": "SourceNote",
+      "label": "Notes on: LLM as a Judge Fails When the Rubric Can Drift \u00b7 Selfship",
+      "title": "Notes on: LLM as a Judge Fails When the Rubric Can Drift \u00b7 Selfship",
+      "raw": "llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+      "url": "https://selfship.ai/blog/llm-as-a-judge/",
+      "created_at": "2026-12-10T09:03:32Z",
+      "updated_at": "2026-12-10T09:03:32Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship.md"
+    },
+    {
+      "id": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+      "type": "EvergreenNote",
+      "label": "Fresh human labels and kappa keep a calibrated judge honest",
+      "title": "Fresh human labels and kappa keep a calibrated judge honest",
+      "slug": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+      "inputs": [
+        "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+        "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument"
+      ],
+      "provenance_urls": [
+        "https://selfship.ai/blog/llm-as-a-judge/",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-10T09:15:37Z",
+      "updated_at": "2026-12-10T09:15:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest.md"
     }
   ],
   "edges": [
@@ -36085,6 +36134,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+      "target": "raw-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails",
       "target": "raw-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails"
     },
@@ -39599,6 +39653,16 @@
       "target": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
       "why": "B independently evidences A's claim that split boundaries impose real costs: added boundaries degrade inter-agent coherence, reinforcing that work fitting in one context window should avoid graph handoffs.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+      "target": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+      "target": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument"
     },
     {
       "type": "SYNTHESIZES",
