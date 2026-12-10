@@ -181,6 +181,7 @@
 - [[notes-on-calibrating-llm-judges-to-business-value-cimo-labs|Calibrating LLM Judges to Business Value | CIMO Labs]]
 - [[notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship|LLM as a Judge Fails When the Rubric Can Drift · Selfship]]
 - [[notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability|Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability]]
+- [[notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest|Golden Eval Datasets Rot: How to Keep Yours Honest]]
 
 ## Notes
 
@@ -381,6 +382,7 @@
 - [[a-standing-calibration-needs-a-weekly-transportability-audit|A standing calibration needs a weekly transportability audit]]
 - [[fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest|Fresh human labels and kappa keep a calibrated judge honest]]
 - [[monitorability-is-a-trainable-attribute-of-a-policy|Monitorability is a trainable attribute of a policy]]
+- [[a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes|A partitioned golden set keeps pass rates comparable across refreshes]]
 
 ## Open questions
 

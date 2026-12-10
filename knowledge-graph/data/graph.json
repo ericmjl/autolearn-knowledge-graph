@@ -24059,6 +24059,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/monitorability-is-a-trainable-attribute-of-a-policy.md"
+    },
+    {
+      "id": "raw-golden-eval-datasets-rot-how-to-keep-yours-honest",
+      "type": "RawArticle",
+      "label": "Golden Eval Datasets Rot: How to Keep Yours Honest",
+      "title": "Golden Eval Datasets Rot: How to Keep Yours Honest",
+      "url": "https://usqrd.com/insights/golden-eval-datasets-rot",
+      "hash_sha256": "50cdf9d48a4414d7",
+      "fetched_at": "2026-12-10T13:02:33Z",
+      "fetch_status": "ok",
+      "domain": "usqrd.com",
+      "path": "raw/golden-eval-datasets-rot-how-to-keep-yours-honest.md",
+      "created_at": "2026-12-10T13:13:49Z"
+    },
+    {
+      "id": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+      "type": "SourceNote",
+      "label": "Notes on: Golden Eval Datasets Rot: How to Keep Yours Honest",
+      "title": "Notes on: Golden Eval Datasets Rot: How to Keep Yours Honest",
+      "raw": "golden-eval-datasets-rot-how-to-keep-yours-honest",
+      "url": "https://usqrd.com/insights/golden-eval-datasets-rot",
+      "created_at": "2026-12-10T13:03:22Z",
+      "updated_at": "2026-12-10T13:03:22Z",
+      "path": "source-notes/notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest.md"
+    },
+    {
+      "id": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+      "type": "EvergreenNote",
+      "label": "A partitioned golden set keeps pass rates comparable across refreshes",
+      "title": "A partitioned golden set keeps pass rates comparable across refreshes",
+      "slug": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+      "inputs": [
+        "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+        "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases"
+      ],
+      "provenance_urls": [
+        "https://usqrd.com/insights/golden-eval-datasets-rot",
+        "https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-10T13:10:38Z",
+      "updated_at": "2026-12-10T13:10:38Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes.md"
     }
   ],
   "edges": [
@@ -35377,6 +35424,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -36135,6 +36210,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
       "target": "raw-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+      "target": "raw-golden-eval-datasets-rot-how-to-keep-yours-honest"
     },
     {
       "type": "SUMMARIZES",
@@ -37826,6 +37906,16 @@
       "target": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
       "why": "A builds on B\u2019s stratified-validation rule by adding the capture/attribution-only condition and the requirement that generalization numbers remain unverified until the capture and slice coverage are read.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+      "target": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
+      "target": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases"
     },
     {
       "type": "SYNTHESIZES",
@@ -43721,29 +43811,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
-      "target": "output-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability",
-      "target": "chain-of-thought",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
-      "target": "output-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "monitorability-is-a-trainable-attribute-of-a-policy",
-      "target": "chain-of-thought",
+      "source": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
