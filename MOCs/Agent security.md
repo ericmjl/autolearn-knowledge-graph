@@ -152,6 +152,7 @@
 - [[a-monitoring-promise-is-only-as-strong-as-its-capture|A monitoring promise is only as strong as its capture]]
 - [[elicited-only-catch-rates-overstate-monitor-strength|Elicited-only catch rates overstate monitor strength]]
 - [[an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts|An MCP gateway must be more reliable than the servers it fronts]]
+- [[compaction-re-derives-state-at-every-window-boundary|Compaction re-derives state at every window boundary]]
 
 ## Open questions
 

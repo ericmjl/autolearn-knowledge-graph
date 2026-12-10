@@ -51,6 +51,7 @@
 - [[notes-on-anthropic-says-cache-misses-are-production-incidents|Anthropic Says Cache Misses Are Production Incidents]]
 - [[notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it|MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It]]
 - [[notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval|Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval]]
+- [[notes-on-compaction-openai-api|Compaction | OpenAI API]]
 
 ## Notes
 
@@ -92,6 +93,7 @@
 - [[frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline|Frozen tool definitions in the prefix turn caching into a production discipline]]
 - [[count-tokens-by-category-and-per-tool-to-catch-context-bloat-early|Count tokens by category and per tool to catch context bloat early]]
 - [[an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts|An MCP gateway must be more reliable than the servers it fronts]]
+- [[compaction-re-derives-state-at-every-window-boundary|Compaction re-derives state at every window boundary]]
 
 ## Open questions
 

@@ -23740,6 +23740,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/executable-artifacts-need-cumulative-executable-checks-not-byte-comparison.md"
+    },
+    {
+      "id": "raw-compaction-openai-api",
+      "type": "RawArticle",
+      "label": "Compaction | OpenAI API",
+      "title": "Compaction | OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/compaction",
+      "hash_sha256": "b996972f80ae022c",
+      "fetched_at": "2026-12-10T07:03:42Z",
+      "fetch_status": "ok",
+      "domain": "developers.openai.com",
+      "path": "raw/compaction-openai-api.md",
+      "created_at": "2026-12-10T07:19:40Z"
+    },
+    {
+      "id": "notes-on-compaction-openai-api",
+      "type": "SourceNote",
+      "label": "Notes on: Compaction | OpenAI API",
+      "title": "Notes on: Compaction | OpenAI API",
+      "raw": "compaction-openai-api",
+      "url": "https://developers.openai.com/api/docs/guides/compaction",
+      "created_at": "2026-12-10T07:05:14Z",
+      "updated_at": "2026-12-10T07:05:14Z",
+      "path": "source-notes/notes-on-compaction-openai-api.md"
+    },
+    {
+      "id": "compaction-re-derives-state-at-every-window-boundary",
+      "type": "EvergreenNote",
+      "label": "Compaction re-derives state at every window boundary",
+      "title": "Compaction re-derives state at every window boundary",
+      "slug": "compaction-re-derives-state-at-every-window-boundary",
+      "inputs": [
+        "notes-on-compaction-openai-api",
+        "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
+        "vendor-reasoning-trace-fixes-leave-the-weakness-class-open"
+      ],
+      "provenance_urls": [
+        "https://developers.openai.com/api/docs/guides/compaction",
+        "https://developers.openai.com/api/docs/guides/reasoning",
+        "https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://xint.io/blog/compaction-smuggling-reasoning-traces"
+      ],
+      "created_at": "2026-12-10T07:16:04Z",
+      "updated_at": "2026-12-10T07:16:04Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/compaction-re-derives-state-at-every-window-boundary.md"
     }
   ],
   "edges": [
@@ -34904,6 +34956,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35372,6 +35438,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
       "target": "raw-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-compaction-openai-api",
+      "target": "raw-compaction-openai-api"
     },
     {
       "type": "SUMMARIZES",
@@ -38407,6 +38478,21 @@
       "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
       "why": "A builds on B\u2019s per-model timing claim and adds the serving-layer reuse/cache division of labor.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-re-derives-state-at-every-window-boundary",
+      "target": "notes-on-compaction-openai-api"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-re-derives-state-at-every-window-boundary",
+      "target": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-re-derives-state-at-every-window-boundary",
+      "target": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open"
     },
     {
       "type": "SYNTHESIZES",
@@ -43153,15 +43239,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements",
-      "target": "coding-agents",
+      "source": "notes-on-compaction-openai-api",
+      "target": "context-size",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "executable-artifacts-need-cumulative-executable-checks-not-byte-comparison",
-      "target": "agent-cannot",
+      "source": "notes-on-compaction-openai-api",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-openai-api",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-re-derives-state-at-every-window-boundary",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-re-derives-state-at-every-window-boundary",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
