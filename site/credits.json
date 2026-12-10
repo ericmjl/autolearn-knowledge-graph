@@ -1847,6 +1847,13 @@
   "publication": "USQRD",
   "date": "2026-10-05"
  },
+ "nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels": {
+  "title": "Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels",
+  "url": "https://machinelearning.apple.com/research/correlated-llm-evaluation-panels",
+  "authors": "Guneet Kohli",
+  "publication": "Apple Machine Learning Research",
+  "date": "2026-08-19"
+ },
  "one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models": {
   "title": "One Recipe, Many Harnesses: What Self-Evolution Encodes Across Languages and Models",
   "url": "https://arxiv.org/html/2608.10178",
