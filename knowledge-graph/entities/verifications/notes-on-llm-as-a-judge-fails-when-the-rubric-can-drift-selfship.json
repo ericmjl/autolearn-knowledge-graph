@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1364,
+ "completion_tokens": 1108,
+ "reasoning_tokens": 734,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.7,
+ "completion_tokens_all": 1108,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "rubric",
+   "verdict": "supported",
+   "reason": "Quote says judge score is a measurement only when rubric is fixed."
+  },
+  {
+   "id": 1,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "human ratings",
+   "verdict": "supported",
+   "reason": "Quote says scale must be calibrated against human ratings."
+  },
+  {
+   "id": 2,
+   "source": "Gemini 3.1 Pro",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "Gemini 3.1 Pro's scores are reported on MT-Bench."
+  },
+  {
+   "id": 3,
+   "source": "Gemini 3.1 Pro",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Gemini 3.1 Pro sat at 0.511 kappa."
+  },
+  {
+   "id": 4,
+   "source": "Gemini 3.1 Pro",
+   "relation": "measured_by",
+   "target": "exact match",
+   "verdict": "supported",
+   "reason": "Gemini 3.1 Pro sat at 0.849 exact match."
+  },
+  {
+   "id": 5,
+   "source": "MT-Bench",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "co_mention",
+   "reason": "Quote reports kappa on MT-Bench for judges, not MT-Bench itself."
+  },
+  {
+   "id": 6,
+   "source": "Qwen 3 8B",
+   "relation": "evaluated_on",
+   "target": "JudgeBench",
+   "verdict": "supported",
+   "reason": "Qwen 3 8B's JudgeBench kappa is reported."
+  },
+  {
+   "id": 7,
+   "source": "consistency-bias paradox",
+   "relation": "depends_on",
+   "target": "position bias",
+   "verdict": "co_mention",
+   "reason": "Quote describes paradox via position bias, not dependency."
+  },
+  {
+   "id": 8,
+   "source": "exact match",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Exact match is set against Cohen's kappa as overstating it."
+  }
+ ]
+}

@@ -33373,6 +33373,24 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "fresh-human-labels": {
+   "name": "fresh human labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "execution-drift": {
+   "name": "execution drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-ratings": {
+   "name": "human ratings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -48118,6 +48136,36 @@
    "string": 0.727,
    "cosine": 0.958,
    "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fresh human labels",
+   "b": "Human labels",
+   "b_id": "human-labels",
+   "string": 0.786,
+   "cosine": 0.857,
+   "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "execution drift",
+   "b": "evaluation drift",
+   "b_id": "evaluation-drift",
+   "string": 0.774,
+   "cosine": 0.857,
+   "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human ratings",
+   "b": "human testing",
+   "b_id": "human-testing",
+   "string": 0.8,
+   "cosine": 0.849,
+   "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

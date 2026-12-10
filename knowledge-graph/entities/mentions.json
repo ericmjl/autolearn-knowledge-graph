@@ -2184,7 +2184,7 @@
   "type": "Concept",
   "quote": "A standing calibration is a claim that drift has not yet broken it, while the audit is the instrument that tests the claim on a weekly cadence instead of after a stakeholder notices a score move.",
   "id": "standing-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -2193,7 +2193,7 @@
   "type": "Method",
   "quote": "a team periodically labels 40-60 fresh samples and runs a transportability audit that grades the confidence interval for the mean gap between calibrated predictions and oracle labels against a margin declared in advance",
   "id": "transportability-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -2202,7 +2202,7 @@
   "type": "Method",
   "quote": "score broadly with the judge, label a 5-25% slice with the oracle, learn an isotonic mapping from score to outcome",
   "id": "isotonic-mapping",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -2229,7 +2229,7 @@
   "type": "Metric",
   "quote": "on 5,000 Chatbot Arena prompts the same 5% slice yielded 94% pairwise ranking accuracy with confidence intervals that reached roughly 95% actual coverage",
   "id": "pairwise-ranking-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -2238,7 +2238,7 @@
   "type": "Metric",
   "quote": "with confidence intervals that reached roughly 95% actual coverage",
   "id": "actual-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -2247,7 +2247,7 @@
   "type": "Concept",
   "quote": "against a margin declared in advance (delta_max, in business-outcome units, with 0.05 on a 0-1 scale as the worked example)",
   "id": "delta_max",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -2256,7 +2256,7 @@
   "type": "Concept",
   "quote": "with 5% oracle labels (aggregates 0.692 and 0.685)",
   "id": "oracle-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -2265,7 +2265,7 @@
   "type": "Concept",
   "quote": "converged to physician ground truth with 5% oracle labels (aggregates 0.692 and 0.685)",
   "id": "5-oracle-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-standing-calibration-needs-a-weekly-transportability-audit",
@@ -12930,6 +12930,114 @@
   "type": "Concept",
   "quote": "A central orchestrator can misclassify and propagate the error through every worker even when each behaves per spec",
   "id": "central-orchestrator",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "calibrated judge",
+  "type": "Concept",
+  "quote": "A calibrated judge stays calibrated only when someone re-measures it against fresh human labels with chance-corrected agreement",
+  "id": "calibrated-judge",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "fresh human labels",
+  "type": "Concept",
+  "quote": "someone re-measures it against fresh human labels with chance-corrected agreement",
+  "id": "fresh-human-labels",
+  "how": "new"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "exact match overstates Cohen's kappa by 33.8 to 41.2 points on MT-Bench",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "exact match",
+  "type": "Metric",
+  "quote": "the best chance-corrected judge (0.849 exact match) still sat at 0.511 kappa",
+  "id": "exact-match",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "exact match overstates Cohen's kappa by 33.8 to 41.2 points on MT-Bench",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "Qwen 3 8B",
+  "type": "Tool",
+  "quote": "Qwen 3 8B reached 0.992 test-retest reliability with 0.192 position bias",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "Gemini 2.5 Flash",
+  "type": "Tool",
+  "quote": "Gemini 2.5 Flash reached 0.988 with 0.125",
+  "id": "gemini-2.5-flash",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "test-retest reliability",
+  "type": "Metric",
+  "quote": "Qwen 3 8B reached 0.992 test-retest reliability with 0.192 position bias",
+  "id": "test-retest-reliability",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "position bias",
+  "type": "Metric",
+  "quote": "Qwen 3 8B reached 0.992 test-retest reliability with 0.192 position bias",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "consistency-bias paradox",
+  "type": "Concept",
+  "quote": "The consistency-bias paradox shows reproducibility is the wrong check",
+  "id": "consistency-bias-paradox",
+  "how": "alias"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "execution drift",
+  "type": "Concept",
+  "quote": "the same criteria handed back with different boundaries is execution drift",
+  "id": "execution-drift",
+  "how": "new"
+ },
+ {
+  "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+  "kind": "evergreen",
+  "surface": "position-swapped controls",
+  "type": "Method",
+  "quote": "length-controlled pairs, position-swapped controls, and format-stripped comparisons",
+  "id": "position-swapped-controls",
   "how": "alias"
  },
  {
@@ -28239,7 +28347,7 @@
   "type": "Method",
   "quote": "Causal Judge Evaluation fits an isotonic regression from judge scores to oracle labels on a 5-25% slice",
   "id": "causal-judge-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
@@ -28248,7 +28356,7 @@
   "type": "Method",
   "quote": "Causal Judge Evaluation fits an isotonic regression from judge scores to oracle labels on a 5-25% slice",
   "id": "isotonic-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
@@ -28284,7 +28392,7 @@
   "type": "Method",
   "quote": "Calibrated judge ranking beats importance weighting.",
   "id": "importance-weighting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
@@ -28293,7 +28401,7 @@
   "type": "Method",
   "quote": "Periodically label 40-60 fresh samples and run audit_transportability with a predeclared margin",
   "id": "audit_transportability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
@@ -41523,6 +41631,105 @@
   "type": "Concept",
   "quote": "Failed sessions, escalations, and anomalous trajectory lengths become new regression tasks",
   "id": "regression-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "Treat an LLM judge score as a measurement only when the rubric is fixed, each verdict cites evidence from the input, and the scale has been calibrated against human ratings",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "rubric",
+  "type": "Concept",
+  "quote": "Treat an LLM judge score as a measurement only when the rubric is fixed, each verdict cites evidence from the input, and the scale has been calibrated against human ratings",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "human ratings",
+  "type": "Concept",
+  "quote": "Treat an LLM judge score as a measurement only when the rubric is fixed, each verdict cites evidence from the input, and the scale has been calibrated against human ratings",
+  "id": "human-ratings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "on MT-Bench exact match overstated Cohen's kappa by between 33.8 and 41.2 percentage points for every judge; Gemini 3.1 Pro, the best chance-corrected judge, sat at 0.849 exact match but 0.511 kappa.",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "exact match",
+  "type": "Metric",
+  "quote": "on MT-Bench exact match overstated Cohen's kappa by between 33.8 and 41.2 percentage points for every judge; Gemini 3.1 Pro, the best chance-corrected judge, sat at 0.849 exact match but 0.511 kappa.",
+  "id": "exact-match",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "on MT-Bench exact match overstated Cohen's kappa by between 33.8 and 41.2 percentage points for every judge; Gemini 3.1 Pro, the best chance-corrected judge, sat at 0.849 exact match but 0.511 kappa.",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "JudgeBench",
+  "type": "Dataset",
+  "quote": "Qwen 3 8B had reliability 0.992 and position bias 0.192 with some of the worst JudgeBench kappa",
+  "id": "judgebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "Gemini 3.1 Pro",
+  "type": "Tool",
+  "quote": "on MT-Bench exact match overstated Cohen's kappa by between 33.8 and 41.2 percentage points for every judge; Gemini 3.1 Pro, the best chance-corrected judge, sat at 0.849 exact match but 0.511 kappa.",
+  "id": "gemini-3.1-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "Qwen 3 8B",
+  "type": "Tool",
+  "quote": "Qwen 3 8B had reliability 0.992 and position bias 0.192 with some of the worst JudgeBench kappa",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "consistency-bias paradox",
+  "type": "Concept",
+  "quote": "The consistency-bias paradox: the most reproducible judges carry position bias and bad kappa.",
+  "id": "consistency-bias-paradox",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+  "kind": "source-note",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "The consistency-bias paradox: the most reproducible judges carry position bias and bad kappa.",
+  "id": "position-bias",
   "how": "alias"
  },
  {

@@ -1,0 +1,70 @@
+{
+ "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1175,
+ "completion_tokens": 1241,
+ "reasoning_tokens": 914,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 48.6,
+ "completion_tokens_all": 1241,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "calibrated judge",
+   "relation": "depends_on",
+   "target": "fresh human labels",
+   "verdict": "supported",
+   "reason": "Quote says calibrated judge stays calibrated only when re-measured against fresh human labels."
+  },
+  {
+   "id": 1,
+   "source": "Cohen's kappa",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "co_mention",
+   "reason": "Quote compares exact match and Cohen's kappa on MT-Bench; does not say kappa was evaluated on MT-Bench."
+  },
+  {
+   "id": 2,
+   "source": "exact match",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote sets exact match against Cohen's kappa, saying exact match overstates it."
+  },
+  {
+   "id": 3,
+   "source": "Qwen 3 8B",
+   "relation": "measured_by",
+   "target": "test-retest reliability",
+   "verdict": "supported",
+   "reason": "Quote states Qwen 3 8B reached 0.992 test-retest reliability."
+  },
+  {
+   "id": 4,
+   "source": "Gemini 2.5 Flash",
+   "relation": "measured_by",
+   "target": "test-retest reliability",
+   "verdict": "supported",
+   "reason": "Quote states Gemini 2.5 Flash reached 0.988, parallel to test-retest reliability."
+  },
+  {
+   "id": 5,
+   "source": "Qwen 3 8B",
+   "relation": "measured_by",
+   "target": "position bias",
+   "verdict": "supported",
+   "reason": "Quote states Qwen 3 8B had 0.192 position bias."
+  },
+  {
+   "id": 6,
+   "source": "Gemini 2.5 Flash",
+   "relation": "measured_by",
+   "target": "position bias",
+   "verdict": "supported",
+   "reason": "Quote states Gemini 2.5 Flash had 0.125, parallel to position bias."
+  }
+ ]
+}

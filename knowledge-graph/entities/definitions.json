@@ -3453,8 +3453,8 @@
   },
   "agreement": {
    "evidence_quote": "measure agreement against that human reference",
-   "generated_at": "2026-12-08T13:20:49-05:00",
-   "input_hash": "410c1c0c1a96da4b",
+   "generated_at": "2026-12-10T04:45:59-05:00",
+   "input_hash": "f3229926ebf75032",
    "model": "inkling-2-mini",
    "name": "agreement",
    "prompt_version": "d4",
@@ -3463,13 +3463,13 @@
     "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure",
     "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
-    "notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq",
-    "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+    "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+    "notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq"
    ],
-   "text": "Agreement is a measure of how closely a judge's scores match a human reference, used to check calibration and gate judge-fed decisions.",
+   "text": "Agreement is a measure of how closely an LLM judge's scores match a human reference, used to gate judges, trigger recalibration, and set release thresholds.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe measuring agreement against a human reference to check calibration and gate judge-fed decisions."
+   "verifier_reason": "Passages repeatedly define agreement as judge-vs-human/reference match, used for gating, recalibration triggers, and release thresholds."
   },
   "ahe": {
    "generated_at": "2026-12-05T10:31:43-05:00",
@@ -4401,9 +4401,9 @@
    "verifier_reason": "Passage states one anchor judge defines the main taxonomy; definition matches."
   },
   "anchor-set": {
-   "evidence_quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
-   "generated_at": "2026-12-09T08:35:44-05:00",
-   "input_hash": "56822d71e5154f3f",
+   "evidence_quote": "The method is a frozen, versioned anchor set with human labels",
+   "generated_at": "2026-12-10T04:49:24-05:00",
+   "input_hash": "cf2803747667f321",
    "model": "inkling-2-mini",
    "name": "anchor set",
    "prompt_version": "d4",
@@ -4411,12 +4411,13 @@
     "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
     "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
    ],
-   "text": "An anchor set is a frozen, versioned set of about fifty to a few hundred outputs with human labels, used to re-check judges and catch drift.",
+   "text": "An anchor set is a frozen, versioned set of outputs with human labels used to re-score judges and detect judge drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a frozen, versioned set of ~50-few hundred outputs with human labels used to re-check judges and catch drift."
+   "verifier_reason": "Passages define a frozen, versioned, human-labeled set re-scored to detect judge drift."
   },
   "anchor-set-calibration": {
    "evidence_quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
@@ -10692,21 +10693,23 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "chatbot-arena": {
-   "evidence_quote": "on Chatbot Arena no current judge reaches the favorable region",
-   "generated_at": "2026-12-05T07:31:07-05:00",
-   "input_hash": "15580344ff0b96e0",
+   "evidence_quote": "On 5,000 Chatbot Arena prompts, CJE reached 94% pairwise ranking accuracy",
+   "generated_at": "2026-12-10T04:49:24-05:00",
+   "input_hash": "577ace764d081e91",
    "model": "inkling-2-mini",
    "name": "Chatbot Arena",
    "prompt_version": "d4",
    "source_notes": [
+    "a-standing-calibration-needs-a-weekly-transportability-audit",
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
+    "notes-on-calibrating-llm-judges-to-business-value-cimo-labs",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
     "notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq"
    ],
-   "text": "Chatbot Arena is a dataset/benchmark used to test LLM judges and agreement with human raters.",
+   "text": "Chatbot Arena is a benchmark of prompts used to evaluate judges and pairwise ranking accuracy.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages use Chatbot Arena subsets to test judges and human-agreement/coverage, consistent with a benchmark/dataset for evaluating LLM judges."
+   "verifier_reason": "Passages use Chatbot Arena prompts to evaluate judges and pairwise ranking accuracy."
   },
   "chatdev": {
    "generated_at": "2026-12-07T15:24:10-05:00",
@@ -12963,23 +12966,23 @@
   },
   "cohen-s-kappa": {
    "evidence_quote": "chance-correct with Cohen's kappa",
-   "generated_at": "2026-12-09T08:34:59-05:00",
-   "input_hash": "232321829eafca31",
+   "generated_at": "2026-12-10T04:45:59-05:00",
+   "input_hash": "02f8b99192aced55",
    "model": "inkling-2-mini",
    "name": "Cohen's kappa",
    "prompt_version": "d4",
    "source_notes": [
     "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
     "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
+    "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
+    "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
-    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
-    "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
-    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
+    "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why"
    ],
-   "text": "Cohen's kappa is a chance-corrected agreement measure used to check judge reliability and agreement with human labels.",
+   "text": "Cohen's kappa is a chance-corrected agreement metric used to measure judge-vs-human agreement and gate judge calibration.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Cohen's kappa as a chance-corrected agreement measure for judge reliability and agreement with human labels."
+   "verifier_reason": "Passages describe Cohen's kappa as a chance-corrected agreement measure for judge-vs-human/gold agreement, used in calibration gates and alarms."
   },
   "cold-start": {
    "evidence_quote": "a cold start costs conversation start plus warm-up",
@@ -13117,9 +13120,9 @@
    "verifier_reason": "Passage directly defines it as structured, lossy summary replacing older working history, not archival truth."
   },
   "compaction": {
-   "evidence_quote": "Compaction is the process agent systems use when they run low on tokens in their context window.",
-   "generated_at": "2026-12-08T11:28:54-05:00",
-   "input_hash": "7f3062025ebb60e9",
+   "evidence_quote": "compaction is the process agent systems use when they run low on tokens in their context window",
+   "generated_at": "2026-12-10T04:46:46-05:00",
+   "input_hash": "819e17972aa503cc",
    "model": "inkling-2-mini",
    "name": "Compaction",
    "prompt_version": "d4",
@@ -13127,14 +13130,14 @@
     "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
     "compaction-erases-in-context-constraints-pinning-restores-them",
     "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+    "compaction-re-derives-state-at-every-window-boundary",
     "compaction-summaries-recycle-instructions-into-trusted-state",
-    "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions",
-    "notes-on-compaction"
+    "in-window-tails-keep-precision-artifacts-carry-the-commitment-across-sessions"
    ],
-   "text": "Compaction is a context-management method for agent systems that shrinks or summarizes older messages when the context window runs low, preserving recent context and tool-call integrity while keeping stable state cached.",
+   "text": "Compaction is a technique agent systems use when they run low on tokens in their context window: the agent summarizes prior work to keep going with more headroom, keeping stable state cached and re-deriving state at each window boundary.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages define compaction as shrinking/summarizing older messages when low on tokens, preserving recent context and tool-call integrity, and keeping stable state cached."
+   "verifier_reason": "Passages define compaction as the process agent systems use when low on context tokens, summarizing prior work to keep going with headroom, keeping stable state cached and re-deriving state at each window boundary."
   },
   "compaction-boundary": {
    "evidence_quote": "Typed invariants turn the compaction boundary into a testable checkpoint",
@@ -14490,22 +14493,24 @@
    "verifier_reason": "Passage states it resamples recorded decision steps, flags flip-prone steps, and generates ALTK-Evolve consistency guidelines."
   },
   "consistency-bias-paradox": {
-   "evidence_quote": "The consistency-bias paradox: stability does not imply validity.",
-   "generated_at": "2026-12-05T02:31:38-05:00",
-   "input_hash": "6bb46f92d397f9f7",
+   "evidence_quote": "stability does not imply validity",
+   "generated_at": "2026-12-10T04:46:46-05:00",
+   "input_hash": "d0ca5010012d8186",
    "model": "inkling-2-mini",
    "name": "consistency-bias paradox",
    "prompt_version": "d4",
    "source_notes": [
     "claim-level-judges-need-repeated-re-validation-not-one-time-calibration",
+    "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+    "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
     "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
    ],
-   "text": "The consistency-bias paradox is the failure mode where a judge shows high test-retest stability while still being biased, so output stability does not imply decision-process correctness.",
+   "text": "The consistency-bias paradox is the observation that a judge can be highly reproducible (test-retest above 0.95) while still carrying position bias and poor chance-corrected agreement, so stability does not imply validity.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as high test-retest stability coexisting with bias, where output stability does not imply decision-process correctness."
+   "verifier_reason": "Passages describe high test-retest reliability (>0.95) coexisting with position bias and poor kappa, i.e. stability does not imply validity."
   },
   "consistency-gated-arbitration": {
    "evidence_quote": "an inference-time pipeline built on evidence-first precommitment, social-metadata masking, and consistency-gated arbitration",
@@ -20966,9 +20971,9 @@
    "verifier_reason": "Passage says credentials are sender-constrained and DPoP binds the token to a proof key held by the harness, preventing replay of a leaked token."
   },
   "drift": {
-   "evidence_quote": "Drift is defined as the progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences.",
-   "generated_at": "2026-12-07T12:22:09-05:00",
-   "input_hash": "a4c74fdf7044f544",
+   "evidence_quote": "Drift is defined as the progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences",
+   "generated_at": "2026-12-10T04:46:46-05:00",
+   "input_hash": "756d17a4564280ec",
    "model": "inkling-2-mini",
    "name": "drift",
    "prompt_version": "d4",
@@ -20978,12 +20983,12 @@
     "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
     "notes-on-analyzing-ai-model-behavior-in-production",
     "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift",
-    "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm"
+    "notes-on-rag-is-read-only-memory"
    ],
-   "text": "Drift is the progressive degradation or shift of behavior, scores, inputs, or relationships over time, including data, concept, feature, score, slice, calibration, and agent drift.",
+   "text": "Drift is the progressive degradation of agent behavior, decision quality, and inter-agent coherence over time, arriving through shifting inputs, relationships, schemas, models, prompts, labels, evaluation methods, and traffic.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define drift as progressive degradation/shift of behavior, scores, inputs, relationships, and agent behavior, naming data, concept, feature, score, slice, calibration, and agent drift."
+   "verifier_reason": "Passages define drift as progressive degradation of agent behavior, decision quality, and inter-agent coherence, arriving via shifting inputs, relationships, schemas, models, prompts, labels, evaluation methods, and traffic."
   },
   "drift-alarm": {
    "evidence_quote": "treat the gap between the two as the drift alarm",
@@ -24173,22 +24178,24 @@
    "verifier_reason": "Passage states the loop must verify plan-to-state lineage at the action boundary; fresh memory without lineage issues stale actions."
   },
   "exact-match": {
-   "evidence_quote": "Exact match overstates chance-corrected judge agreement by 33-41 points",
-   "generated_at": "2026-12-05T10:24:16-05:00",
-   "input_hash": "019652fd1ae25a95",
+   "evidence_quote": "exact match overstated Cohen's kappa by between 33.8 and 41.2 percentage points for every judge",
+   "generated_at": "2026-12-10T04:46:46-05:00",
+   "input_hash": "a758fc9ed5338452",
    "model": "inkling-2-mini",
    "name": "exact match",
    "prompt_version": "d4",
    "source_notes": [
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+    "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag",
+    "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
     "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
     "notes-on-retrieval-augmented-generation-with-conflicting-evidence"
    ],
-   "text": "Exact match is a metric used to score answers and judge agreement.",
+   "text": "Exact match is a metric used to score answers and judges; on MT-Bench it overstates Cohen's kappa by 33.8 to 41.2 points.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages show exact match scoring answers and judge agreement (vs kappa)."
+   "verifier_reason": "Passages use exact match to score answers and judges, and state it overstates Cohen's kappa by 33.8 to 41.2 points on MT-Bench."
   },
   "exact-match-agreement": {
    "evidence_quote": "forcing the rationale to precede the score measurably improved exact-match agreement",
@@ -26144,22 +26151,24 @@
    "verifier_reason": "Passages describe fine-grained network controls built into cyber ranges to restrict agent reach."
   },
   "fine-tuning": {
-   "evidence_quote": "Fine-tuning buys 5-10% in-domain accuracy",
-   "generated_at": "2026-12-05T19:25:55-05:00",
-   "input_hash": "09f55ab3e20d5d18",
+   "evidence_quote": "Fine-tuning locks current facts into the model and cannot update without retraining",
+   "generated_at": "2026-12-10T04:47:34-05:00",
+   "input_hash": "82c75e22697d4d8f",
    "model": "inkling-2-mini",
    "name": "fine-tuning",
    "prompt_version": "d4",
    "source_notes": [
+    "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
     "notes-on-large-language-model-wikipedia",
     "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
+    "notes-on-rag-is-read-only-memory",
     "notes-on-your-ai-product-needs-evals-hamel-husain",
     "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
    ],
-   "text": "Fine-tuning is a technique that adapts a model to domain data, improving in-domain accuracy but not generalizing beyond the tasks it was trained for.",
+   "text": "Fine-tuning is a training technique that locks current facts into a model and cannot update without retraining; it can improve in-domain accuracy and is best for syntax, style, and rules, but fine-tuned judges generalize worse beyond their training tasks.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe fine-tuning on domain data improving in-domain accuracy (5-10%) while judges win only on trained tasks and generalize worse beyond them."
+   "verifier_reason": "Passages state it locks facts into the model, cannot update without retraining, improves in-domain accuracy, suits syntax/style/rules, and generalizes worse beyond training tasks."
   },
   "fingerprinting": {
    "evidence_quote": "Fingerprinting and binding close the same threat surface from opposite layers",
@@ -29127,24 +29136,24 @@
    "verifier_reason": "Passages place Gemini 2.5/Flash/Pro in controlled comparisons on FRAMES and MuSiQue 4-hop multi-hop reasoning."
   },
   "gemini-2.5-flash": {
-   "evidence_quote": "The classifier must run on the cheapest capable model, Gemini 2.5 Flash at ~$4/mo versus Sonnet at ~$36/mo",
-   "generated_at": "2026-12-05T14:29:38-05:00",
-   "input_hash": "c7f8f936fe56aad1",
+   "evidence_quote": "Gemini 2.5 Flash at ~$4/mo",
+   "generated_at": "2026-12-10T04:47:34-05:00",
+   "input_hash": "ca373a92f6fe5f61",
    "model": "inkling-2-mini",
    "name": "Gemini-2.5-Flash",
    "prompt_version": "d4",
    "source_notes": [
+    "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "grounding-alone-cannot-show-which-source-controlled-the-answer",
     "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
     "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
     "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent",
-    "notes-on-llm-model-routing-cost-optimization-without-the-quality-hit",
-    "notes-on-training-agents-to-self-report-misbehavior-78bfbc"
+    "notes-on-llm-model-routing-cost-optimization-without-the-quality-hit"
    ],
-   "text": "Gemini-2.5-Flash is a model used in evaluations and as a low-cost classifier or judge, with reported accuracy on adversarial records and roughly $4/mo classifier cost.",
+   "text": "Gemini-2.5-Flash is a model used for evaluation and routing, appearing as a judge and classifier in cost and accuracy comparisons, including a ~$4/mo classifier call.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show it used in adversarial-record evaluations (78.1%), as a low-cost classifier/judge (~$4/mo vs Sonnet), and as a judge."
+   "verifier_reason": "Passages show it as a model used as judge/classifier in cost and accuracy comparisons, including ~$4/mo classifier call."
   },
   "gemini-2.5-pro": {
    "generated_at": "2026-12-05T16:38:06-05:00",
@@ -30258,23 +30267,23 @@
   },
   "gold-set": {
    "evidence_quote": "A gold set is a measurement asset, not a folder of favorite examples.",
-   "generated_at": "2026-12-09T06:29:46-05:00",
-   "input_hash": "ac4e0510604cb20c",
+   "generated_at": "2026-12-10T04:47:34-05:00",
+   "input_hash": "ed3ea7191c8e43e5",
    "model": "inkling-2-mini",
    "name": "gold set",
    "prompt_version": "d4",
    "source_notes": [
     "a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes",
     "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model",
+    "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
     "notes-on-building-human-adjudicated-gold-sets-for-llm-judge-calibration",
-    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
-    "notes-on-monitoring-judge-drift",
-    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+    "notes-on-judge-calibration-meta-evaluation",
+    "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost"
    ],
-   "text": "A gold set is a governed, hand-labeled measurement asset used to calibrate and monitor LLM judges, seeded for canaries and drift checks, and refreshed from production traces.",
+   "text": "A gold set is a versioned human-labeled dataset used to calibrate and monitor LLM judges, sampled from production traces and refreshed so scores stay representative.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages call it a governed measurement asset, hand-labeled, used for judge calibration/drift detection, seeded for canaries, refreshed from production traces."
+   "verifier_reason": "Passages describe a versioned human-labeled set sampled from production traces, refreshed, used to calibrate and monitor LLM judges."
   },
   "gold-set-drift": {
    "evidence_quote": "Gold set drift has three measurable signals.",
@@ -33704,23 +33713,23 @@
   },
   "holdout": {
    "evidence_quote": "the Holdout becomes an independent measure of real-world quality",
-   "generated_at": "2026-12-06T12:40:16-05:00",
-   "input_hash": "0e7be7287be9ac7c",
+   "generated_at": "2026-12-10T04:47:34-05:00",
+   "input_hash": "a5d0527e83c2aa07",
    "model": "inkling-2-mini",
    "name": "holdout",
    "prompt_version": "d4",
    "source_notes": [
+    "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
     "harness-evolution-stays-honest-only-while-the-tasks-stay-verifiable",
     "high-abstention-means-the-holdout-is-not-certifying-the-judge",
     "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
     "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures",
-    "sealing-traffic-derived-holdouts-stops-eval-set-overfitting",
-    "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling"
+    "sealing-traffic-derived-holdouts-stops-eval-set-overfitting"
    ],
-   "text": "A holdout is a set of cases kept out of training, selection, and tuning so it can serve as an independent check on real-world quality and overfitting.",
+   "text": "A holdout is an independent test slice kept out of training and selection, used to measure real-world quality and reliability without leaking signal into the eval set.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe holdout as cases kept out of training/selection/tuning, used as independent check on real-world quality and overfitting."
+   "verifier_reason": "Passages describe an independent test slice kept out of training/selection, measuring real-world quality and reliability without leaking signal."
   },
   "holdout-behavioral-scenarios": {
    "evidence_quote": "holdout behavioral scenarios live outside the codebase",
@@ -56671,23 +56680,23 @@
   },
   "qwen-3-8b": {
    "evidence_quote": "A stock small verifier (Qwen3-8B) recovers barely anything, 60.1 to 62.5",
-   "generated_at": "2026-12-07T09:20:47-05:00",
-   "input_hash": "4057d741af25f8ab",
+   "generated_at": "2026-12-10T04:48:23-05:00",
+   "input_hash": "e607e3ae525ca7c0",
    "model": "inkling-2-mini",
    "name": "Qwen 3 8B",
    "prompt_version": "d4",
    "source_notes": [
     "a-fixed-verifier-goes-stale-as-the-harness-evolves",
     "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+    "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "independent-verification-beats-shared-visibility-for-agent-quality",
     "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
-    "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
-    "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
+    "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship"
    ],
-   "text": "Qwen 3 8B is a small LLM used as a verifier, judge and model in agentic evaluations.",
+   "text": "Qwen 3 8B is a small model used as a verifier and judge in agentic and evaluation experiments, with high test-retest reliability but notable position bias and weak chance-corrected judge performance.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Qwen3-8B as a small model used as verifier, judge, and in agentic evaluations."
+   "verifier_reason": "Passages show Qwen3-8B as a small model used as verifier/judge in agentic and evaluation experiments, with 0.992 test-retest reliability, 0.192 position bias, and some of the worst JudgeBench kappa."
   },
   "qwen-3.6-flash": {
    "evidence_quote": "Qwen 3.6-flash 62.8%",
@@ -57069,23 +57078,23 @@
   },
   "rag": {
    "evidence_quote": "RAG, by contrast, retrieves and re-incorporates external documents on every question, re-deriving knowledge from scratch each time.",
-   "generated_at": "2026-12-05T22:16:58-05:00",
-   "input_hash": "465fcf7f24b9d665",
+   "generated_at": "2026-12-10T04:48:23-05:00",
+   "input_hash": "fcb2d4d0d7778874",
    "model": "inkling-2-mini",
    "name": "RAG",
    "prompt_version": "d4",
    "source_notes": [
+    "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
     "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge",
     "compiled-wikis-beat-per-query-rag-at-moderate-scale",
     "debate-on-contested-questions-manufactures-agreement-instead-of-truth",
     "grounding-holds-only-when-every-rag-stage-fails-closed",
-    "grounding-improves-when-hallucination-is-scored-per-failure-mode",
-    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations"
+    "grounding-improves-when-hallucination-is-scored-per-failure-mode"
    ],
-   "text": "RAG (retrieval-augmented generation) is a pipeline that retrieves and re-incorporates external documents on every question, deferring synthesis to query time.",
+   "text": "RAG is a retrieval-augmented approach that fetches external documents at query time and re-incorporates them into the answer, re-deriving knowledge for each question rather than compiling it once.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state RAG retrieves and re-incorporates external documents on every question and defers synthesis to query time."
+   "verifier_reason": "Passages describe RAG as retrieving and re-incorporating external documents on every question, re-deriving knowledge from scratch each time rather than compiling once."
   },
   "rag-evaluation": {
    "evidence_quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
@@ -72381,23 +72390,23 @@
   },
   "terminal-bench-2.0": {
    "evidence_quote": "lifts Terminal-Bench 2.0 success from 81.8% to 90.2%",
-   "generated_at": "2026-12-09T10:42:59-05:00",
-   "input_hash": "16491b56b58837b6",
+   "generated_at": "2026-12-10T04:49:24-05:00",
+   "input_hash": "085a87c5a70934fa",
    "model": "inkling-2-mini",
    "name": "Terminal-Bench 2.0",
    "prompt_version": "d4",
    "source_notes": [
+    "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
     "automated-benchmark-auditing-surfaces-major-defects-that-headline-scores-hide",
     "decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges",
     "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
-    "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
-    "notes-on-1-introduction"
+    "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
    ],
-   "text": "Terminal-Bench 2.0 is a terminal-based benchmark used to measure agent success and pass rates on terminal tasks.",
+   "text": "Terminal-Bench 2.0 is a benchmark used to measure agent success and pass rates (pass@1, pass@5) on code-centric terminal tasks.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Terminal-Bench 2.0/2.1 as a terminal-based benchmark measuring agent success/pass rates."
+   "verifier_reason": "Passages describe it as a code-centric benchmark with pass@1/pass@5 success metrics."
   },
   "terminal-bench-4.0": {
    "evidence_quote": "41 of 65 Terminal Bench 4.0 tasks scored on unstated requirements",
@@ -73775,22 +73784,24 @@
    "verifier_reason": "Passages group tokenomics with evaluation, observability and guardrails so teams know what agents cost and prove agents are right."
   },
   "tokens": {
-   "evidence_quote": "Multi-agent implementations typically use 3-10x more tokens than single-agent approaches",
-   "generated_at": "2026-12-08T17:33:05-05:00",
-   "input_hash": "6cb1d39c93708f8f",
+   "evidence_quote": "track per-task cost in tokens and time",
+   "generated_at": "2026-12-10T04:49:24-05:00",
+   "input_hash": "93058f836cc0251b",
    "model": "inkling-2-mini",
    "name": "tokens",
    "prompt_version": "d4",
    "source_notes": [
+    "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
     "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+    "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
     "notes-on-the-enterprise-guide-to-securing-coding-agents",
     "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
     "tool-evaluation-must-measure-more-than-accuracy"
    ],
-   "text": "Tokens are the usage measure tracked in agent runs; multi-agent implementations typically use 3-10x more tokens than single-agent approaches, and a leaked token can be used from anywhere.",
+   "text": "Tokens are the units of model context and cost that agents consume, tracked per task and per tool to budget context and compare approaches.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages track tokens in agent runs, note multi-agent use of 3-10x more tokens, and that a leaked token can be used anywhere."
+   "verifier_reason": "Passages track tokens per task/tool for context budgeting and compare multi-agent vs single-agent cost."
   },
   "tokens-for-recovery": {
    "generated_at": "2026-12-05T01:45:38-05:00",
@@ -80334,5 +80345,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-09T10:50:07-05:00"
+ "updated_at": "2026-12-10T04:50:07-05:00"
 }
