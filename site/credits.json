@@ -1063,6 +1063,13 @@
   "publication": "GitHub",
   "date": "2026-01-19"
  },
+ "golden-eval-datasets-rot-how-to-keep-yours-honest": {
+  "title": "Golden Eval Datasets Rot: How to Keep Yours Honest",
+  "url": "https://usqrd.com/insights/golden-eval-datasets-rot",
+  "authors": "Daniel Usvyat",
+  "publication": "USQRD",
+  "date": "2026-06-29"
+ },
  "governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long": {
   "title": "Governance Decay: How Context Compaction Silently Erases Safety Constraints in Long-Horizon LLM Agents",
   "url": "https://arxiv.org/html/2606.22528",
