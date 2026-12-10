@@ -1179,6 +1179,114 @@
   "how": "alias"
  },
  {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "edge-case failure",
+  "type": "Concept",
+  "quote": "The mechanism is edge-case failure.",
+  "id": "edge-case-failure",
+  "how": "new"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "RAND Judge Reliability Harness",
+  "type": "Tool",
+  "quote": "the RAND Judge Reliability Harness found no judge uniformly reliable across safety, persuasion, misuse, and agentic benchmarks",
+  "id": "rand-judge-reliability-harness",
+  "how": "alias"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "agentic benchmarks",
+  "type": "Dataset",
+  "quote": "the RAND Judge Reliability Harness found no judge uniformly reliable across safety, persuasion, misuse, and agentic benchmarks",
+  "id": "agentic-benchmarks",
+  "how": "new"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "JudgeBiasBench",
+  "type": "Dataset",
+  "quote": "JudgeBiasBench logged 12 bias types across four dimensions",
+  "id": "judgebiasbench",
+  "how": "alias"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "structured decomposition",
+  "type": "Method",
+  "quote": "then run structured decomposition with temperature-0, claim-scoped verdicts",
+  "id": "structured-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "faithfulness judge",
+  "type": "Concept",
+  "quote": "a faithfulness judge must clear discriminability first and self-preference second",
+  "id": "faithfulness-judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "meta-judge",
+  "type": "Method",
+  "quote": "prefer a meta-judge over a debate-style ensemble",
+  "id": "meta-judge",
+  "how": "new"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "debate-style ensemble",
+  "type": "Method",
+  "quote": "prefer a meta-judge over a debate-style ensemble",
+  "id": "debate-style-ensemble",
+  "how": "new"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "two-stage honesty loop",
+  "type": "Concept",
+  "quote": "The synthesis is a two-stage honesty loop.",
+  "id": "two-stage-honesty-loop",
+  "how": "new"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "recalibration discipline",
+  "type": "Concept",
+  "quote": "The post-launch half is a recalibration discipline",
+  "id": "recalibration-discipline",
+  "how": "new"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "family separation",
+  "type": "Concept",
+  "quote": "needs domain calibration, stress-testing, and family separation",
+  "id": "family-separation",
+  "how": "new"
+ },
+ {
+  "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+  "kind": "evergreen",
+  "surface": "80% aggregate-agreement",
+  "type": "Metric",
+  "quote": "The 80% aggregate-agreement finding describes strong judges on well-structured tasks",
+  "id": "80-aggregate-agreement",
+  "how": "new"
+ },
+ {
   "note": "a-living-regression-dataset-needs-scheduled-re-validation-not-just-growth",
   "kind": "evergreen",
   "surface": "living regression dataset",
@@ -7242,7 +7350,7 @@
   "type": "Concept",
   "quote": "A risk-coverage band stays honest when it is re-derived from live evidence, not from yesterday's threshold.",
   "id": "risk-coverage-band",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7251,7 +7359,7 @@
   "type": "Concept",
   "quote": "Conformal set size plus a drift gate re-derive the risk band",
   "id": "conformal-set-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7260,7 +7368,7 @@
   "type": "Concept",
   "quote": "Conformal set size plus a drift gate re-derive the risk band",
   "id": "drift-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7269,7 +7377,7 @@
   "type": "Method",
   "quote": "A conformal calibrator wraps the raw confidence signal in a prediction set with a finite-sample coverage guarantee",
   "id": "conformal-calibrator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7278,7 +7386,7 @@
   "type": "Method",
   "quote": "when the RFF-MMD detector fires, the coverage guarantees are suspended",
   "id": "rff-mmd-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7287,7 +7395,7 @@
   "type": "Dataset",
   "quote": "The MMLU numbers are a plumbing proof, not a production guarantee",
   "id": "mmlu",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7296,7 +7404,7 @@
   "type": "Metric",
   "quote": "with the mean prediction-set size at constant traffic as the early symptom",
   "id": "mean-prediction-set-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7305,7 +7413,7 @@
   "type": "Metric",
   "quote": "the kept-answer error rate is the alarm",
   "id": "kept-answer-error-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7314,7 +7422,7 @@
   "type": "Tool",
   "quote": "the calibration service must carry the fairness and drift services with it rather than ship alone",
   "id": "calibration-service",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7323,7 +7431,7 @@
   "type": "Tool",
   "quote": "the calibration service must carry the fairness and drift services with it rather than ship alone",
   "id": "fairness-and-drift-services",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7332,7 +7440,7 @@
   "type": "Concept",
   "quote": "with a finite-sample coverage guarantee",
   "id": "coverage-guarantee",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band",
@@ -7341,7 +7449,7 @@
   "type": "Concept",
   "quote": "coverage guarantees are conditional on a green drift signal",
   "id": "drift-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch",
@@ -27132,7 +27240,7 @@
   "type": "Paper",
   "quote": "Notes on: Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy",
   "id": "calibrated-llm-monitoring-conformal-prediction-with-drift-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27141,7 +27249,7 @@
   "type": "Organization",
   "quote": "Calibrated LLM Monitoring: Conformal Prediction with Drift Detection · Groundy",
   "id": "groundy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27150,7 +27258,7 @@
   "type": "Method",
   "quote": "Conformal Prediction with Drift Detection",
   "id": "conformal-prediction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27168,7 +27276,7 @@
   "type": "Paper",
   "quote": "Cloud-Native Evaluation-as-a-Service (arXiv:2607.21623, July 2026)",
   "id": "cloud-native-evaluation-as-a-service",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27177,7 +27285,7 @@
   "type": "Method",
   "quote": "gated by a slower RFF-MMD drift detector",
   "id": "rff-mmd-drift-detector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27186,7 +27294,7 @@
   "type": "Concept",
   "quote": "the exchangeability that makes those guarantees valid stops holding",
   "id": "exchangeability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27195,7 +27303,7 @@
   "type": "Metric",
   "quote": "should fire on calibrated prediction-set size",
   "id": "calibrated-prediction-set-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27231,7 +27339,7 @@
   "type": "Concept",
   "quote": "Conformal prediction converts raw logprob into finite-sample-corrected prediction sets.",
   "id": "raw-logprob",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27240,7 +27348,7 @@
   "type": "Metric",
   "quote": "Raw logprob is not a calibrated signal; set size is the defensible risk signal.",
   "id": "set-size",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27249,7 +27357,7 @@
   "type": "Tool",
   "quote": "EaaS implements this with finite-sample-corrected Adaptive Prediction Sets",
   "id": "eaas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27258,7 +27366,7 @@
   "type": "Method",
   "quote": "EaaS implements this with finite-sample-corrected Adaptive Prediction Sets",
   "id": "adaptive-prediction-sets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27267,7 +27375,7 @@
   "type": "Metric",
   "quote": "The RFF-MMD drift detector shows 100% detection power on synthetic drift and 5-8.5% Type I error.",
   "id": "type-i-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27276,7 +27384,7 @@
   "type": "Metric",
   "quote": "The RFF-MMD drift detector shows 100% detection power on synthetic drift and 5-8.5% Type I error.",
   "id": "detection-power",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
@@ -27285,7 +27393,7 @@
   "type": "Concept",
   "quote": "Conformal coverage rests on exchangeability",
   "id": "conformal-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-calibrating-your-llm-judge-before-it-gates-anything",
@@ -40147,6 +40255,159 @@
   "quote": "A corrupted ground-truth label caused the optimizer to delete correct compliance rules in order to agree with it.",
   "id": "corrupted-ground-truth-label",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge",
+  "type": "Method",
+  "quote": "Notes on: LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+  "type": "Paper",
+  "quote": "Notes on: LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+  "id": "llm-as-a-judge-why-frontier-models-fail-50-+-bias-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Concept",
+  "quote": "LLM judges reach 80% agreement with human evaluators in controlled settings",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "LLM judges reach 80% agreement with human evaluators in controlled settings",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "adaptivity",
+  "type": "Concept",
+  "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)",
+  "id": "adaptivity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "non-semantic bias",
+  "type": "Concept",
+  "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)",
+  "id": "non-semantic-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "cross-mode inconsistency",
+  "type": "Concept",
+  "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)",
+  "id": "cross-mode-inconsistency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "position",
+  "type": "Concept",
+  "quote": "four documented bias types (position, verbosity, self-preference, family)",
+  "id": "position",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "verbosity",
+  "type": "Concept",
+  "quote": "four documented bias types (position, verbosity, self-preference, family)",
+  "id": "verbosity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "self-preference",
+  "type": "Concept",
+  "quote": "four documented bias types (position, verbosity, self-preference, family)",
+  "id": "self-preference",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "evaluation pipeline",
+  "type": "Method",
+  "quote": "The practical answer is an evaluation pipeline built around the documented failure modes",
+  "id": "evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "domain calibration",
+  "type": "Method",
+  "quote": "domain calibration against human spot checks",
+  "id": "domain-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "reference-guided grading",
+  "type": "Method",
+  "quote": "reference-guided grading",
+  "id": "reference-guided-grading",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "meta-judge over debate ensembles",
+  "type": "Method",
+  "quote": "meta-judge over debate ensembles",
+  "id": "meta-judge-over-debate-ensembles",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "human spot checks",
+  "type": "Method",
+  "quote": "Calibrate the judge to the domain with human spot checks (divergence above 20-25% signals recalibration)",
+  "id": "human-spot-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "meta-judge approaches",
+  "type": "Method",
+  "quote": "prefer meta-judge approaches over debate ensembles",
+  "id": "meta-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+  "kind": "source-note",
+  "surface": "debate ensembles",
+  "type": "Method",
+  "quote": "prefer meta-judge approaches over debate ensembles",
+  "id": "debate-ensembles",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",

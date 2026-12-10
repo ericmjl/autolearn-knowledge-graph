@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "050ff035f8b8e891",
+ "extracted_at": "2026-12-09T18:34:12-05:00",
+ "seconds": 847.9,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 29704,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Method",
+   "quote": "Notes on: LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests"
+  },
+  {
+   "name": "LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+   "type": "Paper",
+   "quote": "Notes on: LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "LLM judges reach 80% agreement with human evaluators in controlled settings"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "LLM judges reach 80% agreement with human evaluators in controlled settings"
+  },
+  {
+   "name": "adaptivity",
+   "type": "Concept",
+   "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)"
+  },
+  {
+   "name": "non-semantic bias",
+   "type": "Concept",
+   "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)"
+  },
+  {
+   "name": "cross-mode inconsistency",
+   "type": "Concept",
+   "quote": "three compounding failure modes (adaptivity, non-semantic bias, cross-mode inconsistency)"
+  },
+  {
+   "name": "position",
+   "type": "Concept",
+   "quote": "four documented bias types (position, verbosity, self-preference, family)"
+  },
+  {
+   "name": "verbosity",
+   "type": "Concept",
+   "quote": "four documented bias types (position, verbosity, self-preference, family)"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "four documented bias types (position, verbosity, self-preference, family)"
+  },
+  {
+   "name": "evaluation pipeline",
+   "type": "Method",
+   "quote": "The practical answer is an evaluation pipeline built around the documented failure modes"
+  },
+  {
+   "name": "domain calibration",
+   "type": "Method",
+   "quote": "domain calibration against human spot checks"
+  },
+  {
+   "name": "reference-guided grading",
+   "type": "Method",
+   "quote": "reference-guided grading"
+  },
+  {
+   "name": "meta-judge over debate ensembles",
+   "type": "Method",
+   "quote": "meta-judge over debate ensembles"
+  },
+  {
+   "name": "human spot checks",
+   "type": "Method",
+   "quote": "Calibrate the judge to the domain with human spot checks (divergence above 20-25% signals recalibration)"
+  },
+  {
+   "name": "meta-judge approaches",
+   "type": "Method",
+   "quote": "prefer meta-judge approaches over debate ensembles"
+  },
+  {
+   "name": "debate ensembles",
+   "type": "Method",
+   "quote": "prefer meta-judge approaches over debate ensembles"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "LLM judges reach 80% agreement with human evaluators in controlled settings",
+   "verifier": "supported",
+   "verifier_reason": "Quote states LLM judges reach 80% agreement, i.e., scored by agreement."
+  },
+  {
+   "source": "domain calibration",
+   "relation": "part_of",
+   "target": "evaluation pipeline",
+   "quote": "The practical answer is an evaluation pipeline built around the documented failure modes: domain calibration against human spot checks",
+   "verifier": "supported",
+   "verifier_reason": "Pipeline is built around domain calibration against human spot checks."
+  },
+  {
+   "source": "reference-guided grading",
+   "relation": "part_of",
+   "target": "evaluation pipeline",
+   "quote": "The practical answer is an evaluation pipeline built around the documented failure modes: domain calibration against human spot checks, reference-guided grading, meta-judge over debate ensembles",
+   "verifier": "supported",
+   "verifier_reason": "Reference-guided grading listed as component of the pipeline."
+  },
+  {
+   "source": "meta-judge over debate ensembles",
+   "relation": "part_of",
+   "target": "evaluation pipeline",
+   "quote": "The practical answer is an evaluation pipeline built around the documented failure modes: domain calibration against human spot checks, reference-guided grading, meta-judge over debate ensembles",
+   "verifier": "supported",
+   "verifier_reason": "Meta-judge over debate ensembles listed as pipeline component."
+  },
+  {
+   "source": "meta-judge approaches",
+   "relation": "contrasts_with",
+   "target": "debate ensembles",
+   "quote": "prefer meta-judge approaches over debate ensembles",
+   "verifier": "supported",
+   "verifier_reason": "Quote prefers meta-judge approaches over debate ensembles, setting them as alternatives."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "adaline.ai",
+    "type": "Organization",
+    "quote": "Link: <https://www.adaline.ai/blog/llm-as-a-judge-reliability-bias>"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 19,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

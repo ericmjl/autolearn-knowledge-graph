@@ -6017,7 +6017,8 @@
    "name": "human spot-checks",
    "type": "Method",
    "aliases": [
-    "human spot-check"
+    "human spot-check",
+    "human spot checks"
    ],
    "status": "auto"
   },
@@ -9895,7 +9896,8 @@
    "name": "evaluation",
    "type": "Concept",
    "aliases": [
-    "evaluation framework"
+    "evaluation framework",
+    "evaluation pipeline"
    ],
    "status": "auto"
   },
@@ -32532,6 +32534,116 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "edge-case-failure": {
+   "name": "edge-case failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-benchmarks": {
+   "name": "agentic benchmarks",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-decomposition": {
+   "name": "structured decomposition",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meta-judge": {
+   "name": "meta-judge",
+   "type": "Method",
+   "aliases": [
+    "meta-judge approaches"
+   ],
+   "status": "auto"
+  },
+  "debate-style-ensemble": {
+   "name": "debate-style ensemble",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-stage-honesty-loop": {
+   "name": "two-stage honesty loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recalibration-discipline": {
+   "name": "recalibration discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "family-separation": {
+   "name": "family separation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "80-aggregate-agreement": {
+   "name": "80% aggregate-agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-a-judge-why-frontier-models-fail-50-+-bias-tests": {
+   "name": "LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptivity": {
+   "name": "adaptivity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "non-semantic-bias": {
+   "name": "non-semantic bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-mode-inconsistency": {
+   "name": "cross-mode inconsistency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position": {
+   "name": "position",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "domain-calibration": {
+   "name": "domain calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reference-guided-grading": {
+   "name": "reference-guided grading",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meta-judge-over-debate-ensembles": {
+   "name": "meta-judge over debate ensembles",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "debate-ensembles": {
+   "name": "debate ensembles",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -46697,6 +46809,106 @@
    "string": 0.759,
    "cosine": 0.809,
    "note": "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agentic benchmarks",
+   "b": "Phase I benchmark",
+   "b_id": "phase-i-benchmark",
+   "string": 0.765,
+   "cosine": 0.748,
+   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured decomposition",
+   "b": "Focused decomposition",
+   "b_id": "focused-decomposition",
+   "string": 0.756,
+   "cosine": 0.793,
+   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "meta-judge",
+   "b": "cheap judge",
+   "b_id": "cheap-judge",
+   "string": 0.762,
+   "cosine": 0.767,
+   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "debate-style ensemble",
+   "b": "Debate-style multi-agent systems",
+   "b_id": "debate-style-multi-agent-systems",
+   "string": 0.769,
+   "cosine": 0.789,
+   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recalibration discipline",
+   "b": "calibration samples",
+   "b_id": "calibration-samples",
+   "string": 0.762,
+   "cosine": 0.698,
+   "note": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cross-mode inconsistency",
+   "b": "paper-code inconsistency",
+   "b_id": "paper-code-inconsistency",
+   "string": 0.75,
+   "cosine": 0.756,
+   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position",
+   "b": "Position bias",
+   "b_id": "position-bias",
+   "string": 0.8,
+   "cosine": 0.804,
+   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "domain calibration",
+   "b": "human calibration",
+   "b_id": "human-calibration",
+   "string": 0.857,
+   "cosine": 0.778,
+   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reference-guided grading",
+   "b": "regret-guided gating",
+   "b_id": "regret-guided-gating",
+   "string": 0.773,
+   "cosine": 0.673,
+   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "debate ensembles",
+   "b": "debate-style ensemble",
+   "b_id": "debate-style-ensemble",
+   "string": 0.833,
+   "cosine": 0.922,
+   "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1029,
+ "completion_tokens": 706,
+ "reasoning_tokens": 496,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.8,
+ "completion_tokens_all": 706,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Quote states LLM judges reach 80% agreement, i.e., scored by agreement."
+  },
+  {
+   "id": 1,
+   "source": "domain calibration",
+   "relation": "part_of",
+   "target": "evaluation pipeline",
+   "verdict": "supported",
+   "reason": "Pipeline is built around domain calibration against human spot checks."
+  },
+  {
+   "id": 2,
+   "source": "reference-guided grading",
+   "relation": "part_of",
+   "target": "evaluation pipeline",
+   "verdict": "supported",
+   "reason": "Reference-guided grading listed as component of the pipeline."
+  },
+  {
+   "id": 3,
+   "source": "meta-judge over debate ensembles",
+   "relation": "part_of",
+   "target": "evaluation pipeline",
+   "verdict": "supported",
+   "reason": "Meta-judge over debate ensembles listed as pipeline component."
+  },
+  {
+   "id": 4,
+   "source": "meta-judge approaches",
+   "relation": "contrasts_with",
+   "target": "debate ensembles",
+   "verdict": "supported",
+   "reason": "Quote prefers meta-judge approaches over debate ensembles, setting them as alternatives."
+  }
+ ]
+}
