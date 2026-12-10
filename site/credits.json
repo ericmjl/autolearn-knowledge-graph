@@ -1357,6 +1357,13 @@
   "publication": "Anthropic",
   "date": "2026-10-09"
  },
+ "judge-calibration-meta-evaluation": {
+  "title": "Judge Calibration & Meta-Evaluation",
+  "url": "https://menuagentic.com/deep-dives/evaluating-agents/judge-calibration-and-meta-evaluation/",
+  "authors": "",
+  "publication": "Agentic AI Wiki",
+  "date": "2026-12-01"
+ },
  "judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math": {
   "title": "Judgement Tasks Is Where Humans Have the Edge: Don’t Overgeneralize from Progress in Math and Code — The Hardest AI Problems Still Require More Work",
   "url": "https://www.deeplearning.ai/the-batch/formal-verification-meets-unverifiable-judgement",
