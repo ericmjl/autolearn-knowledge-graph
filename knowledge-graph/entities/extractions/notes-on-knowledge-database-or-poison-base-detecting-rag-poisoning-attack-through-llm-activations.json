@@ -1,0 +1,139 @@
+{
+ "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ed4d9b21e6f8830b",
+ "extracted_at": "2026-12-10T15:15:25-05:00",
+ "prompt_tokens": 1908,
+ "completion_tokens": 4128,
+ "reasoning_tokens": 2871,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.6,
+ "completion_tokens_all": 4128,
+ "entities": [
+  {
+   "name": "RevPRAG",
+   "type": "Method",
+   "quote": "The authors introduce RevPRAG, a pipeline that reads LLM activations to tell whether a RAG system's response is correct or poisoned."
+  },
+  {
+   "name": "LLM activations",
+   "type": "Concept",
+   "quote": "The authors introduce RevPRAG, a pipeline that reads LLM activations to tell whether a RAG system's response is correct or poisoned."
+  },
+  {
+   "name": "NQ",
+   "type": "Dataset",
+   "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected"
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected"
+  },
+  {
+   "name": "MS-MARCO",
+   "type": "Dataset",
+   "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected"
+  },
+  {
+   "name": "TPR",
+   "type": "Metric",
+   "quote": "RevPRAG reaches roughly 98% TPR with near 1% FPR."
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "RevPRAG reaches roughly 98% TPR with near 1% FPR."
+  },
+  {
+   "name": "MDP",
+   "type": "Method",
+   "quote": "against input-based baselines such as MDP (FPR up to 37.2%)"
+  },
+  {
+   "name": "SELF-RAG",
+   "type": "Method",
+   "quote": "unlike filter-and-best-effort defenses (SELF-RAG, INSTRUCTRAG, RobustRAG)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "RevPRAG",
+   "relation": "uses",
+   "target": "LLM activations",
+   "quote": "The authors introduce RevPRAG, a pipeline that reads LLM activations to tell whether a RAG system's response is correct or poisoned.",
+   "verifier": "supported",
+   "verifier_reason": "Pipeline reads LLM activations to classify responses.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RevPRAG",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected",
+   "verifier": "supported",
+   "verifier_reason": "RevPRAG achieves 98.5% TPR on NQ."
+  },
+  {
+   "source": "RevPRAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected",
+   "verifier": "supported",
+   "verifier_reason": "RevPRAG achieves 97.7% on HotpotQA."
+  },
+  {
+   "source": "RevPRAG",
+   "relation": "evaluated_on",
+   "target": "MS-MARCO",
+   "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected",
+   "verifier": "supported",
+   "verifier_reason": "RevPRAG achieves 99.9% on MS-MARCO."
+  },
+  {
+   "source": "RevPRAG",
+   "relation": "measured_by",
+   "target": "TPR",
+   "quote": "RevPRAG reaches roughly 98% TPR with near 1% FPR.",
+   "verifier": "supported",
+   "verifier_reason": "RevPRAG reaches roughly 98% TPR."
+  },
+  {
+   "source": "RevPRAG",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "RevPRAG reaches roughly 98% TPR with near 1% FPR.",
+   "verifier": "supported",
+   "verifier_reason": "RevPRAG reaches near 1% FPR."
+  },
+  {
+   "source": "RevPRAG",
+   "relation": "contrasts_with",
+   "target": "MDP",
+   "quote": "RevPRAG classifies whether the RAG system's response is poisoned rather than auditing the retrieved texts, so it stays effective regardless of the poisoned-text generation strategy used (PoisonedRAG, GARAG, or PRCAP), against input-based baselines such as MDP (FPR up to 37.2%).",
+   "verifier": "supported",
+   "verifier_reason": "RevPRAG is set against input-based baseline MDP."
+  },
+  {
+   "source": "RevPRAG",
+   "relation": "contrasts_with",
+   "target": "SELF-RAG",
+   "quote": "RevPRAG measures the response inside the existing RAG workflow without fine-tuning the large model or modifying the architecture, and unlike filter-and-best-effort defenses (SELF-RAG, INSTRUCTRAG, RobustRAG) it remains open-shareable without adaptive-attack blowback.",
+   "verifier": "supported",
+   "verifier_reason": "RevPRAG is unlike SELF-RAG and similar defenses."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,38 @@
+{
+ "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 936,
+ "completion_tokens": 773,
+ "reasoning_tokens": 627,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 773,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RevPRAG",
+   "relation": "uses",
+   "target": "Siamese triplet network",
+   "verdict": "supported",
+   "reason": "Quote says RevPRAG reads the signal with a Siamese triplet network."
+  },
+  {
+   "id": 1,
+   "source": "RevPRAG",
+   "relation": "uses",
+   "target": "normalized activations",
+   "verdict": "co_mention",
+   "reason": "Normalized activations are the substrate/data read over, not a tool used."
+  },
+  {
+   "id": 2,
+   "source": "Llama3-8B",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "Quote reports 98.7% TPR for Llama3-8B, i.e. measured by TPR."
+  }
+ ]
+}

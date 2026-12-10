@@ -34153,6 +34153,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "revprag": {
+   "name": "RevPRAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "siamese-triplet-network": {
+   "name": "Siamese triplet network",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "normalized-activations": {
+   "name": "normalized activations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llama3-8b": {
+   "name": "Llama3-8B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-activations": {
+   "name": "LLM activations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mdp": {
+   "name": "MDP",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-rag": {
+   "name": "SELF-RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -49318,6 +49360,36 @@
    "string": 0.759,
    "cosine": 0.751,
    "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Llama3-8B",
+   "b": "Llama-3.1-8B",
+   "b_id": "llama-3.1-8b",
+   "string": 0.857,
+   "cosine": 0.904,
+   "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MDP",
+   "b": "MCP",
+   "b_id": "mcp",
+   "string": 0.667,
+   "cosine": 0.862,
+   "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SELF-RAG",
+   "b": "Self-GC",
+   "b_id": "self-gc",
+   "string": 0.8,
+   "cosine": 0.74,
+   "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

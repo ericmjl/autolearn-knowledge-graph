@@ -2817,6 +2817,96 @@
   "how": "alias"
  },
  {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "RAG poisoning",
+  "type": "Concept",
+  "quote": "RAG poisoning leaves a measurable signature in the activations of the LLM that generates the answer",
+  "id": "rag-poisoning",
+  "how": "alias"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "RevPRAG",
+  "type": "Method",
+  "quote": "RevPRAG reads that signal with a Siamese triplet network over normalized activations",
+  "id": "revprag",
+  "how": "new"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "Siamese triplet network",
+  "type": "Method",
+  "quote": "RevPRAG reads that signal with a Siamese triplet network over normalized activations",
+  "id": "siamese-triplet-network",
+  "how": "new"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "normalized activations",
+  "type": "Concept",
+  "quote": "RevPRAG reads that signal with a Siamese triplet network over normalized activations",
+  "id": "normalized-activations",
+  "how": "new"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "Natural Questions",
+  "type": "Dataset",
+  "quote": "across Natural Questions, HotpotQA and MS-MARCO",
+  "id": "natural-questions",
+  "how": "alias"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "across Natural Questions, HotpotQA and MS-MARCO",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "MS-MARCO",
+  "type": "Dataset",
+  "quote": "across Natural Questions, HotpotQA and MS-MARCO",
+  "id": "ms-marco",
+  "how": "alias"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "Llama3-8B",
+  "type": "Tool",
+  "quote": "98.7% TPR on NQ with a 0.8% FPR for Llama3-8B",
+  "id": "llama3-8b",
+  "how": "new"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "TPR",
+  "type": "Metric",
+  "quote": "layers 0 to 5 alone reach more than 97% TPR with FPRs below 7%",
+  "id": "tpr",
+  "how": "alias"
+ },
+ {
+  "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
+  "kind": "evergreen",
+  "surface": "hallucinations",
+  "type": "Concept",
+  "quote": "the same pattern separates poisoned responses from hallucinations",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
   "note": "activation-probes-detect-proxy-reward-hacking-before-gold-outcomes-degrade",
   "kind": "evergreen",
   "surface": "probe",
@@ -5496,7 +5586,7 @@
   "type": "Method",
   "quote": "the rule that reserve before you spend",
   "id": "reserve-before-you-spend",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -5505,7 +5595,7 @@
   "type": "Concept",
   "quote": "The atomic counter says whether it survives a fan-out burst.",
   "id": "fan-out-burst",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -5514,7 +5604,7 @@
   "type": "Concept",
   "quote": "The boundary ceiling and the atomic counter answer different questions.",
   "id": "boundary-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -5523,7 +5613,7 @@
   "type": "Concept",
   "quote": "The atomic counter says whether it survives a fan-out burst.",
   "id": "atomic-counter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -5541,7 +5631,7 @@
   "type": "Tool",
   "quote": "a single counter in Redis or a durable execution framework's state",
   "id": "durable-execution-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -5550,7 +5640,7 @@
   "type": "Concept",
   "quote": "A per-task token budget holds only when the accounting is atomic.",
   "id": "per-task-token-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -5559,7 +5649,7 @@
   "type": "Method",
   "quote": "Max-step limits are the catastrophic-stop, token budgets are the proportional-stop.",
   "id": "max-step-limits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -5577,7 +5667,7 @@
   "type": "Method",
   "quote": "alert on rate-of-change rather than absolute spend: hourly cost above three times the average fires the investigation",
   "id": "rate-of-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -5586,7 +5676,7 @@
   "type": "Concept",
   "quote": "An agent that reads a stale number and spends anyway is the failure mode that neither the boundary nor the counter catches alone.",
   "id": "stale-number",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
@@ -31821,7 +31911,7 @@
   "type": "Method",
   "quote": "The fix is atomic reserve-before-spend, via INCRBY against Redis or a durable execution framework's state",
   "id": "atomic-reserve-before-spend",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
@@ -31839,7 +31929,7 @@
   "type": "Concept",
   "quote": "Production code should load pricing from a billing-API source of truth at startup and refresh hourly",
   "id": "pricing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
@@ -31848,7 +31938,7 @@
   "type": "Tool",
   "quote": "Production code should load pricing from a billing-API source of truth at startup and refresh hourly",
   "id": "billing-api",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
@@ -31866,7 +31956,7 @@
   "type": "Tool",
   "quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A; flagship models reserve for hard reasoning, code and long-horizon planning.",
   "id": "flagship-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
@@ -31875,7 +31965,7 @@
   "type": "Concept",
   "quote": "Loop detection works via max iterations, same-action repeats, progress tracking and wall-clock limits.",
   "id": "loop-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
@@ -31884,7 +31974,7 @@
   "type": "Concept",
   "quote": "Loop detection works via max iterations, same-action repeats, progress tracking and wall-clock limits.",
   "id": "max-iterations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
@@ -42046,6 +42136,87 @@
   "quote": "Returns are logarithmic, and marginal iterations can turn negative.",
   "id": "logarithmic-returns",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "RevPRAG",
+  "type": "Method",
+  "quote": "The authors introduce RevPRAG, a pipeline that reads LLM activations to tell whether a RAG system's response is correct or poisoned.",
+  "id": "revprag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "LLM activations",
+  "type": "Concept",
+  "quote": "The authors introduce RevPRAG, a pipeline that reads LLM activations to tell whether a RAG system's response is correct or poisoned.",
+  "id": "llm-activations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "NQ",
+  "type": "Dataset",
+  "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected",
+  "id": "nq",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "MS-MARCO",
+  "type": "Dataset",
+  "quote": "On Mistral-7B, RevPRAG achieves 98.5% TPR on NQ, 97.7% on HotpotQA and 99.9% on MS-MARCO with poisoned texts injected",
+  "id": "ms-marco",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "TPR",
+  "type": "Metric",
+  "quote": "RevPRAG reaches roughly 98% TPR with near 1% FPR.",
+  "id": "tpr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "FPR",
+  "type": "Metric",
+  "quote": "RevPRAG reaches roughly 98% TPR with near 1% FPR.",
+  "id": "fpr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "MDP",
+  "type": "Method",
+  "quote": "against input-based baselines such as MDP (FPR up to 37.2%)",
+  "id": "mdp",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+  "kind": "source-note",
+  "surface": "SELF-RAG",
+  "type": "Method",
+  "quote": "unlike filter-and-best-effort defenses (SELF-RAG, INSTRUCTRAG, RobustRAG)",
+  "id": "self-rag",
+  "how": "new"
  },
  {
   "note": "notes-on-langgraph-multi-agent-workflows-langchain",

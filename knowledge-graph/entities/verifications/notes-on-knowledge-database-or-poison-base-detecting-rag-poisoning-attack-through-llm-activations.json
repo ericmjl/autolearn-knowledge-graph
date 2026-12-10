@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1322,
+ "completion_tokens": 811,
+ "reasoning_tokens": 501,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.6,
+ "completion_tokens_all": 811,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "RevPRAG",
+   "relation": "uses",
+   "target": "LLM activations",
+   "verdict": "supported",
+   "reason": "Pipeline reads LLM activations to classify responses."
+  },
+  {
+   "id": 1,
+   "source": "RevPRAG",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "verdict": "supported",
+   "reason": "RevPRAG achieves 98.5% TPR on NQ."
+  },
+  {
+   "id": 2,
+   "source": "RevPRAG",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "RevPRAG achieves 97.7% on HotpotQA."
+  },
+  {
+   "id": 3,
+   "source": "RevPRAG",
+   "relation": "evaluated_on",
+   "target": "MS-MARCO",
+   "verdict": "supported",
+   "reason": "RevPRAG achieves 99.9% on MS-MARCO."
+  },
+  {
+   "id": 4,
+   "source": "RevPRAG",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "RevPRAG reaches roughly 98% TPR."
+  },
+  {
+   "id": 5,
+   "source": "RevPRAG",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "supported",
+   "reason": "RevPRAG reaches near 1% FPR."
+  },
+  {
+   "id": 6,
+   "source": "RevPRAG",
+   "relation": "contrasts_with",
+   "target": "MDP",
+   "verdict": "supported",
+   "reason": "RevPRAG is set against input-based baseline MDP."
+  },
+  {
+   "id": 7,
+   "source": "RevPRAG",
+   "relation": "contrasts_with",
+   "target": "SELF-RAG",
+   "verdict": "supported",
+   "reason": "RevPRAG is unlike SELF-RAG and similar defenses."
+  }
+ ]
+}
