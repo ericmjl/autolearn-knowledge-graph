@@ -1651,6 +1651,13 @@
   "publication": "arXiv",
   "date": "2025-04-10"
  },
+ "model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your": {
+  "title": "Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/04/10/model-fingerprinting-detecting-silent-llm-swaps",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-10"
+ },
  "model-routing-as-an-eval-problem-mercor-enterprise": {
   "title": "Model Routing as an Eval Problem | Mercor Enterprise",
   "url": "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
