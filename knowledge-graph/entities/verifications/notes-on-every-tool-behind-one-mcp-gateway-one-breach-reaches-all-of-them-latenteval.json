@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1268,
+ "completion_tokens": 1037,
+ "reasoning_tokens": 817,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.8,
+ "completion_tokens_all": 1037,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gateway",
+   "relation": "contrasts_with",
+   "target": "proxy",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets proxy and gateway against each other."
+  },
+  {
+   "id": 1,
+   "source": "gateway",
+   "relation": "contrasts_with",
+   "target": "direct connection",
+   "verdict": "supported",
+   "reason": "Quote contrasts direct connection with gateway wiring."
+  },
+  {
+   "id": 2,
+   "source": "Docker",
+   "relation": "uses",
+   "target": "SBOM",
+   "verdict": "supported",
+   "reason": "Docker's gateway verifies provenance with SBOM."
+  },
+  {
+   "id": 3,
+   "source": "OWASP",
+   "relation": "contrasts_with",
+   "target": "broad-scope aggregation",
+   "verdict": "supported",
+   "reason": "OWASP warns against broad-scope aggregation."
+  },
+  {
+   "id": 4,
+   "source": "gateway",
+   "relation": "uses",
+   "target": "health checks",
+   "verdict": "supported",
+   "reason": "Gateway instances are described as behind health checks."
+  },
+  {
+   "id": 5,
+   "source": "gateway",
+   "relation": "uses",
+   "target": "per-server scoped credentials",
+   "verdict": "supported",
+   "reason": "Per-server scoped credentials are listed as gateway practice."
+  }
+ ]
+}

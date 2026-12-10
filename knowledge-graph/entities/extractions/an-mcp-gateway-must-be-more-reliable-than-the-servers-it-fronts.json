@@ -1,0 +1,135 @@
+{
+ "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1786189433a78ad1",
+ "extracted_at": "2026-12-09T20:28:27-05:00",
+ "prompt_tokens": 1530,
+ "completion_tokens": 6026,
+ "reasoning_tokens": 5159,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 417.1,
+ "completion_tokens_all": 18026,
+ "entities": [
+  {
+   "name": "MCP gateway",
+   "type": "Tool",
+   "quote": "An MCP gateway concentrates both permission and availability into one process"
+  },
+  {
+   "name": "gateway",
+   "type": "Tool",
+   "quote": "Run the gateway the way its concentration demands: more than one instance behind health checks"
+  },
+  {
+   "name": "LatentEval guide",
+   "type": "Paper",
+   "quote": "The round numbers come from the LatentEval guide"
+  },
+  {
+   "name": "OWASP MCP guidance",
+   "type": "Paper",
+   "quote": "the OWASP MCP guidance warns that this is exactly where token sharing becomes the path of least resistance"
+  },
+  {
+   "name": "confused-deputy pattern",
+   "type": "Concept",
+   "quote": "the confused-deputy pattern, where a server acts with its own broad privileges instead of the requesting user's permissions"
+  },
+  {
+   "name": "broad-scope aggregation",
+   "type": "Concept",
+   "quote": "broad-scope aggregation, where a read-only need becomes full mail access"
+  },
+  {
+   "name": "Docker --enable allowlist",
+   "type": "Tool",
+   "quote": "least-privilege tool filtering, the Docker --enable allowlist that turns the grant into a flag"
+  },
+  {
+   "name": "least-privilege tool filtering",
+   "type": "Method",
+   "quote": "least-privilege tool filtering, the Docker --enable allowlist that turns the grant into a flag"
+  },
+  {
+   "name": "health checks",
+   "type": "Method",
+   "quote": "more than one instance behind health checks"
+  },
+  {
+   "name": "single point of failure",
+   "type": "Concept",
+   "quote": "the gateway is both the single credential vault and the single point of failure at once"
+  },
+  {
+   "name": "token sharing",
+   "type": "Concept",
+   "quote": "token sharing becomes the path of least resistance"
+  },
+  {
+   "name": "direct connections",
+   "type": "Method",
+   "quote": "otherwise keep direct connections, which contain a failure to one tool at the cost of scattered credentials"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gateway",
+   "relation": "uses",
+   "target": "health checks",
+   "quote": "Run the gateway the way its concentration demands: more than one instance behind health checks",
+   "verifier": "supported",
+   "verifier_reason": "Gateway is run behind health checks, actively using them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "least-privilege tool filtering",
+   "relation": "uses",
+   "target": "Docker --enable allowlist",
+   "quote": "least-privilege tool filtering, the Docker --enable allowlist that turns the grant into a flag",
+   "verifier": "supported",
+   "verifier_reason": "Filtering is identified with the Docker --enable allowlist.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "confused-deputy pattern",
+   "relation": "uses",
+   "target": "token sharing",
+   "quote": "token sharing becomes the path of least resistance, the confused-deputy pattern",
+   "verifier": "supported",
+   "verifier_reason": "Token sharing is identified as the confused-deputy pattern.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "gateway",
+   "relation": "depends_on",
+   "target": "LatentEval guide",
+   "quote": "The round numbers come from the LatentEval guide: at 99% health a gateway blacks out every tool about 14 minutes a day",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says numbers come from the guide; no dependency of gateway on guide."
+  },
+  {
+   "source": "single point of failure",
+   "relation": "part_of",
+   "target": "gateway",
+   "quote": "the gateway is both the single credential vault and the single point of failure at once",
+   "verifier": "co_mention",
+   "verifier_reason": "Gateway is the single point of failure; not a component of it."
+  }
+ ]
+}

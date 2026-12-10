@@ -23980,7 +23980,9 @@
   "confused-deputy": {
    "name": "confused deputy",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "confused-deputy pattern"
+   ],
    "status": "auto"
   },
   "static-permission-ceiling-designs": {
@@ -32726,6 +32728,80 @@
   "joint-coverage": {
    "name": "joint coverage",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latenteval-guide": {
+   "name": "LatentEval guide",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "owasp-mcp-guidance": {
+   "name": "OWASP MCP guidance",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "broad-scope-aggregation": {
+   "name": "broad-scope aggregation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "docker---enable-allowlist": {
+   "name": "Docker --enable allowlist",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "least-privilege-tool-filtering": {
+   "name": "least-privilege tool filtering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "health-checks": {
+   "name": "health checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-point-of-failure": {
+   "name": "single point of failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-sharing": {
+   "name": "token sharing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-connections": {
+   "name": "direct connections",
+   "type": "Method",
+   "aliases": [
+    "direct connection"
+   ],
+   "status": "auto"
+  },
+  "sbom": {
+   "name": "SBOM",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-server-scoped-credentials": {
+   "name": "per-server scoped credentials",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proxy": {
+   "name": "proxy",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -47043,6 +47119,36 @@
    "string": 0.8,
    "cosine": 0.827,
    "note": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single point of failure",
+   "b": "silent failure",
+   "b_id": "silent-failure",
+   "string": 0.757,
+   "cosine": 0.724,
+   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "direct connections",
+   "b": "direct generation",
+   "b_id": "direct-generation",
+   "string": 0.765,
+   "cosine": 0.785,
+   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-server scoped credentials",
+   "b": "task-scoped credentials",
+   "b_id": "task-scoped-credentials",
+   "string": 0.76,
+   "cosine": 0.862,
+   "note": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

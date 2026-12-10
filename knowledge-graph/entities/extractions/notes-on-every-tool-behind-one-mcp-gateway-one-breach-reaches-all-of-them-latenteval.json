@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "17b107fc7814d241",
+ "extracted_at": "2026-12-09T20:28:07-05:00",
+ "prompt_tokens": 1853,
+ "completion_tokens": 5337,
+ "reasoning_tokens": 4329,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 396.9,
+ "completion_tokens_all": 17337,
+ "entities": [
+  {
+   "name": "gateway",
+   "type": "Concept",
+   "quote": "The LatentEval guide argues that an MCP gateway fronts many servers as one endpoint and concentrates identity, credentials, policy, and availability into a single process."
+  },
+  {
+   "name": "Docker",
+   "type": "Tool",
+   "quote": "Docker's gateway runs each server in an isolated container"
+  },
+  {
+   "name": "SBOM",
+   "type": "Concept",
+   "quote": "verifies provenance with SBOM and supply-chain checks on pull and run"
+  },
+  {
+   "name": "OWASP",
+   "type": "Organization",
+   "quote": "OWASP warns about the confused deputy"
+  },
+  {
+   "name": "broad-scope aggregation",
+   "type": "Concept",
+   "quote": "OWASP warns about the confused deputy, where an MCP server acts with its own broad privileges rather than the user's, and against broad-scope aggregation like full Gmail access"
+  },
+  {
+   "name": "health checks",
+   "type": "Concept",
+   "quote": "more than one instance behind health checks"
+  },
+  {
+   "name": "per-server scoped credentials",
+   "type": "Concept",
+   "quote": "per-server scoped credentials"
+  },
+  {
+   "name": "direct connection",
+   "type": "Concept",
+   "quote": "A direct connection contains failure but scatters credentials."
+  },
+  {
+   "name": "proxy",
+   "type": "Concept",
+   "quote": "A proxy moves bytes; a gateway forms opinions."
+  }
+ ],
+ "relations": [
+  {
+   "source": "gateway",
+   "relation": "contrasts_with",
+   "target": "proxy",
+   "quote": "A proxy moves bytes; a gateway forms opinions. A proxy forwards traffic without deciding who the caller is, which credential to attach, or whether the call is allowed; a gateway authenticates the caller, brokers credentials, applies policy, and merges every server's tools into one endpoint.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets proxy and gateway against each other."
+  },
+  {
+   "source": "gateway",
+   "relation": "contrasts_with",
+   "target": "direct connection",
+   "quote": "A direct connection contains failure but scatters credentials. Direct wiring contains a failure to one tool and is credentialed one-to-one, while a gateway contains credentials to one vault and scatters a single failure across every tool; the shape of the wiring is where the credentials and the failures live.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts direct connection with gateway wiring."
+  },
+  {
+   "source": "Docker",
+   "relation": "uses",
+   "target": "SBOM",
+   "quote": "Docker's gateway runs each server in an isolated container, mounts secrets only into the target container at runtime, verifies provenance with SBOM and supply-chain checks on pull and run",
+   "verifier": "supported",
+   "verifier_reason": "Docker's gateway verifies provenance with SBOM.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OWASP",
+   "relation": "contrasts_with",
+   "target": "broad-scope aggregation",
+   "quote": "OWASP warns about the confused deputy, where an MCP server acts with its own broad privileges rather than the user's, and against broad-scope aggregation like full Gmail access; it recommends treating each server as an untrusted independent domain, scoping credentials per server, and never sharing tokens across servers.",
+   "verifier": "supported",
+   "verifier_reason": "OWASP warns against broad-scope aggregation."
+  },
+  {
+   "source": "gateway",
+   "relation": "uses",
+   "target": "health checks",
+   "quote": "The guidance is not to skip the gateway but to make it more reliable than the sum of what it fronts: more than one instance behind health checks, per-server scoped credentials, least-privilege tool filtering, and its own trace watched as closely as any server it fronts.",
+   "verifier": "supported",
+   "verifier_reason": "Gateway instances are described as behind health checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "gateway",
+   "relation": "uses",
+   "target": "per-server scoped credentials",
+   "quote": "The guidance is not to skip the gateway but to make it more reliable than the sum of what it fronts: more than one instance behind health checks, per-server scoped credentials, least-privilege tool filtering, and its own trace watched as closely as any server it fronts.",
+   "verifier": "supported",
+   "verifier_reason": "Per-server scoped credentials are listed as gateway practice.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

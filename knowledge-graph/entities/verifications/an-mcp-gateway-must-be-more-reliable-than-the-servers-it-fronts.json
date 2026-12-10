@@ -1,0 +1,54 @@
+{
+ "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1001,
+ "completion_tokens": 1031,
+ "reasoning_tokens": 832,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.8,
+ "completion_tokens_all": 1031,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gateway",
+   "relation": "depends_on",
+   "target": "LatentEval guide",
+   "verdict": "co_mention",
+   "reason": "Quote says numbers come from the guide; no dependency of gateway on guide."
+  },
+  {
+   "id": 1,
+   "source": "gateway",
+   "relation": "uses",
+   "target": "health checks",
+   "verdict": "supported",
+   "reason": "Gateway is run behind health checks, actively using them."
+  },
+  {
+   "id": 2,
+   "source": "least-privilege tool filtering",
+   "relation": "uses",
+   "target": "Docker --enable allowlist",
+   "verdict": "supported",
+   "reason": "Filtering is identified with the Docker --enable allowlist."
+  },
+  {
+   "id": 3,
+   "source": "confused-deputy pattern",
+   "relation": "uses",
+   "target": "token sharing",
+   "verdict": "supported",
+   "reason": "Token sharing is identified as the confused-deputy pattern."
+  },
+  {
+   "id": 4,
+   "source": "single point of failure",
+   "relation": "part_of",
+   "target": "gateway",
+   "verdict": "co_mention",
+   "reason": "Gateway is the single point of failure; not a component of it."
+  }
+ ]
+}
