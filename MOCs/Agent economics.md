@@ -41,6 +41,7 @@
 - [[a-frozen-canary-settles-model-drift-apart-from-input-drift-in-minutes|A frozen canary settles model drift apart from input drift in minutes]]
 - [[pre-warmed-environments-trade-a-5-minute-idle-price-for-setup-free-startup|Pre-warmed environments trade a 5-minute idle price for setup-free startup]]
 - [[compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers|Compaction keeps stable state cached at both the serving and harness layers]]
+- [[semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work|Semantic compaction boundaries move the trigger from the counter into the work]]
 
 ## Open questions
 

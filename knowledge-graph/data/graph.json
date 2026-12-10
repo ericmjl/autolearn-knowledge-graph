@@ -23938,6 +23938,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening.md"
+    },
+    {
+      "id": "context-compaction",
+      "type": "Concept",
+      "label": "Context Compaction",
+      "created_at": "2026-12-10T11:13:18.766952Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+        "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+        "notes-on-context-compaction-in-agent-frameworks",
+        "notes-on-context-compaction-is-a-decision-not-a-threshold",
+        "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+        "notes-on-managing-context-compaction",
+        "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+        "notes-on-trueforge-context-compaction-explained"
+      ]
+    },
+    {
+      "id": "raw-context-compaction-is-a-decision-not-a-threshold",
+      "type": "RawArticle",
+      "label": "Context Compaction Is a Decision, Not a Threshold",
+      "title": "Context Compaction Is a Decision, Not a Threshold",
+      "url": "https://blakecrosley.com/blog/agent-context-compaction",
+      "hash_sha256": "acce463e630d0b30",
+      "fetched_at": "2026-12-10T11:02:34Z",
+      "fetch_status": "ok",
+      "domain": "blakecrosley.com",
+      "path": "raw/context-compaction-is-a-decision-not-a-threshold.md",
+      "created_at": "2026-12-10T11:13:18Z"
+    },
+    {
+      "id": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "type": "SourceNote",
+      "label": "Notes on: Context Compaction Is a Decision, Not a Threshold",
+      "title": "Notes on: Context Compaction Is a Decision, Not a Threshold",
+      "raw": "context-compaction-is-a-decision-not-a-threshold",
+      "url": "https://blakecrosley.com/blog/agent-context-compaction",
+      "created_at": "2026-12-10T11:03:12Z",
+      "updated_at": "2026-12-10T11:03:12Z",
+      "path": "source-notes/notes-on-context-compaction-is-a-decision-not-a-threshold.md"
+    },
+    {
+      "id": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+      "type": "EvergreenNote",
+      "label": "Semantic compaction boundaries move the trigger from the counter into the work",
+      "title": "Semantic compaction boundaries move the trigger from the counter into the work",
+      "slug": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+      "inputs": [
+        "notes-on-context-compaction-is-a-decision-not-a-threshold",
+        "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
+      ],
+      "provenance_urls": [
+        "https://blakecrosley.com/blog/agent-context-compaction",
+        "https://shreyansh26.github.io/post/2026-06-01_kv-cache-compaction-compression/",
+        "https://codex.danielvaughan.com/2026/07/17/swe-mem-adaptive-memory-management-coding-agents-codex-cli-compaction-learned-compression-grpo/",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-10T11:10:07Z",
+      "updated_at": "2026-12-10T11:10:07Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work.md"
     }
   ],
   "edges": [
@@ -35151,6 +35220,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35649,6 +35746,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-context-compaction-in-agent-frameworks",
       "target": "raw-context-compaction-in-agent-frameworks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "raw-context-compaction-is-a-decision-not-a-threshold"
     },
     {
       "type": "SUMMARIZES",
@@ -42205,6 +42307,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+      "target": "notes-on-context-compaction-is-a-decision-not-a-threshold"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+      "target": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check",
       "target": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic"
     },
@@ -43465,29 +43577,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
-      "target": "prompt-injection",
+      "source": "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
+      "target": "context-compaction",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
-      "target": "context-window",
+      "source": "notes-on-context-compaction-in-agent-frameworks",
+      "target": "context-compaction",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
-      "target": "tool-results",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "context-compaction",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
-      "target": "context-window",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-is-a-decision-not-a-threshold",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-managing-context-compaction",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-should-the-model-decide-when-to-compact-its-context",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trueforge-context-compaction-explained",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work",
+      "target": "lower-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

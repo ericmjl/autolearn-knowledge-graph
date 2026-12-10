@@ -57,6 +57,7 @@
 - [[notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop|Building agents: When to fold subagents into your main agent loop]]
 - [[notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a|Multi-agent coordination patterns: Five approaches and when to use them]]
 - [[notes-on-when-to-use-subagents|When to Use Subagents]]
+- [[notes-on-context-compaction-is-a-decision-not-a-threshold|Context Compaction Is a Decision, Not a Threshold]]
 
 ## Notes
 
@@ -92,6 +93,7 @@
 - [[the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record|The supervisor pattern buys a legible interface, not an omniscient record]]
 - [[decomposition-pays-off-where-the-dependency-graph-exposes-sparse-bridge-edges|Decomposition pays off where the dependency graph exposes sparse bridge edges]]
 - [[within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal|Within-session drift floods the SOC; per-user baselines carry the signal]]
+- [[semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work|Semantic compaction boundaries move the trigger from the counter into the work]]
 
 ## Open questions
 

@@ -52,6 +52,7 @@
 - [[notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it|MCP Context Bloat: Where Tool Definitions Eat Your Token Budget and How to Cut It]]
 - [[notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval|Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval]]
 - [[notes-on-compaction-openai-api|Compaction | OpenAI API]]
+- [[notes-on-context-compaction-is-a-decision-not-a-threshold|Context Compaction Is a Decision, Not a Threshold]]
 
 ## Notes
 
