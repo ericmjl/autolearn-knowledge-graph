@@ -157,6 +157,7 @@
 - [[compaction-re-derives-state-at-every-window-boundary|Compaction re-derives state at every window boundary]]
 - [[compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening|Compaction summaries need provenance labels, session logging, and class-level screening]]
 - [[activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss|Activation patterns expose RAG poisoning that retrieval filters miss]]
+- [[sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed|Sealed holdouts stay honest only while every adaptation channel stays sealed]]
 
 ## Open questions
 

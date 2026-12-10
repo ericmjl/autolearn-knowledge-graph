@@ -1,0 +1,28 @@
+---
+type: "source-note"
+title: "Notes on: Preventing Train-Test Leakage in Private LLM Evaluation Sets"
+raw: "preventing-train-test-leakage-in-private-llm-evaluation-sets"
+url: "https://qabattle.com/blog/preventing-leakage-private-llm-evaluation-sets"
+created_at: "2026-12-10T22:05:26Z"
+updated_at: "2026-12-10T22:05:26Z"
+---
+
+# Notes on: Preventing Train-Test Leakage in Private LLM Evaluation Sets
+
+- Source: [[preventing-train-test-leakage-in-private-llm-evaluation-sets]]
+- Link: <https://qabattle.com/blog/preventing-leakage-private-llm-evaluation-sets>
+
+## What it says
+
+The source argues that a private eval holdout stays useful only while its outcomes remain independent of the work it judges. Leakage into prompt iterations, fine-tuning records, retrieval indexes, grader calibration, or debugging notes turns the score into a measure of familiarity with the test. Preventing it is an access and lineage problem, not a deduplication job: teams need stable identities and parent identifiers for every root source and derived example, append-only exposure records, threat-modeled transfer paths, exact plus grouped plus temporal plus reviewed semantic checks, family-first splits, three labeled dataset roles (development, shadow, sealed), independent calibration packs and graders, per-slice integrity statuses reported beside performance, and release rules that respond to exposure.
+
+## Claims drawn from this source
+
+- **Holdout independence is what makes the score mean anything.** A private eval set is useful only while its outcomes remain independent of the work it judges. If examples leak into prompt iterations, fine-tuning records, retrieval indexes, grader calibration, or debugging notes, the resulting score measures familiarity with the test as much as generalization to the product risk.
+- **Leakage prevention is an access and lineage problem, not a deduplication job.** Teams need to know where each example came from, which related artifacts exist, who saw it, what transformations were derived from it, and when exposure changed its eligibility for a sealed release gate. The ledger stores stable root, family, example, and transformation identifiers plus append-only exposure events (export, reviewer assignment, prompt-debug session, fine-tuning inclusion, retrieval indexing, incident reproduction, release-result disclosure).
+- **Indirect and organizational leakage outnumber direct contamination.** Direct contamination is easy to describe (the exact holdout prompt in training or few-shot examples), but indirect paths are more common: an engineer reads failures and adds matching rules to the system prompt, a support case becomes both a retrieval document and an eval example, an annotator copies a reference answer into a rubric, or a model grader is tuned against the same cases it later scores. Organizational leakage matters too: a public dashboard of per-example failures lets teams optimize toward the sealed set even if inputs are hidden, and repeated runs against one holdout select the best candidate, an adaptive overfitting pattern that argues for limit-run-frequency, delayed disclosure, or a fresh confirmation set.
+- **Exact hash checks are not enough.** Canonicalize superficial differences before exact matching and use family-level checks and near-duplicate detection for templates with changed names, IDs, or dates. Exact hashes miss paraphrases, shared source documents, translated variants, conversation siblings, and examples reconstructed from incident notes. Embedding similarity can create a review queue, but it is not a proof of leakage.
+- **Split by family, not by random row.** Random row splitting is unsafe when rows share a source. Assign the group first, then place the complete group into development, validation, or holdout, using the broadest relationship that could transfer an answer. Time-based splits answer whether a system tuned on earlier evidence generalizes to later cases, but combine time boundaries with family checks, and stratify after grouping while reporting rare-slice limitations rather than moving siblings across the boundary.
+- **Three labeled roles keep a regression suite from masquerading as an untouched holdout.** The development set is expected to be inspected and optimized against, the shadow set supports periodic internal checks with restricted example visibility, and the sealed set answers infrequent high-stakes release questions with the strongest controls. A sealed case disclosed for debugging is marked exposed immediately and should leave future claims of unseen performance; replenishment needs the same provenance scan and calibration as the original set.
+- **Graders and labels must stay independent of the sealed set.** Calibration examples should not all come from the sealed holdout; build a separate calibration pack, freeze the rubric version before final labeling, and assign deterministic graders to exact constraints while calibrating model graders on an independent labeled sample. Blind human review hides candidate identity and treatment order so leakage does not move from training data into judgment.
+- **Per-slice integrity status travels with the score.** Report uncertainty intervals, abstentions, missing labels, and sample counts per protected slice, separating score uncertainty from integrity uncertainty. Create an integrity status per slice (clean, partially exposed, unverified, or invalid). An invalid holdout cannot support the original release claim even if its score is high, and discovered leakage triggers invalidation and reruns on an uncontaminated set, with the corrected decision recorded rather than silently replacing the score.

@@ -186,6 +186,7 @@
 - [[notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation|When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation]]
 - [[notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels|Nine Judges, Two Effective Votes: Correlated Errors Undermine LLM Evaluation Panels]]
 - [[notes-on-llm-as-a-judge-consistency-is-not-validity|LLM-as-a-Judge: Consistency Is Not Validity]]
+- [[notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets|Preventing Train-Test Leakage in Private LLM Evaluation Sets]]
 
 ## Notes
 
@@ -391,6 +392,7 @@
 - [[evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative|Evaluation instruments decay with age and exposure, and refresh restores discriminative power]]
 - [[nine-correlated-judges-carry-about-two-votes-of-information|Nine correlated judges carry about two votes of information]]
 - [[judge-re-validation-runs-on-change-events-not-on-a-calendar|Judge re-validation runs on change events, not on a calendar]]
+- [[sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed|Sealed holdouts stay honest only while every adaptation channel stays sealed]]
 
 ## Open questions
 
