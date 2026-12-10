@@ -23539,6 +23539,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output.md"
+    },
+    {
+      "id": "raw-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "type": "RawArticle",
+      "label": "Paper page - Rethinking the Evaluation of Harness Evolution for Agents",
+      "title": "Paper page - Rethinking the Evaluation of Harness Evolution for Agents",
+      "url": "https://huggingface.co/papers/2607.12227",
+      "hash_sha256": "5c22ff6c607a9855",
+      "fetched_at": "2026-12-10T03:04:00Z",
+      "fetch_status": "ok",
+      "domain": "huggingface.co",
+      "path": "raw/paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents.md",
+      "created_at": "2026-12-10T03:27:12Z"
+    },
+    {
+      "id": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Paper page - Rethinking the Evaluation of Harness Evolution for Agents",
+      "title": "Notes on: Paper page - Rethinking the Evaluation of Harness Evolution for Agents",
+      "raw": "paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "url": "https://huggingface.co/papers/2607.12227",
+      "created_at": "2026-12-10T03:09:33Z",
+      "updated_at": "2026-12-10T03:09:33Z",
+      "path": "source-notes/notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents.md"
+    },
+    {
+      "id": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+      "type": "EvergreenNote",
+      "label": "A held-out gain counts only if it clears a matched-budget baseline",
+      "title": "A held-out gain counts only if it clears a matched-budget baseline",
+      "slug": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+      "inputs": [
+        "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+        "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
+      ],
+      "provenance_urls": [
+        "https://huggingface.co/papers/2607.12227",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3"
+      ],
+      "created_at": "2026-12-10T03:23:22Z",
+      "updated_at": "2026-12-10T03:23:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline.md"
     }
   ],
   "edges": [
@@ -34661,6 +34717,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35982,6 +36045,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "raw-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective",
       "target": "raw-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
     },
@@ -36860,6 +36928,16 @@
       "type": "SYNTHESIZES",
       "source": "a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift",
       "target": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+      "target": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+      "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
     },
     {
       "type": "SYNTHESIZES",
@@ -42850,8 +42928,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
-      "target": "routing",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+      "target": "evolved-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

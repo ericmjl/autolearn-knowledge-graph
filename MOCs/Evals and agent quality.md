@@ -175,6 +175,7 @@
 - [[notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests|LLM-as-a-Judge: Why Frontier Models Fail 50%+ Bias Tests]]
 - [[notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why|Agreement Measurement for Rubric-based LLM Judges: What to Report and Why]]
 - [[notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your|Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co]]
+- [[notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents|Paper page - Rethinking the Evaluation of Harness Evolution for Agents]]
 
 ## Notes
 
@@ -369,6 +370,7 @@
 - [[a-live-production-judge-needs-calibration-stress-testing-and-family-separation|A live production judge needs calibration, stress-testing, and family separation]]
 - [[abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale|Abstention drift is the leading canary for judge reliability at scale]]
 - [[silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output|Silent model swaps hide from infrastructure metrics; production fingerprints output distributions]]
+- [[a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline|A held-out gain counts only if it clears a matched-budget baseline]]
 
 ## Open questions
 

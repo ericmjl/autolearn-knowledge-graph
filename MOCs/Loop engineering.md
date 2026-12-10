@@ -227,6 +227,7 @@
 - [[a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift|A frozen human-anchor e-process separates judge drift from system drift]]
 - [[conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band|Conformal set size plus a drift gate re-derive the risk band]]
 - [[silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output|Silent model swaps hide from infrastructure metrics; production fingerprints output distributions]]
+- [[a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline|A held-out gain counts only if it clears a matched-budget baseline]]
 
 ## Open questions
 
