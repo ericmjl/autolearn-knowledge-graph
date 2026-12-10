@@ -1,0 +1,38 @@
+{
+ "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 935,
+ "completion_tokens": 661,
+ "reasoning_tokens": 532,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.5,
+ "completion_tokens_all": 661,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Bayesian regression",
+   "relation": "measured_by",
+   "target": "R2",
+   "verdict": "supported",
+   "reason": "Quote reports R2 = 0.884 as the regression's statistic."
+  },
+  {
+   "id": 1,
+   "source": "expert curation",
+   "relation": "improves_on",
+   "target": "public test sets",
+   "verdict": "supported",
+   "reason": "Expert curation prevents the loss that public test sets do not."
+  },
+  {
+   "id": 2,
+   "source": "refresh",
+   "relation": "depends_on",
+   "target": "loss of statistical separation",
+   "verdict": "supported",
+   "reason": "Loss of statistical separation is the principled trigger for a refresh."
+  }
+ ]
+}

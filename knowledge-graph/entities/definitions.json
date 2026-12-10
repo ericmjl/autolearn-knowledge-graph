@@ -5104,20 +5104,21 @@
    "verifier_reason": "Passage identifies it as 168 tasks and reports same-task Pass^5 and Mean@5 on it."
   },
   "arc-agi": {
-   "candidate": "ARC-AGI is a benchmark that reported a high-compute run at thousands of dollars per task against roughly $5 for a human.",
    "evidence_quote": "ARC-AGI reported a high-compute run at thousands of dollars per task against roughly $5 for a human",
-   "generated_at": "2026-12-05T16:36:38-05:00",
-   "input_hash": "151c34e21c678f7a",
+   "generated_at": "2026-12-10T10:45:59-05:00",
+   "input_hash": "a831e64ad9cedf7b",
    "model": "inkling-2-mini",
    "name": "ARC-AGI",
    "prompt_version": "d4",
    "source_notes": [
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+    "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
     "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters"
    ],
-   "text": "",
+   "text": "ARC-AGI is a benchmark that remains unsaturated despite prolonged exposure and is associated with high-compute runs costing thousands of dollars per task.",
    "type": "Dataset",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Passage only reports a high-compute run cost comparison, not what ARC-AGI is."
+   "verdict": "supported",
+   "verifier_reason": "Passages say ARC-AGI remains unsaturated despite prolonged exposure and report high-compute runs costing thousands per task."
   },
   "arc-agi-3": {
    "evidence_quote": "task-specific harness evolution beats fixed-harness sequential refinement by roughly 80% on ARC-AGI-3",
@@ -7156,6 +7157,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states AB-MCTS models score distribution with a Bayesian posterior for Thompson Sampling."
   },
+  "bayesian-regression": {
+   "evidence_quote": "a Bayesian regression (R2 = 0.884) assigns the signal most strongly to age and test-set scale.",
+   "generated_at": "2026-12-10T10:45:59-05:00",
+   "input_hash": "6eee4a4eaf3d1b60",
+   "model": "inkling-2-mini",
+   "name": "Bayesian regression",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+    "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+   ],
+   "text": "Bayesian regression is a statistical method used to estimate relationships among benchmark characteristics, assigning the signal most strongly to age and test-set scale.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages use Bayesian regression to find benchmark age and test-set size as the most consistent effects on saturation."
+  },
   "beaker": {
    "evidence_quote": "Beaker ran a dataset review of five widely used AI benchmarks, comparing task instructions, grading rules, and source files.",
    "generated_at": "2026-12-05T14:33:42-05:00",
@@ -7253,19 +7270,20 @@
    "verifier_reason": "Passages state behavioral drift is emergence of unintended strategies, one of three drift manifestations."
   },
   "behavioral-anchors": {
-   "evidence_quote": "Reference datasets of behavioral anchors turn evals from a one-time gate into a standing production watch",
-   "generated_at": "2026-12-05T20:35:34-05:00",
-   "input_hash": "acbb4a6e8dab7ed1",
+   "evidence_quote": "a small set of behavioral anchors, roughly 50 to 200 inputs, re-evaluated against the baseline on a cadence turns a static golden set into a production watch",
+   "generated_at": "2026-12-10T10:46:34-05:00",
+   "input_hash": "e26388420fd42ecd",
    "model": "inkling-2-mini",
    "name": "behavioral anchors",
    "prompt_version": "d4",
    "source_notes": [
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
     "reference-datasets-on-a-cadence-turn-static-evals-into-a-production-watch"
    ],
-   "text": "Behavioral anchors are reference datasets that turn evals from a one-time gate into a standing production watch.",
+   "text": "Behavioral anchors are a small set of inputs, roughly 50 to 200, re-evaluated against a baseline on a cadence to turn evals into a standing production watch.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states reference datasets of behavioral anchors turn evals from a one-time gate into a standing production watch."
+   "verifier_reason": "Passages state a small set of ~50-200 inputs re-evaluated against baseline on a cadence turns evals into a standing production watch."
   },
   "behavioral-anomaly": {
    "evidence_quote": "a behavioral anomaly is a statistical outlier on a single event",
@@ -7388,6 +7406,22 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "benchmark-saturation": {
+   "evidence_quote": "This study defines benchmark saturation as the loss of reliable discriminative power among top-performing models",
+   "generated_at": "2026-12-10T10:46:34-05:00",
+   "input_hash": "16397ddc549eccb9",
+   "model": "inkling-2-mini",
+   "name": "Benchmark saturation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+    "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+   ],
+   "text": "Benchmark saturation is the loss of reliable discriminative power among top-performing models, measured with an uncertainty-aware saturation index from leaderboard data.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines saturation as loss of reliable discriminative power among top-performing models, measured via uncertainty-aware index from leaderboard data."
   },
   "benchmark-score": {
    "evidence_quote": "A benchmark score is only as trustworthy as the instructions and grading rules behind it",
@@ -7793,6 +7827,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as forward agent walking premises to conclusion for sufficiency and backward agent walking conclusion back to constraints for necessity."
+  },
+  "big-bench-hard": {
+   "evidence_quote": "BIG-Bench Hard remaining unsaturated despite prolonged exposure",
+   "generated_at": "2026-12-10T10:46:34-05:00",
+   "input_hash": "9b23d3056206edef",
+   "model": "inkling-2-mini",
+   "name": "BIG-Bench Hard",
+   "prompt_version": "d4",
+   "source_notes": [
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+    "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+   ],
+   "text": "BIG-Bench Hard is an expert-curated benchmark that remains unsaturated despite prolonged exposure.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages say expert curation prevents saturation and that BIG-Bench Hard remains unsaturated despite prolonged exposure."
   },
   "bigquery-vertex-ai": {
    "evidence_quote": "using warehouse-native AI functions (Snowflake Cortex, BigQuery Vertex AI, Databricks AI Functions)",
@@ -13569,21 +13619,22 @@
    "verifier_reason": "Passage gives the performance claim but does not state that it is a knowledge layer."
   },
   "compiled-wiki": {
-   "evidence_quote": "a compiled wiki beats per-query RAG at moderate scale",
-   "generated_at": "2026-12-05T21:29:07-05:00",
-   "input_hash": "4039b5aeb5859807",
+   "evidence_quote": "A compiled wiki stays current by recompiling the claims whose sources changed",
+   "generated_at": "2026-12-10T10:45:12-05:00",
+   "input_hash": "39c495045b91eb31",
    "model": "inkling-2-mini",
    "name": "Compiled wiki",
    "prompt_version": "d4",
    "source_notes": [
     "a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise",
+    "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
     "past-the-synthesis-horizon-wikis-need-corpus-stratification-not-a-bigger-index",
     "scale-sets-the-wiki-versus-rag-crossover"
    ],
-   "text": "A compiled wiki is a knowledge store that compiles at ingest and amortizes query cost, beating per-query RAG below roughly 50,000 to 100,000 tokens of curated knowledge.",
+   "text": "A compiled wiki is a standing derived knowledge structure that compiles raw sources into pages at ingest, stays current by recompiling changed claims, and beats per-query RAG at moderate scale.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state the wiki compiles at ingest, amortizes query cost, and beats per-query RAG below roughly 50k-100k tokens of curated knowledge."
+   "verifier_reason": "Passages state it compiles raw sources into pages at ingest, recompiles changed claims, and beats per-query RAG at moderate scale."
   },
   "complete-traces": {
    "evidence_quote": "complete traces yield 65.9% agent-level and 30.3% step-level attribution accuracy",
@@ -20861,20 +20912,21 @@
   },
   "distribution-shift": {
    "evidence_quote": "distribution shift changes the traffic mix",
-   "generated_at": "2026-12-07T14:20:51-05:00",
-   "input_hash": "55f809726f7b7647",
+   "generated_at": "2026-12-10T10:45:12-05:00",
+   "input_hash": "4ee71ca5ebd63a1b",
    "model": "inkling-2-mini",
    "name": "distribution shift",
    "prompt_version": "d4",
    "source_notes": [
+    "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
     "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
     "notes-on-monitoring-judge-drift",
     "notes-on-probes-in-production"
    ],
-   "text": "Distribution shift is a change in the traffic mix or input distribution that can make evaluation or probes stale or misleading.",
+   "text": "Distribution shift is a change in traffic mix and input statistics that can leave pass rates flat while eval sets go stale, and is a dominant failure mode for production probes.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as a change in traffic mix/input distribution that can make eval sets or probes stale or misleading."
+   "verifier_reason": "Passages describe it as traffic-mix/input-statistics change leaving pass rates flat, and as the dominant failure mode for production probes."
   },
   "distribution-signals": {
    "generated_at": "2026-12-05T12:42:17-05:00",
@@ -21354,20 +21406,21 @@
   },
   "drift-detection": {
    "evidence_quote": "Drift detection in production is the primary eval, not the offline suite.",
-   "generated_at": "2026-12-08T00:32:09-05:00",
-   "input_hash": "e12abf6880ce6867",
+   "generated_at": "2026-12-10T10:45:59-05:00",
+   "input_hash": "78dbce8ba441ee8b",
    "model": "inkling-2-mini",
    "name": "drift detection",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "Drift detection is the production-time evaluation that monitors live systems for degradation along axes offline suites miss, such as prompt distribution, response quality, and provider-side drift.",
+   "text": "Drift detection is a monitoring technique that checks production traffic and behavior for changes, used as the primary evaluation rather than the offline suite.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe drift detection as the production-time eval monitoring live systems for degradation along axes offline suites miss."
+   "verifier_reason": "Passages describe drift detection on live traffic/behavior and state it is the primary production eval, not the offline suite."
   },
   "drift-gauntlet": {
    "evidence_quote": "zero post-block forgetting on all four Drift Gauntlet streams",
@@ -25554,19 +25607,20 @@
    "verifier_reason": "Passage only says a faithful summarizer over the same history fails to reproduce the gain; it does not say it is an LLM."
   },
   "faithfulness": {
-   "evidence_quote": "scoring the answer against the exact documents retrieved for it",
-   "generated_at": "2026-12-04T18:32:15-05:00",
-   "input_hash": "4550c509ff1bcbc2",
+   "evidence_quote": "Faithfulness closes that gap by scoring the answer against the exact documents retrieved for it",
+   "generated_at": "2026-12-10T10:46:34-05:00",
+   "input_hash": "509eb8fdd9bc6d83",
    "model": "inkling-2-mini",
    "name": "faithfulness",
    "prompt_version": "d4",
    "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
     "claim-level-faithfulness-is-the-actionable-check-that-a-grounded-model-used-its-context"
    ],
-   "text": "Faithfulness is a check that scores an answer against the exact documents retrieved for it by splitting the answer into atomic factual statements, labeling each claim supported or unsupported by the retrieved context, and taking the share of supported claims as the score.",
+   "text": "Faithfulness is a check that scores a grounded model's answer against the exact documents retrieved for it, by decomposing the answer into atomic claims and measuring the share supported by that context.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes claim decomposition, LLM labeling of supported/unsupported claims, and share of supported claims as score."
+   "verifier_reason": "Passage describes scoring the answer against retrieved documents via atomic-claim decomposition and share of supported claims."
   },
   "faithfulness-judge": {
    "evidence_quote": "A claim-level faithfulness judge scores a grounded answer against its retrieved context",
@@ -27073,6 +27127,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages compare decision-based compaction against fixed-interval summarization, noting it matches or exceeds it on quality while spending far fewer tokens."
+  },
+  "fixed-length-splits": {
+   "evidence_quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
+   "generated_at": "2026-12-10T10:47:16-05:00",
+   "input_hash": "83ad3b7cb5b00478",
+   "model": "inkling-2-mini",
+   "name": "fixed-length splits",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+    "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks"
+   ],
+   "text": "Fixed-length splits are a chunking strategy that splits documents into fixed-length pieces; they score lower nDCG@5 than paragraph-group chunking.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe fixed-length splits as a chunking strategy and report lower nDCG@5 than paragraph-group chunking."
   },
   "fixed-monitor": {
    "evidence_quote": "train a monitor on synthetic off-policy text elicited by an earlier checkpoint, freeze it, and read it on the updated model's on-policy generations",
@@ -28647,6 +28717,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states it is a fixed set of a few hundred inputs, never updated, re-run on a schedule with pinned questions, settling input drift from model drift in minutes."
+  },
+  "frozen-eval": {
+   "evidence_quote": "A frozen eval keeps running and producing plausible metrics while becoming meaningless.",
+   "generated_at": "2026-12-10T10:47:16-05:00",
+   "input_hash": "e1ac865702b21750",
+   "model": "inkling-2-mini",
+   "name": "frozen eval",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+    "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks"
+   ],
+   "text": "A frozen eval is an evaluation kept fixed against a specific index; once the corpus moves, it keeps producing plausible metrics while becoming meaningless.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state a frozen eval is valid only against its index and keeps producing plausible metrics while becoming meaningless after corpus moves."
   },
   "frozen-golden-set": {
    "generated_at": "2026-12-05T17:34:35-05:00",
@@ -47554,6 +47640,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a 166-page paper with a conventional human-readable proof and a Lean 4 formal proof checkable independently."
   },
+  "ndcg-5": {
+   "evidence_quote": "paragraph-group chunking achieves nDCG@5 around 59% vs ~40% for naive fixed-length splits",
+   "generated_at": "2026-12-10T10:47:16-05:00",
+   "input_hash": "f33000cfc94a7407",
+   "model": "inkling-2-mini",
+   "name": "nDCG@5",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+    "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks"
+   ],
+   "text": "nDCG@5 is a ranking metric used to score chunking strategies, with paragraph-group chunking around 59% versus ~40% for naive fixed-length splits.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages use nDCG@5 to score chunking strategies, with paragraph-group around 59% versus ~40% for naive fixed-length splits."
+  },
   "near-compute-a3-contrast": {
    "evidence_quote": "the near-compute A3 contrast shows the review signal alone, treated as advice, still amplifies 14/1800",
    "generated_at": "2026-12-04T17:34:12-05:00",
@@ -50998,18 +51100,19 @@
   },
   "paired-re-test": {
    "evidence_quote": "The audit is a paired re-test on the frozen set, not a fresh evaluation.",
-   "generated_at": "2026-12-08T09:30:26-05:00",
-   "input_hash": "f3d5f588af252be6",
+   "generated_at": "2026-12-10T10:47:16-05:00",
+   "input_hash": "8a61ebd5e2f256f2",
    "model": "inkling-2-mini",
    "name": "paired re-test",
    "prompt_version": "d4",
    "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
     "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
    ],
-   "text": "A paired re-test is an audit on a frozen set, not a fresh evaluation: repeat calls per task, summarize each task as a majority pass or rate, and compare the same tasks before and after, treating the task as the analytical unit.",
+   "text": "A paired re-test is an audit that re-runs the same frozen tasks before and after a change, repeating calls per task, summarizing each task as a majority pass or rate, and comparing with McNemar.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage defines it as a frozen-set audit with repeated calls, majority/rate summaries, before-after comparison, task as unit."
+   "verifier_reason": "Passages describe a paired re-test on a frozen set with repeated calls, majority pass/rate summaries, and McNemar comparison before/after."
   },
   "paired-regret": {
    "candidate": "Paired regret is the analysis method that ranks criteria by paired directional regret.",
@@ -51134,6 +51237,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly says to measure realism with the pairwise judge."
   },
+  "pairwise-ranking-accuracy": {
+   "evidence_quote": "CJE reached 94% pairwise ranking accuracy",
+   "generated_at": "2026-12-10T10:47:52-05:00",
+   "input_hash": "20a848a2551bc7be",
+   "model": "inkling-2-mini",
+   "name": "pairwise ranking accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-standing-calibration-needs-a-weekly-transportability-audit",
+    "notes-on-calibrating-llm-judges-to-business-value-cimo-labs"
+   ],
+   "text": "Pairwise ranking accuracy is a metric that measures how well a judge ranks outputs pairwise, reported as a percentage on prompt sets such as Chatbot Arena.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages report pairwise ranking accuracy as a percentage on Chatbot Arena prompts for judge ranking."
+  },
   "palisade-research": {
    "generated_at": "2026-12-05T05:34:42-05:00",
    "input_hash": "7246796b856b0661",
@@ -51252,6 +51371,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states supervision is required for effective agent use and depends on skills that atrophy from AI overuse."
+  },
+  "paragraph-group-chunking": {
+   "evidence_quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
+   "generated_at": "2026-12-10T10:47:52-05:00",
+   "input_hash": "d9a26a36e4298925",
+   "model": "inkling-2-mini",
+   "name": "paragraph-group chunking",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+    "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks"
+   ],
+   "text": "Paragraph-group chunking is a chunking strategy that groups paragraphs into chunks, scoring nDCG@5 around 59% versus about 40% for fixed-length splits.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe paragraph-group chunking as a strategy scoring nDCG@5 around 59% vs ~40% fixed-length."
   },
   "parallel-candidate-pooling": {
    "evidence_quote": "Parallel candidate pooling gives credit isolation without a critic.",
@@ -51738,8 +51873,8 @@
   },
   "pass-rate": {
    "evidence_quote": "The deploy-time gate fails the build when pass rate drops below a bar",
-   "generated_at": "2026-12-10T08:42:58-05:00",
-   "input_hash": "a20fdb00da802f1a",
+   "generated_at": "2026-12-10T10:45:12-05:00",
+   "input_hash": "8f2c44970d394e7c",
    "model": "inkling-2-mini",
    "name": "pass rate",
    "prompt_version": "d4",
@@ -51749,12 +51884,12 @@
     "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
     "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
     "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline",
-    "extreme-fidelity-loss-not-average-accuracy-exposes-degraded-hosted-routing"
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
    ],
-   "text": "Pass rate is a metric for how often a system, model or eval succeeds; it gates builds, compares releases and judges capability, though averages can hide uneven success.",
+   "text": "Pass rate is a metric used to score evaluation and model performance, such as whether a build clears a bar, whether a golden set stays comparable across refreshes, or whether a reference set still separates models.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a success measure that gates builds, tracks releases, and can hide uneven success in averages."
+   "verifier_reason": "Passages describe pass rate as a score used in CI gates, golden-set comparability, and reference-set separation; definition matches."
   },
   "pass-rate-alone": {
    "candidate": "Pass-rate alone is a single success-rate score that does not capture failure causes; the notes argue for pass-rate per failure category and per fatal bucket instead.",
@@ -51990,6 +52125,22 @@
    "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "peak-ji": {
+   "evidence_quote": "Manus founder Peak Ji confirmed the KV-cache hit rate as the single most important production agent metric",
+   "generated_at": "2026-12-10T10:47:52-05:00",
+   "input_hash": "66e1d41870914a7a",
+   "model": "inkling-2-mini",
+   "name": "Peak Ji",
+   "prompt_version": "d4",
+   "source_notes": [
+    "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+    "notes-on-anthropic-says-cache-misses-are-production-incidents"
+   ],
+   "text": "Peak Ji is the founder of Manus who calls the KV-cache hit rate the single most important metric for a production-stage AI agent.",
+   "type": "Person",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify Peak Ji as Manus founder and quote him calling KV-cache hit rate the key production-stage agent metric."
   },
   "pearson-r": {
    "evidence_quote": "Pearson r >= 0.90",
@@ -53195,19 +53346,20 @@
    "verifier_reason": "Passage states the plan is a schema-checked artifact with ordering, dependencies, acceptance criteria, resumability, and a cheap progress signal."
   },
   "plan-mode": {
-   "evidence_quote": "Things get better in plan mode, but there is some need for a lightweight inline plan mode",
-   "generated_at": "2026-12-05T05:35:02-05:00",
-   "input_hash": "2ccaddd30d98c3a7",
+   "evidence_quote": "Plan mode works by making the mode a tool, never by swapping the toolset",
+   "generated_at": "2026-12-10T10:47:52-05:00",
+   "input_hash": "412ae6f682be6a08",
    "model": "inkling-2-mini",
    "name": "plan mode",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-anthropic-says-cache-misses-are-production-incidents",
     "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post"
    ],
-   "text": "Plan mode is a mode in which model behavior improves, though it needs a lightweight inline form.",
+   "text": "Plan mode is a technique that makes the mode a tool rather than swapping the toolset, so the model restricts itself to read operations while tool definitions and the cached prefix stay unchanged.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage says things get better in plan mode, but it needs a lightweight inline form."
+   "verifier_reason": "Passages state plan mode is a tool, not a toolset swap, with read-only restriction and unchanged cached prefix."
   },
   "plancraft": {
    "evidence_quote": "On tasks requiring strict sequential reasoning (like planning in PlanCraft), every multi-agent variant tested degraded performance by 39-70%",
@@ -53639,18 +53791,19 @@
   },
   "position-swapped-controls": {
    "evidence_quote": "position-swapped controls discard verdicts that flip between orderings (roughly doubling judge cost)",
-   "generated_at": "2026-12-05T17:36:33-05:00",
-   "input_hash": "4da18a5f6fcb3da3",
+   "generated_at": "2026-12-10T10:48:19-05:00",
+   "input_hash": "c3248846eeb8e31f",
    "model": "inkling-2-mini",
    "name": "position-swapped controls",
    "prompt_version": "d4",
    "source_notes": [
+    "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing"
    ],
-   "text": "Position-swapped controls are an audit technique that discards judge verdicts that flip between orderings, at roughly double the judge cost.",
+   "text": "Position-swapped controls are a judge-audit technique that swaps response order and discards verdicts that flip between orderings, roughly doubling judge cost.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage describes them as an audit that discards verdicts flipping between orderings, roughly doubling judge cost."
+   "verifier_reason": "Passages describe it as an audit control that discards verdicts flipping between orderings, roughly doubling judge cost."
   },
   "positive-feedback": {
    "evidence_quote": "a 5% week-over-week drop in positive feedback counts as drift",
@@ -54840,19 +54993,20 @@
    "verifier_reason": "Passages state product-specific evals run on every transaction and beat generic benchmarks, purpose-built."
   },
   "production-drift-detection": {
-   "evidence_quote": "Production drift detection inverts the eval budget: online monitoring is the primary eval",
-   "generated_at": "2026-12-08T00:34:00-05:00",
-   "input_hash": "978806044239bb5a",
+   "evidence_quote": "Production drift detection uses four statistical signals with bounded cost.",
+   "generated_at": "2026-12-10T10:48:19-05:00",
+   "input_hash": "bc64456af1432851",
    "model": "inkling-2-mini",
    "name": "Production drift detection",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
     "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "Production drift detection is the idea that online monitoring is the primary eval for production LLM systems, while the frozen offline suite only gates predicted failures.",
+   "text": "Production drift detection is the practice of using four bounded-cost statistical signals to monitor production online, treating online monitoring as the primary eval and the frozen offline suite as supporting cast.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states it inverts the eval budget: online monitoring is primary, frozen offline suite gates predicted failures."
+   "verifier_reason": "Passages state it uses four bounded-cost statistical signals and inverts the eval budget, making online monitoring primary."
   },
   "production-evaluation": {
    "evidence_quote": "Production evaluation samples live traffic and routes flagged traces to a human review queue.",
@@ -54930,6 +55084,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines the production gate as a pinned three-number check with frozen anchor set, recorded judge identity, and migration protocol with anchor-set delta."
+  },
+  "production-incidents": {
+   "evidence_quote": "Every production incident becomes a golden case before it is closed.",
+   "generated_at": "2026-12-10T10:48:19-05:00",
+   "input_hash": "113461b7b39f39e8",
+   "model": "inkling-2-mini",
+   "name": "Production Incidents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-anthropic-says-cache-misses-are-production-incidents",
+    "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest"
+   ],
+   "text": "Production incidents are severity-rated production events, such as cache hit-rate drops that trigger alerts, and each one becomes a golden case before it is closed.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe severity-rated production events like cache hit-rate drops triggering alerts, each becoming a golden case before closure."
   },
   "production-interaction-set": {
    "evidence_quote": "applies a unanimous-agreement ensemble of curation judges to a 13.8K-example production interaction set",
@@ -55347,6 +55517,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "prometheus-2": {
+   "evidence_quote": "A cheap Prometheus 2 judge (7B and 8x7B, stable distribution, one to two orders of magnitude cheaper than frontier models) scores every production trace",
+   "generated_at": "2026-12-10T10:48:19-05:00",
+   "input_hash": "9cf72a4be366629e",
+   "model": "inkling-2-mini",
+   "name": "Prometheus 2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
+    "notes-on-judge-calibration-meta-evaluation"
+   ],
+   "text": "Prometheus 2 is a cheap judge model class, stable in distribution and one to two orders of magnitude cheaper than frontier models, used to score every production trace.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Prometheus 2 as a cheap, stable-distribution judge class, 1-2 orders of magnitude cheaper than frontier models, scoring every production trace."
+  },
   "promise": {
    "generated_at": "2026-12-07T01:24:00-05:00",
    "input_hash": "955a69d91ff4e862",
@@ -55484,18 +55670,19 @@
   },
   "prompt-caching": {
    "evidence_quote": "Prompt caching multiplies the constant, not the exponent.",
-   "generated_at": "2026-12-05T08:39:22-05:00",
-   "input_hash": "0de51870c7ec5476",
+   "generated_at": "2026-12-10T10:48:45-05:00",
+   "input_hash": "46ac8c8cdfe0938c",
    "model": "inkling-2-mini",
    "name": "prompt caching",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-anthropic-says-cache-misses-are-production-incidents",
     "notes-on-optimal-context-window-for-coding-agents-langwatch"
    ],
-   "text": "Prompt caching is a technique that multiplies the constant, not the exponent, in token-cost growth.",
+   "text": "Prompt caching is a technique for reusing cached prefixes; auto-caching caches the prefix with a single cache_control parameter, and it multiplies the constant cost of a larger context window rather than the exponent.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage directly states prompt caching multiplies the constant, not the exponent, in token-cost growth."
+   "verifier_reason": "Passages describe prompt caching as caching/reusing prefixes (auto-caching via single cache_control) and state it multiplies the constant, not the exponent."
   },
   "prompt-chaining": {
    "evidence_quote": "Prompt chaining decomposes complex problems into steps.",
@@ -57649,19 +57836,20 @@
    "verifier_reason": "Passages use R^2 to report fit quality of fitted exponents, functional forms, and predictive models (e.g., R^2 = 0.994, >0.99, 0.513)."
   },
   "r2": {
-   "evidence_quote": "cross-validated R2 = 0.373",
-   "generated_at": "2026-12-04T23:40:47-05:00",
-   "input_hash": "fbbb7dc314e7c7bb",
+   "evidence_quote": "The fitted model achieves cross-validated R2 = 0.373",
+   "generated_at": "2026-12-10T10:48:45-05:00",
+   "input_hash": "19ac426901804411",
    "model": "inkling-2-mini",
    "name": "R2",
    "prompt_version": "d4",
    "source_notes": [
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
     "notes-on-capable-language-models-can-outgrow-the-benefits-of-collaboration-mit-media-lab"
    ],
-   "text": "R2 is a metric reported for a fitted model as cross-validated R2.",
+   "text": "R2 is a metric reported for regression and predictive models to quantify fit, including cross-validated fit.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage reports the fitted model achieving cross-validated R2 = 0.373, supporting R2 as a metric reported for a fitted model."
+   "verifier_reason": "Passages report R2 for a Bayesian regression and a predictive model, including cross-validated R2, quantifying fit."
   },
   "rag": {
    "evidence_quote": "RAG, by contrast, retrieves and re-incorporates external documents on every question, re-deriving knowledge from scratch each time.",
@@ -57682,6 +57870,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe RAG as retrieving and re-incorporating external documents on every question, re-deriving knowledge from scratch each time rather than compiling once."
+  },
+  "rag-eval-invalidation-paradox": {
+   "generated_at": "2026-12-10T10:48:45-05:00",
+   "input_hash": "ba0d1e9311850865",
+   "model": "inkling-2-mini",
+   "name": "The RAG Eval Invalidation Paradox",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
+    "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "rag-evaluation": {
    "evidence_quote": "RAG evaluation must separate retrieval metrics (context precision, recall) from response faithfulness",
@@ -57900,19 +58103,20 @@
    "verifier_reason": "Passage directly states it routes every AI request to the lowest-cost model clearing a quality bar, cutting inference bill while completing the same work."
   },
   "rand-judge-reliability-harness": {
-   "evidence_quote": "the RAND Judge Reliability Harness found no judge uniformly reliable across benchmarks",
-   "generated_at": "2026-12-06T05:22:34-05:00",
-   "input_hash": "5217af093b08114f",
+   "evidence_quote": "the RAND Judge Reliability Harness found no judge uniformly reliable across safety, persuasion, misuse, and agentic benchmarks",
+   "generated_at": "2026-12-10T10:48:45-05:00",
+   "input_hash": "69c46bbc88edfabb",
    "model": "inkling-2-mini",
    "name": "RAND Judge Reliability Harness",
    "prompt_version": "d4",
    "source_notes": [
+    "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
     "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite"
    ],
-   "text": "The RAND Judge Reliability Harness evaluates judges across benchmarks and found no judge uniformly reliable after formatting, paraphrasing, and verbosity changes.",
+   "text": "The RAND Judge Reliability Harness is a reliability harness for LLM judges; it found no judge uniformly reliable across safety, persuasion, misuse, and agentic benchmarks.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage says the harness found no judge uniformly reliable across benchmarks after formatting, paraphrasing, and verbosity changes."
+   "verifier_reason": "Passages identify it as a harness evaluating judge reliability, finding no judge uniformly reliable across benchmarks."
   },
   "random-forest": {
    "candidate": "Random forest is a model used for pre-transition discrimination, reaching ROC-AUC 0.813 in the notes.",
@@ -58507,6 +58711,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe re-calibration triggered by rubric edits, provider upgrades, probe regression, agreement/score drift, not a fixed calendar."
+  },
+  "re-derivation": {
+   "evidence_quote": "Re-derivation is the observable symptom",
+   "generated_at": "2026-12-10T10:49:17-05:00",
+   "input_hash": "ddf45f13a3acc6e2",
+   "model": "inkling-2-mini",
+   "name": "re-derivation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-context-compaction-is-a-decision-not-a-threshold",
+    "semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work"
+   ],
+   "text": "Re-derivation is the observable symptom that an agent, after a compaction, redoes work it had already done, meaning the trigger fired in the wrong place.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages directly define it as the observable symptom of an agent redoing already-done work after compaction, indicating the trigger fired in the wrong place."
   },
   "re-inspection": {
    "generated_at": "2026-12-04T18:40:31-05:00",
@@ -59125,18 +59345,20 @@
    "verifier_reason": "Passages state it reviews reasoning traces and can miss defects hidden inside invoked tools/skills, so effects should be inspected too."
   },
   "reasoning.effort": {
-   "generated_at": "2026-12-07T23:25:53-05:00",
-   "input_hash": "5a100a08d110e348",
+   "evidence_quote": "carrying the latest explicitly set value for each updated field, reasoning.effort and text.format",
+   "generated_at": "2026-12-10T10:49:17-05:00",
+   "input_hash": "6ef7c7be2854bba2",
    "model": "inkling-2-mini",
    "name": "reasoning.effort",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-compaction-openai-api",
     "notes-on-tool-calling"
    ],
-   "text": "",
+   "text": "reasoning.effort is an API configuration field whose latest explicitly set value is replayed after automatic compaction; tool search is not combinable with reasoning.effort \"none\".",
    "type": "Concept",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is an updated configuration field whose latest explicitly set value is replayed after automatic compaction, and that tool search is not combinable with reasoning.effort \"none\"."
   },
   "rebalanced-data": {
    "evidence_quote": "resample the set for rare failures, tune on the rebalanced data",
@@ -59783,6 +60005,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage reports refusal-detection accuracy values, implying it measures accuracy of refusal detection."
   },
+  "refusal-rate-fingerprinting": {
+   "evidence_quote": "refusal rate fingerprinting (refusal frequency by category, alert on changes exceeding 5 percentage points over the 7-day baseline",
+   "generated_at": "2026-12-10T10:49:17-05:00",
+   "input_hash": "a34d208a3da0c7b6",
+   "model": "inkling-2-mini",
+   "name": "refusal rate fingerprinting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+    "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output"
+   ],
+   "text": "Refusal rate fingerprinting is a production drift-detection signal that tracks refusal frequency by category and alerts on changes exceeding 5 percentage points over a 7-day baseline, with a 3-5 day lead and about a 2% false positive rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a production drift-detection signal tracking refusal frequency by category, alerting on >5 point changes over a 7-day baseline, with 3-5 day lead and ~2% false positive rate."
+  },
   "regenerate-rate": {
    "generated_at": "2026-12-07T08:31:56-05:00",
    "input_hash": "d6a349430cf5bc41",
@@ -60221,18 +60459,19 @@
   },
   "release-rule": {
    "evidence_quote": "The release rule is registered before any number moves",
-   "generated_at": "2026-12-08T09:30:49-05:00",
-   "input_hash": "14ae653ca400afc0",
+   "generated_at": "2026-12-10T10:49:17-05:00",
+   "input_hash": "7c5a0027f419eaba",
    "model": "inkling-2-mini",
    "name": "release rule",
    "prompt_version": "d4",
    "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
     "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline"
    ],
-   "text": "A release rule is a pre-registered standard that names the smallest meaningful difference, the maximum critical failures, and the rollback trigger before any number moves.",
+   "text": "A release rule is a pre-registered decision naming the smallest meaningful difference, maximum critical failures and rollback trigger, registered before any number moves and tied to frozen tasks, judge and index version.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states the release rule is registered before any number moves and names smallest meaningful difference, maximum critical failures, and rollback trigger."
+   "verifier_reason": "Passages state it is registered before any number moves, naming smallest meaningful difference, max critical failures and rollback trigger, tied to frozen tasks, judge and index version."
   },
   "relevance": {
    "evidence_quote": "Relevance measures whether a passage matches the query",
@@ -73836,12 +74075,13 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tianpan.co": {
-   "generated_at": "2026-12-07T18:20:01-05:00",
-   "input_hash": "bdd18d7f3ac27910",
+   "generated_at": "2026-12-10T10:45:59-05:00",
+   "input_hash": "658be9318a0ce406",
    "model": "inkling-2-mini",
    "name": "TianPan.co",
    "prompt_version": "d4",
    "source_notes": [
+    "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
     "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
@@ -80939,5 +81179,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T08:50:06-05:00"
+ "updated_at": "2026-12-10T10:49:50-05:00"
 }

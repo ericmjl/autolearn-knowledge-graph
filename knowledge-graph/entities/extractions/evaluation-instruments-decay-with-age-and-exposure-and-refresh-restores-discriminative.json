@@ -1,0 +1,112 @@
+{
+ "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3e98844d23764700",
+ "extracted_at": "2026-12-10T10:22:34-05:00",
+ "prompt_tokens": 1388,
+ "completion_tokens": 6035,
+ "reasoning_tokens": 5241,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.9,
+ "completion_tokens_all": 6035,
+ "entities": [
+  {
+   "name": "Evaluation instrument",
+   "type": "Concept",
+   "quote": "An evaluation instrument decays."
+  },
+  {
+   "name": "Benchmark saturation",
+   "type": "Concept",
+   "quote": "29 of 60 benchmarks show high or very high saturation"
+  },
+  {
+   "name": "ARC-AGI",
+   "type": "Dataset",
+   "quote": "with ARC-AGI and BIG-Bench Hard remaining unsaturated despite prolonged exposure."
+  },
+  {
+   "name": "BIG-Bench Hard",
+   "type": "Dataset",
+   "quote": "with ARC-AGI and BIG-Bench Hard remaining unsaturated despite prolonged exposure."
+  },
+  {
+   "name": "Bayesian regression",
+   "type": "Method",
+   "quote": "a Bayesian regression (R2 = 0.884) assigns the signal most strongly to age and test-set scale."
+  },
+  {
+   "name": "R2",
+   "type": "Metric",
+   "quote": "a Bayesian regression (R2 = 0.884) assigns the signal most strongly to age and test-set scale."
+  },
+  {
+   "name": "expert curation",
+   "type": "Method",
+   "quote": "public test sets, closed-ended formats, and templated construction do not prevent the loss, while expert curation does"
+  },
+  {
+   "name": "public test sets",
+   "type": "Concept",
+   "quote": "public test sets, closed-ended formats, and templated construction do not prevent the loss, while expert curation does"
+  },
+  {
+   "name": "behavioral anchors",
+   "type": "Concept",
+   "quote": "a small set of behavioral anchors, roughly 50 to 200 inputs, re-evaluated against the baseline on a cadence turns a static golden set into a production watch."
+  },
+  {
+   "name": "refresh",
+   "type": "Concept",
+   "quote": "the principled trigger for a refresh is the loss of statistical separation"
+  },
+  {
+   "name": "loss of statistical separation",
+   "type": "Concept",
+   "quote": "the principled trigger for a refresh is the loss of statistical separation"
+  },
+  {
+   "name": "pass rates",
+   "type": "Metric",
+   "quote": "A reference set that stops separating top models keeps reporting pass rates while telling you nothing."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Bayesian regression",
+   "relation": "measured_by",
+   "target": "R2",
+   "quote": "a Bayesian regression (R2 = 0.884) assigns the signal most strongly to age and test-set scale.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports R2 = 0.884 as the regression's statistic."
+  },
+  {
+   "source": "expert curation",
+   "relation": "improves_on",
+   "target": "public test sets",
+   "quote": "public test sets, closed-ended formats, and templated construction do not prevent the loss, while expert curation does",
+   "verifier": "supported",
+   "verifier_reason": "Expert curation prevents the loss that public test sets do not."
+  },
+  {
+   "source": "refresh",
+   "relation": "depends_on",
+   "target": "loss of statistical separation",
+   "quote": "the principled trigger for a refresh is the loss of statistical separation",
+   "verifier": "supported",
+   "verifier_reason": "Loss of statistical separation is the principled trigger for a refresh."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

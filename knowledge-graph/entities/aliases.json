@@ -1513,7 +1513,8 @@
    "name": "pass rate",
    "type": "Metric",
    "aliases": [
-    "pass-rate"
+    "pass-rate",
+    "pass rates"
    ],
    "status": "auto"
   },
@@ -33833,6 +33834,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "evaluation-instrument": {
+   "name": "Evaluation instrument",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchmark-saturation": {
+   "name": "Benchmark saturation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "big-bench-hard": {
+   "name": "BIG-Bench Hard",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bayesian-regression": {
+   "name": "Bayesian regression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expert-curation": {
+   "name": "expert curation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "public-test-sets": {
+   "name": "public test sets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refresh": {
+   "name": "refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loss-of-statistical-separation": {
+   "name": "loss of statistical separation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation": {
+   "name": "When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uncertainty-aware-saturation-index": {
+   "name": "uncertainty-aware saturation index",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "r-2_bayes": {
+   "name": "R^2_Bayes",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expert-curated-benchmarks": {
+   "name": "expert-curated benchmarks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -48848,6 +48921,36 @@
    "string": 0.8,
    "cosine": 0.814,
    "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evaluation instrument",
+   "b": "evaluation suite",
+   "b_id": "evaluation-suite",
+   "string": 0.757,
+   "cosine": 0.813,
+   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "expert curation",
+   "b": "execution",
+   "b_id": "execution",
+   "string": 0.75,
+   "cosine": 0.675,
+   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "refresh",
+   "b": "refresh loop",
+   "b_id": "refresh-loop",
+   "string": 0.737,
+   "cosine": 0.887,
+   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1041,
+ "completion_tokens": 589,
+ "reasoning_tokens": 423,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.7,
+ "completion_tokens_all": 589,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "benchmark saturation",
+   "relation": "measured_by",
+   "target": "uncertainty-aware saturation index",
+   "verdict": "supported",
+   "reason": "Quote says saturation is measured with the uncertainty-aware saturation index."
+  },
+  {
+   "id": 1,
+   "source": "Bayesian regression",
+   "relation": "measured_by",
+   "target": "R^2_Bayes",
+   "verdict": "supported",
+   "reason": "Quote reports R^2_Bayes as the regression's metric/statistic."
+  },
+  {
+   "id": 2,
+   "source": "ARC-AGI",
+   "relation": "part_of",
+   "target": "expert-curated benchmarks",
+   "verdict": "supported",
+   "reason": "Quote lists ARC-AGI among expert-curated benchmarks."
+  },
+  {
+   "id": 3,
+   "source": "BIG-Bench Hard",
+   "relation": "part_of",
+   "target": "expert-curated benchmarks",
+   "verdict": "supported",
+   "reason": "Quote lists BIG-Bench Hard among expert-curated benchmarks."
+  }
+ ]
+}

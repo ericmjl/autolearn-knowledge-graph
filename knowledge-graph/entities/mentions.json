@@ -870,7 +870,7 @@
   "type": "Concept",
   "quote": "A frozen eval is only valid against the index it was written against",
   "id": "frozen-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -879,7 +879,7 @@
   "type": "Concept",
   "quote": "A frozen eval is only valid against the index it was written against",
   "id": "index",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -888,7 +888,7 @@
   "type": "Method",
   "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
   "id": "paragraph-group-chunking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -897,7 +897,7 @@
   "type": "Method",
   "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
   "id": "fixed-length-splits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -906,7 +906,7 @@
   "type": "Metric",
   "quote": "paragraph-group chunking scores nDCG@5 around 59% against ~40% for fixed-length splits",
   "id": "ndcg-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -924,7 +924,7 @@
   "type": "Method",
   "quote": "snapshot the top-5 retrieved document IDs per eval query as a retrieval fingerprint at index creation",
   "id": "retrieval-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -933,7 +933,7 @@
   "type": "Tool",
   "quote": "version the index (docs_index_prod points at a dated name)",
   "id": "docs_index_prod",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -942,7 +942,7 @@
   "type": "Method",
   "quote": "120 tasks, three calls each, majority pass, McNemar comparison",
   "id": "mcnemar-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -969,7 +969,7 @@
   "type": "Concept",
   "quote": "Pre-register the release rule against the substrate, not just the model",
   "id": "substrate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -978,7 +978,7 @@
   "type": "Paper",
   "quote": "The RAG Eval Invalidation Paradox: Why Updating Your Knowledge Base Breaks Your Benchmarks - TianPan.co",
   "id": "rag-eval-invalidation-paradox",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
@@ -12102,6 +12102,114 @@
   "type": "Concept",
   "quote": "you redact the trace and add it to the regression suite; the suite grows by confirmed evidence, not by speculation",
   "id": "regression-suite",
+  "how": "alias"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "Evaluation instrument",
+  "type": "Concept",
+  "quote": "An evaluation instrument decays.",
+  "id": "evaluation-instrument",
+  "how": "new"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "Benchmark saturation",
+  "type": "Concept",
+  "quote": "29 of 60 benchmarks show high or very high saturation",
+  "id": "benchmark-saturation",
+  "how": "new"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "ARC-AGI",
+  "type": "Dataset",
+  "quote": "with ARC-AGI and BIG-Bench Hard remaining unsaturated despite prolonged exposure.",
+  "id": "arc-agi",
+  "how": "alias"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "BIG-Bench Hard",
+  "type": "Dataset",
+  "quote": "with ARC-AGI and BIG-Bench Hard remaining unsaturated despite prolonged exposure.",
+  "id": "big-bench-hard",
+  "how": "new"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "Bayesian regression",
+  "type": "Method",
+  "quote": "a Bayesian regression (R2 = 0.884) assigns the signal most strongly to age and test-set scale.",
+  "id": "bayesian-regression",
+  "how": "new"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "R2",
+  "type": "Metric",
+  "quote": "a Bayesian regression (R2 = 0.884) assigns the signal most strongly to age and test-set scale.",
+  "id": "r2",
+  "how": "alias"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "expert curation",
+  "type": "Method",
+  "quote": "public test sets, closed-ended formats, and templated construction do not prevent the loss, while expert curation does",
+  "id": "expert-curation",
+  "how": "new"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "public test sets",
+  "type": "Concept",
+  "quote": "public test sets, closed-ended formats, and templated construction do not prevent the loss, while expert curation does",
+  "id": "public-test-sets",
+  "how": "new"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "behavioral anchors",
+  "type": "Concept",
+  "quote": "a small set of behavioral anchors, roughly 50 to 200 inputs, re-evaluated against the baseline on a cadence turns a static golden set into a production watch.",
+  "id": "behavioral-anchors",
+  "how": "alias"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "refresh",
+  "type": "Concept",
+  "quote": "the principled trigger for a refresh is the loss of statistical separation",
+  "id": "refresh",
+  "how": "new"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "loss of statistical separation",
+  "type": "Concept",
+  "quote": "the principled trigger for a refresh is the loss of statistical separation",
+  "id": "loss-of-statistical-separation",
+  "how": "new"
+ },
+ {
+  "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+  "kind": "evergreen",
+  "surface": "pass rates",
+  "type": "Metric",
+  "quote": "A reference set that stops separating top models keeps reporting pass rates while telling you nothing.",
+  "id": "pass-rate",
   "how": "alias"
  },
  {
@@ -57543,7 +57651,7 @@
   "type": "Concept",
   "quote": "The fix is eval anchoring: version the index and the eval set as a matched pair",
   "id": "eval-anchoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
@@ -57561,7 +57669,7 @@
   "type": "Concept",
   "quote": "The only signal of invalidity is metric drift that does not correlate to any model or infrastructure change",
   "id": "metric-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
@@ -57597,7 +57705,7 @@
   "type": "Metric",
   "quote": "context recall dropped from 0.87 to 0.71",
   "id": "context-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
@@ -57606,7 +57714,7 @@
   "type": "Concept",
   "quote": "Embedding model migration creates a category error in calibration.",
   "id": "embedding-model-migration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
@@ -57615,7 +57723,7 @@
   "type": "Concept",
   "quote": "Incremental document additions are the most dangerous corpus update.",
   "id": "incremental-document-additions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
@@ -57624,7 +57732,7 @@
   "type": "Method",
   "quote": "run an anchor check after every corpus update",
   "id": "anchor-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
@@ -57633,7 +57741,7 @@
   "type": "Concept",
   "quote": "Incremental document additions are the most dangerous corpus update.",
   "id": "corpus-update",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
@@ -60900,6 +61008,78 @@
   "type": "Method",
   "quote": "A 3,240-episode ablation links localisation of three documents to lower collapse in the tested configuration",
   "id": "localisation-of-three-documents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "kind": "source-note",
+  "surface": "When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+  "type": "Paper",
+  "quote": "Notes on: When AI Benchmarks Plateau: A Systematic Study of Benchmark Saturation",
+  "id": "when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "kind": "source-note",
+  "surface": "benchmark saturation",
+  "type": "Concept",
+  "quote": "This study defines benchmark saturation as the loss of reliable discriminative power among top-performing models",
+  "id": "benchmark-saturation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "kind": "source-note",
+  "surface": "uncertainty-aware saturation index",
+  "type": "Metric",
+  "quote": "measures it with an uncertainty-aware saturation index computed from leaderboard data",
+  "id": "uncertainty-aware-saturation-index",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "kind": "source-note",
+  "surface": "Bayesian regression",
+  "type": "Method",
+  "quote": "A Bayesian regression (R^2_Bayes = 0.884 +/- 0.012) finds benchmark age and test-set size the most consistent effects",
+  "id": "bayesian-regression",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "kind": "source-note",
+  "surface": "R^2_Bayes",
+  "type": "Metric",
+  "quote": "A Bayesian regression (R^2_Bayes = 0.884 +/- 0.012) finds benchmark age and test-set size the most consistent effects",
+  "id": "r-2_bayes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "kind": "source-note",
+  "surface": "expert-curated benchmarks",
+  "type": "Concept",
+  "quote": "Expert-curated benchmarks show lower saturation at comparable ages",
+  "id": "expert-curated-benchmarks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "kind": "source-note",
+  "surface": "ARC-AGI",
+  "type": "Dataset",
+  "quote": "including ARC-AGI and BIG-Bench Hard",
+  "id": "arc-agi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+  "kind": "source-note",
+  "surface": "BIG-Bench Hard",
+  "type": "Dataset",
+  "quote": "including ARC-AGI and BIG-Bench Hard",
+  "id": "big-bench-hard",
   "how": "alias"
  },
  {
