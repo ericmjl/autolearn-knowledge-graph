@@ -76,6 +76,7 @@
 - [[notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes|Compaction as Epistemic Failure: How Coding Agents Fabricate Results from Killed Processes — and How to Defend Your Codex CLI Workflows]]
 - [[notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring|MonitoringBench: Semi-Automated Red-Teaming for Agent Monitoring]]
 - [[notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold|Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold]]
+- [[notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval|Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval]]
 
 ## Notes
 
@@ -150,6 +151,7 @@
 - [[pinning-in-context-constraints-is-necessary-but-not-sufficient|Pinning in-context constraints is necessary but not sufficient]]
 - [[a-monitoring-promise-is-only-as-strong-as-its-capture|A monitoring promise is only as strong as its capture]]
 - [[elicited-only-catch-rates-overstate-monitor-strength|Elicited-only catch rates overstate monitor strength]]
+- [[an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts|An MCP gateway must be more reliable than the servers it fronts]]
 
 ## Open questions
 

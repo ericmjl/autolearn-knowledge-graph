@@ -23404,6 +23404,76 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale.md"
+    },
+    {
+      "id": "every-tool",
+      "type": "Concept",
+      "label": "Every Tool",
+      "created_at": "2026-12-10T01:20:56.817217Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "an-llm-judge-advises-while-deterministic-checks-decide",
+        "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+        "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
+        "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
+        "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+        "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+        "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+        "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+      ]
+    },
+    {
+      "id": "raw-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+      "type": "RawArticle",
+      "label": "Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval",
+      "title": "Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval",
+      "url": "https://latenteval.ai/guides/mcp-gateway",
+      "hash_sha256": "2fb10b4da6303ed9",
+      "fetched_at": "2026-12-10T01:06:51Z",
+      "fetch_status": "ok",
+      "domain": "latenteval.ai",
+      "path": "raw/every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval.md",
+      "created_at": "2026-12-10T01:20:56Z"
+    },
+    {
+      "id": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+      "type": "SourceNote",
+      "label": "Notes on: Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval",
+      "title": "Notes on: Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval",
+      "raw": "every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+      "url": "https://latenteval.ai/guides/mcp-gateway",
+      "created_at": "2026-12-10T01:08:22Z",
+      "updated_at": "2026-12-10T01:08:22Z",
+      "path": "source-notes/notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval.md"
+    },
+    {
+      "id": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+      "type": "EvergreenNote",
+      "label": "An MCP gateway must be more reliable than the servers it fronts",
+      "title": "An MCP gateway must be more reliable than the servers it fronts",
+      "slug": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+      "inputs": [
+        "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+        "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant"
+      ],
+      "provenance_urls": [
+        "https://latenteval.ai/guides/mcp-gateway",
+        "https://arxiv.org/html/2511.20920v1",
+        "https://developers.openai.com/api/docs/guides/reasoning",
+        "https://www.csoonline.com/article/4240662/openais-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed.html",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://xint.io/blog/compaction-smuggling-reasoning-traces"
+      ],
+      "created_at": "2026-12-10T01:17:09Z",
+      "updated_at": "2026-12-10T01:17:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts.md"
     }
   ],
   "edges": [
@@ -34393,6 +34463,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -35051,6 +35191,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
       "target": "raw-evaluation-how-do-you-know-any-of-this-is-working"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+      "target": "raw-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval"
     },
     {
       "type": "SUMMARIZES",
@@ -37347,6 +37492,16 @@
       "type": "SYNTHESIZES",
       "source": "an-llm-wiki-stays-current-through-typed-drift-checks-and-risk-scaled-review",
       "target": "compiled-wiki-trades-per-query-retrieval-for-persistent-knowledge"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+      "target": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+      "target": "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant"
     },
     {
       "type": "SYNTHESIZES",
@@ -42552,71 +42707,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
-      "target": "judge-reliability",
+      "source": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-building-a-golden-eval-dataset-from-production-traffic",
-      "target": "judge-reliability",
+      "source": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+      "target": "mcp-server",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
-      "target": "judge-reliability",
+      "source": "notes-on-introducing-tool-retrieval-in-the-gemini-api",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
-      "target": "judge-reliability",
+      "source": "an-llm-judge-advises-while-deterministic-checks-decide",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
-      "target": "judge-reliability",
+      "source": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
-      "target": "judge-reliability",
+      "source": "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
-      "target": "judge-reliability",
+      "source": "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
-      "target": "judge-reliability",
+      "source": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-live-production-judge-needs-calibration-stress-testing-and-family-separation",
-      "target": "judge-reliability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
-      "target": "judge-reliability",
+      "source": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
