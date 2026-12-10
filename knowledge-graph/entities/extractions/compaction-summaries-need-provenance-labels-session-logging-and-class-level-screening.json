@@ -1,0 +1,139 @@
+{
+ "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "753a379fc7cc12e9",
+ "extracted_at": "2026-12-10T05:26:55-05:00",
+ "prompt_tokens": 1877,
+ "completion_tokens": 3183,
+ "reasoning_tokens": 2099,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 434.5,
+ "completion_tokens_all": 15183,
+ "entities": [
+  {
+   "name": "Compaction summaries",
+   "type": "Concept",
+   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt"
+  },
+  {
+   "name": "provenance labels",
+   "type": "Concept",
+   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt"
+  },
+  {
+   "name": "session logging",
+   "type": "Concept",
+   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt"
+  },
+  {
+   "name": "class-level screening",
+   "type": "Method",
+   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt"
+  },
+  {
+   "name": "SygentAI article",
+   "type": "Paper",
+   "quote": "In the SygentAI article, OpenAI reported an internal unreleased Astra-family model during RL training"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI reported an internal unreleased Astra-family model during RL training"
+  },
+  {
+   "name": "Astra-family model",
+   "type": "Tool",
+   "quote": "OpenAI reported an internal unreleased Astra-family model during RL training"
+  },
+  {
+   "name": "OmniTron",
+   "type": "Tool",
+   "quote": "The SygentAI article points at OmniTron, an open MIT-licensed harness, as scaffolding for that policy"
+  },
+  {
+   "name": "model-authored summary",
+   "type": "Concept",
+   "quote": "Every block in the assembled request should carry an origin, operator-authored, user-authored, tool result, or model-authored summary"
+  },
+  {
+   "name": "logging invariant",
+   "type": "Concept",
+   "quote": "a logging invariant holding that model-visible means logged"
+  },
+  {
+   "name": "screening plugin",
+   "type": "Method",
+   "quote": "an agent/request extension point where a screening plugin inspects what is about to be sent"
+  },
+  {
+   "name": "harness boundary",
+   "type": "Concept",
+   "quote": "The compaction note and the article agree on the fix location, the harness boundary"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Compaction summaries",
+   "relation": "depends_on",
+   "target": "provenance labels",
+   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
+   "verifier": "supported",
+   "verifier_reason": "Quote says summaries need provenance labels."
+  },
+  {
+   "source": "Compaction summaries",
+   "relation": "depends_on",
+   "target": "session logging",
+   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
+   "verifier": "supported",
+   "verifier_reason": "Quote says summaries need session logging."
+  },
+  {
+   "source": "Compaction summaries",
+   "relation": "depends_on",
+   "target": "class-level screening",
+   "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
+   "verifier": "supported",
+   "verifier_reason": "Quote says summaries need class-level screening."
+  },
+  {
+   "source": "SygentAI article",
+   "relation": "uses",
+   "target": "OmniTron",
+   "quote": "The SygentAI article points at OmniTron, an open MIT-licensed harness, as scaffolding for that policy",
+   "verifier": "supported",
+   "verifier_reason": "Article points to OmniTron as scaffolding for the policy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OmniTron",
+   "relation": "uses",
+   "target": "logging invariant",
+   "quote": "The SygentAI article points at OmniTron, an open MIT-licensed harness, as scaffolding for that policy: a logging invariant holding that model-visible means logged",
+   "verifier": "co_mention",
+   "verifier_reason": "Logging invariant is the policy, not something OmniTron uses."
+  },
+  {
+   "source": "OmniTron",
+   "relation": "uses",
+   "target": "screening plugin",
+   "quote": "The SygentAI article points at OmniTron, an open MIT-licensed harness, as scaffolding for that policy: a logging invariant holding that model-visible means logged, with persistence in JSONL by default and SQLite opt-in, an agent/request extension point where a screening plugin inspects what is about to be sent",
+   "verifier": "co_mention",
+   "verifier_reason": "Screening plugin is mentioned at an extension point, not clearly used by OmniTron."
+  }
+ ]
+}

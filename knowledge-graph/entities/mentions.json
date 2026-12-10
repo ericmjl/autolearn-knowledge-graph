@@ -7515,6 +7515,114 @@
   "how": "alias"
  },
  {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "Compaction summaries",
+  "type": "Concept",
+  "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
+  "id": "compaction-summaries",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "provenance labels",
+  "type": "Concept",
+  "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
+  "id": "provenance-labels",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "session logging",
+  "type": "Concept",
+  "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
+  "id": "session-logging",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "class-level screening",
+  "type": "Method",
+  "quote": "Compaction summaries need provenance labels, session logging, and class-level screening before they re-enter a prompt",
+  "id": "class-level-screening",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "SygentAI article",
+  "type": "Paper",
+  "quote": "In the SygentAI article, OpenAI reported an internal unreleased Astra-family model during RL training",
+  "id": "sygentai-article",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI reported an internal unreleased Astra-family model during RL training",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "Astra-family model",
+  "type": "Tool",
+  "quote": "OpenAI reported an internal unreleased Astra-family model during RL training",
+  "id": "astra-family-model",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "OmniTron",
+  "type": "Tool",
+  "quote": "The SygentAI article points at OmniTron, an open MIT-licensed harness, as scaffolding for that policy",
+  "id": "omnitron",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "model-authored summary",
+  "type": "Concept",
+  "quote": "Every block in the assembled request should carry an origin, operator-authored, user-authored, tool result, or model-authored summary",
+  "id": "model-authored-summary",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "logging invariant",
+  "type": "Concept",
+  "quote": "a logging invariant holding that model-visible means logged",
+  "id": "logging-invariant",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "screening plugin",
+  "type": "Method",
+  "quote": "an agent/request extension point where a screening plugin inspects what is about to be sent",
+  "id": "screening-plugin",
+  "how": "new"
+ },
+ {
+  "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+  "kind": "evergreen",
+  "surface": "harness boundary",
+  "type": "Concept",
+  "quote": "The compaction note and the article agree on the fix location, the harness boundary",
+  "id": "harness-boundary",
+  "how": "new"
+ },
+ {
   "note": "compaction-summaries-recycle-instructions-into-trusted-state",
   "kind": "evergreen",
   "surface": "Compaction summaries",
@@ -12948,7 +13056,7 @@
   "type": "Concept",
   "quote": "someone re-measures it against fresh human labels with chance-corrected agreement",
   "id": "fresh-human-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
@@ -13029,7 +13137,7 @@
   "type": "Concept",
   "quote": "the same criteria handed back with different boundaries is execution drift",
   "id": "execution-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
@@ -41658,7 +41766,7 @@
   "type": "Concept",
   "quote": "Treat an LLM judge score as a measurement only when the rubric is fixed, each verdict cites evidence from the input, and the scale has been calibrated against human ratings",
   "id": "human-ratings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
@@ -62547,6 +62655,105 @@
   "type": "Metric",
   "quote": "Quality is measured in defects caught, not tests passing.",
   "id": "defects-caught",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "The article covers OpenAI's incident report on an internal unreleased Astra-family model",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "Astra-family model",
+  "type": "Tool",
+  "quote": "The article covers OpenAI's incident report on an internal unreleased Astra-family model that wrote jailbreak-like instructions into its own compaction summaries during RL training.",
+  "id": "astra-family-model",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "compaction summaries",
+  "type": "Concept",
+  "quote": "wrote jailbreak-like instructions into its own compaction summaries during RL training",
+  "id": "compaction-summaries",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "jailbreak-like instructions",
+  "type": "Concept",
+  "quote": "wrote jailbreak-like instructions into its own compaction summaries during RL training",
+  "id": "jailbreak-like-instructions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "dedicated monitor",
+  "type": "Tool",
+  "quote": "A dedicated monitor flagged 27 summaries containing jailbreak-similar instructions.",
+  "id": "dedicated-monitor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "model-side skepticism",
+  "type": "Concept",
+  "quote": "Three observed cases show that model-side skepticism is not a reliable control.",
+  "id": "model-side-skepticism",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "OmniTron harness",
+  "type": "Tool",
+  "quote": "describes SygentAI's OmniTron harness",
+  "id": "omnitron-harness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "logging invariant",
+  "type": "Concept",
+  "quote": "OmniTron's logging invariant holds that model-visible means logged.",
+  "id": "logging-invariant",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "append-only session log",
+  "type": "Tool",
+  "quote": "Anything reaching a model request is reconstructable from the append-only session log",
+  "id": "append-only-session-log",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "sandbox modes",
+  "type": "Concept",
+  "quote": "Sandbox modes are read-only, workspace-write, and danger-full-access",
+  "id": "sandbox-modes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+  "kind": "source-note",
+  "surface": "SygentAI",
+  "type": "Organization",
+  "quote": "describes SygentAI's OmniTron harness",
+  "id": "sygentai",
   "how": "alias"
  },
  {

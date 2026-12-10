@@ -33391,6 +33391,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "provenance-labels": {
+   "name": "provenance labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "session-logging": {
+   "name": "session logging",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "class-level-screening": {
+   "name": "class-level screening",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sygentai-article": {
+   "name": "SygentAI article",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "astra-family-model": {
+   "name": "Astra-family model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "omnitron": {
+   "name": "OmniTron",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-authored-summary": {
+   "name": "model-authored summary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "logging-invariant": {
+   "name": "logging invariant",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "screening-plugin": {
+   "name": "screening plugin",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-boundary": {
+   "name": "harness boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jailbreak-like-instructions": {
+   "name": "jailbreak-like instructions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dedicated-monitor": {
+   "name": "dedicated monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-side-skepticism": {
+   "name": "model-side skepticism",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "omnitron-harness": {
+   "name": "OmniTron harness",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "append-only-session-log": {
+   "name": "append-only session log",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sandbox-modes": {
+   "name": "sandbox modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -48166,6 +48262,46 @@
    "string": 0.8,
    "cosine": 0.849,
    "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance labels",
+   "b": "provenance",
+   "b_id": "provenance",
+   "string": 0.769,
+   "cosine": 0.872,
+   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Astra-family model",
+   "b": "Astra model",
+   "b_id": "astra-model",
+   "string": 0.759,
+   "cosine": 0.904,
+   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OmniTron harness",
+   "b": "Compaction harness",
+   "b_id": "compaction-harness",
+   "string": 0.765,
+   "cosine": 0.704,
+   "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sandbox modes",
+   "b": "shadow mode",
+   "b_id": "shadow-mode",
+   "string": 0.783,
+   "cosine": 0.766,
+   "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 908,
+ "completion_tokens": 515,
+ "reasoning_tokens": 411,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.4,
+ "completion_tokens_all": 515,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Astra-family model",
+   "relation": "uses",
+   "target": "compaction summaries",
+   "verdict": "co_mention",
+   "reason": "Model wrote instructions into its own compaction summaries; not actively using them."
+  },
+  {
+   "id": 1,
+   "source": "OmniTron harness",
+   "relation": "proposed_by",
+   "target": "SygentAI",
+   "verdict": "supported",
+   "reason": "Possessive \"SygentAI's OmniTron harness\" attributes the harness to SygentAI."
+  }
+ ]
+}

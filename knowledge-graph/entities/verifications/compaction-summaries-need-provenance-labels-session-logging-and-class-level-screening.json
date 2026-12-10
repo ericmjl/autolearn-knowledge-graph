@@ -1,0 +1,62 @@
+{
+ "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1142,
+ "completion_tokens": 1085,
+ "reasoning_tokens": 851,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.1,
+ "completion_tokens_all": 1085,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Compaction summaries",
+   "relation": "depends_on",
+   "target": "provenance labels",
+   "verdict": "supported",
+   "reason": "Quote says summaries need provenance labels."
+  },
+  {
+   "id": 1,
+   "source": "Compaction summaries",
+   "relation": "depends_on",
+   "target": "session logging",
+   "verdict": "supported",
+   "reason": "Quote says summaries need session logging."
+  },
+  {
+   "id": 2,
+   "source": "Compaction summaries",
+   "relation": "depends_on",
+   "target": "class-level screening",
+   "verdict": "supported",
+   "reason": "Quote says summaries need class-level screening."
+  },
+  {
+   "id": 3,
+   "source": "SygentAI article",
+   "relation": "uses",
+   "target": "OmniTron",
+   "verdict": "supported",
+   "reason": "Article points to OmniTron as scaffolding for the policy."
+  },
+  {
+   "id": 4,
+   "source": "OmniTron",
+   "relation": "uses",
+   "target": "logging invariant",
+   "verdict": "co_mention",
+   "reason": "Logging invariant is the policy, not something OmniTron uses."
+  },
+  {
+   "id": 5,
+   "source": "OmniTron",
+   "relation": "uses",
+   "target": "screening plugin",
+   "verdict": "co_mention",
+   "reason": "Screening plugin is mentioned at an extension point, not clearly used by OmniTron."
+  }
+ ]
+}
