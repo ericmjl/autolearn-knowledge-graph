@@ -18447,7 +18447,7 @@
   "type": "Concept",
   "quote": "Re-validation of a claim-level judge is event-driven, not calendar-driven.",
   "id": "re-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
@@ -18492,7 +18492,7 @@
   "type": "Method",
   "quote": "The triggers are a version or prompt change, a silent provider update, and the recurring error-analysis pass over production traces",
   "id": "error-analysis-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
@@ -18501,7 +18501,7 @@
   "type": "Dataset",
   "quote": "the validation set is sized per failure mode (about 100 examples each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates.",
   "id": "validation-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
@@ -18510,7 +18510,7 @@
   "type": "Metric",
   "quote": "the validation set is sized per failure mode (about 100 examples each), labeled by a single domain expert, and scored with a chance-corrected metric or separate true-positive and true-negative rates.",
   "id": "chance-corrected-metric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
@@ -18519,7 +18519,7 @@
   "type": "Method",
   "quote": "Freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check.",
   "id": "version-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
@@ -18528,7 +18528,7 @@
   "type": "Dataset",
   "quote": "re-check the human-labelled set before the new scores count",
   "id": "human-labeled-set",
-  "how": "auto-merge string=0.97 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
@@ -18537,7 +18537,7 @@
   "type": "Concept",
   "quote": "Freeze the judge behind a version check and treat any upgrade or silent change as the trigger for the re-check.",
   "id": "re-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
@@ -42963,7 +42963,7 @@
   "type": "Metric",
   "quote": "two humans agreed at a chance-corrected level of 0.96 (Scott's pi)",
   "id": "scott-s-pi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
@@ -42990,7 +42990,7 @@
   "type": "Tool",
   "quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87",
   "id": "70b-llama-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
@@ -42999,7 +42999,7 @@
   "type": "Tool",
   "quote": "70B Llama-3 reached 0.88 and GPT-4 Turbo 0.87",
   "id": "gpt-4-turbo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
@@ -43008,7 +43008,7 @@
   "type": "Tool",
   "quote": "the small Llama-3 8B scored 0.59 despite raw percent agreement well above 80%",
   "id": "llama3-8b",
-  "how": "auto-merge string=0.95 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
@@ -43017,7 +43017,7 @@
   "type": "Paper",
   "quote": "Microsoft Learn suggests 50 to 100 expert-labelled interactions with a kappa above 0.7 treated as good agreement",
   "id": "microsoft-learn",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
@@ -43026,7 +43026,7 @@
   "type": "Paper",
   "quote": "The ACL 2025 Judging the Judges paper compared thirteen judges against humans",
   "id": "judging-the-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
@@ -50730,6 +50730,114 @@
   "type": "Concept",
   "quote": "sharing one environment across up to 128 sessions trades workspace isolation for reuse",
   "id": "workspace-isolation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "Holdout independence",
+  "type": "Concept",
+  "quote": "Holdout independence is what makes the score mean anything.",
+  "id": "holdout-independence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "Leakage prevention",
+  "type": "Concept",
+  "quote": "Leakage prevention is an access and lineage problem, not a deduplication job.",
+  "id": "leakage-prevention",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "access and lineage problem",
+  "type": "Concept",
+  "quote": "Leakage prevention is an access and lineage problem, not a deduplication job.",
+  "id": "access-and-lineage-problem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "Exact hash checks",
+  "type": "Method",
+  "quote": "Exact hash checks are not enough.",
+  "id": "exact-hash-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "family-level checks",
+  "type": "Method",
+  "quote": "use family-level checks and near-duplicate detection for templates with changed names, IDs, or dates.",
+  "id": "family-level-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "Embedding similarity",
+  "type": "Method",
+  "quote": "Embedding similarity can create a review queue, but it is not a proof of leakage.",
+  "id": "embedding-similarity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "adaptive overfitting",
+  "type": "Concept",
+  "quote": "repeated runs against one holdout select the best candidate, an adaptive overfitting pattern",
+  "id": "adaptive-overfitting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "development set",
+  "type": "Dataset",
+  "quote": "The development set is expected to be inspected and optimized against",
+  "id": "development-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "sealed set",
+  "type": "Dataset",
+  "quote": "the sealed set answers infrequent high-stakes release questions with the strongest controls.",
+  "id": "sealed-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "calibration pack",
+  "type": "Dataset",
+  "quote": "build a separate calibration pack",
+  "id": "calibration-pack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "per-slice integrity status",
+  "type": "Concept",
+  "quote": "Per-slice integrity status travels with the score.",
+  "id": "per-slice-integrity-status",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+  "kind": "source-note",
+  "surface": "sealed holdout",
+  "type": "Dataset",
+  "quote": "Calibration examples should not all come from the sealed holdout; build a separate calibration pack",
+  "id": "sealed-holdout",
   "how": "alias"
  },
  {
@@ -72511,6 +72619,96 @@
   "quote": "product-specific evals beat generic benchmarks",
   "id": "generic-benchmarks",
   "how": "alias"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "sealed holdout",
+  "type": "Concept",
+  "quote": "A sealed holdout means something only while every channel that adapts to its results stays outside the measurement.",
+  "id": "sealed-holdout",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "holdout",
+  "type": "Concept",
+  "quote": "the holdout is a property of the lineage and the exposure log",
+  "id": "holdout",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "lineage discipline",
+  "type": "Concept",
+  "quote": "The lineage discipline adds the layer underneath the cadence",
+  "id": "lineage-discipline",
+  "how": "new"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "per-slice integrity status",
+  "type": "Concept",
+  "quote": "a per-slice integrity status (clean, partially exposed, unverified, invalid) reporting next to the uncertainty interval and the score",
+  "id": "per-slice-integrity-status",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "exposure log",
+  "type": "Concept",
+  "quote": "the holdout is a property of the lineage and the exposure log",
+  "id": "exposure-log",
+  "how": "new"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "lineage",
+  "type": "Concept",
+  "quote": "the holdout is a property of the lineage and the exposure log",
+  "id": "lineage",
+  "how": "new"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "harness-evolution holdout",
+  "type": "Concept",
+  "quote": "The harness-evolution holdout in the hold-the-held-out-set note carries the same shape to harness evolution",
+  "id": "harness-evolution-holdout",
+  "how": "new"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "held-out set",
+  "type": "Concept",
+  "quote": "the proposer never reads the held-out set during the loop",
+  "id": "held-out-set",
+  "how": "alias"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "lineage ledger",
+  "type": "Method",
+  "quote": "The discipline behind that claim is a lineage ledger plus a quarantine rule.",
+  "id": "lineage-ledger",
+  "how": "new"
+ },
+ {
+  "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+  "kind": "evergreen",
+  "surface": "quarantine rule",
+  "type": "Method",
+  "quote": "The discipline behind that claim is a lineage ledger plus a quarantine rule.",
+  "id": "quarantine-rule",
+  "how": "new"
  },
  {
   "note": "sealing-traffic-derived-holdouts-stops-eval-set-overfitting",

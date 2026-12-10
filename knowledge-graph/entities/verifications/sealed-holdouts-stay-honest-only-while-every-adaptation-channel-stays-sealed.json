@@ -1,0 +1,38 @@
+{
+ "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 937,
+ "completion_tokens": 636,
+ "reasoning_tokens": 496,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.7,
+ "completion_tokens_all": 636,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "lineage discipline",
+   "relation": "uses",
+   "target": "per-slice integrity status",
+   "verdict": "supported",
+   "reason": "Quote says lineage discipline adds/uses the per-slice integrity status layer."
+  },
+  {
+   "id": 1,
+   "source": "holdout",
+   "relation": "depends_on",
+   "target": "exposure log",
+   "verdict": "co_mention",
+   "reason": "Quote says holdout is a property of exposure log, not that it depends on it."
+  },
+  {
+   "id": 2,
+   "source": "holdout",
+   "relation": "depends_on",
+   "target": "lineage",
+   "verdict": "co_mention",
+   "reason": "Quote says holdout is a property of lineage, not that it depends on it."
+  }
+ ]
+}

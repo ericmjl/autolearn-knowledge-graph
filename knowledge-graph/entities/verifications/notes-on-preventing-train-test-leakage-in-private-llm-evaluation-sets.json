@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 997,
+ "completion_tokens": 612,
+ "reasoning_tokens": 445,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.4,
+ "completion_tokens_all": 612,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "access and lineage problem",
+   "relation": "part_of",
+   "target": "Leakage prevention",
+   "verdict": "wrong_type",
+   "reason": "Quote equates leakage prevention with access/lineage problem, not part_of."
+  },
+  {
+   "id": 1,
+   "source": "Exact hash checks",
+   "relation": "contrasts_with",
+   "target": "family-level checks",
+   "verdict": "supported",
+   "reason": "Exact hash checks are rejected as insufficient versus family-level checks."
+  },
+  {
+   "id": 2,
+   "source": "development set",
+   "relation": "contrasts_with",
+   "target": "sealed set",
+   "verdict": "supported",
+   "reason": "Development and sealed sets are assigned distinct, contrasting roles."
+  },
+  {
+   "id": 3,
+   "source": "calibration pack",
+   "relation": "contrasts_with",
+   "target": "sealed holdout",
+   "verdict": "supported",
+   "reason": "Separate calibration pack is contrasted with drawing from sealed holdout."
+  }
+ ]
+}

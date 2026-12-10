@@ -1381,6 +1381,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as one sentence for a workflow that engineering validates, finance prices, operations rejects."
   },
+  "access-and-lineage-problem": {
+   "evidence_quote": "Leakage prevention is an access and lineage problem, not a deduplication job.",
+   "generated_at": "2026-12-10T17:48:57-05:00",
+   "input_hash": "1bad4696fec21183",
+   "model": "inkling-2-mini",
+   "name": "access and lineage problem",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "The access and lineage problem is the need to track where each example came from, related artifacts, who saw it, derived transformations, and when exposure changed eligibility for a sealed release gate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states leakage prevention is an access and lineage problem requiring tracking provenance, related artifacts, viewers, transformations, and exposure-driven eligibility changes."
+  },
   "access-control-metadata": {
    "evidence_quote": "Access control metadata must travel with every vector chunk and be enforced at retrieval time.",
    "generated_at": "2026-12-05T10:31:13-05:00",
@@ -1978,6 +1993,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "adaptive-overfitting": {
+   "evidence_quote": "repeated runs against one holdout select the best candidate, an adaptive overfitting pattern",
+   "generated_at": "2026-12-10T17:48:57-05:00",
+   "input_hash": "d6e2ebc991820212",
+   "model": "inkling-2-mini",
+   "name": "adaptive overfitting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "Adaptive overfitting is the pattern where repeated runs against one holdout select the best candidate, motivating limits on run frequency, delayed disclosure, or a fresh confirmation set.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes repeated runs against one holdout selecting the best candidate as an adaptive overfitting pattern motivating run-frequency limits, delayed disclosure, or a fresh confirmation set."
   },
   "adaptive-prediction-sets": {
    "evidence_quote": "finite-sample-corrected Adaptive Prediction Sets that keep coverage tracking the target even when confidence is uneven across easy and hard inputs",
@@ -10180,6 +10210,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe checking judges against a frozen local reference set and reviewers adjudicating disagreements to tighten requirements until verdicts stabilize."
+  },
+  "calibration-pack": {
+   "evidence_quote": "build a separate calibration pack",
+   "generated_at": "2026-12-10T17:48:57-05:00",
+   "input_hash": "ce1b14382a56e2d8",
+   "model": "inkling-2-mini",
+   "name": "calibration pack",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "A calibration pack is a separate set of calibration examples kept independent of the sealed holdout.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says calibration examples should not all come from the sealed holdout and to build a separate calibration pack, independent of it."
   },
   "calibration-problems": {
    "evidence_quote": "calibration problems (nondeterminism even at low temperature)",
@@ -21563,21 +21608,22 @@
    "verifier_reason": "Passage cites 2024 and 2025 Developer Surveys tracking AI tool use and trust among developers."
   },
   "development-set": {
-   "evidence_quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades.",
-   "generated_at": "2026-12-05T22:18:57-05:00",
-   "input_hash": "36e0b24aa664c0f9",
+   "evidence_quote": "The development set is expected to be inspected and optimized against",
+   "generated_at": "2026-12-10T17:48:17-05:00",
+   "input_hash": "d72956d66c836f49",
    "model": "inkling-2-mini",
    "name": "development set",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
     "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
     "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest"
    ],
-   "text": "A development set is the part of a versioned task suite that teams tune against, as opposed to a sealed holdout used only before releases and model upgrades.",
+   "text": "The development set is the part of a suite that teams inspect and optimize against, with unlimited looks, as opposed to the reserved holdout.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state a versioned task suite split into a development set tuned against and a sealed holdout used only before releases and model upgrades."
+   "verifier_reason": "Passages state it is inspected/optimized against, tuned against, and gets unlimited looks, unlike the holdout."
   },
   "devil-s-advocate-roles": {
    "evidence_quote": "devil's-advocate roles force dissent and cut silent convergence",
@@ -23864,6 +23910,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says rewritten tasks are checked against originals using substring matching plus word-set or embedding near-duplicate search."
   },
+  "embedding-similarity": {
+   "evidence_quote": "Embedding similarity can create a review queue, but it is not a proof of leakage.",
+   "generated_at": "2026-12-10T17:49:28-05:00",
+   "input_hash": "23773a142ab33a56",
+   "model": "inkling-2-mini",
+   "name": "Embedding similarity",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "Embedding similarity is a technique for flagging likely leakage into a review queue, but it does not prove leakage.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it can create a review queue but is not proof of leakage."
+  },
   "embeddings": {
    "evidence_quote": "embeddings are approximation engines that collapse small but critical distinctions between entities",
    "generated_at": "2026-12-05T20:27:34-05:00",
@@ -26085,6 +26146,21 @@
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage says to measure the wiki's ceiling on exact-entity task success, matching the metric definition."
   },
+  "exact-hash-checks": {
+   "evidence_quote": "Exact hash checks are not enough.",
+   "generated_at": "2026-12-10T17:49:28-05:00",
+   "input_hash": "901a21375cd59056",
+   "model": "inkling-2-mini",
+   "name": "Exact hash checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "Exact hash checks are a matching technique for direct contamination, but they are not enough on their own.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts direct contamination with exact hash checks being insufficient and missing paraphrases."
+  },
   "exact-lineage-policy": {
    "evidence_quote": "verify the plan-to-state lineage at the action boundary",
    "generated_at": "2026-12-04T16:42:52-05:00",
@@ -26625,6 +26701,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage lists exactly: count hard cases, split dev/holdout, budget looks, refill from production, keep holdout away from models."
+  },
+  "exposure-log": {
+   "evidence_quote": "the holdout is a property of the lineage and the exposure log",
+   "generated_at": "2026-12-10T17:49:28-05:00",
+   "input_hash": "d5fcbdf6e927c0c3",
+   "model": "inkling-2-mini",
+   "name": "exposure log",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
+   ],
+   "text": "An exposure log is the record of the adaptation and disclosure channels that determine whether a holdout stays sealed; a holdout is a property of the lineage and the exposure log, not of the cases.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties holdout sealing to lineage and exposure log, listing adaptation/disclosure channels."
   },
   "exposure-to-untrusted-content": {
    "evidence_quote": "access to private data, exposure to untrusted content, and external communication",
@@ -27724,6 +27815,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as held-out answers from other tools/styles/domains the judge must grade fairly, confirming verdicts do not swing with perplexity."
+  },
+  "family-level-checks": {
+   "evidence_quote": "use family-level checks and near-duplicate detection for templates with changed names, IDs, or dates.",
+   "generated_at": "2026-12-10T17:49:28-05:00",
+   "input_hash": "653093d3de3e2508",
+   "model": "inkling-2-mini",
+   "name": "family-level checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets"
+   ],
+   "text": "Family-level checks are checks for templates with changed names, IDs, or dates, used with near-duplicate detection to catch cases exact hashes miss.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly pairs family-level checks with near-duplicate detection for templates with changed names, IDs, or dates."
   },
   "family-separation": {
    "evidence_quote": "family separation lowers correlation but leaves three-quarters of the votes lost",
@@ -35717,19 +35823,20 @@
   },
   "held-out-set": {
    "evidence_quote": "Harness evolution stays honest when the held-out set is never consulted during the loop",
-   "generated_at": "2026-12-04T18:20:03-05:00",
-   "input_hash": "7cd839d2a3544600",
+   "generated_at": "2026-12-10T17:48:17-05:00",
+   "input_hash": "df2c4201d9a7ce42",
    "model": "inkling-2-mini",
    "name": "held-out set",
    "prompt_version": "d4",
    "source_notes": [
     "hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop",
-    "judges-need-recalibration-when-their-model-prompt-or-product-changes"
+    "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
    ],
-   "text": "A held-out set is a set kept untouched during the loop and used for final evaluation or recalibration checks.",
+   "text": "A held-out set is the reserved evaluation slice that is never consulted during the loop, so the proposer sees only the search slice and the final evaluation earns the verdict.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as untouched during the loop, used for final evaluation and recalibration checks."
+   "verifier_reason": "Passages say it is never consulted during the loop, proposer sees only the search slice, and final evaluation earns the verdict."
   },
   "held-out-solve-rates": {
    "generated_at": "2026-12-05T08:37:07-05:00",
@@ -36305,9 +36412,9 @@
    "verifier_reason": "Passage says reserve a small hold-out dataset for final evaluation; judge needs held-out dataset and continuous recalibration/monitoring."
   },
   "holdout": {
-   "evidence_quote": "the Holdout becomes an independent measure of real-world quality",
-   "generated_at": "2026-12-10T04:47:34-05:00",
-   "input_hash": "a5d0527e83c2aa07",
+   "evidence_quote": "The holdout certifies a reliability question, not whether the judge's inputs carry the evidence",
+   "generated_at": "2026-12-10T17:48:17-05:00",
+   "input_hash": "7aad511611e67a92",
    "model": "inkling-2-mini",
    "name": "holdout",
    "prompt_version": "d4",
@@ -36317,12 +36424,12 @@
     "high-abstention-means-the-holdout-is-not-certifying-the-judge",
     "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai",
     "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures",
-    "sealing-traffic-derived-holdouts-stops-eval-set-overfitting"
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
    ],
-   "text": "A holdout is an independent test slice kept out of training and selection, used to measure real-world quality and reliability without leaking signal into the eval set.",
+   "text": "Holdout is the reserved evaluation slice kept out of tuning and adaptation so it can certify reliability or generalization rather than familiarity with the test.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe an independent test slice kept out of training/selection, measuring real-world quality and reliability without leaking signal."
+   "verifier_reason": "Passages describe it as reserved/independent evaluation slice kept out of tuning and adaptation, certifying reliability or generalization rather than familiarity."
   },
   "holdout-behavioral-scenarios": {
    "evidence_quote": "holdout behavioral scenarios live outside the codebase",
@@ -55947,6 +56054,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties per-slice error bands with risk-coverage plots to instrument coverage and risk per slice for escalation policy."
   },
+  "per-slice-integrity-status": {
+   "evidence_quote": "a per-slice integrity status (clean, partially exposed, unverified, invalid) reporting next to the uncertainty interval and the score",
+   "generated_at": "2026-12-10T17:48:57-05:00",
+   "input_hash": "a8bb6dde71ff58b1",
+   "model": "inkling-2-mini",
+   "name": "per-slice integrity status",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
+   ],
+   "text": "Per-slice integrity status is a per-slice label, clean, partially exposed, unverified, or invalid, reported next to the uncertainty interval and score so integrity uncertainty is not averaged away.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as a per-slice label with those four values reported next to the uncertainty interval and score, preventing averaging away integrity uncertainty."
+  },
   "per-task-audit": {
    "evidence_quote": "count tokens by category, log loaded versus used tools, fold only when the counts say the task no longer fits one window, and re-run the test set after every cut",
    "generated_at": "2026-12-10T15:49:09-05:00",
@@ -68542,21 +68665,23 @@
    "verifier_reason": "Passages state it removes git history and network access, isolating the answer channel so scores reflect ability."
   },
   "sealed-holdout": {
-   "evidence_quote": "a sealed holdout used only before releases and model upgrades",
-   "generated_at": "2026-12-05T22:20:09-05:00",
-   "input_hash": "a4895f11bd495666",
+   "evidence_quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades.",
+   "generated_at": "2026-12-10T17:48:17-05:00",
+   "input_hash": "e1b3db72b5ec9e2f",
    "model": "inkling-2-mini",
    "name": "sealed holdout",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
+    "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
     "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest",
+    "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
     "sealing-traffic-derived-holdouts-stops-eval-set-overfitting"
    ],
-   "text": "A sealed holdout is the part of a versioned task suite kept out of tuning and used only before releases and model upgrades, giving an independent read on agent performance.",
+   "text": "A sealed holdout is the reserved portion of a versioned task suite, kept out of tuning and prompts, used only before releases and model upgrades.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe the sealed holdout as the suite portion kept out of tuning, used before releases/upgrades for an independent read."
+   "verifier_reason": "Passages define it as the reserved portion of a versioned suite, kept out of tuning/prompts, used before releases and model upgrades."
   },
   "sealed-runtime-environment": {
    "evidence_quote": "a transcript auditor plus a sealed runtime environment are the two levers that separate the two",
@@ -86101,5 +86226,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T16:50:06-05:00"
+ "updated_at": "2026-12-10T17:50:08-05:00"
 }

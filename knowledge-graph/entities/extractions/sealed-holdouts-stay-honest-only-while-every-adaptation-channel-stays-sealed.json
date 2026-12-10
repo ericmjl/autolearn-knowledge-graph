@@ -1,0 +1,105 @@
+{
+ "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "98627fcdadcd1bda",
+ "extracted_at": "2026-12-10T17:22:30-05:00",
+ "prompt_tokens": 1621,
+ "completion_tokens": 6106,
+ "reasoning_tokens": 5424,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 154.9,
+ "completion_tokens_all": 6106,
+ "entities": [
+  {
+   "name": "sealed holdout",
+   "type": "Concept",
+   "quote": "A sealed holdout means something only while every channel that adapts to its results stays outside the measurement."
+  },
+  {
+   "name": "holdout",
+   "type": "Concept",
+   "quote": "the holdout is a property of the lineage and the exposure log"
+  },
+  {
+   "name": "lineage discipline",
+   "type": "Concept",
+   "quote": "The lineage discipline adds the layer underneath the cadence"
+  },
+  {
+   "name": "per-slice integrity status",
+   "type": "Concept",
+   "quote": "a per-slice integrity status (clean, partially exposed, unverified, invalid) reporting next to the uncertainty interval and the score"
+  },
+  {
+   "name": "exposure log",
+   "type": "Concept",
+   "quote": "the holdout is a property of the lineage and the exposure log"
+  },
+  {
+   "name": "lineage",
+   "type": "Concept",
+   "quote": "the holdout is a property of the lineage and the exposure log"
+  },
+  {
+   "name": "harness-evolution holdout",
+   "type": "Concept",
+   "quote": "The harness-evolution holdout in the hold-the-held-out-set note carries the same shape to harness evolution"
+  },
+  {
+   "name": "held-out set",
+   "type": "Concept",
+   "quote": "the proposer never reads the held-out set during the loop"
+  },
+  {
+   "name": "lineage ledger",
+   "type": "Method",
+   "quote": "The discipline behind that claim is a lineage ledger plus a quarantine rule."
+  },
+  {
+   "name": "quarantine rule",
+   "type": "Method",
+   "quote": "The discipline behind that claim is a lineage ledger plus a quarantine rule."
+  }
+ ],
+ "relations": [
+  {
+   "source": "lineage discipline",
+   "relation": "uses",
+   "target": "per-slice integrity status",
+   "quote": "The lineage discipline adds the layer underneath the cadence: a per-slice integrity status (clean, partially exposed, unverified, invalid) reporting next to the uncertainty interval and the score",
+   "verifier": "supported",
+   "verifier_reason": "Quote says lineage discipline adds/uses the per-slice integrity status layer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "holdout",
+   "relation": "depends_on",
+   "target": "exposure log",
+   "quote": "the holdout is a property of the lineage and the exposure log",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says holdout is a property of exposure log, not that it depends on it."
+  },
+  {
+   "source": "holdout",
+   "relation": "depends_on",
+   "target": "lineage",
+   "quote": "the holdout is a property of the lineage and the exposure log",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says holdout is a property of lineage, not that it depends on it."
+  }
+ ]
+}

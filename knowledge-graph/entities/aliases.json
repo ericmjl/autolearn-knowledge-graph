@@ -34267,6 +34267,102 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "holdout-independence": {
+   "name": "Holdout independence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leakage-prevention": {
+   "name": "Leakage prevention",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "access-and-lineage-problem": {
+   "name": "access and lineage problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-hash-checks": {
+   "name": "Exact hash checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "family-level-checks": {
+   "name": "family-level checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-similarity": {
+   "name": "Embedding similarity",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-overfitting": {
+   "name": "adaptive overfitting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sealed-set": {
+   "name": "sealed set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-pack": {
+   "name": "calibration pack",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-slice-integrity-status": {
+   "name": "per-slice integrity status",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lineage-discipline": {
+   "name": "lineage discipline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exposure-log": {
+   "name": "exposure log",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lineage": {
+   "name": "lineage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-evolution-holdout": {
+   "name": "harness-evolution holdout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lineage-ledger": {
+   "name": "lineage ledger",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarantine-rule": {
+   "name": "quarantine rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -49552,6 +49648,86 @@
    "string": 0.833,
    "cosine": 0.905,
    "note": "notes-on-llm-as-a-judge-consistency-is-not-validity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Holdout independence",
+   "b": "independence",
+   "b_id": "independence",
+   "string": 0.75,
+   "cosine": 0.84,
+   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "family-level checks",
+   "b": "claim-level checks",
+   "b_id": "claim-level-checks",
+   "string": 0.8,
+   "cosine": 0.845,
+   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive overfitting",
+   "b": "agent overfitting",
+   "b_id": "agent-overfitting",
+   "string": 0.757,
+   "cosine": 0.853,
+   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration pack",
+   "b": "calibration set",
+   "b_id": "calibration-set",
+   "string": 0.774,
+   "cosine": 0.825,
+   "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lineage discipline",
+   "b": "pinning discipline",
+   "b_id": "pinning-discipline",
+   "string": 0.778,
+   "cosine": 0.741,
+   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exposure log",
+   "b": "Exposure ledger",
+   "b_id": "exposure-ledger",
+   "string": 0.815,
+   "cosine": 0.839,
+   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness-evolution holdout",
+   "b": "harness evolution",
+   "b_id": "harness-evolution",
+   "string": 0.81,
+   "cosine": 0.865,
+   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quarantine rule",
+   "b": "Quarter Rule",
+   "b_id": "quarter-rule",
+   "string": 0.815,
+   "cosine": 0.774,
+   "note": "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e01d7ecf6f28b578",
+ "extracted_at": "2026-12-10T17:24:47-05:00",
+ "prompt_tokens": 2045,
+ "completion_tokens": 5344,
+ "reasoning_tokens": 4528,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 289.1,
+ "completion_tokens_all": 17344,
+ "entities": [
+  {
+   "name": "Holdout independence",
+   "type": "Concept",
+   "quote": "Holdout independence is what makes the score mean anything."
+  },
+  {
+   "name": "Leakage prevention",
+   "type": "Concept",
+   "quote": "Leakage prevention is an access and lineage problem, not a deduplication job."
+  },
+  {
+   "name": "access and lineage problem",
+   "type": "Concept",
+   "quote": "Leakage prevention is an access and lineage problem, not a deduplication job."
+  },
+  {
+   "name": "Exact hash checks",
+   "type": "Method",
+   "quote": "Exact hash checks are not enough."
+  },
+  {
+   "name": "family-level checks",
+   "type": "Method",
+   "quote": "use family-level checks and near-duplicate detection for templates with changed names, IDs, or dates."
+  },
+  {
+   "name": "Embedding similarity",
+   "type": "Method",
+   "quote": "Embedding similarity can create a review queue, but it is not a proof of leakage."
+  },
+  {
+   "name": "adaptive overfitting",
+   "type": "Concept",
+   "quote": "repeated runs against one holdout select the best candidate, an adaptive overfitting pattern"
+  },
+  {
+   "name": "development set",
+   "type": "Dataset",
+   "quote": "The development set is expected to be inspected and optimized against"
+  },
+  {
+   "name": "sealed set",
+   "type": "Dataset",
+   "quote": "the sealed set answers infrequent high-stakes release questions with the strongest controls."
+  },
+  {
+   "name": "calibration pack",
+   "type": "Dataset",
+   "quote": "build a separate calibration pack"
+  },
+  {
+   "name": "per-slice integrity status",
+   "type": "Concept",
+   "quote": "Per-slice integrity status travels with the score."
+  },
+  {
+   "name": "sealed holdout",
+   "type": "Dataset",
+   "quote": "Calibration examples should not all come from the sealed holdout; build a separate calibration pack"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Exact hash checks",
+   "relation": "contrasts_with",
+   "target": "family-level checks",
+   "quote": "Exact hash checks are not enough. Canonicalize superficial differences before exact matching and use family-level checks and near-duplicate detection",
+   "verifier": "supported",
+   "verifier_reason": "Exact hash checks are rejected as insufficient versus family-level checks."
+  },
+  {
+   "source": "development set",
+   "relation": "contrasts_with",
+   "target": "sealed set",
+   "quote": "The development set is expected to be inspected and optimized against, the shadow set supports periodic internal checks with restricted example visibility, and the sealed set answers infrequent high-stakes release questions",
+   "verifier": "supported",
+   "verifier_reason": "Development and sealed sets are assigned distinct, contrasting roles."
+  },
+  {
+   "source": "calibration pack",
+   "relation": "contrasts_with",
+   "target": "sealed holdout",
+   "quote": "Calibration examples should not all come from the sealed holdout; build a separate calibration pack",
+   "verifier": "supported",
+   "verifier_reason": "Separate calibration pack is contrasted with drawing from sealed holdout."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "access and lineage problem",
+   "relation": "part_of",
+   "target": "Leakage prevention",
+   "quote": "Leakage prevention is an access and lineage problem, not a deduplication job.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote equates leakage prevention with access/lineage problem, not part_of."
+  }
+ ]
+}
