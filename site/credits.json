@@ -664,6 +664,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "compaction-openai-api": {
+  "title": "Compaction | OpenAI API",
+  "url": "https://developers.openai.com/api/docs/guides/compaction",
+  "authors": "",
+  "publication": "developers.openai.com",
+  "date": ""
+ },
  "confidence-intervals-for-llm-eval-release-gates": {
   "title": "Confidence Intervals for LLM Eval Release Gates",
   "url": "https://qabattle.com/blog/confidence-intervals-llm-eval-release-gates",
