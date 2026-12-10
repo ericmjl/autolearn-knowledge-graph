@@ -77,6 +77,7 @@
 - [[notes-on-monitoringbench-semi-automated-red-teaming-for-agent-monitoring|MonitoringBench: Semi-Automated Red-Teaming for Agent Monitoring]]
 - [[notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold|Intent Drift Noise: Why session-level intent drift falls apart in production | Manifold]]
 - [[notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval|Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval]]
+- [[notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai|Your compaction summary is untrusted input the model wrote itself, Blog, SygentAI]]
 
 ## Notes
 
@@ -153,6 +154,7 @@
 - [[elicited-only-catch-rates-overstate-monitor-strength|Elicited-only catch rates overstate monitor strength]]
 - [[an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts|An MCP gateway must be more reliable than the servers it fronts]]
 - [[compaction-re-derives-state-at-every-window-boundary|Compaction re-derives state at every window boundary]]
+- [[compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening|Compaction summaries need provenance labels, session logging, and class-level screening]]
 
 ## Open questions
 
