@@ -1,0 +1,170 @@
+{
+ "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3e27bddadb24c277",
+ "extracted_at": "2026-12-09T21:25:02-05:00",
+ "prompt_tokens": 1994,
+ "completion_tokens": 6482,
+ "reasoning_tokens": 5068,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 550.5,
+ "completion_tokens_all": 18482,
+ "entities": [
+  {
+   "name": "behavioral fingerprinting",
+   "type": "Concept",
+   "quote": "The article recommends behavioral fingerprinting (LLMmap-style probes, alignment boundary probes, glitch tokens, linguistic feature distributions)"
+  },
+  {
+   "name": "LLMmap",
+   "type": "Method",
+   "quote": "LLMmap (USENIX Security 2025) achieves over 95% accuracy identifying 42 different LLM versions"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Metric",
+   "quote": "KL divergence on output length distributions (25-token histogram buckets, 7-day rolling baseline, alert at KL >= 0.15"
+  },
+  {
+   "name": "embedding centroid drift",
+   "type": "Concept",
+   "quote": "embedding centroid drift (daily embeddings, PCA to 64 dimensions, cosine < 0.82 vs baseline, ~11 day lead, ~7% false positive rate, ~$0.30/day)"
+  },
+  {
+   "name": "refusal rate fingerprinting",
+   "type": "Concept",
+   "quote": "refusal rate fingerprinting (refusal frequency by category, alert on changes exceeding 5 percentage points over the 7-day baseline, fastest signal at 3-5 day lead, ~2% false positive rate)"
+  },
+  {
+   "name": "production drift detection",
+   "type": "Concept",
+   "quote": "Production drift detection uses four statistical signals with bounded cost."
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "In April 2025, OpenAI pushed an update to GPT-4o with no API changelog entry"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "In April 2025, OpenAI pushed an update to GPT-4o with no API changelog entry"
+  },
+  {
+   "name": "Stanford/Berkeley study",
+   "type": "Paper",
+   "quote": "A Stanford/Berkeley study comparing March 2023 vs. June 2023 GPT-4 found prime number identification accuracy dropped from 84% to 51%"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "A Stanford/Berkeley study comparing March 2023 vs. June 2023 GPT-4 found prime number identification accuracy dropped from 84% to 51%"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "LLMmap (USENIX Security 2025) achieves over 95% accuracy identifying 42 different LLM versions"
+  },
+  {
+   "name": "Kolmogorov-Smirnov test",
+   "type": "Method",
+   "quote": "with a two-sample Kolmogorov-Smirnov test that detects mixture differences as small as 3%"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLMmap",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "LLMmap (USENIX Security 2025) achieves over 95% accuracy identifying 42 different LLM versions",
+   "verifier": "supported",
+   "verifier_reason": "Quote states LLMmap achieves over 95% accuracy."
+  },
+  {
+   "source": "LLMmap",
+   "relation": "uses",
+   "target": "Kolmogorov-Smirnov test",
+   "quote": "LLMmap (USENIX Security 2025) achieves over 95% accuracy identifying 42 different LLM versions using as few as 8 interactions, across unknown system prompts and stochastic sampling; probe categories include meta-information queries, alignment boundary probes, glitch tokens, and linguistic feature distributions with a two-sample Kolmogorov-Smirnov test",
+   "verifier": "supported",
+   "verifier_reason": "Quote says probe categories include linguistic feature distributions with a two-sample KS test.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "production drift detection",
+   "relation": "uses",
+   "target": "embedding centroid drift",
+   "quote": "Production drift detection uses four statistical signals with bounded cost.** KL divergence on output length distributions (25-token histogram buckets, 7-day rolling baseline, alert at KL >= 0.15, ~87% correlation with user-perceived quality drops, 8-12 day lead time, ~$0.02/day); embedding centroid drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists embedding centroid drift among the four signals.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Stanford/Berkeley study",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "A Stanford/Berkeley study comparing March 2023 vs. June 2023 GPT-4 found prime number identification accuracy dropped from 84% to 51%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports prime number identification accuracy dropping from 84% to 51%."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "behavioral fingerprinting",
+    "relation": "uses",
+    "target": "LLMmap",
+    "quote": "The article recommends behavioral fingerprinting (LLMmap-style probes, alignment boundary probes, glitch tokens, linguistic feature distributions)"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "behavioral fingerprinting",
+   "relation": "uses",
+   "target": "KL divergence",
+   "quote": "The article recommends behavioral fingerprinting (LLMmap-style probes, alignment boundary probes, glitch tokens, linguistic feature distributions) and four statistical signals for production: KL divergence on output length distributions",
+   "verifier": "co_mention",
+   "verifier_reason": "KL divergence is listed as a production signal, not explicitly tied to fingerprinting.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "In April 2025, OpenAI pushed an update to GPT-4o with no API changelog entry",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions OpenAI updating GPT-4o, not proposing it."
+  },
+  {
+   "source": "Stanford/Berkeley study",
+   "relation": "evaluated_on",
+   "target": "GPT-4",
+   "quote": "A Stanford/Berkeley study comparing March 2023 vs. June 2023 GPT-4 found prime number identification accuracy dropped from 84% to 51%",
+   "verifier": "co_mention",
+   "verifier_reason": "Study compares GPT-4 versions but is not stated to be evaluated on GPT-4."
+  },
+  {
+   "source": "production drift detection",
+   "relation": "uses",
+   "target": "KL divergence",
+   "quote": "Production drift detection uses four statistical signals with bounded cost.** KL divergence on output length distributions",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says production drift detection uses KL divergence.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

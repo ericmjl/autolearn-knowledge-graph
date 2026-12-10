@@ -1,0 +1,133 @@
+{
+ "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a7d88f85954843a1",
+ "extracted_at": "2026-12-09T21:26:05-05:00",
+ "prompt_tokens": 1529,
+ "completion_tokens": 5363,
+ "reasoning_tokens": 4441,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 613.1,
+ "completion_tokens_all": 17363,
+ "entities": [
+  {
+   "name": "Silent provider-side model swaps",
+   "type": "Concept",
+   "quote": "Silent provider-side model swaps hide from code-level and infrastructure monitoring"
+  },
+  {
+   "name": "continuous production signals",
+   "type": "Method",
+   "quote": "three continuous production signals carry the detection gain"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Metric",
+   "quote": "KL divergence on output length (25-token histogram buckets against a 7-day rolling baseline, alert at KL >= 0.15"
+  },
+  {
+   "name": "embedding centroid drift",
+   "type": "Method",
+   "quote": "embedding centroid drift (daily embeddings reduced via PCA to 64 dimensions, cosine < 0.82 against baseline"
+  },
+  {
+   "name": "cosine",
+   "type": "Metric",
+   "quote": "cosine < 0.82 against baseline"
+  },
+  {
+   "name": "fingerprint signals",
+   "type": "Method",
+   "quote": "The fingerprint signals cover the model-side half, and a judge that drifts in kappa cannot see a swap under a byte-identical prompt."
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "kappa and PSI cover the judge-specific half of the same problem"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "a Stanford/Berkeley comparison of March vs. June 2023 GPT-4 logged prime number identification accuracy falling from 84% to 51%"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "the April 2025 GPT-4o regression shipped this way"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "prime number identification accuracy falling from 84% to 51%"
+  },
+  {
+   "name": "Model Fingerprinting",
+   "type": "Paper",
+   "quote": "Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co"
+  },
+  {
+   "name": "refusal rate fingerprinting",
+   "type": "Method",
+   "quote": "refusal rate fingerprinting (refusal frequency by category, alert on changes exceeding 5 percentage points over the 7-day baseline"
+  }
+ ],
+ "relations": [
+  {
+   "source": "embedding centroid drift",
+   "relation": "measured_by",
+   "target": "cosine",
+   "quote": "embedding centroid drift (daily embeddings reduced via PCA to 64 dimensions, cosine < 0.82 against baseline",
+   "verifier": "supported",
+   "verifier_reason": "Drift is quantified by cosine (< 0.82 against baseline), so cosine measures it."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "a Stanford/Berkeley comparison of March vs. June 2023 GPT-4 logged prime number identification accuracy falling from 84% to 51%",
+   "verifier": "supported",
+   "verifier_reason": "GPT-4 is logged by prime number identification accuracy falling from 84% to 51%."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "continuous production signals",
+    "relation": "part_of",
+    "target": "fingerprint signals",
+    "quote": "three continuous production signals carry the detection gain"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "continuous production signals",
+   "relation": "uses",
+   "target": "KL divergence",
+   "quote": "three continuous production signals carry the detection gain: KL divergence on output length",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists KL divergence on output length as one of the three continuous production signals.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "fingerprint signals",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "quote": "The fingerprint signals cover the model-side half, and a judge that drifts in kappa cannot see a swap under a byte-identical prompt.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear but no contrast is asserted; kappa is a judge-drift metric, not an alternative."
+  }
+ ]
+}

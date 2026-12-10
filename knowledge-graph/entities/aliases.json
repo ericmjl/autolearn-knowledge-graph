@@ -32804,6 +32804,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "llmmap": {
+   "name": "LLMmap",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "embedding-centroid-drift": {
+   "name": "embedding centroid drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refusal-rate-fingerprinting": {
+   "name": "refusal rate fingerprinting",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kolmogorov-smirnov-test": {
+   "name": "Kolmogorov-Smirnov test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-provider-side-model-swaps": {
+   "name": "Silent provider-side model swaps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-production-signals": {
+   "name": "continuous production signals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cosine": {
+   "name": "cosine",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fingerprint-signals": {
+   "name": "fingerprint signals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-fingerprinting": {
+   "name": "Model Fingerprinting",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -47149,6 +47203,46 @@
    "string": 0.76,
    "cosine": 0.862,
    "note": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLMmap",
+   "b": "LLM APIs",
+   "b_id": "llm-apis",
+   "string": 0.769,
+   "cosine": 0.727,
+   "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "embedding centroid drift",
+   "b": "embedding drift",
+   "b_id": "embedding-drift",
+   "string": 0.769,
+   "cosine": 0.851,
+   "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "continuous production signals",
+   "b": "online production signals",
+   "b_id": "online-production-signals",
+   "string": 0.846,
+   "cosine": 0.847,
+   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fingerprint signals",
+   "b": "Fingerprinting",
+   "b_id": "fingerprinting",
+   "string": 0.812,
+   "cosine": 0.856,
+   "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

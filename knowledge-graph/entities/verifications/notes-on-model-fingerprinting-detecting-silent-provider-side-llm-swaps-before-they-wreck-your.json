@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1275,
+ "completion_tokens": 1173,
+ "reasoning_tokens": 846,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.9,
+ "completion_tokens_all": 1173,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "behavioral fingerprinting",
+   "relation": "uses",
+   "target": "KL divergence",
+   "verdict": "co_mention",
+   "reason": "KL divergence is listed as a production signal, not explicitly tied to fingerprinting."
+  },
+  {
+   "id": 1,
+   "source": "LLMmap",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states LLMmap achieves over 95% accuracy."
+  },
+  {
+   "id": 2,
+   "source": "LLMmap",
+   "relation": "uses",
+   "target": "Kolmogorov-Smirnov test",
+   "verdict": "supported",
+   "reason": "Quote says probe categories include linguistic feature distributions with a two-sample KS test."
+  },
+  {
+   "id": 3,
+   "source": "GPT-4o",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "co_mention",
+   "reason": "Quote mentions OpenAI updating GPT-4o, not proposing it."
+  },
+  {
+   "id": 4,
+   "source": "Stanford/Berkeley study",
+   "relation": "evaluated_on",
+   "target": "GPT-4",
+   "verdict": "co_mention",
+   "reason": "Study compares GPT-4 versions but is not stated to be evaluated on GPT-4."
+  },
+  {
+   "id": 5,
+   "source": "production drift detection",
+   "relation": "uses",
+   "target": "KL divergence",
+   "verdict": "supported",
+   "reason": "Quote explicitly says production drift detection uses KL divergence."
+  },
+  {
+   "id": 6,
+   "source": "production drift detection",
+   "relation": "uses",
+   "target": "embedding centroid drift",
+   "verdict": "supported",
+   "reason": "Quote lists embedding centroid drift among the four signals."
+  },
+  {
+   "id": 7,
+   "source": "Stanford/Berkeley study",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports prime number identification accuracy dropping from 84% to 51%."
+  }
+ ]
+}

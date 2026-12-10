@@ -4398,7 +4398,7 @@
   "type": "Paper",
   "quote": "The round numbers come from the LatentEval guide",
   "id": "latenteval-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
@@ -4407,7 +4407,7 @@
   "type": "Paper",
   "quote": "the OWASP MCP guidance warns that this is exactly where token sharing becomes the path of least resistance",
   "id": "owasp-mcp-guidance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
@@ -4425,7 +4425,7 @@
   "type": "Concept",
   "quote": "broad-scope aggregation, where a read-only need becomes full mail access",
   "id": "broad-scope-aggregation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
@@ -4434,7 +4434,7 @@
   "type": "Tool",
   "quote": "least-privilege tool filtering, the Docker --enable allowlist that turns the grant into a flag",
   "id": "docker---enable-allowlist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
@@ -4443,7 +4443,7 @@
   "type": "Method",
   "quote": "least-privilege tool filtering, the Docker --enable allowlist that turns the grant into a flag",
   "id": "least-privilege-tool-filtering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
@@ -4452,7 +4452,7 @@
   "type": "Method",
   "quote": "more than one instance behind health checks",
   "id": "health-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
@@ -4461,7 +4461,7 @@
   "type": "Concept",
   "quote": "the gateway is both the single credential vault and the single point of failure at once",
   "id": "single-point-of-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
@@ -4470,7 +4470,7 @@
   "type": "Concept",
   "quote": "token sharing becomes the path of least resistance",
   "id": "token-sharing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts",
@@ -4479,7 +4479,7 @@
   "type": "Method",
   "quote": "otherwise keep direct connections, which contain a failure to one tool at the cost of scattered credentials",
   "id": "direct-connections",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
@@ -32919,7 +32919,7 @@
   "type": "Concept",
   "quote": "verifies provenance with SBOM and supply-chain checks on pull and run",
   "id": "sbom",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
@@ -32955,7 +32955,7 @@
   "type": "Concept",
   "quote": "per-server scoped credentials",
   "id": "per-server-scoped-credentials",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval",
@@ -32973,7 +32973,7 @@
   "type": "Concept",
   "quote": "A proxy moves bytes; a gateway forms opinions.",
   "id": "proxy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-faithfulness-evaluator",
@@ -43981,6 +43981,114 @@
   "quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
   "id": "long-context",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "behavioral fingerprinting",
+  "type": "Concept",
+  "quote": "The article recommends behavioral fingerprinting (LLMmap-style probes, alignment boundary probes, glitch tokens, linguistic feature distributions)",
+  "id": "behavioral-fingerprinting",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "LLMmap",
+  "type": "Method",
+  "quote": "LLMmap (USENIX Security 2025) achieves over 95% accuracy identifying 42 different LLM versions",
+  "id": "llmmap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "KL divergence",
+  "type": "Metric",
+  "quote": "KL divergence on output length distributions (25-token histogram buckets, 7-day rolling baseline, alert at KL >= 0.15",
+  "id": "kl-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "embedding centroid drift",
+  "type": "Concept",
+  "quote": "embedding centroid drift (daily embeddings, PCA to 64 dimensions, cosine < 0.82 vs baseline, ~11 day lead, ~7% false positive rate, ~$0.30/day)",
+  "id": "embedding-centroid-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "refusal rate fingerprinting",
+  "type": "Concept",
+  "quote": "refusal rate fingerprinting (refusal frequency by category, alert on changes exceeding 5 percentage points over the 7-day baseline, fastest signal at 3-5 day lead, ~2% false positive rate)",
+  "id": "refusal-rate-fingerprinting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "production drift detection",
+  "type": "Concept",
+  "quote": "Production drift detection uses four statistical signals with bounded cost.",
+  "id": "production-drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "In April 2025, OpenAI pushed an update to GPT-4o with no API changelog entry",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "In April 2025, OpenAI pushed an update to GPT-4o with no API changelog entry",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "Stanford/Berkeley study",
+  "type": "Paper",
+  "quote": "A Stanford/Berkeley study comparing March 2023 vs. June 2023 GPT-4 found prime number identification accuracy dropped from 84% to 51%",
+  "id": "stanford-berkeley-study",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "A Stanford/Berkeley study comparing March 2023 vs. June 2023 GPT-4 found prime number identification accuracy dropped from 84% to 51%",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "LLMmap (USENIX Security 2025) achieves over 95% accuracy identifying 42 different LLM versions",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+  "kind": "source-note",
+  "surface": "Kolmogorov-Smirnov test",
+  "type": "Method",
+  "quote": "with a two-sample Kolmogorov-Smirnov test that detects mixture differences as small as 3%",
+  "id": "kolmogorov-smirnov-test",
+  "how": "new"
  },
  {
   "note": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
@@ -70107,6 +70215,114 @@
   "type": "Tool",
   "quote": "The Task-Scoped Access Engine intersects the approved task template with the initiating principal's authority at dispatch",
   "id": "task-scoped-access-engine",
+  "how": "alias"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "Silent provider-side model swaps",
+  "type": "Concept",
+  "quote": "Silent provider-side model swaps hide from code-level and infrastructure monitoring",
+  "id": "silent-provider-side-model-swaps",
+  "how": "new"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "continuous production signals",
+  "type": "Method",
+  "quote": "three continuous production signals carry the detection gain",
+  "id": "continuous-production-signals",
+  "how": "new"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "KL divergence",
+  "type": "Metric",
+  "quote": "KL divergence on output length (25-token histogram buckets against a 7-day rolling baseline, alert at KL >= 0.15",
+  "id": "kl-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "embedding centroid drift",
+  "type": "Method",
+  "quote": "embedding centroid drift (daily embeddings reduced via PCA to 64 dimensions, cosine < 0.82 against baseline",
+  "id": "embedding-centroid-drift",
+  "how": "alias"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "cosine",
+  "type": "Metric",
+  "quote": "cosine < 0.82 against baseline",
+  "id": "cosine",
+  "how": "new"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "fingerprint signals",
+  "type": "Method",
+  "quote": "The fingerprint signals cover the model-side half, and a judge that drifts in kappa cannot see a swap under a byte-identical prompt.",
+  "id": "fingerprint-signals",
+  "how": "new"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "kappa and PSI cover the judge-specific half of the same problem",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "a Stanford/Berkeley comparison of March vs. June 2023 GPT-4 logged prime number identification accuracy falling from 84% to 51%",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "the April 2025 GPT-4o regression shipped this way",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "prime number identification accuracy falling from 84% to 51%",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "Model Fingerprinting",
+  "type": "Paper",
+  "quote": "Model Fingerprinting: Detecting Silent Provider-Side LLM Swaps Before They Wreck Your Evals - TianPan.co",
+  "id": "model-fingerprinting",
+  "how": "new"
+ },
+ {
+  "note": "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output",
+  "kind": "evergreen",
+  "surface": "refusal rate fingerprinting",
+  "type": "Method",
+  "quote": "refusal rate fingerprinting (refusal frequency by category, alert on changes exceeding 5 percentage points over the 7-day baseline",
+  "id": "refusal-rate-fingerprinting",
   "how": "alias"
  },
  {
