@@ -2848,6 +2848,13 @@
   "publication": "arXiv",
   "date": "2025-01-31"
  },
+ "verifiers-tests-critics-and-outcome-checks-ai-info": {
+  "title": "Verifiers, Tests, Critics, and Outcome Checks | AI.info",
+  "url": "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+  "authors": "",
+  "publication": "AI.info",
+  "date": "2026-12-11"
+ },
  "verifying-the-verifiers-towards-autonomous-policy-evaluation": {
   "title": "Verifying the Verifiers: Towards Autonomous Policy Evaluation",
   "url": "https://ape.socialcatalystlab.org/verify",
