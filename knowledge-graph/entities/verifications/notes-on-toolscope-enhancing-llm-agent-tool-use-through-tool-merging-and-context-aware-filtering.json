@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1542,
+ "completion_tokens": 836,
+ "reasoning_tokens": 461,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 836,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ToolScope",
+   "relation": "uses",
+   "target": "ToolScopeMerger",
+   "verdict": "supported",
+   "reason": "Quote says ToolScope pairs a graph-based ToolScopeMerger with ToolScopeRetriever."
+  },
+  {
+   "id": 1,
+   "source": "ToolScope",
+   "relation": "uses",
+   "target": "ToolScopeRetriever",
+   "verdict": "supported",
+   "reason": "Quote says ToolScope pairs ToolScopeMerger with a ToolScopeRetriever."
+  },
+  {
+   "id": 2,
+   "source": "ToolScopeMerger",
+   "relation": "uses",
+   "target": "LLM Auto-Correction",
+   "verdict": "supported",
+   "reason": "Quote says ToolScopeMerger audits merges with an LLM Auto-Correction step."
+  },
+  {
+   "id": 3,
+   "source": "ToolScope",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "verdict": "supported",
+   "reason": "Quote reports ToolScope gains on Seal-Tools (+34.6%)."
+  },
+  {
+   "id": 4,
+   "source": "ToolScope",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "verdict": "supported",
+   "reason": "Quote reports ToolScope gains on BFCL (+8.8%)."
+  },
+  {
+   "id": 5,
+   "source": "ToolScope",
+   "relation": "evaluated_on",
+   "target": "UltraTool",
+   "verdict": "supported",
+   "reason": "Quote reports ToolScope gains on UltraTool (+38.6%)."
+  },
+  {
+   "id": 6,
+   "source": "ToolScope",
+   "relation": "improves_on",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "Quote states gains over strong BM25 baseline."
+  },
+  {
+   "id": 7,
+   "source": "ToolScope",
+   "relation": "improves_on",
+   "target": "Dense",
+   "verdict": "supported",
+   "reason": "Quote states gains over strong Dense baseline."
+  },
+  {
+   "id": 8,
+   "source": "ToolScope",
+   "relation": "measured_by",
+   "target": "CSR",
+   "verdict": "supported",
+   "reason": "Quote says ToolScope maintains CSR of 85.7%/95.0%/72.7%."
+  }
+ ]
+}

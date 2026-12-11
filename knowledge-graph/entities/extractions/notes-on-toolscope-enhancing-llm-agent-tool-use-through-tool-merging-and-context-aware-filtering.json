@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a56c63cc7736152e",
+ "extracted_at": "2026-12-11T01:20:25-05:00",
+ "prompt_tokens": 1918,
+ "completion_tokens": 5258,
+ "reasoning_tokens": 3751,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 348.1,
+ "completion_tokens_all": 17258,
+ "entities": [
+  {
+   "name": "ToolScope",
+   "type": "Paper",
+   "quote": "ToolScope targets the two failure drivers in large toolsets"
+  },
+  {
+   "name": "ToolScopeMerger",
+   "type": "Method",
+   "quote": "It pairs a graph-based ToolScopeMerger, which consolidates overlapping tools and audits its merges with an LLM Auto-Correction step"
+  },
+  {
+   "name": "ToolScopeRetriever",
+   "type": "Method",
+   "quote": "with a ToolScopeRetriever that ranks and selects only the top-k tools for each query"
+  },
+  {
+   "name": "LLM Auto-Correction",
+   "type": "Method",
+   "quote": "audits its merges with an LLM Auto-Correction step"
+  },
+  {
+   "name": "Seal-Tools",
+   "type": "Dataset",
+   "quote": "across Seal-Tools, BFCL, and UltraTool"
+  },
+  {
+   "name": "BFCL",
+   "type": "Dataset",
+   "quote": "82.0% of rare capabilities (<=3 occurrences) preserved on BFCL"
+  },
+  {
+   "name": "UltraTool",
+   "type": "Dataset",
+   "quote": "95.8% on Seal-Tools and 86.4% on UltraTool"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "Gains over strong BM25 and Dense baselines"
+  },
+  {
+   "name": "Dense",
+   "type": "Method",
+   "quote": "Gains over strong BM25 and Dense baselines"
+  },
+  {
+   "name": "CSR",
+   "type": "Metric",
+   "quote": "Auto-Correction adds 1.5-2.9% CSR on Seal-Tools"
+  },
+  {
+   "name": "recall@10",
+   "type": "Metric",
+   "quote": "Retriever recall@10 also rises from 0.550 to 0.935 on Seal-Tools"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ToolScope",
+   "relation": "uses",
+   "target": "ToolScopeMerger",
+   "quote": "ToolScope targets the two failure drivers in large toolsets: semantically redundant tools with overlapping names and descriptions, and the input context limits that prevent an agent from considering many tools per query. It pairs a graph-based ToolScopeMerger",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ToolScope pairs a graph-based ToolScopeMerger with ToolScopeRetriever.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ToolScope",
+   "relation": "uses",
+   "target": "ToolScopeRetriever",
+   "quote": "ToolScope targets the two failure drivers in large toolsets: semantically redundant tools with overlapping names and descriptions, and the input context limits that prevent an agent from considering many tools per query. It pairs a graph-based ToolScopeMerger, which consolidates overlapping tools and audits its merges with an LLM Auto-Correction step, with a ToolScopeRetriever",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ToolScope pairs ToolScopeMerger with a ToolScopeRetriever.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ToolScopeMerger",
+   "relation": "uses",
+   "target": "LLM Auto-Correction",
+   "quote": "graph-based ToolScopeMerger, which consolidates overlapping tools and audits its merges with an LLM Auto-Correction step",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ToolScopeMerger audits merges with an LLM Auto-Correction step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ToolScope",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "quote": "ToolScope improves tool selection accuracy across models. Gains over strong BM25 and Dense baselines are +34.6% on Seal-Tools, +38.6% on UltraTool and +8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ToolScope gains on Seal-Tools (+34.6%)."
+  },
+  {
+   "source": "ToolScope",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "quote": "ToolScope improves tool selection accuracy across models. Gains over strong BM25 and Dense baselines are +34.6% on Seal-Tools, +38.6% on UltraTool and +8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ToolScope gains on BFCL (+8.8%)."
+  },
+  {
+   "source": "ToolScope",
+   "relation": "evaluated_on",
+   "target": "UltraTool",
+   "quote": "ToolScope improves tool selection accuracy across models. Gains over strong BM25 and Dense baselines are +34.6% on Seal-Tools, +38.6% on UltraTool and +8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ToolScope gains on UltraTool (+38.6%)."
+  },
+  {
+   "source": "ToolScope",
+   "relation": "improves_on",
+   "target": "BM25",
+   "quote": "ToolScope improves tool selection accuracy across models. Gains over strong BM25 and Dense baselines are +34.6% on Seal-Tools, +38.6% on UltraTool and +8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states gains over strong BM25 baseline."
+  },
+  {
+   "source": "ToolScope",
+   "relation": "improves_on",
+   "target": "Dense",
+   "quote": "ToolScope improves tool selection accuracy across models. Gains over strong BM25 and Dense baselines are +34.6% on Seal-Tools, +38.6% on UltraTool and +8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states gains over strong Dense baseline."
+  },
+  {
+   "source": "ToolScope",
+   "relation": "measured_by",
+   "target": "CSR",
+   "quote": "ToolScope maintains CSR of 85.7% (BFCL), 95.0% (Seal-Tools) and 72.7% (UltraTool) for low-quality tools.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ToolScope maintains CSR of 85.7%/95.0%/72.7%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

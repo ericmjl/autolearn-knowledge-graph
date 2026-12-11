@@ -1,0 +1,94 @@
+{
+ "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1541,
+ "completion_tokens": 1541,
+ "reasoning_tokens": 1125,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.8,
+ "completion_tokens_all": 1541,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "verdict": "supported",
+   "reason": "Quote reports retriever performance on BFCL with 98.6%."
+  },
+  {
+   "id": 1,
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "verdict": "supported",
+   "reason": "Quote reports retriever performance on Seal-Tools with 99.9%."
+  },
+  {
+   "id": 2,
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "evaluated_on",
+   "target": "UltraTool",
+   "verdict": "supported",
+   "reason": "Quote reports retriever performance on UltraTool with 98.5%."
+  },
+  {
+   "id": 3,
+   "source": "LLM Auto-Correction",
+   "relation": "part_of",
+   "target": "ToolScope",
+   "verdict": "supported",
+   "reason": "Quote calls LLM Auto-Correction a stage within ToolScope."
+  },
+  {
+   "id": 4,
+   "source": "ToolScope",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "verdict": "supported",
+   "reason": "Quote reports ToolScope merge decisions on 48 BFCL clusters."
+  },
+  {
+   "id": 5,
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "dense retrieval",
+   "verdict": "co_mention",
+   "reason": "BM25 and dense retrieval are both comparators, not directly contrasted."
+  },
+  {
+   "id": 6,
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "verdict": "supported",
+   "reason": "Quote says selection accuracy rises across GPT-4o."
+  },
+  {
+   "id": 7,
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "verdict": "supported",
+   "reason": "Quote ties GPT-4o to Seal-Tools via 34.6% selection accuracy."
+  },
+  {
+   "id": 8,
+   "source": "LLaMA-3.3-70B",
+   "relation": "evaluated_on",
+   "target": "UltraTool",
+   "verdict": "supported",
+   "reason": "Quote ties LLaMA-3.3-70B to UltraTool via 38.6%."
+  },
+  {
+   "id": 9,
+   "source": "Command-R-08-2024",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "verdict": "supported",
+   "reason": "Quote ties Command-R-08-2024 to BFCL via 8.8%."
+  }
+ ]
+}

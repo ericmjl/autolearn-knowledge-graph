@@ -1,0 +1,169 @@
+{
+ "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cc6182de4858e3df",
+ "extracted_at": "2026-12-11T01:17:57-05:00",
+ "prompt_tokens": 1557,
+ "completion_tokens": 8123,
+ "reasoning_tokens": 6618,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 203.1,
+ "completion_tokens_all": 8123,
+ "entities": [
+  {
+   "name": "ToolScope",
+   "type": "Tool",
+   "quote": "In ToolScope, an automated merger with an LLM Auto-Correction stage consolidates overlapping tools"
+  },
+  {
+   "name": "hybrid sparse-plus-dense retriever",
+   "type": "Method",
+   "quote": "a hybrid sparse-plus-dense retriever passes only the top-k tools to the agent"
+  },
+  {
+   "name": "BFCL",
+   "type": "Dataset",
+   "quote": "on BFCL (98.6%)"
+  },
+  {
+   "name": "Seal-Tools",
+   "type": "Dataset",
+   "quote": "on Seal-Tools (99.9%)"
+  },
+  {
+   "name": "UltraTool",
+   "type": "Dataset",
+   "quote": "on UltraTool (98.5%)"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024"
+  },
+  {
+   "name": "LLaMA-3.3-70B",
+   "type": "Tool",
+   "quote": "across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024"
+  },
+  {
+   "name": "Command-R-08-2024",
+   "type": "Tool",
+   "quote": "across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "30% for BM25"
+  },
+  {
+   "name": "dense retrieval",
+   "type": "Method",
+   "quote": "40% for dense retrieval"
+  },
+  {
+   "name": "LLM Auto-Correction",
+   "type": "Method",
+   "quote": "an LLM Auto-Correction stage"
+  },
+  {
+   "name": "selection accuracy",
+   "type": "Metric",
+   "quote": "Selection accuracy rises 34.6% on Seal-Tools"
+  }
+ ],
+ "relations": [
+  {
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "quote": "a hybrid sparse-plus-dense retriever passes only the top-k tools to the agent, cutting average context length from 32,563 to 469 tokens on BFCL (98.6%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports retriever performance on BFCL with 98.6%."
+  },
+  {
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "quote": "a hybrid sparse-plus-dense retriever passes only the top-k tools to the agent, cutting average context length from 32,563 to 469 tokens on BFCL (98.6%), 292,107 to 317 on Seal-Tools (99.9%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports retriever performance on Seal-Tools with 99.9%."
+  },
+  {
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "evaluated_on",
+   "target": "UltraTool",
+   "quote": "a hybrid sparse-plus-dense retriever passes only the top-k tools to the agent, cutting average context length from 32,563 to 469 tokens on BFCL (98.6%), 292,107 to 317 on Seal-Tools (99.9%), and 136,352 to 2,076 on UltraTool (98.5%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports retriever performance on UltraTool with 98.5%."
+  },
+  {
+   "source": "LLM Auto-Correction",
+   "relation": "part_of",
+   "target": "ToolScope",
+   "quote": "In ToolScope, an automated merger with an LLM Auto-Correction stage consolidates overlapping tools",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls LLM Auto-Correction a stage within ToolScope."
+  },
+  {
+   "source": "ToolScope",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "quote": "In ToolScope, an automated merger with an LLM Auto-Correction stage consolidates overlapping tools (82-95% call-level coverage, 80-96% capability coverage, 95.4% correct merge decisions on 48 BFCL clusters)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ToolScope merge decisions on 48 BFCL clusters."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "quote": "Selection accuracy rises 34.6% on Seal-Tools, 38.6% on UltraTool, and 8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024",
+   "verifier": "supported",
+   "verifier_reason": "Quote says selection accuracy rises across GPT-4o."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "quote": "Selection accuracy rises 34.6% on Seal-Tools, 38.6% on UltraTool, and 8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties GPT-4o to Seal-Tools via 34.6% selection accuracy."
+  },
+  {
+   "source": "LLaMA-3.3-70B",
+   "relation": "evaluated_on",
+   "target": "UltraTool",
+   "quote": "Selection accuracy rises 34.6% on Seal-Tools, 38.6% on UltraTool, and 8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties LLaMA-3.3-70B to UltraTool via 38.6%."
+  },
+  {
+   "source": "Command-R-08-2024",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "quote": "Selection accuracy rises 34.6% on Seal-Tools, 38.6% on UltraTool, and 8.8% on BFCL across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Command-R-08-2024 to BFCL via 8.8%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "BM25",
+   "relation": "contrasts_with",
+   "target": "dense retrieval",
+   "quote": "80% final answer accuracy against 30% for BM25 and 40% for dense retrieval",
+   "verifier": "co_mention",
+   "verifier_reason": "BM25 and dense retrieval are both comparators, not directly contrasted."
+  }
+ ]
+}

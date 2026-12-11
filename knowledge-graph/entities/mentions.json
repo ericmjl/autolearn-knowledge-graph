@@ -20193,7 +20193,7 @@
   "type": "Concept",
   "quote": "Long-running agents need a credential lifecycle of their own: a delegation token scoped to the declared task, proactive rotation, a concurrent-refresh lock, and a fail-closed user-state check that pauses the task and escalates to a human.",
   "id": "long-running-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20202,7 +20202,7 @@
   "type": "Concept",
   "quote": "Long-running agents need a credential lifecycle of their own: a delegation token scoped to the declared task, proactive rotation, a concurrent-refresh lock, and a fail-closed user-state check that pauses the task and escalates to a human.",
   "id": "credential-lifecycle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20220,7 +20220,7 @@
   "type": "Concept",
   "quote": "The fix is a delegation token scoped to the declared task, with lifetime equal to expected duration plus a small buffer, gated on a user-state check that fails closed into pause and human escalation.",
   "id": "delegation-token",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20229,7 +20229,7 @@
   "type": "Method",
   "quote": "Proactive refresh at 70-80% of token lifetime, driven by the issuer's expires_in, prevents most mid-task 401s; reactive refresh fires exactly once on a 401 as the safety net for clock skew, propagation lag, and server-side revocation.",
   "id": "proactive-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20238,7 +20238,7 @@
   "type": "Concept",
   "quote": "The fix is a delegation token scoped to the declared task, with lifetime equal to expected duration plus a small buffer, gated on a user-state check that fails closed into pause and human escalation.",
   "id": "user-state-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20247,7 +20247,7 @@
   "type": "Method",
   "quote": "The fix is a mutex for single-process runtimes and a distributed lock with a re-read-before-refresh step for multi-process ones.",
   "id": "mutex",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20256,7 +20256,7 @@
   "type": "Method",
   "quote": "The fix is a mutex for single-process runtimes and a distributed lock with a re-read-before-refresh step for multi-process ones.",
   "id": "distributed-lock",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20265,7 +20265,7 @@
   "type": "Concept",
   "quote": "Proactive refresh at 70-80% of token lifetime, driven by the issuer's expires_in, prevents most mid-task 401s; reactive refresh fires exactly once on a 401 as the safety net for clock skew, propagation lag, and server-side revocation.",
   "id": "expires_in",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20274,7 +20274,7 @@
   "type": "Method",
   "quote": "The fix is a mutex for single-process runtimes and a distributed lock with a re-read-before-refresh step for multi-process ones.",
   "id": "re-read-before-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20283,7 +20283,7 @@
   "type": "Paper",
   "quote": "Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
   "id": "your-oauth-tokens-expire-mid-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
@@ -20572,6 +20572,114 @@
   "quote": "MCP-style tool composition expands what agents can do",
   "id": "mcp-style-tool-composition",
   "how": "alias"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "ToolScope",
+  "type": "Tool",
+  "quote": "In ToolScope, an automated merger with an LLM Auto-Correction stage consolidates overlapping tools",
+  "id": "toolscope",
+  "how": "new"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "hybrid sparse-plus-dense retriever",
+  "type": "Method",
+  "quote": "a hybrid sparse-plus-dense retriever passes only the top-k tools to the agent",
+  "id": "hybrid-sparse-plus-dense-retriever",
+  "how": "new"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "BFCL",
+  "type": "Dataset",
+  "quote": "on BFCL (98.6%)",
+  "id": "bfcl",
+  "how": "new"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "Seal-Tools",
+  "type": "Dataset",
+  "quote": "on Seal-Tools (99.9%)",
+  "id": "seal-tools",
+  "how": "new"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "UltraTool",
+  "type": "Dataset",
+  "quote": "on UltraTool (98.5%)",
+  "id": "ultratool",
+  "how": "new"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "LLaMA-3.3-70B",
+  "type": "Tool",
+  "quote": "across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024",
+  "id": "llama-3.3-70b",
+  "how": "alias"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "Command-R-08-2024",
+  "type": "Tool",
+  "quote": "across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024",
+  "id": "command-r-08-2024",
+  "how": "new"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "30% for BM25",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "dense retrieval",
+  "type": "Method",
+  "quote": "40% for dense retrieval",
+  "id": "dense-retrieval",
+  "how": "alias"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "LLM Auto-Correction",
+  "type": "Method",
+  "quote": "an LLM Auto-Correction stage",
+  "id": "llm-auto-correction",
+  "how": "new"
+ },
+ {
+  "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+  "kind": "evergreen",
+  "surface": "selection accuracy",
+  "type": "Metric",
+  "quote": "Selection accuracy rises 34.6% on Seal-Tools",
+  "id": "selection-accuracy",
+  "how": "new"
  },
  {
   "note": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
@@ -60696,6 +60804,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "ToolScope",
+  "type": "Paper",
+  "quote": "ToolScope targets the two failure drivers in large toolsets",
+  "id": "toolscope",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "ToolScopeMerger",
+  "type": "Method",
+  "quote": "It pairs a graph-based ToolScopeMerger, which consolidates overlapping tools and audits its merges with an LLM Auto-Correction step",
+  "id": "toolscopemerger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "ToolScopeRetriever",
+  "type": "Method",
+  "quote": "with a ToolScopeRetriever that ranks and selects only the top-k tools for each query",
+  "id": "toolscoperetriever",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "LLM Auto-Correction",
+  "type": "Method",
+  "quote": "audits its merges with an LLM Auto-Correction step",
+  "id": "llm-auto-correction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "Seal-Tools",
+  "type": "Dataset",
+  "quote": "across Seal-Tools, BFCL, and UltraTool",
+  "id": "seal-tools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "BFCL",
+  "type": "Dataset",
+  "quote": "82.0% of rare capabilities (<=3 occurrences) preserved on BFCL",
+  "id": "bfcl",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "UltraTool",
+  "type": "Dataset",
+  "quote": "95.8% on Seal-Tools and 86.4% on UltraTool",
+  "id": "ultratool",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "across GPT-4o, LLaMA-3.3-70B and Command-R-08-2024",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "Gains over strong BM25 and Dense baselines",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "Dense",
+  "type": "Method",
+  "quote": "Gains over strong BM25 and Dense baselines",
+  "id": "dense",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "CSR",
+  "type": "Metric",
+  "quote": "Auto-Correction adds 1.5-2.9% CSR on Seal-Tools",
+  "id": "csr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+  "kind": "source-note",
+  "surface": "recall@10",
+  "type": "Metric",
+  "quote": "Retriever recall@10 also rises from 0.550 to 0.935 on Seal-Tools",
+  "id": "recall-10",
+  "how": "new"
+ },
+ {
   "note": "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
   "kind": "source-note",
   "surface": "Towards a science of scaling agent systems: When and why agent systems work",
@@ -66633,7 +66849,7 @@
   "type": "Concept",
   "quote": "The Silent Failure Mode of Long-Running Agents",
   "id": "silent-failure-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66687,7 +66903,7 @@
   "type": "Method",
   "quote": "proactive rotates before expiry at 70-80% of lifetime",
   "id": "proactive-rotates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66696,7 +66912,7 @@
   "type": "Method",
   "quote": "reactive refreshes once on a 401",
   "id": "reactive-refreshes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66705,7 +66921,7 @@
   "type": "Concept",
   "quote": "the concurrency hazards of single-use refresh tokens",
   "id": "single-use-refresh-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66714,7 +66930,7 @@
   "type": "Concept",
   "quote": "the auth-context drift problem where a revoked or offboarded user's grant keeps letting the agent act",
   "id": "auth-context-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66723,7 +66939,7 @@
   "type": "Concept",
   "quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use.",
   "id": "oauth-2.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66732,7 +66948,7 @@
   "type": "Concept",
   "quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use.",
   "id": "mcp-authorization-spec",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66750,7 +66966,7 @@
   "type": "Method",
   "quote": "Reactive refresh is the safety net for clock skew, propagation lag, and server-side revocation, refreshing once and retrying once on 401.",
   "id": "reactive-refreshes",
-  "how": "auto-merge string=0.97 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66759,7 +66975,7 @@
   "type": "Method",
   "quote": "an in-memory mutex for single-process runtimes",
   "id": "in-memory-mutex",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66822,7 +67038,7 @@
   "type": "Tool",
   "quote": "The auth server owns the hard guarantees",
   "id": "auth-server",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66831,7 +67047,7 @@
   "type": "Tool",
   "quote": "as the MCP spec settled on",
   "id": "mcp-spec",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66840,7 +67056,7 @@
   "type": "Method",
   "quote": "exposes a get_access_token(principal, scopes) primitive",
   "id": "get_access_token",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66849,7 +67065,7 @@
   "type": "Method",
   "quote": "exposes pause_task(reason) for fail-closed user-state failures",
   "id": "pause_task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66858,7 +67074,7 @@
   "type": "Concept",
   "quote": "Access-token lifetime is a product decision, not a library default.",
   "id": "access-token-lifetime",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
@@ -66867,7 +67083,7 @@
   "type": "Concept",
   "quote": "borrowed from short-request OAuth integrations",
   "id": "oauth-integrations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical",

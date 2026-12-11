@@ -782,7 +782,8 @@
    "name": "Llama 3.3 70B",
    "type": "Tool",
    "aliases": [
-    "Llama-3.1-70B"
+    "Llama-3.1-70B",
+    "LLaMA-3.3-70B"
    ],
    "status": "auto"
   },
@@ -34977,6 +34978,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "toolscope": {
+   "name": "ToolScope",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hybrid-sparse-plus-dense-retriever": {
+   "name": "hybrid sparse-plus-dense retriever",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bfcl": {
+   "name": "BFCL",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seal-tools": {
+   "name": "Seal-Tools",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ultratool": {
+   "name": "UltraTool",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "command-r-08-2024": {
+   "name": "Command-R-08-2024",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-auto-correction": {
+   "name": "LLM Auto-Correction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selection-accuracy": {
+   "name": "selection accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toolscopemerger": {
+   "name": "ToolScopeMerger",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toolscoperetriever": {
+   "name": "ToolScopeRetriever",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dense": {
+   "name": "Dense",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "csr": {
+   "name": "CSR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recall-10": {
+   "name": "recall@10",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -50762,6 +50841,56 @@
    "string": 0.595,
    "cosine": 0.865,
    "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "selection accuracy",
+   "b": "abstention accuracy",
+   "b_id": "abstention-accuracy",
+   "string": 0.811,
+   "cosine": 0.812,
+   "note": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ToolScopeMerger",
+   "b": "ToolScope",
+   "b_id": "toolscope",
+   "string": 0.75,
+   "cosine": 0.844,
+   "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Dense",
+   "b": "DNS",
+   "b_id": "dns",
+   "string": 0.75,
+   "cosine": 0.662,
+   "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CSR",
+   "b": "CR",
+   "b_id": "cr",
+   "string": 0.8,
+   "cosine": 0.762,
+   "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recall@10",
+   "b": "Recall@5",
+   "b_id": "recall-5",
+   "string": 0.824,
+   "cosine": 0.907,
+   "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

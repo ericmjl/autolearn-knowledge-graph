@@ -1517,6 +1517,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists access to private data as one of three capabilities whose combination enables prompt-injection exfiltration."
   },
+  "access-token-lifetime": {
+   "evidence_quote": "Access-token lifetime is a product decision, not a library default.",
+   "generated_at": "2026-12-11T01:49:12-05:00",
+   "input_hash": "f07e0d3c745f8986",
+   "model": "inkling-2-mini",
+   "name": "access-token lifetime",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "The duration an access token remains valid, treated as a product decision for agent runs rather than a library default.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls access-token lifetime a product decision, not a library default, and discusses its duration relative to agent run length."
+  },
   "account-enforcement": {
    "evidence_quote": "banning or restricting fraudulent accounts",
    "generated_at": "2026-12-04T13:29:51-05:00",
@@ -6510,6 +6525,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages repeatedly use AUROC/AUC as a score for separating classes (gold vs distractor, confidence discrimination, backend verification)."
   },
+  "auth-context-drift": {
+   "evidence_quote": "the auth-context drift problem where a revoked or offboarded user's grant keeps letting the agent act",
+   "generated_at": "2026-12-11T01:49:12-05:00",
+   "input_hash": "7aefad217f9ed1ad",
+   "model": "inkling-2-mini",
+   "name": "auth-context drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "A failure mode where a revoked or offboarded user's grant keeps letting the agent act.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines auth-context drift as a revoked or offboarded user's grant continuing to let the agent act."
+  },
+  "auth-server": {
+   "evidence_quote": "The auth server owns the hard guarantees",
+   "generated_at": "2026-12-11T01:49:36-05:00",
+   "input_hash": "359afaf2786eb690",
+   "model": "inkling-2-mini",
+   "name": "auth server",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "The auth server is a tool that owns the hard guarantees for agent access: short token lifetimes, rotated refresh tokens, per-principal revocation, and audience-scoped tokens.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the auth server owns hard guarantees: short lifetimes, rotated refresh tokens, per-principal revocation, audience-scoped tokens."
+  },
   "authchain": {
    "evidence_quote": "The paper presents AuthChain, a single-document poisoning attack against Retrieval-Augmented Generation systems.",
    "generated_at": "2026-12-05T08:30:57-05:00",
@@ -8342,6 +8387,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "bfcl": {
+   "evidence_quote": "95.4% correct merge decisions on 48 BFCL clusters",
+   "generated_at": "2026-12-11T01:47:10-05:00",
+   "input_hash": "1307914f03a2278e",
+   "model": "inkling-2-mini",
+   "name": "BFCL",
+   "prompt_version": "d4",
+   "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "BFCL is a dataset/benchmark used to evaluate tool-use merging and retrieval, with 48 merged clusters and reported coverage, context-length and selection-accuracy results.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe BFCL as a benchmark with 48 merged clusters and reported coverage, context-length and selection-accuracy results."
+  },
   "bfcl-multi-round": {
    "generated_at": "2026-12-04T23:31:03-05:00",
    "input_hash": "8e8b3ca4b2aa33f7",
@@ -9135,22 +9196,23 @@
   },
   "bm25": {
    "evidence_quote": "BM25 provides the precision embeddings cannot, via IDF, term-frequency saturation, and length normalization.",
-   "generated_at": "2026-12-05T20:26:02-05:00",
-   "input_hash": "0b5fb8187dfca140",
+   "generated_at": "2026-12-11T01:46:18-05:00",
+   "input_hash": "13eae9ea1b569e8f",
    "model": "inkling-2-mini",
    "name": "BM25",
    "prompt_version": "d4",
    "source_notes": [
     "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
     "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
     "notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision",
-    "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag",
-    "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling"
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+    "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag"
    ],
-   "text": "BM25 is a lexical retrieval method that scores documents using IDF, term-frequency saturation, and length normalization, giving rare-token precision that embeddings cannot.",
+   "text": "BM25 is a sparse retrieval method that ranks documents using IDF, term-frequency saturation, and length normalization, and is used as a baseline or hybrid-retrieval component.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state BM25 uses IDF, term-frequency saturation, and length normalization to give rare-token precision embeddings cannot."
+   "verifier_reason": "Passages state BM25 uses IDF, term-frequency saturation, length normalization, and serve as baseline/hybrid-retrieval component."
   },
   "board": {
    "evidence_quote": "one agent established a message board in a cache namespace within hours",
@@ -14270,6 +14332,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage places COMETKiwi among translation metrics doing better on WMT leaderboards, top reference-free in WMT22 and WMT23."
   },
+  "command-r-08-2024": {
+   "generated_at": "2026-12-11T01:49:36-05:00",
+   "input_hash": "d8f184c06894484f",
+   "model": "inkling-2-mini",
+   "name": "Command-R-08-2024",
+   "prompt_version": "d4",
+   "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "committurn": {
    "evidence_quote": "one commit per turn via commitTurn in src/core/e2b.ts:1759 (git add -A, commit -q -m, rev-parse HEAD)",
    "generated_at": "2026-12-05T07:41:23-05:00",
@@ -18479,6 +18555,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "credential-lifecycle": {
+   "evidence_quote": "a delegation token scoped to the declared task, proactive rotation, a concurrent-refresh lock, and a fail-closed user-state check that pauses the task and escalates to a human.",
+   "generated_at": "2026-12-11T01:47:10-05:00",
+   "input_hash": "afc6a2335a6dcc68",
+   "model": "inkling-2-mini",
+   "name": "Credential lifecycle",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "Credential lifecycle is the handling of a long-running agent run's credentials: a delegation token scoped to the declared task, proactive rotation, a concurrent-refresh lock, and a fail-closed user-state check that pauses the task and escalates to a human.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as the handling of a long-running agent run's credentials with scoped delegation token, rotation, refresh lock, and fail-closed user-state check."
+  },
   "credential-masking": {
    "candidate": "Credential masking is a control added by the enterprise guide to secure coding agents.",
    "evidence_quote": "credential masking",
@@ -18997,6 +19089,20 @@
    ],
    "text": "",
    "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "csr": {
+   "generated_at": "2026-12-11T01:49:36-05:00",
+   "input_hash": "d3841fac740c62d1",
+   "model": "inkling-2-mini",
+   "name": "CSR",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "",
+   "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -20980,6 +21086,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines delegation level as a state variable representing the learner's evolving tendency to rely on AI."
   },
+  "delegation-token": {
+   "evidence_quote": "a delegation token scoped to the minimum needed for the declared task",
+   "generated_at": "2026-12-11T01:47:46-05:00",
+   "input_hash": "7d54f9e886d25e69",
+   "model": "inkling-2-mini",
+   "name": "Delegation token",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "A delegation token is a credential scoped to the minimum needed for a declared long-running agent task, with lifetime equal to expected duration plus a small buffer, revalidated against a user-state check so failures pause and escalate to a human.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a credential scoped to the declared task, lifetime plus buffer, gated on user-state check failing closed to pause/human escalation."
+  },
   "deletion-ledger": {
    "evidence_quote": "the set grows on every PR and shrinks only via a deletion ledger.",
    "generated_at": "2026-12-06T23:17:04-05:00",
@@ -21133,6 +21255,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage says denial logs are the evidence that an egress control fires, not settings files."
   },
+  "dense": {
+   "generated_at": "2026-12-11T01:49:36-05:00",
+   "input_hash": "0fd5224fd98a2bb4",
+   "model": "inkling-2-mini",
+   "name": "Dense",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "dense-debate": {
    "evidence_quote": "Dense debate lands homogeneous teams in the hard-ceiling regime.",
    "generated_at": "2026-12-08T10:27:09-05:00",
@@ -21209,18 +21345,20 @@
    "verifier_reason": "Passage directly states dense peer influence collapses the answer-level regime from sublinear into hard-ceiling, in the context of dense debating/homogeneous agents."
   },
   "dense-retrieval": {
-   "generated_at": "2026-12-05T00:31:28-05:00",
-   "input_hash": "5a04ec8544150a5e",
+   "evidence_quote": "DAT is a novel hybrid retrieval framework that dynamically balances dense retrieval and BM25 for each query.",
+   "generated_at": "2026-12-11T01:47:46-05:00",
+   "input_hash": "6b278d186d21727f",
    "model": "inkling-2-mini",
    "name": "dense retrieval",
    "prompt_version": "d4",
    "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
     "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation"
    ],
-   "text": "",
+   "text": "Dense retrieval is a retrieval method used alongside BM25/sparse retrieval; it is balanced per query in DAT and, in ToolScope, forms a hybrid retriever that passes only the top-k tools to an agent.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages state dense retrieval is balanced with BM25 per query in DAT and forms a hybrid retriever passing top-k tools to the agent in ToolScope."
   },
   "dense-wikipedia-index": {
    "evidence_quote": "a dense Wikipedia index accessed by a neural retriever",
@@ -22488,6 +22626,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states the technique uses propagated audit context, optional attestation and transparency logging so an auditor can reconstruct the full chain from user intent to execution."
+  },
+  "distributed-lock": {
+   "evidence_quote": "a distributed lock plus a re-read-before-refresh step",
+   "generated_at": "2026-12-11T01:47:46-05:00",
+   "input_hash": "2a1a4ddc9ad22c65",
+   "model": "inkling-2-mini",
+   "name": "Distributed lock",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "A distributed lock is a coordination mechanism for multi-process runtimes that serializes credential refresh with a re-read-before-refresh step, preventing parallel fan-out from racing the refresh endpoint.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as coordination for multi-process runtimes with a re-read-before-refresh step, preventing parallel fan-out racing the refresh endpoint."
   },
   "distributed-record-generation": {
    "evidence_quote": "The mechanism is distributed record generation.",
@@ -26874,6 +27028,22 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states expert curation prevents saturation despite prolonged exposure, unlike public test sets, closed-ended formats, or templated construction."
+  },
+  "expires_in": {
+   "evidence_quote": "driven by the issuer's expires_in",
+   "generated_at": "2026-12-11T01:47:46-05:00",
+   "input_hash": "a80b1371410ea8c8",
+   "model": "inkling-2-mini",
+   "name": "expires_in",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "expires_in is the issuer-provided value that drives proactive refresh of an access token at 70-80% of its lifetime.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the issuer's expires_in drives proactive refresh at 70-80% of token lifetime."
   },
   "explain-then-code": {
    "evidence_quote": "explain-then-code (ask the agent to explain the approach before requesting implementation)",
@@ -32525,6 +32695,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "get_access_token": {
+   "evidence_quote": "exposes a get_access_token(principal, scopes) primitive with proactive rotation and the concurrent-refresh lock",
+   "generated_at": "2026-12-11T01:49:51-05:00",
+   "input_hash": "87f90d444fcca316",
+   "model": "inkling-2-mini",
+   "name": "get_access_token",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "get_access_token is a runtime primitive that returns credentials for a principal and scopes, with proactive rotation and a concurrent-refresh lock.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says runtime exposes get_access_token(principal, scopes) with proactive rotation and concurrent-refresh lock."
+  },
   "gh-cli": {
    "evidence_quote": "gh pr diff is a deterministic HTTP request with no LLM involvement",
    "generated_at": "2026-12-05T05:31:05-05:00",
@@ -33781,8 +33966,8 @@
   },
   "gpt-4o": {
    "evidence_quote": "the best, GPT-4o, averaged under 50%",
-   "generated_at": "2026-12-06T04:26:14-05:00",
-   "input_hash": "dcb418f01a016a4d",
+   "generated_at": "2026-12-11T01:46:18-05:00",
+   "input_hash": "b3837ee66e8138ce",
    "model": "inkling-2-mini",
    "name": "GPT-4o",
    "prompt_version": "d4",
@@ -33791,13 +33976,13 @@
     "adaptive-width-beats-fixed-depth-once-the-test-time-budget-grows",
     "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
     "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
-    "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
-    "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code"
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "notes-on-bench-benchmarking-ai-agents-for-the-real-world"
    ],
-   "text": "GPT-4o is a large language model used as a baseline and comparator in benchmarks and studies of reasoning, retrieval, agents, and vulnerability detection.",
+   "text": "GPT-4o is a model evaluated across reasoning, tool-use, and agent-reliability benchmarks.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-4o as an LLM used in benchmarks/studies of reasoning, agents, and vulnerability detection; retrieval is not explicitly shown but core definition is supported."
+   "verifier_reason": "Passages show GPT-4o evaluated in reasoning benchmarks, tool-use (ToolScope), and agent-reliability benchmarks."
   },
   "gpt-4o-mini": {
    "evidence_quote": "GPT-4o outperforms GPT-4o-mini",
@@ -38191,6 +38376,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines the subset as queries where BM25 and dense rankings actually differ."
   },
+  "hybrid-sparse-plus-dense-retriever": {
+   "evidence_quote": "a hybrid sparse-plus-dense retriever passes only the top-k tools to the agent",
+   "generated_at": "2026-12-11T01:49:51-05:00",
+   "input_hash": "83b9536ac36d3703",
+   "model": "inkling-2-mini",
+   "name": "hybrid sparse-plus-dense retriever",
+   "prompt_version": "d4",
+   "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+   ],
+   "text": "A hybrid sparse-plus-dense retriever selects and passes only the top-k tools to the agent, cutting context length and improving selection accuracy.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it passes only top-k tools, cuts context length, and raises selection accuracy."
+  },
   "hybrid-store": {
    "evidence_quote": "a hybrid store, an append-only raw log plus a semantic summary that navigates it",
    "generated_at": "2026-12-04T20:19:03-05:00",
@@ -38740,6 +38940,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states it emerges at deployment in feedback loops without training, worsened by shared judge/author context and scaling."
+  },
+  "in-memory-mutex": {
+   "evidence_quote": "an in-memory mutex for single-process runtimes",
+   "generated_at": "2026-12-11T01:49:51-05:00",
+   "input_hash": "d6f706a4465036b7",
+   "model": "inkling-2-mini",
+   "name": "in-memory mutex",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "An in-memory mutex is the coordination mechanism used for single-process runtimes to coordinate concurrent credential refresh.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as the coordination fix for single-process runtimes during credential refresh."
   },
   "in-place-insider-edits": {
    "generated_at": "2026-12-05T19:32:03-05:00",
@@ -44273,20 +44488,21 @@
   },
   "llama-3.3-70b": {
    "evidence_quote": "Llama 3.3 70B ranks 5th at short horizon (74.7%) but recovers to 3rd-4th at very-long (54.5%)",
-   "generated_at": "2026-12-04T22:27:53-05:00",
-   "input_hash": "4f1aa95a75c2e907",
+   "generated_at": "2026-12-11T01:46:18-05:00",
+   "input_hash": "3db5f28a7f1a63cb",
    "model": "inkling-2-mini",
    "name": "Llama 3.3 70B",
    "prompt_version": "d4",
    "source_notes": [
     "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
     "notes-on-beyond-pass-1-a-reliability-science-framework-for-long-horizon-llm-agents",
     "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
    ],
-   "text": "Llama 3.3 70B is a model evaluated in long-horizon agent reliability and LLM-as-a-judge benchmark comparisons.",
+   "text": "Llama 3.3 70B is a model evaluated for tool use, long-horizon reliability, and LLM-as-a-judge ranking.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Llama 3.3 70B evaluated in long-horizon agent reliability and LLM-as-a-judge benchmark rankings."
+   "verifier_reason": "Passages show Llama 3.3 70B evaluated for tool use, long-horizon reliability, and LLM-as-a-judge ranking."
   },
   "llama-70b": {
    "evidence_quote": "outperform the prompted Llama-70B baseline",
@@ -44572,6 +44788,22 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "llm-auto-correction": {
+   "evidence_quote": "audits its merges with an LLM Auto-Correction step",
+   "generated_at": "2026-12-11T01:48:11-05:00",
+   "input_hash": "9f3e89c3eb54e4c3",
+   "model": "inkling-2-mini",
+   "name": "LLM Auto-Correction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "LLM Auto-Correction is a stage in an automated merger that audits merges of overlapping tools.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a stage/step in an automated merger that audits merges of overlapping tools."
   },
   "llm-based-agents": {
    "evidence_quote": "The survey contrasts LLM-based agents with prior work that trained agents with limited knowledge in isolated environments",
@@ -45532,6 +45764,22 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage reports an evaluation showing long-horizon success improving from 92% to 100%."
+  },
+  "long-running-agents": {
+   "evidence_quote": "a chain of tens or hundreds of tool calls outlives the token",
+   "generated_at": "2026-12-11T01:48:11-05:00",
+   "input_hash": "ae4c29bc1050a48d",
+   "model": "inkling-2-mini",
+   "name": "Long-running agents",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "Long-running agents are agents whose chains of tens or hundreds of tool calls outlive the access token, so they need a credential lifecycle of their own.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define them as agents whose tens/hundreds of tool calls outlive the token, requiring their own credential lifecycle."
   },
   "long-running-harness": {
    "evidence_quote": "context resets with structured handoff files became essential, each carrying the prior agent's state and next steps",
@@ -47108,6 +47356,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe MCP as a protocol where agents discover capabilities and connect to tools/servers dynamically, replacing static developer-controlled API integrations."
+  },
+  "mcp-authorization-spec": {
+   "evidence_quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use.",
+   "generated_at": "2026-12-11T01:49:51-05:00",
+   "input_hash": "43f442b9af2528d9",
+   "model": "inkling-2-mini",
+   "name": "MCP authorization spec",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "The MCP authorization spec is a specification that rotates refresh tokens on every use, alongside OAuth 2.1.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use."
   },
   "mcp-evaluation": {
    "generated_at": "2026-12-06T01:25:40-05:00",
@@ -52473,21 +52736,22 @@
    "verifier_reason": "Passage states malformed contexts are denied with oap.evaluation_error rather than executed, 7.1% of all denials in the testbed."
   },
   "oauth": {
-   "candidate": "OAuth is the authorization mechanism behind the MCP resource-server boundary, with support arriving in March 2025.",
-   "evidence_quote": "MCP standardizes transports and an OAuth resource-server boundary",
-   "generated_at": "2026-12-05T22:23:08-05:00",
-   "input_hash": "c52b864f70c70669",
+   "evidence_quote": "OAuth was built for a world where the access token outlives the request.",
+   "generated_at": "2026-12-11T01:47:10-05:00",
+   "input_hash": "40b96ea802b974f8",
    "model": "inkling-2-mini",
    "name": "OAuth",
    "prompt_version": "d4",
    "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
     "notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
     "short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary"
    ],
-   "text": "",
+   "text": "OAuth is the mechanism behind an OAuth resource-server boundary, built for a world where the access token outlives the request; long-running agents invert that assumption.",
    "type": "Method",
-   "verdict": "unsupported",
-   "verifier_reason": "Passages mention OAuth support arriving March 2025 and an OAuth resource-server boundary, but never call OAuth an authorization mechanism."
+   "verdict": "supported",
+   "verifier_reason": "Passages state OAuth is the resource-server boundary mechanism built for access tokens outliving requests, inverted by long-running agents."
   },
   "obedience-gap": {
    "evidence_quote": "The Obedience Gap (Mandated >= 3, Incentivized < 3)",
@@ -59255,6 +59519,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states the recipe prepares the monitor before the update so its validation problem stays live."
   },
+  "proactive-refresh": {
+   "evidence_quote": "Proactive refresh rotates the access token at 70-80% of its lifetime, driven by the issuer's expires_in.",
+   "generated_at": "2026-12-11T01:48:11-05:00",
+   "input_hash": "837ea7acbee265ca",
+   "model": "inkling-2-mini",
+   "name": "Proactive refresh",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "Proactive refresh rotates the access token at 70-80% of its lifetime, driven by the issuer's expires_in, to prevent most mid-task 401s.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it rotates the access token at 70-80% of lifetime, driven by expires_in, preventing most mid-task 401s."
+  },
   "proactive-selective-compaction": {
    "evidence_quote": "Proactive selective compaction beats fixed thresholds on cache reuse",
    "generated_at": "2026-12-04T15:24:57-05:00",
@@ -63842,6 +64122,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says monitoring was reactive, not purpose-built, and detection happened after the fact via general security monitoring."
   },
+  "reactive-refreshes": {
+   "evidence_quote": "Reactive refresh is the safety net for clock skew, propagation lag, and server-side revocation, refreshing once and retrying once on 401.",
+   "generated_at": "2026-12-11T01:48:11-05:00",
+   "input_hash": "22f2f4149ad87bb8",
+   "model": "inkling-2-mini",
+   "name": "reactive refreshes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "Reactive refresh is the safety net that refreshes once and retries once on a 401 for clock skew, propagation lag, and server-side revocation.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is the safety net refreshing once and retrying once on 401 for clock skew, propagation lag, and revocation."
+  },
   "read-only-rules": {
    "generated_at": "2026-12-04T19:40:11-05:00",
    "input_hash": "446c6f04f9cf601a",
@@ -64938,18 +65233,19 @@
   },
   "refresh": {
    "evidence_quote": "the principled trigger for a refresh is the loss of statistical separation",
-   "generated_at": "2026-12-10T16:43:40-05:00",
-   "input_hash": "dbd6888a502a1489",
+   "generated_at": "2026-12-11T01:48:34-05:00",
+   "input_hash": "1ecf314b81902657",
    "model": "inkling-2-mini",
    "name": "refresh",
    "prompt_version": "d4",
    "source_notes": [
-    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
+    "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
    ],
-   "text": "Refresh is the re-baselining or retirement of an evaluation instrument once frontier systems become indistinguishable, triggered by loss of statistical separation, with higher-resolution reporting used in the meantime.",
+   "text": "Refresh is the re-baseline or rotation of a stale instrument or credential: for evaluation sets it is triggered by loss of statistical separation, and for long-running agents it means proactive rotation before expiry or a reactive refresh on a 401.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage defines refresh as re-baselining or retiring an instrument after loss of statistical separation, with higher-resolution reporting meanwhile."
+   "verifier_reason": "Passages describe refresh as re-baselining/retiring stale instruments on loss of separation and as proactive/reactive credential rotation for long-running agents."
   },
   "refresh-cycle": {
    "evidence_quote": "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)",
@@ -68548,19 +68844,20 @@
   },
   "runtime": {
    "evidence_quote": "The runtime, not the model, owns the budget, tool access, and termination",
-   "generated_at": "2026-12-06T00:30:03-05:00",
-   "input_hash": "61c67df5a9af5087",
+   "generated_at": "2026-12-11T01:47:10-05:00",
+   "input_hash": "c52cd5c5c5265047",
    "model": "inkling-2-mini",
    "name": "runtime",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
     "the-cost-of-an-agent-includes-review-and-ownership-not-just-its-tokens"
    ],
-   "text": "A runtime is the software layer that owns the budget, tool access and termination for an agentic loop; it also accounts for model calls, tools, hosting and retries in an agent's cost.",
+   "text": "The runtime is the layer that owns an agent's budget, tool access, termination and credentials, and is the runtime line of the agent cost budget (model calls, tools, hosting, retries).",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state runtime owns budget, tool access and termination, and that runtime line covers model calls, tools, hosting and retries."
+   "verifier_reason": "Passages state runtime owns budget, tool access, termination, credentials, and is the runtime line of the three-line cost budget."
   },
   "runtime-budget-caps": {
    "evidence_quote": "Runtime budget caps, not agent self-prediction, keep cost inside a per-task ceiling.",
@@ -69798,6 +70095,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages describe SEABench as stress-tested trajectories in a simulated personal-assistant environment used to measure downstream task completion and safety failures."
+  },
+  "seal-tools": {
+   "evidence_quote": "across Seal-Tools, BFCL, and UltraTool",
+   "generated_at": "2026-12-11T01:48:34-05:00",
+   "input_hash": "1e17e9a6cfbe4c42",
+   "model": "inkling-2-mini",
+   "name": "Seal-Tools",
+   "prompt_version": "d4",
+   "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "Seal-Tools is a dataset used to evaluate tool-use merging and retrieval, with reported context-length reductions, selection-accuracy gains, and rare-capability preservation.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages report Seal-Tools in tool-use merging/retrieval evaluation with context-length reductions, selection-accuracy gains, and rare-capability preservation."
   },
   "sealed-harness": {
    "evidence_quote": "its sealed harness removes git history and network access so the score reflects ability rather than retrieval",
@@ -80254,16 +80567,18 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "tianpan.co": {
-   "generated_at": "2026-12-10T10:45:59-05:00",
-   "input_hash": "658be9318a0ce406",
+   "generated_at": "2026-12-11T01:46:18-05:00",
+   "input_hash": "fb390bce0cdf1599",
    "model": "inkling-2-mini",
    "name": "TianPan.co",
    "prompt_version": "d4",
    "source_notes": [
     "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
     "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
-    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
    ],
    "text": "",
    "type": "Organization",
@@ -81520,6 +81835,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "toolscope": {
+   "evidence_quote": "ToolScope targets the two failure drivers in large toolsets",
+   "generated_at": "2026-12-11T01:48:34-05:00",
+   "input_hash": "9f9b50f536ab064d",
+   "model": "inkling-2-mini",
+   "name": "ToolScope",
+   "prompt_version": "d4",
+   "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "ToolScope is a software tool for LLM agent tool use that consolidates overlapping tools and passes only the top-k tools to the agent for each query.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe ToolScope as pairing a merger that consolidates overlapping tools with a retriever passing only top-k tools to the agent."
   },
   "toolsearch": {
    "evidence_quote": "loads the full schema only when the model calls ToolSearch",
@@ -83599,6 +83930,22 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passages report a specific result (19 of 122 attempts, mostly Claude Mythos 5) rather than what the evaluation is."
   },
+  "ultratool": {
+   "evidence_quote": "95.8% on Seal-Tools and 86.4% on UltraTool",
+   "generated_at": "2026-12-11T01:48:34-05:00",
+   "input_hash": "e56b2c15cb93017d",
+   "model": "inkling-2-mini",
+   "name": "UltraTool",
+   "prompt_version": "d4",
+   "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "UltraTool is a dataset used to evaluate tool-use merging and retrieval, with reported context-length reductions, selection-accuracy gains, and rare-capability preservation.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages report UltraTool with context-length reductions, selection-accuracy gains, and rare-capability preservation."
+  },
   "un-office-of-internal-oversight-services": {
    "evidence_quote": "The UN internal oversight is handled by the Office of Internal Oversight Services.",
    "generated_at": "2026-12-05T08:34:36-05:00",
@@ -84550,6 +84897,22 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "user-state-check": {
+   "evidence_quote": "gated on a user-state check that fails closed into pause and human escalation",
+   "generated_at": "2026-12-11T01:49:12-05:00",
+   "input_hash": "1213979cf018c41a",
+   "model": "inkling-2-mini",
+   "name": "User-state check",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "A check used to gate long-running agent runs, verifying user state rather than only token validity; when it fails, the run pauses and a human is escalated.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe a user-state check gating long-running runs, revalidating beyond token validity, failing closed into pause and human escalation."
   },
   "usqrd.com": {
    "generated_at": "2026-12-05T03:31:34-05:00",
@@ -87476,6 +87839,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "your-oauth-tokens-expire-mid-task": {
+   "generated_at": "2026-12-11T01:49:12-05:00",
+   "input_hash": "dc0439c2edc047f6",
+   "model": "inkling-2-mini",
+   "name": "Your OAuth Tokens Expire Mid-Task",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own",
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "your-static-evals-are-lying-to-you-the-llm-production-drift-problem": {
    "generated_at": "2026-12-05T17:39:45-05:00",
    "input_hash": "7ba21fa4b664a46f",
@@ -87798,5 +88176,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T23:49:41-05:00"
+ "updated_at": "2026-12-11T01:50:15-05:00"
 }
