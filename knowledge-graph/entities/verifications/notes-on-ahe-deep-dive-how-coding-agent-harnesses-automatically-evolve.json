@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 964,
+ "completion_tokens": 550,
+ "reasoning_tokens": 415,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.6,
+ "completion_tokens_all": 550,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Terminal-Bench 2",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote reports pass@1 gains on Terminal-Bench 2, i.e. benchmark scored by pass@1."
+  },
+  {
+   "id": 1,
+   "source": "Evolve Agent",
+   "relation": "uses",
+   "target": "change manifest",
+   "verdict": "supported",
+   "reason": "Quote says Evolve Agent must write a change manifest."
+  },
+  {
+   "id": 2,
+   "source": "prompt-only variants",
+   "relation": "contrasts_with",
+   "target": "memory",
+   "verdict": "supported",
+   "reason": "Quote contrasts prompt-only variants (decreased) with memory (improved)."
+  }
+ ]
+}

@@ -34593,6 +34593,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "manifest": {
+   "name": "manifest",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-edits": {
+   "name": "harness edits",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evolve-agent": {
+   "name": "evolve agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rollback": {
+   "name": "rollback",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shortcut-decomposition": {
+   "name": "shortcut decomposition",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manifest-backed-loop": {
+   "name": "manifest-backed loop",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-gate": {
+   "name": "held-out gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-cost": {
+   "name": "silent cost",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rollback-event": {
+   "name": "rollback event",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-manifest": {
+   "name": "change manifest",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-only-variants": {
+   "name": "prompt-only variants",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-observability-layers": {
+   "name": "Three observability layers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-risk": {
+   "name": "Regression risk",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -50118,6 +50196,96 @@
    "string": 0.774,
    "cosine": 0.811,
    "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "harness edits",
+   "b": "Harness drift",
+   "b_id": "harness-drift",
+   "string": 0.88,
+   "cosine": 0.802,
+   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evolve agent",
+   "b": "OpenEvolve",
+   "b_id": "openevolve",
+   "string": 0.75,
+   "cosine": 0.623,
+   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rollback",
+   "b": "pinned rollback",
+   "b_id": "pinned-rollback",
+   "string": 0.696,
+   "cosine": 0.862,
+   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shortcut decomposition",
+   "b": "Focused decomposition",
+   "b_id": "focused-decomposition",
+   "string": 0.791,
+   "cosine": 0.769,
+   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out gate",
+   "b": "held-out gain",
+   "b_id": "held-out-gain",
+   "string": 0.846,
+   "cosine": 0.83,
+   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rollback event",
+   "b": "rollback",
+   "b_id": "rollback",
+   "string": 0.727,
+   "cosine": 0.915,
+   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "change manifest",
+   "b": "manifest",
+   "b_id": "manifest",
+   "string": 0.696,
+   "cosine": 0.863,
+   "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt-only variants",
+   "b": "prompt-only scoring",
+   "b_id": "prompt-only-scoring",
+   "string": 0.789,
+   "cosine": 0.771,
+   "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Regression risk",
+   "b": "regression tasks",
+   "b_id": "regression-tasks",
+   "string": 0.867,
+   "cosine": 0.743,
+   "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

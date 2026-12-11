@@ -1,0 +1,109 @@
+{
+ "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "429c42b098c7d82c",
+ "extracted_at": "2026-12-10T21:19:09-05:00",
+ "prompt_tokens": 1629,
+ "completion_tokens": 3809,
+ "reasoning_tokens": 3009,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 103.6,
+ "completion_tokens_all": 3809,
+ "entities": [
+  {
+   "name": "Agentic Harness Engineering",
+   "type": "Concept",
+   "quote": "Agentic Harness Engineering, an observability-driven framework that evolves coding-agent harnesses automatically."
+  },
+  {
+   "name": "Terminal-Bench 2",
+   "type": "Dataset",
+   "quote": "after ten iterations on Terminal-Bench 2, the seed harness score improves from 69.7% to 77.0%."
+  },
+  {
+   "name": "SWE-bench-verified",
+   "type": "Dataset",
+   "quote": "Transfer to SWE-bench-verified shows small success-rate gains, a more noticeable token-usage drop, and positive gains across multiple base models."
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "pass@1 gains from 69.7% to 77.0% on Terminal-Bench 2 over ten iterations"
+  },
+  {
+   "name": "Evolve Agent",
+   "type": "Tool",
+   "quote": "The Evolve Agent must write a change manifest recording the file changed, the failure pattern it addresses, why the component was chosen, the tasks expected to be fixed, the tasks at risk of regression, and the modification's constraint strength."
+  },
+  {
+   "name": "change manifest",
+   "type": "Concept",
+   "quote": "Every modification lands in files with a change manifest."
+  },
+  {
+   "name": "prompt-only variants",
+   "type": "Concept",
+   "quote": "prompt-only variants actually decreased while memory, tools, and middleware showed the more significant improvements"
+  },
+  {
+   "name": "memory",
+   "type": "Concept",
+   "quote": "prompt-only variants actually decreased while memory, tools, and middleware showed the more significant improvements"
+  },
+  {
+   "name": "Three observability layers",
+   "type": "Concept",
+   "quote": "Three observability layers keep evolution honest."
+  },
+  {
+   "name": "closed loop",
+   "type": "Concept",
+   "quote": "a closed loop of evaluate, diagnose, modify, verify, and rollback that turns every edit into a falsifiable claim"
+  },
+  {
+   "name": "Regression risk",
+   "type": "Concept",
+   "quote": "Regression risk remains the weak predictor."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Terminal-Bench 2",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "pass@1 gains from 69.7% to 77.0% on Terminal-Bench 2 over ten iterations",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports pass@1 gains on Terminal-Bench 2, i.e. benchmark scored by pass@1."
+  },
+  {
+   "source": "Evolve Agent",
+   "relation": "uses",
+   "target": "change manifest",
+   "quote": "The Evolve Agent must write a change manifest recording the file changed, the failure pattern it addresses, why the component was chosen, the tasks expected to be fixed, the tasks at risk of regression, and the modification's constraint strength.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Evolve Agent must write a change manifest.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "prompt-only variants",
+   "relation": "contrasts_with",
+   "target": "memory",
+   "quote": "prompt-only variants actually decreased while memory, tools, and middleware showed the more significant improvements",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts prompt-only variants (decreased) with memory (improved)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

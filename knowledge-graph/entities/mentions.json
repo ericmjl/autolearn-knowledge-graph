@@ -6378,7 +6378,7 @@
   "type": "Concept",
   "quote": "A selection floor for harness evolution is a measurement, not a constant",
   "id": "selection-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6387,7 +6387,7 @@
   "type": "Concept",
   "quote": "rollout noise (σ²)",
   "id": "rollout-noise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6396,7 +6396,7 @@
   "type": "Concept",
   "quote": "run-to-run drift (τ²)",
   "id": "run-to-run-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6405,7 +6405,7 @@
   "type": "Method",
   "quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp",
   "id": "greedy-acceptance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6414,7 +6414,7 @@
   "type": "Method",
   "quote": "while 8x re-evaluation shows only +0.35 to -3.21 pp",
   "id": "8x-re-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6423,7 +6423,7 @@
   "type": "Method",
   "quote": "Raising validation to 16x restores gains",
   "id": "16x-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6432,7 +6432,7 @@
   "type": "Method",
   "quote": "programmatic behavioral diagnostics carry 13x to 57x less noise than binary verdicts",
   "id": "programmatic-behavioral-diagnostics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6441,7 +6441,7 @@
   "type": "Concept",
   "quote": "than binary verdicts",
   "id": "binary-verdicts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6450,7 +6450,7 @@
   "type": "Metric",
   "quote": "τ² grows to 4.2-24.5 pp² across rounds",
   "id": "pp²",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6459,7 +6459,7 @@
   "type": "Metric",
   "quote": "mean 61.4% to 64.4%",
   "id": "mean",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
@@ -6468,7 +6468,7 @@
   "type": "Metric",
   "quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp",
   "id": "pp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
@@ -6838,6 +6838,114 @@
   "quote": "All of OpenAI's flagged coding-task examples were caught by this monitor",
   "id": "openai",
   "how": "alias"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "manifest",
+  "type": "Concept",
+  "quote": "every modification lands in a manifest that names what it fixes and what it might harm",
+  "id": "manifest",
+  "how": "new"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "harness edits",
+  "type": "Concept",
+  "quote": "Harness edits become falsifiable hypotheses when every modification lands in a manifest",
+  "id": "harness-edits",
+  "how": "new"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "evolve agent",
+  "type": "Tool",
+  "quote": "after each edit the evolve agent writes a change manifest",
+  "id": "evolve-agent",
+  "how": "new"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "closed loop",
+  "type": "Method",
+  "quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
+  "id": "closed-loop",
+  "how": "alias"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "rollback",
+  "type": "Concept",
+  "quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
+  "id": "rollback",
+  "how": "new"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "shortcut decomposition",
+  "type": "Method",
+  "quote": "A shortcut decomposition tells the team what to measure",
+  "id": "shortcut-decomposition",
+  "how": "new"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "manifest-backed loop",
+  "type": "Method",
+  "quote": "a manifest-backed loop tells the team whether the measurement survived",
+  "id": "manifest-backed-loop",
+  "how": "new"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "held-out gate",
+  "type": "Concept",
+  "quote": "The manifest gives the held-out gate a ledger",
+  "id": "held-out-gate",
+  "how": "new"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "oracle",
+  "type": "Concept",
+  "quote": "gate promotion on the oracle confirming that the claims held up",
+  "id": "oracle",
+  "how": "alias"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "overfitting dominates ALFWorld (98% of the aggregate gain)",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "silent cost",
+  "type": "Concept",
+  "quote": "one that does not becomes a rollback event, not a silent cost",
+  "id": "silent-cost",
+  "how": "new"
+ },
+ {
+  "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+  "kind": "evergreen",
+  "surface": "rollback event",
+  "type": "Concept",
+  "quote": "one that does not becomes a rollback event, not a silent cost",
+  "id": "rollback-event",
+  "how": "new"
  },
  {
   "note": "checkable-goals-replace-imperative-steps-for-agents",
@@ -24784,6 +24892,105 @@
   "quote": "Krippendorff's alpha and Fleiss' kappa determine each other exactly",
   "id": "fleiss-kappa",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "Agentic Harness Engineering",
+  "type": "Concept",
+  "quote": "Agentic Harness Engineering, an observability-driven framework that evolves coding-agent harnesses automatically.",
+  "id": "agentic-harness-engineering",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 2",
+  "type": "Dataset",
+  "quote": "after ten iterations on Terminal-Bench 2, the seed harness score improves from 69.7% to 77.0%.",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "SWE-bench-verified",
+  "type": "Dataset",
+  "quote": "Transfer to SWE-bench-verified shows small success-rate gains, a more noticeable token-usage drop, and positive gains across multiple base models.",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "pass@1 gains from 69.7% to 77.0% on Terminal-Bench 2 over ten iterations",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "Evolve Agent",
+  "type": "Tool",
+  "quote": "The Evolve Agent must write a change manifest recording the file changed, the failure pattern it addresses, why the component was chosen, the tasks expected to be fixed, the tasks at risk of regression, and the modification's constraint strength.",
+  "id": "evolve-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "change manifest",
+  "type": "Concept",
+  "quote": "Every modification lands in files with a change manifest.",
+  "id": "change-manifest",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "prompt-only variants",
+  "type": "Concept",
+  "quote": "prompt-only variants actually decreased while memory, tools, and middleware showed the more significant improvements",
+  "id": "prompt-only-variants",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "memory",
+  "type": "Concept",
+  "quote": "prompt-only variants actually decreased while memory, tools, and middleware showed the more significant improvements",
+  "id": "memory",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "Three observability layers",
+  "type": "Concept",
+  "quote": "Three observability layers keep evolution honest.",
+  "id": "three-observability-layers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "closed loop",
+  "type": "Concept",
+  "quote": "a closed loop of evaluate, diagnose, modify, verify, and rollback that turns every edit into a falsifiable claim",
+  "id": "closed-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+  "kind": "source-note",
+  "surface": "Regression risk",
+  "type": "Concept",
+  "quote": "Regression risk remains the weak predictor.",
+  "id": "regression-risk",
+  "how": "new"
  },
  {
   "note": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
@@ -54078,7 +54285,7 @@
   "type": "Paper",
   "quote": "The Resolution Hypothesis audits how agent evolution measures its own progress.",
   "id": "resolution-hypothesis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
@@ -54087,7 +54294,7 @@
   "type": "Organization",
   "quote": "Notes on: RSI Ventures · The Resolution Hypothesis",
   "id": "rsi-ventures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
@@ -54096,7 +54303,7 @@
   "type": "Concept",
   "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter.",
   "id": "resolution-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
@@ -54159,7 +54366,7 @@
   "type": "Metric",
   "quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%, +3.4 pp above the equal-quality null pool, and shared skills span more than 15 pp.",
   "id": "quality-100",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
@@ -54168,7 +54375,7 @@
   "type": "Concept",
   "quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%, +3.4 pp above the equal-quality null pool, and shared skills span more than 15 pp.",
   "id": "equal-quality-null-pool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
@@ -54177,7 +54384,7 @@
   "type": "Method",
   "quote": "LLM trajectory judges (45.4% to 49.0%) pick no better than chance at the same candidate pool.",
   "id": "llm-trajectory-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",

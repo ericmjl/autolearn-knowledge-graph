@@ -1,0 +1,145 @@
+{
+ "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "74a801eea4ab5bd3",
+ "extracted_at": "2026-12-10T21:20:44-05:00",
+ "prompt_tokens": 1439,
+ "completion_tokens": 7677,
+ "reasoning_tokens": 6763,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 198.9,
+ "completion_tokens_all": 7677,
+ "entities": [
+  {
+   "name": "manifest",
+   "type": "Concept",
+   "quote": "every modification lands in a manifest that names what it fixes and what it might harm"
+  },
+  {
+   "name": "harness edits",
+   "type": "Concept",
+   "quote": "Harness edits become falsifiable hypotheses when every modification lands in a manifest"
+  },
+  {
+   "name": "evolve agent",
+   "type": "Tool",
+   "quote": "after each edit the evolve agent writes a change manifest"
+  },
+  {
+   "name": "closed loop",
+   "type": "Method",
+   "quote": "the closed loop is evaluate, diagnose, modify, verify, rollback"
+  },
+  {
+   "name": "rollback",
+   "type": "Concept",
+   "quote": "the closed loop is evaluate, diagnose, modify, verify, rollback"
+  },
+  {
+   "name": "shortcut decomposition",
+   "type": "Method",
+   "quote": "A shortcut decomposition tells the team what to measure"
+  },
+  {
+   "name": "manifest-backed loop",
+   "type": "Method",
+   "quote": "a manifest-backed loop tells the team whether the measurement survived"
+  },
+  {
+   "name": "held-out gate",
+   "type": "Concept",
+   "quote": "The manifest gives the held-out gate a ledger"
+  },
+  {
+   "name": "oracle",
+   "type": "Concept",
+   "quote": "gate promotion on the oracle confirming that the claims held up"
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "overfitting dominates ALFWorld (98% of the aggregate gain)"
+  },
+  {
+   "name": "silent cost",
+   "type": "Concept",
+   "quote": "one that does not becomes a rollback event, not a silent cost"
+  },
+  {
+   "name": "rollback event",
+   "type": "Concept",
+   "quote": "one that does not becomes a rollback event, not a silent cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "rollback",
+   "relation": "part_of",
+   "target": "closed loop",
+   "quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
+   "verifier": "supported",
+   "verifier_reason": "Rollback is listed as a stage of the closed loop."
+  },
+  {
+   "source": "shortcut decomposition",
+   "relation": "contrasts_with",
+   "target": "manifest-backed loop",
+   "quote": "A shortcut decomposition tells the team what to measure, and a manifest-backed loop tells the team whether the measurement survived.",
+   "verifier": "supported",
+   "verifier_reason": "Shortcut decomposition and manifest-backed loop are set against each other."
+  },
+  {
+   "source": "held-out gate",
+   "relation": "depends_on",
+   "target": "manifest",
+   "quote": "The manifest gives the held-out gate a ledger.",
+   "verifier": "supported",
+   "verifier_reason": "Manifest gives the held-out gate a ledger, implying reliance."
+  },
+  {
+   "source": "rollback event",
+   "relation": "contrasts_with",
+   "target": "silent cost",
+   "quote": "one that does not becomes a rollback event, not a silent cost",
+   "verifier": "supported",
+   "verifier_reason": "Rollback event is contrasted with silent cost."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "harness edits",
+   "relation": "uses",
+   "target": "manifest",
+   "quote": "Harness edits become falsifiable hypotheses when every modification lands in a manifest",
+   "verifier": "co_mention",
+   "verifier_reason": "Edits are said to land in a manifest, not to use it."
+  },
+  {
+   "source": "evolve agent",
+   "relation": "uses",
+   "target": "manifest",
+   "quote": "after each edit the evolve agent writes a change manifest",
+   "verifier": "co_mention",
+   "verifier_reason": "Evolve agent writes the manifest; it does not use it."
+  },
+  {
+   "source": "manifest",
+   "relation": "depends_on",
+   "target": "oracle",
+   "quote": "Treat the manifest as the standing record of what each edit claims, and gate promotion on the oracle confirming that the claims held up.",
+   "verifier": "co_mention",
+   "verifier_reason": "Oracle gates promotion; manifest is only the standing record."
+  }
+ ]
+}

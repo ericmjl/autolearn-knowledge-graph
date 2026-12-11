@@ -3283,19 +3283,20 @@
    "verifier_reason": "Passage directly states Inspect Cyber standardizes these evaluations into two configuration files, one for the evaluation and one for infrastructure, so developers build environments instead of setup code."
   },
   "agentic-harness-engineering": {
-   "evidence_quote": "Agentic Harness Engineering (AHE) creates a closed loop with three observability pillars",
-   "generated_at": "2026-12-05T04:24:03-05:00",
-   "input_hash": "a04a6e066d7f37de",
+   "evidence_quote": "an observability-driven framework that evolves coding-agent harnesses automatically",
+   "generated_at": "2026-12-10T21:48:57-05:00",
+   "input_hash": "9735c82e4c35dc58",
    "model": "inkling-2-mini",
    "name": "Agentic Harness Engineering (AHE)",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
     "notes-on-harness-engineering-for-self-improvement"
    ],
-   "text": "Agentic Harness Engineering (AHE) is a method that creates a closed loop with three observability pillars to learn model-specific harness instructions and improve held-out pass rates.",
+   "text": "Agentic Harness Engineering (AHE) is an observability-driven framework that automatically evolves coding-agent harnesses by editing components such as prompts, tools, middleware, memory and context management from traces, logs, rewards and change manifests.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage states AHE creates a closed loop with three observability pillars to learn model-specific harness instructions and improve held-out pass rates."
+   "verifier_reason": "Passages directly state AHE is an observability-driven framework that automatically evolves coding-agent harnesses from traces, logs, rewards and change manifests."
   },
   "agentic-judge-blind-detector": {
    "evidence_quote": "An agentic judge-blind detector beats fixed CoT monitors and general coding agents at localizing hacking onset.",
@@ -4315,22 +4316,23 @@
    "verifier_reason": "Passages say thresholds are tuned quarterly against alert-to-incident ratios, with at least 30% of alerts leading to investigation."
   },
   "alfworld": {
-   "evidence_quote": "on ALFWorld and WebShop",
-   "generated_at": "2026-12-05T10:24:16-05:00",
-   "input_hash": "edcece5b8cf900b2",
+   "evidence_quote": "In ALFWorld, all five models reach 100% training success yet HDA attributes 98% of the aggregate gain to overfitting",
+   "generated_at": "2026-12-10T21:47:55-05:00",
+   "input_hash": "d359b9955ad9d53b",
    "model": "inkling-2-mini",
    "name": "ALFWorld",
    "prompt_version": "d4",
    "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
     "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
     "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
     "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
     "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023"
    ],
-   "text": "ALFWorld is a dataset used to evaluate interactive decision-making and training success.",
+   "text": "ALFWorld is a benchmark of interactive decision-making tasks used to evaluate language-model agents; all five models reach 100% training success there while 98% of the aggregate gain is attributed to overfitting.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages use ALFWorld as a benchmark for interactive decision-making and training success evaluation."
+   "verifier_reason": "Passages place ALFWorld in interactive decision-making evaluation of models, with 100% training success and 98% overfitting gain; findings are supported."
   },
   "alignment-baselines": {
    "generated_at": "2026-12-05T14:37:44-05:00",
@@ -11576,6 +11578,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines it as the mechanism in Cohen's kappa, with p_e a function of label marginals."
   },
+  "change-manifest": {
+   "evidence_quote": "Every modification lands in files with a change manifest.",
+   "generated_at": "2026-12-10T21:48:57-05:00",
+   "input_hash": "4949a9a1c3a6612b",
+   "model": "inkling-2-mini",
+   "name": "change manifest",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve"
+   ],
+   "text": "A change manifest is a record written with each harness modification that names the file changed, the failure pattern addressed, why the component was chosen, tasks expected to be fixed, tasks at risk of regression, and the modification's constraint strength; the next evaluation round verifies it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the manifest records the listed fields and is verified by the next evaluation round."
+  },
   "characterization-tests": {
    "evidence_quote": "Pin behavior with characterization tests before agents improve it.",
    "generated_at": "2026-12-06T03:27:57-05:00",
@@ -13322,19 +13339,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "closed-loop": {
-   "evidence_quote": "The mechanism is a closed loop: shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
-   "generated_at": "2026-12-05T18:32:44-05:00",
-   "input_hash": "b0130e1e1a0fa847",
+   "evidence_quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
+   "generated_at": "2026-12-10T21:47:55-05:00",
+   "input_hash": "f5d0b6d915e9c170",
    "model": "inkling-2-mini",
    "name": "Closed loop",
    "prompt_version": "d4",
    "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+    "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
     "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production"
    ],
-   "text": "A closed loop is the mechanism that uses shadow-mode deployment and traffic replay to measure false blocks and false allows against real agent behavior, then tunes per-agent bars and enforcement.",
+   "text": "Closed loop is a feedback cycle in which an agent or harness is evaluated, diagnosed, modified, verified and rolled back, turning edits into falsifiable claims; in guardrails it also measures false blocks and false allows against real behavior.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes the closed loop using shadow-mode deployment and traffic replay to measure false blocks/allows, then per-agent tuning and enforcement."
+   "verifier_reason": "Passages state the closed loop is evaluate, diagnose, modify, verify, rollback, turning edits into falsifiable claims, and in guardrails measures false blocks/allows."
   },
   "closed-loop-mitigation": {
    "evidence_quote": "EST triggers closed-loop mitigation (format penalty, judge randomization, data filtering) that cuts RL hacking by 54.6% and lifts the LLM human win-rate by 8.3 points",
@@ -26153,6 +26172,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe a 20-instance split used for checkpoint-level edit scoring in non-regression gating, distinct from the held-out final-evaluation split."
   },
+  "evolve-agent": {
+   "evidence_quote": "after each edit the evolve agent writes a change manifest",
+   "generated_at": "2026-12-10T21:48:57-05:00",
+   "input_hash": "91f948c9a42590db",
+   "model": "inkling-2-mini",
+   "name": "evolve agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+    "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve"
+   ],
+   "text": "The evolve agent is a tool that writes a change manifest after each harness edit, recording the file changed, the failure pattern addressed, why the component was chosen, tasks expected to be fixed, tasks at risk of regression, and the modification's constraint strength.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state the evolve agent writes a change manifest after each edit recording the listed fields."
+  },
   "evolve-set-only-tuning": {
    "evidence_quote": "all its hyperparameters are calibrated on the evolve environment only, with held-out and OOD benchmarks never used for tuning",
    "generated_at": "2026-12-05T10:34:55-05:00",
@@ -35381,6 +35416,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states the harness triggers summarization at 80% budget and keeps initial instructions plus 10 most recent events."
   },
+  "harness-edits": {
+   "evidence_quote": "Harness edits become falsifiable hypotheses when every modification lands in a manifest",
+   "generated_at": "2026-12-10T21:48:57-05:00",
+   "input_hash": "8425688999dce0d6",
+   "model": "inkling-2-mini",
+   "name": "harness edits",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+   ],
+   "text": "Harness edits are modifications to a coding-agent harness, which breaks into prompts, tool descriptions, tool implementations, middleware, skills, sub-agents and memory; when each modification lands in a manifest, the edits become falsifiable hypotheses naming what they fix and what they might harm.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages state harness edits are modifications to a harness broken into listed components, becoming falsifiable hypotheses when logged in a manifest."
+  },
   "harness-engineering": {
    "evidence_quote": "the layer between the raw model and the real world becomes a first-class, optimizable system",
    "generated_at": "2026-12-05T04:30:17-05:00",
@@ -35921,6 +35971,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the definition almost verbatim: trust only once the evolved harness clears a matched-budget test-time scaling baseline on the same split."
+  },
+  "held-out-gate": {
+   "evidence_quote": "the held-out set is the promotion gate",
+   "generated_at": "2026-12-10T21:49:24-05:00",
+   "input_hash": "7152bb7b36853771",
+   "model": "inkling-2-mini",
+   "name": "held-out gate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+   ],
+   "text": "A held-out gate is the held-out set used as a promotion gate for harness changes, given a ledger by a manifest.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies held-out set as promotion gate and manifest as giving it a ledger."
   },
   "held-out-golden-set": {
    "evidence_quote": "track evaluator accuracy against a held-out golden set",
@@ -46068,6 +46133,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes it as a setting to set to \"merge\" so multiple sources combine rather than only the highest-ranked source applying."
   },
+  "manifest": {
+   "evidence_quote": "every modification lands in a manifest that names what it fixes and what it might harm",
+   "generated_at": "2026-12-10T21:49:24-05:00",
+   "input_hash": "be38ace6bba84955",
+   "model": "inkling-2-mini",
+   "name": "manifest",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+   ],
+   "text": "A manifest is a record written after each harness edit that names what a change fixes and what it might harm, recording the failure pattern, chosen component, expected fixes, possible regressions, and constraint strength.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes post-edit manifest recording failure pattern, choice, expected fixes, regressions, constraint strength."
+  },
+  "manifest-backed-loop": {
+   "evidence_quote": "a manifest-backed loop tells the team whether the measurement survived",
+   "generated_at": "2026-12-10T21:49:24-05:00",
+   "input_hash": "d05d34c9f939c362",
+   "model": "inkling-2-mini",
+   "name": "manifest-backed loop",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+   ],
+   "text": "A manifest-backed loop is a method that tells the team whether a measurement survived a harness change: modifications that hold up under a verified manifest survive, while others become rollback events.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it tells whether measurement survived; verified-manifest modifications survive, others roll back."
+  },
   "manifold": {
    "generated_at": "2026-12-10T08:48:38-05:00",
    "input_hash": "256f28fe11ed4f57",
@@ -47385,21 +47480,22 @@
   },
   "memory": {
    "evidence_quote": "Memory is three stores, not one vector store.",
-   "generated_at": "2026-12-06T15:31:32-05:00",
-   "input_hash": "59ba7ccc72b8fb23",
+   "generated_at": "2026-12-10T21:47:55-05:00",
+   "input_hash": "d31a664d443c343b",
    "model": "inkling-2-mini",
    "name": "Memory",
    "prompt_version": "d4",
    "source_notes": [
     "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+    "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
     "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
     "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
     "notes-on-llm-knowledge-base-freshness-scoring-metrics-and-framework"
    ],
-   "text": "Memory is a context-management method that keeps information across sessions, using stores such as a bounded scratchpad, an append-only episodic log, and a keyed facts store.",
+   "text": "Memory is a technique for preserving agent state across steps and sessions, implemented as stores such as a bounded scratchpad, an append-only episodic log, and a keyed facts store, and used to reduce repeated work.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe memory as context management keeping information across sessions via bounded scratchpad, append-only episodic log, and keyed facts store."
+   "verifier_reason": "Passages describe memory as stores (bounded scratchpad, append-only episodic log, keyed facts store) surviving sessions/restarts and saving repeated work."
   },
   "memory-augmented-scaffold": {
    "evidence_quote": "the memory-augmented scaffold never improves long-horizon GDS over the ReAct baseline",
@@ -53782,19 +53878,20 @@
   },
   "oracle": {
    "evidence_quote": "the oracle sits outside as a post-selection gate",
-   "generated_at": "2026-12-10T08:49:31-05:00",
-   "input_hash": "b72e93ea04e0b059",
+   "generated_at": "2026-12-10T21:47:55-05:00",
+   "input_hash": "c7d2bae8b6d683aa",
    "model": "inkling-2-mini",
    "name": "oracle",
    "prompt_version": "d4",
    "source_notes": [
     "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
     "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision"
    ],
-   "text": "Oracle is a post-selection reference over the same candidates, used to measure regret against a judge.",
+   "text": "Oracle is an external reference used to check whether claims or held-out gains held up, sitting outside as a post-selection gate rather than trusting the judge.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe an oracle over the same candidates used to gauge regret against a judge, sitting outside as a post-selection gate."
+   "verifier_reason": "Passages describe the oracle as an external post-selection gate confirming claims held up, outside the judge."
   },
   "oracle-backed-loop": {
    "evidence_quote": "Self-verifying agents need fast, oracle-backed loops, not just stronger models",
@@ -60150,6 +60247,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "prompt-only-variants": {
+   "candidate": "Prompt-only variants are prompt-only harness changes; in the ablation they decreased while memory, tools, and middleware improved.",
+   "evidence_quote": "prompt-only variants actually decreased while memory, tools, and middleware showed the more significant improvements",
+   "generated_at": "2026-12-10T21:49:24-05:00",
+   "input_hash": "3a0453816509fba3",
+   "model": "inkling-2-mini",
+   "name": "prompt-only variants",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Definition centers on an ablation outcome rather than what prompt-only variants are."
+  },
   "prompt-repair": {
    "generated_at": "2026-12-05T03:28:03-05:00",
    "input_hash": "b2cbdac9b7413085",
@@ -64823,6 +64936,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says set a practical regression margin with a bounded inconclusive policy for release gating; rising inconclusive rate can mean suite lacks power or margin tighter than budget supports."
   },
+  "regression-risk": {
+   "evidence_quote": "Regression risk remains the weak predictor.",
+   "generated_at": "2026-12-10T21:50:04-05:00",
+   "input_hash": "0cd3bc697fd6fd51",
+   "model": "inkling-2-mini",
+   "name": "Regression risk",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve"
+   ],
+   "text": "Regression risk is the weak predictor of which changes will harm other tasks; judging that remains weak and unsolved.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states regression risk remains the weak predictor for judging which changes harm other tasks, and that this is unsolved."
+  },
   "regression-set": {
    "evidence_quote": "Every change passes quality gates on a fixed regression set.",
    "generated_at": "2026-12-07T21:26:08-05:00",
@@ -67457,6 +67585,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states summaries of quality, cost, and latency tradeoffs per model configuration feed production-test recommendations per call type."
+  },
+  "rollback": {
+   "evidence_quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
+   "generated_at": "2026-12-10T21:50:04-05:00",
+   "input_hash": "d75db9bff81ff31d",
+   "model": "inkling-2-mini",
+   "name": "rollback",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+   ],
+   "text": "Rollback is the last step in the closed loop of evaluate, diagnose, modify, verify, rollback.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly lists the closed loop as evaluate, diagnose, modify, verify, rollback, making rollback the last step."
+  },
+  "rollback-event": {
+   "evidence_quote": "one that does not becomes a rollback event, not a silent cost",
+   "generated_at": "2026-12-10T21:50:04-05:00",
+   "input_hash": "c01af416d972e75a",
+   "model": "inkling-2-mini",
+   "name": "rollback event",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+   ],
+   "text": "A rollback event is a modification that does not hold up under a verified manifest, rather than a silent cost.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines a rollback event as a modification that does not hold up under a verified manifest, not a silent cost."
   },
   "rollback-trigger": {
    "generated_at": "2026-12-08T09:30:49-05:00",
@@ -72020,6 +72178,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states harness-enforced credentials assume the boundary holds once credentials are short-lived and task-scoped."
+  },
+  "shortcut-decomposition": {
+   "evidence_quote": "A shortcut decomposition tells the team what to measure",
+   "generated_at": "2026-12-10T21:50:04-05:00",
+   "input_hash": "a6b3a1387a984bab",
+   "model": "inkling-2-mini",
+   "name": "shortcut decomposition",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+   ],
+   "text": "A shortcut decomposition tells the team what to measure.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states that a shortcut decomposition tells the team what to measure."
   },
   "shortcut-prevalence": {
    "evidence_quote": "trajectory divergence plus shortcut prevalence",
@@ -87197,5 +87370,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T20:49:42-05:00"
+ "updated_at": "2026-12-10T21:50:25-05:00"
 }

@@ -1,0 +1,70 @@
+{
+ "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1057,
+ "completion_tokens": 1050,
+ "reasoning_tokens": 771,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.3,
+ "completion_tokens_all": 1050,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "harness edits",
+   "relation": "uses",
+   "target": "manifest",
+   "verdict": "co_mention",
+   "reason": "Edits are said to land in a manifest, not to use it."
+  },
+  {
+   "id": 1,
+   "source": "evolve agent",
+   "relation": "uses",
+   "target": "manifest",
+   "verdict": "co_mention",
+   "reason": "Evolve agent writes the manifest; it does not use it."
+  },
+  {
+   "id": 2,
+   "source": "rollback",
+   "relation": "part_of",
+   "target": "closed loop",
+   "verdict": "supported",
+   "reason": "Rollback is listed as a stage of the closed loop."
+  },
+  {
+   "id": 3,
+   "source": "shortcut decomposition",
+   "relation": "contrasts_with",
+   "target": "manifest-backed loop",
+   "verdict": "supported",
+   "reason": "Shortcut decomposition and manifest-backed loop are set against each other."
+  },
+  {
+   "id": 4,
+   "source": "held-out gate",
+   "relation": "depends_on",
+   "target": "manifest",
+   "verdict": "supported",
+   "reason": "Manifest gives the held-out gate a ledger, implying reliance."
+  },
+  {
+   "id": 5,
+   "source": "manifest",
+   "relation": "depends_on",
+   "target": "oracle",
+   "verdict": "co_mention",
+   "reason": "Oracle gates promotion; manifest is only the standing record."
+  },
+  {
+   "id": 6,
+   "source": "rollback event",
+   "relation": "contrasts_with",
+   "target": "silent cost",
+   "verdict": "supported",
+   "reason": "Rollback event is contrasted with silent cost."
+  }
+ ]
+}
