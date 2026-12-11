@@ -35544,6 +35544,42 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "agentic-evaluation": {
+   "name": "Agentic evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shortcut-solution": {
+   "name": "Shortcut solution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "defect-ratio": {
+   "name": "defect ratio",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "do-nothing-agents": {
+   "name": "do-nothing agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mmlu-redux": {
+   "name": "MMLU-Redux",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "broken-benchmarks": {
+   "name": "Broken benchmarks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -51629,6 +51665,16 @@
    "string": 0.769,
    "cosine": 0.745,
    "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agentic evaluation",
+   "b": "agentic cyber evaluations",
+   "b_id": "agentic-cyber-evaluations",
+   "string": 0.857,
+   "cosine": 0.899,
+   "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

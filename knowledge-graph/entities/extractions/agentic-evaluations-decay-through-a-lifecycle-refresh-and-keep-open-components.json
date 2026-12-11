@@ -1,0 +1,120 @@
+{
+ "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4af229948f043b55",
+ "extracted_at": "2026-12-11T07:23:26-05:00",
+ "prompt_tokens": 1372,
+ "completion_tokens": 3810,
+ "reasoning_tokens": 2908,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 390.7,
+ "completion_tokens_all": 15810,
+ "entities": [
+  {
+   "name": "Agentic evaluation",
+   "type": "Concept",
+   "quote": "An agentic evaluation decays like any instrument: built, adopted, optimized against, and then no longer separating the systems it was made to compare."
+  },
+  {
+   "name": "saturation",
+   "type": "Concept",
+   "quote": "with expert curation and larger test sets tracking lower saturation"
+  },
+  {
+   "name": "Terminal-Bench 2.1",
+   "type": "Dataset",
+   "quote": "Terminal-Bench 2.1 fixed 28 of its 89 tasks after user reports."
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "OpenAI found material issues in 59.4% of the 138 SWE-bench Verified problems it examined."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI found material issues in 59.4% of the 138 SWE-bench Verified problems it examined."
+  },
+  {
+   "name": "Shortcut solution",
+   "type": "Method",
+   "quote": "A shortcut solution guessed the peak heights and widths and divided the D height by the G height, still returned the expected defect ratio on all eight adapted tasks without fitting a single peak."
+  },
+  {
+   "name": "defect ratio",
+   "type": "Metric",
+   "quote": "A shortcut solution guessed the peak heights and widths and divided the D height by the G height, still returned the expected defect ratio on all eight adapted tasks without fitting a single peak."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "found accuracy vary by up to 29.9 percentage points as only the harness changed"
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "found accuracy vary by up to 29.9 percentage points as only the harness changed"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "re-check the verifier against shortcuts and do-nothing agents"
+  },
+  {
+   "name": "do-nothing agents",
+   "type": "Concept",
+   "quote": "re-check the verifier against shortcuts and do-nothing agents"
+  },
+  {
+   "name": "regression check",
+   "type": "Concept",
+   "quote": "A solved task becomes a regression check for a new harness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "OpenAI found material issues in 59.4% of the 138 SWE-bench Verified problems it examined.",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI examined SWE-bench Verified problems and reported issue rates."
+  },
+  {
+   "source": "Shortcut solution",
+   "relation": "measured_by",
+   "target": "defect ratio",
+   "quote": "A shortcut solution guessed the peak heights and widths and divided the D height by the G height, still returned the expected defect ratio on all eight adapted tasks without fitting a single peak.",
+   "verifier": "supported",
+   "verifier_reason": "Shortcut solution returned the expected defect ratio across tasks."
+  },
+  {
+   "source": "harness",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "found accuracy vary by up to 29.9 percentage points as only the harness changed",
+   "verifier": "supported",
+   "verifier_reason": "Accuracy varied as only the harness changed, indicating harness is scored by accuracy."
+  },
+  {
+   "source": "verifier",
+   "relation": "contrasts_with",
+   "target": "do-nothing agents",
+   "quote": "re-check the verifier against shortcuts and do-nothing agents",
+   "verifier": "supported",
+   "verifier_reason": "Verifier is re-checked against do-nothing agents, setting them in contrast."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

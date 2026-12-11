@@ -1,0 +1,46 @@
+{
+ "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 990,
+ "completion_tokens": 742,
+ "reasoning_tokens": 574,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.7,
+ "completion_tokens_all": 742,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "OpenAI examined SWE-bench Verified problems and reported issue rates."
+  },
+  {
+   "id": 1,
+   "source": "Shortcut solution",
+   "relation": "measured_by",
+   "target": "defect ratio",
+   "verdict": "supported",
+   "reason": "Shortcut solution returned the expected defect ratio across tasks."
+  },
+  {
+   "id": 2,
+   "source": "harness",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Accuracy varied as only the harness changed, indicating harness is scored by accuracy."
+  },
+  {
+   "id": 3,
+   "source": "verifier",
+   "relation": "contrasts_with",
+   "target": "do-nothing agents",
+   "verdict": "supported",
+   "reason": "Verifier is re-checked against do-nothing agents, setting them in contrast."
+  }
+ ]
+}

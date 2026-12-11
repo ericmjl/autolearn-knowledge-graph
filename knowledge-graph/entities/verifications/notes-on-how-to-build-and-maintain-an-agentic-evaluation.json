@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1006,
+ "completion_tokens": 1095,
+ "reasoning_tokens": 891,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.7,
+ "completion_tokens_all": 1095,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Contamination",
+   "relation": "contrasts_with",
+   "target": "Saturation",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts the two as different failures."
+  },
+  {
+   "id": 1,
+   "source": "MMLU-Redux",
+   "relation": "improves_on",
+   "target": "MMLU",
+   "verdict": "supported",
+   "reason": "Quote says MMLU became MMLU-Redux, implying successor/extension."
+  },
+  {
+   "id": 2,
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote ties Terminal-Bench audit results to accuracy variation."
+  },
+  {
+   "id": 3,
+   "source": "OpenAI",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "co_mention",
+   "reason": "OpenAI found issues in problems; not itself evaluated on the benchmark."
+  },
+  {
+   "id": 4,
+   "source": "OpenAI",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro",
+   "verdict": "co_mention",
+   "reason": "OpenAI estimated broken tasks; not itself evaluated on the benchmark."
+  }
+ ]
+}

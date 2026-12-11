@@ -3843,6 +3843,114 @@
   "how": "alias"
  },
  {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "Agentic evaluation",
+  "type": "Concept",
+  "quote": "An agentic evaluation decays like any instrument: built, adopted, optimized against, and then no longer separating the systems it was made to compare.",
+  "id": "agentic-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "saturation",
+  "type": "Concept",
+  "quote": "with expert curation and larger test sets tracking lower saturation",
+  "id": "saturation",
+  "how": "alias"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench 2.1",
+  "type": "Dataset",
+  "quote": "Terminal-Bench 2.1 fixed 28 of its 89 tasks after user reports.",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "OpenAI found material issues in 59.4% of the 138 SWE-bench Verified problems it examined.",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI found material issues in 59.4% of the 138 SWE-bench Verified problems it examined.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "Shortcut solution",
+  "type": "Method",
+  "quote": "A shortcut solution guessed the peak heights and widths and divided the D height by the G height, still returned the expected defect ratio on all eight adapted tasks without fitting a single peak.",
+  "id": "shortcut-solution",
+  "how": "new"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "defect ratio",
+  "type": "Metric",
+  "quote": "A shortcut solution guessed the peak heights and widths and divided the D height by the G height, still returned the expected defect ratio on all eight adapted tasks without fitting a single peak.",
+  "id": "defect-ratio",
+  "how": "new"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "found accuracy vary by up to 29.9 percentage points as only the harness changed",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "harness",
+  "type": "Concept",
+  "quote": "found accuracy vary by up to 29.9 percentage points as only the harness changed",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "verifier",
+  "type": "Concept",
+  "quote": "re-check the verifier against shortcuts and do-nothing agents",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "do-nothing agents",
+  "type": "Concept",
+  "quote": "re-check the verifier against shortcuts and do-nothing agents",
+  "id": "do-nothing-agents",
+  "how": "new"
+ },
+ {
+  "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+  "kind": "evergreen",
+  "surface": "regression check",
+  "type": "Concept",
+  "quote": "A solved task becomes a regression check for a new harness",
+  "id": "regression-check",
+  "how": "alias"
+ },
+ {
   "note": "agentic-spend-is-engineered-not-priced-by-the-token",
   "kind": "evergreen",
   "surface": "Anthropic",
@@ -40698,6 +40806,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "Hugging Face",
+  "type": "Organization",
+  "quote": "The Hugging Face team walks through building and maintaining one agentic evaluation",
+  "id": "hugging-face",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI found material issues in 59.4% of 138 SWE-bench Verified problems",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "Terminal-Bench",
+  "type": "Dataset",
+  "quote": "In an audit of Terminal-Bench, researchers kept the model fixed and changed the agent harness, and accuracy varied by up to 29.9 percentage points.",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "OpenAI found material issues in 59.4% of 138 SWE-bench Verified problems",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "SWE-Bench Pro",
+  "type": "Dataset",
+  "quote": "OpenAI estimated that about 30% of SWE-Bench Pro tasks were broken",
+  "id": "swe-bench-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "MMLU",
+  "type": "Dataset",
+  "quote": "MMLU became MMLU-Redux",
+  "id": "mmlu",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "MMLU-Redux",
+  "type": "Dataset",
+  "quote": "MMLU became MMLU-Redux",
+  "id": "mmlu-redux",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "gpt-oss-120b",
+  "type": "Tool",
+  "quote": "On the original raman-fitting task, gpt-oss-120b passed 0 of 3 rollouts",
+  "id": "gpt-oss-120b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "Contamination",
+  "type": "Concept",
+  "quote": "Contamination and saturation are different failures.",
+  "id": "contamination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "Saturation",
+  "type": "Concept",
+  "quote": "Contamination and saturation are different failures.",
+  "id": "saturation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "accuracy varied by up to 29.9 percentage points",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "Broken benchmarks",
+  "type": "Concept",
+  "quote": "Broken benchmarks are common and move scores a lot.",
+  "id": "broken-benchmarks",
+  "how": "new"
+ },
+ {
   "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
   "kind": "source-note",
   "surface": "Claude Code",
@@ -47490,7 +47706,7 @@
   "type": "Concept",
   "quote": "Notes on: Managing data quality for LLM evals",
   "id": "llm-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47499,7 +47715,7 @@
   "type": "Paper",
   "quote": "Notes on: Managing data quality for LLM evals",
   "id": "managing-data-quality-for-llm-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47508,7 +47724,7 @@
   "type": "Paper",
   "quote": "The authors of the Latitude article on managing data quality for LLM evals",
   "id": "latitude-article",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47517,7 +47733,7 @@
   "type": "Concept",
   "quote": "build eval datasets from production traces rather than synthetic prompts",
   "id": "eval-datasets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47553,7 +47769,7 @@
   "type": "Concept",
   "quote": "a rolling set for recent production changes",
   "id": "rolling-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47571,7 +47787,7 @@
   "type": "Concept",
   "quote": "contamination, duplication, and label overfitting break clean-looking evals",
   "id": "label-overfitting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47607,7 +47823,7 @@
   "type": "Concept",
   "quote": "Eval sets decay as products change, so refresh monthly or every sprint to pull new logs, spot new clusters, and retire stale examples.",
   "id": "eval-sets-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47616,7 +47832,7 @@
   "type": "Method",
   "quote": "Run weekly embedding checks comparing the golden set against a rolling 7-day window of production traces using Jensen-Shannon divergence",
   "id": "weekly-embedding-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47634,7 +47850,7 @@
   "type": "Dataset",
   "quote": "A frozen golden set and a rolling drift set serve different jobs.",
   "id": "rolling-drift-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47652,7 +47868,7 @@
   "type": "Metric",
   "quote": "snapshot top-k document IDs per golden-set query and monitor BM25 overlap",
   "id": "bm25-overlap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -47670,7 +47886,7 @@
   "type": "Metric",
   "quote": "scanning exact matches, longest-match patterns, and paraphrase similarity finds it",
   "id": "exact-match",
-  "how": "auto-merge string=0.96 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-data-quality-for-llm-evals",
@@ -73149,7 +73365,7 @@
   "type": "Concept",
   "quote": "Hold back 20% of the golden set as a tuning-free holdout",
   "id": "tuning-free-holdout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
@@ -73167,7 +73383,7 @@
   "type": "Metric",
   "quote": "weekly Jensen-Shannon embedding checks against a rolling 7-day window of production traces",
   "id": "jensen-shannon",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
@@ -73194,7 +73410,7 @@
   "type": "Concept",
   "quote": "an aging window that retires items past it",
   "id": "aging-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
@@ -73203,7 +73419,7 @@
   "type": "Concept",
   "quote": "the explicit retirement rule: which slices go stale, on what schedule, and on what evidence",
   "id": "retirement-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",

@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "21c9e96ab36a56f8",
+ "extracted_at": "2026-12-11T07:24:05-05:00",
+ "prompt_tokens": 1760,
+ "completion_tokens": 5967,
+ "reasoning_tokens": 5094,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 429.6,
+ "completion_tokens_all": 17967,
+ "entities": [
+  {
+   "name": "Hugging Face",
+   "type": "Organization",
+   "quote": "The Hugging Face team walks through building and maintaining one agentic evaluation"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI found material issues in 59.4% of 138 SWE-bench Verified problems"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "In an audit of Terminal-Bench, researchers kept the model fixed and changed the agent harness, and accuracy varied by up to 29.9 percentage points."
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "OpenAI found material issues in 59.4% of 138 SWE-bench Verified problems"
+  },
+  {
+   "name": "SWE-Bench Pro",
+   "type": "Dataset",
+   "quote": "OpenAI estimated that about 30% of SWE-Bench Pro tasks were broken"
+  },
+  {
+   "name": "MMLU",
+   "type": "Dataset",
+   "quote": "MMLU became MMLU-Redux"
+  },
+  {
+   "name": "MMLU-Redux",
+   "type": "Dataset",
+   "quote": "MMLU became MMLU-Redux"
+  },
+  {
+   "name": "gpt-oss-120b",
+   "type": "Tool",
+   "quote": "On the original raman-fitting task, gpt-oss-120b passed 0 of 3 rollouts"
+  },
+  {
+   "name": "Contamination",
+   "type": "Concept",
+   "quote": "Contamination and saturation are different failures."
+  },
+  {
+   "name": "Saturation",
+   "type": "Concept",
+   "quote": "Contamination and saturation are different failures."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy varied by up to 29.9 percentage points"
+  },
+  {
+   "name": "Broken benchmarks",
+   "type": "Concept",
+   "quote": "Broken benchmarks are common and move scores a lot."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Contamination",
+   "relation": "contrasts_with",
+   "target": "Saturation",
+   "quote": "Contamination and saturation are different failures.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts the two as different failures."
+  },
+  {
+   "source": "MMLU-Redux",
+   "relation": "improves_on",
+   "target": "MMLU",
+   "quote": "MMLU became MMLU-Redux",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MMLU became MMLU-Redux, implying successor/extension."
+  },
+  {
+   "source": "Terminal-Bench",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "In an audit of Terminal-Bench, researchers kept the model fixed and changed the agent harness, and accuracy varied by up to 29.9 percentage points.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Terminal-Bench audit results to accuracy variation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAI",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "OpenAI found material issues in 59.4% of 138 SWE-bench Verified problems",
+   "verifier": "co_mention",
+   "verifier_reason": "OpenAI found issues in problems; not itself evaluated on the benchmark."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro",
+   "quote": "OpenAI estimated that about 30% of SWE-Bench Pro tasks were broken",
+   "verifier": "co_mention",
+   "verifier_reason": "OpenAI estimated broken tasks; not itself evaluated on the benchmark."
+  }
+ ]
+}
