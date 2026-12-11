@@ -124,6 +124,7 @@
 - [[notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery|SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery]]
 - [[notes-on-rsi-ventures-the-resolution-hypothesis|RSI Ventures · The Resolution Hypothesis]]
 - [[notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve|AHE Deep Dive: How Coding Agent Harnesses Automatically Evolve]]
+- [[notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback|DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback]]
 
 ## Notes
 
@@ -237,6 +238,7 @@
 - [[calibrated-and-floors-keep-harness-gains-above-noise|Calibrated σ and τ floors keep harness gains above noise]]
 - [[change-manifests-turn-harness-edits-into-verifiable-hypotheses|Change manifests turn harness edits into verifiable hypotheses]]
 - [[long-running-agents-need-a-credential-lifecycle-of-their-own|Long-running agents need a credential lifecycle of their own]]
+- [[sparse-harness-evolution-gains-need-floors-and-rendered-context-audits|Sparse harness-evolution gains need floors and rendered-context audits]]
 
 ## Open questions
 

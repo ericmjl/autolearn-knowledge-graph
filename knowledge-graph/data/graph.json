@@ -25194,6 +25194,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck.md"
+    },
+    {
+      "id": "raw-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+      "type": "RawArticle",
+      "label": "DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback",
+      "title": "DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback",
+      "url": "https://arxiv.org/html/2605.24539",
+      "hash_sha256": "158cd457e74900f4",
+      "fetched_at": "2026-12-11T08:02:39Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback.md",
+      "created_at": "2026-12-11T08:16:47Z"
+    },
+    {
+      "id": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+      "type": "SourceNote",
+      "label": "Notes on: DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback",
+      "title": "Notes on: DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback",
+      "raw": "demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+      "url": "https://arxiv.org/html/2605.24539",
+      "created_at": "2026-12-11T08:05:06Z",
+      "updated_at": "2026-12-11T08:05:06Z",
+      "path": "source-notes/notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback.md"
+    },
+    {
+      "id": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+      "type": "EvergreenNote",
+      "label": "Sparse harness-evolution gains need floors and rendered-context audits",
+      "title": "Sparse harness-evolution gains need floors and rendered-context audits",
+      "slug": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+      "inputs": [
+        "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+        "calibrated-and-floors-keep-harness-gains-above-noise"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2605.24539",
+        "https://lineshogan.github.io/resolution-hypothesis/",
+        "https://arxiv.org/html/2609.24972v1",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-11T08:13:05Z",
+      "updated_at": "2026-12-11T08:13:05Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sparse-harness-evolution-gains-need-floors-and-rendered-context-audits.md"
     }
   ],
   "edges": [
@@ -37492,6 +37548,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -38060,6 +38158,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
       "target": "raw-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+      "target": "raw-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
     },
     {
       "type": "SUMMARIZES",
@@ -45164,6 +45267,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+      "target": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+      "target": "calibrated-and-floors-keep-harness-gains-above-noise"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
       "target": "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations"
     },
@@ -46141,43 +46254,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
-      "target": "tool-calls",
+      "source": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+      "target": "harness-evolution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
-      "target": "multi-agent-systems",
+      "source": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+      "target": "final-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
-      "target": "multi-agent-coordination",
+      "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+      "target": "harness-evolution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
-      "target": "multi-agent-systems",
+      "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+      "target": "final-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

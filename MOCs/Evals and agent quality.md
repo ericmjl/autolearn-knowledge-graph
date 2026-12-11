@@ -401,6 +401,7 @@
 - [[long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance|Long-horizon fleets need message-level semantic audit, not protocol compliance]]
 - [[calibrated-and-floors-keep-harness-gains-above-noise|Calibrated σ and τ floors keep harness gains above noise]]
 - [[cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change|Cross-vendor agreement and binary facts attribute judge change from dataset change]]
+- [[sparse-harness-evolution-gains-need-floors-and-rendered-context-audits|Sparse harness-evolution gains need floors and rendered-context audits]]
 
 ## Open questions
 
