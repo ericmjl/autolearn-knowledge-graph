@@ -1259,6 +1259,13 @@
   "publication": "Arize AI",
   "date": "2026-09-10"
  },
+ "how-to-build-multi-agent-systems-with-claude-code": {
+  "title": "How to Build Multi-Agent Systems with Claude Code",
+  "url": "https://brycewatson.com/blog/15-multi-agent-guidelines/",
+  "authors": "Bryce Watson",
+  "publication": "Bryce Watson",
+  "date": "2026-03-16"
+ },
  "how-to-correctly-report-llm-as-a-judge-evaluations": {
   "title": "How to Correctly Report LLM-as-a-Judge Evaluations",
   "url": "https://arxiv.org/html/2511.21140",
