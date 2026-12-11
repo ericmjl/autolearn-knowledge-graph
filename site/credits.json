@@ -1294,6 +1294,13 @@
   "publication": "Huggingface",
   "date": "2026-11-23"
  },
+ "how-to-build-fast-efficient-monitors-for-ai-models-using-probes": {
+  "title": "How to build fast, efficient monitors for AI models using probes",
+  "url": "https://www.goodfire.com/blog/probe-monitors-101",
+  "authors": "",
+  "publication": "Goodfire",
+  "date": "2026-09-09"
+ },
  "how-to-build-multi-agent-systems-with-claude-code": {
   "title": "How to Build Multi-Agent Systems with Claude Code",
   "url": "https://brycewatson.com/blog/15-multi-agent-guidelines/",
