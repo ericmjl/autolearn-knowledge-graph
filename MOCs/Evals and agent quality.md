@@ -192,6 +192,7 @@
 - [[notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey|LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey]]
 - [[notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan|Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co]]
 - [[notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests|Evaluating multi-turn agent conversations: From production issues to auto-generated tests]]
+- [[notes-on-managing-data-quality-for-llm-evals|Managing data quality for LLM evals]]
 
 ## Notes
 
@@ -403,6 +404,7 @@
 - [[calibrated-and-floors-keep-harness-gains-above-noise|Calibrated σ and τ floors keep harness gains above noise]]
 - [[cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change|Cross-vendor agreement and binary facts attribute judge change from dataset change]]
 - [[sparse-harness-evolution-gains-need-floors-and-rendered-context-audits|Sparse harness-evolution gains need floors and rendered-context audits]]
+- [[refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices|Refresh eval sets on the traffic cadence and retire the stale slices]]
 
 ## Open questions
 

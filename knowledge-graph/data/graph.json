@@ -25350,6 +25350,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/stored-reasoning-traces-are-secret-bearing-artifacts.md"
+    },
+    {
+      "id": "benchmark-scores",
+      "type": "Concept",
+      "label": "Benchmark Scores",
+      "created_at": "2026-12-11T11:12:56.367430Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "ai-helps-juniors-on-familiar-work-slows-experienced-engineers",
+        "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+        "growing-capability-makes-proxy-rewards-less-reliable",
+        "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+        "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
+        "notes-on-managing-data-quality-for-llm-evals",
+        "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
+        "simple-benchmark-scores-overstate-real-world-agent-reliability"
+      ]
+    },
+    {
+      "id": "raw-managing-data-quality-for-llm-evals",
+      "type": "RawArticle",
+      "label": "Managing data quality for LLM evals",
+      "title": "Managing data quality for LLM evals",
+      "url": "https://latitude.so/blog/managing-data-quality-for-llm-evals",
+      "hash_sha256": "2fe8abf0117eeb79",
+      "fetched_at": "2026-12-11T11:01:32Z",
+      "fetch_status": "ok",
+      "domain": "latitude.so",
+      "path": "raw/managing-data-quality-for-llm-evals.md",
+      "created_at": "2026-12-11T11:12:56Z"
+    },
+    {
+      "id": "notes-on-managing-data-quality-for-llm-evals",
+      "type": "SourceNote",
+      "label": "Notes on: Managing data quality for LLM evals",
+      "title": "Notes on: Managing data quality for LLM evals",
+      "raw": "managing-data-quality-for-llm-evals",
+      "url": "https://latitude.so/blog/managing-data-quality-for-llm-evals",
+      "created_at": "2026-12-11T11:02:05Z",
+      "updated_at": "2026-12-11T11:02:05Z",
+      "path": "source-notes/notes-on-managing-data-quality-for-llm-evals.md"
+    },
+    {
+      "id": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+      "type": "EvergreenNote",
+      "label": "Refresh eval sets on the traffic cadence and retire the stale slices",
+      "title": "Refresh eval sets on the traffic cadence and retire the stale slices",
+      "slug": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+      "inputs": [
+        "notes-on-managing-data-quality-for-llm-evals",
+        "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+      ],
+      "provenance_urls": [
+        "https://latitude.so/blog/managing-data-quality-for-llm-evals",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-11T11:09:14Z",
+      "updated_at": "2026-12-11T11:09:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices.md"
     }
   ],
   "edges": [
@@ -37746,6 +37814,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+      "target": "exfiltration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
+      "target": "access-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -38964,6 +39074,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-managing-context-compaction",
       "target": "raw-managing-context-compaction"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "raw-managing-data-quality-for-llm-evals"
     },
     {
       "type": "SUMMARIZES",
@@ -44660,6 +44775,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+      "target": "notes-on-managing-data-quality-for-llm-evals"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+      "target": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
       "target": "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance"
     },
@@ -46440,43 +46565,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
-      "target": "exfiltration",
+      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+      "target": "benchmark-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
-      "target": "chain-of-thought",
+      "source": "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
+      "target": "benchmark-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
-      "target": "access-tokens",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "overfitting",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
-      "target": "agent-trajectories",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "benchmark-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
-      "target": "chain-of-thought",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
-      "target": "access-tokens",
+      "source": "ai-helps-juniors-on-familiar-work-slows-experienced-engineers",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "growing-capability-makes-proxy-rewards-less-reliable",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "simple-benchmark-scores-overstate-real-world-agent-reliability",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+      "target": "benchmark-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
