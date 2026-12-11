@@ -53,6 +53,7 @@
 - [[notes-on-every-tool-behind-one-mcp-gateway-one-breach-reaches-all-of-them-latenteval|Every tool behind one MCP gateway. One breach reaches all of them. | LatentEval]]
 - [[notes-on-compaction-openai-api|Compaction | OpenAI API]]
 - [[notes-on-context-compaction-is-a-decision-not-a-threshold|Context Compaction Is a Decision, Not a Threshold]]
+- [[notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering|ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering]]
 
 ## Notes
 
@@ -95,6 +96,7 @@
 - [[count-tokens-by-category-and-per-tool-to-catch-context-bloat-early|Count tokens by category and per tool to catch context bloat early]]
 - [[an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts|An MCP gateway must be more reliable than the servers it fronts]]
 - [[compaction-re-derives-state-at-every-window-boundary|Compaction re-derives state at every window boundary]]
+- [[merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish|Merging overlapping tools and filtering to top-k beats description polish]]
 
 ## Open questions
 

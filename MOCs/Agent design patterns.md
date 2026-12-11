@@ -97,6 +97,7 @@
 - [[within-session-drift-floods-the-soc-per-user-baselines-carry-the-signal|Within-session drift floods the SOC; per-user baselines carry the signal]]
 - [[semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work|Semantic compaction boundaries move the trigger from the counter into the work]]
 - [[orchestrator-guided-search-keeps-competing-approaches-alive|Orchestrator-guided search keeps competing approaches alive]]
+- [[merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish|Merging overlapping tools and filtering to top-k beats description polish]]
 
 ## Open questions
 

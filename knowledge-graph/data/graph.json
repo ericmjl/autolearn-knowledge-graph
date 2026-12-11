@@ -25082,6 +25082,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/long-running-agents-need-a-credential-lifecycle-of-their-own.md"
+    },
+    {
+      "id": "context-length",
+      "type": "Concept",
+      "label": "Context Length",
+      "created_at": "2026-12-11T06:14:03.612432Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+        "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+        "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+        "notes-on-context-language-models",
+        "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+        "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
+        "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+        "notes-on-trueforge-context-compaction-explained"
+      ]
+    },
+    {
+      "id": "raw-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "type": "RawArticle",
+      "label": "ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering",
+      "title": "ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering",
+      "url": "https://arxiv.org/html/2510.20036",
+      "hash_sha256": "cf9aa03e75891cdb",
+      "fetched_at": "2026-12-11T06:03:00Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering.md",
+      "created_at": "2026-12-11T06:14:03Z"
+    },
+    {
+      "id": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "type": "SourceNote",
+      "label": "Notes on: ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering",
+      "title": "Notes on: ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering",
+      "raw": "toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "url": "https://arxiv.org/html/2510.20036",
+      "created_at": "2026-12-11T06:04:09Z",
+      "updated_at": "2026-12-11T06:04:09Z",
+      "path": "source-notes/notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering.md"
+    },
+    {
+      "id": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "type": "EvergreenNote",
+      "label": "Merging overlapping tools and filtering to top-k beats description polish",
+      "title": "Merging overlapping tools and filtering to top-k beats description polish",
+      "slug": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "inputs": [
+        "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+        "well-crafted-tool-interfaces-rival-model-choice"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2510.20036",
+        "https://agentengineering.org/articles/designing-tools-for-agents/",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-11T06:10:19Z",
+      "updated_at": "2026-12-11T06:10:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish.md"
     }
   ],
   "edges": [
@@ -37233,6 +37298,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -39101,6 +39215,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-tool-search-openai-api",
       "target": "raw-tool-search-openai-api"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "raw-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
     },
     {
       "type": "SUMMARIZES",
@@ -43176,6 +43295,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "target": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "target": "well-crafted-tool-interfaces-rival-model-choice"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
       "target": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want"
     },
@@ -45852,50 +45981,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
-      "target": "agent-runs",
+      "source": "notes-on-context-language-models",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
-      "target": "tool-calls",
+      "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
-      "target": "every-tool",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
-      "target": "agent-runs",
+      "source": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
-      "target": "agents-need",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
-      "target": "tool-calls",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
-      "target": "every-tool",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trueforge-context-compaction-explained",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
