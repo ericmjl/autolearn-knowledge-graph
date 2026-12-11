@@ -2449,6 +2449,13 @@
   "publication": "Profero | Rapid-IR",
   "date": "2026-08-13"
  },
+ "stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets": {
+  "title": "Stolen Thoughts: How Encrypted Reasoning Traces Leak Secrets",
+  "url": "https://replyant.com/lab/stealing-reasoning-traces/",
+  "authors": "Elena Marsh",
+  "publication": "Replyant",
+  "date": "2026-08-15"
+ },
  "stop-flaky-ai-agent-evals-from-gating-releases": {
   "title": "Stop Flaky AI Agent Evals From Gating Releases",
   "url": "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
