@@ -1,0 +1,70 @@
+{
+ "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1402,
+ "completion_tokens": 502,
+ "reasoning_tokens": 227,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 502,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deterministic unit tests",
+   "relation": "part_of",
+   "target": "six layers",
+   "verdict": "supported",
+   "reason": "Quote says check splits into six layers, listing deterministic unit tests first."
+  },
+  {
+   "id": 1,
+   "source": "golden-dataset component evals",
+   "relation": "part_of",
+   "target": "six layers",
+   "verdict": "supported",
+   "reason": "Quote lists golden-dataset component evals among the six layers."
+  },
+  {
+   "id": 2,
+   "source": "snapshot regression harness",
+   "relation": "part_of",
+   "target": "six layers",
+   "verdict": "supported",
+   "reason": "Quote lists snapshot regression harness among the six layers."
+  },
+  {
+   "id": 3,
+   "source": "LLM-as-judge evals",
+   "relation": "part_of",
+   "target": "six layers",
+   "verdict": "supported",
+   "reason": "Quote lists LLM-as-judge evals among the six layers."
+  },
+  {
+   "id": 4,
+   "source": "end-to-end agent evals",
+   "relation": "part_of",
+   "target": "six layers",
+   "verdict": "supported",
+   "reason": "Quote lists end-to-end agent evals among the six layers."
+  },
+  {
+   "id": 5,
+   "source": "human spot-check",
+   "relation": "part_of",
+   "target": "six layers",
+   "verdict": "supported",
+   "reason": "Quote lists human spot-check among the six layers."
+  },
+  {
+   "id": 6,
+   "source": "all-judge suite",
+   "relation": "contrasts_with",
+   "target": "all-deterministic suite",
+   "verdict": "supported",
+   "reason": "Quote sets all-judge and all-deterministic suites against each other."
+  }
+ ]
+}

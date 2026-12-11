@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-llm-test-pyramid-testenigma",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1028,
+ "completion_tokens": 701,
+ "reasoning_tokens": 527,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.6,
+ "completion_tokens_all": 701,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deterministic unit tests",
+   "relation": "part_of",
+   "target": "The LLM Test Pyramid",
+   "verdict": "supported",
+   "reason": "Quote lists deterministic unit tests as one of six layers of The LLM Test Pyramid."
+  },
+  {
+   "id": 1,
+   "source": "human spot-checks",
+   "relation": "part_of",
+   "target": "The LLM Test Pyramid",
+   "verdict": "supported",
+   "reason": "Quote lists human spot-checks as the top layer of The LLM Test Pyramid."
+  },
+  {
+   "id": 2,
+   "source": "Component evals",
+   "relation": "evaluated_on",
+   "target": "golden dataset",
+   "verdict": "supported",
+   "reason": "Quote says Layer 2 checks correctness on a golden dataset."
+  },
+  {
+   "id": 3,
+   "source": "End-to-end agent evals",
+   "relation": "uses",
+   "target": "tool use",
+   "verdict": "supported",
+   "reason": "Quote says Layer 5 checks full multi-turn tasks with tool use."
+  }
+ ]
+}

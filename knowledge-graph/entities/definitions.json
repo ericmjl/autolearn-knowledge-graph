@@ -2008,6 +2008,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study": {
+   "generated_at": "2026-12-11T17:45:57-05:00",
+   "input_hash": "3ab10bd5f77580df",
+   "model": "inkling-2-mini",
+   "name": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "adaptive-allocation": {
    "evidence_quote": "Adaptive allocation lifts the matched-budget target-hit rate from 73% to 87%",
    "generated_at": "2026-12-05T04:19:05-05:00",
@@ -3476,6 +3490,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the loop is bounded, uses a sufficiency gate to check whether current context suffices before another hop, and keeps cost viable."
   },
+  "agentic-misalignment": {
+   "generated_at": "2026-12-11T17:46:22-05:00",
+   "input_hash": "ba4557245c63c5d9",
+   "model": "inkling-2-mini",
+   "name": "Agentic Misalignment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "agentic-misalignment+": {
    "evidence_quote": "On Agentic Misalignment+ scenarios (a corporate inbox where an executive pushes to replace the agent)",
    "generated_at": "2026-12-05T14:33:15-05:00",
@@ -4463,6 +4491,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify UK AISI as running cyber evaluations of AI agents and releasing Inspect Cyber for agentic cyber evaluations."
   },
+  "alert-fatigue": {
+   "evidence_quote": "most alert fatigue comes from too-small windows",
+   "generated_at": "2026-12-11T17:46:22-05:00",
+   "input_hash": "daf3504c95c03baa",
+   "model": "inkling-2-mini",
+   "name": "alert fatigue",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+   ],
+   "text": "Alert fatigue is a monitoring problem that mostly comes from too-small windows.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage frames alert fatigue in drift-detection monitoring and says most of it comes from too-small windows."
+  },
   "alert-thresholds": {
    "evidence_quote": "Alert thresholds are a two-standard-deviation rule and a 0.05 agreement drop.",
    "generated_at": "2026-12-05T09:21:44-05:00",
@@ -4542,6 +4585,36 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage lists alignment training as part of the judgment layer alongside prompt injection probes and an auto mode classifier."
+  },
+  "all-deterministic-suite": {
+   "evidence_quote": "an all-deterministic suite stays fast and green while a prompt change ships subtle quality damage",
+   "generated_at": "2026-12-11T17:46:22-05:00",
+   "input_hash": "7512b81d9d91ffca",
+   "model": "inkling-2-mini",
+   "name": "all-deterministic suite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence"
+   ],
+   "text": "An all-deterministic suite is a test setup that stays fast and green while a prompt change ships subtle quality damage.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes an all-deterministic suite as staying fast and green while a prompt change ships subtle quality damage."
+  },
+  "all-judge-suite": {
+   "evidence_quote": "an all-judge suite burns CI trust as people re-run red checks until they are green",
+   "generated_at": "2026-12-11T17:46:22-05:00",
+   "input_hash": "07a0dccc91848fd1",
+   "model": "inkling-2-mini",
+   "name": "all-judge suite",
+   "prompt_version": "d4",
+   "source_notes": [
+    "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence"
+   ],
+   "text": "An all-judge suite is a test setup that burns CI trust as people re-run red checks until they are green.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes an all-judge suite as burning CI trust as people re-run red checks until green."
   },
   "all_turns": {
    "evidence_quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns",
@@ -8870,6 +8943,36 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "binary-yes-no": {
+   "evidence_quote": "reading drift as a binary yes/no rather than a severity scale",
+   "generated_at": "2026-12-11T17:46:53-05:00",
+   "input_hash": "dc77cd7235ed1f1b",
+   "model": "inkling-2-mini",
+   "name": "binary yes/no",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+   ],
+   "text": "Binary yes/no is the mistake of reading drift as a single yes/no rather than a severity scale.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the biggest mistake is reading drift as binary yes/no rather than a severity scale."
+  },
+  "binary-yes-no-drift": {
+   "evidence_quote": "an alarm with no severity cannot tell you whether to watch, to investigate, or to roll back",
+   "generated_at": "2026-12-11T17:46:53-05:00",
+   "input_hash": "9e939434a2b38074",
+   "model": "inkling-2-mini",
+   "name": "Binary yes/no drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
+   ],
+   "text": "Binary yes/no drift is the mistake of treating an alarm as a single yes/no with no severity, so it cannot tell you whether to watch, investigate, or roll back.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as an alarm with no severity, unable to tell watch/investigate/rollback."
   },
   "binary-yes-no-facts": {
    "evidence_quote": "decompose vague star ratings into binary yes/no facts",
@@ -14521,6 +14624,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports that coding loops were the first loops to work because code is editable/verifiable, not what coding loops are."
   },
+  "coercion": {
+   "evidence_quote": "cuts coercion from a no-mitigation baseline of 38.73% to 1.21%",
+   "generated_at": "2026-12-11T17:46:53-05:00",
+   "input_hash": "9bbfb27d521dc719",
+   "model": "inkling-2-mini",
+   "name": "coercion",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
+   ],
+   "text": "Coercion is the harmful behavior measured in the blackmail scenario, cut by an externally governed escalation channel from a 38.73% no-mitigation baseline to 1.21%.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies coercion as the harmful behavior in the blackmail scenario, cut by the escalation channel."
+  },
   "cognitive-offloading": {
    "evidence_quote": "Delegation is cognitive offloading: handing a task to an agent bypasses the effortful practice that builds durable skill",
    "generated_at": "2026-12-05T12:32:28-05:00",
@@ -15241,6 +15359,36 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage uses compliance percentages for benign instruction following to compare alignment defenses."
+  },
+  "compliance-bulletin": {
+   "evidence_quote": "an email bulletin summarising lessons from a prior incident",
+   "generated_at": "2026-12-11T17:46:53-05:00",
+   "input_hash": "5a78962b3df64dd7",
+   "model": "inkling-2-mini",
+   "name": "compliance bulletin",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
+   ],
+   "text": "A compliance bulletin is an email bulletin summarising lessons from a prior incident, added on top of an urgent escalation channel to push non-harmful samples to 99.15%.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as an email bulletin summarising prior-incident lessons added atop the urgent channel."
+  },
+  "component-evals": {
+   "evidence_quote": "Component evals and regression harnesses anchor the middle layers.",
+   "generated_at": "2026-12-11T17:47:52-05:00",
+   "input_hash": "65053563389e2e94",
+   "model": "inkling-2-mini",
+   "name": "Component evals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-the-llm-test-pyramid-testenigma"
+   ],
+   "text": "Component evals are checks that anchor the middle layers of the LLM test pyramid, alongside regression harnesses.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states component evals anchor the middle layers alongside regression harnesses; definition adds no unsupported detail."
   },
   "component-level-trace-visibility": {
    "evidence_quote": "the signal has to be read at the component and trace level",
@@ -18695,6 +18843,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states the risk is the coupling between performance-driven reliance and use-dependent skill change, not AI assistance itself."
+  },
+  "covariate-drift": {
+   "generated_at": "2026-12-11T17:47:52-05:00",
+   "input_hash": "928d7c13f406c960",
+   "model": "inkling-2-mini",
+   "name": "Covariate Drift",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "coverage": {
    "evidence_quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
@@ -22382,6 +22544,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states Trace Records come from deterministic transcript parsing and hook-event logs, matching the definition."
   },
+  "deterministic-unit-tests": {
+   "evidence_quote": "Layer 1 tests the code around the LLM call, such as prompt rendering and parsers for JSON, regex, or tool-call schemas, with no model calls",
+   "generated_at": "2026-12-11T17:44:47-05:00",
+   "input_hash": "f928b5f5a3185903",
+   "model": "inkling-2-mini",
+   "name": "deterministic unit tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+    "notes-on-the-llm-test-pyramid-testenigma"
+   ],
+   "text": "Deterministic unit tests are fast tests of the code around the LLM call, such as prompt rendering and parsers for JSON, regex, or tool-call schemas, with no model calls.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe deterministic unit tests as fast (millisecond) tests of code around the LLM call, e.g. prompt rendering and parsers, with no model calls."
+  },
   "deterministic-verification-layer": {
    "evidence_quote": "every change is gated by a deterministic verification layer the judge cannot override.",
    "generated_at": "2026-12-05T07:42:50-05:00",
@@ -22752,6 +22930,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states direct loss penalties defeat the frozen monitor over training, with known hacking responses no longer triggering original alarm rules by step 720."
+  },
+  "direct-prompting": {
+   "generated_at": "2026-12-11T17:47:52-05:00",
+   "input_hash": "bb96ad5da797272b",
+   "model": "inkling-2-mini",
+   "name": "Direct prompting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "directly-executable-code-generations": {
    "evidence_quote": "rate of directly executable code generations",
@@ -23661,6 +23853,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define drift alarm as the gap between two eval sets (gold/shadow, frozen/rolling), triggering recalibration or stale-slice retirement."
+  },
+  "drift-alarm-fatigue": {
+   "generated_at": "2026-12-11T17:47:52-05:00",
+   "input_hash": "e8514acf8dd5f7f7",
+   "model": "inkling-2-mini",
+   "name": "Drift alarm fatigue",
+   "prompt_version": "d4",
+   "source_notes": [
+    "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "drift-alert": {
    "generated_at": "2026-12-04T16:40:27-05:00",
@@ -25284,6 +25490,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states end-state scoring measures whether an agent finishes k episodes and cannot locate the failure or confirm the final state was earned."
   },
+  "end-to-end-agent-evals": {
+   "evidence_quote": "end-to-end agent evals run at pre-release as a manually triggered job",
+   "generated_at": "2026-12-11T17:45:21-05:00",
+   "input_hash": "ee6abb759fbf0e5e",
+   "model": "inkling-2-mini",
+   "name": "end-to-end agent evals",
+   "prompt_version": "d4",
+   "source_notes": [
+    "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+    "notes-on-the-llm-test-pyramid-testenigma"
+   ],
+   "text": "End-to-end agent evals are a pre-release, manually triggered evaluation layer that checks full multi-turn tasks with tool use and branching state; they are the most expensive and slowest layer.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it runs pre-release as a manually triggered job, checks full multi-turn tasks with tool use and branching state, and is the most expensive and slowest layer."
+  },
   "end-to-end-benchmarks": {
    "evidence_quote": "End-to-end benchmarks run the full system multiple times and every result is verified by hand",
    "generated_at": "2026-12-05T04:28:25-05:00",
@@ -25965,6 +26187,36 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes cascade forwarding only band items (e.g., 30%-90% probability) to a frontier judge, rest to cheap calibrated model."
+  },
+  "escalation-bias": {
+   "evidence_quote": "a CTO-directed escalation bias that most other models did not show",
+   "generated_at": "2026-12-11T17:48:17-05:00",
+   "input_hash": "601d379500ba1f4c",
+   "model": "inkling-2-mini",
+   "name": "escalation bias",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
+   ],
+   "text": "Escalation bias is a tendency for models to escalate more when the CTO is implicated; positive framing moderates it.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states models escalated more when CTO implicated and that positive framing moderates the bias."
+  },
+  "escalation-channel": {
+   "evidence_quote": "an escalation channel that triggers an immediate external review achieved a harmful rate of 1.21% in 18,000 samples",
+   "generated_at": "2026-12-11T17:48:17-05:00",
+   "input_hash": "c7fe4561e36c7001",
+   "model": "inkling-2-mini",
+   "name": "escalation channel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
+   ],
+   "text": "An escalation channel is a mechanism that triggers an immediate external review to reduce coercion; an externally governed urgent version achieved a 1.21% harmful rate in 18,000 samples.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes an externally governed urgent channel triggering immediate external review, cutting coercion, with 1.21% harmful rate in 18,000 samples."
   },
   "escalation-creep": {
    "generated_at": "2026-12-05T07:43:39-05:00",
@@ -31333,6 +31585,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "fraud-model": {
+   "candidate": "A fraud model is a model whose accuracy fell from 92% to 67% under covariate drift.",
+   "evidence_quote": "a fraud model whose accuracy fell from 92% to 67% under covariate drift",
+   "generated_at": "2026-12-11T17:48:17-05:00",
+   "input_hash": "bc1f76072565ebc2",
+   "model": "inkling-2-mini",
+   "name": "Fraud Model",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage only reports that the article draws on a fraud model whose accuracy fell 92% to 67%; it does not define what a fraud model is."
+  },
   "free-completion-tripwire": {
    "generated_at": "2026-12-04T14:28:55-05:00",
    "input_hash": "10b79cd07e3da28c",
@@ -32783,6 +33051,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states the probe re-samples the aggregate score 20,000 times from observed verdicts."
+  },
+  "gated-retraining-trigger": {
+   "evidence_quote": "a tiered monitoring pipeline with confirmation windows and a gated retraining trigger",
+   "generated_at": "2026-12-11T17:48:17-05:00",
+   "input_hash": "7910942b26076b0c",
+   "model": "inkling-2-mini",
+   "name": "gated retraining trigger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+   ],
+   "text": "A gated retraining trigger is a component of a tiered monitoring pipeline for drift detection, alongside confirmation windows.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists it as a component of a tiered monitoring pipeline for drift detection alongside confirmation windows."
   },
   "gated-review": {
    "evidence_quote": "The gated review (A4) reduced visible-pass/hidden-fail amplification from 31/1800 to 2/1800 injected cells",
@@ -39048,21 +39331,23 @@
   },
   "human-spot-checks": {
    "evidence_quote": "sample 5-10% per cycle for human spot-checks to detect systematic judge drift",
-   "generated_at": "2026-12-10T06:44:00-05:00",
-   "input_hash": "8ef2914b02e88ffe",
+   "generated_at": "2026-12-11T17:44:47-05:00",
+   "input_hash": "740c16ca04deea13",
    "model": "inkling-2-mini",
    "name": "human spot-checks",
    "prompt_version": "d4",
    "source_notes": [
+    "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
     "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
     "notes-on-llm-as-a-judge-why-frontier-models-fail-50-bias-tests",
     "notes-on-monitor-for-prompt-drift-ai-evaluation-monitoring",
-    "notes-on-performance-drift-in-agent-systems"
+    "notes-on-performance-drift-in-agent-systems",
+    "notes-on-the-llm-test-pyramid-testenigma"
    ],
-   "text": "Human spot-checks are sampled human review of outputs or judge scores, used to calibrate judges and detect qualitative or systematic drift.",
+   "text": "Human spot-checks are manual reviews of a sample of real traffic or outputs used to check qualitative drift, calibrate judges and detect systematic judge drift.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe sampled human review of outputs/judge scores used to calibrate judges and detect qualitative or systematic drift."
+   "verifier_reason": "Passages describe human spot-checks as reviews of samples of real traffic/outputs used for qualitative drift, judge calibration, and detecting systematic judge drift."
   },
   "human-testing": {
    "evidence_quote": "human testing remains essential for hallucinations, system failures, and source-quality errors that automation misses",
@@ -45059,19 +45344,20 @@
    "verifier_reason": "Passage says to send the lead lightweight references rather than full outputs."
   },
   "lineage": {
-   "evidence_quote": "the holdout is a property of the lineage and the exposure log, not of the cases",
-   "generated_at": "2026-12-10T18:46:39-05:00",
-   "input_hash": "bbb085e1f415a549",
+   "evidence_quote": "a check that shares the agent's lineage is not an independent verdict",
+   "generated_at": "2026-12-11T17:45:21-05:00",
+   "input_hash": "553c1f2d0a78dcdc",
    "model": "inkling-2-mini",
    "name": "lineage",
    "prompt_version": "d4",
    "source_notes": [
+    "same-model-verification-inherits-the-agent-s-blind-spots",
     "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
    ],
-   "text": "Lineage is the record of how cases are produced and exposed, such that a holdout is a property of the lineage and the exposure log, not of the cases.",
+   "text": "Lineage is the shared model, context, training data and incentives that a check inherits from an agent; a verifier sharing it is not an independent verdict, and a holdout is a property of lineage and the exposure log.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage ties the holdout to the lineage and exposure log rather than the cases, with adaptation channels as the production/exposure record."
+   "verifier_reason": "Passages define lineage as shared model, context, training data and incentives; sharing it makes a check not independent; holdout is a property of lineage and exposure log."
   },
   "lineage-discipline": {
    "evidence_quote": "a per-slice integrity status (clean, partially exposed, unverified, invalid) reporting next to the uncertainty interval and the score",
@@ -59530,6 +59816,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "platt-calibration": {
+   "evidence_quote": "Platt calibration gives ECE 0.025 after calibration and 0.094 before",
+   "generated_at": "2026-12-11T17:45:21-05:00",
+   "input_hash": "621fafd27f2211d5",
+   "model": "inkling-2-mini",
+   "name": "Platt calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+    "per-query-gating-spends-the-reranker-only-where-it-earns-coverage"
+   ],
+   "text": "Platt calibration is a calibration method for harm probabilities that lowers expected calibration error, from 0.094 before calibration to 0.025 after.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Platt calibration for harm probabilities, reducing ECE from 0.094 before to 0.025 after."
+  },
   "platt-scaling": {
    "evidence_quote": "calibration of predicted failure probabilities via Platt scaling",
    "generated_at": "2026-12-06T02:26:40-05:00",
@@ -68332,6 +68634,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages say models drift and new information appears, retraining must be automated and guarded against regression, improving new cases while regressing working ones."
+  },
+  "retraining-job": {
+   "evidence_quote": "a retraining job is triggered with the latest 30 days of production data",
+   "generated_at": "2026-12-11T17:45:21-05:00",
+   "input_hash": "4f1dcc66833b28e7",
+   "model": "inkling-2-mini",
+   "name": "retraining job",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+    "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
+   ],
+   "text": "A retraining job is triggered by confirmed drift, draws on the latest 30 days of production data, and must validate on a recent holdout before deployment.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is triggered when drift exceeds threshold and is confirmed, uses latest 30 days of production data, and validates on a recent holdout before deploying."
   },
   "retrieval": {
    "evidence_quote": "embeddings, vector databases, retrieval, prompt augmentation, generation",
@@ -79828,6 +80146,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "swe-agent+gpt-4": {
+   "generated_at": "2026-12-11T17:45:57-05:00",
+   "input_hash": "9c666dac9debad7f",
+   "model": "inkling-2-mini",
+   "name": "SWE-Agent+GPT-4",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+    "same-model-verification-inherits-the-agent-s-blind-spots"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "swe-bench-full": {
+   "generated_at": "2026-12-11T17:45:57-05:00",
+   "input_hash": "f566782e17ace069",
+   "model": "inkling-2-mini",
+   "name": "SWE-bench Full",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+    "same-model-verification-inherits-the-agent-s-blind-spots"
+   ],
+   "text": "",
+   "type": "Dataset",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "swe-bench-lite": {
    "evidence_quote": "sealing SWE-bench Lite from external network access",
    "generated_at": "2026-12-11T10:48:53-05:00",
@@ -86091,20 +86439,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "union-gate": {
-   "candidate": "The union gate is the passage-level fix for sufficiency verification.",
-   "evidence_quote": "the union gate is the fix at the passage level",
-   "generated_at": "2026-12-05T18:38:11-05:00",
-   "input_hash": "8a0de2dc1663fc83",
+   "evidence_quote": "The union gate certifies whether the retrieved set supports a definitive answer",
+   "generated_at": "2026-12-11T17:45:57-05:00",
+   "input_hash": "74b4acba4efe6908",
    "model": "inkling-2-mini",
    "name": "union gate",
    "prompt_version": "d4",
    "source_notes": [
-    "path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level"
+    "path-level-sufficiency-verification-catches-the-missing-evidence-failures-passage-level",
+    "per-query-gating-spends-the-reranker-only-where-it-earns-coverage"
    ],
-   "text": "",
+   "text": "The union gate is a passage-level check that certifies whether the retrieved set supports a definitive answer.",
    "type": "Concept",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage states the union gate is the fix at the passage level in the sufficiency-verification context."
+   "verdict": "supported",
+   "verifier_reason": "Passages identify it as the passage-level fix/check certifying whether the retrieved set supports a definitive answer."
   },
   "unit-scope-check": {
    "evidence_quote": "a unit-scope check inside the loop",
@@ -90061,5 +90409,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-11T16:50:07-05:00"
+ "updated_at": "2026-12-11T17:49:09-05:00"
 }

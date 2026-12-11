@@ -1,0 +1,97 @@
+{
+ "note": "notes-on-the-llm-test-pyramid-testenigma",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "43c3db5ef7953530",
+ "extracted_at": "2026-12-11T17:19:58-05:00",
+ "prompt_tokens": 1529,
+ "completion_tokens": 5462,
+ "reasoning_tokens": 4820,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 182.9,
+ "completion_tokens_all": 5462,
+ "entities": [
+  {
+   "name": "The LLM Test Pyramid",
+   "type": "Concept",
+   "quote": "The LLM Test Pyramid redraws the classic test pyramid for systems with an LLM in the loop."
+  },
+  {
+   "name": "deterministic unit tests",
+   "type": "Method",
+   "quote": "Deterministic unit tests belong at the bottom of the pyramid."
+  },
+  {
+   "name": "human spot-checks",
+   "type": "Method",
+   "quote": "Six layers run from deterministic unit tests up to human spot-checks"
+  },
+  {
+   "name": "Component evals",
+   "type": "Method",
+   "quote": "Component evals and regression harnesses anchor the middle layers."
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "Layer 2 checks correctness on a golden dataset on every prompt change"
+  },
+  {
+   "name": "End-to-end agent evals",
+   "type": "Method",
+   "quote": "End-to-end agent evals run at pre-release, not per merge."
+  },
+  {
+   "name": "tool use",
+   "type": "Concept",
+   "quote": "Layer 5 checks full multi-turn tasks with tool use and branching state"
+  }
+ ],
+ "relations": [
+  {
+   "source": "deterministic unit tests",
+   "relation": "part_of",
+   "target": "The LLM Test Pyramid",
+   "quote": "The LLM Test Pyramid redraws the classic test pyramid for systems with an LLM in the loop. Six layers run from deterministic unit tests up to human spot-checks",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists deterministic unit tests as one of six layers of The LLM Test Pyramid."
+  },
+  {
+   "source": "human spot-checks",
+   "relation": "part_of",
+   "target": "The LLM Test Pyramid",
+   "quote": "The LLM Test Pyramid redraws the classic test pyramid for systems with an LLM in the loop. Six layers run from deterministic unit tests up to human spot-checks",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists human spot-checks as the top layer of The LLM Test Pyramid."
+  },
+  {
+   "source": "Component evals",
+   "relation": "evaluated_on",
+   "target": "golden dataset",
+   "quote": "Component evals and regression harnesses anchor the middle layers. Layer 2 checks correctness on a golden dataset on every prompt change",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Layer 2 checks correctness on a golden dataset."
+  },
+  {
+   "source": "End-to-end agent evals",
+   "relation": "uses",
+   "target": "tool use",
+   "quote": "End-to-end agent evals run at pre-release, not per merge.** Layer 5 checks full multi-turn tasks with tool use and branching state",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Layer 5 checks full multi-turn tasks with tool use.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

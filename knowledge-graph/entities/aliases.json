@@ -36236,6 +36236,72 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "deterministic-unit-tests": {
+   "name": "deterministic unit tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "golden-dataset-component-evals": {
+   "name": "golden-dataset component evals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "snapshot-regression-harness": {
+   "name": "snapshot regression harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-judge-evals": {
+   "name": "LLM-as-judge evals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-to-end-agent-evals": {
+   "name": "end-to-end agent evals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "all-judge-suite": {
+   "name": "all-judge suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "all-deterministic-suite": {
+   "name": "all-deterministic suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "six-layers": {
+   "name": "six layers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-test-pyramid": {
+   "name": "The LLM Test Pyramid",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "component-evals": {
+   "name": "Component evals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-use": {
+   "name": "tool use",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -52751,6 +52817,66 @@
    "string": 0.857,
    "cosine": 0.877,
    "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic unit tests",
+   "b": "deterministic tier",
+   "b_id": "deterministic-tier",
+   "string": 0.78,
+   "cosine": 0.763,
+   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "golden-dataset component evals",
+   "b": "Golden Eval Dataset",
+   "b_id": "golden-eval-dataset",
+   "string": 0.75,
+   "cosine": 0.908,
+   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-as-judge evals",
+   "b": "LLM-as-a-judge evaluations",
+   "b_id": "llm-as-a-judge-evaluations",
+   "string": 0.85,
+   "cosine": 0.936,
+   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "all-deterministic suite",
+   "b": "deterministic unit tests",
+   "b_id": "deterministic-unit-tests",
+   "string": 0.783,
+   "cosine": 0.708,
+   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "six layers",
+   "b": "NLI layer",
+   "b_id": "nli-layer",
+   "string": 0.778,
+   "cosine": 0.648,
+   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool use",
+   "b": "tool-usage",
+   "b_id": "tool-usage",
+   "string": 0.889,
+   "cosine": 0.947,
+   "note": "notes-on-the-llm-test-pyramid-testenigma",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

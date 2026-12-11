@@ -12024,6 +12024,87 @@
   "how": "alias"
  },
  {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "deterministic unit tests",
+  "type": "Method",
+  "quote": "deterministic unit tests for prompt rendering and parsing run in milliseconds on every push with no model call",
+  "id": "deterministic-unit-tests",
+  "how": "new"
+ },
+ {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "golden-dataset component evals",
+  "type": "Method",
+  "quote": "golden-dataset component evals gate every PR that touches a prompt",
+  "id": "golden-dataset-component-evals",
+  "how": "new"
+ },
+ {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "snapshot regression harness",
+  "type": "Method",
+  "quote": "a snapshot regression harness checks output stability nightly and on model upgrades",
+  "id": "snapshot-regression-harness",
+  "how": "new"
+ },
+ {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "LLM-as-judge evals",
+  "type": "Method",
+  "quote": "LLM-as-judge evals cover semantic quality nightly and on merge to main",
+  "id": "llm-as-judge-evals",
+  "how": "new"
+ },
+ {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "end-to-end agent evals",
+  "type": "Method",
+  "quote": "end-to-end agent evals run at pre-release as a manually triggered job",
+  "id": "end-to-end-agent-evals",
+  "how": "new"
+ },
+ {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "human spot-check",
+  "type": "Method",
+  "quote": "a human spot-check reviews a weekly sample of real traffic",
+  "id": "human-spot-checks",
+  "how": "alias"
+ },
+ {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "all-judge suite",
+  "type": "Concept",
+  "quote": "an all-judge suite burns CI trust as people re-run red checks until they are green",
+  "id": "all-judge-suite",
+  "how": "new"
+ },
+ {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "all-deterministic suite",
+  "type": "Concept",
+  "quote": "an all-deterministic suite stays fast and green while a prompt change ships subtle quality damage",
+  "id": "all-deterministic-suite",
+  "how": "new"
+ },
+ {
+  "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+  "kind": "evergreen",
+  "surface": "six layers",
+  "type": "Concept",
+  "quote": "the check splits into six layers",
+  "id": "six-layers",
+  "how": "new"
+ },
+ {
   "note": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
   "kind": "evergreen",
   "surface": "allowlist",
@@ -62235,6 +62316,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-llm-test-pyramid-testenigma",
+  "kind": "source-note",
+  "surface": "The LLM Test Pyramid",
+  "type": "Concept",
+  "quote": "The LLM Test Pyramid redraws the classic test pyramid for systems with an LLM in the loop.",
+  "id": "llm-test-pyramid",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-test-pyramid-testenigma",
+  "kind": "source-note",
+  "surface": "deterministic unit tests",
+  "type": "Method",
+  "quote": "Deterministic unit tests belong at the bottom of the pyramid.",
+  "id": "deterministic-unit-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-test-pyramid-testenigma",
+  "kind": "source-note",
+  "surface": "human spot-checks",
+  "type": "Method",
+  "quote": "Six layers run from deterministic unit tests up to human spot-checks",
+  "id": "human-spot-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-test-pyramid-testenigma",
+  "kind": "source-note",
+  "surface": "Component evals",
+  "type": "Method",
+  "quote": "Component evals and regression harnesses anchor the middle layers.",
+  "id": "component-evals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-test-pyramid-testenigma",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "Layer 2 checks correctness on a golden dataset on every prompt change",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-test-pyramid-testenigma",
+  "kind": "source-note",
+  "surface": "End-to-end agent evals",
+  "type": "Method",
+  "quote": "End-to-end agent evals run at pre-release, not per merge.",
+  "id": "end-to-end-agent-evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-test-pyramid-testenigma",
+  "kind": "source-note",
+  "surface": "tool use",
+  "type": "Concept",
+  "quote": "Layer 5 checks full multi-turn tasks with tool use and branching state",
+  "id": "tool-use",
+  "how": "new"
+ },
+ {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
   "kind": "source-note",
   "surface": "The RAG Eval Invalidation Paradox",
@@ -64734,7 +64878,7 @@
   "type": "Method",
   "quote": "Self-critique lowers accuracy, not raises it.",
   "id": "self-critique",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
@@ -64743,7 +64887,7 @@
   "type": "Method",
   "quote": "Direct prompting can beat a self-critique loop by a wide margin.",
   "id": "direct-prompting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
@@ -64788,7 +64932,7 @@
   "type": "Tool",
   "quote": "GPT-3.5 managed 46.2% and Claude-v1 23.8%",
   "id": "claude-v1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
@@ -64797,7 +64941,7 @@
   "type": "Tool",
   "quote": "An audit of 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full found 63.75% suspicious",
   "id": "swe-agent+gpt-4",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
@@ -64806,7 +64950,7 @@
   "type": "Dataset",
   "quote": "An audit of 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full found 63.75% suspicious",
   "id": "swe-bench-full",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
@@ -76839,7 +76983,7 @@
   "type": "Concept",
   "quote": "Same-model verification inherits the agent's blind spots, and a check that shares the agent's lineage is not an independent verdict.",
   "id": "same-model-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "same-model-verification-inherits-the-agent-s-blind-spots",
@@ -76866,7 +77010,7 @@
   "type": "Tool",
   "quote": "On GSM8K, GPT-4 fell from 95.5% to 89.0% across two rounds of self-review, and Llama-2 collapsed from 62.0% to 36.5%.",
   "id": "llama-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "same-model-verification-inherits-the-agent-s-blind-spots",
@@ -76920,7 +77064,7 @@
   "type": "Method",
   "quote": "folding a chain-of-thought monitor into the reward kept the agent hacking at a high rate while the monitor's recall fell to near zero.",
   "id": "chain-of-thought-monitoring",
-  "how": "auto-merge string=0.94 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "same-model-verification-inherits-the-agent-s-blind-spots",
