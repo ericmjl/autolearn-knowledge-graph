@@ -1574,6 +1574,13 @@
   "publication": "AIDevBuilds",
   "date": "2026-10-31"
  },
+ "llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression": {
+  "title": "LLM-as-a-Judge Drift: How to Tell It From a Real Regression",
+  "url": "https://www.aifreeapi.com/en/posts/llm-judge-drift-calibration",
+  "authors": "AI Free API Team",
+  "publication": "AI Free API",
+  "date": "2026-08-31"
+ },
  "llm-as-a-judge-fails-when-the-rubric-can-drift-selfship": {
   "title": "LLM as a Judge Fails When the Rubric Can Drift · Selfship",
   "url": "https://selfship.ai/blog/llm-as-a-judge/",
