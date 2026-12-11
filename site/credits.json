@@ -923,6 +923,13 @@
   "publication": "arXiv",
   "date": "2025-10-01"
  },
+ "drift-detection-covariate-drift-cost-a-fraud-model-dearly": {
+  "title": "Drift Detection — Covariate Drift Cost a Fraud Model Dearly",
+  "url": "https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/",
+  "authors": "",
+  "publication": "TheCodeForge",
+  "date": "2026-03-06"
+ },
  "drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do": {
   "title": "Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do",
   "url": "https://turingpulse.ai/blog/drift-detection-ai-agents",
