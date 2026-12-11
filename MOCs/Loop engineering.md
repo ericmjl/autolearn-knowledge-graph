@@ -122,6 +122,7 @@
 - [[notes-on-featureloop-benchmarking-coding-agents-under-evolving-requirements|FeatureLoop: Benchmarking Coding Agents under Evolving Requirements]]
 - [[notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability|Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability]]
 - [[notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery|SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery]]
+- [[notes-on-rsi-ventures-the-resolution-hypothesis|RSI Ventures · The Resolution Hypothesis]]
 
 ## Notes
 
@@ -232,6 +233,7 @@
 - [[silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output|Silent model swaps hide from infrastructure metrics; production fingerprints output distributions]]
 - [[a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline|A held-out gain counts only if it clears a matched-budget baseline]]
 - [[long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance|Long-horizon fleets need message-level semantic audit, not protocol compliance]]
+- [[calibrated-and-floors-keep-harness-gains-above-noise|Calibrated σ and τ floors keep harness gains above noise]]
 
 ## Open questions
 

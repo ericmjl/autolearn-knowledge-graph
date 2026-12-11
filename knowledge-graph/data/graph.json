@@ -24777,6 +24777,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance.md"
+    },
+    {
+      "id": "raw-rsi-ventures-the-resolution-hypothesis",
+      "type": "RawArticle",
+      "label": "RSI Ventures \u00b7 The Resolution Hypothesis",
+      "title": "RSI Ventures \u00b7 The Resolution Hypothesis",
+      "url": "https://lineshogan.github.io/resolution-hypothesis/",
+      "hash_sha256": "c51889bd09780e74",
+      "fetched_at": "2026-12-11T01:02:23Z",
+      "fetch_status": "ok",
+      "domain": "lineshogan.github.io",
+      "path": "raw/rsi-ventures-the-resolution-hypothesis.md",
+      "created_at": "2026-12-11T01:16:09Z"
+    },
+    {
+      "id": "notes-on-rsi-ventures-the-resolution-hypothesis",
+      "type": "SourceNote",
+      "label": "Notes on: RSI Ventures \u00b7 The Resolution Hypothesis",
+      "title": "Notes on: RSI Ventures \u00b7 The Resolution Hypothesis",
+      "raw": "rsi-ventures-the-resolution-hypothesis",
+      "url": "https://lineshogan.github.io/resolution-hypothesis/",
+      "created_at": "2026-12-11T01:03:35Z",
+      "updated_at": "2026-12-11T01:03:35Z",
+      "path": "source-notes/notes-on-rsi-ventures-the-resolution-hypothesis.md"
+    },
+    {
+      "id": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "type": "EvergreenNote",
+      "label": "Calibrated \u03c3 and \u03c4 floors keep harness gains above noise",
+      "title": "Calibrated \u03c3 and \u03c4 floors keep harness gains above noise",
+      "slug": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "inputs": [
+        "notes-on-rsi-ventures-the-resolution-hypothesis",
+        "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+        "notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses"
+      ],
+      "provenance_urls": [
+        "https://lineshogan.github.io/resolution-hypothesis/",
+        "https://arxiv.org/html/2609.24972v1",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-11T01:12:22Z",
+      "updated_at": "2026-12-11T01:12:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/calibrated-and-floors-keep-harness-gains-above-noise.md"
     }
   ],
   "edges": [
@@ -36725,6 +36781,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -38298,6 +38382,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses",
       "target": "raw-rrsi-regularized-recursive-self-improvement-of-agent-harnesses"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-rsi-ventures-the-resolution-hypothesis",
+      "target": "raw-rsi-ventures-the-resolution-hypothesis"
     },
     {
       "type": "SUMMARIZES",
@@ -40086,6 +40175,21 @@
       "target": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
       "why": "A builds on B's task-property/baseline-strength boundary and adds scaffold accounting, equal-compute baselines, and an audit protocol.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "target": "notes-on-rsi-ventures-the-resolution-hypothesis"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "target": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "target": "notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses"
     },
     {
       "type": "SYNTHESIZES",
@@ -45254,29 +45358,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
-      "target": "agent-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
-      "target": "agent-runs",
+      "source": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "target": "harness-evolution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

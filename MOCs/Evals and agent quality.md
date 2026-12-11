@@ -188,6 +188,7 @@
 - [[notes-on-llm-as-a-judge-consistency-is-not-validity|LLM-as-a-Judge: Consistency Is Not Validity]]
 - [[notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets|Preventing Train-Test Leakage in Private LLM Evaluation Sets]]
 - [[notes-on-detecting-safety-violations-across-many-agent-traces|Detecting Safety Violations Across Many Agent Traces]]
+- [[notes-on-rsi-ventures-the-resolution-hypothesis|RSI Ventures · The Resolution Hypothesis]]
 
 ## Notes
 
@@ -396,6 +397,7 @@
 - [[sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed|Sealed holdouts stay honest only while every adaptation channel stays sealed]]
 - [[corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals|Corpus-level clustered audits, not per-trace pass rates, gate agent evals]]
 - [[long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance|Long-horizon fleets need message-level semantic audit, not protocol compliance]]
+- [[calibrated-and-floors-keep-harness-gains-above-noise|Calibrated σ and τ floors keep harness gains above noise]]
 
 ## Open questions
 
