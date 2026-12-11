@@ -25958,6 +25958,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/same-model-verification-inherits-the-agent-s-blind-spots.md"
+    },
+    {
+      "id": "raw-the-llm-test-pyramid-testenigma",
+      "type": "RawArticle",
+      "label": "The LLM Test Pyramid | TestEnigma",
+      "title": "The LLM Test Pyramid | TestEnigma",
+      "url": "https://testenigma.com/articles/llm-test-pyramid/",
+      "hash_sha256": "522a5688d022103c",
+      "fetched_at": "2026-12-11T22:01:57Z",
+      "fetch_status": "ok",
+      "domain": "testenigma.com",
+      "path": "raw/the-llm-test-pyramid-testenigma.md",
+      "created_at": "2026-12-11T22:16:24Z"
+    },
+    {
+      "id": "notes-on-the-llm-test-pyramid-testenigma",
+      "type": "SourceNote",
+      "label": "Notes on: The LLM Test Pyramid | TestEnigma",
+      "title": "Notes on: The LLM Test Pyramid | TestEnigma",
+      "raw": "the-llm-test-pyramid-testenigma",
+      "url": "https://testenigma.com/articles/llm-test-pyramid/",
+      "created_at": "2026-12-11T22:02:27Z",
+      "updated_at": "2026-12-11T22:02:27Z",
+      "path": "source-notes/notes-on-the-llm-test-pyramid-testenigma.md"
+    },
+    {
+      "id": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+      "type": "EvergreenNote",
+      "label": "Each test scope gets its own eval layer at its own cadence",
+      "title": "Each test scope gets its own eval layer at its own cadence",
+      "slug": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+      "inputs": [
+        "notes-on-the-llm-test-pyramid-testenigma",
+        "test-scopes-mirror-eval-layers"
+      ],
+      "provenance_urls": [
+        "https://testenigma.com/articles/llm-test-pyramid/",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-11T22:12:49Z",
+      "updated_at": "2026-12-11T22:12:49Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/each-test-scope-gets-its-own-eval-layer-at-its-own-cadence.md"
     }
   ],
   "edges": [
@@ -38662,6 +38709,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40570,6 +40645,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
       "target": "raw-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-llm-test-pyramid-testenigma",
+      "target": "raw-the-llm-test-pyramid-testenigma"
     },
     {
       "type": "SUMMARIZES",
@@ -43116,6 +43196,16 @@
       "type": "SYNTHESIZES",
       "source": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
       "target": "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+      "target": "notes-on-the-llm-test-pyramid-testenigma"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+      "target": "test-scopes-mirror-eval-layers"
     },
     {
       "type": "SYNTHESIZES",
@@ -47526,29 +47616,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
-      "target": "chain-of-thought",
+      "source": "notes-on-the-llm-test-pyramid-testenigma",
+      "target": "agent-evals",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+      "source": "notes-on-the-llm-test-pyramid-testenigma",
       "target": "unit-tests",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
-      "target": "fresh-context",
+      "source": "notes-on-the-llm-test-pyramid-testenigma",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
-      "target": "chain-of-thought",
+      "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+      "target": "unit-tests",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
