@@ -127,6 +127,7 @@
 - [[notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback|DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback]]
 - [[notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports|Same model, same tasks, 4.4× the cost: the harness nobody reports]]
 - [[notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes|How to build fast, efficient monitors for AI models using probes]]
+- [[notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly|Drift Detection — Covariate Drift Cost a Fraud Model Dearly]]
 
 ## Notes
 
@@ -246,6 +247,7 @@
 - [[repeated-scenario-passes-graduate-into-tiered-regression-gates|Repeated scenario passes graduate into tiered regression gates]]
 - [[agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings|Agent benchmark scores need the harness, cost per solved task, and trial endings]]
 - [[probes-read-the-reasoning-boundary-to-fire-before-the-tool-call|Probes read the reasoning boundary to fire before the tool call]]
+- [[severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue|Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue]]
 
 ## Open questions
 

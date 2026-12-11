@@ -197,6 +197,7 @@
 - [[notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh|Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh]]
 - [[notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls|Agent Evals in CI: Regression Gates for Trajectories and Tool Calls]]
 - [[notes-on-1-introduction-d39377|1 Introduction]]
+- [[notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly|Drift Detection — Covariate Drift Cost a Fraud Model Dearly]]
 
 ## Notes
 
@@ -414,6 +415,7 @@
 - [[repeated-scenario-passes-graduate-into-tiered-regression-gates|Repeated scenario passes graduate into tiered regression gates]]
 - [[agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings|Agent benchmark scores need the harness, cost per solved task, and trial endings]]
 - [[construction-validity-does-not-guarantee-a-probe-fires-pre-action|Construction validity does not guarantee a probe fires pre-action]]
+- [[severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue|Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue]]
 
 ## Open questions
 

@@ -25845,6 +25845,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare.md"
+    },
+    {
+      "id": "raw-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+      "type": "RawArticle",
+      "label": "Drift Detection \u2014 Covariate Drift Cost a Fraud Model Dearly",
+      "title": "Drift Detection \u2014 Covariate Drift Cost a Fraud Model Dearly",
+      "url": "https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/",
+      "hash_sha256": "5cb24cc8cf16c567",
+      "fetched_at": "2026-12-11T20:03:46Z",
+      "fetch_status": "ok",
+      "domain": "thecodeforge.io",
+      "path": "raw/drift-detection-covariate-drift-cost-a-fraud-model-dearly.md",
+      "created_at": "2026-12-11T20:19:09Z"
+    },
+    {
+      "id": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+      "type": "SourceNote",
+      "label": "Notes on: Drift Detection \u2014 Covariate Drift Cost a Fraud Model Dearly",
+      "title": "Notes on: Drift Detection \u2014 Covariate Drift Cost a Fraud Model Dearly",
+      "raw": "drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+      "url": "https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/",
+      "created_at": "2026-12-11T20:04:42Z",
+      "updated_at": "2026-12-11T20:04:42Z",
+      "path": "source-notes/notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly.md"
+    },
+    {
+      "id": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+      "type": "EvergreenNote",
+      "label": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue",
+      "title": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue",
+      "slug": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+      "inputs": [
+        "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+        "production-drift-detection-inverts-the-eval-budget"
+      ],
+      "provenance_urls": [
+        "https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/",
+        "https://madhavrao.in/garden/drift-is-the-production-eval.html",
+        "https://iris-eval.com/blog/self-calibrating-eval",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2401.07339",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-11T20:15:30Z",
+      "updated_at": "2026-12-11T20:15:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue.md"
     }
   ],
   "edges": [
@@ -39210,6 +39275,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+      "target": "raw-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do",
       "target": "raw-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do"
     },
@@ -46192,6 +46262,16 @@
       "target": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
       "why": "Note B builds on the harness-layer compaction decision in Note A and adds a concrete task-type threshold plus verbatim-tail rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+      "target": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+      "target": "production-drift-detection-inverts-the-eval-budget"
     },
     {
       "type": "SYNTHESIZES",
