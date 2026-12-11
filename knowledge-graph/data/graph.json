@@ -24731,6 +24731,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals.md"
+    },
+    {
+      "id": "raw-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "type": "RawArticle",
+      "label": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons \u00b7 Groundy",
+      "title": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons \u00b7 Groundy",
+      "url": "https://groundy.com/articles/multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons/",
+      "hash_sha256": "dde031502e8f9e30",
+      "fetched_at": "2026-12-11T00:01:46Z",
+      "fetch_status": "ok",
+      "domain": "groundy.com",
+      "path": "raw/multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy.md",
+      "created_at": "2026-12-11T00:14:35Z"
+    },
+    {
+      "id": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "type": "SourceNote",
+      "label": "Notes on: Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons \u00b7 Groundy",
+      "title": "Notes on: Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons \u00b7 Groundy",
+      "raw": "multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "url": "https://groundy.com/articles/multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons/",
+      "created_at": "2026-12-11T00:02:41Z",
+      "updated_at": "2026-12-11T00:02:41Z",
+      "path": "source-notes/notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy.md"
+    },
+    {
+      "id": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+      "type": "EvergreenNote",
+      "label": "Long-horizon fleets need message-level semantic audit, not protocol compliance",
+      "title": "Long-horizon fleets need message-level semantic audit, not protocol compliance",
+      "slug": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+      "inputs": [
+        "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+        "unstructured-dialogue-trades-coordination-for-observability"
+      ],
+      "provenance_urls": [
+        "https://groundy.com/articles/multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-11T00:11:03Z",
+      "updated_at": "2026-12-11T00:11:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance.md"
     }
   ],
   "edges": [
@@ -36574,6 +36620,111 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-frontier-risk-report-february-to-march-2026",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-reasoning-models-openai-api",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -37877,6 +38028,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-multi-agent-handoff-patterns-that-actually-work",
       "target": "raw-multi-agent-handoff-patterns-that-actually-work"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "target": "raw-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
     },
     {
       "type": "SUMMARIZES",
@@ -42368,6 +42524,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+      "target": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+      "target": "unstructured-dialogue-trades-coordination-for-observability"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
       "target": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
     },
@@ -45088,106 +45254,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
-      "target": "agent-reasoning",
+      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
-      "target": "reasoning-tokens",
+      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+      "target": "model-capability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
-      "target": "agent-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-frontier-risk-report-february-to-march-2026",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
-      "target": "agent-reasoning",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-more-agents-more-samples-or-more-thinking-untangling-coordination-ensembling-and-test",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-reasoning-models-openai-api",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+      "source": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
       "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
-      "target": "agent-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "single-agent-reasoning-wins-on-matched-budgets-until-context-degrades",
-      "target": "agent-reasoning",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
-      "target": "reasoning-tokens",
+      "source": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

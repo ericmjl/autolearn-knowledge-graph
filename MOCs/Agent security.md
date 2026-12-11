@@ -80,6 +80,7 @@
 - [[notes-on-your-compaction-summary-is-untrusted-input-the-model-wrote-itself-blog-sygentai|Your compaction summary is untrusted input the model wrote itself, Blog, SygentAI]]
 - [[notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations|Knowledge Database or Poison Base? Detecting RAG Poisoning Attack through LLM Activations Thanks: *Corresponding Authors: Profs. Ping Chen and Xiaoyan Sun.]]
 - [[notes-on-detecting-safety-violations-across-many-agent-traces|Detecting Safety Violations Across Many Agent Traces]]
+- [[notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy|Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy]]
 
 ## Notes
 

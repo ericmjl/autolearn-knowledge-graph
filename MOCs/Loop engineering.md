@@ -231,6 +231,7 @@
 - [[conformal-set-size-plus-a-drift-gate-re-derive-the-risk-band|Conformal set size plus a drift gate re-derive the risk band]]
 - [[silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output|Silent model swaps hide from infrastructure metrics; production fingerprints output distributions]]
 - [[a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline|A held-out gain counts only if it clears a matched-budget baseline]]
+- [[long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance|Long-horizon fleets need message-level semantic audit, not protocol compliance]]
 
 ## Open questions
 

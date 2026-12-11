@@ -59,6 +59,7 @@
 - [[notes-on-when-to-use-subagents|When to Use Subagents]]
 - [[notes-on-context-compaction-is-a-decision-not-a-threshold|Context Compaction Is a Decision, Not a Threshold]]
 - [[notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery|SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery]]
+- [[notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy|Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy]]
 
 ## Notes
 

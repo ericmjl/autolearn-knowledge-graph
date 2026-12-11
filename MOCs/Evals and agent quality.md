@@ -395,6 +395,7 @@
 - [[judge-re-validation-runs-on-change-events-not-on-a-calendar|Judge re-validation runs on change events, not on a calendar]]
 - [[sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed|Sealed holdouts stay honest only while every adaptation channel stays sealed]]
 - [[corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals|Corpus-level clustered audits, not per-trace pass rates, gate agent evals]]
+- [[long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance|Long-horizon fleets need message-level semantic audit, not protocol compliance]]
 
 ## Open questions
 
