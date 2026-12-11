@@ -1,0 +1,30 @@
+{
+ "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 889,
+ "completion_tokens": 249,
+ "reasoning_tokens": 162,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.9,
+ "completion_tokens_all": 249,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "golden set",
+   "relation": "contrasts_with",
+   "target": "rolling set",
+   "verdict": "supported",
+   "reason": "Quote contrasts frozen golden set with rolling set as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "tuning-free holdout",
+   "relation": "part_of",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Quote says holdout is 20% of the golden set."
+  }
+ ]
+}

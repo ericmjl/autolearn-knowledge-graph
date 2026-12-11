@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-managing-data-quality-for-llm-evals",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1301,
+ "completion_tokens": 2004,
+ "reasoning_tokens": 1580,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 51.8,
+ "completion_tokens_all": 2004,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "eval datasets",
+   "relation": "uses",
+   "target": "production traces",
+   "verdict": "supported",
+   "reason": "Eval datasets are explicitly built from production traces."
+  },
+  {
+   "id": 1,
+   "source": "eval datasets",
+   "relation": "contrasts_with",
+   "target": "synthetic prompts",
+   "verdict": "supported",
+   "reason": "Quote contrasts production traces with synthetic prompts for eval datasets."
+  },
+  {
+   "id": 2,
+   "source": "flywheel",
+   "relation": "uses",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "Flywheel includes BM25 snapshots as tripwires."
+  },
+  {
+   "id": 3,
+   "source": "flywheel",
+   "relation": "uses",
+   "target": "drift",
+   "verdict": "co_mention",
+   "reason": "Flywheel monitors drift, but does not use drift as a tool/method."
+  },
+  {
+   "id": 4,
+   "source": "golden set",
+   "relation": "contrasts_with",
+   "target": "rolling set",
+   "verdict": "supported",
+   "reason": "Golden set and rolling set are split for different purposes."
+  },
+  {
+   "id": 5,
+   "source": "weekly embedding checks",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "verdict": "supported",
+   "reason": "Weekly embedding checks explicitly use Jensen-Shannon divergence."
+  },
+  {
+   "id": 6,
+   "source": "weekly embedding checks",
+   "relation": "uses",
+   "target": "BM25 overlap",
+   "verdict": "co_mention",
+   "reason": "BM25 overlap is monitored in a separate clause, not clearly by the checks."
+  },
+  {
+   "id": 7,
+   "source": "LLM judge",
+   "relation": "measured_by",
+   "target": "human agreement",
+   "verdict": "supported",
+   "reason": "LLM judge is calibrated against human labels until it clears 85%."
+  },
+  {
+   "id": 8,
+   "source": "contamination",
+   "relation": "uses",
+   "target": "exact matches",
+   "verdict": "wrong_direction",
+   "reason": "Exact matches are used to find contamination, not vice versa."
+  },
+  {
+   "id": 9,
+   "source": "holdout",
+   "relation": "part_of",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Holdout is explicitly 20% of the golden set."
+  },
+  {
+   "id": 10,
+   "source": "golden set",
+   "relation": "contrasts_with",
+   "target": "rolling drift set",
+   "verdict": "supported",
+   "reason": "Frozen golden set and rolling drift set serve different jobs."
+  }
+ ]
+}

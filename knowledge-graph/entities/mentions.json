@@ -47484,6 +47484,204 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "LLM evals",
+  "type": "Concept",
+  "quote": "Notes on: Managing data quality for LLM evals",
+  "id": "llm-evals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "Managing data quality for LLM evals",
+  "type": "Paper",
+  "quote": "Notes on: Managing data quality for LLM evals",
+  "id": "managing-data-quality-for-llm-evals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "Latitude article",
+  "type": "Paper",
+  "quote": "The authors of the Latitude article on managing data quality for LLM evals",
+  "id": "latitude-article",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "eval datasets",
+  "type": "Concept",
+  "quote": "build eval datasets from production traces rather than synthetic prompts",
+  "id": "eval-datasets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "production traces",
+  "type": "Concept",
+  "quote": "build eval datasets from production traces rather than synthetic prompts",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "synthetic prompts",
+  "type": "Concept",
+  "quote": "build eval datasets from production traces rather than synthetic prompts",
+  "id": "synthetic-prompts",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "a small frozen golden set for release checks",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "rolling set",
+  "type": "Concept",
+  "quote": "a rolling set for recent production changes",
+  "id": "rolling-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "contamination",
+  "type": "Concept",
+  "quote": "contamination, duplication, and label overfitting break clean-looking evals",
+  "id": "contamination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "label overfitting",
+  "type": "Concept",
+  "quote": "contamination, duplication, and label overfitting break clean-looking evals",
+  "id": "label-overfitting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "three kinds of drift (input distribution, prompt templates, retrieval corpora)",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "flywheel",
+  "type": "Method",
+  "quote": "a recurring flywheel: sample, anonymize, label, add to the versioned suite, and monitor drift",
+  "id": "flywheel",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "BM25 snapshots",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "Eval sets decay",
+  "type": "Concept",
+  "quote": "Eval sets decay as products change, so refresh monthly or every sprint to pull new logs, spot new clusters, and retire stale examples.",
+  "id": "eval-sets-decay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "weekly embedding checks",
+  "type": "Method",
+  "quote": "Run weekly embedding checks comparing the golden set against a rolling 7-day window of production traces using Jensen-Shannon divergence",
+  "id": "weekly-embedding-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "then calibrate the LLM judge against human labels until it clears 85%",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "rolling drift set",
+  "type": "Dataset",
+  "quote": "A frozen golden set and a rolling drift set serve different jobs.",
+  "id": "rolling-drift-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "Jensen-Shannon divergence",
+  "type": "Metric",
+  "quote": "Run weekly embedding checks comparing the golden set against a rolling 7-day window of production traces using Jensen-Shannon divergence",
+  "id": "jensen-shannon-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "BM25 overlap",
+  "type": "Metric",
+  "quote": "snapshot top-k document IDs per golden-set query and monitor BM25 overlap",
+  "id": "bm25-overlap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "human agreement",
+  "type": "Metric",
+  "quote": "Aim for 80% to 85% human agreement before automating labels",
+  "id": "human-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "exact matches",
+  "type": "Metric",
+  "quote": "scanning exact matches, longest-match patterns, and paraphrase similarity finds it",
+  "id": "exact-match",
+  "how": "auto-merge string=0.96 cos=0.97"
+ },
+ {
+  "note": "notes-on-managing-data-quality-for-llm-evals",
+  "kind": "source-note",
+  "surface": "holdout",
+  "type": "Concept",
+  "quote": "Keep 20% of the golden set as a holdout so prompt tuning does not quietly overfit to the test set.",
+  "id": "holdout",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-mastering-rag-8-failure-modes-to-evaluate-before-going-to-production-splunk",
   "kind": "source-note",
   "surface": "RAG",
@@ -57993,7 +58191,7 @@
   "type": "Person",
   "quote": "Replyant's Elena Marsh reports a Stolen Thoughts research result",
   "id": "elena-marsh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
@@ -58002,7 +58200,7 @@
   "type": "Organization",
   "quote": "Replyant's Elena Marsh reports a Stolen Thoughts research result",
   "id": "replyant",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
@@ -58011,7 +58209,7 @@
   "type": "Organization",
   "quote": "from MATS, the ELLIS Institute Tübingen",
   "id": "mats",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
@@ -58020,7 +58218,7 @@
   "type": "Tool",
   "quote": "a claude-opus-4-8 trace decoded by claude-haiku-4-5",
   "id": "claude-opus-4-8",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
@@ -58038,7 +58236,7 @@
   "type": "Concept",
   "quote": "The API's reasoning summary launders the actual chain of thought",
   "id": "reasoning-summary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
@@ -58056,7 +58254,7 @@
   "type": "Tool",
   "quote": "Session shares, app logs, eval datasets, observability pipelines, MCP middleware, and memory stores all persist signed blocks",
   "id": "mcp-middleware",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
@@ -58065,7 +58263,7 @@
   "type": "Concept",
   "quote": "Session shares, app logs, eval datasets, observability pipelines, MCP middleware, and memory stores all persist signed blocks",
   "id": "signed-blocks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
@@ -72918,6 +73116,105 @@
   "how": "alias"
  },
  {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "Eval sets",
+  "type": "Concept",
+  "quote": "Eval sets decay on the traffic cycle, not the calendar.",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "a frozen golden set stays fixed for release checks",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "rolling set",
+  "type": "Concept",
+  "quote": "a rolling set tracks recent production",
+  "id": "rolling-set",
+  "how": "alias"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "tuning-free holdout",
+  "type": "Concept",
+  "quote": "Hold back 20% of the golden set as a tuning-free holdout",
+  "id": "tuning-free-holdout",
+  "how": "new"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "drift alarm",
+  "type": "Concept",
+  "quote": "let the gap between them act as the drift alarm",
+  "id": "drift-alarm",
+  "how": "alias"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "Jensen-Shannon",
+  "type": "Metric",
+  "quote": "weekly Jensen-Shannon embedding checks against a rolling 7-day window of production traces",
+  "id": "jensen-shannon",
+  "how": "new"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "snapshotted top-k document IDs with BM25 overlap at each refresh",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "stratified sample",
+  "type": "Method",
+  "quote": "a stratified sample of recent production traffic",
+  "id": "stratified-sample",
+  "how": "alias"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "aging window",
+  "type": "Concept",
+  "quote": "an aging window that retires items past it",
+  "id": "aging-window",
+  "how": "new"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "retirement rule",
+  "type": "Concept",
+  "quote": "the explicit retirement rule: which slices go stale, on what schedule, and on what evidence",
+  "id": "retirement-rule",
+  "how": "new"
+ },
+ {
+  "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+  "kind": "evergreen",
+  "surface": "production traces",
+  "type": "Dataset",
+  "quote": "a rolling 7-day window of production traces",
+  "id": "production-traces",
+  "how": "alias"
+ },
+ {
   "note": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision",
   "kind": "evergreen",
   "surface": "GUARD",
@@ -78072,7 +78369,7 @@
   "type": "Concept",
   "quote": "Stored reasoning traces are secret-bearing artifacts, not log lines.",
   "id": "stored-reasoning-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
@@ -78108,7 +78405,7 @@
   "type": "Dataset",
   "quote": "Across 120 Codeforces problems the decoded token count tracked the billed thinking-token count along the y=x diagonal",
   "id": "codeforces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
@@ -78117,7 +78414,7 @@
   "type": "Metric",
   "quote": "Across 120 Codeforces problems the decoded token count tracked the billed thinking-token count along the y=x diagonal",
   "id": "thinking-token-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
@@ -78126,7 +78423,7 @@
   "type": "Concept",
   "quote": "64 of those 704 appeared only inside the hidden traces",
   "id": "hidden-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
@@ -78135,7 +78432,7 @@
   "type": "Concept",
   "quote": "so sanitizing the visible transcript protects nothing",
   "id": "visible-transcript",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stored-reasoning-traces-are-secret-bearing-artifacts",

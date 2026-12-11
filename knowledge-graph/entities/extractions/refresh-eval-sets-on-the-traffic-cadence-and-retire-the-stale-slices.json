@@ -1,0 +1,99 @@
+{
+ "note": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "59b754f071761d51",
+ "extracted_at": "2026-12-11T06:20:24-05:00",
+ "prompt_tokens": 1293,
+ "completion_tokens": 4774,
+ "reasoning_tokens": 4185,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 421.2,
+ "completion_tokens_all": 16774,
+ "entities": [
+  {
+   "name": "Eval sets",
+   "type": "Concept",
+   "quote": "Eval sets decay on the traffic cycle, not the calendar."
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "a frozen golden set stays fixed for release checks"
+  },
+  {
+   "name": "rolling set",
+   "type": "Concept",
+   "quote": "a rolling set tracks recent production"
+  },
+  {
+   "name": "tuning-free holdout",
+   "type": "Concept",
+   "quote": "Hold back 20% of the golden set as a tuning-free holdout"
+  },
+  {
+   "name": "drift alarm",
+   "type": "Concept",
+   "quote": "let the gap between them act as the drift alarm"
+  },
+  {
+   "name": "Jensen-Shannon",
+   "type": "Metric",
+   "quote": "weekly Jensen-Shannon embedding checks against a rolling 7-day window of production traces"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "snapshotted top-k document IDs with BM25 overlap at each refresh"
+  },
+  {
+   "name": "stratified sample",
+   "type": "Method",
+   "quote": "a stratified sample of recent production traffic"
+  },
+  {
+   "name": "aging window",
+   "type": "Concept",
+   "quote": "an aging window that retires items past it"
+  },
+  {
+   "name": "retirement rule",
+   "type": "Concept",
+   "quote": "the explicit retirement rule: which slices go stale, on what schedule, and on what evidence"
+  },
+  {
+   "name": "production traces",
+   "type": "Dataset",
+   "quote": "a rolling 7-day window of production traces"
+  }
+ ],
+ "relations": [
+  {
+   "source": "golden set",
+   "relation": "contrasts_with",
+   "target": "rolling set",
+   "quote": "while a frozen golden set stays fixed for release checks and a rolling set tracks recent production",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts frozen golden set with rolling set as alternatives."
+  },
+  {
+   "source": "tuning-free holdout",
+   "relation": "part_of",
+   "target": "golden set",
+   "quote": "Hold back 20% of the golden set as a tuning-free holdout",
+   "verifier": "supported",
+   "verifier_reason": "Quote says holdout is 20% of the golden set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}
