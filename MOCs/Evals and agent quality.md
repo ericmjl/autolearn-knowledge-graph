@@ -189,6 +189,7 @@
 - [[notes-on-preventing-train-test-leakage-in-private-llm-evaluation-sets|Preventing Train-Test Leakage in Private LLM Evaluation Sets]]
 - [[notes-on-detecting-safety-violations-across-many-agent-traces|Detecting Safety Violations Across Many Agent Traces]]
 - [[notes-on-rsi-ventures-the-resolution-hypothesis|RSI Ventures · The Resolution Hypothesis]]
+- [[notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey|LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey]]
 
 ## Notes
 
@@ -398,6 +399,7 @@
 - [[corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals|Corpus-level clustered audits, not per-trace pass rates, gate agent evals]]
 - [[long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance|Long-horizon fleets need message-level semantic audit, not protocol compliance]]
 - [[calibrated-and-floors-keep-harness-gains-above-noise|Calibrated σ and τ floors keep harness gains above noise]]
+- [[cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change|Cross-vendor agreement and binary facts attribute judge change from dataset change]]
 
 ## Open questions
 

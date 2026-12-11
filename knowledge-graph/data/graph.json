@@ -24927,6 +24927,63 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/change-manifests-turn-harness-edits-into-verifiable-hypotheses.md"
+    },
+    {
+      "id": "raw-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+      "type": "RawArticle",
+      "label": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations \u00b7 Josh Durey",
+      "title": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations \u00b7 Josh Durey",
+      "url": "https://jdurey.github.io/guides/llm-judge-calibration-and-qc/",
+      "hash_sha256": "33eaaf3067318e07",
+      "fetched_at": "2026-12-11T03:02:00Z",
+      "fetch_status": "ok",
+      "domain": "jdurey.github.io",
+      "path": "raw/llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey.md",
+      "created_at": "2026-12-11T03:12:12Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations \u00b7 Josh Durey",
+      "title": "Notes on: LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations \u00b7 Josh Durey",
+      "raw": "llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+      "url": "https://jdurey.github.io/guides/llm-judge-calibration-and-qc/",
+      "created_at": "2026-12-11T03:02:32Z",
+      "updated_at": "2026-12-11T03:02:32Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey.md"
+    },
+    {
+      "id": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+      "type": "EvergreenNote",
+      "label": "Cross-vendor agreement and binary facts attribute judge change from dataset change",
+      "title": "Cross-vendor agreement and binary facts attribute judge change from dataset change",
+      "slug": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+      "inputs": [
+        "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+        "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
+        "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
+      ],
+      "provenance_urls": [
+        "https://jdurey.github.io/guides/llm-judge-calibration-and-qc/",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html"
+      ],
+      "created_at": "2026-12-11T03:08:53Z",
+      "updated_at": "2026-12-11T03:08:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change.md"
     }
   ],
   "edges": [
@@ -36910,6 +36967,146 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-verification",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-writing-effective-tools-for-ai-agents",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-summaries-recycle-instructions-into-trusted-state",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-configuration-is-per-model-across-every-knob",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "typed-invariants-turn-compaction-boundaries-into-testable-checkpoints",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -37968,6 +38165,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
       "target": "raw-llm-agent-evals-graders-metrics-and-release-gates"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+      "target": "raw-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
     },
     {
       "type": "SUMMARIZES",
@@ -40979,6 +41181,21 @@
       "target": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol",
       "why": "A builds on B's stress-test/protocol-bound claim and adds the credit rule and evidence for when a harness gain may be credited.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+      "target": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+      "target": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+      "target": "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
     },
     {
       "type": "SYNTHESIZES",
@@ -45476,146 +45693,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agentic-verification",
-      "target": "agent-writes",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
-      "target": "harness-evolution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
-      "target": "context-management",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-design-for-long-running-apps",
-      "target": "agent-writes",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-writing-effective-tools-for-ai-agents",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "agent-writes",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
-      "target": "agent-writes",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
-      "target": "overfitting",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
-      "target": "evolved-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-summaries-recycle-instructions-into-trusted-state",
-      "target": "agent-writes",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-configuration-is-per-model-across-every-knob",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
-      "target": "agent-writes",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "typed-invariants-turn-compaction-boundaries-into-testable-checkpoints",
-      "target": "agent-writes",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
