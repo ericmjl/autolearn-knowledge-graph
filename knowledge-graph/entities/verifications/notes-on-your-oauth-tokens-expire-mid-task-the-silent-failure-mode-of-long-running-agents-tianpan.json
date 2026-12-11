@@ -1,0 +1,126 @@
+{
+ "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+ "verifier_version": "v2",
+ "candidates": 14,
+ "prompt_tokens": 1625,
+ "completion_tokens": 2684,
+ "reasoning_tokens": 2144,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 58.3,
+ "completion_tokens_all": 2684,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Long-running agents",
+   "relation": "contrasts_with",
+   "target": "OAuth",
+   "verdict": "supported",
+   "reason": "Long-running agents invert OAuth's token-outlives-request assumption."
+  },
+  {
+   "id": 1,
+   "source": "proactive rotates",
+   "relation": "part_of",
+   "target": "refresh patterns",
+   "verdict": "supported",
+   "reason": "Proactive rotation is listed as one of the refresh patterns."
+  },
+  {
+   "id": 2,
+   "source": "reactive refreshes",
+   "relation": "part_of",
+   "target": "refresh patterns",
+   "verdict": "supported",
+   "reason": "Reactive refresh is listed as one of the refresh patterns."
+  },
+  {
+   "id": 3,
+   "source": "Proactive refresh",
+   "relation": "depends_on",
+   "target": "expires_in",
+   "verdict": "supported",
+   "reason": "Proactive refresh is driven by the issuer's expires_in."
+  },
+  {
+   "id": 4,
+   "source": "in-memory mutex",
+   "relation": "contrasts_with",
+   "target": "distributed lock",
+   "verdict": "supported",
+   "reason": "In-memory mutex and distributed lock are presented as alternatives."
+  },
+  {
+   "id": 5,
+   "source": "Delegation token",
+   "relation": "depends_on",
+   "target": "user-state check",
+   "verdict": "supported",
+   "reason": "Delegation token is revalidated against a user-state check."
+  },
+  {
+   "id": 6,
+   "source": "runtime",
+   "relation": "part_of",
+   "target": "credential lifecycle",
+   "verdict": "supported",
+   "reason": "Runtime is a layer owner in the credential lifecycle."
+  },
+  {
+   "id": 7,
+   "source": "runtime",
+   "relation": "uses",
+   "target": "get_access_token",
+   "verdict": "wrong_type",
+   "reason": "Runtime exposes get_access_token; it does not use it."
+  },
+  {
+   "id": 8,
+   "source": "runtime",
+   "relation": "uses",
+   "target": "pause_task",
+   "verdict": "wrong_type",
+   "reason": "Runtime exposes pause_task; it does not use it."
+  },
+  {
+   "id": 9,
+   "source": "auth server",
+   "relation": "depends_on",
+   "target": "MCP spec",
+   "verdict": "co_mention",
+   "reason": "Auth server lifetimes are described as per MCP spec, not dependency."
+  },
+  {
+   "id": 10,
+   "source": "access-token lifetime",
+   "relation": "contrasts_with",
+   "target": "OAuth integrations",
+   "verdict": "supported",
+   "reason": "Access-token lifetime is contrasted with OAuth-integration default."
+  },
+  {
+   "id": 11,
+   "source": "get_access_token",
+   "relation": "part_of",
+   "target": "runtime",
+   "verdict": "supported",
+   "reason": "Runtime exposes get_access_token as a primitive."
+  },
+  {
+   "id": 12,
+   "source": "pause_task",
+   "relation": "depends_on",
+   "target": "user-state check",
+   "verdict": "supported",
+   "reason": "pause_task is exposed for fail-closed user-state failures."
+  },
+  {
+   "id": 13,
+   "source": "user-state check",
+   "relation": "part_of",
+   "target": "runtime",
+   "verdict": "supported",
+   "reason": "Runtime holds the user-state check."
+  }
+ ]
+}

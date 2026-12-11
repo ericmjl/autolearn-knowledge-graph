@@ -33867,7 +33867,9 @@
   "refresh": {
    "name": "refresh",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "refresh patterns"
+   ],
    "status": "auto"
   },
   "loss-of-statistical-separation": {
@@ -34827,6 +34829,152 @@
   "hard-runtime-limits": {
    "name": "Hard runtime limits",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-running-agents": {
+   "name": "Long-running agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "credential-lifecycle": {
+   "name": "Credential lifecycle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation-token": {
+   "name": "Delegation token",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proactive-refresh": {
+   "name": "Proactive refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-state-check": {
+   "name": "User-state check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mutex": {
+   "name": "Mutex",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distributed-lock": {
+   "name": "Distributed lock",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expires_in": {
+   "name": "expires_in",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-read-before-refresh": {
+   "name": "re-read-before-refresh",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "your-oauth-tokens-expire-mid-task": {
+   "name": "Your OAuth Tokens Expire Mid-Task",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-failure-mode": {
+   "name": "Silent Failure Mode",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proactive-rotates": {
+   "name": "proactive rotates",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reactive-refreshes": {
+   "name": "reactive refreshes",
+   "type": "Method",
+   "aliases": [
+    "Reactive refresh"
+   ],
+   "status": "auto"
+  },
+  "single-use-refresh-tokens": {
+   "name": "single-use refresh tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auth-context-drift": {
+   "name": "auth-context drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oauth-2.1": {
+   "name": "OAuth 2.1",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-authorization-spec": {
+   "name": "MCP authorization spec",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "in-memory-mutex": {
+   "name": "in-memory mutex",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auth-server": {
+   "name": "auth server",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-spec": {
+   "name": "MCP spec",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "get_access_token": {
+   "name": "get_access_token",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pause_task": {
+   "name": "pause_task",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "access-token-lifetime": {
+   "name": "access-token lifetime",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "oauth-integrations": {
+   "name": "OAuth integrations",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -50554,6 +50702,66 @@
    "string": 0.8,
    "cosine": 0.671,
    "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Long-running agents",
+   "b": "long-running harness",
+   "b_id": "long-running-harness",
+   "string": 0.75,
+   "cosine": 0.751,
+   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Delegation token",
+   "b": "delegation chain",
+   "b_id": "delegation-chain",
+   "string": 0.75,
+   "cosine": 0.81,
+   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Proactive refresh",
+   "b": "provider refresh",
+   "b_id": "provider-refresh",
+   "string": 0.788,
+   "cosine": 0.81,
+   "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Silent Failure Mode",
+   "b": "silent failure",
+   "b_id": "silent-failure",
+   "string": 0.848,
+   "cosine": 0.876,
+   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reactive refreshes",
+   "b": "Proactive refresh",
+   "b_id": "proactive-refresh",
+   "string": 0.882,
+   "cosine": 0.844,
+   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "access-token lifetime",
+   "b": "get_access_token",
+   "b_id": "get_access_token",
+   "string": 0.595,
+   "cosine": 0.865,
+   "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

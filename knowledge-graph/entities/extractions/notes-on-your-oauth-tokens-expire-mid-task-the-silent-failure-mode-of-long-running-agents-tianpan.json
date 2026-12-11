@@ -1,0 +1,274 @@
+{
+ "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "32864a18b0c130e1",
+ "extracted_at": "2026-12-11T00:31:23-05:00",
+ "seconds": 926.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 25938,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Silent Failure Mode",
+   "type": "Concept",
+   "quote": "The Silent Failure Mode of Long-Running Agents"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "Notes on: Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co"
+  },
+  {
+   "name": "Your OAuth Tokens Expire Mid-Task",
+   "type": "Paper",
+   "quote": "Notes on: Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co"
+  },
+  {
+   "name": "OAuth",
+   "type": "Tool",
+   "quote": "OAuth was built for a world where the access token outlives the request."
+  },
+  {
+   "name": "Long-running agents",
+   "type": "Concept",
+   "quote": "Long-running agents invert that assumption"
+  },
+  {
+   "name": "refresh patterns",
+   "type": "Method",
+   "quote": "the refresh patterns that work at agent timescales"
+  },
+  {
+   "name": "proactive rotates",
+   "type": "Method",
+   "quote": "proactive rotates before expiry at 70-80% of lifetime"
+  },
+  {
+   "name": "reactive refreshes",
+   "type": "Method",
+   "quote": "reactive refreshes once on a 401"
+  },
+  {
+   "name": "single-use refresh tokens",
+   "type": "Concept",
+   "quote": "the concurrency hazards of single-use refresh tokens"
+  },
+  {
+   "name": "auth-context drift",
+   "type": "Concept",
+   "quote": "the auth-context drift problem where a revoked or offboarded user's grant keeps letting the agent act"
+  },
+  {
+   "name": "OAuth 2.1",
+   "type": "Concept",
+   "quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use."
+  },
+  {
+   "name": "MCP authorization spec",
+   "type": "Concept",
+   "quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use."
+  },
+  {
+   "name": "Proactive refresh",
+   "type": "Method",
+   "quote": "Proactive refresh rotates the access token at 70-80% of its lifetime, driven by the issuer's expires_in."
+  },
+  {
+   "name": "Reactive refresh",
+   "type": "Method",
+   "quote": "Reactive refresh is the safety net for clock skew, propagation lag, and server-side revocation, refreshing once and retrying once on 401."
+  },
+  {
+   "name": "in-memory mutex",
+   "type": "Method",
+   "quote": "an in-memory mutex for single-process runtimes"
+  },
+  {
+   "name": "distributed lock",
+   "type": "Method",
+   "quote": "a distributed lock plus a re-read-before-refresh step"
+  },
+  {
+   "name": "Delegation token",
+   "type": "Concept",
+   "quote": "a delegation token scoped to the minimum needed for the declared task"
+  },
+  {
+   "name": "user-state check",
+   "type": "Method",
+   "quote": "revalidated against a user-state check rather than just token validity"
+  },
+  {
+   "name": "expires_in",
+   "type": "Concept",
+   "quote": "driven by the issuer's expires_in"
+  },
+  {
+   "name": "credential lifecycle",
+   "type": "Concept",
+   "quote": "The credential lifecycle has distinct layer owners."
+  },
+  {
+   "name": "runtime",
+   "type": "Tool",
+   "quote": "The runtime owns the credential: it holds the refresh token"
+  },
+  {
+   "name": "auth server",
+   "type": "Tool",
+   "quote": "The auth server owns the hard guarantees"
+  },
+  {
+   "name": "MCP spec",
+   "type": "Tool",
+   "quote": "as the MCP spec settled on"
+  },
+  {
+   "name": "get_access_token",
+   "type": "Method",
+   "quote": "exposes a get_access_token(principal, scopes) primitive"
+  },
+  {
+   "name": "pause_task",
+   "type": "Method",
+   "quote": "exposes pause_task(reason) for fail-closed user-state failures"
+  },
+  {
+   "name": "access-token lifetime",
+   "type": "Concept",
+   "quote": "Access-token lifetime is a product decision, not a library default."
+  },
+  {
+   "name": "OAuth integrations",
+   "type": "Concept",
+   "quote": "borrowed from short-request OAuth integrations"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Long-running agents",
+   "relation": "contrasts_with",
+   "target": "OAuth",
+   "quote": "OAuth was built for a world where the access token outlives the request. Long-running agents invert that assumption",
+   "verifier": "supported",
+   "verifier_reason": "Long-running agents invert OAuth's token-outlives-request assumption."
+  },
+  {
+   "source": "proactive rotates",
+   "relation": "part_of",
+   "target": "refresh patterns",
+   "quote": "the refresh patterns that work at agent timescales (proactive rotates before expiry at 70-80% of lifetime",
+   "verifier": "supported",
+   "verifier_reason": "Proactive rotation is listed as one of the refresh patterns."
+  },
+  {
+   "source": "reactive refreshes",
+   "relation": "part_of",
+   "target": "refresh patterns",
+   "quote": "the refresh patterns that work at agent timescales (proactive rotates before expiry at 70-80% of lifetime, reactive refreshes once on a 401)",
+   "verifier": "supported",
+   "verifier_reason": "Reactive refresh is listed as one of the refresh patterns."
+  },
+  {
+   "source": "Proactive refresh",
+   "relation": "depends_on",
+   "target": "expires_in",
+   "quote": "Proactive refresh rotates the access token at 70-80% of its lifetime, driven by the issuer's expires_in.",
+   "verifier": "supported",
+   "verifier_reason": "Proactive refresh is driven by the issuer's expires_in."
+  },
+  {
+   "source": "in-memory mutex",
+   "relation": "contrasts_with",
+   "target": "distributed lock",
+   "quote": "The fix is coordination: an in-memory mutex for single-process runtimes, or a distributed lock plus a re-read-before-refresh step inside the lock for multi-process runtimes.",
+   "verifier": "supported",
+   "verifier_reason": "In-memory mutex and distributed lock are presented as alternatives."
+  },
+  {
+   "source": "Delegation token",
+   "relation": "depends_on",
+   "target": "user-state check",
+   "quote": "a delegation token scoped to the minimum needed for the declared task, with lifetime equal to expected duration plus a small buffer, revalidated against a user-state check rather than just token validity.",
+   "verifier": "supported",
+   "verifier_reason": "Delegation token is revalidated against a user-state check."
+  },
+  {
+   "source": "runtime",
+   "relation": "part_of",
+   "target": "credential lifecycle",
+   "quote": "The credential lifecycle has distinct layer owners. The tool wrapper owns nothing about tokens and surfaces 401s as typed errors. The runtime owns the credential",
+   "verifier": "supported",
+   "verifier_reason": "Runtime is a layer owner in the credential lifecycle."
+  },
+  {
+   "source": "access-token lifetime",
+   "relation": "contrasts_with",
+   "target": "OAuth integrations",
+   "quote": "Access-token lifetime is a product decision, not a library default. The default of 60 minutes, borrowed from short-request OAuth integrations, is oversized for a four-minute agent and undersized for a three-hour one.",
+   "verifier": "supported",
+   "verifier_reason": "Access-token lifetime is contrasted with OAuth-integration default."
+  },
+  {
+   "source": "get_access_token",
+   "relation": "part_of",
+   "target": "runtime",
+   "quote": "The runtime owns the credential: it holds the refresh token, the access token, the expiry, and the user-state check, exposes a get_access_token(principal, scopes) primitive",
+   "verifier": "supported",
+   "verifier_reason": "Runtime exposes get_access_token as a primitive."
+  },
+  {
+   "source": "pause_task",
+   "relation": "depends_on",
+   "target": "user-state check",
+   "quote": "the user-state check, exposes a get_access_token(principal, scopes) primitive with proactive rotation and the concurrent-refresh lock, and exposes pause_task(reason) for fail-closed user-state failures",
+   "verifier": "supported",
+   "verifier_reason": "pause_task is exposed for fail-closed user-state failures."
+  },
+  {
+   "source": "user-state check",
+   "relation": "part_of",
+   "target": "runtime",
+   "quote": "The runtime owns the credential: it holds the refresh token, the access token, the expiry, and the user-state check",
+   "verifier": "supported",
+   "verifier_reason": "Runtime holds the user-state check."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 31,
+  "relations": 14
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "runtime",
+   "relation": "uses",
+   "target": "get_access_token",
+   "quote": "The runtime owns the credential: it holds the refresh token, the access token, the expiry, and the user-state check, exposes a get_access_token(principal, scopes) primitive",
+   "verifier": "wrong_type",
+   "verifier_reason": "Runtime exposes get_access_token; it does not use it."
+  },
+  {
+   "source": "runtime",
+   "relation": "uses",
+   "target": "pause_task",
+   "quote": "The runtime owns the credential: it holds the refresh token, the access token, the expiry, and the user-state check, exposes a get_access_token(principal, scopes) primitive with proactive rotation and the concurrent-refresh lock, and exposes pause_task(reason) for fail-closed user-state failures",
+   "verifier": "wrong_type",
+   "verifier_reason": "Runtime exposes pause_task; it does not use it."
+  },
+  {
+   "source": "auth server",
+   "relation": "depends_on",
+   "target": "MCP spec",
+   "quote": "The auth server owns the hard guarantees: short lifetimes (15-60 minutes, as the MCP spec settled on)",
+   "verifier": "co_mention",
+   "verifier_reason": "Auth server lifetimes are described as per MCP spec, not dependency."
+  }
+ ]
+}

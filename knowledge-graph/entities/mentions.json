@@ -2346,7 +2346,7 @@
   "type": "Concept",
   "quote": "A shared ledger and a machine-checkable early warning stop runaway fan-out spend before the cap fires.",
   "id": "shared-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
@@ -2355,7 +2355,7 @@
   "type": "Concept",
   "quote": "The early warning is not total tokens but tokens per successful business event: a normal 9,000-token invoice suddenly costing 90,000 should page a human before the provider bill catches up.",
   "id": "early-warning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
@@ -2364,7 +2364,7 @@
   "type": "Concept",
   "quote": "The early warning and the shared ledger catch the workflow before it spends; the atomic reservation keeps the spend honest once it starts.",
   "id": "atomic-reservation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
@@ -2373,7 +2373,7 @@
   "type": "Concept",
   "quote": "The early warning is not total tokens but tokens per successful business event: a normal 9,000-token invoice suddenly costing 90,000 should page a human before the provider bill catches up.",
   "id": "tokens-per-successful-business-event",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
@@ -2382,7 +2382,7 @@
   "type": "Concept",
   "quote": "Provider budgets alone are worse than either, because they are soft thresholds that keep accepting requests after the limit, an outer fence rather than a kill switch.",
   "id": "provider-budgets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
@@ -2391,7 +2391,7 @@
   "type": "Concept",
   "quote": "The accounting discipline underneath that warning comes from the reserve-before-spend evergreen, which reserves tokens before the call and reconciles actual usage after the response.",
   "id": "reserve-before-you-spend",
-  "how": "auto-merge string=0.91 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
@@ -20187,6 +20187,114 @@
   "how": "alias"
  },
  {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "Long-running agents",
+  "type": "Concept",
+  "quote": "Long-running agents need a credential lifecycle of their own: a delegation token scoped to the declared task, proactive rotation, a concurrent-refresh lock, and a fail-closed user-state check that pauses the task and escalates to a human.",
+  "id": "long-running-agents",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "Credential lifecycle",
+  "type": "Concept",
+  "quote": "Long-running agents need a credential lifecycle of their own: a delegation token scoped to the declared task, proactive rotation, a concurrent-refresh lock, and a fail-closed user-state check that pauses the task and escalates to a human.",
+  "id": "credential-lifecycle",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "OAuth",
+  "type": "Tool",
+  "quote": "OAuth was built for a world where the access token outlives the request. Long-running agents invert that assumption",
+  "id": "oauth",
+  "how": "alias"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "Delegation token",
+  "type": "Concept",
+  "quote": "The fix is a delegation token scoped to the declared task, with lifetime equal to expected duration plus a small buffer, gated on a user-state check that fails closed into pause and human escalation.",
+  "id": "delegation-token",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "Proactive refresh",
+  "type": "Method",
+  "quote": "Proactive refresh at 70-80% of token lifetime, driven by the issuer's expires_in, prevents most mid-task 401s; reactive refresh fires exactly once on a 401 as the safety net for clock skew, propagation lag, and server-side revocation.",
+  "id": "proactive-refresh",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "User-state check",
+  "type": "Concept",
+  "quote": "The fix is a delegation token scoped to the declared task, with lifetime equal to expected duration plus a small buffer, gated on a user-state check that fails closed into pause and human escalation.",
+  "id": "user-state-check",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "Mutex",
+  "type": "Method",
+  "quote": "The fix is a mutex for single-process runtimes and a distributed lock with a re-read-before-refresh step for multi-process ones.",
+  "id": "mutex",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "Distributed lock",
+  "type": "Method",
+  "quote": "The fix is a mutex for single-process runtimes and a distributed lock with a re-read-before-refresh step for multi-process ones.",
+  "id": "distributed-lock",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "expires_in",
+  "type": "Concept",
+  "quote": "Proactive refresh at 70-80% of token lifetime, driven by the issuer's expires_in, prevents most mid-task 401s; reactive refresh fires exactly once on a 401 as the safety net for clock skew, propagation lag, and server-side revocation.",
+  "id": "expires_in",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "re-read-before-refresh",
+  "type": "Method",
+  "quote": "The fix is a mutex for single-process runtimes and a distributed lock with a re-read-before-refresh step for multi-process ones.",
+  "id": "re-read-before-refresh",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "Your OAuth Tokens Expire Mid-Task",
+  "type": "Paper",
+  "quote": "Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+  "id": "your-oauth-tokens-expire-mid-task",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+  "kind": "evergreen",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
   "note": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
   "kind": "evergreen",
   "surface": "re-represented tasks",
@@ -25161,7 +25269,7 @@
   "type": "Concept",
   "quote": "agent API cost failures are loops, not oversized prompts",
   "id": "agent-api-cost-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
@@ -25179,7 +25287,7 @@
   "type": "Concept",
   "quote": "Context inflation hides in convenience APIs.",
   "id": "context-inflation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
@@ -25188,7 +25296,7 @@
   "type": "Concept",
   "quote": "Fan-out needs one ledger per root request.",
   "id": "fan-out",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
@@ -25206,7 +25314,7 @@
   "type": "Concept",
   "quote": "If an invoice-classification agent normally spends 9,000 tokens per accepted invoice and suddenly spends 90,000",
   "id": "invoice-classification-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
@@ -25233,7 +25341,7 @@
   "type": "Tool",
   "quote": "OpenAI project budgets are soft thresholds and requests continue after the limit",
   "id": "openai-project-budgets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
@@ -25242,7 +25350,7 @@
   "type": "Method",
   "quote": "The fix is hard runtime limits, a shared root-request ledger, and machine-checkable warning signals",
   "id": "hard-runtime-limits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
@@ -66517,6 +66625,249 @@
   "quote": "refusing silent latest aliases",
   "id": "silent-latest-aliases",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "Silent Failure Mode",
+  "type": "Concept",
+  "quote": "The Silent Failure Mode of Long-Running Agents",
+  "id": "silent-failure-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "Notes on: Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "Your OAuth Tokens Expire Mid-Task",
+  "type": "Paper",
+  "quote": "Notes on: Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+  "id": "your-oauth-tokens-expire-mid-task",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "OAuth",
+  "type": "Tool",
+  "quote": "OAuth was built for a world where the access token outlives the request.",
+  "id": "oauth",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "Long-running agents",
+  "type": "Concept",
+  "quote": "Long-running agents invert that assumption",
+  "id": "long-running-agents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "refresh patterns",
+  "type": "Method",
+  "quote": "the refresh patterns that work at agent timescales",
+  "id": "refresh",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "proactive rotates",
+  "type": "Method",
+  "quote": "proactive rotates before expiry at 70-80% of lifetime",
+  "id": "proactive-rotates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "reactive refreshes",
+  "type": "Method",
+  "quote": "reactive refreshes once on a 401",
+  "id": "reactive-refreshes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "single-use refresh tokens",
+  "type": "Concept",
+  "quote": "the concurrency hazards of single-use refresh tokens",
+  "id": "single-use-refresh-tokens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "auth-context drift",
+  "type": "Concept",
+  "quote": "the auth-context drift problem where a revoked or offboarded user's grant keeps letting the agent act",
+  "id": "auth-context-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "OAuth 2.1",
+  "type": "Concept",
+  "quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use.",
+  "id": "oauth-2.1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "MCP authorization spec",
+  "type": "Concept",
+  "quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use.",
+  "id": "mcp-authorization-spec",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "Proactive refresh",
+  "type": "Method",
+  "quote": "Proactive refresh rotates the access token at 70-80% of its lifetime, driven by the issuer's expires_in.",
+  "id": "proactive-refresh",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "Reactive refresh",
+  "type": "Method",
+  "quote": "Reactive refresh is the safety net for clock skew, propagation lag, and server-side revocation, refreshing once and retrying once on 401.",
+  "id": "reactive-refreshes",
+  "how": "auto-merge string=0.97 cos=0.96"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "in-memory mutex",
+  "type": "Method",
+  "quote": "an in-memory mutex for single-process runtimes",
+  "id": "in-memory-mutex",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "distributed lock",
+  "type": "Method",
+  "quote": "a distributed lock plus a re-read-before-refresh step",
+  "id": "distributed-lock",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "Delegation token",
+  "type": "Concept",
+  "quote": "a delegation token scoped to the minimum needed for the declared task",
+  "id": "delegation-token",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "user-state check",
+  "type": "Method",
+  "quote": "revalidated against a user-state check rather than just token validity",
+  "id": "user-state-check",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "expires_in",
+  "type": "Concept",
+  "quote": "driven by the issuer's expires_in",
+  "id": "expires_in",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "credential lifecycle",
+  "type": "Concept",
+  "quote": "The credential lifecycle has distinct layer owners.",
+  "id": "credential-lifecycle",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "runtime",
+  "type": "Tool",
+  "quote": "The runtime owns the credential: it holds the refresh token",
+  "id": "runtime",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "auth server",
+  "type": "Tool",
+  "quote": "The auth server owns the hard guarantees",
+  "id": "auth-server",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "MCP spec",
+  "type": "Tool",
+  "quote": "as the MCP spec settled on",
+  "id": "mcp-spec",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "get_access_token",
+  "type": "Method",
+  "quote": "exposes a get_access_token(principal, scopes) primitive",
+  "id": "get_access_token",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "pause_task",
+  "type": "Method",
+  "quote": "exposes pause_task(reason) for fail-closed user-state failures",
+  "id": "pause_task",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "access-token lifetime",
+  "type": "Concept",
+  "quote": "Access-token lifetime is a product decision, not a library default.",
+  "id": "access-token-lifetime",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+  "kind": "source-note",
+  "surface": "OAuth integrations",
+  "type": "Concept",
+  "quote": "borrowed from short-request OAuth integrations",
+  "id": "oauth-integrations",
+  "how": "new"
  },
  {
   "note": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical",
