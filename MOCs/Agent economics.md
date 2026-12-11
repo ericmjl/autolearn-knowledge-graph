@@ -20,6 +20,7 @@
 - [[notes-on-harness-affects-cost-more-than-correctness|Harness affects cost more than correctness]]
 - [[notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by|My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps — Enforced by Hooks, Not Dashboards]]
 - [[notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering|Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering]]
+- [[notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets|AI Agent API Cost Horror Story 2026: How Runaway Agents Burn Token Budgets]]
 
 ## Notes
 
@@ -44,6 +45,7 @@
 - [[compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers|Compaction keeps stable state cached at both the serving and harness layers]]
 - [[semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work|Semantic compaction boundaries move the trigger from the counter into the work]]
 - [[atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact|Atomic reserve-before-spend keeps fan-out agent budgets intact]]
+- [[a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires|A shared ledger and early warning signals stop fan-out spend before the cap fires]]
 
 ## Open questions
 

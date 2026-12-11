@@ -24984,6 +24984,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change.md"
+    },
+    {
+      "id": "raw-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "type": "RawArticle",
+      "label": "AI Agent API Cost Horror Story 2026: How Runaway Agents Burn Token Budgets",
+      "title": "AI Agent API Cost Horror Story 2026: How Runaway Agents Burn Token Budgets",
+      "url": "https://baeseokjae.github.io/posts/ai-agent-api-cost-horror-story-2026/",
+      "hash_sha256": "d909a2ddb75c4010",
+      "fetched_at": "2026-12-11T04:02:14Z",
+      "fetch_status": "ok",
+      "domain": "baeseokjae.github.io",
+      "path": "raw/ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets.md",
+      "created_at": "2026-12-11T04:12:49Z"
+    },
+    {
+      "id": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent API Cost Horror Story 2026: How Runaway Agents Burn Token Budgets",
+      "title": "Notes on: AI Agent API Cost Horror Story 2026: How Runaway Agents Burn Token Budgets",
+      "raw": "ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "url": "https://baeseokjae.github.io/posts/ai-agent-api-cost-horror-story-2026/",
+      "created_at": "2026-12-11T04:02:46Z",
+      "updated_at": "2026-12-11T04:02:46Z",
+      "path": "source-notes/notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets.md"
+    },
+    {
+      "id": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "type": "EvergreenNote",
+      "label": "A shared ledger and early warning signals stop fan-out spend before the cap fires",
+      "title": "A shared ledger and early warning signals stop fan-out spend before the cap fires",
+      "slug": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "inputs": [
+        "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+        "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact"
+      ],
+      "provenance_urls": [
+        "https://baeseokjae.github.io/posts/ai-agent-api-cost-horror-story-2026/",
+        "https://www.ketankhairnar.com/deep-dives/production-agents/04_cost_control_token_budgets/",
+        "https://lenvanderhof.com/en/blog/agent-runtime-budget/",
+        "https://arxiv.org/html/2604.22750v3",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-11T04:09:39Z",
+      "updated_at": "2026-12-11T04:09:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires.md"
     }
   ],
   "edges": [
@@ -37283,6 +37332,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "target": "raw-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
       "target": "raw-ai-agent-evaluations-task-suites-and-pass-criteria"
     },
@@ -39736,6 +39790,16 @@
       "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
       "why": "A\u2019s live-traffic shadow set and calendar-blindness argument independently evidence B\u2019s claim that calendar re-checks are inadequate and trigger-based re-audits are needed.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "target": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "target": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact"
     },
     {
       "type": "SYNTHESIZES",
@@ -45693,6 +45757,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
