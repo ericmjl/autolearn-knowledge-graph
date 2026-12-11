@@ -83,6 +83,13 @@
   "publication": "Fde10X",
   "date": "2026-05-07"
  },
+ "agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls": {
+  "title": "Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+  "url": "https://it-blue.com/blog/agent-evals-in-ci",
+  "authors": "",
+  "publication": "Blue IT Systems GmbH",
+  "date": "2026-02-26"
+ },
  "agent-evaluation-readiness-checklist": {
   "title": "Agent Evaluation Readiness Checklist",
   "url": "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
