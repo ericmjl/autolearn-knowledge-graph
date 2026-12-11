@@ -25641,6 +25641,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings.md"
+    },
+    {
+      "id": "raw-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+      "type": "RawArticle",
+      "label": "How to build fast, efficient monitors for AI models using probes",
+      "title": "How to build fast, efficient monitors for AI models using probes",
+      "url": "https://www.goodfire.com/blog/probe-monitors-101",
+      "hash_sha256": "c9051700685bdf0c",
+      "fetched_at": "2026-12-11T16:02:20Z",
+      "fetch_status": "ok",
+      "domain": "www.goodfire.com",
+      "path": "raw/how-to-build-fast-efficient-monitors-for-ai-models-using-probes.md",
+      "created_at": "2026-12-11T16:16:10Z"
+    },
+    {
+      "id": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+      "type": "SourceNote",
+      "label": "Notes on: How to build fast, efficient monitors for AI models using probes",
+      "title": "Notes on: How to build fast, efficient monitors for AI models using probes",
+      "raw": "how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+      "url": "https://www.goodfire.com/blog/probe-monitors-101",
+      "created_at": "2026-12-11T16:03:32Z",
+      "updated_at": "2026-12-11T16:03:32Z",
+      "path": "source-notes/notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes.md"
+    },
+    {
+      "id": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+      "type": "EvergreenNote",
+      "label": "Probes read the reasoning boundary to fire before the tool call",
+      "title": "Probes read the reasoning boundary to fire before the tool call",
+      "slug": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+      "inputs": [
+        "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+        "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action"
+      ],
+      "provenance_urls": [
+        "https://www.goodfire.com/blog/probe-monitors-101",
+        "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-11T16:12:48Z",
+      "updated_at": "2026-12-11T16:12:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/probes-read-the-reasoning-boundary-to-fire-before-the-tool-call.md"
     }
   ],
   "edges": [
@@ -38275,6 +38328,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -39198,6 +39286,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
       "target": "raw-how-to-build-and-maintain-an-agentic-evaluation"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+      "target": "raw-how-to-build-fast-efficient-monitors-for-ai-models-using-probes"
     },
     {
       "type": "SUMMARIZES",
@@ -44883,6 +44976,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+      "target": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+      "target": "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "product-specific-evals-beat-generic-benchmarks",
       "target": "notes-on-your-ai-product-needs-evals-hamel-husain"
     },
@@ -47044,36 +47147,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
-      "target": "reasoning-tokens",
+      "source": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+      "target": "chain-of-thought",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "source": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
-      "target": "every-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
-      "target": "benchmark-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
-      "target": "tool-calls",
+      "source": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+      "target": "tool-results",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

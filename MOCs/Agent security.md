@@ -162,6 +162,7 @@
 - [[activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss|Activation patterns expose RAG poisoning that retrieval filters miss]]
 - [[sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed|Sealed holdouts stay honest only while every adaptation channel stays sealed]]
 - [[stored-reasoning-traces-are-secret-bearing-artifacts|Stored reasoning traces are secret-bearing artifacts]]
+- [[probes-read-the-reasoning-boundary-to-fire-before-the-tool-call|Probes read the reasoning boundary to fire before the tool call]]
 
 ## Open questions
 
