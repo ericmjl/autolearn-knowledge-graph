@@ -200,6 +200,7 @@
 - [[notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly|Drift Detection — Covariate Drift Cost a Fraud Model Dearly]]
 - [[notes-on-verifiers-tests-critics-and-outcome-checks-ai-info|Verifiers, Tests, Critics, and Outcome Checks | AI.info]]
 - [[notes-on-the-llm-test-pyramid-testenigma|The LLM Test Pyramid | TestEnigma]]
+- [[notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression|LLM-as-a-Judge Drift: How to Tell It From a Real Regression]]
 
 ## Notes
 
@@ -420,6 +421,7 @@
 - [[severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue|Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue]]
 - [[same-model-verification-inherits-the-agent-s-blind-spots|Same-model verification inherits the agent's blind spots]]
 - [[each-test-scope-gets-its-own-eval-layer-at-its-own-cadence|Each test scope gets its own eval layer at its own cadence]]
+- [[an-unattributed-judge-score-change-stays-out-of-the-release-decision|An unattributed judge score change stays out of the release decision]]
 
 ## Open questions
 

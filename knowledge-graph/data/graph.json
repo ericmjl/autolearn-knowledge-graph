@@ -26005,6 +26005,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/each-test-scope-gets-its-own-eval-layer-at-its-own-cadence.md"
+    },
+    {
+      "id": "raw-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+      "type": "RawArticle",
+      "label": "LLM-as-a-Judge Drift: How to Tell It From a Real Regression",
+      "title": "LLM-as-a-Judge Drift: How to Tell It From a Real Regression",
+      "url": "https://www.aifreeapi.com/en/posts/llm-judge-drift-calibration",
+      "hash_sha256": "c9ecd6c3453b8b21",
+      "fetched_at": "2026-12-11T23:04:22Z",
+      "fetch_status": "ok",
+      "domain": "www.aifreeapi.com",
+      "path": "raw/llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression.md",
+      "created_at": "2026-12-11T23:19:54Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-Judge Drift: How to Tell It From a Real Regression",
+      "title": "Notes on: LLM-as-a-Judge Drift: How to Tell It From a Real Regression",
+      "raw": "llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+      "url": "https://www.aifreeapi.com/en/posts/llm-judge-drift-calibration",
+      "created_at": "2026-12-11T23:05:50Z",
+      "updated_at": "2026-12-11T23:05:50Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression.md"
+    },
+    {
+      "id": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+      "type": "EvergreenNote",
+      "label": "An unattributed judge score change stays out of the release decision",
+      "title": "An unattributed judge score change stays out of the release decision",
+      "slug": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+      "inputs": [
+        "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+        "high-abstention-means-the-holdout-is-not-certifying-the-judge"
+      ],
+      "provenance_urls": [
+        "https://www.aifreeapi.com/en/posts/llm-judge-drift-calibration",
+        "https://arxiv.org/html/2609.12191v1",
+        "https://arxiv.org/html/2611.09291v1",
+        "https://mlflow.org/articles/llm-judge-calibration/",
+        "https://hamel.dev/blog/posts/decision-model-evals/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-11T23:16:30Z",
+      "updated_at": "2026-12-11T23:16:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-unattributed-judge-score-change-stays-out-of-the-release-decision.md"
     }
   ],
   "edges": [
@@ -38737,6 +38787,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-test-pyramid-testenigma",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-test-pyramid-testenigma",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-test-pyramid-testenigma",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -39860,6 +39945,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-a-judge-consistency-is-not-validity",
       "target": "raw-llm-as-a-judge-consistency-is-not-validity"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+      "target": "raw-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
     },
     {
       "type": "SUMMARIZES",
@@ -42041,6 +42131,16 @@
       "type": "SYNTHESIZES",
       "source": "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
       "target": "reasoning-safeguards-are-per-call-boundary-checks-not-class-level-invariants"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+      "target": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+      "target": "high-abstention-means-the-holdout-is-not-certifying-the-judge"
     },
     {
       "type": "SYNTHESIZES",
@@ -47616,36 +47716,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-llm-test-pyramid-testenigma",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-llm-test-pyramid-testenigma",
-      "target": "unit-tests",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-llm-test-pyramid-testenigma",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
-      "target": "unit-tests",
+      "source": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
