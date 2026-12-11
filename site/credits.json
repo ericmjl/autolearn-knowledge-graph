@@ -1273,6 +1273,13 @@
   "publication": "Arize AI",
   "date": "2026-09-10"
  },
+ "how-to-build-and-maintain-an-agentic-evaluation": {
+  "title": "How to build and maintain an agentic evaluation",
+  "url": "https://huggingface.co/blog/agentic-evals",
+  "authors": "Avijit Ghosh, Ben Burtenshaw, Irene Solaiman",
+  "publication": "Huggingface",
+  "date": "2026-11-23"
+ },
  "how-to-build-multi-agent-systems-with-claude-code": {
   "title": "How to Build Multi-Agent Systems with Claude Code",
   "url": "https://brycewatson.com/blog/15-multi-agent-guidelines/",
