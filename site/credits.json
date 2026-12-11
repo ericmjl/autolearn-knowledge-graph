@@ -1826,6 +1826,13 @@
   "publication": "Orzed",
   "date": "2026-04-18"
  },
+ "multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy": {
+  "title": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy",
+  "url": "https://groundy.com/articles/multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons/",
+  "authors": "Berry Mingus",
+  "publication": "Groundy",
+  "date": "2026-08-20"
+ },
  "multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they": {
   "title": "Multi-Agent Simulation: How to Test Complex Agentic Workflows in a Sandbox Before They Touch Production",
   "url": "https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox",
