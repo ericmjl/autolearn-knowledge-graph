@@ -1,0 +1,284 @@
+{
+ "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "ac7c6047207bb99d",
+ "extracted_at": "2026-12-11T03:29:31-05:00",
+ "seconds": 724.9,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 13453,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "DemoEvolve",
+   "type": "Paper",
+   "quote": "Notes on: DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback"
+  },
+  {
+   "name": "Self-rollout evolution",
+   "type": "Method",
+   "quote": "Self-rollout evolution is sufficient when failures are locally attributable, but becomes unreliable in long-horizon settings where terminal rewards are sparse and high-variance"
+  },
+  {
+   "name": "demonstration-guided evolution",
+   "type": "Method",
+   "quote": "demonstration-guided evolution produces the most consistent held-out gains"
+  },
+  {
+   "name": "human trajectories",
+   "type": "Concept",
+   "quote": "The authors use human trajectories collected in the same observation-action format as agent rollouts"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Tool",
+   "quote": "a Meta-Harness candidate favored on development seeds proved inert when the rendered model requests were audited (517 requests, zero hook strings)"
+  },
+  {
+   "name": "Balatro",
+   "type": "Dataset",
+   "quote": "Balatro mean capped final-round progress 16.83 to 20.00"
+  },
+  {
+   "name": "Slay the Spire 2",
+   "type": "Dataset",
+   "quote": "Slay the Spire 2 mean floor reached 18.17 to 28.83"
+  },
+  {
+   "name": "seed-stratified exact permutation tests",
+   "type": "Method",
+   "quote": "statistically confirmed by seed-stratified exact permutation tests with Holm correction"
+  },
+  {
+   "name": "self-generated rollouts",
+   "type": "Method",
+   "quote": "self-generated rollouts improve held-out performance in all six comparisons"
+  },
+  {
+   "name": "Episode-level and segment-level summary baselines",
+   "type": "Method",
+   "quote": "Episode-level and segment-level summary baselines (nine demonstrations, 3,080 decisions) match or underperform the base harness on held-out seeds"
+  },
+  {
+   "name": "TextArena Liar's Dice",
+   "type": "Dataset",
+   "quote": "In the TextArena Liar's Dice positive control, self-generated rollouts improve held-out performance in all six comparisons"
+  },
+  {
+   "name": "task-balanced macro reward",
+   "type": "Metric",
+   "quote": "with the task-balanced macro reward rising from 0.392 to 0.800"
+  },
+  {
+   "name": "mean capped final-round progress",
+   "type": "Metric",
+   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro"
+  },
+  {
+   "name": "mean floor reached",
+   "type": "Metric",
+   "quote": "mean floor reached from 18.17 to 28.83 in Slay the Spire 2"
+  },
+  {
+   "name": "base harnesses",
+   "type": "Method",
+   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro (p_Holm = .023) and mean floor reached from 18.17 to 28.83 in Slay the Spire 2 (p_Holm < .001) over base harnesses"
+  },
+  {
+   "name": "STS2",
+   "type": "Dataset",
+   "quote": "STS2 follows the same 60/40 split"
+  },
+  {
+   "name": "held-out seeds",
+   "type": "Concept",
+   "quote": "The protocol reserves held-out seeds and multi-rollout final evaluation."
+  },
+  {
+   "name": "multi-rollout final evaluation",
+   "type": "Concept",
+   "quote": "The protocol reserves held-out seeds and multi-rollout final evaluation."
+  },
+  {
+   "name": "rollout variance",
+   "type": "Concept",
+   "quote": "ordinary rollout variance makes its score appear better than the reference"
+  },
+  {
+   "name": "inert edit",
+   "type": "Concept",
+   "quote": "an inert edit can be selected"
+  },
+  {
+   "name": "rendered execution path",
+   "type": "Concept",
+   "quote": "audit the rendered execution path"
+  },
+  {
+   "name": "Source-level diffs",
+   "type": "Concept",
+   "quote": "Source-level diffs are insufficient"
+  },
+  {
+   "name": "60/40 split",
+   "type": "Concept",
+   "quote": "STS2 follows the same 60/40 split"
+  }
+ ],
+ "relations": [
+  {
+   "source": "demonstration-guided evolution",
+   "relation": "uses",
+   "target": "human trajectories",
+   "quote": "The authors use human trajectories collected in the same observation-action format as agent rollouts to give the coding proposer aligned state-action-outcome evidence, and show that demonstration-guided evolution produces the most consistent held-out gains",
+   "verifier": "supported",
+   "verifier_reason": "Quote says authors use human trajectories for the coding proposer in demonstration-guided evolution.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "demonstration-guided evolution",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "quote": "demonstration-guided evolution produces the most consistent held-out gains (Balatro mean capped final-round progress 16.83 to 20.00; Slay the Spire 2 mean floor reached 18.17 to 28.83)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports demonstration-guided evolution gains in Balatro."
+  },
+  {
+   "source": "demonstration-guided evolution",
+   "relation": "evaluated_on",
+   "target": "Slay the Spire 2",
+   "quote": "demonstration-guided evolution produces the most consistent held-out gains (Balatro mean capped final-round progress 16.83 to 20.00; Slay the Spire 2 mean floor reached 18.17 to 28.83)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports demonstration-guided evolution gains in Slay the Spire 2."
+  },
+  {
+   "source": "self-generated rollouts",
+   "relation": "evaluated_on",
+   "target": "TextArena Liar's Dice",
+   "quote": "In the TextArena Liar's Dice positive control, self-generated rollouts improve held-out performance in all six comparisons",
+   "verifier": "supported",
+   "verifier_reason": "Quote places self-generated rollouts in TextArena Liar's Dice positive control."
+  },
+  {
+   "source": "self-generated rollouts",
+   "relation": "measured_by",
+   "target": "task-balanced macro reward",
+   "quote": "self-generated rollouts improve held-out performance in all six comparisons, with the task-balanced macro reward rising from 0.392 to 0.800",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports task-balanced macro reward rising for self-generated rollouts."
+  },
+  {
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "quote": "In Balatro, Meta-Harness improves on development seeds but does not transfer to held-out seeds",
+   "verifier": "supported",
+   "verifier_reason": "Quote evaluates Meta-Harness in Balatro (development vs held-out seeds)."
+  },
+  {
+   "source": "DemoEvolve",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DemoEvolve improvement in Balatro."
+  },
+  {
+   "source": "DemoEvolve",
+   "relation": "evaluated_on",
+   "target": "Slay the Spire 2",
+   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro (p_Holm = .023) and mean floor reached from 18.17 to 28.83 in Slay the Spire 2",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DemoEvolve improvement in Slay the Spire 2."
+  },
+  {
+   "source": "DemoEvolve",
+   "relation": "measured_by",
+   "target": "mean capped final-round progress",
+   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DemoEvolve on mean capped final-round progress."
+  },
+  {
+   "source": "DemoEvolve",
+   "relation": "measured_by",
+   "target": "mean floor reached",
+   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro (p_Holm = .023) and mean floor reached from 18.17 to 28.83 in Slay the Spire 2",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DemoEvolve on mean floor reached."
+  },
+  {
+   "source": "DemoEvolve",
+   "relation": "contrasts_with",
+   "target": "Episode-level and segment-level summary baselines",
+   "quote": "Episode-level and segment-level summary baselines (nine demonstrations, 3,080 decisions) match or underperform the base harness on held-out seeds, while DemoEvolve remains strongest",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets DemoEvolve against episode/segment-level summary baselines."
+  },
+  {
+   "source": "DemoEvolve",
+   "relation": "improves_on",
+   "target": "base harnesses",
+   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro (p_Holm = .023) and mean floor reached from 18.17 to 28.83 in Slay the Spire 2 (p_Holm < .001) over base harnesses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DemoEvolve improves over base harnesses."
+  },
+  {
+   "source": "Source-level diffs",
+   "relation": "contrasts_with",
+   "target": "rendered execution path",
+   "quote": "Source-level diffs are insufficient; audit the rendered execution path.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts source-level diffs with rendered execution path."
+  },
+  {
+   "source": "Balatro",
+   "relation": "uses",
+   "target": "held-out seeds",
+   "quote": "Balatro uses three development seeds (AAAAAAA-EEEEEEE abbreviated A/B/C) and two held-out seeds (D/E)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Balatro uses held-out seeds.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "STS2",
+   "relation": "uses",
+   "target": "60/40 split",
+   "quote": "STS2 follows the same 60/40 split",
+   "verifier": "supported",
+   "verifier_reason": "Quote states STS2 follows the same 60/40 split.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 29,
+  "relations": 17
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "held-out seeds",
+   "relation": "part_of",
+   "target": "multi-rollout final evaluation",
+   "quote": "The protocol reserves held-out seeds and multi-rollout final evaluation.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions held-out seeds and multi-rollout final evaluation together, no part_of relation."
+  },
+  {
+   "source": "inert edit",
+   "relation": "depends_on",
+   "target": "rollout variance",
+   "quote": "an inert edit can be selected when ordinary rollout variance makes its score appear better than the reference",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links inert edit selection to rollout variance, not a depends_on relation."
+  }
+ ]
+}

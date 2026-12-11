@@ -33444,6 +33444,213 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "DemoEvolve",
+  "type": "Paper",
+  "quote": "Notes on: DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback",
+  "id": "demoevolve",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "Self-rollout evolution",
+  "type": "Method",
+  "quote": "Self-rollout evolution is sufficient when failures are locally attributable, but becomes unreliable in long-horizon settings where terminal rewards are sparse and high-variance",
+  "id": "self-rollout-evolution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "demonstration-guided evolution",
+  "type": "Method",
+  "quote": "demonstration-guided evolution produces the most consistent held-out gains",
+  "id": "demonstration-guided-evolution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "human trajectories",
+  "type": "Concept",
+  "quote": "The authors use human trajectories collected in the same observation-action format as agent rollouts",
+  "id": "human-trajectories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "Meta-Harness",
+  "type": "Tool",
+  "quote": "a Meta-Harness candidate favored on development seeds proved inert when the rendered model requests were audited (517 requests, zero hook strings)",
+  "id": "meta-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "Balatro",
+  "type": "Dataset",
+  "quote": "Balatro mean capped final-round progress 16.83 to 20.00",
+  "id": "balatro",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "Slay the Spire 2",
+  "type": "Dataset",
+  "quote": "Slay the Spire 2 mean floor reached 18.17 to 28.83",
+  "id": "slay-the-spire-2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "seed-stratified exact permutation tests",
+  "type": "Method",
+  "quote": "statistically confirmed by seed-stratified exact permutation tests with Holm correction",
+  "id": "seed-stratified-exact-permutation-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "self-generated rollouts",
+  "type": "Method",
+  "quote": "self-generated rollouts improve held-out performance in all six comparisons",
+  "id": "self-generated-rollouts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "Episode-level and segment-level summary baselines",
+  "type": "Method",
+  "quote": "Episode-level and segment-level summary baselines (nine demonstrations, 3,080 decisions) match or underperform the base harness on held-out seeds",
+  "id": "episode-level-and-segment-level-summary-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "TextArena Liar's Dice",
+  "type": "Dataset",
+  "quote": "In the TextArena Liar's Dice positive control, self-generated rollouts improve held-out performance in all six comparisons",
+  "id": "textarena-liar-s-dice",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "task-balanced macro reward",
+  "type": "Metric",
+  "quote": "with the task-balanced macro reward rising from 0.392 to 0.800",
+  "id": "task-balanced-macro-reward",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "mean capped final-round progress",
+  "type": "Metric",
+  "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro",
+  "id": "mean-capped-final-round-progress",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "mean floor reached",
+  "type": "Metric",
+  "quote": "mean floor reached from 18.17 to 28.83 in Slay the Spire 2",
+  "id": "mean-floor-reached",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "base harnesses",
+  "type": "Method",
+  "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro (p_Holm = .023) and mean floor reached from 18.17 to 28.83 in Slay the Spire 2 (p_Holm < .001) over base harnesses",
+  "id": "base-harnesses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "STS2",
+  "type": "Dataset",
+  "quote": "STS2 follows the same 60/40 split",
+  "id": "sts2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "held-out seeds",
+  "type": "Concept",
+  "quote": "The protocol reserves held-out seeds and multi-rollout final evaluation.",
+  "id": "held-out-seeds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "multi-rollout final evaluation",
+  "type": "Concept",
+  "quote": "The protocol reserves held-out seeds and multi-rollout final evaluation.",
+  "id": "multi-rollout-final-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "rollout variance",
+  "type": "Concept",
+  "quote": "ordinary rollout variance makes its score appear better than the reference",
+  "id": "rollout-variance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "inert edit",
+  "type": "Concept",
+  "quote": "an inert edit can be selected",
+  "id": "inert-edit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "rendered execution path",
+  "type": "Concept",
+  "quote": "audit the rendered execution path",
+  "id": "rendered-execution-path",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "Source-level diffs",
+  "type": "Concept",
+  "quote": "Source-level diffs are insufficient",
+  "id": "source-level-diffs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+  "kind": "source-note",
+  "surface": "60/40 split",
+  "type": "Concept",
+  "quote": "STS2 follows the same 60/40 split",
+  "id": "60-40-split",
+  "how": "new"
+ },
+ {
   "note": "notes-on-demystifying-evals-for-ai-agents",
   "kind": "source-note",
   "surface": "agent evals",
@@ -40407,7 +40614,7 @@
   "type": "Method",
   "quote": "It covers orchestrator-workers architecture",
   "id": "orchestrator-workers-architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
@@ -40443,7 +40650,7 @@
   "type": "Tool",
   "quote": "the Agent tool prompt string is the only channel from parent to subagent",
   "id": "agent-tool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
@@ -40452,7 +40659,7 @@
   "type": "Method",
   "quote": "Filesystem-as-shared-memory with single-owner files.",
   "id": "filesystem-as-shared-memory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
@@ -40461,7 +40668,7 @@
   "type": "Concept",
   "quote": "skills as shared knowledge",
   "id": "skills",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
@@ -76869,6 +77076,96 @@
   "how": "alias"
  },
  {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "sparse-feedback harness search",
+  "type": "Concept",
+  "quote": "A sparse-feedback harness search can hand the winning slot to an inert edit, so a harness gain needs two gates before it counts",
+  "id": "sparse-feedback-harness-search",
+  "how": "new"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "noise-calibrated floor",
+  "type": "Concept",
+  "quote": "a noise-calibrated floor that says the score is real, and a rendered-context audit that says the edit fired",
+  "id": "noise-calibrated-floor",
+  "how": "new"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "rendered-context audit",
+  "type": "Concept",
+  "quote": "a noise-calibrated floor that says the score is real, and a rendered-context audit that says the edit fired",
+  "id": "rendered-context-audit",
+  "how": "new"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "DemoEvolve",
+  "type": "Paper",
+  "quote": "In the DemoEvolve source, Balatro's Meta-Harness candidate favored on three development seeds never produced a rendered request that carried its hook",
+  "id": "demoevolve",
+  "how": "alias"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "Meta-Harness",
+  "type": "Method",
+  "quote": "Balatro's Meta-Harness candidate favored on three development seeds never produced a rendered request that carried its hook",
+  "id": "meta-harness",
+  "how": "alias"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "Balatro",
+  "type": "Dataset",
+  "quote": "Balatro +5.07 rounds, 95% CI [1.60, 8.67]",
+  "id": "balatro",
+  "how": "alias"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "Slay the Spire 2",
+  "type": "Dataset",
+  "quote": "Slay the Spire 2 +10.47 floors, 95% CI [6.53, 14.67]",
+  "id": "slay-the-spire-2",
+  "how": "alias"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "seed-stratified exact permutation tests",
+  "type": "Method",
+  "quote": "seed-stratified exact permutation tests to confirm gains (Balatro +5.07 rounds, 95% CI [1.60, 8.67]; Slay the Spire 2 +10.47 floors, 95% CI [6.53, 14.67])",
+  "id": "seed-stratified-exact-permutation-tests",
+  "how": "alias"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "95% CI",
+  "type": "Metric",
+  "quote": "Balatro +5.07 rounds, 95% CI [1.60, 8.67]",
+  "id": "95-ci",
+  "how": "new"
+ },
+ {
+  "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+  "kind": "evergreen",
+  "surface": "held-out panel",
+  "type": "Concept",
+  "quote": "The source's own protocol pairs the audit with a held-out panel: one rollout per development seed during search, three independent rollouts on every seed for final evaluation",
+  "id": "held-out-panel",
+  "how": "new"
+ },
+ {
   "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
   "kind": "evergreen",
   "surface": "rebuild method",
@@ -77658,7 +77955,7 @@
   "type": "Method",
   "quote": "Subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck",
   "id": "subagent-filesystem-handoffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
@@ -77667,7 +77964,7 @@
   "type": "Concept",
   "quote": "Subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck",
   "id": "orchestrator-bottleneck",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
@@ -77685,7 +77982,7 @@
   "type": "Concept",
   "quote": "Start with one orchestrator session whose logic lives in CLAUDE.md, keep subagent results in single-owner files with timestamps, and send the lead lightweight references rather than full outputs",
   "id": "orchestrator-session",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
@@ -77694,7 +77991,7 @@
   "type": "Method",
   "quote": "keep subagent results in single-owner files with timestamps",
   "id": "single-owner-files",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
@@ -77703,7 +78000,7 @@
   "type": "Concept",
   "quote": "send the lead lightweight references rather than full outputs",
   "id": "lightweight-references",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",

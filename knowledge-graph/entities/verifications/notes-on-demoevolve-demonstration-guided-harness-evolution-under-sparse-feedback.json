@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1774,
+ "completion_tokens": 1945,
+ "reasoning_tokens": 1270,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.3,
+ "completion_tokens_all": 1945,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "demonstration-guided evolution",
+   "relation": "uses",
+   "target": "human trajectories",
+   "verdict": "supported",
+   "reason": "Quote says authors use human trajectories for the coding proposer in demonstration-guided evolution."
+  },
+  {
+   "id": 1,
+   "source": "demonstration-guided evolution",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "verdict": "supported",
+   "reason": "Quote reports demonstration-guided evolution gains in Balatro."
+  },
+  {
+   "id": 2,
+   "source": "demonstration-guided evolution",
+   "relation": "evaluated_on",
+   "target": "Slay the Spire 2",
+   "verdict": "supported",
+   "reason": "Quote reports demonstration-guided evolution gains in Slay the Spire 2."
+  },
+  {
+   "id": 3,
+   "source": "self-generated rollouts",
+   "relation": "evaluated_on",
+   "target": "TextArena Liar's Dice",
+   "verdict": "supported",
+   "reason": "Quote places self-generated rollouts in TextArena Liar's Dice positive control."
+  },
+  {
+   "id": 4,
+   "source": "self-generated rollouts",
+   "relation": "measured_by",
+   "target": "task-balanced macro reward",
+   "verdict": "supported",
+   "reason": "Quote reports task-balanced macro reward rising for self-generated rollouts."
+  },
+  {
+   "id": 5,
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "verdict": "supported",
+   "reason": "Quote evaluates Meta-Harness in Balatro (development vs held-out seeds)."
+  },
+  {
+   "id": 6,
+   "source": "DemoEvolve",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "verdict": "supported",
+   "reason": "Quote reports DemoEvolve improvement in Balatro."
+  },
+  {
+   "id": 7,
+   "source": "DemoEvolve",
+   "relation": "evaluated_on",
+   "target": "Slay the Spire 2",
+   "verdict": "supported",
+   "reason": "Quote reports DemoEvolve improvement in Slay the Spire 2."
+  },
+  {
+   "id": 8,
+   "source": "DemoEvolve",
+   "relation": "measured_by",
+   "target": "mean capped final-round progress",
+   "verdict": "supported",
+   "reason": "Quote reports DemoEvolve on mean capped final-round progress."
+  },
+  {
+   "id": 9,
+   "source": "DemoEvolve",
+   "relation": "measured_by",
+   "target": "mean floor reached",
+   "verdict": "supported",
+   "reason": "Quote reports DemoEvolve on mean floor reached."
+  },
+  {
+   "id": 10,
+   "source": "DemoEvolve",
+   "relation": "contrasts_with",
+   "target": "Episode-level and segment-level summary baselines",
+   "verdict": "supported",
+   "reason": "Quote sets DemoEvolve against episode/segment-level summary baselines."
+  },
+  {
+   "id": 11,
+   "source": "DemoEvolve",
+   "relation": "improves_on",
+   "target": "base harnesses",
+   "verdict": "supported",
+   "reason": "Quote says DemoEvolve improves over base harnesses."
+  },
+  {
+   "id": 12,
+   "source": "Source-level diffs",
+   "relation": "contrasts_with",
+   "target": "rendered execution path",
+   "verdict": "supported",
+   "reason": "Quote contrasts source-level diffs with rendered execution path."
+  },
+  {
+   "id": 13,
+   "source": "Balatro",
+   "relation": "uses",
+   "target": "held-out seeds",
+   "verdict": "supported",
+   "reason": "Quote states Balatro uses held-out seeds."
+  },
+  {
+   "id": 14,
+   "source": "held-out seeds",
+   "relation": "part_of",
+   "target": "multi-rollout final evaluation",
+   "verdict": "co_mention",
+   "reason": "Quote mentions held-out seeds and multi-rollout final evaluation together, no part_of relation."
+  },
+  {
+   "id": 15,
+   "source": "inert edit",
+   "relation": "depends_on",
+   "target": "rollout variance",
+   "verdict": "co_mention",
+   "reason": "Quote links inert edit selection to rollout variance, not a depends_on relation."
+  },
+  {
+   "id": 16,
+   "source": "STS2",
+   "relation": "uses",
+   "target": "60/40 split",
+   "verdict": "supported",
+   "reason": "Quote states STS2 follows the same 60/40 split."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1067,
+ "completion_tokens": 1023,
+ "reasoning_tokens": 809,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.5,
+ "completion_tokens_all": 1023,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "sparse-feedback harness search",
+   "relation": "depends_on",
+   "target": "noise-calibrated floor",
+   "verdict": "supported",
+   "reason": "Quote says a harness gain needs a noise-calibrated floor before it counts."
+  },
+  {
+   "id": 1,
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "verdict": "co_mention",
+   "reason": "Balatro and Meta-Harness candidate are mentioned, but no evaluation relation is asserted."
+  },
+  {
+   "id": 2,
+   "source": "DemoEvolve",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "verdict": "co_mention",
+   "reason": "DemoEvolve and Balatro appear together; no evaluation relation is asserted."
+  },
+  {
+   "id": 3,
+   "source": "Balatro",
+   "relation": "measured_by",
+   "target": "95% CI",
+   "verdict": "supported",
+   "reason": "Quote reports Balatro with a 95% CI."
+  },
+  {
+   "id": 4,
+   "source": "Slay the Spire 2",
+   "relation": "measured_by",
+   "target": "95% CI",
+   "verdict": "supported",
+   "reason": "Quote reports Slay the Spire 2 with a 95% CI."
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0e47abcc1f2bf1bc",
+ "extracted_at": "2026-12-11T03:24:28-05:00",
+ "prompt_tokens": 1534,
+ "completion_tokens": 5867,
+ "reasoning_tokens": 4802,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 425.1,
+ "completion_tokens_all": 17867,
+ "entities": [
+  {
+   "name": "sparse-feedback harness search",
+   "type": "Concept",
+   "quote": "A sparse-feedback harness search can hand the winning slot to an inert edit, so a harness gain needs two gates before it counts"
+  },
+  {
+   "name": "noise-calibrated floor",
+   "type": "Concept",
+   "quote": "a noise-calibrated floor that says the score is real, and a rendered-context audit that says the edit fired"
+  },
+  {
+   "name": "rendered-context audit",
+   "type": "Concept",
+   "quote": "a noise-calibrated floor that says the score is real, and a rendered-context audit that says the edit fired"
+  },
+  {
+   "name": "DemoEvolve",
+   "type": "Paper",
+   "quote": "In the DemoEvolve source, Balatro's Meta-Harness candidate favored on three development seeds never produced a rendered request that carried its hook"
+  },
+  {
+   "name": "Meta-Harness",
+   "type": "Method",
+   "quote": "Balatro's Meta-Harness candidate favored on three development seeds never produced a rendered request that carried its hook"
+  },
+  {
+   "name": "Balatro",
+   "type": "Dataset",
+   "quote": "Balatro +5.07 rounds, 95% CI [1.60, 8.67]"
+  },
+  {
+   "name": "Slay the Spire 2",
+   "type": "Dataset",
+   "quote": "Slay the Spire 2 +10.47 floors, 95% CI [6.53, 14.67]"
+  },
+  {
+   "name": "seed-stratified exact permutation tests",
+   "type": "Method",
+   "quote": "seed-stratified exact permutation tests to confirm gains (Balatro +5.07 rounds, 95% CI [1.60, 8.67]; Slay the Spire 2 +10.47 floors, 95% CI [6.53, 14.67])"
+  },
+  {
+   "name": "95% CI",
+   "type": "Metric",
+   "quote": "Balatro +5.07 rounds, 95% CI [1.60, 8.67]"
+  },
+  {
+   "name": "held-out panel",
+   "type": "Concept",
+   "quote": "The source's own protocol pairs the audit with a held-out panel: one rollout per development seed during search, three independent rollouts on every seed for final evaluation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "sparse-feedback harness search",
+   "relation": "depends_on",
+   "target": "noise-calibrated floor",
+   "quote": "A sparse-feedback harness search can hand the winning slot to an inert edit, so a harness gain needs two gates before it counts: a noise-calibrated floor that says the score is real",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a harness gain needs a noise-calibrated floor before it counts."
+  },
+  {
+   "source": "Balatro",
+   "relation": "measured_by",
+   "target": "95% CI",
+   "quote": "Balatro +5.07 rounds, 95% CI [1.60, 8.67]",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Balatro with a 95% CI."
+  },
+  {
+   "source": "Slay the Spire 2",
+   "relation": "measured_by",
+   "target": "95% CI",
+   "quote": "Slay the Spire 2 +10.47 floors, 95% CI [6.53, 14.67]",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Slay the Spire 2 with a 95% CI."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "sparse-feedback harness search",
+    "relation": "depends_on",
+    "target": "rendered-context audit",
+    "quote": "a noise-calibrated floor that says the score is real, and a rendered-context audit that says the edit fired"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Meta-Harness",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "quote": "Balatro's Meta-Harness candidate favored on three development seeds never produced a rendered request that carried its hook",
+   "verifier": "co_mention",
+   "verifier_reason": "Balatro and Meta-Harness candidate are mentioned, but no evaluation relation is asserted."
+  },
+  {
+   "source": "DemoEvolve",
+   "relation": "evaluated_on",
+   "target": "Balatro",
+   "quote": "In the DemoEvolve source, Balatro's Meta-Harness candidate favored on three development seeds never produced a rendered request that carried its hook",
+   "verifier": "co_mention",
+   "verifier_reason": "DemoEvolve and Balatro appear together; no evaluation relation is asserted."
+  }
+ ]
+}

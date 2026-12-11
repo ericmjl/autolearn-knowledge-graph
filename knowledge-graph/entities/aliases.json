@@ -35114,6 +35114,168 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "demoevolve": {
+   "name": "DemoEvolve",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-rollout-evolution": {
+   "name": "Self-rollout evolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "demonstration-guided-evolution": {
+   "name": "demonstration-guided evolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-trajectories": {
+   "name": "human trajectories",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "balatro": {
+   "name": "Balatro",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slay-the-spire-2": {
+   "name": "Slay the Spire 2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seed-stratified-exact-permutation-tests": {
+   "name": "seed-stratified exact permutation tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-generated-rollouts": {
+   "name": "self-generated rollouts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "episode-level-and-segment-level-summary-baselines": {
+   "name": "Episode-level and segment-level summary baselines",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "textarena-liar-s-dice": {
+   "name": "TextArena Liar's Dice",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-balanced-macro-reward": {
+   "name": "task-balanced macro reward",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-capped-final-round-progress": {
+   "name": "mean capped final-round progress",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean-floor-reached": {
+   "name": "mean floor reached",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "base-harnesses": {
+   "name": "base harnesses",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sts2": {
+   "name": "STS2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-seeds": {
+   "name": "held-out seeds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-rollout-final-evaluation": {
+   "name": "multi-rollout final evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rollout-variance": {
+   "name": "rollout variance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inert-edit": {
+   "name": "inert edit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rendered-execution-path": {
+   "name": "rendered execution path",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-level-diffs": {
+   "name": "Source-level diffs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "60-40-split": {
+   "name": "60/40 split",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sparse-feedback-harness-search": {
+   "name": "sparse-feedback harness search",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "noise-calibrated-floor": {
+   "name": "noise-calibrated floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rendered-context-audit": {
+   "name": "rendered-context audit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "95-ci": {
+   "name": "95% CI",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-panel": {
+   "name": "held-out panel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -50969,6 +51131,76 @@
    "string": 0.78,
    "cosine": 0.808,
    "note": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human trajectories",
+   "b": "benchmark trajectories",
+   "b_id": "benchmark-trajectories",
+   "string": 0.789,
+   "cosine": 0.823,
+   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Balatro",
+   "b": "BALROG",
+   "b_id": "balrog",
+   "string": 0.769,
+   "cosine": 0.678,
+   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "base harnesses",
+   "b": "task harness",
+   "b_id": "task-harness",
+   "string": 0.8,
+   "cosine": 0.77,
+   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out seeds",
+   "b": "held-out set",
+   "b_id": "held-out-set",
+   "string": 0.88,
+   "cosine": 0.822,
+   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Source-level diffs",
+   "b": "outcome-level drift",
+   "b_id": "outcome-level-drift",
+   "string": 0.778,
+   "cosine": 0.659,
+   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "noise-calibrated floor",
+   "b": "noise floor",
+   "b_id": "noise-floor",
+   "string": 0.667,
+   "cosine": 0.862,
+   "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out panel",
+   "b": "Held-out cases",
+   "b_id": "held-out-cases",
+   "string": 0.815,
+   "cosine": 0.84,
+   "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
