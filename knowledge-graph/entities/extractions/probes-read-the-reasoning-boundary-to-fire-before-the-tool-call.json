@@ -1,0 +1,160 @@
+{
+ "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4eb242d9e2752ef6",
+ "extracted_at": "2026-12-11T11:18:23-05:00",
+ "prompt_tokens": 1332,
+ "completion_tokens": 4174,
+ "reasoning_tokens": 3133,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 102.3,
+ "completion_tokens_all": 4174,
+ "entities": [
+  {
+   "name": "Probes",
+   "type": "Method",
+   "quote": "Probes read the reasoning boundary to fire before the tool call"
+  },
+  {
+   "name": "</think> token",
+   "type": "Concept",
+   "quote": "Probing the </think> token, where hidden reasoning ends and the visible answer or tool call begins"
+  },
+  {
+   "name": "residual stream",
+   "type": "Concept",
+   "quote": "the worked monitor reads the residual stream after layer 31"
+  },
+  {
+   "name": "logistic regression",
+   "type": "Method",
+   "quote": "runs a logistic regression, reaching 97% recall at 1% FPR"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "reaching 97% recall at 1% FPR"
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "reaching 97% recall at 1% FPR"
+  },
+  {
+   "name": "Goodfire",
+   "type": "Organization",
+   "quote": "In the Goodfire source, the worked monitor reads the residual stream after layer 31"
+  },
+  {
+   "name": "Silico",
+   "type": "Organization",
+   "quote": "after repeated Silico iterations"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "so the expensive LLM judge sees only the uncertain cases"
+  },
+  {
+   "name": "false-alarm floor",
+   "type": "Concept",
+   "quote": "holds the false-alarm floor near 1%"
+  },
+  {
+   "name": "cascade",
+   "type": "Concept",
+   "quote": "The probe is the first line of defense in a cascade"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Goodfire",
+   "relation": "uses",
+   "target": "residual stream",
+   "quote": "In the Goodfire source, the worked monitor reads the residual stream after layer 31",
+   "verifier": "supported",
+   "verifier_reason": "Goodfire source's worked monitor reads the residual stream.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Goodfire",
+   "relation": "uses",
+   "target": "logistic regression",
+   "quote": "In the Goodfire source, the worked monitor reads the residual stream after layer 31 and runs a logistic regression",
+   "verifier": "supported",
+   "verifier_reason": "Goodfire source's worked monitor runs a logistic regression.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "logistic regression",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "runs a logistic regression, reaching 97% recall at 1% FPR",
+   "verifier": "supported",
+   "verifier_reason": "Logistic regression reaches 97% recall."
+  },
+  {
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "false-alarm floor",
+   "quote": "holds the false-alarm floor near 1% so the expensive LLM judge sees only the uncertain cases",
+   "verifier": "supported",
+   "verifier_reason": "False-alarm floor held near 1% so LLM judge sees only uncertain cases."
+  },
+  {
+   "source": "Probes",
+   "relation": "part_of",
+   "target": "cascade",
+   "quote": "The probe is the first line of defense in a cascade",
+   "verifier": "supported",
+   "verifier_reason": "Probe is first line of defense in a cascade."
+  },
+  {
+   "source": "Goodfire",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "In the Goodfire source, the worked monitor reads the residual stream after layer 31 and runs a logistic regression, reaching 97% recall at 1% FPR",
+   "verifier": "supported",
+   "verifier_reason": "Goodfire monitor reaches 97% recall."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "logistic regression",
+   "relation": "uses",
+   "target": "residual stream",
+   "quote": "reads the residual stream after layer 31 and runs a logistic regression",
+   "verifier": "co_mention",
+   "verifier_reason": "Monitor reads residual stream and runs regression; regression not explicitly said to use it."
+  },
+  {
+   "source": "logistic regression",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "runs a logistic regression, reaching 97% recall at 1% FPR",
+   "verifier": "co_mention",
+   "verifier_reason": "FPR is a threshold (1%), not the reported metric."
+  },
+  {
+   "source": "Goodfire",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "In the Goodfire source, the worked monitor reads the residual stream after layer 31 and runs a logistic regression, reaching 97% recall at 1% FPR",
+   "verifier": "co_mention",
+   "verifier_reason": "FPR is a threshold (1%), not the reported metric."
+  }
+ ]
+}

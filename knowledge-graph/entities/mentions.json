@@ -3606,7 +3606,7 @@
   "type": "Concept",
   "quote": "An agent benchmark score is incomplete until it names the harness that produced it",
   "id": "agent-benchmark-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
@@ -3624,7 +3624,7 @@
   "type": "Metric",
   "quote": "the cost per solved task, and how trials ended",
   "id": "cost-per-solved-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
@@ -3633,7 +3633,7 @@
   "type": "Paper",
   "quote": "In the Toloka harness study, ten models across 3,000 trials changed cost on every model by up to 4.4x",
   "id": "toloka-harness-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
@@ -3651,7 +3651,7 @@
   "type": "Tool",
   "quote": "Harbor ran 40 turns against 14 on Haiku",
   "id": "harbor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
@@ -3705,7 +3705,7 @@
   "type": "Concept",
   "quote": "counted 74 turn-capped trials as normal finishes",
   "id": "turn-capped-trials",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
@@ -41463,6 +41463,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+  "kind": "source-note",
+  "surface": "probe",
+  "type": "Method",
+  "quote": "Activation probes read from a model's internal activations",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+  "kind": "source-note",
+  "surface": "internal activations",
+  "type": "Concept",
+  "quote": "Activation probes read from a model's internal activations",
+  "id": "internal-activations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+  "kind": "source-note",
+  "surface": "monitor cascade",
+  "type": "Concept",
+  "quote": "Probes are the first line of defense in a monitor cascade.",
+  "id": "monitoring-cascade",
+  "how": "auto-merge string=0.91 cos=0.93"
+ },
+ {
+  "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+  "kind": "source-note",
+  "surface": "logistic regression",
+  "type": "Method",
+  "quote": "the probe is a logistic regression on that activation",
+  "id": "logistic-regression",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+  "kind": "source-note",
+  "surface": "recall at 1% FPR",
+  "type": "Metric",
+  "quote": "a logistic-regression probe at layer 31 reached 97% recall at 1% FPR",
+  "id": "recall-at-1-fpr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+  "kind": "source-note",
+  "surface": "Silico",
+  "type": "Tool",
+  "quote": "Silico identifies judgment calls, writes a plan, and launches experiments autonomously to train and test probes",
+  "id": "silico",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "probes are used in production by OpenAI, Anthropic, and Google DeepMind",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
   "kind": "source-note",
   "surface": "Claude Code",
@@ -56562,7 +56625,7 @@
   "type": "Organization",
   "quote": "Toloka compared two harnesses",
   "id": "toloka",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
@@ -56580,7 +56643,7 @@
   "type": "Tool",
   "quote": "Toloka Forge, open source under Apache 2.0",
   "id": "toloka-forge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
@@ -56634,7 +56697,7 @@
   "type": "Metric",
   "quote": "needed 2.7x more machine time",
   "id": "machine-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
@@ -56643,7 +56706,7 @@
   "type": "Metric",
   "quote": "Harbor takes more turns on nine of ten models",
   "id": "turns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
@@ -71556,6 +71619,105 @@
   "type": "Organization",
   "quote": "about 8% at Google",
   "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "Probes",
+  "type": "Method",
+  "quote": "Probes read the reasoning boundary to fire before the tool call",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "</think> token",
+  "type": "Concept",
+  "quote": "Probing the </think> token, where hidden reasoning ends and the visible answer or tool call begins",
+  "id": "think-token",
+  "how": "new"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "residual stream",
+  "type": "Concept",
+  "quote": "the worked monitor reads the residual stream after layer 31",
+  "id": "residual-stream",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "logistic regression",
+  "type": "Method",
+  "quote": "runs a logistic regression, reaching 97% recall at 1% FPR",
+  "id": "logistic-regression",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "reaching 97% recall at 1% FPR",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "FPR",
+  "type": "Metric",
+  "quote": "reaching 97% recall at 1% FPR",
+  "id": "fpr",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "Goodfire",
+  "type": "Organization",
+  "quote": "In the Goodfire source, the worked monitor reads the residual stream after layer 31",
+  "id": "goodfire",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "Silico",
+  "type": "Organization",
+  "quote": "after repeated Silico iterations",
+  "id": "silico",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "so the expensive LLM judge sees only the uncertain cases",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "false-alarm floor",
+  "type": "Concept",
+  "quote": "holds the false-alarm floor near 1%",
+  "id": "false-alarm-floor",
+  "how": "new"
+ },
+ {
+  "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+  "kind": "evergreen",
+  "surface": "cascade",
+  "type": "Concept",
+  "quote": "The probe is the first line of defense in a cascade",
+  "id": "cascade",
   "how": "alias"
  },
  {

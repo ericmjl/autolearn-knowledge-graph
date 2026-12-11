@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7389342ae095b5e0",
+ "extracted_at": "2026-12-11T11:18:39-05:00",
+ "prompt_tokens": 1724,
+ "completion_tokens": 4188,
+ "reasoning_tokens": 3533,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.0,
+ "completion_tokens_all": 4188,
+ "entities": [
+  {
+   "name": "probe",
+   "type": "Method",
+   "quote": "Activation probes read from a model's internal activations"
+  },
+  {
+   "name": "internal activations",
+   "type": "Concept",
+   "quote": "Activation probes read from a model's internal activations"
+  },
+  {
+   "name": "monitor cascade",
+   "type": "Concept",
+   "quote": "Probes are the first line of defense in a monitor cascade."
+  },
+  {
+   "name": "logistic regression",
+   "type": "Method",
+   "quote": "the probe is a logistic regression on that activation"
+  },
+  {
+   "name": "recall at 1% FPR",
+   "type": "Metric",
+   "quote": "a logistic-regression probe at layer 31 reached 97% recall at 1% FPR"
+  },
+  {
+   "name": "Silico",
+   "type": "Tool",
+   "quote": "Silico identifies judgment calls, writes a plan, and launches experiments autonomously to train and test probes"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "probes are used in production by OpenAI, Anthropic, and Google DeepMind"
+  }
+ ],
+ "relations": [
+  {
+   "source": "probe",
+   "relation": "depends_on",
+   "target": "internal activations",
+   "quote": "Activation probes read from a model's internal activations",
+   "verifier": "supported",
+   "verifier_reason": "Probes read from internal activations, so they depend on them."
+  },
+  {
+   "source": "probe",
+   "relation": "part_of",
+   "target": "monitor cascade",
+   "quote": "Probes are the first line of defense in a monitor cascade.",
+   "verifier": "supported",
+   "verifier_reason": "Probes are the first line of defense in a monitor cascade."
+  },
+  {
+   "source": "probe",
+   "relation": "measured_by",
+   "target": "recall at 1% FPR",
+   "quote": "a logistic-regression probe at layer 31 reached 97% recall at 1% FPR",
+   "verifier": "supported",
+   "verifier_reason": "Probe reached 97% recall at 1% FPR, a measured metric."
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "probe",
+   "quote": "probes are used in production by OpenAI, Anthropic, and Google DeepMind",
+   "verifier": "supported",
+   "verifier_reason": "Probes are used in production by OpenAI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "probe",
+   "relation": "uses",
+   "target": "logistic regression",
+   "quote": "the probe is a logistic regression on that activation",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says the probe is a logistic regression, not that it uses one."
+  },
+  {
+   "source": "Silico",
+   "relation": "uses",
+   "target": "probe",
+   "quote": "Silico identifies judgment calls, writes a plan, and launches experiments autonomously to train and test probes",
+   "verifier": "co_mention",
+   "verifier_reason": "Silico trains and tests probes; not clearly uses them."
+  }
+ ]
+}

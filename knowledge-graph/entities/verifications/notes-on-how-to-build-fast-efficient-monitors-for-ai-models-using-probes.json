@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1006,
+ "completion_tokens": 1087,
+ "reasoning_tokens": 845,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.0,
+ "completion_tokens_all": 1087,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "probe",
+   "relation": "depends_on",
+   "target": "internal activations",
+   "verdict": "supported",
+   "reason": "Probes read from internal activations, so they depend on them."
+  },
+  {
+   "id": 1,
+   "source": "probe",
+   "relation": "part_of",
+   "target": "monitor cascade",
+   "verdict": "supported",
+   "reason": "Probes are the first line of defense in a monitor cascade."
+  },
+  {
+   "id": 2,
+   "source": "probe",
+   "relation": "uses",
+   "target": "logistic regression",
+   "verdict": "wrong_type",
+   "reason": "Quote says the probe is a logistic regression, not that it uses one."
+  },
+  {
+   "id": 3,
+   "source": "probe",
+   "relation": "measured_by",
+   "target": "recall at 1% FPR",
+   "verdict": "supported",
+   "reason": "Probe reached 97% recall at 1% FPR, a measured metric."
+  },
+  {
+   "id": 4,
+   "source": "Silico",
+   "relation": "uses",
+   "target": "probe",
+   "verdict": "co_mention",
+   "reason": "Silico trains and tests probes; not clearly uses them."
+  },
+  {
+   "id": 5,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "probe",
+   "verdict": "supported",
+   "reason": "Probes are used in production by OpenAI."
+  }
+ ]
+}

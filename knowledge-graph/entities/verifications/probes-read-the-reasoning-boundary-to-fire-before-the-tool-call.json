@@ -1,0 +1,86 @@
+{
+ "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1146,
+ "completion_tokens": 2452,
+ "reasoning_tokens": 2104,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 56.6,
+ "completion_tokens_all": 2452,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "logistic regression",
+   "relation": "uses",
+   "target": "residual stream",
+   "verdict": "co_mention",
+   "reason": "Monitor reads residual stream and runs regression; regression not explicitly said to use it."
+  },
+  {
+   "id": 1,
+   "source": "Goodfire",
+   "relation": "uses",
+   "target": "residual stream",
+   "verdict": "supported",
+   "reason": "Goodfire source's worked monitor reads the residual stream."
+  },
+  {
+   "id": 2,
+   "source": "Goodfire",
+   "relation": "uses",
+   "target": "logistic regression",
+   "verdict": "supported",
+   "reason": "Goodfire source's worked monitor runs a logistic regression."
+  },
+  {
+   "id": 3,
+   "source": "logistic regression",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Logistic regression reaches 97% recall."
+  },
+  {
+   "id": 4,
+   "source": "logistic regression",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "co_mention",
+   "reason": "FPR is a threshold (1%), not the reported metric."
+  },
+  {
+   "id": 5,
+   "source": "LLM judge",
+   "relation": "depends_on",
+   "target": "false-alarm floor",
+   "verdict": "supported",
+   "reason": "False-alarm floor held near 1% so LLM judge sees only uncertain cases."
+  },
+  {
+   "id": 6,
+   "source": "Probes",
+   "relation": "part_of",
+   "target": "cascade",
+   "verdict": "supported",
+   "reason": "Probe is first line of defense in a cascade."
+  },
+  {
+   "id": 7,
+   "source": "Goodfire",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Goodfire monitor reaches 97% recall."
+  },
+  {
+   "id": 8,
+   "source": "Goodfire",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "co_mention",
+   "reason": "FPR is a threshold (1%), not the reported metric."
+  }
+ ]
+}

@@ -1978,7 +1978,8 @@
    "name": "probe",
    "type": "Method",
    "aliases": [
-    "probes"
+    "probes",
+    "Probes"
    ],
    "status": "auto"
   },
@@ -7254,7 +7255,9 @@
   "monitoring-cascade": {
    "name": "monitoring cascade",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "monitor cascade"
+   ],
    "status": "auto"
   },
   "two-stage-cascade": {
@@ -35839,6 +35842,36 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "internal-activations": {
+   "name": "internal activations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recall-at-1-fpr": {
+   "name": "recall at 1% FPR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silico": {
+   "name": "Silico",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "think-token": {
+   "name": "</think> token",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-alarm-floor": {
+   "name": "false-alarm floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -52114,6 +52147,46 @@
    "string": 0.833,
    "cosine": 0.881,
    "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "internal activations",
+   "b": "normalized activations",
+   "b_id": "normalized-activations",
+   "string": 0.75,
+   "cosine": 0.782,
+   "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recall at 1% FPR",
+   "b": "recall at a fixed 1% FPR",
+   "b_id": "recall-at-a-fixed-1-fpr",
+   "string": 0.789,
+   "cosine": 0.956,
+   "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "</think> token",
+   "b": "thinking tokens",
+   "b_id": "thinking-tokens",
+   "string": 0.88,
+   "cosine": 0.898,
+   "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false-alarm floor",
+   "b": "false-alarm rate",
+   "b_id": "false-alarm-rate",
+   "string": 0.788,
+   "cosine": 0.831,
+   "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
