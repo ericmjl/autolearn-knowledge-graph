@@ -25910,6 +25910,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue.md"
+    },
+    {
+      "id": "raw-verifiers-tests-critics-and-outcome-checks-ai-info",
+      "type": "RawArticle",
+      "label": "Verifiers, Tests, Critics, and Outcome Checks | AI.info",
+      "title": "Verifiers, Tests, Critics, and Outcome Checks | AI.info",
+      "url": "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+      "hash_sha256": "d95e9b76d67cbc7f",
+      "fetched_at": "2026-12-11T21:03:45Z",
+      "fetch_status": "ok",
+      "domain": "ai.info",
+      "path": "raw/verifiers-tests-critics-and-outcome-checks-ai-info.md",
+      "created_at": "2026-12-11T21:18:54Z"
+    },
+    {
+      "id": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+      "type": "SourceNote",
+      "label": "Notes on: Verifiers, Tests, Critics, and Outcome Checks | AI.info",
+      "title": "Notes on: Verifiers, Tests, Critics, and Outcome Checks | AI.info",
+      "raw": "verifiers-tests-critics-and-outcome-checks-ai-info",
+      "url": "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+      "created_at": "2026-12-11T21:06:06Z",
+      "updated_at": "2026-12-11T21:06:06Z",
+      "path": "source-notes/notes-on-verifiers-tests-critics-and-outcome-checks-ai-info.md"
+    },
+    {
+      "id": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "type": "EvergreenNote",
+      "label": "Same-model verification inherits the agent's blind spots",
+      "title": "Same-model verification inherits the agent's blind spots",
+      "slug": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "inputs": [
+        "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+        "independent-live-verification-beats-agent-self-grading"
+      ],
+      "provenance_urls": [
+        "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+        "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-11T21:14:57Z",
+      "updated_at": "2026-12-11T21:14:57Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/same-model-verification-inherits-the-agent-s-blind-spots.md"
     }
   ],
   "edges": [
@@ -40650,6 +40698,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+      "target": "raw-verifiers-tests-critics-and-outcome-checks-ai-info"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation",
       "target": "raw-verifying-the-verifiers-towards-autonomous-policy-evaluation"
     },
@@ -45980,6 +46033,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "target": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "target": "independent-live-verification-beats-agent-self-grading"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "sample-size-for-a-release-gate-follows-material-harm",
       "target": "notes-on-confidence-intervals-for-llm-eval-release-gates"
     },
@@ -47460,6 +47523,34 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+      "target": "unit-tests",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "same-model-verification-inherits-the-agent-s-blind-spots",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

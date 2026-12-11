@@ -198,6 +198,7 @@
 - [[notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls|Agent Evals in CI: Regression Gates for Trajectories and Tool Calls]]
 - [[notes-on-1-introduction-d39377|1 Introduction]]
 - [[notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly|Drift Detection — Covariate Drift Cost a Fraud Model Dearly]]
+- [[notes-on-verifiers-tests-critics-and-outcome-checks-ai-info|Verifiers, Tests, Critics, and Outcome Checks | AI.info]]
 
 ## Notes
 
@@ -416,6 +417,7 @@
 - [[agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings|Agent benchmark scores need the harness, cost per solved task, and trial endings]]
 - [[construction-validity-does-not-guarantee-a-probe-fires-pre-action|Construction validity does not guarantee a probe fires pre-action]]
 - [[severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue|Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue]]
+- [[same-model-verification-inherits-the-agent-s-blind-spots|Same-model verification inherits the agent's blind spots]]
 
 ## Open questions
 
