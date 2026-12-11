@@ -965,6 +965,13 @@
   "publication": "Weights & Biases",
   "date": "2026-06-03"
  },
+ "evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests": {
+  "title": "Evaluating multi-turn agent conversations: From production issues to auto-generated tests",
+  "url": "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+  "authors": "César Migueláñez",
+  "publication": "Latitude",
+  "date": "2026-03-26"
+ },
  "evaluation-drift": {
   "title": "Evaluation drift",
   "url": "https://arize.com/glossary/evaluation-drift/",
