@@ -3114,6 +3114,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage title identifies the paper as an attribution framework for multi-agent LLMs."
   },
+  "agent-tool": {
+   "evidence_quote": "the Agent tool prompt string is the only channel from parent to subagent",
+   "generated_at": "2026-12-11T02:48:10-05:00",
+   "input_hash": "f045a2f33b088072",
+   "model": "inkling-2-mini",
+   "name": "Agent tool",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code"
+   ],
+   "text": "The Agent tool is a tool in multi-agent systems whose prompt string is the only channel from a parent agent to a subagent.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the Agent tool prompt string is the only channel from parent to subagent in multi-agent systems."
+  },
   "agent-trajectories": {
    "evidence_quote": "Researchers collected 315,320 encrypted reasoning blocks from 6,708 publicly available agent trajectories",
    "generated_at": "2026-12-07T07:35:11-05:00",
@@ -13231,20 +13246,22 @@
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages show it as a highly capable, heavily aligned model, a frontier judge (0.654 toxicity F1), and a target in privilege-escalation/injection tests."
   },
   "claude.md": {
-   "evidence_quote": "Rules files like CLAUDE.md, custom instructions, inline examples, and anti-hallucination clauses steer the model toward project conventions and reduce off-script output.",
-   "generated_at": "2026-12-05T08:30:57-05:00",
-   "input_hash": "fe65bd502709417f",
+   "evidence_quote": "CLAUDE.md survives compaction and is read at the start of each session",
+   "generated_at": "2026-12-11T02:46:39-05:00",
+   "input_hash": "c230e2a76317bd5f",
    "model": "inkling-2-mini",
    "name": "CLAUDE.md",
    "prompt_version": "d4",
    "source_notes": [
     "context-signals-outrank-context-size",
-    "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani"
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+    "notes-on-my-llm-coding-workflow-going-into-2026-addy-osmani",
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
    ],
-   "text": "CLAUDE.md is a rules file that steers an LLM toward project conventions and reduces off-script output.",
+   "text": "CLAUDE.md is a rules file for Claude Code that is read at the start of each session, survives compaction, and steers the model toward project conventions and orchestration logic.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage says rules files like CLAUDE.md steer the model toward project conventions and reduce off-script output."
+   "verifier_reason": "Passages state CLAUDE.md is a rules file read at session start, survives compaction, steers toward project conventions, and holds orchestration logic."
   },
   "claw-eval": {
    "evidence_quote": "Across six execution-grounded benchmarks",
@@ -28699,6 +28716,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage frames it as whether agents touched every file asked to review, with delegation raising it."
   },
+  "filesystem-as-shared-memory": {
+   "evidence_quote": "Without shared databases or message queues, agents coordinate through files",
+   "generated_at": "2026-12-11T02:48:10-05:00",
+   "input_hash": "84942a933774a9b6",
+   "model": "inkling-2-mini",
+   "name": "filesystem-as-shared-memory",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code"
+   ],
+   "text": "Filesystem-as-shared-memory is a coordination method where agents use files instead of shared databases or message queues, with single-owner files, structured formats, timestamps, and state files that let an agent resume without conversation history.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes coordination through files without shared databases or queues, with single-owner files, structured formats, timestamps, and resumable state files."
+  },
   "filesystem-backed-subagent-outputs": {
    "evidence_quote": "Subagents call tools to store work in external systems and pass lightweight references back to the coordinator",
    "generated_at": "2026-12-05T04:29:11-05:00",
@@ -44009,6 +44041,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states layer-0 probes pass flagged cases to a layer-1 model-based reviewer."
   },
+  "lightweight-references": {
+   "evidence_quote": "send the lead lightweight references rather than full outputs",
+   "generated_at": "2026-12-11T02:48:10-05:00",
+   "input_hash": "5c29adcb08441a58",
+   "model": "inkling-2-mini",
+   "name": "lightweight references",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
+   ],
+   "text": "Lightweight references are references sent to the lead agent rather than full outputs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to send the lead lightweight references rather than full outputs."
+  },
   "lineage": {
    "evidence_quote": "the holdout is a property of the lineage and the exposure log, not of the cases",
    "generated_at": "2026-12-10T18:46:39-05:00",
@@ -47465,6 +47512,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe MCP servers as declarative integration seam, declared up front or grouping deferred functions."
   },
+  "mcp-spec": {
+   "generated_at": "2026-12-11T02:48:10-05:00",
+   "input_hash": "a2089d20b19d17bf",
+   "model": "inkling-2-mini",
+   "name": "MCP spec",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "mcp-style-agent": {
    "evidence_quote": "an augmented LLM wired into open-ended tasks mixes private-data access with untrusted content and external communication",
    "generated_at": "2026-12-05T23:31:07-05:00",
@@ -50664,8 +50725,8 @@
   },
   "multi-agent-systems": {
    "evidence_quote": "multi-agent systems can solve problems that are difficult or impossible for an individual agent or a monolithic system",
-   "generated_at": "2026-12-07T16:25:13-05:00",
-   "input_hash": "7b6ec4a142120587",
+   "generated_at": "2026-12-11T02:46:39-05:00",
+   "input_hash": "e21328b6c1188e53",
    "model": "inkling-2-mini",
    "name": "multi-agent systems",
    "prompt_version": "d4",
@@ -50674,13 +50735,13 @@
     "focused-agents-outperform-tool-heavy-monoliths",
     "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
     "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
-    "notes-on-how-we-built-our-multi-agent-research-system",
-    "notes-on-multi-agent-system-wikipedia"
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+    "notes-on-how-we-built-our-multi-agent-research-system"
    ],
-   "text": "Multi-agent systems split work across multiple agents with separate prompts, tools and responsibilities, enabling coordination and solving problems difficult or impossible for a single agent or monolithic system, but they outperform single agents only under binding constraints.",
+   "text": "Multi-agent systems split work across separate agents with their own prompts, tools, or responsibilities, and are used when a task is difficult or impossible for one agent or a monolithic system.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe splitting work across agents with separate prompts/tools/responsibilities, enabling coordination and solving problems beyond single-agent reach, but outperforming only under binding constraints."
+   "verifier_reason": "Passages state separate agents with own prompts/tools/responsibilities and that they solve problems difficult or impossible for one agent or a monolithic system."
   },
   "multi-agent-traces": {
    "evidence_quote": "Contribution attribution turns multi-agent traces into a ledger of who did the work",
@@ -51225,6 +51286,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "mutex": {
+   "evidence_quote": "The fix is a mutex for single-process runtimes",
+   "generated_at": "2026-12-11T02:48:32-05:00",
+   "input_hash": "49b63624bc9cf5b3",
+   "model": "inkling-2-mini",
+   "name": "Mutex",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own"
+   ],
+   "text": "A mutex is a synchronization technique for single-process runtimes that prevents parallel fan-out from racing the refresh endpoint.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies mutex as the fix for single-process runtimes against parallel fan-out racing the refresh endpoint."
   },
   "mutual-information": {
    "evidence_quote": "the mutual information between the chain of thought and the output",
@@ -52752,6 +52828,35 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state OAuth is the resource-server boundary mechanism built for access tokens outliving requests, inverted by long-running agents."
+  },
+  "oauth-2.1": {
+   "evidence_quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use.",
+   "generated_at": "2026-12-11T02:48:32-05:00",
+   "input_hash": "7d8ea4a45fdf10f0",
+   "model": "inkling-2-mini",
+   "name": "OAuth 2.1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "OAuth 2.1 is an authorization approach that rotates refresh tokens on every use, making refresh a concurrency problem.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states OAuth 2.1 rotates refresh tokens on every use and that single-use tokens make refresh a concurrency problem."
+  },
+  "oauth-integrations": {
+   "generated_at": "2026-12-11T02:48:32-05:00",
+   "input_hash": "6907c372c5bad48b",
+   "model": "inkling-2-mini",
+   "name": "OAuth integrations",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "obedience-gap": {
    "evidence_quote": "The Obedience Gap (Mandated >= 3, Incentivized < 3)",
@@ -54614,19 +54719,34 @@
    "verifier_reason": "Passages define it as the gap in coordinating, observing and governing agents, between agent use and production deployment."
   },
   "orchestrator": {
-   "evidence_quote": "contained to 4.4x by an orchestrator",
-   "generated_at": "2026-12-04T15:18:01-05:00",
-   "input_hash": "f3dc4408c7b3af40",
+   "evidence_quote": "The main session is the orchestrator.",
+   "generated_at": "2026-12-11T02:47:37-05:00",
+   "input_hash": "f07950b5be31d746",
    "model": "inkling-2-mini",
    "name": "orchestrator",
    "prompt_version": "d4",
    "source_notes": [
-    "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from"
+    "budget-matched-baselines-and-scaffold-accounting-separate-coordination-gains-from",
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code"
    ],
-   "text": "An orchestrator is a coordination approach that contains error amplification in multi-agent systems.",
+   "text": "An orchestrator is the main session or lead agent that coordinates subagents; in Claude Code it is defined by CLAUDE.md and must never be a subagent.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage says an orchestrator contained error amplification (17.2x) to 4.4x in multi-agent systems."
+   "verifier_reason": "Passages identify the orchestrator as the main session/lead agent coordinating subagents, defined by CLAUDE.md and never a subagent."
+  },
+  "orchestrator-bottleneck": {
+   "generated_at": "2026-12-11T02:48:32-05:00",
+   "input_hash": "4564dbfe3dbaa0dc",
+   "model": "inkling-2-mini",
+   "name": "orchestrator bottleneck",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "orchestrator-guided-scaling": {
    "evidence_quote": "Orchestrator-guided scaling, which varies width and depth against a fixed budget, beats optimal fixed scaling on 4 of 5 tasks",
@@ -54643,6 +54763,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it varies width and depth within a fixed budget, beats fixed scaling on 4/5 tasks, with 7.7% more output tokens."
+  },
+  "orchestrator-session": {
+   "evidence_quote": "one orchestrator session whose logic lives in CLAUDE.md",
+   "generated_at": "2026-12-11T02:48:52-05:00",
+   "input_hash": "33fbedb12ac34c7b",
+   "model": "inkling-2-mini",
+   "name": "orchestrator session",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
+   ],
+   "text": "An orchestrator session is a single session whose logic lives in CLAUDE.md and coordinates subagents by keeping their results in single-owner files and sending lightweight references rather than full outputs.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes a single orchestrator session with logic in CLAUDE.md, single-owner result files, and lightweight references to the lead."
   },
   "orchestrator-subagent": {
    "evidence_quote": "the orchestrator-subagent pattern puts one lead agent in charge",
@@ -54674,6 +54809,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes a two-agent pattern for supplier-negotiation tasks, justified by quote turnaround time, not agent count."
+  },
+  "orchestrator-workers-architecture": {
+   "evidence_quote": "It covers orchestrator-workers architecture",
+   "generated_at": "2026-12-11T02:48:52-05:00",
+   "input_hash": "d014db229a813e20",
+   "model": "inkling-2-mini",
+   "name": "orchestrator-workers architecture",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code"
+   ],
+   "text": "Orchestrator-workers architecture is a multi-agent pattern covered in a guide for building systems on Claude Code.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the guide for building multi-agent systems on Claude Code covers orchestrator-workers architecture."
   },
   "ordinal-scales": {
    "evidence_quote": "Ordinal scales hide the problem; decompose into binary criteria.",
@@ -56637,6 +56787,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage identifies it as a GRASP component treating incomplete paths as retrieval-level problems to correct, not generation-level suspicion."
+  },
+  "pause_task": {
+   "evidence_quote": "exposes pause_task(reason) for fail-closed user-state failures",
+   "generated_at": "2026-12-11T02:48:52-05:00",
+   "input_hash": "a04cb426964e9d93",
+   "model": "inkling-2-mini",
+   "name": "pause_task",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "pause_task is a runtime primitive that takes a reason and is used for fail-closed user-state failures.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the runtime exposes pause_task(reason) for fail-closed user-state failures."
   },
   "payroll": {
    "generated_at": "2026-12-06T00:33:35-05:00",
@@ -59534,6 +59699,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state it rotates the access token at 70-80% of lifetime, driven by expires_in, preventing most mid-task 401s."
+  },
+  "proactive-rotates": {
+   "evidence_quote": "proactive rotates before expiry at 70-80% of lifetime",
+   "generated_at": "2026-12-11T02:48:52-05:00",
+   "input_hash": "84f1ae1159c1701e",
+   "model": "inkling-2-mini",
+   "name": "proactive rotates",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "Proactive rotates is a refresh pattern that refreshes tokens before expiry, at 70-80% of lifetime, for long-running agents.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes proactive rotates before expiry at 70-80% of lifetime as a refresh pattern for agent timescales."
   },
   "proactive-selective-compaction": {
    "evidence_quote": "Proactive selective compaction beats fixed thresholds on cache reuse",
@@ -63966,6 +64146,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage gives the exact parallel old/new judge procedure, per-category agreement, rebase high-agreement categories, freeze low-agreement zones."
   },
+  "re-read-before-refresh": {
+   "evidence_quote": "a distributed lock with a re-read-before-refresh step for multi-process ones",
+   "generated_at": "2026-12-11T02:49:24-05:00",
+   "input_hash": "9855446a9e19dfe6",
+   "model": "inkling-2-mini",
+   "name": "re-read-before-refresh",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-running-agents-need-a-credential-lifecycle-of-their-own"
+   ],
+   "text": "A re-read-before-refresh step is part of a distributed lock for multi-process runtimes, used to avoid racing the refresh endpoint.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a step in a distributed lock for multi-process runtimes, addressing racing the refresh endpoint."
+  },
   "re-represented-tasks": {
    "evidence_quote": "Loops converge only on re-represented tasks with real stop conditions",
    "generated_at": "2026-12-04T18:40:48-05:00",
@@ -64697,6 +64892,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passages use recall as a score/number gating merges, judging, detection, and compaction; relevant-material capture is directly implied."
+  },
+  "recall-10": {
+   "evidence_quote": "Retriever recall@10 also rises from 0.550 to 0.935 on Seal-Tools",
+   "generated_at": "2026-12-11T02:49:24-05:00",
+   "input_hash": "546931787c81ce4d",
+   "model": "inkling-2-mini",
+   "name": "recall@10",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "recall@10 is a retriever metric reported for Seal-Tools and BFCL.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it retriever recall@10 and reports it for Seal-Tools and BFCL."
   },
   "recall-5": {
    "generated_at": "2026-12-06T04:28:20-05:00",
@@ -70538,6 +70748,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state selection is the binding constraint in agentic search and covers incident, similar failures, edge cases, and healthy controls."
   },
+  "selection-accuracy": {
+   "evidence_quote": "Selection accuracy rises 34.6% on Seal-Tools",
+   "generated_at": "2026-12-11T02:49:24-05:00",
+   "input_hash": "a9cb48c53e8e1aaf",
+   "model": "inkling-2-mini",
+   "name": "selection accuracy",
+   "prompt_version": "d4",
+   "source_notes": [
+    "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+   ],
+   "text": "Selection accuracy is a metric reported for ToolScope across Seal-Tools, UltraTool and BFCL.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports selection accuracy for ToolScope across Seal-Tools, UltraTool and BFCL."
+  },
   "selection-floor": {
    "evidence_quote": "A selection floor for harness evolution is a measurement, not a constant",
    "generated_at": "2026-12-10T20:49:26-05:00",
@@ -72657,20 +72882,21 @@
    "verifier_reason": "Passage states agents working together efficiently must share semantics of data elements, e.g. by publishing metadata."
   },
   "shared-state": {
-   "evidence_quote": "letting agents coordinate through a persistent store that all can read and write",
-   "generated_at": "2026-12-09T01:28:07-05:00",
-   "input_hash": "3f296495c6df83ec",
+   "evidence_quote": "the shared-state pattern removes the intermediary",
+   "generated_at": "2026-12-11T02:47:37-05:00",
+   "input_hash": "98f339c5955f488c",
    "model": "inkling-2-mini",
    "name": "shared-state",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
     "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
    ],
-   "text": "Shared state is a multi-agent coordination pattern in which agents coordinate through a persistent store that all can read and write, removing the intermediary and central coordinator.",
+   "text": "Shared state is a coordination pattern where agents coordinate through a persistent store that all can read and write, removing the intermediary but risking reactive loops without a termination condition, budget, or convergence threshold.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a multi-agent coordination pattern removing the intermediary/central coordinator via a persistent store all agents read and write."
+   "verifier_reason": "Passages describe shared-state as removing the intermediary via a persistent store all agents read/write, risking reactive loops without termination condition, budget, or convergence threshold."
   },
   "shared-team-credit-joint-training": {
    "evidence_quote": "joint RL with shared team credit",
@@ -73071,6 +73297,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe runs looking correct/successful with no usable content, indistinguishable from success inside the stack."
   },
+  "silent-failure-mode": {
+   "generated_at": "2026-12-11T02:49:24-05:00",
+   "input_hash": "7a5d1db3a223a830",
+   "model": "inkling-2-mini",
+   "name": "Silent Failure Mode",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "silent-green-exit": {
    "evidence_quote": "Unattended agents fail quietly, with a silent green exit.",
    "generated_at": "2026-12-04T19:41:40-05:00",
@@ -73334,23 +73574,23 @@
   },
   "single-agent": {
    "evidence_quote": "A single agent matched or outperformed multi-agent systems on 64% of benchmarked tasks given the same tools and context",
-   "generated_at": "2026-12-07T16:25:13-05:00",
-   "input_hash": "523381c379c37b1b",
+   "generated_at": "2026-12-11T02:46:39-05:00",
+   "input_hash": "2986263adfa47b81",
    "model": "inkling-2-mini",
    "name": "single agent",
    "prompt_version": "d4",
    "source_notes": [
     "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
     "multi-agent-wins-when-context-pollution-parallelism-or-specialization-constrains-a-single",
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code",
     "notes-on-multi-agent-systems-when-coordination-helps-when-it-hurts-and-when-it-goes-rogue",
     "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
-    "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work",
-    "notes-on-types-of-multi-agent-system-failures-7-common-failures-splunk"
+    "notes-on-towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work"
    ],
-   "text": "A single agent is one agent handling a task with the same tools and context; it matched or outperformed multi-agent systems on 64% of benchmarked tasks and is the baseline to keep until a binding constraint appears.",
+   "text": "A single agent is one agent handling a task with the same tools and context; it matched or outperformed multi-agent systems on 64% of benchmarked tasks.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages support one agent handling a task with same tools/context, matching or beating multi-agent on 64% of tasks, and remaining the baseline until a binding constraint appears."
+   "verifier_reason": "Passages describe a single agent handling a task with the same tools and context and report it matched/outperformed multi-agent systems on 64% of benchmarked tasks."
   },
   "single-agent-baseline": {
    "evidence_quote": "Measure the single-agent baseline first",
@@ -73622,6 +73862,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "single-owner-files": {
+   "evidence_quote": "keep subagent results in single-owner files with timestamps",
+   "generated_at": "2026-12-11T02:49:44-05:00",
+   "input_hash": "61d7f8a9c72acd88",
+   "model": "inkling-2-mini",
+   "name": "single-owner files",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
+   ],
+   "text": "Single-owner files are files that keep subagent results with timestamps, so the lead can receive lightweight references instead of full outputs.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly says subagent results are kept in single-owner files with timestamps, with lightweight references sent to the lead instead of full outputs."
+  },
   "single-pass": {
    "evidence_quote": "A gate built on a single pass conflates a real regression with sampling noise",
    "generated_at": "2026-12-05T17:38:02-05:00",
@@ -73846,6 +74101,20 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Definition mostly lists reported effects (AUROC gains, regressions, probability-quality and cross-track collapse) rather than what the method is."
   },
+  "single-use-refresh-tokens": {
+   "generated_at": "2026-12-11T02:49:44-05:00",
+   "input_hash": "b593e910612bf5a8",
+   "model": "inkling-2-mini",
+   "name": "single-use refresh tokens",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "single-well-crafted-agent": {
    "evidence_quote": "a single well-crafted agent outperforms a swarm",
    "generated_at": "2026-12-05T23:32:18-05:00",
@@ -73923,6 +74192,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes successful AI-assisted tasks increasing delegation and lowering skill for the next independent task."
+  },
+  "skills": {
+   "candidate": "Skills are shared knowledge.",
+   "evidence_quote": "skills as shared knowledge",
+   "generated_at": "2026-12-11T02:49:44-05:00",
+   "input_hash": "94c5fad34c305d0c",
+   "model": "inkling-2-mini",
+   "name": "skills",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage explicitly describes skills as shared knowledge."
   },
   "skills-erosion": {
    "evidence_quote": "skills can atrophy and dissipate within months",
@@ -77424,6 +77709,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines subagents as agents with their own context window, tools, and instructions orchestrated by a coordinator, effective at verification, parallel work, and modular permissioning."
   },
+  "subagent-filesystem-handoffs": {
+   "evidence_quote": "Subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck",
+   "generated_at": "2026-12-11T02:49:44-05:00",
+   "input_hash": "113791e46613ac9c",
+   "model": "inkling-2-mini",
+   "name": "subagent filesystem handoffs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
+   ],
+   "text": "Subagent filesystem handoffs are a filesystem-based handoff pattern that relieves the orchestrator bottleneck at 15x tokens.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck."
+  },
   "subagent-report": {
    "evidence_quote": "Subagent reports are the unit of commitment that crosses the delegation boundary",
    "generated_at": "2026-12-06T17:21:42-05:00",
@@ -77442,20 +77742,21 @@
   },
   "subagents": {
    "evidence_quote": "Subagents stay the right choice for verification, parallel work with fresh context windows, and modular permissioning.",
-   "generated_at": "2026-12-10T06:47:21-05:00",
-   "input_hash": "f15e9bb660136eff",
+   "generated_at": "2026-12-11T02:47:37-05:00",
+   "input_hash": "5bab58d310d4f7f8",
    "model": "inkling-2-mini",
    "name": "subagents",
    "prompt_version": "d4",
    "source_notes": [
     "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
     "notes-on-anthropic-says-cache-misses-are-production-incidents",
+    "notes-on-how-to-build-multi-agent-systems-with-claude-code",
     "subagent-reports-are-auditable-only-against-the-transcript"
    ],
-   "text": "Subagents are a design choice for verification, parallel work with fresh context windows, and modular permissioning, and can carry handoff messages.",
+   "text": "Subagents are agents used for verification, parallel work with fresh context windows, and modular permissioning; they cannot spawn subagents and are routed with handoff messages or filesystem output.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages support subagents for verification, parallel work with fresh context windows, modular permissioning, and handoff messages."
+   "verifier_reason": "Passages state subagents are used for verification, parallel work with fresh context windows, modular permissioning; cannot spawn subagents; routed via handoff messages or filesystem output."
   },
   "subsampling": {
    "evidence_quote": "subsampling 1% of traffic hides exactly the rare and segment-correlated failures that matter",
@@ -79659,19 +79960,20 @@
    "verifier_reason": "Passage explicitly states 89 Dockerized tasks, binary pass/fail grading, 5 trials, and the listed domains."
   },
   "termination-condition": {
-   "evidence_quote": "unless the design carries a termination condition up front, a time budget, a convergence threshold",
-   "generated_at": "2026-12-09T01:28:38-05:00",
-   "input_hash": "dfb6566f64680888",
+   "evidence_quote": "unless the design carries a termination condition up front",
+   "generated_at": "2026-12-11T02:47:37-05:00",
+   "input_hash": "e8d66b53ed79ca20",
    "model": "inkling-2-mini",
    "name": "termination condition",
    "prompt_version": "d4",
    "source_notes": [
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
     "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
    ],
-   "text": "A termination condition is a front-loaded stopping rule for shared-state loops, such as a time budget, a convergence threshold, or a designated agent deciding the store contains a sufficient answer.",
+   "text": "A termination condition is an up-front stopping rule for shared-state or multi-agent loops, alongside a time budget, convergence threshold, or designated agent deciding the store contains a sufficient answer.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says design should carry a termination condition up front, e.g. time budget, convergence threshold, or designated agent deciding sufficiency."
+   "verifier_reason": "Passages describe an up-front termination condition for shared-state/multi-agent loops, alongside a time budget, convergence threshold, or designated agent deciding sufficiency."
   },
   "terminus-2": {
    "evidence_quote": "human-designed harnesses (OpenCode, Terminus-2, Codex)",
@@ -81144,8 +81446,8 @@
   },
   "tokens": {
    "evidence_quote": "track per-task cost in tokens and time",
-   "generated_at": "2026-12-10T04:49:24-05:00",
-   "input_hash": "93058f836cc0251b",
+   "generated_at": "2026-12-11T02:46:39-05:00",
+   "input_hash": "19a939374b0ace59",
    "model": "inkling-2-mini",
    "name": "tokens",
    "prompt_version": "d4",
@@ -81155,12 +81457,12 @@
     "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
     "notes-on-the-enterprise-guide-to-securing-coding-agents",
     "notes-on-when-to-use-multi-agent-systems-and-when-not-to",
-    "tool-evaluation-must-measure-more-than-accuracy"
+    "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck"
    ],
-   "text": "Tokens are the units of model context and cost that agents consume, tracked per task and per tool to budget context and compare approaches.",
+   "text": "Tokens are the unit used to measure per-task cost, context budget, and the token premium of agent approaches.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages track tokens per task/tool for context budgeting and compare multi-agent vs single-agent cost."
+   "verifier_reason": "Passages use tokens to measure per-task cost, context budget, and the token premium of agent approaches."
   },
   "tokens-for-recovery": {
    "generated_at": "2026-12-05T01:45:38-05:00",
@@ -81851,6 +82153,36 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passages describe ToolScope as pairing a merger that consolidates overlapping tools with a retriever passing only top-k tools to the agent."
+  },
+  "toolscopemerger": {
+   "evidence_quote": "a graph-based ToolScopeMerger, which consolidates overlapping tools and audits its merges with an LLM Auto-Correction step",
+   "generated_at": "2026-12-11T02:50:13-05:00",
+   "input_hash": "f1923d00e27248b7",
+   "model": "inkling-2-mini",
+   "name": "ToolScopeMerger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "ToolScopeMerger is a graph-based method that consolidates overlapping tools and audits its merges with an LLM Auto-Correction step.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it is graph-based, consolidates overlapping tools, and audits merges with an LLM Auto-Correction step."
+  },
+  "toolscoperetriever": {
+   "evidence_quote": "a ToolScopeRetriever that ranks and selects only the top-k tools for each query using hybrid sparse-plus-dense retrieval and a cross-encoder reranker",
+   "generated_at": "2026-12-11T02:50:13-05:00",
+   "input_hash": "0a87993d9601632f",
+   "model": "inkling-2-mini",
+   "name": "ToolScopeRetriever",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+   ],
+   "text": "ToolScopeRetriever is a method that ranks and selects only the top-k tools for each query using hybrid sparse-plus-dense retrieval and a cross-encoder reranker.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states it ranks and selects only top-k tools per query using hybrid sparse-plus-dense retrieval and a cross-encoder reranker."
   },
   "toolsearch": {
    "evidence_quote": "loads the full schema only when the model calls ToolSearch",
@@ -88176,5 +88508,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-11T01:50:15-05:00"
+ "updated_at": "2026-12-11T02:50:22-05:00"
 }

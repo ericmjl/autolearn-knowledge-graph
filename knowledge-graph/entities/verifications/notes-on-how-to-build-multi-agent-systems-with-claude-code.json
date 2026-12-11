@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1154,
+ "completion_tokens": 927,
+ "reasoning_tokens": 677,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.4,
+ "completion_tokens_all": 927,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "orchestrator-workers architecture",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but does not assert Claude Code uses the architecture."
+  },
+  {
+   "id": 1,
+   "source": "multi-agent systems",
+   "relation": "uses",
+   "target": "filesystem-as-shared-memory",
+   "verdict": "supported",
+   "reason": "Quote lists filesystem-as-shared-memory state as a covered multi-agent pattern."
+  },
+  {
+   "id": 2,
+   "source": "multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "single agents",
+   "verdict": "supported",
+   "reason": "Quote sets single agents and multi-agent systems against each other on token use."
+  },
+  {
+   "id": 3,
+   "source": "orchestrator",
+   "relation": "depends_on",
+   "target": "CLAUDE.md",
+   "verdict": "supported",
+   "reason": "Orchestrator is defined by CLAUDE.md, implying dependence on it."
+  },
+  {
+   "id": 4,
+   "source": "subagent",
+   "relation": "depends_on",
+   "target": "Agent tool",
+   "verdict": "supported",
+   "reason": "Agent tool prompt string is the only parent-to-subagent channel."
+  },
+  {
+   "id": 5,
+   "source": "multi-agent systems",
+   "relation": "uses",
+   "target": "skills",
+   "verdict": "supported",
+   "reason": "Quote lists skills as shared knowledge for multi-agent systems."
+  }
+ ]
+}

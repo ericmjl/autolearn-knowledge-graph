@@ -1,0 +1,136 @@
+{
+ "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b963593861ac2a75",
+ "extracted_at": "2026-12-11T02:20:34-05:00",
+ "prompt_tokens": 1485,
+ "completion_tokens": 4026,
+ "reasoning_tokens": 3095,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 152.2,
+ "completion_tokens_all": 4026,
+ "entities": [
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "building multi-agent systems on Claude Code"
+  },
+  {
+   "name": "multi-agent systems",
+   "type": "Concept",
+   "quote": "Multi-agent systems burn tokens fast."
+  },
+  {
+   "name": "orchestrator-workers architecture",
+   "type": "Method",
+   "quote": "It covers orchestrator-workers architecture"
+  },
+  {
+   "name": "orchestrator",
+   "type": "Concept",
+   "quote": "the orchestrator must be the main session, defined by CLAUDE.md"
+  },
+  {
+   "name": "CLAUDE.md",
+   "type": "Tool",
+   "quote": "the orchestrator must be the main session, defined by CLAUDE.md"
+  },
+  {
+   "name": "subagent",
+   "type": "Concept",
+   "quote": "Subagents cannot spawn subagents"
+  },
+  {
+   "name": "Agent tool",
+   "type": "Tool",
+   "quote": "the Agent tool prompt string is the only channel from parent to subagent"
+  },
+  {
+   "name": "filesystem-as-shared-memory",
+   "type": "Method",
+   "quote": "Filesystem-as-shared-memory with single-owner files."
+  },
+  {
+   "name": "skills",
+   "type": "Concept",
+   "quote": "skills as shared knowledge"
+  },
+  {
+   "name": "single agents",
+   "type": "Concept",
+   "quote": "Single agents use ~4x more tokens than chat"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "checking 50 claims against Anthropic's docs and engineering blog"
+  }
+ ],
+ "relations": [
+  {
+   "source": "multi-agent systems",
+   "relation": "uses",
+   "target": "filesystem-as-shared-memory",
+   "quote": "building multi-agent systems on Claude Code, distilling the patterns the author has found reliable across production systems and checking 50 claims against Anthropic's docs and engineering blog. It covers orchestrator-workers architecture, subagents with isolated context windows, skills as shared knowledge, filesystem-as-shared-memory state",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists filesystem-as-shared-memory state as a covered multi-agent pattern.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "multi-agent systems",
+   "relation": "contrasts_with",
+   "target": "single agents",
+   "quote": "Single agents use ~4x more tokens than chat and multi-agent systems use ~15x more",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets single agents and multi-agent systems against each other on token use."
+  },
+  {
+   "source": "orchestrator",
+   "relation": "depends_on",
+   "target": "CLAUDE.md",
+   "quote": "the orchestrator must be the main session, defined by CLAUDE.md",
+   "verifier": "supported",
+   "verifier_reason": "Orchestrator is defined by CLAUDE.md, implying dependence on it."
+  },
+  {
+   "source": "subagent",
+   "relation": "depends_on",
+   "target": "Agent tool",
+   "quote": "the Agent tool prompt string is the only channel from parent to subagent",
+   "verifier": "supported",
+   "verifier_reason": "Agent tool prompt string is the only parent-to-subagent channel."
+  },
+  {
+   "source": "multi-agent systems",
+   "relation": "uses",
+   "target": "skills",
+   "quote": "building multi-agent systems on Claude Code, distilling the patterns the author has found reliable across production systems and checking 50 claims against Anthropic's docs and engineering blog. It covers orchestrator-workers architecture, subagents with isolated context windows, skills as shared knowledge, filesystem-as-shared-memory state",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists skills as shared knowledge for multi-agent systems.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "orchestrator-workers architecture",
+   "quote": "building multi-agent systems on Claude Code, distilling the patterns the author has found reliable across production systems and checking 50 claims against Anthropic's docs and engineering blog. It covers orchestrator-workers architecture",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but does not assert Claude Code uses the architecture."
+  }
+ ]
+}

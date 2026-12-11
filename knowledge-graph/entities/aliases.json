@@ -16135,7 +16135,9 @@
   "single-agent": {
    "name": "single agent",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "single agents"
+   ],
    "status": "auto"
   },
   "two-tier-structure": {
@@ -27318,7 +27320,9 @@
   "subagents": {
    "name": "subagents",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "subagent"
+   ],
    "status": "auto"
   },
   "merged-read-records": {
@@ -35054,6 +35058,60 @@
   "recall-10": {
    "name": "recall@10",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestrator-workers-architecture": {
+   "name": "orchestrator-workers architecture",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-tool": {
+   "name": "Agent tool",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "filesystem-as-shared-memory": {
+   "name": "filesystem-as-shared-memory",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "skills": {
+   "name": "skills",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagent-filesystem-handoffs": {
+   "name": "subagent filesystem handoffs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestrator-bottleneck": {
+   "name": "orchestrator bottleneck",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestrator-session": {
+   "name": "orchestrator session",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-owner-files": {
+   "name": "single-owner files",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lightweight-references": {
+   "name": "lightweight references",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -50891,6 +50949,26 @@
    "string": 0.824,
    "cosine": 0.907,
    "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "skills",
+   "b": "STILL",
+   "b_id": "still",
+   "string": 0.8,
+   "cosine": 0.702,
+   "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "orchestrator session",
+   "b": "orchestrator-subagent",
+   "b_id": "orchestrator-subagent",
+   "string": 0.78,
+   "cosine": 0.808,
+   "note": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

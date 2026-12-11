@@ -1,0 +1,62 @@
+{
+ "note": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1104,
+ "completion_tokens": 1208,
+ "reasoning_tokens": 975,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.3,
+ "completion_tokens_all": 1208,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "subagent filesystem handoffs",
+   "relation": "improves_on",
+   "target": "orchestrator bottleneck",
+   "verdict": "supported",
+   "reason": "Quote says handoffs relieve the orchestrator bottleneck."
+  },
+  {
+   "id": 1,
+   "source": "orchestrator session",
+   "relation": "uses",
+   "target": "CLAUDE.md",
+   "verdict": "supported",
+   "reason": "Orchestrator session logic lives in CLAUDE.md."
+  },
+  {
+   "id": 2,
+   "source": "orchestrator session",
+   "relation": "uses",
+   "target": "single-owner files",
+   "verdict": "co_mention",
+   "reason": "Subagent results are kept in single-owner files, not the session itself."
+  },
+  {
+   "id": 3,
+   "source": "orchestrator session",
+   "relation": "uses",
+   "target": "lightweight references",
+   "verdict": "supported",
+   "reason": "Session sends the lead lightweight references."
+  },
+  {
+   "id": 4,
+   "source": "shared state",
+   "relation": "depends_on",
+   "target": "termination condition",
+   "verdict": "supported",
+   "reason": "Shared state is reserved behind an explicit termination condition."
+  },
+  {
+   "id": 5,
+   "source": "multi-agent systems",
+   "relation": "measured_by",
+   "target": "tokens",
+   "verdict": "supported",
+   "reason": "Multi-agent systems are quantified by token usage (roughly 15x)."
+  }
+ ]
+}
