@@ -1,0 +1,70 @@
+{
+ "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1385,
+ "completion_tokens": 931,
+ "reasoning_tokens": 654,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.7,
+ "completion_tokens_all": 931,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HippoRAG2",
+   "relation": "uses",
+   "target": "LLM rerankers",
+   "verdict": "supported",
+   "reason": "Quote places LLM rerankers on a graph-augmented dense pipeline such as HippoRAG2."
+  },
+  {
+   "id": 1,
+   "source": "LLM rerankers",
+   "relation": "evaluated_on",
+   "target": "2WikiMultiHopQA",
+   "verdict": "supported",
+   "reason": "Quote reports reranker improvements across 2WikiMultiHopQA cells."
+  },
+  {
+   "id": 2,
+   "source": "LLM rerankers",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote reports reranker improvements across MuSiQue cells."
+  },
+  {
+   "id": 3,
+   "source": "LLM rerankers",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote reports reranker improvements across HotpotQA cells."
+  },
+  {
+   "id": 4,
+   "source": "learned gate",
+   "relation": "measured_by",
+   "target": "LastHop@K",
+   "verdict": "supported",
+   "reason": "Quote gives held-out LastHop@K cost for the learned gate."
+  },
+  {
+   "id": 5,
+   "source": "Platt calibration",
+   "relation": "measured_by",
+   "target": "ECE",
+   "verdict": "supported",
+   "reason": "Quote reports ECE after Platt calibration."
+  },
+  {
+   "id": 6,
+   "source": "union gate",
+   "relation": "contrasts_with",
+   "target": "reranker gate",
+   "verdict": "supported",
+   "reason": "Quote contrasts the two gates and says neither substitutes for the other."
+  }
+ ]
+}

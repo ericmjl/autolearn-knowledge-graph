@@ -1,0 +1,155 @@
+{
+ "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ef67d4234016657d",
+ "extracted_at": "2026-12-11T13:19:59-05:00",
+ "prompt_tokens": 2069,
+ "completion_tokens": 5200,
+ "reasoning_tokens": 3671,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 177.2,
+ "completion_tokens_all": 5200,
+ "entities": [
+  {
+   "name": "gate",
+   "type": "Method",
+   "quote": "A learned per-query gate skips the reranker using only pre-LLM-call features: 27 score and lexical statistics of the two retrieval lists plus a PCA of a small query embedding, with an executable fallback."
+  },
+  {
+   "name": "2WikiMultiHopQA",
+   "type": "Dataset",
+   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule."
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule."
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule."
+  },
+  {
+   "name": "LastHop@K",
+   "type": "Metric",
+   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule."
+  },
+  {
+   "name": "Harm probabilities",
+   "type": "Concept",
+   "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before)."
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before)."
+  },
+  {
+   "name": "ECE",
+   "type": "Metric",
+   "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before)."
+  },
+  {
+   "name": "Platt calibration",
+   "type": "Method",
+   "quote": "Platt calibration gives ECE 0.025 after calibration and 0.094 before."
+  },
+  {
+   "name": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+   "type": "Paper",
+   "quote": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gate",
+   "relation": "evaluated_on",
+   "target": "2WikiMultiHopQA",
+   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places the gate across cells on 2WikiMultiHopQA."
+  },
+  {
+   "source": "gate",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places the gate across cells on MuSiQue."
+  },
+  {
+   "source": "gate",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly places the gate across cells on HotpotQA."
+  },
+  {
+   "source": "gate",
+   "relation": "measured_by",
+   "target": "LastHop@K",
+   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports held-out LastHop@K cost for the gate."
+  },
+  {
+   "source": "Harm probabilities",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before).",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives AUC range for harm probabilities."
+  },
+  {
+   "source": "Platt calibration",
+   "relation": "measured_by",
+   "target": "ECE",
+   "quote": "Platt calibration gives ECE 0.025 after calibration and 0.094 before.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Platt calibration gives ECE values."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "LLM rerankers",
+    "type": "Concept",
+    "quote": "LLM rerankers cost roughly $0.2-0.3 per 1,000 queries and about a second of tail latency over a graph-augmented dense pipeline such as HippoRAG2."
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "HippoRAG2",
+    "type": "Tool",
+    "quote": "LLM rerankers cost roughly $0.2-0.3 per 1,000 queries and about a second of tail latency over a graph-augmented dense pipeline such as HippoRAG2."
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM rerankers",
+    "relation": "uses",
+    "target": "HippoRAG2",
+    "quote": "LLM rerankers cost roughly $0.2-0.3 per 1,000 queries and about a second of tail latency over a graph-augmented dense pipeline such as HippoRAG2."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

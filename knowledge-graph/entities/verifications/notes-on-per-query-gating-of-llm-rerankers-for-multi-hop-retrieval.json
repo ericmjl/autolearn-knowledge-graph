@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1221,
+ "completion_tokens": 583,
+ "reasoning_tokens": 356,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.0,
+ "completion_tokens_all": 583,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gate",
+   "relation": "evaluated_on",
+   "target": "2WikiMultiHopQA",
+   "verdict": "supported",
+   "reason": "Quote explicitly places the gate across cells on 2WikiMultiHopQA."
+  },
+  {
+   "id": 1,
+   "source": "gate",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote explicitly places the gate across cells on MuSiQue."
+  },
+  {
+   "id": 2,
+   "source": "gate",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote explicitly places the gate across cells on HotpotQA."
+  },
+  {
+   "id": 3,
+   "source": "gate",
+   "relation": "measured_by",
+   "target": "LastHop@K",
+   "verdict": "supported",
+   "reason": "Quote reports held-out LastHop@K cost for the gate."
+  },
+  {
+   "id": 4,
+   "source": "Harm probabilities",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote gives AUC range for harm probabilities."
+  },
+  {
+   "id": 5,
+   "source": "Platt calibration",
+   "relation": "measured_by",
+   "target": "ECE",
+   "verdict": "supported",
+   "reason": "Quote states Platt calibration gives ECE values."
+  }
+ ]
+}

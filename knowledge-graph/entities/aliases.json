@@ -35952,6 +35952,66 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "lasthop-k": {
+   "name": "LastHop@K",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harm-probabilities": {
+   "name": "Harm probabilities",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ece": {
+   "name": "ECE",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "platt-calibration": {
+   "name": "Platt calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-query-gating-of-llm-rerankers-for-multi-hop-retrieval": {
+   "name": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-query-gating": {
+   "name": "Per-query gating",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-rerankers": {
+   "name": "LLM rerankers",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hipporag2": {
+   "name": "HippoRAG2",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "learned-gate": {
+   "name": "learned gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reranker-gate": {
+   "name": "reranker gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -52277,6 +52337,36 @@
    "string": 0.851,
    "cosine": 0.837,
    "note": "notes-on-1-introduction-d39377",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Platt calibration",
+   "b": "local calibration",
+   "b_id": "local-calibration",
+   "string": 0.824,
+   "cosine": 0.763,
+   "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Per-query gating",
+   "b": "per-query RAG",
+   "b_id": "per-query-rag",
+   "string": 0.759,
+   "cosine": 0.767,
+   "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "learned gate",
+   "b": "learned stop gate",
+   "b_id": "learned-stop-gate",
+   "string": 0.828,
+   "cosine": 0.861,
+   "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

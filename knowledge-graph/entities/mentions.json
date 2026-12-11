@@ -9240,7 +9240,7 @@
   "type": "Concept",
   "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
   "id": "disposition-direction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
@@ -9249,7 +9249,7 @@
   "type": "Tool",
   "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
   "id": "qwen2.5-coder",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
@@ -9267,7 +9267,7 @@
   "type": "Method",
   "quote": "the same prefill-probe paradigm reaches only AUC 0.632 when moved to SummitBridge-style tool-action rollouts",
   "id": "prefill-probe-paradigm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
@@ -9276,7 +9276,7 @@
   "type": "Dataset",
   "quote": "the same prefill-probe paradigm reaches only AUC 0.632 when moved to SummitBridge-style tool-action rollouts",
   "id": "summitbridge-style-tool-action-rollouts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
@@ -9303,7 +9303,7 @@
   "type": "Tool",
   "quote": "to the </think> boundary for the Goodfire monitor",
   "id": "goodfire-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
@@ -9312,7 +9312,7 @@
   "type": "Concept",
   "quote": "to the </think> boundary for the Goodfire monitor",
   "id": "think-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
@@ -9321,7 +9321,7 @@
   "type": "Concept",
   "quote": "Emotion-concept directions show projections that track the transcript stage, yet no shared-prefix state difference at all (min cosine 0.99999893) before a later behavioral split.",
   "id": "emotion-concept-directions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
@@ -22137,7 +22137,7 @@
   "type": "Tool",
   "quote": "separates Qwen2.5-Coder-32B-Instruct",
   "id": "qwen2.5-coder-1.5b-instruct",
-  "how": "auto-merge string=0.91 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-1-introduction-d39377",
@@ -22146,7 +22146,7 @@
   "type": "Tool",
   "quote": "from the Qwen-Coder-Insecure fine-tune",
   "id": "qwen-coder-insecure-fine-tune",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-1-introduction-d39377",
@@ -22173,7 +22173,7 @@
   "type": "Method",
   "quote": "Llama-3.1-8B behavioral prefill probes",
   "id": "behavioral-prefill-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-1-introduction-d39377",
@@ -22191,7 +22191,7 @@
   "type": "Method",
   "quote": "Gemma-3-27B emotion-concept vectors",
   "id": "emotion-concept-vectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-1-introduction-d39377",
@@ -22200,7 +22200,7 @@
   "type": "Dataset",
   "quote": "in the SummitBridge blackmail scenario",
   "id": "summitbridge-blackmail-scenario",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-1-introduction-d39377",
@@ -22227,7 +22227,7 @@
   "type": "Metric",
   "quote": "blackmail rate 13.3%",
   "id": "blackmail-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-1-introduction-d39377",
@@ -22236,7 +22236,7 @@
   "type": "Method",
   "quote": "a 512-unit MLP does not rescue transfer",
   "id": "512-unit-mlp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-1-introduction",
@@ -53343,6 +53343,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "gate",
+  "type": "Method",
+  "quote": "A learned per-query gate skips the reranker using only pre-LLM-call features: 27 score and lexical statistics of the two retrieval lists plus a PCA of a small query embedding, with an executable fallback.",
+  "id": "gates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "2WikiMultiHopQA",
+  "type": "Dataset",
+  "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
+  "id": "2wikimultihopqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "LastHop@K",
+  "type": "Metric",
+  "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
+  "id": "lasthop-k",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "Harm probabilities",
+  "type": "Concept",
+  "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before).",
+  "id": "harm-probabilities",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before).",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "ECE",
+  "type": "Metric",
+  "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before).",
+  "id": "ece",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "Platt calibration",
+  "type": "Method",
+  "quote": "Platt calibration gives ECE 0.025 after calibration and 0.094 before.",
+  "id": "platt-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "kind": "source-note",
+  "surface": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+  "type": "Paper",
+  "quote": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+  "id": "per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+  "how": "new"
+ },
+ {
   "note": "notes-on-performance-drift-in-agent-systems",
   "kind": "source-note",
   "surface": "Performance Drift in Agent Systems",
@@ -70558,6 +70648,114 @@
   "quote": "even 100%-of-traffic evaluation misses the 5-10% factual inconsistency",
   "id": "100--of-traffic-evaluation",
   "how": "alias"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "Per-query gating",
+  "type": "Method",
+  "quote": "Per-query gating decides which queries spend an expensive reranker",
+  "id": "per-query-gating",
+  "how": "new"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "LLM rerankers",
+  "type": "Tool",
+  "quote": "LLM rerankers add roughly $0.2-0.3 per 1,000 queries",
+  "id": "llm-rerankers",
+  "how": "new"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "HippoRAG2",
+  "type": "Tool",
+  "quote": "on a graph-augmented dense pipeline such as HippoRAG2",
+  "id": "hipporag2",
+  "how": "new"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "2WikiMultiHopQA",
+  "type": "Dataset",
+  "quote": "across 2WikiMultiHopQA, MuSiQue and HotpotQA",
+  "id": "2wikimultihopqa",
+  "how": "alias"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "across 2WikiMultiHopQA, MuSiQue and HotpotQA",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "across 2WikiMultiHopQA, MuSiQue and HotpotQA",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "LastHop@K",
+  "type": "Metric",
+  "quote": "average held-out LastHop@K cost of 1.2 pp",
+  "id": "lasthop-k",
+  "how": "alias"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "ECE",
+  "type": "Metric",
+  "quote": "with ECE 0.025 after Platt calibration and 0.094 before",
+  "id": "ece",
+  "how": "alias"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "Platt calibration",
+  "type": "Method",
+  "quote": "with ECE 0.025 after Platt calibration and 0.094 before",
+  "id": "platt-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "learned gate",
+  "type": "Method",
+  "quote": "a learned gate using only pre-LLM-call features",
+  "id": "learned-gate",
+  "how": "new"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "union gate",
+  "type": "Concept",
+  "quote": "The union gate certifies whether the retrieved set supports a definitive answer",
+  "id": "union-gate",
+  "how": "alias"
+ },
+ {
+  "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+  "kind": "evergreen",
+  "surface": "reranker gate",
+  "type": "Concept",
+  "quote": "the reranker gate certifies whether the re-ranking step earns its spend on this query",
+  "id": "reranker-gate",
+  "how": "new"
  },
  {
   "note": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
