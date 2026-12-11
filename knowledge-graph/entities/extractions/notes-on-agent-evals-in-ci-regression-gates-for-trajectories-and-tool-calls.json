@@ -1,0 +1,267 @@
+{
+ "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "71bcfc1f19a5bd51",
+ "extracted_at": "2026-12-11T09:30:12-05:00",
+ "seconds": 691.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 22505,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Agent Evals in CI",
+   "type": "Concept",
+   "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls"
+  },
+  {
+   "name": "Regression Gates",
+   "type": "Concept",
+   "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls"
+  },
+  {
+   "name": "Trajectories",
+   "type": "Concept",
+   "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls"
+  },
+  {
+   "name": "Tool Calls",
+   "type": "Concept",
+   "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls"
+  },
+  {
+   "name": "Blue IT Systems",
+   "type": "Organization",
+   "quote": "The Blue IT Systems article argues that agents need a tiered regression-gate design in CI"
+  },
+  {
+   "name": "tiered regression-gate design",
+   "type": "Concept",
+   "quote": "agents need a tiered regression-gate design in CI"
+  },
+  {
+   "name": "trajectory",
+   "type": "Concept",
+   "quote": "with the trajectory (tool calls, arguments, and resulting state) as the unit under test rather than the final answer"
+  },
+  {
+   "name": "deterministic checks",
+   "type": "Method",
+   "quote": "It layers deterministic checks on every commit"
+  },
+  {
+   "name": "judge-based scoring",
+   "type": "Method",
+   "quote": "judge-based scoring at merge"
+  },
+  {
+   "name": "per-run cost",
+   "type": "Metric",
+   "quote": "tracks per-run cost as a first-class metric"
+  },
+  {
+   "name": "offline dataset of real failures",
+   "type": "Dataset",
+   "quote": "keeps an offline dataset of real failures paired with online judges over sampled production traces"
+  },
+  {
+   "name": "online judges",
+   "type": "Method",
+   "quote": "keeps an offline dataset of real failures paired with online judges over sampled production traces"
+  },
+  {
+   "name": "private, versioned suite",
+   "type": "Concept",
+   "quote": "ties the durable value to a private, versioned suite that grows with every production failure"
+  },
+  {
+   "name": "τ-bench",
+   "type": "Dataset",
+   "quote": "In τ-bench (June 2024), GPT-4o solved about 61 percent of retail tasks in a single trial"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "In τ-bench (June 2024), GPT-4o solved about 61 percent of retail tasks in a single trial"
+  },
+  {
+   "name": "pass^8",
+   "type": "Metric",
+   "quote": "requiring eight runs of the same task to succeed (pass^8) drops the rate below 25 percent"
+  },
+  {
+   "name": "Single-step evals",
+   "type": "Method",
+   "quote": "Single-step evals stop the agent after one decision and inspect that step"
+  },
+  {
+   "name": "full-turn evals",
+   "type": "Method",
+   "quote": "full-turn evals run the entire loop and score the final response, trajectory, and state changes as one outcome"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's guidance (January 2026) says 20 to 50 tasks drawn from real failures are a sufficient start"
+  },
+  {
+   "name": "repeatability",
+   "type": "Concept",
+   "quote": "Repeatability, not peak capability, is the bottleneck."
+  },
+  {
+   "name": "majority pass",
+   "type": "Metric",
+   "quote": "three trials with majority pass"
+  },
+  {
+   "name": "judges",
+   "type": "Concept",
+   "quote": "Score judges at temperature zero, write rubrics that name explicit conditions, and check judge output against human labels before trusting it."
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Judges need calibration."
+  },
+  {
+   "name": "cost per run",
+   "type": "Metric",
+   "quote": "Cost per run is a first-class metric."
+  },
+  {
+   "name": "judge output",
+   "type": "Concept",
+   "quote": "check judge output against human labels before trusting it"
+  },
+  {
+   "name": "human labels",
+   "type": "Dataset",
+   "quote": "check judge output against human labels before trusting it"
+  },
+  {
+   "name": "cost ceilings",
+   "type": "Concept",
+   "quote": "cost ceilings belong in the deterministic tier"
+  },
+  {
+   "name": "deterministic tier",
+   "type": "Concept",
+   "quote": "cost ceilings belong in the deterministic tier"
+  }
+ ],
+ "relations": [
+  {
+   "source": "tiered regression-gate design",
+   "relation": "uses",
+   "target": "trajectory",
+   "quote": "agents need a tiered regression-gate design in CI, with the trajectory (tool calls, arguments, and resulting state) as the unit under test rather than the final answer",
+   "verifier": "supported",
+   "verifier_reason": "Quote makes trajectory the unit under test for the design.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "τ-bench",
+   "quote": "In τ-bench (June 2024), GPT-4o solved about 61 percent of retail tasks in a single trial",
+   "verifier": "supported",
+   "verifier_reason": "GPT-4o solved retail tasks in τ-bench."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "pass^8",
+   "quote": "In τ-bench (June 2024), GPT-4o solved about 61 percent of retail tasks in a single trial, but requiring eight runs of the same task to succeed (pass^8) drops the rate below 25 percent.",
+   "verifier": "supported",
+   "verifier_reason": "Pass^8 is used to measure GPT-4o's success rate."
+  },
+  {
+   "source": "Single-step evals",
+   "relation": "contrasts_with",
+   "target": "full-turn evals",
+   "quote": "Single-step evals stop the agent after one decision and inspect that step; full-turn evals run the entire loop and score the final response, trajectory, and state changes as one outcome.",
+   "verifier": "supported",
+   "verifier_reason": "Single-step and full-turn evals are contrasted."
+  },
+  {
+   "source": "full-turn evals",
+   "relation": "uses",
+   "target": "trajectory",
+   "quote": "full-turn evals run the entire loop and score the final response, trajectory, and state changes as one outcome",
+   "verifier": "supported",
+   "verifier_reason": "Full-turn evals score trajectory as part of outcome.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "judge-based scoring",
+   "quote": "Deterministic checks run on every commit, judge-based scoring runs at merge",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic checks and judge-based scoring are set against each other."
+  },
+  {
+   "source": "judges",
+   "relation": "depends_on",
+   "target": "calibration",
+   "quote": "Judges need calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Judges need calibration."
+  },
+  {
+   "source": "cost ceilings",
+   "relation": "part_of",
+   "target": "deterministic tier",
+   "quote": "cost ceilings belong in the deterministic tier",
+   "verifier": "supported",
+   "verifier_reason": "Cost ceilings belong in the deterministic tier."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "tiered regression-gate design",
+   "relation": "proposed_by",
+   "target": "Blue IT Systems",
+   "quote": "The Blue IT Systems article argues that agents need a tiered regression-gate design in CI",
+   "verifier": "co_mention",
+   "verifier_reason": "Blue IT Systems article argues for the design, not necessarily proposes it."
+  },
+  {
+   "source": "offline dataset of real failures",
+   "relation": "uses",
+   "target": "online judges",
+   "quote": "keeps an offline dataset of real failures paired with online judges over sampled production traces",
+   "verifier": "co_mention",
+   "verifier_reason": "Dataset is paired with online judges; no active use asserted."
+  },
+  {
+   "source": "τ-bench",
+   "relation": "measured_by",
+   "target": "cost per run",
+   "quote": "Cost per run is a first-class metric.** τ-bench authors reported roughly $0.61 per task and trial",
+   "verifier": "co_mention",
+   "verifier_reason": "Cost per run is reported as a metric; τ-bench is not clearly measured by it."
+  },
+  {
+   "source": "judge output",
+   "relation": "uses",
+   "target": "human labels",
+   "quote": "check judge output against human labels before trusting it",
+   "verifier": "co_mention",
+   "verifier_reason": "Judge output is checked against human labels, not shown to use them."
+  }
+ ]
+}

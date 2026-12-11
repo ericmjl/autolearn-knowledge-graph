@@ -1,0 +1,38 @@
+{
+ "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 930,
+ "completion_tokens": 325,
+ "reasoning_tokens": 209,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.7,
+ "completion_tokens_all": 325,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "single-step evals",
+   "relation": "contrasts_with",
+   "target": "full-turn evals",
+   "verdict": "supported",
+   "reason": "Quote contrasts the two eval types directly."
+  },
+  {
+   "id": 1,
+   "source": "cost ceilings",
+   "relation": "part_of",
+   "target": "deterministic tier",
+   "verdict": "supported",
+   "reason": "Quote states cost ceilings belong in the deterministic tier."
+  },
+  {
+   "id": 2,
+   "source": "online judges",
+   "relation": "uses",
+   "target": "rubric",
+   "verdict": "supported",
+   "reason": "Quote says online judges score traces against a rubric."
+  }
+ ]
+}

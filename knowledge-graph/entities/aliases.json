@@ -8728,7 +8728,9 @@
   "cost-per-run": {
    "name": "cost per run",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "per-run cost"
+   ],
    "status": "auto"
   },
   "effortful-practice": {
@@ -35662,6 +35664,126 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "agent-evals-in-ci": {
+   "name": "Agent Evals in CI",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-gates": {
+   "name": "Regression Gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectories": {
+   "name": "Trajectories",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-calls": {
+   "name": "Tool Calls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blue-it-systems": {
+   "name": "Blue IT Systems",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-regression-gate-design": {
+   "name": "tiered regression-gate design",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory": {
+   "name": "trajectory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-based-scoring": {
+   "name": "judge-based scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-dataset-of-real-failures": {
+   "name": "offline dataset of real failures",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "online-judges": {
+   "name": "online judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "private-versioned-suite": {
+   "name": "private, versioned suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-step-evals": {
+   "name": "Single-step evals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "majority-pass": {
+   "name": "majority pass",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-output": {
+   "name": "judge output",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-ceilings": {
+   "name": "cost ceilings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-tier": {
+   "name": "deterministic tier",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-regression-gates": {
+   "name": "tiered regression gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intermittent-failures": {
+   "name": "intermittent failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strict-sequence-matching": {
+   "name": "strict sequence matching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "private-product-specific-suite": {
+   "name": "private, product-specific suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -51817,6 +51939,116 @@
    "string": 0.72,
    "cosine": 0.872,
    "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agent Evals in CI",
+   "b": "agent evals",
+   "b_id": "agent-evals",
+   "string": 0.741,
+   "cosine": 0.91,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Regression Gates",
+   "b": "non-regression gate",
+   "b_id": "non-regression-gate",
+   "string": 0.882,
+   "cosine": 0.891,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Trajectories",
+   "b": "human trajectories",
+   "b_id": "human-trajectories",
+   "string": 0.786,
+   "cosine": 0.904,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Tool Calls",
+   "b": "tool calling",
+   "b_id": "tool-calling",
+   "string": 0.857,
+   "cosine": 0.953,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trajectory",
+   "b": "Trajectories",
+   "b_id": "trajectories",
+   "string": 0.857,
+   "cosine": 0.86,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge-based scoring",
+   "b": "model-based screening",
+   "b_id": "model-based-screening",
+   "string": 0.75,
+   "cosine": 0.699,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "online judges",
+   "b": "baseline judge",
+   "b_id": "baseline-judge",
+   "string": 0.769,
+   "cosine": 0.771,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "private, versioned suite",
+   "b": "five versioned stores",
+   "b_id": "five-versioned-stores",
+   "string": 0.791,
+   "cosine": 0.698,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deterministic tier",
+   "b": "deterministic gates",
+   "b_id": "deterministic-gates",
+   "string": 0.889,
+   "cosine": 0.745,
+   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tiered regression gates",
+   "b": "tiered regression-gate design",
+   "b_id": "tiered-regression-gate-design",
+   "string": 0.863,
+   "cosine": 0.919,
+   "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "intermittent failures",
+   "b": "intermittent trajectory failures",
+   "b_id": "intermittent-trajectory-failures",
+   "string": 0.784,
+   "cosine": 0.841,
+   "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

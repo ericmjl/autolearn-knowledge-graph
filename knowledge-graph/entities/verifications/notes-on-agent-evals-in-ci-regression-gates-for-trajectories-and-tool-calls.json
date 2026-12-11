@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1319,
+ "completion_tokens": 2567,
+ "reasoning_tokens": 2105,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 48.0,
+ "completion_tokens_all": 2567,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "tiered regression-gate design",
+   "relation": "uses",
+   "target": "trajectory",
+   "verdict": "supported",
+   "reason": "Quote makes trajectory the unit under test for the design."
+  },
+  {
+   "id": 1,
+   "source": "tiered regression-gate design",
+   "relation": "proposed_by",
+   "target": "Blue IT Systems",
+   "verdict": "co_mention",
+   "reason": "Blue IT Systems article argues for the design, not necessarily proposes it."
+  },
+  {
+   "id": 2,
+   "source": "offline dataset of real failures",
+   "relation": "uses",
+   "target": "online judges",
+   "verdict": "co_mention",
+   "reason": "Dataset is paired with online judges; no active use asserted."
+  },
+  {
+   "id": 3,
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "τ-bench",
+   "verdict": "supported",
+   "reason": "GPT-4o solved retail tasks in τ-bench."
+  },
+  {
+   "id": 4,
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "pass^8",
+   "verdict": "supported",
+   "reason": "Pass^8 is used to measure GPT-4o's success rate."
+  },
+  {
+   "id": 5,
+   "source": "Single-step evals",
+   "relation": "contrasts_with",
+   "target": "full-turn evals",
+   "verdict": "supported",
+   "reason": "Single-step and full-turn evals are contrasted."
+  },
+  {
+   "id": 6,
+   "source": "full-turn evals",
+   "relation": "uses",
+   "target": "trajectory",
+   "verdict": "supported",
+   "reason": "Full-turn evals score trajectory as part of outcome."
+  },
+  {
+   "id": 7,
+   "source": "deterministic checks",
+   "relation": "contrasts_with",
+   "target": "judge-based scoring",
+   "verdict": "supported",
+   "reason": "Deterministic checks and judge-based scoring are set against each other."
+  },
+  {
+   "id": 8,
+   "source": "judges",
+   "relation": "depends_on",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Judges need calibration."
+  },
+  {
+   "id": 9,
+   "source": "τ-bench",
+   "relation": "measured_by",
+   "target": "cost per run",
+   "verdict": "co_mention",
+   "reason": "Cost per run is reported as a metric; τ-bench is not clearly measured by it."
+  },
+  {
+   "id": 10,
+   "source": "judge output",
+   "relation": "uses",
+   "target": "human labels",
+   "verdict": "co_mention",
+   "reason": "Judge output is checked against human labels, not shown to use them."
+  },
+  {
+   "id": 11,
+   "source": "cost ceilings",
+   "relation": "part_of",
+   "target": "deterministic tier",
+   "verdict": "supported",
+   "reason": "Cost ceilings belong in the deterministic tier."
+  }
+ ]
+}

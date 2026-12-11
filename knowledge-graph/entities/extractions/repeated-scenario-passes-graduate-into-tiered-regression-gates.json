@@ -1,0 +1,114 @@
+{
+ "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5521745471ab24e2",
+ "extracted_at": "2026-12-11T09:23:37-05:00",
+ "prompt_tokens": 1543,
+ "completion_tokens": 3976,
+ "reasoning_tokens": 3249,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 303.4,
+ "completion_tokens_all": 15976,
+ "entities": [
+  {
+   "name": "repeated scenario passes",
+   "type": "Concept",
+   "quote": "Repeated scenario passes expose intermittent failures that single checks hide"
+  },
+  {
+   "name": "tiered regression gates",
+   "type": "Concept",
+   "quote": "The same repeats graduate into tiered regression gates"
+  },
+  {
+   "name": "intermittent failures",
+   "type": "Concept",
+   "quote": "Repeated scenario passes expose intermittent failures that single checks hide"
+  },
+  {
+   "name": "single-step evals",
+   "type": "Method",
+   "quote": "Single-step evals stop the agent after one decision and inspect that step"
+  },
+  {
+   "name": "full-turn evals",
+   "type": "Method",
+   "quote": "full-turn evals score the final response, trajectory, and state changes as one outcome"
+  },
+  {
+   "name": "strict sequence matching",
+   "type": "Concept",
+   "quote": "The caution is strict sequence matching: agents reach correct results through valid paths the test author did not anticipate"
+  },
+  {
+   "name": "majority pass",
+   "type": "Method",
+   "quote": "non-deterministic cases run three trials with majority pass so sampling noise is not mistaken for regression"
+  },
+  {
+   "name": "cost ceilings",
+   "type": "Concept",
+   "quote": "so cost ceilings belong in the deterministic tier"
+  },
+  {
+   "name": "deterministic tier",
+   "type": "Concept",
+   "quote": "so cost ceilings belong in the deterministic tier"
+  },
+  {
+   "name": "online judges",
+   "type": "Method",
+   "quote": "online judges score sampled production traces against a rubric"
+  },
+  {
+   "name": "rubric",
+   "type": "Concept",
+   "quote": "online judges score sampled production traces against a rubric"
+  },
+  {
+   "name": "private, product-specific suite",
+   "type": "Concept",
+   "quote": "The durable asset is the private, product-specific suite that grows with every production failure"
+  }
+ ],
+ "relations": [
+  {
+   "source": "single-step evals",
+   "relation": "contrasts_with",
+   "target": "full-turn evals",
+   "quote": "Single-step evals stop the agent after one decision and inspect that step; full-turn evals score the final response, trajectory, and state changes as one outcome.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts the two eval types directly."
+  },
+  {
+   "source": "cost ceilings",
+   "relation": "part_of",
+   "target": "deterministic tier",
+   "quote": "so cost ceilings belong in the deterministic tier",
+   "verifier": "supported",
+   "verifier_reason": "Quote states cost ceilings belong in the deterministic tier."
+  },
+  {
+   "source": "online judges",
+   "relation": "uses",
+   "target": "rubric",
+   "quote": "online judges score sampled production traces against a rubric",
+   "verifier": "supported",
+   "verifier_reason": "Quote says online judges score traces against a rubric.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

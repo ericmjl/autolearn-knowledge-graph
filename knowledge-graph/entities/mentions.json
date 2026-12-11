@@ -1005,7 +1005,7 @@
   "type": "Tool",
   "quote": "The routing model in the dataset-versioning source reads the change, the dependency map, and the risk tier, then picks the smallest responsible checks",
   "id": "model-routing",
-  "how": "auto-merge string=1.00 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
@@ -1014,7 +1014,7 @@
   "type": "Concept",
   "quote": "always adds a smoke suite that covers the areas the selector cannot decide",
   "id": "smoke-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
@@ -1023,7 +1023,7 @@
   "type": "Concept",
   "quote": "schedules full regression nightly and before release",
   "id": "full-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
@@ -1032,7 +1032,7 @@
   "type": "Concept",
   "quote": "The aging rules come from the refresh-cadence note",
   "id": "aging-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
@@ -1041,7 +1041,7 @@
   "type": "Concept",
   "quote": "Versioning fills what the aging rules cannot",
   "id": "versioning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
@@ -1050,7 +1050,7 @@
   "type": "Concept",
   "quote": "The frozen slice stays fixed and the rolling set tracks live traffic",
   "id": "frozen-slice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
@@ -1068,7 +1068,7 @@
   "type": "Concept",
   "quote": "not a captured snapshot",
   "id": "captured-snapshot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
@@ -23022,6 +23022,258 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "Agent Evals in CI",
+  "type": "Concept",
+  "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+  "id": "agent-evals-in-ci",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "Regression Gates",
+  "type": "Concept",
+  "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+  "id": "regression-gates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "Trajectories",
+  "type": "Concept",
+  "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+  "id": "trajectories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "Tool Calls",
+  "type": "Concept",
+  "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+  "id": "tool-calls",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "Blue IT Systems",
+  "type": "Organization",
+  "quote": "The Blue IT Systems article argues that agents need a tiered regression-gate design in CI",
+  "id": "blue-it-systems",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "tiered regression-gate design",
+  "type": "Concept",
+  "quote": "agents need a tiered regression-gate design in CI",
+  "id": "tiered-regression-gate-design",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "trajectory",
+  "type": "Concept",
+  "quote": "with the trajectory (tool calls, arguments, and resulting state) as the unit under test rather than the final answer",
+  "id": "trajectory",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "deterministic checks",
+  "type": "Method",
+  "quote": "It layers deterministic checks on every commit",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "judge-based scoring",
+  "type": "Method",
+  "quote": "judge-based scoring at merge",
+  "id": "judge-based-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "per-run cost",
+  "type": "Metric",
+  "quote": "tracks per-run cost as a first-class metric",
+  "id": "cost-per-run",
+  "how": "auto-merge string=1.00 cos=0.94"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "offline dataset of real failures",
+  "type": "Dataset",
+  "quote": "keeps an offline dataset of real failures paired with online judges over sampled production traces",
+  "id": "offline-dataset-of-real-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "online judges",
+  "type": "Method",
+  "quote": "keeps an offline dataset of real failures paired with online judges over sampled production traces",
+  "id": "online-judges",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "private, versioned suite",
+  "type": "Concept",
+  "quote": "ties the durable value to a private, versioned suite that grows with every production failure",
+  "id": "private-versioned-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "τ-bench",
+  "type": "Dataset",
+  "quote": "In τ-bench (June 2024), GPT-4o solved about 61 percent of retail tasks in a single trial",
+  "id": "τ-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "In τ-bench (June 2024), GPT-4o solved about 61 percent of retail tasks in a single trial",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "pass^8",
+  "type": "Metric",
+  "quote": "requiring eight runs of the same task to succeed (pass^8) drops the rate below 25 percent",
+  "id": "pass-8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "Single-step evals",
+  "type": "Method",
+  "quote": "Single-step evals stop the agent after one decision and inspect that step",
+  "id": "single-step-evals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "full-turn evals",
+  "type": "Method",
+  "quote": "full-turn evals run the entire loop and score the final response, trajectory, and state changes as one outcome",
+  "id": "full-turn-evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's guidance (January 2026) says 20 to 50 tasks drawn from real failures are a sufficient start",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "repeatability",
+  "type": "Concept",
+  "quote": "Repeatability, not peak capability, is the bottleneck.",
+  "id": "repeatability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "majority pass",
+  "type": "Metric",
+  "quote": "three trials with majority pass",
+  "id": "majority-pass",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "judges",
+  "type": "Concept",
+  "quote": "Score judges at temperature zero, write rubrics that name explicit conditions, and check judge output against human labels before trusting it.",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "Judges need calibration.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "cost per run",
+  "type": "Metric",
+  "quote": "Cost per run is a first-class metric.",
+  "id": "cost-per-run",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "judge output",
+  "type": "Concept",
+  "quote": "check judge output against human labels before trusting it",
+  "id": "judge-output",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "human labels",
+  "type": "Dataset",
+  "quote": "check judge output against human labels before trusting it",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "cost ceilings",
+  "type": "Concept",
+  "quote": "cost ceilings belong in the deterministic tier",
+  "id": "cost-ceilings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+  "kind": "source-note",
+  "surface": "deterministic tier",
+  "type": "Concept",
+  "quote": "cost ceilings belong in the deterministic tier",
+  "id": "deterministic-tier",
+  "how": "new"
+ },
+ {
   "note": "notes-on-agent-evaluation-readiness-checklist",
   "kind": "source-note",
   "surface": "LangChain",
@@ -35745,7 +35997,7 @@
   "type": "Concept",
   "quote": "The source treats eval dataset versioning as an engineering system: a routing layer that reads change evidence (git diff, dependency map, risk tier, history) and picks the smallest responsible checks for a change, with a smoke suite always on",
   "id": "eval-dataset-versioning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
@@ -35772,7 +36024,7 @@
   "type": "Concept",
   "quote": "need a review cadence with owners",
   "id": "review-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
@@ -35781,7 +36033,7 @@
   "type": "Concept",
   "quote": "Stale mappings are a first-order failure.",
   "id": "stale-mappings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
@@ -35799,7 +36051,7 @@
   "type": "Concept",
   "quote": "Quarantine is tracked, not deletion",
   "id": "deletion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
@@ -35808,7 +36060,7 @@
   "type": "Concept",
   "quote": "shared ownership is slower at first and faster later",
   "id": "shared-ownership",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
@@ -35817,7 +36069,7 @@
   "type": "Concept",
   "quote": "Central QA ownership without product participation creates stale rules",
   "id": "central-qa-ownership",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
@@ -35844,7 +36096,7 @@
   "type": "Concept",
   "quote": "Silent skips and failures to select are the worst outputs.",
   "id": "silent-skips",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
@@ -74374,6 +74626,114 @@
   "quote": "step efficiency asks whether the actual path matched the optimal one or spun into loops",
   "id": "step-efficiency",
   "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "repeated scenario passes",
+  "type": "Concept",
+  "quote": "Repeated scenario passes expose intermittent failures that single checks hide",
+  "id": "repeated-scenario-passes",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "tiered regression gates",
+  "type": "Concept",
+  "quote": "The same repeats graduate into tiered regression gates",
+  "id": "tiered-regression-gates",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "intermittent failures",
+  "type": "Concept",
+  "quote": "Repeated scenario passes expose intermittent failures that single checks hide",
+  "id": "intermittent-failures",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "single-step evals",
+  "type": "Method",
+  "quote": "Single-step evals stop the agent after one decision and inspect that step",
+  "id": "single-step-evals",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "full-turn evals",
+  "type": "Method",
+  "quote": "full-turn evals score the final response, trajectory, and state changes as one outcome",
+  "id": "full-turn-evals",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "strict sequence matching",
+  "type": "Concept",
+  "quote": "The caution is strict sequence matching: agents reach correct results through valid paths the test author did not anticipate",
+  "id": "strict-sequence-matching",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "majority pass",
+  "type": "Method",
+  "quote": "non-deterministic cases run three trials with majority pass so sampling noise is not mistaken for regression",
+  "id": "majority-pass",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "cost ceilings",
+  "type": "Concept",
+  "quote": "so cost ceilings belong in the deterministic tier",
+  "id": "cost-ceilings",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "deterministic tier",
+  "type": "Concept",
+  "quote": "so cost ceilings belong in the deterministic tier",
+  "id": "deterministic-tier",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "online judges",
+  "type": "Method",
+  "quote": "online judges score sampled production traces against a rubric",
+  "id": "online-judges",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "rubric",
+  "type": "Concept",
+  "quote": "online judges score sampled production traces against a rubric",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+  "kind": "evergreen",
+  "surface": "private, product-specific suite",
+  "type": "Concept",
+  "quote": "The durable asset is the private, product-specific suite that grows with every production failure",
+  "id": "private-product-specific-suite",
+  "how": "new"
  },
  {
   "note": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",
