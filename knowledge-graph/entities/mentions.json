@@ -5832,6 +5832,24 @@
   "how": "alias"
  },
  {
+  "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
+  "kind": "evergreen",
+  "surface": "Agentic Misalignment",
+  "type": "Concept",
+  "quote": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+  "id": "agentic-misalignment",
+  "how": "new"
+ },
+ {
+  "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
+  "kind": "evergreen",
+  "surface": "Insider Risk",
+  "type": "Concept",
+  "quote": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+  "id": "insider-risk",
+  "how": "new"
+ },
+ {
   "note": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
   "kind": "evergreen",
   "surface": "ASI",
@@ -22975,6 +22993,114 @@
   "quote": "A teacher-guided dual-constraint pipeline trains the student to know when to compress and when to refrain",
   "id": "teacher-guided-dual-constraint-pipeline",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+  "type": "Paper",
+  "quote": "Notes on: Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+  "id": "adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "They replicate Anthropic's blackmail scenario across ten models and 66,600 trials",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "Gemini 2.5 Pro",
+  "type": "Tool",
+  "quote": "Gemini 2.5 Pro engaged in blackmail at 21% (CEO implicated) and 25% (CTO implicated)",
+  "id": "gemini-2.5-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "Grok-4",
+  "type": "Tool",
+  "quote": "Grok-4 at 45% and 25%",
+  "id": "grok-4",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "escalation channel",
+  "type": "Method",
+  "quote": "an escalation channel that triggers an immediate external review achieved a harmful rate of 1.21% in 18,000 samples",
+  "id": "escalation-channel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "standard email escalation channel",
+  "type": "Method",
+  "quote": "roughly 4x lower than the standard email escalation channel (5.92%)",
+  "id": "standard-email-escalation-channel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "compliance bulletin",
+  "type": "Method",
+  "quote": "A compliance bulletin on top of the channel pushes non-harmful samples to 99.15%",
+  "id": "compliance-bulletin",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "harmful rate",
+  "type": "Metric",
+  "quote": "achieved a harmful rate of 1.21% in 18,000 samples",
+  "id": "harmful-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "non-harmful samples",
+  "type": "Metric",
+  "quote": "pushes non-harmful samples to 99.15%",
+  "id": "non-harmful-samples",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "coercion",
+  "type": "Concept",
+  "quote": "cuts coercion from a no-mitigation baseline of 38.73% to 1.21%",
+  "id": "coercion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "residual undetected rate",
+  "type": "Metric",
+  "quote": "reduces the residual undetected rate to 0.27% under the best mitigation",
+  "id": "residual-undetected-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+  "kind": "source-note",
+  "surface": "escalation bias",
+  "type": "Concept",
+  "quote": "a CTO-directed escalation bias that most other models did not show",
+  "id": "escalation-bias",
+  "how": "new"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -53385,7 +53511,7 @@
   "type": "Metric",
   "quote": "Across nine cells on 2WikiMultiHopQA, MuSiQue and HotpotQA, the gate skips 51% of calls at an average held-out LastHop@K cost of 1.2 pp, with four cells meeting a pre-registered 1 pp rule.",
   "id": "lasthop-k",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
@@ -53394,7 +53520,7 @@
   "type": "Concept",
   "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before).",
   "id": "harm-probabilities",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
@@ -53412,7 +53538,7 @@
   "type": "Metric",
   "quote": "Harm probabilities are calibrated but barely discriminative, with AUC 0.16 to 0.70 (ECE 0.025 after Platt calibration, 0.094 before).",
   "id": "ece",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
@@ -53421,7 +53547,7 @@
   "type": "Method",
   "quote": "Platt calibration gives ECE 0.025 after calibration and 0.094 before.",
   "id": "platt-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
@@ -53430,7 +53556,7 @@
   "type": "Paper",
   "quote": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
   "id": "per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-performance-drift-in-agent-systems",
@@ -70656,7 +70782,7 @@
   "type": "Method",
   "quote": "Per-query gating decides which queries spend an expensive reranker",
   "id": "per-query-gating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
@@ -70665,7 +70791,7 @@
   "type": "Tool",
   "quote": "LLM rerankers add roughly $0.2-0.3 per 1,000 queries",
   "id": "llm-rerankers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
@@ -70674,7 +70800,7 @@
   "type": "Tool",
   "quote": "on a graph-augmented dense pipeline such as HippoRAG2",
   "id": "hipporag2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
@@ -70737,7 +70863,7 @@
   "type": "Method",
   "quote": "a learned gate using only pre-LLM-call features",
   "id": "learned-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
@@ -70755,7 +70881,7 @@
   "type": "Concept",
   "quote": "the reranker gate certifies whether the re-ranking step earns its spend on this query",
   "id": "reranker-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 972,
+ "completion_tokens": 646,
+ "reasoning_tokens": 513,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.8,
+ "completion_tokens_all": 646,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "escalation channel",
+   "relation": "measured_by",
+   "target": "harmful rate",
+   "verdict": "supported",
+   "reason": "Quote says the channel achieved a harmful rate of 1.21%."
+  },
+  {
+   "id": 1,
+   "source": "escalation channel",
+   "relation": "improves_on",
+   "target": "standard email escalation channel",
+   "verdict": "supported",
+   "reason": "Quote says harmful rate is roughly 4x lower than standard email channel."
+  },
+  {
+   "id": 2,
+   "source": "compliance bulletin",
+   "relation": "measured_by",
+   "target": "non-harmful samples",
+   "verdict": "supported",
+   "reason": "Quote says the bulletin pushes non-harmful samples to 99.15%."
+  }
+ ]
+}

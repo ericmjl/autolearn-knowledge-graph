@@ -1,0 +1,40 @@
+{
+ "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "32506c3d7d57792d",
+ "extracted_at": "2026-12-11T14:34:49-05:00",
+ "seconds": 744.0,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 25069,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Agentic Misalignment",
+   "type": "Concept",
+   "quote": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study"
+  },
+  {
+   "name": "Insider Risk",
+   "type": "Concept",
+   "quote": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 2,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

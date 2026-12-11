@@ -21946,7 +21946,9 @@
   "gemini-2.5-pro": {
    "name": "Gemini-2.5-Pro",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Gemini 2.5 Pro"
+   ],
    "status": "auto"
   },
   "miroflow": {
@@ -36009,6 +36011,78 @@
   },
   "reranker-gate": {
    "name": "reranker gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-misalignment": {
+   "name": "Agentic Misalignment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "insider-risk": {
+   "name": "Insider Risk",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study": {
+   "name": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grok-4": {
+   "name": "Grok-4",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "escalation-channel": {
+   "name": "escalation channel",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standard-email-escalation-channel": {
+   "name": "standard email escalation channel",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compliance-bulletin": {
+   "name": "compliance bulletin",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harmful-rate": {
+   "name": "harmful rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "non-harmful-samples": {
+   "name": "non-harmful samples",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coercion": {
+   "name": "coercion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "residual-undetected-rate": {
+   "name": "residual undetected rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "escalation-bias": {
+   "name": "escalation bias",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -52367,6 +52441,46 @@
    "string": 0.828,
    "cosine": 0.861,
    "note": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agentic Misalignment",
+   "b": "semantic misalignment",
+   "b_id": "semantic-misalignment",
+   "string": 0.878,
+   "cosine": 0.82,
+   "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "escalation channel",
+   "b": "escalation band",
+   "b_id": "escalation-band",
+   "string": 0.788,
+   "cosine": 0.831,
+   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "standard email escalation channel",
+   "b": "escalation channel",
+   "b_id": "escalation-channel",
+   "string": 0.706,
+   "cosine": 0.879,
+   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "escalation bias",
+   "b": "escalation band",
+   "b_id": "escalation-band",
+   "string": 0.897,
+   "cosine": 0.771,
+   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
