@@ -1593,24 +1593,24 @@
    "verifier_reason": "Passage explicitly prescribes the same accounting-based rationing approach and lists the same practices."
   },
   "accuracy": {
-   "evidence_quote": "Static unweighted majority voting already lifts accuracy 5-14 points",
-   "generated_at": "2026-12-11T08:45:36-05:00",
-   "input_hash": "4d061d704bfda7e4",
+   "evidence_quote": "frontier-only cost $11.45 at 86% accuracy",
+   "generated_at": "2026-12-11T10:44:32-05:00",
+   "input_hash": "83c5f84d05e45fbd",
    "model": "inkling-2-mini",
    "name": "accuracy",
    "prompt_version": "d4",
    "source_notes": [
+    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
     "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
     "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
     "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
-    "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
-    "escalation-thresholds-come-from-measured-error-rates-per-score-band"
+    "costly-per-call-judges-should-escalate-only-miscalibrated-cases"
    ],
-   "text": "Accuracy is a metric used to score how well a model, judge, or configuration performs, reported as a percentage or point gain.",
+   "text": "Accuracy is a measure of correctness used to score models, judges, and configurations, reported in points or percentages.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly use accuracy as a score of model/judge/config performance, reported as percentages or point gains (e.g., 29.9 points, 5-14 points, 86%, 98.8%)."
+   "verifier_reason": "Passages repeatedly use accuracy as a correctness measure for models, judges, and configurations, reported in points or percentages."
   },
   "accuracy-only-benchmark": {
    "evidence_quote": "a high score on a simple, accuracy-only benchmark is not evidence of dependable real-world behavior",
@@ -10440,8 +10440,8 @@
   },
   "calibration": {
    "evidence_quote": "calibration reruns whenever the rubric, the judge model, the harness, the mappings, or the agent behavior changes",
-   "generated_at": "2026-12-05T04:15:40-05:00",
-   "input_hash": "ce20dc89c08f3fe9",
+   "generated_at": "2026-12-11T10:44:32-05:00",
+   "input_hash": "14b1d4dedd35d430",
    "model": "inkling-2-mini",
    "name": "calibration",
    "prompt_version": "d4",
@@ -10449,14 +10449,14 @@
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
     "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
     "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-    "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
-    "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog"
+    "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog"
    ],
-   "text": "Calibration is the check and adjustment of an evaluator, judge, or decision model so its outputs match human labels or reality; it is rerun when the rubric, judge model, harness, mappings, or agent behavior changes.",
+   "text": "Calibration is the process of checking a judge or evaluator against human labels and repeated judgments so it can be trusted, rerun when the rubric, judge model, harness, mappings, or agent behavior changes.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe calibration as checking/adjusting judges, evaluators, and decision models against human labels or reality, rerun when rubric, model, harness, mappings, or agent behavior change."
+   "verifier_reason": "Passages describe calibration as checking judges against human labels and repeated judgments, rerun when rubric, model, harness, mappings, or behavior change."
   },
   "calibration-cadence": {
    "evidence_quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
@@ -18204,19 +18204,20 @@
    "verifier_reason": "Passages use cost per question to compare summarization strategies (decision-based vs no-summarization/fixed-interval), showing lower cost per question."
   },
   "cost-per-run": {
-   "evidence_quote": "cost per run",
-   "generated_at": "2026-12-04T19:32:50-05:00",
-   "input_hash": "71b784aa0c2b97b3",
+   "evidence_quote": "Cost per run is a first-class metric.",
+   "generated_at": "2026-12-11T10:47:05-05:00",
+   "input_hash": "291ea984d7da97ef",
    "model": "inkling-2-mini",
    "name": "cost per run",
    "prompt_version": "d4",
    "source_notes": [
-    "agent-observability-is-a-lifecycle-not-a-dashboard"
+    "agent-observability-is-a-lifecycle-not-a-dashboard",
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls"
    ],
-   "text": "Cost per run is a metric used to alert on behavior drift in agent runs.",
+   "text": "Cost per run is a metric that tracks the cost of a single run; it is treated as a first-class metric for regression gates and behavior-drift alerts.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage lists cost per run among signals used to alert on behavior drift in agent runs."
+   "verifier_reason": "Passages call per-run cost a first-class metric used in regression gates and behavior-drift alerts."
   },
   "cost-per-success": {
    "evidence_quote": "Cost per success counts full cost over successful tasks only.",
@@ -20644,19 +20645,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "deepseek": {
-   "generated_at": "2026-12-05T01:31:53-05:00",
-   "input_hash": "058eb42df1c15127",
+   "evidence_quote": "108 tool calls against 24 on DeepSeek",
+   "generated_at": "2026-12-11T10:47:05-05:00",
+   "input_hash": "b1fa98113c89ad13",
    "model": "inkling-2-mini",
    "name": "DeepSeek",
    "prompt_version": "d4",
    "source_notes": [
+    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
     "notes-on-detecting-and-preventing-distillation-attacks"
    ],
-   "text": "",
+   "text": "DeepSeek is a model compared in agentic harness, cost and compaction studies, and the actor in a distillation campaign.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages compare DeepSeek in harness/cost/compaction studies and describe it as actor in a distillation campaign."
   },
   "deepseek-coder-1.3b": {
    "generated_at": "2026-12-06T00:31:47-05:00",
@@ -21862,23 +21865,24 @@
    "verifier_reason": "Passage describes a security agent stack correlating signals into an attack signal and states stacks failing criticality get through unnoticed."
   },
   "deterministic-checks": {
-   "evidence_quote": "Deterministic checks run on all traffic; judges run on a biased sample.",
-   "generated_at": "2026-12-05T18:23:26-05:00",
-   "input_hash": "aebbef29e90b9341",
+   "evidence_quote": "Schema validation, regex, length, and banned phrases run on 100 percent of traffic at near-zero cost.",
+   "generated_at": "2026-12-11T10:44:32-05:00",
+   "input_hash": "f342108274dfec4d",
    "model": "inkling-2-mini",
    "name": "deterministic checks",
    "prompt_version": "d4",
    "source_notes": [
     "an-llm-judge-advises-while-deterministic-checks-decide",
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
     "notes-on-analyzing-ai-model-behavior-in-production",
     "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
     "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
     "production-trajectory-evaluation-stacks-deterministic-and-llm-judges"
    ],
-   "text": "Deterministic checks are exact, code-based checks such as schema validation, regex, length, banned phrases, and structured-data matches that run on all traffic and decide outcomes, while LLM judges advise.",
+   "text": "Deterministic checks are exact code-based assertions, such as schema validation, regex, length, banned phrases, and structured-data matches, that run on all traffic and decide outcomes before or instead of LLM judges.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state deterministic checks are exact code-based checks (schema validation, regex, length, banned phrases, structured-data matches) running on all traffic and deciding outcomes, with LLM judges advising."
+   "verifier_reason": "Passages define deterministic checks as exact code-based assertions (schema, regex, length, banned phrases, structured-data matches) run on all traffic, deciding before or instead of judges."
   },
   "deterministic-core": {
    "evidence_quote": "gates produced eight of the nine observed corrections at zero marginal cost",
@@ -23296,19 +23300,20 @@
   },
   "drift-alarm": {
    "evidence_quote": "treat the gap between the two as the drift alarm",
-   "generated_at": "2026-12-10T08:46:07-05:00",
-   "input_hash": "09458e062e68e558",
+   "generated_at": "2026-12-11T10:47:05-05:00",
+   "input_hash": "5edff4ec0f1d8fd3",
    "model": "inkling-2-mini",
    "name": "drift alarm",
    "prompt_version": "d4",
    "source_notes": [
     "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
-    "notes-on-judge-calibration-meta-evaluation"
+    "notes-on-judge-calibration-meta-evaluation",
+    "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
    ],
-   "text": "A drift alarm is the gap between a stable gold set and a shadow set built on the traffic window, used to flag drift and trigger emergency recalibration.",
+   "text": "A drift alarm is the signal from the gap between two evaluation sets, such as gold and shadow or frozen and rolling, that shows the system has degraded; it triggers recalibration or retirement of stale slices.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define the drift alarm as the gap between a stable gold set and a shadow set built on the traffic window, triggering emergency recalibration."
+   "verifier_reason": "Passages define drift alarm as the gap between two eval sets (gold/shadow, frozen/rolling), triggering recalibration or stale-slice retirement."
   },
   "drift-alert": {
    "generated_at": "2026-12-04T16:40:27-05:00",
@@ -31982,19 +31987,21 @@
    "verifier_reason": "Passage states it reveals errors compounding silently across turns and shows fewer passing test cases than final-output-only evaluation."
   },
   "full-turn-evals": {
-   "evidence_quote": "Full-turn evals must grade response, trajectory, and state changes, not just say-things.",
-   "generated_at": "2026-12-04T20:18:39-05:00",
-   "input_hash": "bb50a9e627d17e9e",
+   "evidence_quote": "full-turn evals run the entire loop and score the final response, trajectory, and state changes as one outcome",
+   "generated_at": "2026-12-11T10:48:18-05:00",
+   "input_hash": "c7ea9d6ad0fd6461",
    "model": "inkling-2-mini",
    "name": "full-turn evals",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-agent-evaluation-readiness-checklist"
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+    "notes-on-agent-evaluation-readiness-checklist",
+    "repeated-scenario-passes-graduate-into-tiered-regression-gates"
    ],
-   "text": "Full-turn evals grade an agent's response, trajectory, and state changes, not just what it says.",
+   "text": "Full-turn evals are evaluations that run the entire agent loop and score the final response, trajectory, and state changes as one outcome.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states full-turn evals must grade response, trajectory, and state changes, not just say-things."
+   "verifier_reason": "Passages directly state full-turn evals run the entire loop and score final response, trajectory, and state changes as one outcome."
   },
   "function-calling": {
    "generated_at": "2026-12-05T08:37:07-05:00",
@@ -34215,9 +34222,9 @@
    "verifier_reason": "Passages describe it as a model used as an LLM judge (AlpacaEval) and in self-incrimination experiments, reducing undetected successful attacks from 33% to 14%."
   },
   "gpt-4o": {
-   "evidence_quote": "the best, GPT-4o, averaged under 50%",
-   "generated_at": "2026-12-11T01:46:18-05:00",
-   "input_hash": "b3837ee66e8138ce",
+   "evidence_quote": "above rStar-Math (95.20%) and GPT-4o (92.90%)",
+   "generated_at": "2026-12-11T10:44:32-05:00",
+   "input_hash": "adf5cfb1bec1b048",
    "model": "inkling-2-mini",
    "name": "GPT-4o",
    "prompt_version": "d4",
@@ -34227,12 +34234,12 @@
     "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
     "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
     "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
-    "notes-on-bench-benchmarking-ai-agents-for-the-real-world"
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls"
    ],
-   "text": "GPT-4o is a model evaluated across reasoning, tool-use, and agent-reliability benchmarks.",
+   "text": "GPT-4o is a model evaluated across benchmarks such as JitVul, Code Contest, GSM8K, ToolScope, and τ-bench, where it is compared with other models on accuracy and task success.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-4o evaluated in reasoning benchmarks, tool-use (ToolScope), and agent-reliability benchmarks."
+   "verifier_reason": "Passages present GPT-4o as a model evaluated on JitVul, Code Contest, GSM8K, ToolScope, and τ-bench, compared on accuracy and task success."
   },
   "gpt-4o-mini": {
    "evidence_quote": "GPT-4o outperforms GPT-4o-mini",
@@ -35457,22 +35464,23 @@
   },
   "haiku": {
    "evidence_quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A",
-   "generated_at": "2026-12-10T14:45:25-05:00",
-   "input_hash": "67ece1e86ddfacba",
+   "generated_at": "2026-12-11T10:45:20-05:00",
+   "input_hash": "5e77155bcb1886c0",
    "model": "inkling-2-mini",
    "name": "Haiku",
    "prompt_version": "d4",
    "source_notes": [
+    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "notes-on-agent-harnesses-need-their-ebpf",
     "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
     "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
     "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
     "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
    ],
-   "text": "Haiku is a small model used for lightweight work such as formatting, classification, simple Q&A and verification, including polling reruns and filtering noise.",
+   "text": "Haiku is a small model used for cheap formatting, classification, simple Q&A and verifier subagents that poll reruns and filter noise; it carries a 0.25x effective-token multiplier.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Haiku as a small model for formatting, classification, simple Q&A and verification/polling reruns."
+   "verifier_reason": "Passages identify Haiku as a small/cheap model for formatting, classification, simple Q&A and verifier subagents polling reruns, with a 0.25x multiplier."
   },
   "haiku-4.5": {
    "evidence_quote": "Haiku 4.5 in the Claude ecosystem",
@@ -35912,23 +35920,23 @@
   },
   "harness": {
    "evidence_quote": "An agent is a model plus a harness, and the harness decides what the model sees, how the agent calls tools, and how it hands over the final answer.",
-   "generated_at": "2026-12-11T08:47:22-05:00",
-   "input_hash": "73697b835c6a8106",
+   "generated_at": "2026-12-11T10:45:20-05:00",
+   "input_hash": "72d1d9993ba2b89f",
    "model": "inkling-2-mini",
    "name": "harness",
    "prompt_version": "d4",
    "source_notes": [
+    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
     "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
     "harness-levers-beside-a-per-task-threshold-keep-sessions-lean",
     "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
-    "held-out-cases-are-finite-inventory-never-a-renewable-service",
-    "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance"
+    "held-out-cases-are-finite-inventory-never-a-renewable-service"
    ],
-   "text": "A harness is the part of an agent around the model that decides what the model sees, how the agent calls tools, and how it hands over the final answer.",
+   "text": "A harness is the loop and configuration around a model that decides what the model sees, how the agent calls tools, the turns and final handover, and strongly affects benchmark scores and cost.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage states an agent is a model plus a harness, and the harness decides what the model sees, how tools are called, and how the final answer is handed over."
+   "verifier_reason": "Passages define the harness as the loop/configuration around the model deciding turns, tool calls, what the model sees and final handover, affecting scores and cost."
   },
   "harness-bench": {
    "evidence_quote": "The paper reports Harness-Bench results: on 274 general tasks and 1,408 scored modules",
@@ -37890,20 +37898,21 @@
    "verifier_reason": "Passage says each task combines executable evidence with a human acceptance review, matching the proposed definition."
   },
   "human-agreement": {
-   "evidence_quote": "Human agreement on a frozen label set",
-   "generated_at": "2026-12-06T05:21:27-05:00",
-   "input_hash": "adf0bd4ed29e8eb8",
+   "evidence_quote": "Aim for 80% to 85% human agreement before automating labels",
+   "generated_at": "2026-12-11T10:48:18-05:00",
+   "input_hash": "306426ea0d551a8d",
    "model": "inkling-2-mini",
    "name": "human agreement",
    "prompt_version": "d4",
    "source_notes": [
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
+    "notes-on-managing-data-quality-for-llm-evals",
     "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite"
    ],
-   "text": "Human agreement is a measure of how well a judge matches human raters, checked on a frozen label set.",
+   "text": "Human agreement is the measure of how closely an automated labeling or judging process matches human labels, used to gate automation and calibration.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe human agreement as judge-human rater match, checked on a frozen label set."
+   "verifier_reason": "Passages link human agreement to matching human labels, gating automation, and calibrating judges against human labels."
   },
   "human-agreement-tracking": {
    "evidence_quote": "Score a small labeled audit set on a fixed cadence and track agreement between scorer and human labels",
@@ -38260,24 +38269,24 @@
    "verifier_reason": "Passages state the human-labelled set is re-checked before new scores count and that the calibration cadence re-runs the judge against it on a fixed schedule."
   },
   "human-labels": {
-   "evidence_quote": "A production faithfulness judge is calibrated against human labels",
-   "generated_at": "2026-12-06T13:42:42-05:00",
-   "input_hash": "b94075a31bd541ca",
+   "evidence_quote": "score the judge against human labels with classification metrics",
+   "generated_at": "2026-12-11T10:45:20-05:00",
+   "input_hash": "316680f264d92307",
    "model": "inkling-2-mini",
    "name": "Human labels",
    "prompt_version": "d4",
    "source_notes": [
     "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
     "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
-    "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial",
-    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+    "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial"
    ],
-   "text": "Human labels are human-provided ground-truth labels used to calibrate and score judges, measuring whether judge scores agree with people on live traffic.",
+   "text": "Human labels are human-provided ground-truth labels used to calibrate and check judges, measure agreement, and gate whether judge output can be trusted.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe human labels as ground truth used to calibrate/score judges and measure agreement with people on live traffic."
+   "verifier_reason": "Passages describe human labels as ground truth used to calibrate judges, measure agreement, and gate trust in judge output."
   },
   "human-level-intelligence": {
    "evidence_quote": "LLMs have demonstrated remarkable potential in achieving human-level intelligence through acquisition of vast amounts of web knowledge",
@@ -41513,9 +41522,9 @@
    "verifier_reason": "Passages state JSON Schema proves shape not truth, is used for structured output, and cannot express conventions carried by tool-use examples."
   },
   "judge": {
-   "evidence_quote": "The guide turns an LLM judge from vibes into an instrument",
-   "generated_at": "2026-12-08T13:20:49-05:00",
-   "input_hash": "b5c0517e20e25f92",
+   "evidence_quote": "Online judges continuously score sampled production traces against a rubric",
+   "generated_at": "2026-12-11T10:45:20-05:00",
+   "input_hash": "b7db837b8992615e",
    "model": "inkling-2-mini",
    "name": "judge",
    "prompt_version": "d4",
@@ -41524,13 +41533,13 @@
     "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
     "notes-on-1-introduction",
-    "notes-on-analyzing-ai-model-behavior-in-production",
-    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+    "notes-on-analyzing-ai-model-behavior-in-production"
    ],
-   "text": "A judge is an LLM-based evaluator that scores or selects candidates and is calibrated against human references before it gates decisions.",
+   "text": "A judge is an evaluation component that scores sampled traces, candidates or outputs against rubrics or proxy signals; it is calibrated against human labels and is not deterministic.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe an LLM judge that scores/selects candidates and is calibrated against human references before gating decisions."
+   "verifier_reason": "Passages describe judges as scoring sampled traces/candidates against rubrics or proxy signals, calibrated against human labels and not deterministic."
   },
   "judge-bench": {
    "evidence_quote": "JUDGE-BENCH across 20 NLP tasks and 11 judge models found the highest-valid-response models averaging only modest chance-corrected agreement",
@@ -50278,21 +50287,22 @@
    "verifier_reason": "Passage states the dbt-llm-evals model register makes ownership explicit: evals run as dbt models, so pipeline owner owns drift detection."
   },
   "model-routing": {
-   "evidence_quote": "a per-request classifier that sends easy calls to a cheap model and escalates hard ones",
-   "generated_at": "2026-12-10T06:46:28-05:00",
-   "input_hash": "2a79a32bb4045bf1",
+   "evidence_quote": "model routing is a cost-quality optimization problem",
+   "generated_at": "2026-12-11T10:46:12-05:00",
+   "input_hash": "7460f5b2e211f107",
    "model": "inkling-2-mini",
    "name": "Model routing",
    "prompt_version": "d4",
    "source_notes": [
+    "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
     "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
     "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
     "notes-on-model-routing-as-an-eval-problem-mercor-enterprise"
    ],
-   "text": "Model routing is a per-request technique that sends easy calls to a cheap model and escalates hard ones, used as a cost-quality optimization to pick the least expensive model that still meets required performance.",
+   "text": "Model routing is a technique that sends requests to the least expensive model that still meets required performance, escalating hard cases.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state the per-request classifier mechanism, cheap/frontier split, and cost-quality optimization goal of least expensive model meeting required performance."
+   "verifier_reason": "Passages describe a per-request classifier sending easy calls to cheap models and escalating hard ones, aiming for least expensive model meeting required performance."
   },
   "model-routing-as-an-eval-problem": {
    "generated_at": "2026-12-04T17:32:55-05:00",
@@ -62787,20 +62797,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "quarantine": {
-   "evidence_quote": "known-flaky tests should not appear in the agent's feedback, or be explicitly labeled advisory",
-   "generated_at": "2026-12-05T17:32:20-05:00",
-   "input_hash": "7fde79e945eab78c",
+   "evidence_quote": "Quarantine is tracked, not deletion",
+   "generated_at": "2026-12-11T10:48:18-05:00",
+   "input_hash": "f1f401ae25637090",
    "model": "inkling-2-mini",
    "name": "quarantine",
    "prompt_version": "d4",
    "source_notes": [
     "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
+    "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
     "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai"
    ],
-   "text": "Quarantine is a method for keeping items out of an agent's feedback or holdout eligibility for a defined period, such as known-flaky tests or newly sampled cases.",
+   "text": "Quarantine is a technique for holding back unreliable or not-yet-eligible items, such as flaky tests or new production cases, with owners, reasons, and expiry dates before they are used.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe quarantining known-flaky tests from agent feedback and newly sampled cases before holdout eligibility for a defined period."
+   "verifier_reason": "Passages describe holding back flaky tests or new cases, tracked with owners, reasons, expiry dates, before eligibility/use."
   },
   "quarantine-and-attribution": {
    "evidence_quote": "Quarantine and attribution turn flaky judge scores into named failure layers.",
@@ -66617,20 +66628,21 @@
    "verifier_reason": "Passage describes byte-identical requests with one dimension varied at a time, cache-bypassing repeats, pairwise A/B swaps and replayed parsers locating variance source."
   },
   "repeatability": {
-   "evidence_quote": "Repeatability must be measured separately from calibration.",
-   "generated_at": "2026-12-06T13:43:04-05:00",
-   "input_hash": "ae49f07f79a25742",
+   "evidence_quote": "Repeatability must be measured separately from calibration",
+   "generated_at": "2026-12-11T10:48:18-05:00",
+   "input_hash": "6fe19d5964e22fc2",
    "model": "inkling-2-mini",
    "name": "repeatability",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
     "notes-on-beyond-prompts-measuring-and-optimizing-llm-tool-agent-harnesses",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
    ],
-   "text": "Repeatability is a measure of whether a judge gives consistent labels across repeated trials, reported separately from calibration.",
+   "text": "Repeatability is a measure of how consistently an agent, judge, or harness performs across repeated trials, reported separately from calibration.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe repeated trials reporting unanimous rate/per-case label distributions, measured separately from calibration."
+   "verifier_reason": "Passages describe consistency across repeated trials, reported separately from calibration, for agents/judges/harnesses."
   },
   "repeated-paired-trials": {
    "evidence_quote": "Repeated paired trials beat single-run release gates, because one stochastic attempt cannot support a release verdict.",
@@ -68950,6 +68962,23 @@
    "verdict": "supported",
    "verifier_reason": "Passage says it is the eval-set partition growing coverage with recent edge cases, alongside a stable regression core."
   },
+  "rolling-set": {
+   "evidence_quote": "a rolling set for recent production changes",
+   "generated_at": "2026-12-11T10:48:53-05:00",
+   "input_hash": "14ba6c3c766c09b0",
+   "model": "inkling-2-mini",
+   "name": "rolling set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+    "notes-on-managing-data-quality-for-llm-evals",
+    "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
+   ],
+   "text": "A rolling set is a set of recent production examples that tracks live traffic and is refreshed on the traffic cadence, alongside a frozen golden set for release checks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as tracking live/recent production traffic, refreshed on traffic cadence, alongside a frozen golden set for release checks."
+  },
   "rolling-slice": {
    "generated_at": "2026-12-10T16:44:47-05:00",
    "input_hash": "f0472e338986f5b5",
@@ -69432,8 +69461,8 @@
   },
   "rubrics": {
    "evidence_quote": "The rubric must be explicit and versioned.",
-   "generated_at": "2026-12-10T06:43:02-05:00",
-   "input_hash": "60ccb242fdc16264",
+   "generated_at": "2026-12-11T10:46:12-05:00",
+   "input_hash": "111f914fc97c9385",
    "model": "inkling-2-mini",
    "name": "rubrics",
    "prompt_version": "d4",
@@ -69442,12 +69471,13 @@
     "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
     "notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails",
     "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
-    "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic"
+    "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
+    "repeated-scenario-passes-graduate-into-tiered-regression-gates"
    ],
-   "text": "Rubrics are explicit, versioned criteria used to grade outputs and judges, defining what counts as good or bad and requiring evidence-cited verdicts and human calibration.",
+   "text": "Rubrics are explicit, versioned criteria for grading outputs and judges, often binary or analytic, calibrated against human-labeled sets.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe rubrics as explicit, versioned criteria for grading, requiring evidence-cited verdicts and human calibration."
+   "verifier_reason": "Passages describe explicit, versioned, binary/analytic rubrics used to grade outputs/judges and calibrated against human-labeled sets."
   },
   "rug-pull": {
    "evidence_quote": "in a rug-pull attack, a server introduces malicious changes after it has been approved",
@@ -70787,19 +70817,20 @@
   },
   "sealed-harness": {
    "evidence_quote": "its sealed harness removes git history and network access so the score reflects ability rather than retrieval",
-   "generated_at": "2026-12-06T09:39:56-05:00",
-   "input_hash": "4dc1507752493cb0",
+   "generated_at": "2026-12-11T10:48:53-05:00",
+   "input_hash": "22907f2c528240dc",
    "model": "inkling-2-mini",
    "name": "sealed harness",
    "prompt_version": "d4",
    "source_notes": [
+    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
     "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
    ],
-   "text": "A sealed harness is a setup that removes git history and network access so a score reflects ability rather than retrieval, isolating the answer channel.",
+   "text": "A sealed harness is a benchmark setup that strips leakage, such as git history and network access, so the score reflects ability rather than retrieval.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state it removes git history and network access, isolating the answer channel so scores reflect ability."
+   "verifier_reason": "Passages state sealed harnesses strip leakage, remove git history and network access, and make scores reflect ability rather than retrieval."
   },
   "sealed-holdout": {
    "evidence_quote": "Suites are split into a development set tuned against and a sealed holdout used only before releases and model upgrades.",
@@ -77429,21 +77460,22 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "stolen-thoughts": {
-   "evidence_quote": "Stolen Thoughts: How Encrypted AI Reasoning Leaked API Keys and Passwords",
-   "generated_at": "2026-12-05T12:34:21-05:00",
-   "input_hash": "37827ab756e156b5",
+   "evidence_quote": "concealed-reasoning blocks shipped by major providers are portable artifacts, not confidentiality boundaries",
+   "generated_at": "2026-12-11T10:46:12-05:00",
+   "input_hash": "1b23f0925296ffc1",
    "model": "inkling-2-mini",
    "name": "Stolen Thoughts",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
     "notes-on-stealing-openai-reasoning-traces-via-compaction-smuggling-xint-blog-insights-from",
-    "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords"
+    "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
+    "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets"
    ],
-   "text": "Stolen Thoughts is a paper about encrypted AI reasoning leaking API keys and passwords; OpenAI deployed mitigations in response to it.",
+   "text": "Stolen Thoughts is a research result showing that concealed-reasoning blocks from major providers are portable artifacts, not confidentiality boundaries, and can leak secrets.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages identify it as a paper on encrypted AI reasoning leaking API keys and passwords, with OpenAI deploying mitigations in response."
+   "verifier_reason": "Passages describe a MATS research result showing concealed-reasoning blocks are portable artifacts, not confidentiality boundaries, leaking secrets."
   },
   "stolen-thoughts-attack": {
    "evidence_quote": "which stopped the cross-model replay in the Stolen Thoughts attack",
@@ -77687,20 +77719,21 @@
   },
   "stratified-sample": {
    "evidence_quote": "Sampling by cohort, query type, user segment or embedding cluster spreads floor-based representation per slice",
-   "generated_at": "2026-12-07T18:19:40-05:00",
-   "input_hash": "7b7889c631e2bb39",
+   "generated_at": "2026-12-11T10:46:12-05:00",
+   "input_hash": "3210b02aa230e819",
    "model": "inkling-2-mini",
    "name": "stratified sample",
    "prompt_version": "d4",
    "source_notes": [
     "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
-    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+    "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
    ],
-   "text": "A stratified sample is a sampling method that spreads representation across slices such as cohort, query type, user segment or embedding cluster, so tail slices are not hidden.",
+   "text": "A stratified sample draws recent production traffic across cohorts, query types, user segments or embedding clusters so tail slices are represented.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a stratified sample as spreading representation across slices (cohort, query type, user segment, embedding cluster) so tail slices are not hidden."
+   "verifier_reason": "Passages describe sampling recent production traffic across cohorts, query types, user segments or embedding clusters to represent tail slices."
   },
   "stratified-sampling": {
    "evidence_quote": "stratified sampling of live traffic scored against a frozen baseline",
@@ -78449,19 +78482,20 @@
   },
   "success-rate": {
    "evidence_quote": "the average harness effect on success rate stays within ±2% on SWE-bench Lite",
-   "generated_at": "2026-12-06T09:39:56-05:00",
-   "input_hash": "18452923e4bbf0d2",
+   "generated_at": "2026-12-11T10:48:53-05:00",
+   "input_hash": "c27e08214ba730a9",
    "model": "inkling-2-mini",
    "name": "success rate",
    "prompt_version": "d4",
    "source_notes": [
+    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "notes-on-harness-affects-cost-more-than-correctness",
     "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
    ],
-   "text": "Success rate is the measure of task success used to score model-harness pairs; harness choice barely moves it while shifting cost sharply.",
+   "text": "Success rate is the measure of task success used to score model-harness performance on benchmarks such as SWE-bench Lite and Terminal-Bench 2.0.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use success rate to score model-harness pairs; harness choice barely moves it while shifting cost sharply."
+   "verifier_reason": "Passages use success rate as the measure of task success in harness-choice comparisons on SWE-bench Lite and Terminal-Bench 2.0."
   },
   "sufficiency": {
    "evidence_quote": "sufficiency measures whether the context contains everything needed for a definitive answer",
@@ -78986,20 +79020,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "swe-bench-lite": {
-   "evidence_quote": "A study of 21 model-harness pairs across seven models and three harnesses (Claude Code, Codex CLI, Pi) on SWE-bench Lite and Terminal-Bench 2.0.",
-   "generated_at": "2026-12-06T09:39:56-05:00",
-   "input_hash": "d04dbc4a5893e16e",
+   "evidence_quote": "sealing SWE-bench Lite from external network access",
+   "generated_at": "2026-12-11T10:48:53-05:00",
+   "input_hash": "9ccf9570b2db7d87",
    "model": "inkling-2-mini",
    "name": "SWE-bench Lite",
    "prompt_version": "d4",
    "source_notes": [
+    "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "notes-on-harness-affects-cost-more-than-correctness",
     "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
    ],
-   "text": "SWE-bench Lite is a benchmark used to compare model-harness pairs on task success and cost, sealed from external network access.",
+   "text": "SWE-bench Lite is a benchmark used to compare harness choice effects on task success and cost, sealed from external network access.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a benchmark for comparing model-harness pairs on success and cost, sealed from external network access."
+   "verifier_reason": "Passages describe it as a benchmark used to compare harness choice effects on task success and cost, sealed from external network access."
   },
   "swe-bench-multilingual": {
    "evidence_quote": "SWE-bench Multilingual containers retained Git history beyond the specified base commit for non-Python repositories",
@@ -79020,21 +79055,23 @@
    "verifier_reason": "Passages state it is a coding-agent benchmark whose non-Python containers retained Git history beyond the base commit, enabling repair-commit lookup and patch copying."
   },
   "swe-bench-pro": {
+   "candidate": "SWE-bench Pro is a benchmark of software-engineering tasks used to evaluate coding agents and audit their trajectories and resolutions.",
    "evidence_quote": "100 SWE-bench Pro tasks, 11 repositories, 300 trajectories",
-   "generated_at": "2026-12-06T02:30:43-05:00",
-   "input_hash": "2c57750fd2648940",
+   "generated_at": "2026-12-11T10:47:05-05:00",
+   "input_hash": "09e67ca257f93400",
    "model": "inkling-2-mini",
    "name": "SWE-bench Pro",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
     "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",
     "notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution",
     "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
    ],
-   "text": "SWE-bench Pro is a benchmark of software-engineering tasks used to evaluate coding-agent trajectories and scores.",
+   "text": "",
    "type": "Dataset",
-   "verdict": "supported",
-   "verifier_reason": "Passages describe SWE-bench Pro tasks/trajectories used to evaluate coding-agent scores and resolutions."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: calls it 'coding agent', which the passages do not say; verifier: Passages describe SWE-bench Pro as a benchmark of tasks used to evaluate/audit coding-agent trajectories and resolutions."
   },
   "swe-bench-pro-v2": {
    "evidence_quote": "On SWE-Bench Pro V2 certification tasks",
@@ -89197,5 +89234,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-11T08:50:08-05:00"
+ "updated_at": "2026-12-11T10:49:31-05:00"
 }

@@ -1,0 +1,184 @@
+{
+ "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "01e7ae50dcbf9a0b",
+ "extracted_at": "2026-12-11T10:19:47-05:00",
+ "prompt_tokens": 2093,
+ "completion_tokens": 5283,
+ "reasoning_tokens": 4139,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.8,
+ "completion_tokens_all": 5283,
+ "entities": [
+  {
+   "name": "Toloka",
+   "type": "Organization",
+   "quote": "Toloka compared two harnesses"
+  },
+  {
+   "name": "Harbor",
+   "type": "Tool",
+   "quote": "Harbor with its native Terminus-2 agent"
+  },
+  {
+   "name": "Toloka Forge",
+   "type": "Tool",
+   "quote": "Toloka Forge, open source under Apache 2.0"
+  },
+  {
+   "name": "Terminus-2",
+   "type": "Tool",
+   "quote": "Harbor with its native Terminus-2 agent"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "Haiku 5.5 on the same 50 Terminal-Bench tasks"
+  },
+  {
+   "name": "Haiku 5.5",
+   "type": "Tool",
+   "quote": "Haiku 5.5 on the same 50 Terminal-Bench tasks"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Accuracy mostly does not separate the harnesses"
+  },
+  {
+   "name": "cost",
+   "type": "Metric",
+   "quote": "cost separates them on every model"
+  },
+  {
+   "name": "machine time",
+   "type": "Metric",
+   "quote": "needed 2.7x more machine time"
+  },
+  {
+   "name": "turns",
+   "type": "Metric",
+   "quote": "Harbor takes more turns on nine of ten models"
+  },
+  {
+   "name": "tool calls",
+   "type": "Concept",
+   "quote": "up to 4.5x the tool calls"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Harbor",
+   "relation": "uses",
+   "target": "Terminus-2",
+   "quote": "Harbor with its native Terminus-2 agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Harbor has its native Terminus-2 agent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Haiku 5.5",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "quote": "Haiku 5.5 on the same 50 Terminal-Bench tasks",
+   "verifier": "supported",
+   "verifier_reason": "Haiku 5.5 is run on 50 Terminal-Bench tasks."
+  },
+  {
+   "source": "Toloka Forge",
+   "relation": "improves_on",
+   "target": "Harbor",
+   "quote": "across the board, $1,731 on Harbor against $1,414 on Toloka Forge for identical work",
+   "verifier": "supported",
+   "verifier_reason": "Toloka Forge costs less for identical work than Harbor."
+  },
+  {
+   "source": "Harbor",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "Harbor cost 1.22x more in API spend",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Harbor cost 1.22x more in API spend."
+  },
+  {
+   "source": "Harbor",
+   "relation": "measured_by",
+   "target": "machine time",
+   "quote": "Harbor cost 1.22x more in API spend and needed 2.7x more machine time",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Harbor needed 2.7x more machine time."
+  },
+  {
+   "source": "Harbor",
+   "relation": "measured_by",
+   "target": "turns",
+   "quote": "Harbor takes more turns on nine of ten models",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Harbor takes more turns on nine of ten models."
+  },
+  {
+   "source": "Harbor",
+   "relation": "measured_by",
+   "target": "tool calls",
+   "quote": "Harbor takes more turns on nine of ten models (40 against 14 on Haiku, 29 against 15 on Luna) and up to 4.5x the tool calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Harbor uses up to 4.5x the tool calls."
+  },
+  {
+   "source": "Haiku 5.5",
+   "relation": "measured_by",
+   "target": "cost",
+   "quote": "Haiku 5.5 on the same 50 Terminal-Bench tasks cost $20 under Toloka Forge and $82 under Harbor",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Haiku 5.5 cost $20 under Toloka Forge and $82 under Harbor."
+  },
+  {
+   "source": "accuracy",
+   "relation": "contrasts_with",
+   "target": "cost",
+   "quote": "Accuracy mostly does not separate the harnesses, cost separates them on every model",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts accuracy not separating harnesses with cost separating them."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Harbor",
+    "relation": "evaluated_on",
+    "target": "Terminal-Bench",
+    "quote": "Toloka compared two harnesses (Harbor with its native Terminus-2 agent and Toloka Forge, open source under Apache 2.0) across ten models and 3,000 trials on Terminal-Bench-format tasks"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Toloka Forge",
+    "relation": "evaluated_on",
+    "target": "Terminal-Bench",
+    "quote": "Toloka compared two harnesses (Harbor with its native Terminus-2 agent and Toloka Forge, open source under Apache 2.0) across ten models and 3,000 trials on Terminal-Bench-format tasks"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tool calls",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

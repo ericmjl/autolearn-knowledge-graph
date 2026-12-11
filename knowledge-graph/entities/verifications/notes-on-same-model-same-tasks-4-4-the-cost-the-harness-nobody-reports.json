@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1149,
+ "completion_tokens": 861,
+ "reasoning_tokens": 495,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 861,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Harbor",
+   "relation": "uses",
+   "target": "Terminus-2",
+   "verdict": "supported",
+   "reason": "Quote says Harbor has its native Terminus-2 agent."
+  },
+  {
+   "id": 1,
+   "source": "Haiku 5.5",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "verdict": "supported",
+   "reason": "Haiku 5.5 is run on 50 Terminal-Bench tasks."
+  },
+  {
+   "id": 2,
+   "source": "Toloka Forge",
+   "relation": "improves_on",
+   "target": "Harbor",
+   "verdict": "supported",
+   "reason": "Toloka Forge costs less for identical work than Harbor."
+  },
+  {
+   "id": 3,
+   "source": "Harbor",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Quote states Harbor cost 1.22x more in API spend."
+  },
+  {
+   "id": 4,
+   "source": "Harbor",
+   "relation": "measured_by",
+   "target": "machine time",
+   "verdict": "supported",
+   "reason": "Quote states Harbor needed 2.7x more machine time."
+  },
+  {
+   "id": 5,
+   "source": "Harbor",
+   "relation": "measured_by",
+   "target": "turns",
+   "verdict": "supported",
+   "reason": "Quote states Harbor takes more turns on nine of ten models."
+  },
+  {
+   "id": 6,
+   "source": "Harbor",
+   "relation": "measured_by",
+   "target": "tool calls",
+   "verdict": "supported",
+   "reason": "Quote states Harbor uses up to 4.5x the tool calls."
+  },
+  {
+   "id": 7,
+   "source": "Haiku 5.5",
+   "relation": "measured_by",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Quote states Haiku 5.5 cost $20 under Toloka Forge and $82 under Harbor."
+  },
+  {
+   "id": 8,
+   "source": "accuracy",
+   "relation": "contrasts_with",
+   "target": "cost",
+   "verdict": "supported",
+   "reason": "Quote contrasts accuracy not separating harnesses with cost separating them."
+  }
+ ]
+}

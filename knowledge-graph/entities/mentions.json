@@ -3600,6 +3600,114 @@
   "how": "alias"
  },
  {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "agent benchmark score",
+  "type": "Concept",
+  "quote": "An agent benchmark score is incomplete until it names the harness that produced it",
+  "id": "agent-benchmark-score",
+  "how": "new"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "harness",
+  "type": "Concept",
+  "quote": "names the harness that produced it",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "cost per solved task",
+  "type": "Metric",
+  "quote": "the cost per solved task, and how trials ended",
+  "id": "cost-per-solved-task",
+  "how": "new"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "Toloka harness study",
+  "type": "Paper",
+  "quote": "In the Toloka harness study, ten models across 3,000 trials changed cost on every model by up to 4.4x",
+  "id": "toloka-harness-study",
+  "how": "new"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "while accuracy barely moved on seven of ten",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "Harbor",
+  "type": "Tool",
+  "quote": "Harbor ran 40 turns against 14 on Haiku",
+  "id": "harbor",
+  "how": "new"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "Haiku",
+  "type": "Tool",
+  "quote": "Harbor ran 40 turns against 14 on Haiku",
+  "id": "haiku",
+  "how": "alias"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "DeepSeek",
+  "type": "Tool",
+  "quote": "108 tool calls against 24 on DeepSeek",
+  "id": "deepseek",
+  "how": "alias"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "sealed harnesses",
+  "type": "Concept",
+  "quote": "sealed harnesses strip leakage",
+  "id": "sealed-harness",
+  "how": "alias"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "SWE-bench Lite",
+  "type": "Dataset",
+  "quote": "cost up to 2.0x more on SWE-bench Lite",
+  "id": "swe-bench-lite",
+  "how": "alias"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "success rate",
+  "type": "Metric",
+  "quote": "the average harness effect on success rate stays inside ±2%",
+  "id": "success-rate",
+  "how": "alias"
+ },
+ {
+  "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+  "kind": "evergreen",
+  "surface": "turn-capped trials",
+  "type": "Concept",
+  "quote": "counted 74 turn-capped trials as normal finishes",
+  "id": "turn-capped-trials",
+  "how": "new"
+ },
+ {
   "note": "agent-faithfulness-is-trace-level-the-last-turn-is-judged-against-the-whole-history",
   "kind": "evergreen",
   "surface": "Agent faithfulness",
@@ -23028,7 +23136,7 @@
   "type": "Concept",
   "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
   "id": "agent-evals-in-ci",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23037,7 +23145,7 @@
   "type": "Concept",
   "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
   "id": "regression-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23046,7 +23154,7 @@
   "type": "Concept",
   "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
   "id": "trajectories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23055,7 +23163,7 @@
   "type": "Concept",
   "quote": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
   "id": "tool-calls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23064,7 +23172,7 @@
   "type": "Organization",
   "quote": "The Blue IT Systems article argues that agents need a tiered regression-gate design in CI",
   "id": "blue-it-systems",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23073,7 +23181,7 @@
   "type": "Concept",
   "quote": "agents need a tiered regression-gate design in CI",
   "id": "tiered-regression-gate-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23082,7 +23190,7 @@
   "type": "Concept",
   "quote": "with the trajectory (tool calls, arguments, and resulting state) as the unit under test rather than the final answer",
   "id": "trajectory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23100,7 +23208,7 @@
   "type": "Method",
   "quote": "judge-based scoring at merge",
   "id": "judge-based-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23109,7 +23217,7 @@
   "type": "Metric",
   "quote": "tracks per-run cost as a first-class metric",
   "id": "cost-per-run",
-  "how": "auto-merge string=1.00 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23118,7 +23226,7 @@
   "type": "Dataset",
   "quote": "keeps an offline dataset of real failures paired with online judges over sampled production traces",
   "id": "offline-dataset-of-real-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23127,7 +23235,7 @@
   "type": "Method",
   "quote": "keeps an offline dataset of real failures paired with online judges over sampled production traces",
   "id": "online-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23136,7 +23244,7 @@
   "type": "Concept",
   "quote": "ties the durable value to a private, versioned suite that grows with every production failure",
   "id": "private-versioned-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23172,7 +23280,7 @@
   "type": "Method",
   "quote": "Single-step evals stop the agent after one decision and inspect that step",
   "id": "single-step-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23208,7 +23316,7 @@
   "type": "Metric",
   "quote": "three trials with majority pass",
   "id": "majority-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23244,7 +23352,7 @@
   "type": "Concept",
   "quote": "check judge output against human labels before trusting it",
   "id": "judge-output",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23262,7 +23370,7 @@
   "type": "Concept",
   "quote": "cost ceilings belong in the deterministic tier",
   "id": "cost-ceilings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -23271,7 +23379,7 @@
   "type": "Concept",
   "quote": "cost ceilings belong in the deterministic tier",
   "id": "deterministic-tier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evaluation-readiness-checklist",
@@ -56448,6 +56556,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "Toloka",
+  "type": "Organization",
+  "quote": "Toloka compared two harnesses",
+  "id": "toloka",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "Harbor",
+  "type": "Tool",
+  "quote": "Harbor with its native Terminus-2 agent",
+  "id": "harbor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "Toloka Forge",
+  "type": "Tool",
+  "quote": "Toloka Forge, open source under Apache 2.0",
+  "id": "toloka-forge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "Terminus-2",
+  "type": "Tool",
+  "quote": "Harbor with its native Terminus-2 agent",
+  "id": "terminus-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "Terminal-Bench",
+  "type": "Dataset",
+  "quote": "Haiku 5.5 on the same 50 Terminal-Bench tasks",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "Haiku 5.5",
+  "type": "Tool",
+  "quote": "Haiku 5.5 on the same 50 Terminal-Bench tasks",
+  "id": "haiku-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Accuracy mostly does not separate the harnesses",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "cost",
+  "type": "Metric",
+  "quote": "cost separates them on every model",
+  "id": "cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "machine time",
+  "type": "Metric",
+  "quote": "needed 2.7x more machine time",
+  "id": "machine-time",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "turns",
+  "type": "Metric",
+  "quote": "Harbor takes more turns on nine of ten models",
+  "id": "turns",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+  "kind": "source-note",
+  "surface": "tool calls",
+  "type": "Concept",
+  "quote": "up to 4.5x the tool calls",
+  "id": "tool-calls",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-scaling-test-time-compute-for-llm-agents",
   "kind": "source-note",
   "surface": "ATTS",
@@ -74643,7 +74850,7 @@
   "type": "Concept",
   "quote": "The same repeats graduate into tiered regression gates",
   "id": "tiered-regression-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
@@ -74652,7 +74859,7 @@
   "type": "Concept",
   "quote": "Repeated scenario passes expose intermittent failures that single checks hide",
   "id": "intermittent-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
@@ -74679,7 +74886,7 @@
   "type": "Concept",
   "quote": "The caution is strict sequence matching: agents reach correct results through valid paths the test author did not anticipate",
   "id": "strict-sequence-matching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
@@ -74733,7 +74940,7 @@
   "type": "Concept",
   "quote": "The durable asset is the private, product-specific suite that grows with every production failure",
   "id": "private-product-specific-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",

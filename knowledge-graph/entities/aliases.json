@@ -6172,7 +6172,8 @@
    "name": "sealed harness",
    "type": "Method",
    "aliases": [
-    "Sealed harnesses"
+    "Sealed harnesses",
+    "sealed harnesses"
    ],
    "status": "auto"
   },
@@ -35784,6 +35785,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "agent-benchmark-score": {
+   "name": "agent benchmark score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-solved-task": {
+   "name": "cost per solved task",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toloka-harness-study": {
+   "name": "Toloka harness study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harbor": {
+   "name": "Harbor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "turn-capped-trials": {
+   "name": "turn-capped trials",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toloka": {
+   "name": "Toloka",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toloka-forge": {
+   "name": "Toloka Forge",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "machine-time": {
+   "name": "machine time",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "turns": {
+   "name": "turns",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -52049,6 +52104,16 @@
    "string": 0.784,
    "cosine": 0.841,
    "note": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent benchmark score",
+   "b": "benchmark score",
+   "b_id": "benchmark-score",
+   "string": 0.833,
+   "cosine": 0.881,
+   "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,70 @@
+{
+ "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1167,
+ "completion_tokens": 1874,
+ "reasoning_tokens": 1603,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.8,
+ "completion_tokens_all": 1874,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agent benchmark score",
+   "relation": "depends_on",
+   "target": "harness",
+   "verdict": "supported",
+   "reason": "Quote says score is incomplete until it names the harness."
+  },
+  {
+   "id": 1,
+   "source": "agent benchmark score",
+   "relation": "depends_on",
+   "target": "cost per solved task",
+   "verdict": "supported",
+   "reason": "Quote says score is incomplete until it names cost per solved task."
+  },
+  {
+   "id": 2,
+   "source": "Toloka harness study",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports accuracy as a metric in the Toloka harness study."
+  },
+  {
+   "id": 3,
+   "source": "Harbor",
+   "relation": "uses",
+   "target": "Haiku",
+   "verdict": "supported",
+   "reason": "Quote says Harbor ran turns on Haiku."
+  },
+  {
+   "id": 4,
+   "source": "Harbor",
+   "relation": "uses",
+   "target": "DeepSeek",
+   "verdict": "supported",
+   "reason": "Quote says Harbor ran tool calls on DeepSeek."
+  },
+  {
+   "id": 5,
+   "source": "sealed harnesses",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "verdict": "co_mention",
+   "reason": "SWE-bench Lite is mentioned as context, not as evaluation of sealed harnesses."
+  },
+  {
+   "id": 6,
+   "source": "sealed harnesses",
+   "relation": "measured_by",
+   "target": "success rate",
+   "verdict": "supported",
+   "reason": "Quote reports harness effect on success rate."
+  }
+ ]
+}

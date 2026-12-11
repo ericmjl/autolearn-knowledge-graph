@@ -1,0 +1,149 @@
+{
+ "note": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fa5f00b084916b64",
+ "extracted_at": "2026-12-11T10:20:01-05:00",
+ "prompt_tokens": 1434,
+ "completion_tokens": 6071,
+ "reasoning_tokens": 5051,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 147.7,
+ "completion_tokens_all": 6071,
+ "entities": [
+  {
+   "name": "agent benchmark score",
+   "type": "Concept",
+   "quote": "An agent benchmark score is incomplete until it names the harness that produced it"
+  },
+  {
+   "name": "harness",
+   "type": "Concept",
+   "quote": "names the harness that produced it"
+  },
+  {
+   "name": "cost per solved task",
+   "type": "Metric",
+   "quote": "the cost per solved task, and how trials ended"
+  },
+  {
+   "name": "Toloka harness study",
+   "type": "Paper",
+   "quote": "In the Toloka harness study, ten models across 3,000 trials changed cost on every model by up to 4.4x"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "while accuracy barely moved on seven of ten"
+  },
+  {
+   "name": "Harbor",
+   "type": "Tool",
+   "quote": "Harbor ran 40 turns against 14 on Haiku"
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "Harbor ran 40 turns against 14 on Haiku"
+  },
+  {
+   "name": "DeepSeek",
+   "type": "Tool",
+   "quote": "108 tool calls against 24 on DeepSeek"
+  },
+  {
+   "name": "sealed harnesses",
+   "type": "Concept",
+   "quote": "sealed harnesses strip leakage"
+  },
+  {
+   "name": "SWE-bench Lite",
+   "type": "Dataset",
+   "quote": "cost up to 2.0x more on SWE-bench Lite"
+  },
+  {
+   "name": "success rate",
+   "type": "Metric",
+   "quote": "the average harness effect on success rate stays inside ±2%"
+  },
+  {
+   "name": "turn-capped trials",
+   "type": "Concept",
+   "quote": "counted 74 turn-capped trials as normal finishes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agent benchmark score",
+   "relation": "depends_on",
+   "target": "harness",
+   "quote": "An agent benchmark score is incomplete until it names the harness that produced it",
+   "verifier": "supported",
+   "verifier_reason": "Quote says score is incomplete until it names the harness."
+  },
+  {
+   "source": "agent benchmark score",
+   "relation": "depends_on",
+   "target": "cost per solved task",
+   "quote": "An agent benchmark score is incomplete until it names the harness that produced it, the cost per solved task, and how trials ended",
+   "verifier": "supported",
+   "verifier_reason": "Quote says score is incomplete until it names cost per solved task."
+  },
+  {
+   "source": "Toloka harness study",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "In the Toloka harness study, ten models across 3,000 trials changed cost on every model by up to 4.4x (1.22x in aggregate, 523 trial-hours against 193), while accuracy barely moved on seven of ten",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports accuracy as a metric in the Toloka harness study."
+  },
+  {
+   "source": "Harbor",
+   "relation": "uses",
+   "target": "Haiku",
+   "quote": "Harbor ran 40 turns against 14 on Haiku and 108 tool calls against 24 on DeepSeek",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Harbor ran turns on Haiku.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Harbor",
+   "relation": "uses",
+   "target": "DeepSeek",
+   "quote": "Harbor ran 40 turns against 14 on Haiku and 108 tool calls against 24 on DeepSeek",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Harbor ran tool calls on DeepSeek.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "sealed harnesses",
+   "relation": "measured_by",
+   "target": "success rate",
+   "quote": "sealed harnesses strip leakage, yet the same model still moves through harnesses that cost up to 2.0x more on SWE-bench Lite while the average harness effect on success rate stays inside ±2%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports harness effect on success rate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "sealed harnesses",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "quote": "sealed harnesses strip leakage, yet the same model still moves through harnesses that cost up to 2.0x more on SWE-bench Lite",
+   "verifier": "co_mention",
+   "verifier_reason": "SWE-bench Lite is mentioned as context, not as evaluation of sealed harnesses."
+  }
+ ]
+}
