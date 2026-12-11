@@ -2340,6 +2340,60 @@
   "how": "alias"
  },
  {
+  "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+  "kind": "evergreen",
+  "surface": "shared ledger",
+  "type": "Concept",
+  "quote": "A shared ledger and a machine-checkable early warning stop runaway fan-out spend before the cap fires.",
+  "id": "shared-ledger",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+  "kind": "evergreen",
+  "surface": "early warning",
+  "type": "Concept",
+  "quote": "The early warning is not total tokens but tokens per successful business event: a normal 9,000-token invoice suddenly costing 90,000 should page a human before the provider bill catches up.",
+  "id": "early-warning",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+  "kind": "evergreen",
+  "surface": "atomic reservation",
+  "type": "Concept",
+  "quote": "The early warning and the shared ledger catch the workflow before it spends; the atomic reservation keeps the spend honest once it starts.",
+  "id": "atomic-reservation",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+  "kind": "evergreen",
+  "surface": "tokens per successful business event",
+  "type": "Concept",
+  "quote": "The early warning is not total tokens but tokens per successful business event: a normal 9,000-token invoice suddenly costing 90,000 should page a human before the provider bill catches up.",
+  "id": "tokens-per-successful-business-event",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+  "kind": "evergreen",
+  "surface": "provider budgets",
+  "type": "Concept",
+  "quote": "Provider budgets alone are worse than either, because they are soft thresholds that keep accepting requests after the limit, an outer fence rather than a kill switch.",
+  "id": "provider-budgets",
+  "how": "new"
+ },
+ {
+  "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+  "kind": "evergreen",
+  "surface": "reserve-before-spend",
+  "type": "Concept",
+  "quote": "The accounting discipline underneath that warning comes from the reserve-before-spend evergreen, which reserves tokens before the call and reconciles actual usage after the response.",
+  "id": "reserve-before-you-spend",
+  "how": "auto-merge string=0.91 cos=0.94"
+ },
+ {
   "note": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
   "kind": "evergreen",
   "surface": "single agent loop",
@@ -10311,7 +10365,7 @@
   "type": "Concept",
   "quote": "the binary-fact rubric replaces 1-to-5 star scales",
   "id": "binary-fact-rubric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -10320,7 +10374,7 @@
   "type": "Concept",
   "quote": "the binary-fact rubric replaces 1-to-5 star scales",
   "id": "1-to-5-star-scales",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -10329,7 +10383,7 @@
   "type": "Method",
   "quote": "cross-vendor panels cut false passes from 5% to 0.0% on seeded bugs",
   "id": "cross-vendor-panels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -10365,7 +10419,7 @@
   "type": "Concept",
   "quote": "silent truncation checked in Python keeps the judge honest on the front edge",
   "id": "silent-truncation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -10374,7 +10428,7 @@
   "type": "Tool",
   "quote": "stop reasons are checked in Python before any grade is trusted",
   "id": "python",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -10383,7 +10437,7 @@
   "type": "Concept",
   "quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff",
   "id": "judge-side-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -10392,7 +10446,7 @@
   "type": "Concept",
   "quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff",
   "id": "dataset-side-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -10401,7 +10455,7 @@
   "type": "Person",
   "quote": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey",
   "id": "josh-durey",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -10410,7 +10464,7 @@
   "type": "Paper",
   "quote": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey",
   "id": "llm-as-a-judge-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
@@ -25098,6 +25152,114 @@
   "type": "Concept",
   "quote": "Regression risk remains the weak predictor.",
   "id": "regression-risk",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "Agent API cost failures",
+  "type": "Concept",
+  "quote": "agent API cost failures are loops, not oversized prompts",
+  "id": "agent-api-cost-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "Retry storms",
+  "type": "Concept",
+  "quote": "Retry storms multiply cost nonlinearly.",
+  "id": "retry-storms",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "Context inflation",
+  "type": "Concept",
+  "quote": "Context inflation hides in convenience APIs.",
+  "id": "context-inflation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "Fan-out",
+  "type": "Concept",
+  "quote": "Fan-out needs one ledger per root request.",
+  "id": "fan-out",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "Tokens per successful business event",
+  "type": "Concept",
+  "quote": "The left-early warning is tokens per successful business event.",
+  "id": "tokens-per-successful-business-event",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "Invoice-classification agent",
+  "type": "Concept",
+  "quote": "If an invoice-classification agent normally spends 9,000 tokens per accepted invoice and suddenly spends 90,000",
+  "id": "invoice-classification-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "OpenAI Agents SDK",
+  "type": "Tool",
+  "quote": "The OpenAI Agents SDK raises MaxTurnsExceeded on max_turns",
+  "id": "openai-agents-sdk",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "LangGraph",
+  "type": "Tool",
+  "quote": "LangGraph exposes recursion_limit so the cost guard belongs at the graph boundary",
+  "id": "langgraph",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "OpenAI project budgets",
+  "type": "Tool",
+  "quote": "OpenAI project budgets are soft thresholds and requests continue after the limit",
+  "id": "openai-project-budgets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "Hard runtime limits",
+  "type": "Method",
+  "quote": "The fix is hard runtime limits, a shared root-request ledger, and machine-checkable warning signals",
+  "id": "hard-runtime-limits",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "Prompt engineering",
+  "type": "Method",
+  "quote": "not prompt engineering or monthly provider budgets",
+  "id": "prompt-engineering",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI project budgets are soft thresholds",
+  "id": "openai",
   "how": "alias"
  },
  {
@@ -43692,7 +43854,7 @@
   "type": "Concept",
   "quote": "decompose vague star ratings into binary yes/no facts",
   "id": "binary-yes-no-facts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
@@ -43701,7 +43863,7 @@
   "type": "Method",
   "quote": "split the writer model from a cross-vendor judge panel",
   "id": "cross-vendor-judge-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
@@ -43710,7 +43872,7 @@
   "type": "Dataset",
   "quote": "Lock a 30-50 item human golden set before trusting any automated rubric.",
   "id": "human-golden-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
@@ -43728,7 +43890,7 @@
   "type": "Metric",
   "quote": "track exact pass/fail match and false-pass rate",
   "id": "exact-pass-fail-match",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
@@ -43737,7 +43899,7 @@
   "type": "Metric",
   "quote": "minimizing false passes matters more than the raw average score",
   "id": "raw-average-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
@@ -43746,7 +43908,7 @@
   "type": "Concept",
   "quote": "1-to-5 star ratings cluster around 4 and flip with prompt formatting.",
   "id": "star-ratings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",

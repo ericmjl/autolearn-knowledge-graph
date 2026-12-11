@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fff745db6818fde7",
+ "extracted_at": "2026-12-10T23:15:25-05:00",
+ "prompt_tokens": 1655,
+ "completion_tokens": 5996,
+ "reasoning_tokens": 5177,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.1,
+ "completion_tokens_all": 5996,
+ "entities": [
+  {
+   "name": "Agent API cost failures",
+   "type": "Concept",
+   "quote": "agent API cost failures are loops, not oversized prompts"
+  },
+  {
+   "name": "Retry storms",
+   "type": "Concept",
+   "quote": "Retry storms multiply cost nonlinearly."
+  },
+  {
+   "name": "Context inflation",
+   "type": "Concept",
+   "quote": "Context inflation hides in convenience APIs."
+  },
+  {
+   "name": "Fan-out",
+   "type": "Concept",
+   "quote": "Fan-out needs one ledger per root request."
+  },
+  {
+   "name": "Tokens per successful business event",
+   "type": "Concept",
+   "quote": "The left-early warning is tokens per successful business event."
+  },
+  {
+   "name": "Invoice-classification agent",
+   "type": "Concept",
+   "quote": "If an invoice-classification agent normally spends 9,000 tokens per accepted invoice and suddenly spends 90,000"
+  },
+  {
+   "name": "OpenAI Agents SDK",
+   "type": "Tool",
+   "quote": "The OpenAI Agents SDK raises MaxTurnsExceeded on max_turns"
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "LangGraph exposes recursion_limit so the cost guard belongs at the graph boundary"
+  },
+  {
+   "name": "OpenAI project budgets",
+   "type": "Tool",
+   "quote": "OpenAI project budgets are soft thresholds and requests continue after the limit"
+  },
+  {
+   "name": "Hard runtime limits",
+   "type": "Method",
+   "quote": "The fix is hard runtime limits, a shared root-request ledger, and machine-checkable warning signals"
+  },
+  {
+   "name": "Prompt engineering",
+   "type": "Method",
+   "quote": "not prompt engineering or monthly provider budgets"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI project budgets are soft thresholds"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Invoice-classification agent",
+   "relation": "measured_by",
+   "target": "Tokens per successful business event",
+   "quote": "The left-early warning is tokens per successful business event. If an invoice-classification agent normally spends 9,000 tokens per accepted invoice and suddenly spends 90,000",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties the agent's token spending to tokens per successful business event."
+  },
+  {
+   "source": "Hard runtime limits",
+   "relation": "contrasts_with",
+   "target": "Prompt engineering",
+   "quote": "The fix is hard runtime limits, a shared root-request ledger, and machine-checkable warning signals, not prompt engineering or monthly provider budgets",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts hard runtime limits with prompt engineering."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Tokens per successful business event",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAI Agents SDK",
+   "relation": "part_of",
+   "target": "OpenAI",
+   "quote": "The OpenAI Agents SDK raises MaxTurnsExceeded on max_turns",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only mentions the SDK and its behavior, not part_of OpenAI."
+  },
+  {
+   "source": "OpenAI project budgets",
+   "relation": "part_of",
+   "target": "OpenAI",
+   "quote": "OpenAI project budgets are soft thresholds and requests continue after the limit",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote describes budgets as soft thresholds, not as part of OpenAI."
+  }
+ ]
+}

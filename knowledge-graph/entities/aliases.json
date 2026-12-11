@@ -34073,7 +34073,9 @@
   "reserve-before-you-spend": {
    "name": "reserve before you spend",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "reserve-before-spend"
+   ],
    "status": "auto"
   },
   "fan-out-burst": {
@@ -34759,6 +34761,72 @@
   "star-ratings": {
    "name": "star ratings",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-ledger": {
+   "name": "shared ledger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "early-warning": {
+   "name": "early warning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "atomic-reservation": {
+   "name": "atomic reservation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tokens-per-successful-business-event": {
+   "name": "tokens per successful business event",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-budgets": {
+   "name": "provider budgets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-api-cost-failures": {
+   "name": "Agent API cost failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-inflation": {
+   "name": "Context inflation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fan-out": {
+   "name": "Fan-out",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "invoice-classification-agent": {
+   "name": "Invoice-classification agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-project-budgets": {
+   "name": "OpenAI project budgets",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-runtime-limits": {
+   "name": "Hard runtime limits",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -50446,6 +50514,46 @@
    "string": 0.757,
    "cosine": 0.771,
    "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provider budgets",
+   "b": "provider updates",
+   "b_id": "provider-updates",
+   "string": 0.8,
+   "cosine": 0.78,
+   "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Context inflation",
+   "b": "Context isolation",
+   "b_id": "context-isolation",
+   "string": 0.882,
+   "cosine": 0.736,
+   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Fan-out",
+   "b": "fan-out burst",
+   "b_id": "fan-out-burst",
+   "string": 0.7,
+   "cosine": 0.877,
+   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Invoice-classification agent",
+   "b": "isolated classification",
+   "b_id": "isolated-classification",
+   "string": 0.8,
+   "cosine": 0.671,
+   "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

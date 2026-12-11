@@ -1,0 +1,79 @@
+{
+ "note": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "830972cce57f5fa2",
+ "extracted_at": "2026-12-10T23:22:25-05:00",
+ "seconds": 550.2,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 6359,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "shared ledger",
+   "type": "Concept",
+   "quote": "A shared ledger and a machine-checkable early warning stop runaway fan-out spend before the cap fires."
+  },
+  {
+   "name": "early warning",
+   "type": "Concept",
+   "quote": "The early warning is not total tokens but tokens per successful business event: a normal 9,000-token invoice suddenly costing 90,000 should page a human before the provider bill catches up."
+  },
+  {
+   "name": "atomic reservation",
+   "type": "Concept",
+   "quote": "The early warning and the shared ledger catch the workflow before it spends; the atomic reservation keeps the spend honest once it starts."
+  },
+  {
+   "name": "tokens per successful business event",
+   "type": "Concept",
+   "quote": "The early warning is not total tokens but tokens per successful business event: a normal 9,000-token invoice suddenly costing 90,000 should page a human before the provider bill catches up."
+  },
+  {
+   "name": "provider budgets",
+   "type": "Concept",
+   "quote": "Provider budgets alone are worse than either, because they are soft thresholds that keep accepting requests after the limit, an outer fence rather than a kill switch."
+  },
+  {
+   "name": "reserve-before-spend",
+   "type": "Concept",
+   "quote": "The accounting discipline underneath that warning comes from the reserve-before-spend evergreen, which reserves tokens before the call and reconciles actual usage after the response."
+  }
+ ],
+ "relations": [
+  {
+   "source": "early warning",
+   "relation": "measured_by",
+   "target": "tokens per successful business event",
+   "quote": "The early warning is not total tokens but tokens per successful business event: a normal 9,000-token invoice suddenly costing 90,000 should page a human before the provider bill catches up.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines early warning as tokens per successful business event."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens per successful business event",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "shared ledger",
+   "relation": "contrasts_with",
+   "target": "atomic reservation",
+   "quote": "The early warning and the shared ledger catch the workflow before it spends; the atomic reservation keeps the spend honest once it starts.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned as complementary stages, not contrasted."
+  }
+ ]
+}

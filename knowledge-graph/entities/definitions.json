@@ -2563,6 +2563,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages directly define it as a chain-of-thought auditor inspecting agent reasoning for prompt injection and goal misalignment."
   },
+  "agent-api-cost-failures": {
+   "evidence_quote": "agent API cost failures are loops, not oversized prompts",
+   "generated_at": "2026-12-10T23:48:28-05:00",
+   "input_hash": "28bcb3e4de76758c",
+   "model": "inkling-2-mini",
+   "name": "Agent API cost failures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+   ],
+   "text": "Agent API cost failures are compounding loops, not oversized prompts: retries, handoffs, context replay and fan-out each look reasonable in isolation but compound into runaway spend.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states agent API cost failures are loops, not oversized prompts, with retries, handoffs, context replay and fan-out compounding into runaway spend."
+  },
   "agent-as-claim-lifecycle-semantics": {
    "evidence_quote": "agent outputs may propose lifecycle claims, but do not themselves constitute lifecycle state; transitions advance only when gate-consumable evidence satisfies the predicate",
    "generated_at": "2026-12-05T09:26:08-05:00",
@@ -6046,6 +6061,21 @@
    "type": "Dataset",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "atomic-reservation": {
+   "evidence_quote": "the atomic reservation keeps the spend honest once it starts",
+   "generated_at": "2026-12-10T23:48:28-05:00",
+   "input_hash": "d7312dffd6e8c414",
+   "model": "inkling-2-mini",
+   "name": "atomic reservation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires"
+   ],
+   "text": "Atomic reservation is a mechanism that keeps the spend honest once a workflow starts, complementing early warning and a shared ledger that catch the workflow before it spends.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says atomic reservation keeps the spend honest once a workflow starts, complementing early warning and shared ledger before spend."
   },
   "atomic-reserve-before-spend": {
    "evidence_quote": "The fix is atomic reserve-before-spend, via INCRBY against Redis or a durable execution framework's state",
@@ -16612,6 +16642,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "context-inflation": {
+   "evidence_quote": "Context inflation hides in convenience APIs. Input cost hides inside session history, retrieved files, tool observations, browser snapshots and prior agent messages",
+   "generated_at": "2026-12-10T23:48:55-05:00",
+   "input_hash": "c2677e11ac220af2",
+   "model": "inkling-2-mini",
+   "name": "Context inflation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+   ],
+   "text": "Context inflation is a failure mode where input cost grows inside session history, retrieved files, tool observations, browser snapshots and prior agent messages, making later turns far more expensive.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes input cost growing in session history, retrieved files, tool observations, browser snapshots and prior agent messages, making later turns more expensive."
+  },
   "context-isolation": {
    "evidence_quote": "Context isolation pays when a subtask generates high-volume, mostly irrelevant context",
    "generated_at": "2026-12-06T19:21:07-05:00",
@@ -23578,6 +23623,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states the failure mode needs concrete criteria, comprehensive checks, negative tests, and explicit do-not-shortcut instructions."
   },
+  "early-warning": {
+   "evidence_quote": "The early warning is not total tokens but tokens per successful business event",
+   "generated_at": "2026-12-10T23:48:55-05:00",
+   "input_hash": "3d38b7b33486ad58",
+   "model": "inkling-2-mini",
+   "name": "early warning",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires"
+   ],
+   "text": "Early warning is a machine-checkable signal based on tokens per successful business event, used to page a human before the provider bill catches up.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines early warning as tokens per successful business event, machine-checkable, paging a human before the provider bill catches up."
+  },
   "early-warning-rate": {
    "evidence_quote": "the rate counts a response once, at its first alarm",
    "generated_at": "2026-12-05T21:30:00-05:00",
@@ -28147,6 +28207,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages describe keeping judge in a different family from generator; lowers correlation but is a heuristic, not a guarantee."
+  },
+  "fan-out": {
+   "evidence_quote": "Fan-out needs one ledger per root request. Per-agent budgets are not enough",
+   "generated_at": "2026-12-10T23:48:55-05:00",
+   "input_hash": "28a637eeeb714083",
+   "model": "inkling-2-mini",
+   "name": "Fan-out",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+   ],
+   "text": "Fan-out is a failure mode in which child agents spend against a shared root request; it needs one ledger per root request rather than per-agent budgets.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes child agents spending against a shared root workflow ledger, with per-agent budgets insufficient."
   },
   "fan-out-burst": {
    "generated_at": "2026-12-10T14:46:39-05:00",
@@ -35294,6 +35369,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "hard-runtime-limits": {
+   "evidence_quote": "The fix is hard runtime limits, a shared root-request ledger, and machine-checkable warning signals",
+   "generated_at": "2026-12-10T23:48:55-05:00",
+   "input_hash": "7740f263993df41b",
+   "model": "inkling-2-mini",
+   "name": "Hard runtime limits",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+   ],
+   "text": "Hard runtime limits are a technique for stopping runaway agent runs, acting as kill switches rather than soft thresholds.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage presents hard runtime limits as the fix, contrasting them with soft thresholds and calling them kill switches."
+  },
   "hard-split-first-error-detection": {
    "evidence_quote": "gate releases on hard-split first-error detection rather than aggregate pass^k",
    "generated_at": "2026-12-06T00:32:44-05:00",
@@ -40270,6 +40360,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists it among four abuse vectors enabled by portable encrypted reasoning traces."
   },
+  "invoice-classification-agent": {
+   "evidence_quote": "If an invoice-classification agent normally spends 9,000 tokens per accepted invoice and suddenly spends 90,000",
+   "generated_at": "2026-12-10T23:49:19-05:00",
+   "input_hash": "961d681122ce809f",
+   "model": "inkling-2-mini",
+   "name": "Invoice-classification agent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+   ],
+   "text": "An invoice-classification agent is an agent whose tokens per accepted invoice serve as an early-warning signal for runaway spend.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties tokens per accepted invoice to early warning for runaway spend."
+  },
   "iris": {
    "evidence_quote": "IRIS is an audit that needs only the returned text",
    "generated_at": "2026-12-05T16:34:16-05:00",
@@ -42620,23 +42725,23 @@
   },
   "langgraph": {
    "evidence_quote": "LangGraph uses an explicit graph/transition-probability model rather than Autogen's conversation framing and is LangChain/LangSmith-integrated",
-   "generated_at": "2026-12-06T02:25:28-05:00",
-   "input_hash": "d65dc6c7faa76ac3",
+   "generated_at": "2026-12-10T23:47:57-05:00",
+   "input_hash": "bd71ec50fb6a2aa1",
    "model": "inkling-2-mini",
    "name": "LangGraph",
    "prompt_version": "d4",
    "source_notes": [
     "high-level-trace-patterns-not-raw-transcripts-make-multi-agent-coordination-auditable",
     "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
     "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
     "notes-on-langgraph-multi-agent-workflows-langchain",
-    "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts",
-    "unstructured-dialogue-trades-coordination-for-observability"
+    "typed-handoff-payloads-validated-at-both-ends-carry-state-without-transcripts"
    ],
-   "text": "LangGraph is a LangChain-based framework for multi-agent workflows that uses an explicit graph/transition-probability model and upfront state schemas.",
+   "text": "LangGraph is a framework for multi-agent workflows with an explicit graph/transition-probability model, LangChain/LangSmith-integrated and lower-level than higher-level frameworks; it exposes recursion_limit and an upfront state schema.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state LangGraph is a LangChain multi-agent workflow framework using an explicit graph/transition-probability model and upfront state schemas."
+   "verifier_reason": "Passages state LangGraph is a multi-agent framework with explicit graph/transition-probability model, LangChain/LangSmith integration, lower-level controllability, recursion_limit, and upfront state schema."
   },
   "langmem": {
    "generated_at": "2026-12-04T17:24:09-05:00",
@@ -53392,19 +53497,20 @@
   },
   "openai-agents-sdk": {
    "evidence_quote": "OpenAI's Agents SDK raises MaxTurnsExceeded when a run passes its max_turns limit",
-   "generated_at": "2026-12-04T21:28:07-05:00",
-   "input_hash": "849be86b312e0480",
+   "generated_at": "2026-12-10T23:47:57-05:00",
+   "input_hash": "07eb790f08401a7e",
    "model": "inkling-2-mini",
    "name": "OpenAI Agents SDK",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
-    "notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof"
+    "notes-on-agent-runtime-budget-one-ceiling-retries-included-len-p-van-der-hof",
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
    ],
-   "text": "OpenAI Agents SDK is a software tool for agent systems; it provides framework-specific implementations of agent handoff protocols and raises MaxTurnsExceeded when a run passes its max_turns limit.",
+   "text": "OpenAI Agents SDK is a framework for multi-agent deployments and handoff protocols that raises MaxTurnsExceeded when a run passes its max_turns limit.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages identify it as a framework-specific implementation for agent handoffs and note it raises MaxTurnsExceeded past max_turns."
+   "verifier_reason": "Passages identify it as a framework for multi-agent deployments/handoff protocols and state it raises MaxTurnsExceeded on max_turns."
   },
   "openai-api": {
    "generated_at": "2026-12-07T19:18:46-05:00",
@@ -53494,6 +53600,21 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage says OpenAI o1 generates step-by-step analysis, outperforms GPT-4o on math/logic, and requires more compute per query."
+  },
+  "openai-project-budgets": {
+   "evidence_quote": "OpenAI project budgets are soft thresholds and requests continue after the limit",
+   "generated_at": "2026-12-10T23:49:19-05:00",
+   "input_hash": "f890e94811cbb042",
+   "model": "inkling-2-mini",
+   "name": "OpenAI project budgets",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+   ],
+   "text": "OpenAI project budgets are soft thresholds; requests continue after the limit.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage states they are soft thresholds and requests continue after the limit."
   },
   "openai-responses-compact": {
    "evidence_quote": "OpenAI's /responses/compact and Anthropic's on-demand compaction, stay opaque state",
@@ -60225,25 +60346,24 @@
    "verifier_reason": "Passage treats drift as a property of inputs and environment, not code, degrading quality without a deploy, caught via distribution tracking, eval replay, and anomaly alerts."
   },
   "prompt-engineering": {
-   "candidate": "Prompt engineering is the technique of shaping prompts and tool definitions for an LLM; the notes describe it as yielding modest gains and as the natural precursor to context engineering.",
    "evidence_quote": "Prompt engineering yields modest gains; structural fixes yield larger ones.",
-   "generated_at": "2026-12-06T02:26:06-05:00",
-   "input_hash": "09e7089b0719992b",
+   "generated_at": "2026-12-10T23:47:57-05:00",
+   "input_hash": "d137c4f607ea0170",
    "model": "inkling-2-mini",
    "name": "prompt-engineering",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
     "notes-on-building-effective-agents-anthropic",
     "notes-on-effective-context-engineering-for-ai-agents",
     "notes-on-ibm-and-uc-berkeley-diagnose-why-enterprise-agents-fail-using-it-bench-and-mast",
     "notes-on-your-ai-product-needs-evals-hamel-husain",
-    "product-specific-evals-beat-generic-benchmarks",
-    "tool-design-deserves-prompt-engineering-attention"
+    "product-specific-evals-beat-generic-benchmarks"
    ],
-   "text": "",
+   "text": "Prompt engineering is the practice of shaping prompts and tool definitions for an LLM; it yields modest gains compared with structural fixes.",
    "type": "Method",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages describe prompt engineering as attention to prompts/tool definitions, modest gains, and precursor to context engineering."
+   "verdict": "supported",
+   "verifier_reason": "Passages describe prompt engineering as shaping prompts/tool definitions for LLMs and note it yields modest gains versus structural fixes."
   },
   "prompt-injection": {
    "evidence_quote": "enables prompt injection that can exfiltrate private data",
@@ -60963,6 +61083,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage describes end-to-end provenance tracking as hash-chained, cryptographically attested logs."
+  },
+  "provider-budgets": {
+   "evidence_quote": "Provider budgets alone are worse than either, because they are soft thresholds that keep accepting requests after the limit",
+   "generated_at": "2026-12-10T23:49:19-05:00",
+   "input_hash": "00b384e41ca4d33f",
+   "model": "inkling-2-mini",
+   "name": "provider budgets",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires"
+   ],
+   "text": "Provider budgets are soft thresholds that keep accepting requests after the limit, an outer fence rather than a kill switch.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says they are soft thresholds accepting requests after the limit, an outer fence not a kill switch."
   },
   "provider-drift": {
    "evidence_quote": "A hosted model behind a floating identifier can change even when the repository does not",
@@ -66067,19 +66202,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "reserve-before-you-spend": {
-   "evidence_quote": "the rule that reserve before you spend",
-   "generated_at": "2026-12-10T16:44:05-05:00",
-   "input_hash": "86ca406930896c60",
+   "evidence_quote": "reserves tokens before the call and reconciles actual usage after the response",
+   "generated_at": "2026-12-10T23:47:57-05:00",
+   "input_hash": "57cec534d8c0b4d6",
    "model": "inkling-2-mini",
    "name": "reserve before you spend",
    "prompt_version": "d4",
    "source_notes": [
+    "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
     "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact"
    ],
-   "text": "Reserve before you spend is a budget-control rule where a single counter reserves a per-task ceiling on tokens, money, wall-clock and tool calls before work proceeds, with a variance check after the response.",
+   "text": "Reserve-before-spend is an accounting discipline that reserves tokens before a call and reconciles actual usage after the response, using a single counter and a post-response variance check.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage describes a single counter, per-task ceiling on tokens/money/wall-clock/tool calls, and post-response variance check."
+   "verifier_reason": "Passages describe it as reserving tokens before the call, reconciling actual usage after the response, via a single counter and post-response variance check."
   },
   "reset": {
    "evidence_quote": "Reset removes injected pollution but is not span-selective; the gain comes from rebuilding the specification.",
@@ -66772,19 +66908,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "retry-storms": {
-   "evidence_quote": "Retry storms follow three cascading patterns.",
-   "generated_at": "2026-12-05T01:42:48-05:00",
-   "input_hash": "bb3071228a611078",
+   "evidence_quote": "Retry storms multiply cost nonlinearly.",
+   "generated_at": "2026-12-10T23:48:28-05:00",
+   "input_hash": "52397062205ef70a",
    "model": "inkling-2-mini",
    "name": "Retry storms",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
     "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token"
    ],
-   "text": "Retry storms are cascading agentic-system failures in which retries re-process full conversation context and can multiply token cost, following tool-failure, rate-limit, and user-resubmit patterns.",
+   "text": "Retry storms are compounding retry loops in agentic systems that re-process full context and multiply token cost nonlinearly, through tool failure, rate-limit backpressure and user resubmits.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage describes retries re-processing full context, multiplying token cost, and three cascading patterns: tool failure, rate limits, user resubmits."
+   "verifier_reason": "Passages describe retry storms as compounding retry loops re-processing full context, multiplying cost nonlinearly via tool failure, rate-limit backpressure and user resubmits."
   },
   "retry-totals": {
    "evidence_quote": "The workflow should allocate retry totals, tokens for recovery, and a task timeout up front",
@@ -72160,6 +72297,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states exactly that shared-key reasoning blocks let one model's chain of thought be decoded by a weaker sibling."
+  },
+  "shared-ledger": {
+   "evidence_quote": "A shared ledger and a machine-checkable early warning stop runaway fan-out spend before the cap fires.",
+   "generated_at": "2026-12-10T23:49:19-05:00",
+   "input_hash": "a51ae636325fbae3",
+   "model": "inkling-2-mini",
+   "name": "shared ledger",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires"
+   ],
+   "text": "A shared ledger is a mechanism that, with a machine-checkable early warning, stops runaway fan-out spend before the cap fires.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says a shared ledger with machine-checkable early warning stops runaway fan-out spend before the cap fires."
   },
   "shared-scratchpad": {
    "evidence_quote": "everything visible to all agents is verbose and hard to audit",
@@ -80724,6 +80876,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage identifies reported agent tokens per run and states corrective feedback raises it and completion rates can hide per-delivery cost differences."
   },
+  "tokens-per-successful-business-event": {
+   "evidence_quote": "The early warning is not total tokens but tokens per successful business event",
+   "generated_at": "2026-12-10T23:48:28-05:00",
+   "input_hash": "f201e49ddd2e94de",
+   "model": "inkling-2-mini",
+   "name": "tokens per successful business event",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+    "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets"
+   ],
+   "text": "Tokens per successful business event is the early-warning measure of token spend per completed business outcome, used to page a human when a normal workflow suddenly costs much more.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages call it the early warning measure of tokens per successful business event, paging a human when a normal workflow suddenly costs much more."
+  },
   "tokens-per-task": {
    "generated_at": "2026-12-05T03:30:27-05:00",
    "input_hash": "298f361aeec304af",
@@ -87630,5 +87798,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T22:49:47-05:00"
+ "updated_at": "2026-12-10T23:49:41-05:00"
 }

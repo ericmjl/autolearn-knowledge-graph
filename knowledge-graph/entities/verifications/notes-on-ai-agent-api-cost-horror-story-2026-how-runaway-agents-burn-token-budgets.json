@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1002,
+ "completion_tokens": 775,
+ "reasoning_tokens": 604,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.6,
+ "completion_tokens_all": 775,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Invoice-classification agent",
+   "relation": "measured_by",
+   "target": "Tokens per successful business event",
+   "verdict": "supported",
+   "reason": "Quote ties the agent's token spending to tokens per successful business event."
+  },
+  {
+   "id": 1,
+   "source": "Hard runtime limits",
+   "relation": "contrasts_with",
+   "target": "Prompt engineering",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts hard runtime limits with prompt engineering."
+  },
+  {
+   "id": 2,
+   "source": "OpenAI Agents SDK",
+   "relation": "part_of",
+   "target": "OpenAI",
+   "verdict": "co_mention",
+   "reason": "Quote only mentions the SDK and its behavior, not part_of OpenAI."
+  },
+  {
+   "id": 3,
+   "source": "OpenAI project budgets",
+   "relation": "part_of",
+   "target": "OpenAI",
+   "verdict": "co_mention",
+   "reason": "Quote describes budgets as soft thresholds, not as part of OpenAI."
+  }
+ ]
+}
