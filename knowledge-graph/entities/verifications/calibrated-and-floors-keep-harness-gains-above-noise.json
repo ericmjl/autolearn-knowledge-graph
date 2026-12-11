@@ -1,0 +1,70 @@
+{
+ "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1200,
+ "completion_tokens": 1234,
+ "reasoning_tokens": 946,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.5,
+ "completion_tokens_all": 1234,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "selection floor",
+   "relation": "depends_on",
+   "target": "rollout noise (σ²)",
+   "verdict": "supported",
+   "reason": "Selection floor must sit at variance captured as rollout noise plus drift."
+  },
+  {
+   "id": 1,
+   "source": "selection floor",
+   "relation": "depends_on",
+   "target": "run-to-run drift (τ²)",
+   "verdict": "supported",
+   "reason": "Selection floor must sit at variance captured as rollout noise plus drift."
+  },
+  {
+   "id": 2,
+   "source": "Greedy acceptance",
+   "relation": "contrasts_with",
+   "target": "8x re-evaluation",
+   "verdict": "supported",
+   "reason": "Quote sets Greedy acceptance against 8x re-evaluation with contrasting gains."
+  },
+  {
+   "id": 3,
+   "source": "programmatic behavioral diagnostics",
+   "relation": "improves_on",
+   "target": "binary verdicts",
+   "verdict": "supported",
+   "reason": "Diagnostics carry 13x to 57x less noise than binary verdicts."
+  },
+  {
+   "id": 4,
+   "source": "16x validation",
+   "relation": "measured_by",
+   "target": "mean",
+   "verdict": "co_mention",
+   "reason": "Mean is a reported statistic, not a benchmark or evaluation target."
+  },
+  {
+   "id": 5,
+   "source": "Greedy acceptance",
+   "relation": "measured_by",
+   "target": "pp",
+   "verdict": "co_mention",
+   "reason": "pp is a reported unit/statistic, not an evaluation target."
+  },
+  {
+   "id": 6,
+   "source": "8x re-evaluation",
+   "relation": "measured_by",
+   "target": "pp",
+   "verdict": "co_mention",
+   "reason": "pp is a reported unit/statistic, not an evaluation target."
+  }
+ ]
+}

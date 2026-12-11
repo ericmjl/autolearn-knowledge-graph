@@ -1,0 +1,151 @@
+{
+ "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "39bc92f5986ab72d",
+ "extracted_at": "2026-12-10T20:19:27-05:00",
+ "prompt_tokens": 1517,
+ "completion_tokens": 6467,
+ "reasoning_tokens": 5360,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 157.7,
+ "completion_tokens_all": 6467,
+ "entities": [
+  {
+   "name": "selection floor",
+   "type": "Concept",
+   "quote": "A selection floor for harness evolution is a measurement, not a constant"
+  },
+  {
+   "name": "rollout noise (σ²)",
+   "type": "Concept",
+   "quote": "rollout noise (σ²)"
+  },
+  {
+   "name": "run-to-run drift (τ²)",
+   "type": "Concept",
+   "quote": "run-to-run drift (τ²)"
+  },
+  {
+   "name": "Greedy acceptance",
+   "type": "Method",
+   "quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp"
+  },
+  {
+   "name": "8x re-evaluation",
+   "type": "Method",
+   "quote": "while 8x re-evaluation shows only +0.35 to -3.21 pp"
+  },
+  {
+   "name": "16x validation",
+   "type": "Method",
+   "quote": "Raising validation to 16x restores gains"
+  },
+  {
+   "name": "programmatic behavioral diagnostics",
+   "type": "Method",
+   "quote": "programmatic behavioral diagnostics carry 13x to 57x less noise than binary verdicts"
+  },
+  {
+   "name": "binary verdicts",
+   "type": "Concept",
+   "quote": "than binary verdicts"
+  },
+  {
+   "name": "pp²",
+   "type": "Metric",
+   "quote": "τ² grows to 4.2-24.5 pp² across rounds"
+  },
+  {
+   "name": "mean",
+   "type": "Metric",
+   "quote": "mean 61.4% to 64.4%"
+  },
+  {
+   "name": "pp",
+   "type": "Metric",
+   "quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp"
+  }
+ ],
+ "relations": [
+  {
+   "source": "selection floor",
+   "relation": "depends_on",
+   "target": "rollout noise (σ²)",
+   "quote": "A selection floor for harness evolution is a measurement, not a constant: it must sit at the variance of the signal it scores, captured as rollout noise (σ²) plus run-to-run drift (τ²).",
+   "verifier": "supported",
+   "verifier_reason": "Selection floor must sit at variance captured as rollout noise plus drift."
+  },
+  {
+   "source": "selection floor",
+   "relation": "depends_on",
+   "target": "run-to-run drift (τ²)",
+   "quote": "A selection floor for harness evolution is a measurement, not a constant: it must sit at the variance of the signal it scores, captured as rollout noise (σ²) plus run-to-run drift (τ²).",
+   "verifier": "supported",
+   "verifier_reason": "Selection floor must sit at variance captured as rollout noise plus drift."
+  },
+  {
+   "source": "Greedy acceptance",
+   "relation": "contrasts_with",
+   "target": "8x re-evaluation",
+   "quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp while 8x re-evaluation shows only +0.35 to -3.21 pp",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Greedy acceptance against 8x re-evaluation with contrasting gains."
+  },
+  {
+   "source": "programmatic behavioral diagnostics",
+   "relation": "improves_on",
+   "target": "binary verdicts",
+   "quote": "programmatic behavioral diagnostics carry 13x to 57x less noise than binary verdicts",
+   "verifier": "supported",
+   "verifier_reason": "Diagnostics carry 13x to 57x less noise than binary verdicts."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "run-to-run drift (τ²)",
+    "relation": "measured_by",
+    "target": "pp²",
+    "quote": "τ² grows to 4.2-24.5 pp² across rounds"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "16x validation",
+   "relation": "measured_by",
+   "target": "mean",
+   "quote": "Raising validation to 16x restores gains (mean 61.4% to 64.4%, best run 64.8% to 72.7%)",
+   "verifier": "co_mention",
+   "verifier_reason": "Mean is a reported statistic, not a benchmark or evaluation target."
+  },
+  {
+   "source": "Greedy acceptance",
+   "relation": "measured_by",
+   "target": "pp",
+   "quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp",
+   "verifier": "co_mention",
+   "verifier_reason": "pp is a reported unit/statistic, not an evaluation target."
+  },
+  {
+   "source": "8x re-evaluation",
+   "relation": "measured_by",
+   "target": "pp",
+   "quote": "while 8x re-evaluation shows only +0.35 to -3.21 pp",
+   "verifier": "co_mention",
+   "verifier_reason": "pp is a reported unit/statistic, not an evaluation target."
+  }
+ ]
+}

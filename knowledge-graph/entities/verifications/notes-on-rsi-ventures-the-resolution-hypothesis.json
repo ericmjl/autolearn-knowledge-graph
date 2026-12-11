@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1101,
+ "completion_tokens": 488,
+ "reasoning_tokens": 271,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.9,
+ "completion_tokens_all": 488,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "resolution floor",
+   "relation": "depends_on",
+   "target": "Rollout noise",
+   "verdict": "supported",
+   "reason": "Quote says rollout noise together with drift defines the resolution floor."
+  },
+  {
+   "id": 1,
+   "source": "resolution floor",
+   "relation": "depends_on",
+   "target": "Run-to-run drift",
+   "verdict": "supported",
+   "reason": "Quote says run-to-run drift together with rollout noise defines the resolution floor."
+  },
+  {
+   "id": 2,
+   "source": "Programmatic behavioral diagnostics",
+   "relation": "improves_on",
+   "target": "binary verdicts",
+   "verdict": "supported",
+   "reason": "Quote says diagnostics have 13x-57x less noise than binary verdicts."
+  },
+  {
+   "id": 3,
+   "source": "Quality@100",
+   "relation": "improves_on",
+   "target": "equal-quality null pool",
+   "verdict": "supported",
+   "reason": "Quote says Quality@100 is +3.4 pp above the equal-quality null pool."
+  },
+  {
+   "id": 4,
+   "source": "Greedy acceptance",
+   "relation": "contrasts_with",
+   "target": "8x re-evaluation",
+   "verdict": "supported",
+   "reason": "Quote sets greedy acceptance against 8x re-evaluation with contrasting gains."
+  }
+ ]
+}

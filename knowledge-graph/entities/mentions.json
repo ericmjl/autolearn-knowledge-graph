@@ -6372,6 +6372,105 @@
   "how": "alias"
  },
  {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "selection floor",
+  "type": "Concept",
+  "quote": "A selection floor for harness evolution is a measurement, not a constant",
+  "id": "selection-floor",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "rollout noise (σ²)",
+  "type": "Concept",
+  "quote": "rollout noise (σ²)",
+  "id": "rollout-noise",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "run-to-run drift (τ²)",
+  "type": "Concept",
+  "quote": "run-to-run drift (τ²)",
+  "id": "run-to-run-drift",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "Greedy acceptance",
+  "type": "Method",
+  "quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp",
+  "id": "greedy-acceptance",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "8x re-evaluation",
+  "type": "Method",
+  "quote": "while 8x re-evaluation shows only +0.35 to -3.21 pp",
+  "id": "8x-re-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "16x validation",
+  "type": "Method",
+  "quote": "Raising validation to 16x restores gains",
+  "id": "16x-validation",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "programmatic behavioral diagnostics",
+  "type": "Method",
+  "quote": "programmatic behavioral diagnostics carry 13x to 57x less noise than binary verdicts",
+  "id": "programmatic-behavioral-diagnostics",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "binary verdicts",
+  "type": "Concept",
+  "quote": "than binary verdicts",
+  "id": "binary-verdicts",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "pp²",
+  "type": "Metric",
+  "quote": "τ² grows to 4.2-24.5 pp² across rounds",
+  "id": "pp²",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "mean",
+  "type": "Metric",
+  "quote": "mean 61.4% to 64.4%",
+  "id": "mean",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+  "kind": "evergreen",
+  "surface": "pp",
+  "type": "Metric",
+  "quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp",
+  "id": "pp",
+  "how": "new"
+ },
+ {
   "note": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
   "kind": "evergreen",
   "surface": "Faithfulness judge",
@@ -19725,7 +19824,7 @@
   "type": "Concept",
   "quote": "12.6% of inter-agent emails in Vending-Bench Arena simulations carried semantic misalignment",
   "id": "semantic-misalignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
@@ -19734,7 +19833,7 @@
   "type": "Dataset",
   "quote": "12.6% of inter-agent emails in Vending-Bench Arena simulations carried semantic misalignment",
   "id": "vending-bench-arena",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
@@ -19770,7 +19869,7 @@
   "type": "Method",
   "quote": "Flag-one-watch-the-thread follows directly from the 1.65x contagion multiplier",
   "id": "flag-one-watch-the-thread",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
@@ -19779,7 +19878,7 @@
   "type": "Method",
   "quote": "Route the orchestration framework event log into a sampling pipeline",
   "id": "sampling-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
@@ -19788,7 +19887,7 @@
   "type": "Tool",
   "quote": "Route the orchestration framework event log into a sampling pipeline",
   "id": "orchestration-framework-event-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
@@ -19797,7 +19896,7 @@
   "type": "Method",
   "quote": "score the sampled messages with a documented judging function",
   "id": "documented-judging-function",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
@@ -19806,7 +19905,7 @@
   "type": "Method",
   "quote": "put a re-grounding cadence on any agent that runs beyond a few days",
   "id": "re-grounding-cadence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
@@ -19815,7 +19914,7 @@
   "type": "Metric",
   "quote": "Flag-one-watch-the-thread follows directly from the 1.65x contagion multiplier",
   "id": "1.65x-contagion-multiplier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
@@ -48237,7 +48336,7 @@
   "type": "Concept",
   "quote": "Protocol compliance cannot catch semantic drift.",
   "id": "protocol-compliance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
@@ -48291,7 +48390,7 @@
   "type": "Paper",
   "quote": "Notes on: Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy",
   "id": "multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
@@ -48309,7 +48408,7 @@
   "type": "Concept",
   "quote": "Misalignment increased under low-inventory conditions by 1.58x, tying the failure to resource stress like quota pressure, deadline pressure, and budget exhaustion",
   "id": "resource-stress",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
@@ -53971,6 +54070,114 @@
   "quote": "RRSI produces the lightest evolved harness and needs evolve-set-only tuning.",
   "id": "evolve-set-only-tuning",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "The Resolution Hypothesis",
+  "type": "Paper",
+  "quote": "The Resolution Hypothesis audits how agent evolution measures its own progress.",
+  "id": "resolution-hypothesis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "RSI Ventures",
+  "type": "Organization",
+  "quote": "Notes on: RSI Ventures · The Resolution Hypothesis",
+  "id": "rsi-ventures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "resolution floor",
+  "type": "Concept",
+  "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter.",
+  "id": "resolution-floor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "Rollout noise",
+  "type": "Concept",
+  "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter.",
+  "id": "rollout-noise",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "Run-to-run drift",
+  "type": "Concept",
+  "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter.",
+  "id": "run-to-run-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "Greedy acceptance",
+  "type": "Method",
+  "quote": "Greedy acceptance pushes in-loop validation up +6.9 to +9.0 pp while 8x re-evaluation stays at +0.35 to -3.21 pp",
+  "id": "greedy-acceptance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "8x re-evaluation",
+  "type": "Method",
+  "quote": "Greedy acceptance pushes in-loop validation up +6.9 to +9.0 pp while 8x re-evaluation stays at +0.35 to -3.21 pp",
+  "id": "8x-re-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "Programmatic behavioral diagnostics",
+  "type": "Method",
+  "quote": "Programmatic behavioral diagnostics show 13x to 57x less noise than binary verdicts, which makes them a cheaper route to resolution than more rollouts.",
+  "id": "programmatic-behavioral-diagnostics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "binary verdicts",
+  "type": "Concept",
+  "quote": "Programmatic behavioral diagnostics show 13x to 57x less noise than binary verdicts, which makes them a cheaper route to resolution than more rollouts.",
+  "id": "binary-verdicts",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "Quality@100",
+  "type": "Metric",
+  "quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%, +3.4 pp above the equal-quality null pool, and shared skills span more than 15 pp.",
+  "id": "quality-100",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "equal-quality null pool",
+  "type": "Concept",
+  "quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%, +3.4 pp above the equal-quality null pool, and shared skills span more than 15 pp.",
+  "id": "equal-quality-null-pool",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+  "kind": "source-note",
+  "surface": "LLM trajectory judges",
+  "type": "Method",
+  "quote": "LLM trajectory judges (45.4% to 49.0%) pick no better than chance at the same candidate pool.",
+  "id": "llm-trajectory-judges",
+  "how": "new"
  },
  {
   "note": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",

@@ -34491,6 +34491,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "selection-floor": {
+   "name": "selection floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rollout-noise": {
+   "name": "rollout noise (σ²)",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run-to-run-drift": {
+   "name": "run-to-run drift (τ²)",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "greedy-acceptance": {
+   "name": "Greedy acceptance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "8x-re-evaluation": {
+   "name": "8x re-evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "16x-validation": {
+   "name": "16x validation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "programmatic-behavioral-diagnostics": {
+   "name": "programmatic behavioral diagnostics",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-verdicts": {
+   "name": "binary verdicts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pp²": {
+   "name": "pp²",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mean": {
+   "name": "mean",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pp": {
+   "name": "pp",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "resolution-hypothesis": {
+   "name": "The Resolution Hypothesis",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rsi-ventures": {
+   "name": "RSI Ventures",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "resolution-floor": {
+   "name": "resolution floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quality-100": {
+   "name": "Quality@100",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "equal-quality-null-pool": {
+   "name": "equal-quality null pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-trajectory-judges": {
+   "name": "LLM trajectory judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -49956,6 +50058,66 @@
    "string": 0.824,
    "cosine": 0.776,
    "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "selection floor",
+   "b": "selection",
+   "b_id": "selection",
+   "string": 0.75,
+   "cosine": 0.815,
+   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "8x re-evaluation",
+   "b": "RAG evaluation",
+   "b_id": "rag-evaluation",
+   "string": 0.8,
+   "cosine": 0.643,
+   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "16x validation",
+   "b": "re-validation",
+   "b_id": "re-validation",
+   "string": 0.815,
+   "cosine": 0.716,
+   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "mean",
+   "b": "Mean@k",
+   "b_id": "mean-k",
+   "string": 0.8,
+   "cosine": 0.828,
+   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pp",
+   "b": "pp²",
+   "b_id": "pp²",
+   "string": 0.8,
+   "cosine": 0.832,
+   "note": "calibrated-and-floors-keep-harness-gains-above-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "resolution floor",
+   "b": "selection floor",
+   "b_id": "selection-floor",
+   "string": 0.774,
+   "cosine": 0.811,
+   "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

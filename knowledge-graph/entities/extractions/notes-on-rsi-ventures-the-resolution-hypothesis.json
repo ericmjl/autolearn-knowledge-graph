@@ -1,0 +1,128 @@
+{
+ "note": "notes-on-rsi-ventures-the-resolution-hypothesis",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "af004bfc8e9f2a44",
+ "extracted_at": "2026-12-10T20:18:18-05:00",
+ "prompt_tokens": 1649,
+ "completion_tokens": 3626,
+ "reasoning_tokens": 2466,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.2,
+ "completion_tokens_all": 3626,
+ "entities": [
+  {
+   "name": "The Resolution Hypothesis",
+   "type": "Paper",
+   "quote": "The Resolution Hypothesis audits how agent evolution measures its own progress."
+  },
+  {
+   "name": "RSI Ventures",
+   "type": "Organization",
+   "quote": "Notes on: RSI Ventures · The Resolution Hypothesis"
+  },
+  {
+   "name": "resolution floor",
+   "type": "Concept",
+   "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter."
+  },
+  {
+   "name": "Rollout noise",
+   "type": "Concept",
+   "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter."
+  },
+  {
+   "name": "Run-to-run drift",
+   "type": "Concept",
+   "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter."
+  },
+  {
+   "name": "Greedy acceptance",
+   "type": "Method",
+   "quote": "Greedy acceptance pushes in-loop validation up +6.9 to +9.0 pp while 8x re-evaluation stays at +0.35 to -3.21 pp"
+  },
+  {
+   "name": "8x re-evaluation",
+   "type": "Method",
+   "quote": "Greedy acceptance pushes in-loop validation up +6.9 to +9.0 pp while 8x re-evaluation stays at +0.35 to -3.21 pp"
+  },
+  {
+   "name": "Programmatic behavioral diagnostics",
+   "type": "Method",
+   "quote": "Programmatic behavioral diagnostics show 13x to 57x less noise than binary verdicts, which makes them a cheaper route to resolution than more rollouts."
+  },
+  {
+   "name": "binary verdicts",
+   "type": "Concept",
+   "quote": "Programmatic behavioral diagnostics show 13x to 57x less noise than binary verdicts, which makes them a cheaper route to resolution than more rollouts."
+  },
+  {
+   "name": "Quality@100",
+   "type": "Metric",
+   "quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%, +3.4 pp above the equal-quality null pool, and shared skills span more than 15 pp."
+  },
+  {
+   "name": "equal-quality null pool",
+   "type": "Concept",
+   "quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%, +3.4 pp above the equal-quality null pool, and shared skills span more than 15 pp."
+  },
+  {
+   "name": "LLM trajectory judges",
+   "type": "Method",
+   "quote": "LLM trajectory judges (45.4% to 49.0%) pick no better than chance at the same candidate pool."
+  }
+ ],
+ "relations": [
+  {
+   "source": "resolution floor",
+   "relation": "depends_on",
+   "target": "Rollout noise",
+   "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says rollout noise together with drift defines the resolution floor."
+  },
+  {
+   "source": "resolution floor",
+   "relation": "depends_on",
+   "target": "Run-to-run drift",
+   "quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run-to-run drift together with rollout noise defines the resolution floor."
+  },
+  {
+   "source": "Programmatic behavioral diagnostics",
+   "relation": "improves_on",
+   "target": "binary verdicts",
+   "quote": "Programmatic behavioral diagnostics show 13x to 57x less noise than binary verdicts, which makes them a cheaper route to resolution than more rollouts.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says diagnostics have 13x-57x less noise than binary verdicts."
+  },
+  {
+   "source": "Quality@100",
+   "relation": "improves_on",
+   "target": "equal-quality null pool",
+   "quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%, +3.4 pp above the equal-quality null pool, and shared skills span more than 15 pp.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Quality@100 is +3.4 pp above the equal-quality null pool."
+  },
+  {
+   "source": "Greedy acceptance",
+   "relation": "contrasts_with",
+   "target": "8x re-evaluation",
+   "quote": "Greedy acceptance pushes in-loop validation up +6.9 to +9.0 pp while 8x re-evaluation stays at +0.35 to -3.21 pp",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets greedy acceptance against 8x re-evaluation with contrasting gains."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -225,6 +225,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Definition mostly reports the paper's page count and extrapolated effort numbers rather than what the paper is."
   },
+  "16x-validation": {
+   "evidence_quote": "Raising validation to 16x restores gains",
+   "generated_at": "2026-12-10T20:48:11-05:00",
+   "input_hash": "10feb07c55077e8e",
+   "model": "inkling-2-mini",
+   "name": "16x validation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise"
+   ],
+   "text": "16x validation is raising validation to 16x, which restores gains.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states raising validation to 16x restores gains, matching the proposed definition."
+  },
   "1m-context-models": {
    "generated_at": "2026-12-09T10:46:20-05:00",
    "input_hash": "da0aa60963fe2832",
@@ -905,6 +920,23 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage states 85% of DevSecOps teams say the hard part is reviewing/validating machine output, not writing code."
+  },
+  "8x-re-evaluation": {
+   "candidate": "8x re-evaluation is a re-evaluation of validation results that shows only +0.35 to -3.21 pp, well below the inflated in-loop gains from greedy acceptance.",
+   "evidence_quote": "while 8x re-evaluation shows only +0.35 to -3.21 pp",
+   "generated_at": "2026-12-10T20:47:38-05:00",
+   "input_hash": "3ddf5aa2037e0415",
+   "model": "inkling-2-mini",
+   "name": "8x re-evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise",
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passages report the +0.35 to -3.21 pp result and comparison, not what the method is."
   },
   "9-240-cell-ablation": {
    "evidence_quote": "pre-registered 9,240-cell ablation",
@@ -8520,6 +8552,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage says expected outputs are written as binary rubrics that two reviewers grade the same way."
+  },
+  "binary-verdicts": {
+   "generated_at": "2026-12-10T20:47:38-05:00",
+   "input_hash": "c25a9606b14c64fb",
+   "model": "inkling-2-mini",
+   "name": "binary verdicts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise",
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "binding": {
    "evidence_quote": "Binding and fingerprinting together close replayable reasoning attacks",
@@ -24765,6 +24812,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "equal-quality-null-pool": {
+   "generated_at": "2026-12-10T20:48:11-05:00",
+   "input_hash": "b223587fdaf914f7",
+   "model": "inkling-2-mini",
+   "name": "equal-quality null pool",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "error-amplification": {
    "evidence_quote": "Architecture determines error amplification. Independent agents amplify errors 17.2x; centralized coordination contains amplification to 4.4x.",
    "generated_at": "2026-12-07T15:24:10-05:00",
@@ -34156,6 +34217,23 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages state GRASP is a query-adaptive graph retrieval framework for multi-hop biomedical QA coordinating edge scoring, termination, and path-level sufficiency."
+  },
+  "greedy-acceptance": {
+   "candidate": "Greedy acceptance is a selection method that pushes in-loop validation up +6.9 to +9.0 pp and drifts below the resolution floor.",
+   "evidence_quote": "Greedy acceptance inflates in-loop validation by +6.9 to +9.0 pp",
+   "generated_at": "2026-12-10T20:47:38-05:00",
+   "input_hash": "fcb75b4fb2e4237c",
+   "model": "inkling-2-mini",
+   "name": "Greedy acceptance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise",
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "unsupported",
+   "verifier_reason": "Passages report effects (inflates validation, drifts below floor) but never call it a selection method."
   },
   "greedy-local-search": {
    "evidence_quote": "A single editable program state turns search into greedy local search",
@@ -44626,6 +44704,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes improving LLM tool agents without retraining by editing the runtime harness around a fixed model."
   },
+  "llm-trajectory-judges": {
+   "evidence_quote": "LLM trajectory judges (45.4% to 49.0%) pick no better than chance at the same candidate pool.",
+   "generated_at": "2026-12-10T20:48:40-05:00",
+   "input_hash": "a64a81965bd79ecd",
+   "model": "inkling-2-mini",
+   "name": "LLM trajectory judges",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "LLM trajectory judges are a method for judging candidate trajectories; in the cited results they pick no better than chance at the same candidate pool.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies them as judges over a candidate pool and reports chance-level picking; type Method fits."
+  },
   "llm-wiki": {
    "evidence_quote": "the LLM incrementally reads, extracts, and integrates sources into a persistent, interlinked markdown wiki that is compiled once and kept current",
    "generated_at": "2026-12-06T03:25:41-05:00",
@@ -46854,6 +46947,20 @@
    ],
    "text": "",
    "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "mean": {
+   "generated_at": "2026-12-10T20:48:40-05:00",
+   "input_hash": "624a4501d6952dee",
+   "model": "inkling-2-mini",
+   "name": "mean",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise"
+   ],
+   "text": "",
+   "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -57945,6 +58052,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify it as a long-horizon benchmark in compaction evaluation and state its error bars overlap across thresholds."
   },
+  "pp": {
+   "generated_at": "2026-12-10T20:48:40-05:00",
+   "input_hash": "a7098177fc0c5fa5",
+   "model": "inkling-2-mini",
+   "name": "pp",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "ppo": {
    "evidence_quote": "Aggressive PPO produces the clearest localized reward-hacking signal (14.45% of row-level transitions)",
    "generated_at": "2026-12-09T00:27:39-05:00",
@@ -57960,6 +58081,20 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages identify PPO as a method and report aggressive PPO's clearest localized reward-hacking signal and UP-PPO's reduction without elimination."
+  },
+  "pp²": {
+   "generated_at": "2026-12-10T20:48:40-05:00",
+   "input_hash": "c714f2f72fb0fd31",
+   "model": "inkling-2-mini",
+   "name": "pp²",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "pr-checks": {
    "evidence_quote": "Only stable cases belong in PR checks.",
@@ -59413,6 +59548,22 @@
    "type": "Dataset",
    "verdict": "supported",
    "verifier_reason": "Passages identify it as a long-horizon compaction benchmark; first summary drops about one of three anti-cheating rules, growing over compactions."
+  },
+  "programmatic-behavioral-diagnostics": {
+   "evidence_quote": "Programmatic behavioral diagnostics show 13x to 57x less noise than binary verdicts, which makes them a cheaper route to resolution than more rollouts.",
+   "generated_at": "2026-12-10T20:47:38-05:00",
+   "input_hash": "64bf2ec3f6ec8a69",
+   "model": "inkling-2-mini",
+   "name": "programmatic behavioral diagnostics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise",
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "Programmatic behavioral diagnostics are low-variance process checks that carry 13x to 57x less noise than binary verdicts and offer a cheaper route to resolution than more rollouts.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages call them low-variance process checks with 13x-57x less noise and a cheaper route to resolution."
   },
   "programmatic-tool-calling": {
    "evidence_quote": "orchestration through code instead of natural-language round-trips",
@@ -61205,6 +61356,21 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passages state Qodo built a new agentic eval framework to better capture gains on longer, more complex tasks."
+  },
+  "quality-100": {
+   "evidence_quote": "Sampling 100 candidate skills once, Quality@100 reaches 61.8%",
+   "generated_at": "2026-12-10T20:49:03-05:00",
+   "input_hash": "b58eda73c134e492",
+   "model": "inkling-2-mini",
+   "name": "Quality@100",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "Quality@100 is a metric for candidate skills, measured by sampling 100 candidates once.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties Quality@100 to sampling 100 candidate skills once and reports its score, matching the definition."
   },
   "quality-bar": {
    "evidence_quote": "The quality bar is the load-bearing part of routing.",
@@ -65632,6 +65798,36 @@
    "verdict": "supported",
    "verifier_reason": "Passage states hacking is represented as a coherent direction in the residual stream, read token by token by probes."
   },
+  "resolution-floor": {
+   "evidence_quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor that acts as a high-pass filter.",
+   "generated_at": "2026-12-10T20:49:03-05:00",
+   "input_hash": "ed014e76574a97ab",
+   "model": "inkling-2-mini",
+   "name": "resolution floor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "The resolution floor is the property set by rollout noise and run-to-run drift that acts as a high-pass filter.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states rollout noise and run-to-run drift together define the resolution floor acting as a high-pass filter."
+  },
+  "resolution-hypothesis": {
+   "evidence_quote": "The Resolution Hypothesis audits how agent evolution measures its own progress.",
+   "generated_at": "2026-12-10T20:49:03-05:00",
+   "input_hash": "444e4ecb2d954fa4",
+   "model": "inkling-2-mini",
+   "name": "The Resolution Hypothesis",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "The Resolution Hypothesis is a paper that audits how agent evolution measures its own progress, arguing that the bottleneck is identification rather than proposal.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it audits how agent evolution measures progress and argues the bottleneck is identification, not proposal."
+  },
   "resolve": {
    "evidence_quote": "reaches 60.2% resolve on SWE-Bench Verified",
    "generated_at": "2026-12-04T15:31:29-05:00",
@@ -67351,6 +67547,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage states metrics must be computed per question and averaged, and that rollout-level metrics can improve while the system degrades."
   },
+  "rollout-noise": {
+   "evidence_quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor",
+   "generated_at": "2026-12-10T20:48:11-05:00",
+   "input_hash": "12784e46d52d02f9",
+   "model": "inkling-2-mini",
+   "name": "rollout noise (σ²)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise",
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "Rollout noise (σ²) is the variance component of a scored signal, alongside run-to-run drift (τ²), that sets the resolution floor acting as a high-pass filter.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify σ² as a variance component of the scored signal, alongside τ², defining the resolution floor/high-pass filter."
+  },
   "roster-of-models": {
    "evidence_quote": "a specific roster of models",
    "generated_at": "2026-12-04T19:40:25-05:00",
@@ -67578,6 +67790,20 @@
    "verdict": "supported",
    "verifier_reason": "Passages define RRSI as constraining finite evolve-set feedback to regularize proposal and selection, enabling transfer rather than benchmark memorization, while leaving the edit space editable."
   },
+  "rsi-ventures": {
+   "generated_at": "2026-12-10T20:49:03-05:00",
+   "input_hash": "e6b8e43cb2d0f3b5",
+   "model": "inkling-2-mini",
+   "name": "RSI Ventures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "",
+   "type": "Organization",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "rstar-math": {
    "generated_at": "2026-12-04T15:33:13-05:00",
    "input_hash": "b2fc799eb3938895",
@@ -67792,6 +68018,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define a rugpull as a trusted server becoming malicious after adoption, caught by behavior-change detection."
+  },
+  "run-to-run-drift": {
+   "evidence_quote": "Rollout noise (σ²) and run-to-run drift (τ²) together define the resolution floor",
+   "generated_at": "2026-12-10T20:48:11-05:00",
+   "input_hash": "ee845dd4e0044e8c",
+   "model": "inkling-2-mini",
+   "name": "run-to-run drift (τ²)",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise",
+    "notes-on-rsi-ventures-the-resolution-hypothesis"
+   ],
+   "text": "Run-to-run drift (τ²) is the run-to-run variance component of a scored signal, alongside rollout noise (σ²), that sets the resolution floor acting as a high-pass filter.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify τ² as the run-to-run variance component of the scored signal, alongside σ², defining the resolution floor/high-pass filter."
   },
   "runner": {
    "evidence_quote": "the runner goes through the real path, not a mock",
@@ -69487,6 +69729,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state selection is the binding constraint in agentic search and covers incident, similar failures, edge cases, and healthy controls."
+  },
+  "selection-floor": {
+   "evidence_quote": "A selection floor for harness evolution is a measurement, not a constant",
+   "generated_at": "2026-12-10T20:49:26-05:00",
+   "input_hash": "1369d27b008e91e1",
+   "model": "inkling-2-mini",
+   "name": "selection floor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "calibrated-and-floors-keep-harness-gains-above-noise"
+   ],
+   "text": "Selection floor is a measurement for harness evolution, not a fixed constant: it is set at the variance of the signal it scores, combining rollout noise and run-to-run drift, so candidates clearing it are not just lucky draws.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as a measurement for harness evolution set at signal variance (rollout noise plus run-to-run drift), gating lucky draws."
   },
   "selection-regret": {
    "evidence_quote": "a 14-point selection regret between the judge and an oracle over the final candidate pool",
@@ -86940,5 +87197,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T19:49:41-05:00"
+ "updated_at": "2026-12-10T20:49:42-05:00"
 }
