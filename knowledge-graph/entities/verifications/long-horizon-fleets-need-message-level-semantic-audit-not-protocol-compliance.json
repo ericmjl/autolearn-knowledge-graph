@@ -1,0 +1,46 @@
+{
+ "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 979,
+ "completion_tokens": 666,
+ "reasoning_tokens": 494,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.8,
+ "completion_tokens_all": 666,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "semantic misalignment",
+   "relation": "evaluated_on",
+   "target": "Vending-Bench Arena",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both, but only says emails carried semantic misalignment in simulations."
+  },
+  {
+   "id": 1,
+   "source": "sampling pipeline",
+   "relation": "uses",
+   "target": "orchestration framework event log",
+   "verdict": "supported",
+   "reason": "Event log is routed into the sampling pipeline, indicating the pipeline uses it."
+  },
+  {
+   "id": 2,
+   "source": "sampling pipeline",
+   "relation": "uses",
+   "target": "documented judging function",
+   "verdict": "co_mention",
+   "reason": "Judging function scores sampled messages; pipeline itself is not said to use it."
+  },
+  {
+   "id": 3,
+   "source": "Flag-one-watch-the-thread",
+   "relation": "depends_on",
+   "target": "1.65x contagion multiplier",
+   "verdict": "supported",
+   "reason": "“Follows directly from” asserts dependence on the multiplier."
+  }
+ ]
+}

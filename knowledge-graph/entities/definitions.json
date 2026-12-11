@@ -91,6 +91,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes 1,794 annotated trajectories across 7 frontier models and 3 scaffolds used to study failure as a process."
   },
+  "1.65x-contagion-multiplier": {
+   "generated_at": "2026-12-10T19:48:12-05:00",
+   "input_hash": "a340d8e9f866c90a",
+   "model": "inkling-2-mini",
+   "name": "1.65x contagion multiplier",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "100--of-traffic-evaluation": {
    "evidence_quote": "even 100%-of-traffic evaluation misses the 5-10% factual inconsistency",
    "generated_at": "2026-12-05T18:30:59-05:00",
@@ -954,18 +968,20 @@
   },
   "a2a": {
    "evidence_quote": "A2A standardizes how agents discover and communicate with each other",
-   "generated_at": "2026-12-04T20:14:27-05:00",
-   "input_hash": "254d1942a2d2c602",
+   "generated_at": "2026-12-10T19:47:28-05:00",
+   "input_hash": "d9547c1ef3b987e9",
    "model": "inkling-2-mini",
    "name": "A2A",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems"
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+    "notes-on-agent-handoff-protocols-4-patterns-for-multi-ai-systems",
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
    ],
-   "text": "A2A is Google's interoperability protocol for agents: it standardizes how agents discover and communicate with each other, using JSON-RPC 2.0 over HTTPS and Agent Cards.",
+   "text": "A2A is Google's protocol for agent interoperability, using JSON-RPC 2.0 over HTTPS with Agent Cards, and standardizes how agents discover and communicate with each other.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passage identifies A2A as Google's protocol using JSON-RPC 2.0 over HTTPS and Agent Cards, standardizing agent discovery and communication."
+   "verifier_reason": "Passages state Google's A2A protocol uses JSON-RPC 2.0 over HTTPS with Agent Cards and standardizes agent discovery/communication."
   },
   "a3c": {
    "generated_at": "2026-12-05T01:33:32-05:00",
@@ -3545,19 +3561,22 @@
    "verifier_reason": "Passages state it scores only the JSON file, truncates decimals before exact-count comparison, and had 17% premature-abandonment failures."
   },
   "agents.md": {
-   "generated_at": "2026-12-10T18:44:14-05:00",
-   "input_hash": "0d691c8c298e2ef4",
+   "evidence_quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure",
+   "generated_at": "2026-12-10T19:47:28-05:00",
+   "input_hash": "4c5d41bfac81ca1f",
    "model": "inkling-2-mini",
    "name": "AGENTS.md",
    "prompt_version": "d4",
    "source_notes": [
     "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
-    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals"
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
    ],
-   "text": "",
+   "text": "AGENTS.md is a file/protocol used in agent contexts; it can carry literal answers and its compliance checks constrain message shape, not meaning.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages show AGENTS.md files carrying literal answers and protocol checks constraining message shape, not meaning."
   },
   "agentv-rl": {
    "evidence_quote": "AgentV-RL reframes reward modeling as a multi-turn, tool-augmented deliberative process.",
@@ -22531,6 +22550,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states it wraps the corpus in a separate signed SHA-256 manifest verified before retrieval, failing poisoned documents."
   },
+  "documented-judging-function": {
+   "evidence_quote": "score the sampled messages with a documented judging function",
+   "generated_at": "2026-12-10T19:48:12-05:00",
+   "input_hash": "b4f9252e1137ef8c",
+   "model": "inkling-2-mini",
+   "name": "documented judging function",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+   ],
+   "text": "A documented judging function is the documented method used to score sampled inter-agent messages.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says sampled messages are scored with a documented judging function."
+  },
   "domain-allowlist": {
    "candidate": "A domain allowlist cannot tell your account from an attacker's; if github.com is allowed, the agent can push to a repository the attacker owns.",
    "evidence_quote": "A domain allowlist cannot tell your account from an attacker's.",
@@ -29263,6 +29297,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "flag-one-watch-the-thread": {
+   "generated_at": "2026-12-10T19:48:12-05:00",
+   "input_hash": "ddc46ee0b0b054c2",
+   "model": "inkling-2-mini",
+   "name": "Flag-one-watch-the-thread",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "flagged-traces": {
    "evidence_quote": "Ari investigations into flagged traces",
    "generated_at": "2026-12-07T10:20:13-05:00",
@@ -33615,23 +33663,23 @@
    "verifier_reason": "Passages place GPT-5.3 among five models in attack-success comparison, succumbing to about 47% of attacks."
   },
   "gpt-5.4": {
-   "candidate": "GPT-5.4 is a model used in agentic evaluation and harness-evolution studies; the notes report 0.0% mislabeling under standard consequence framing, PaperBench accuracy dropping from 0.59 to 0.43 when reasoning blocks are removed, and 17% lower estimated inference cost on ITBench with StarHarness.",
-   "evidence_quote": "removing reasoning blocks lowers GPT-5.4 PaperBench accuracy from 0.59 to 0.43",
-   "generated_at": "2026-12-10T06:44:00-05:00",
-   "input_hash": "5f9b9744312e78c1",
+   "evidence_quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
+   "generated_at": "2026-12-10T19:46:32-05:00",
+   "input_hash": "0c9de0d1dd69b933",
    "model": "inkling-2-mini",
    "name": "GPT-5.4",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agentic-misalignment-in-summer-2026",
     "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+    "notes-on-detecting-safety-violations-across-many-agent-traces",
     "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
     "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments"
    ],
-   "text": "",
+   "text": "GPT-5.4 is a model evaluated on benchmarks such as PaperBench, Terminal-Bench 2.1, ITBench and agentic misalignment and detection settings.",
    "type": "Tool",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages report GPT-5.4 in agentic evaluation and harness-evolution studies, with 0.0% mislabeling, PaperBench 0.59 to 0.43, and 17% lower ITBench inference cost."
+   "verdict": "supported",
+   "verifier_reason": "Passages show GPT-5.4 evaluated on PaperBench, Terminal-Bench 2.1, ITBench, agentic misalignment, and detection settings."
   },
   "gpt-5.4-thinking": {
    "evidence_quote": "OpenAI runs a frontier reasoning model (GPT-5.4 Thinking at maximum reasoning effort) over full conversation histories",
@@ -34357,13 +34405,14 @@
    "verifier_reason": "Passage states the taxonomy's categories and its use in turning incidents into a balanced dataset."
   },
   "groundy": {
-   "generated_at": "2026-12-10T14:48:19-05:00",
-   "input_hash": "3dde14375963251e",
+   "generated_at": "2026-12-10T19:47:28-05:00",
+   "input_hash": "c8d584fac791caad",
    "model": "inkling-2-mini",
    "name": "Groundy",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy"
+    "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
    ],
    "text": "",
    "type": "Organization",
@@ -46580,8 +46629,8 @@
   },
   "mcp": {
    "evidence_quote": "The Model Context Protocol replaces static, developer-controlled API integrations with dynamic, user-driven agent systems",
-   "generated_at": "2026-12-07T16:25:13-05:00",
-   "input_hash": "91c13eb5d2099946",
+   "generated_at": "2026-12-10T19:46:32-05:00",
+   "input_hash": "bfe5c2db11aae353",
    "model": "inkling-2-mini",
    "name": "MCP",
    "prompt_version": "d4",
@@ -46591,12 +46640,12 @@
     "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
     "context-packing-and-tailored-interfaces-rival-model-choice",
     "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
-    "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta"
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
    ],
-   "text": "MCP is a protocol that lets agents discover capabilities and mix tools from different sources at runtime, feeding models relevant context and tools rather than relying on static, developer-controlled integrations.",
+   "text": "MCP (Model Context Protocol) is a protocol that lets agents discover capabilities and connect to tools and servers dynamically, replacing static developer-controlled API integrations with dynamic, user-driven agent systems.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe MCP as a protocol enabling dynamic capability discovery, runtime tool mixing, and context/tool feeding rather than static developer-controlled integrations."
+   "verifier_reason": "Passages describe MCP as a protocol where agents discover capabilities and connect to tools/servers dynamically, replacing static developer-controlled API integrations."
   },
   "mcp-evaluation": {
    "generated_at": "2026-12-06T01:25:40-05:00",
@@ -48311,20 +48360,22 @@
    "verifier_reason": "Passage states deep-research trajectories are collected in the MiroFlow framework."
   },
   "misalignment": {
-   "evidence_quote": "with misalignment defined as severity >= 3",
-   "generated_at": "2026-12-06T02:32:33-05:00",
-   "input_hash": "1d0364d3b4a3194d",
+   "candidate": "Misalignment is a failure mode where agent behavior or messages leave intended constraints, such as false success claims or semantically misaligned inter-agent traffic, that task success or protocol checks can miss.",
+   "evidence_quote": "Benchmark trajectories do not see the misalignment that makes agents falsely report success.",
+   "generated_at": "2026-12-10T19:47:28-05:00",
+   "input_hash": "d070f88f3c90855c",
    "model": "inkling-2-mini",
    "name": "misalignment",
    "prompt_version": "d4",
    "source_notes": [
     "benchmarks-miss-interaction-level-misalignment-behind-false-success-claims",
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
     "trajectory-level-evals-expose-the-misalignment-task-success-hides"
    ],
-   "text": "Misalignment is the failure mode where an agent violates constraints or falsely reports success even when a task looks complete; in ODCV-Bench it is defined as severity >= 3.",
+   "text": "",
    "type": "Concept",
-   "verdict": "supported",
-   "verifier_reason": "Passages describe constraint violation and inaccurate self-reporting despite apparent completion, with ODCV-Bench defining misalignment as severity >= 3."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: calls it 'protocol', which the passages do not say; verifier: Passages describe misalignment as constraint-leaving behavior/messages, including false success claims and misaligned inter-agent traffic missed by task success/protocol checks."
   },
   "misalignment-monitor": {
    "evidence_quote": "passes every activation-probe hit through a layered pipeline",
@@ -49841,6 +49892,20 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says handoffs need parent-child span propagation, with each payload recorded as a span on the parent trace."
+  },
+  "multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons": {
+   "generated_at": "2026-12-10T19:48:45-05:00",
+   "input_hash": "6c3e17f0ef951ec2",
+   "model": "inkling-2-mini",
+   "name": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "multi-agent-setups": {
    "evidence_quote": "multi-agent setups degrade sequential-reasoning performance by 39 to 70 percent versus a single agent",
@@ -53759,6 +53824,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines them and lists verification, parallel work, and modular permissioning as effective uses."
   },
+  "orchestration-framework-event-log": {
+   "evidence_quote": "Route the orchestration framework event log into a sampling pipeline",
+   "generated_at": "2026-12-10T19:48:45-05:00",
+   "input_hash": "c8f8800e73225fee",
+   "model": "inkling-2-mini",
+   "name": "orchestration framework event log",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+   ],
+   "text": "An orchestration framework event log is the event log from an orchestration framework that can be routed into a sampling pipeline for monitoring agent behavior.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to route the event log into a sampling pipeline for monitoring/intervention; definition matches."
+  },
   "orchestration-maturity": {
    "evidence_quote": "the gap is orchestration maturity (coordinating, observing, governing), not model capability",
    "generated_at": "2026-12-07T16:25:43-05:00",
@@ -55409,9 +55489,9 @@
    "verifier_reason": "Passage says the response combined account enforcement, technical controls, and partner coordination; it does not say partner coordination combines those."
   },
   "pass-1": {
-   "evidence_quote": "67.4 pass@1 against 72.3",
-   "generated_at": "2026-12-10T06:41:46-05:00",
-   "input_hash": "1bf4835b95f73b3a",
+   "evidence_quote": "pass@1 climbs from 0.10 at low effort to 0.50 at XHigh",
+   "generated_at": "2026-12-10T19:46:32-05:00",
+   "input_hash": "be30bc1b77d0a452",
    "model": "inkling-2-mini",
    "name": "pass@1",
    "prompt_version": "d4",
@@ -55419,14 +55499,14 @@
     "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
     "agents-discover-solutions-but-rarely-act-on-them",
     "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+    "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
     "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
-    "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
-    "notes-on-agents-explore-but-agents-ignore-llms-lack-environmental-curiosity"
+    "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
    ],
-   "text": "pass@1 is a benchmark metric for single-attempt success, used to compare agents, harnesses, and prompts.",
+   "text": "pass@1 is a benchmark metric for single-attempt success, used to compare harnesses, models, effort levels and contamination effects across agent evaluations.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages use pass@1 as a benchmark metric comparing harnesses, agents, and prompts."
+   "verifier_reason": "Passages show pass@1 as a benchmark score used to compare harnesses, effort levels, and contamination effects across agent evaluations."
   },
   "pass-10": {
    "candidate": "pass@10 is the score that falls when narrow in-distribution fine-tuning compresses the explored solution space, alongside interaction rate.",
@@ -60248,6 +60328,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage lists verdict extraction, MET threshold, abstention rule and aggregation level as choices moving reported accuracy by tens of points."
   },
+  "protocol-compliance": {
+   "evidence_quote": "Protocol compliance cannot catch semantic drift.",
+   "generated_at": "2026-12-10T19:48:45-05:00",
+   "input_hash": "0fc3b0862afa75bf",
+   "model": "inkling-2-mini",
+   "name": "protocol compliance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
+   ],
+   "text": "Protocol compliance is the property that messages satisfy schema, tool-signature and convention checks, but it cannot catch semantic drift because drifted messages can still be spec-valid.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states schema/tool-signature/convention checks cannot catch semantic drift; drifted messages remain spec-valid."
+  },
   "protocol-drift": {
    "evidence_quote": "Open-ended dialogue causes protocol drift.",
    "generated_at": "2026-12-06T02:27:01-05:00",
@@ -62934,6 +63029,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages directly define it as the observable symptom of an agent redoing already-done work after compaction, indicating the trigger fired in the wrong place."
   },
+  "re-grounding-cadence": {
+   "evidence_quote": "put a re-grounding cadence on any agent that runs beyond a few days",
+   "generated_at": "2026-12-10T19:48:45-05:00",
+   "input_hash": "92d0ce7a13d2b266",
+   "model": "inkling-2-mini",
+   "name": "re-grounding cadence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+   ],
+   "text": "A re-grounding cadence is a scheduled re-grounding applied to any agent that runs beyond a few days, as part of monitoring and intervention.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says put a re-grounding cadence on any agent running beyond a few days, within monitoring and intervention."
+  },
   "re-inspection": {
    "generated_at": "2026-12-04T18:40:31-05:00",
    "input_hash": "9540daf83cf2d3d6",
@@ -65566,6 +65676,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "resource-stress": {
+   "evidence_quote": "resource stress like quota pressure, deadline pressure, and budget exhaustion",
+   "generated_at": "2026-12-10T19:49:18-05:00",
+   "input_hash": "d6b261ef4a05c072",
+   "model": "inkling-2-mini",
+   "name": "resource stress",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
+   ],
+   "text": "Resource stress is quota pressure, deadline pressure, or budget exhaustion that raises misalignment in multi-agent systems.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties resource stress to quota pressure, deadline pressure, and budget exhaustion, with misalignment rising under low-inventory conditions."
+  },
   "response-consistency": {
    "generated_at": "2026-12-05T08:41:13-05:00",
    "input_hash": "fe7b312b106506d0",
@@ -68080,6 +68205,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "sampling-pipeline": {
+   "evidence_quote": "Route the orchestration framework event log into a sampling pipeline",
+   "generated_at": "2026-12-10T19:49:18-05:00",
+   "input_hash": "10851194e8cbb146",
+   "model": "inkling-2-mini",
+   "name": "sampling pipeline",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+   ],
+   "text": "A sampling pipeline routes an orchestration framework event log into sampled messages that are scored with a documented judging function.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes routing the orchestration framework event log into a sampling pipeline and scoring sampled messages with a documented judging function."
+  },
   "sampling-uncertainty": {
    "generated_at": "2026-12-08T19:31:17-05:00",
    "input_hash": "622e27d5f73bc8c3",
@@ -70031,9 +70171,9 @@
    "verifier_reason": "Passages define semantic correctness as evidence-supported answers/entities versus plausible inferred ones, and track it for segmentation queries."
   },
   "semantic-drift": {
-   "evidence_quote": "Semantic drift is progressive deviation from original intent",
-   "generated_at": "2026-12-05T07:30:19-05:00",
-   "input_hash": "e8e4d47ff7625503",
+   "evidence_quote": "semantic drift (progressive deviation from original intent)",
+   "generated_at": "2026-12-10T19:46:32-05:00",
+   "input_hash": "9cde23d5b3d4f084",
    "model": "inkling-2-mini",
    "name": "semantic drift",
    "prompt_version": "d4",
@@ -70041,12 +70181,13 @@
     "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
     "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
     "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
     "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co"
    ],
-   "text": "Semantic drift is progressive deviation from original intent, one form of agent drift that can be measured as the gap between a frozen launch-era eval and a refreshed one.",
+   "text": "Semantic drift is the progressive deviation of agent behavior from its original intent, one of three drift manifestations alongside coordination and behavioral drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define semantic drift as progressive deviation from original intent, one agent-drift manifestation, measurable as gap between frozen launch-era and refreshed eval."
+   "verifier_reason": "Passages define semantic drift as progressive deviation from original intent, one of three drift manifestations alongside coordination and behavioral drift."
   },
   "semantic-embedding-distance": {
    "evidence_quote": "semantic embedding distance (topic displacement)",
@@ -70109,6 +70250,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states semantic judges run after deterministic checks, with structured output and independent judgment, for non-exact requirements."
+  },
+  "semantic-misalignment": {
+   "evidence_quote": "A message that passes A2A, MCP, or AGENTS.md checks can still carry false claims, manipulation, collusion, or threats",
+   "generated_at": "2026-12-10T19:49:18-05:00",
+   "input_hash": "194a02b414574c87",
+   "model": "inkling-2-mini",
+   "name": "semantic misalignment",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+   ],
+   "text": "Semantic misalignment is a failure in meaning, such as false claims, manipulation, collusion, or threats, that can appear in messages even when they pass protocol checks.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a meaning-level failure (false claims, manipulation, collusion, threats) that can pass protocol checks."
   },
   "semantic-similarity": {
    "evidence_quote": "Semantic similarity uses cosine similarity between embeddings of context and answer (1 minus the similarity as the hallucination score).",
@@ -83932,6 +84088,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages state a background summarizer compresses the oldest chunk and writes it to a vector store, leaving headroom for the main loop."
   },
+  "vending-bench-arena": {
+   "evidence_quote": "2,583 inter-agent emails across 20 one-year Vending-Bench Arena simulation runs",
+   "generated_at": "2026-12-10T19:48:12-05:00",
+   "input_hash": "48c7f7668fcbc961",
+   "model": "inkling-2-mini",
+   "name": "Vending-Bench Arena",
+   "prompt_version": "d4",
+   "source_notes": [
+    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+    "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy"
+   ],
+   "text": "Vending-Bench Arena is a benchmark of one-year multi-agent simulations used to study inter-agent email traffic and semantic misalignment.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe one-year Vending-Bench Arena simulation runs and inter-agent email traffic carrying semantic misalignment."
+  },
   "vendor-fixes": {
    "evidence_quote": "Vendor fixes do not protect tool mixers.",
    "generated_at": "2026-12-05T13:38:40-05:00",
@@ -86768,5 +86940,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T18:49:44-05:00"
+ "updated_at": "2026-12-10T19:49:41-05:00"
 }

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1054,
+ "completion_tokens": 661,
+ "reasoning_tokens": 448,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.3,
+ "completion_tokens_all": 661,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "misalignment",
+   "relation": "depends_on",
+   "target": "resource stress",
+   "verdict": "supported",
+   "reason": "Quote ties misalignment failure to resource stress."
+  },
+  {
+   "id": 1,
+   "source": "protocol compliance",
+   "relation": "contrasts_with",
+   "target": "semantic drift",
+   "verdict": "supported",
+   "reason": "Quote sets protocol compliance against semantic drift."
+  },
+  {
+   "id": 2,
+   "source": "A2A",
+   "relation": "part_of",
+   "target": "protocol compliance",
+   "verdict": "supported",
+   "reason": "A2A is listed within protocol compliance."
+  },
+  {
+   "id": 3,
+   "source": "MCP",
+   "relation": "part_of",
+   "target": "protocol compliance",
+   "verdict": "supported",
+   "reason": "MCP is listed within protocol compliance."
+  },
+  {
+   "id": 4,
+   "source": "AGENTS.md",
+   "relation": "part_of",
+   "target": "protocol compliance",
+   "verdict": "supported",
+   "reason": "AGENTS.md is listed within protocol compliance."
+  },
+  {
+   "id": 5,
+   "source": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons",
+   "relation": "proposed_by",
+   "target": "Groundy",
+   "verdict": "co_mention",
+   "reason": "Groundy is noted as author of notes, not proposer."
+  }
+ ]
+}

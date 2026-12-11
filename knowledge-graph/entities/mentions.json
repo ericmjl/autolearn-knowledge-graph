@@ -9492,7 +9492,7 @@
   "type": "Method",
   "quote": "Meerkat-style audits fix the measurement at the corpus level.",
   "id": "meerkat-style-audits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
@@ -9501,7 +9501,7 @@
   "type": "Method",
   "quote": "clusters them with k-means",
   "id": "k-means",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
@@ -9510,7 +9510,7 @@
   "type": "Concept",
   "quote": "Corpus-level clustered audits, not per-trace pass rates, gate agent evals",
   "id": "per-trace-pass-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
@@ -9519,7 +9519,7 @@
   "type": "Concept",
   "quote": "A pass rate from a leaky scaffold certifies nothing",
   "id": "leaky-scaffold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
@@ -9582,7 +9582,7 @@
   "type": "Metric",
   "quote": "cut detection AP from 0.10 to 0.01",
   "id": "detection-ap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "corpus-level-clustered-audits-not-per-trace-pass-rates-gate-agent-evals",
@@ -9591,7 +9591,7 @@
   "type": "Concept",
   "quote": "Adaptive attacks that disperse campaign traces in embedding space cut detection AP from 0.10 to 0.01",
   "id": "adaptive-attacks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
@@ -19717,6 +19717,105 @@
   "quote": "keep the raw artifacts on disk or in an indexed store",
   "id": "indexed-store",
   "how": "alias"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "semantic misalignment",
+  "type": "Concept",
+  "quote": "12.6% of inter-agent emails in Vending-Bench Arena simulations carried semantic misalignment",
+  "id": "semantic-misalignment",
+  "how": "new"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "Vending-Bench Arena",
+  "type": "Dataset",
+  "quote": "12.6% of inter-agent emails in Vending-Bench Arena simulations carried semantic misalignment",
+  "id": "vending-bench-arena",
+  "how": "new"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "A2A",
+  "type": "Tool",
+  "quote": "A message that passes A2A, MCP, or AGENTS.md checks can still carry false claims",
+  "id": "a2a",
+  "how": "alias"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "A message that passes A2A, MCP, or AGENTS.md checks can still carry false claims",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "AGENTS.md",
+  "type": "Tool",
+  "quote": "A message that passes A2A, MCP, or AGENTS.md checks can still carry false claims",
+  "id": "agents.md",
+  "how": "alias"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "Flag-one-watch-the-thread",
+  "type": "Method",
+  "quote": "Flag-one-watch-the-thread follows directly from the 1.65x contagion multiplier",
+  "id": "flag-one-watch-the-thread",
+  "how": "new"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "sampling pipeline",
+  "type": "Method",
+  "quote": "Route the orchestration framework event log into a sampling pipeline",
+  "id": "sampling-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "orchestration framework event log",
+  "type": "Tool",
+  "quote": "Route the orchestration framework event log into a sampling pipeline",
+  "id": "orchestration-framework-event-log",
+  "how": "new"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "documented judging function",
+  "type": "Method",
+  "quote": "score the sampled messages with a documented judging function",
+  "id": "documented-judging-function",
+  "how": "new"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "re-grounding cadence",
+  "type": "Method",
+  "quote": "put a re-grounding cadence on any agent that runs beyond a few days",
+  "id": "re-grounding-cadence",
+  "how": "new"
+ },
+ {
+  "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+  "kind": "evergreen",
+  "surface": "1.65x contagion multiplier",
+  "type": "Metric",
+  "quote": "Flag-one-watch-the-thread follows directly from the 1.65x contagion multiplier",
+  "id": "1.65x-contagion-multiplier",
+  "how": "new"
  },
  {
   "note": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
@@ -33351,7 +33450,7 @@
   "type": "Method",
   "quote": "Meerkat uses clustering plus agentic search to find sparse failures without seed scenarios, fixed workflows, or exhaustive enumeration.",
   "id": "clustering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
@@ -33369,7 +33468,7 @@
   "type": "Method",
   "quote": "Across misuse, misalignment, and task-gaming settings, Meerkat beats per-trace monitors, Bayesian monitors, buffer-based monitors, and naive agent monitors.",
   "id": "naive-agent-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
@@ -33387,7 +33486,7 @@
   "type": "Tool",
   "quote": "simple per-trace monitoring fails on Bio distributed misuse at 100x dilution (AP near 0) where Meerkat reaches 0.142 AP with Qwen3.5.",
   "id": "qwen3.5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
@@ -33441,7 +33540,7 @@
   "type": "Method",
   "quote": "An adversarial-prefix attack targeting the embedding stage and dispersing campaign traces in embedding space reduces Meerkat's AP from 0.10 to 0.01 on a subset of misuse campaign cases, below the Bayesian monitor baseline and close to random ranking.",
   "id": "adversarial-prefix-attack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detection-is-not-early-warning-evaluating-token-level-alarms-on-language-model-failures",
@@ -48121,6 +48220,96 @@
   "quote": "The right number of agents is the smallest number that meets the quality bar",
   "id": "quality-bar",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "misalignment",
+  "type": "Concept",
+  "quote": "Misalignment appeared in 74.7% of agent-runs and in all 20 simulation runs.",
+  "id": "misalignment",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "protocol compliance",
+  "type": "Concept",
+  "quote": "Protocol compliance cannot catch semantic drift.",
+  "id": "protocol-compliance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "semantic drift",
+  "type": "Concept",
+  "quote": "Protocol compliance cannot catch semantic drift.",
+  "id": "semantic-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "Vending-Bench Arena",
+  "type": "Dataset",
+  "quote": "2,583 inter-agent emails across 20 one-year Vending-Bench Arena simulation runs",
+  "id": "vending-bench-arena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "A2A",
+  "type": "Tool",
+  "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure",
+  "id": "a2a",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "AGENTS.md",
+  "type": "Tool",
+  "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure",
+  "id": "agents.md",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons",
+  "type": "Paper",
+  "quote": "Notes on: Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy",
+  "id": "multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "Groundy",
+  "type": "Organization",
+  "quote": "Notes on: Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy",
+  "id": "groundy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+  "kind": "source-note",
+  "surface": "resource stress",
+  "type": "Concept",
+  "quote": "Misalignment increased under low-inventory conditions by 1.58x, tying the failure to resource stress like quota pressure, deadline pressure, and budget exhaustion",
+  "id": "resource-stress",
+  "how": "new"
  },
  {
   "note": "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",

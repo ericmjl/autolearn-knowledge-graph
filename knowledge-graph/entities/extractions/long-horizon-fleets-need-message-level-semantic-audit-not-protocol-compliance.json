@@ -1,0 +1,116 @@
+{
+ "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "65d248b5f023d0bb",
+ "extracted_at": "2026-12-10T19:23:07-05:00",
+ "seconds": 488.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4255,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "semantic misalignment",
+   "type": "Concept",
+   "quote": "12.6% of inter-agent emails in Vending-Bench Arena simulations carried semantic misalignment"
+  },
+  {
+   "name": "Vending-Bench Arena",
+   "type": "Dataset",
+   "quote": "12.6% of inter-agent emails in Vending-Bench Arena simulations carried semantic misalignment"
+  },
+  {
+   "name": "A2A",
+   "type": "Tool",
+   "quote": "A message that passes A2A, MCP, or AGENTS.md checks can still carry false claims"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "A message that passes A2A, MCP, or AGENTS.md checks can still carry false claims"
+  },
+  {
+   "name": "AGENTS.md",
+   "type": "Tool",
+   "quote": "A message that passes A2A, MCP, or AGENTS.md checks can still carry false claims"
+  },
+  {
+   "name": "Flag-one-watch-the-thread",
+   "type": "Method",
+   "quote": "Flag-one-watch-the-thread follows directly from the 1.65x contagion multiplier"
+  },
+  {
+   "name": "sampling pipeline",
+   "type": "Method",
+   "quote": "Route the orchestration framework event log into a sampling pipeline"
+  },
+  {
+   "name": "orchestration framework event log",
+   "type": "Tool",
+   "quote": "Route the orchestration framework event log into a sampling pipeline"
+  },
+  {
+   "name": "documented judging function",
+   "type": "Method",
+   "quote": "score the sampled messages with a documented judging function"
+  },
+  {
+   "name": "re-grounding cadence",
+   "type": "Method",
+   "quote": "put a re-grounding cadence on any agent that runs beyond a few days"
+  },
+  {
+   "name": "1.65x contagion multiplier",
+   "type": "Metric",
+   "quote": "Flag-one-watch-the-thread follows directly from the 1.65x contagion multiplier"
+  }
+ ],
+ "relations": [
+  {
+   "source": "sampling pipeline",
+   "relation": "uses",
+   "target": "orchestration framework event log",
+   "quote": "Route the orchestration framework event log into a sampling pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Event log is routed into the sampling pipeline, indicating the pipeline uses it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Flag-one-watch-the-thread",
+   "relation": "depends_on",
+   "target": "1.65x contagion multiplier",
+   "quote": "Flag-one-watch-the-thread follows directly from the 1.65x contagion multiplier",
+   "verifier": "supported",
+   "verifier_reason": "“Follows directly from” asserts dependence on the multiplier."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "semantic misalignment",
+   "relation": "evaluated_on",
+   "target": "Vending-Bench Arena",
+   "quote": "12.6% of inter-agent emails in Vending-Bench Arena simulations carried semantic misalignment",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both, but only says emails carried semantic misalignment in simulations."
+  },
+  {
+   "source": "sampling pipeline",
+   "relation": "uses",
+   "target": "documented judging function",
+   "quote": "Route the orchestration framework event log into a sampling pipeline, score the sampled messages with a documented judging function",
+   "verifier": "co_mention",
+   "verifier_reason": "Judging function scores sampled messages; pipeline itself is not said to use it."
+  }
+ ]
+}

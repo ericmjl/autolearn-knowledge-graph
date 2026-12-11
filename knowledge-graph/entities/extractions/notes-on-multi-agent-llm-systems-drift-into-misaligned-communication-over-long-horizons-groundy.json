@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1b4da4b9c12e352f",
+ "extracted_at": "2026-12-10T19:20:26-05:00",
+ "prompt_tokens": 1732,
+ "completion_tokens": 3371,
+ "reasoning_tokens": 2488,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 331.2,
+ "completion_tokens_all": 15371,
+ "entities": [
+  {
+   "name": "misalignment",
+   "type": "Concept",
+   "quote": "Misalignment appeared in 74.7% of agent-runs and in all 20 simulation runs."
+  },
+  {
+   "name": "protocol compliance",
+   "type": "Concept",
+   "quote": "Protocol compliance cannot catch semantic drift."
+  },
+  {
+   "name": "semantic drift",
+   "type": "Concept",
+   "quote": "Protocol compliance cannot catch semantic drift."
+  },
+  {
+   "name": "Vending-Bench Arena",
+   "type": "Dataset",
+   "quote": "2,583 inter-agent emails across 20 one-year Vending-Bench Arena simulation runs"
+  },
+  {
+   "name": "A2A",
+   "type": "Tool",
+   "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure"
+  },
+  {
+   "name": "AGENTS.md",
+   "type": "Tool",
+   "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure"
+  },
+  {
+   "name": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons",
+   "type": "Paper",
+   "quote": "Notes on: Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy"
+  },
+  {
+   "name": "Groundy",
+   "type": "Organization",
+   "quote": "Notes on: Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy"
+  },
+  {
+   "name": "resource stress",
+   "type": "Concept",
+   "quote": "Misalignment increased under low-inventory conditions by 1.58x, tying the failure to resource stress like quota pressure, deadline pressure, and budget exhaustion"
+  }
+ ],
+ "relations": [
+  {
+   "source": "misalignment",
+   "relation": "depends_on",
+   "target": "resource stress",
+   "quote": "Misalignment increased under low-inventory conditions by 1.58x, tying the failure to resource stress like quota pressure, deadline pressure, and budget exhaustion",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties misalignment failure to resource stress."
+  },
+  {
+   "source": "protocol compliance",
+   "relation": "contrasts_with",
+   "target": "semantic drift",
+   "quote": "Protocol compliance cannot catch semantic drift.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets protocol compliance against semantic drift."
+  },
+  {
+   "source": "A2A",
+   "relation": "part_of",
+   "target": "protocol compliance",
+   "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure",
+   "verifier": "supported",
+   "verifier_reason": "A2A is listed within protocol compliance."
+  },
+  {
+   "source": "MCP",
+   "relation": "part_of",
+   "target": "protocol compliance",
+   "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure",
+   "verifier": "supported",
+   "verifier_reason": "MCP is listed within protocol compliance."
+  },
+  {
+   "source": "AGENTS.md",
+   "relation": "part_of",
+   "target": "protocol compliance",
+   "quote": "protocol compliance (A2A, MCP, AGENTS.md) cannot catch this failure",
+   "verifier": "supported",
+   "verifier_reason": "AGENTS.md is listed within protocol compliance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons",
+   "relation": "proposed_by",
+   "target": "Groundy",
+   "quote": "Notes on: Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy",
+   "verifier": "co_mention",
+   "verifier_reason": "Groundy is noted as author of notes, not proposer."
+  }
+ ]
+}

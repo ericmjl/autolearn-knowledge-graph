@@ -34425,6 +34425,72 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "semantic-misalignment": {
+   "name": "semantic misalignment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vending-bench-arena": {
+   "name": "Vending-Bench Arena",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flag-one-watch-the-thread": {
+   "name": "Flag-one-watch-the-thread",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-pipeline": {
+   "name": "sampling pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestration-framework-event-log": {
+   "name": "orchestration framework event log",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "documented-judging-function": {
+   "name": "documented judging function",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-grounding-cadence": {
+   "name": "re-grounding cadence",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "1.65x-contagion-multiplier": {
+   "name": "1.65x contagion multiplier",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protocol-compliance": {
+   "name": "protocol compliance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons": {
+   "name": "Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "resource-stress": {
+   "name": "resource stress",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -49850,6 +49916,46 @@
    "string": 0.706,
    "cosine": 0.877,
    "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic misalignment",
+   "b": "misalignment",
+   "b_id": "misalignment",
+   "string": 0.727,
+   "cosine": 0.895,
+   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sampling pipeline",
+   "b": "subsampling",
+   "b_id": "subsampling",
+   "string": 0.842,
+   "cosine": 0.69,
+   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-grounding cadence",
+   "b": "Grounding evidence",
+   "b_id": "grounding-evidence",
+   "string": 0.789,
+   "cosine": 0.722,
+   "note": "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "protocol compliance",
+   "b": "protocol choices",
+   "b_id": "protocol-choices",
+   "string": 0.824,
+   "cosine": 0.776,
+   "note": "notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
