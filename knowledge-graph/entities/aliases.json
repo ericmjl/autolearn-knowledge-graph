@@ -35384,6 +35384,78 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "elena-marsh": {
+   "name": "Elena Marsh",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "replyant": {
+   "name": "Replyant",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mats": {
+   "name": "MATS",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-opus-4-8": {
+   "name": "claude-opus-4-8",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-summary": {
+   "name": "reasoning summary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-middleware": {
+   "name": "MCP middleware",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signed-blocks": {
+   "name": "signed blocks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stored-reasoning-traces": {
+   "name": "Stored reasoning traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "codeforces": {
+   "name": "Codeforces",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thinking-token-count": {
+   "name": "Thinking-token count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hidden-traces": {
+   "name": "Hidden traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "visible-transcript": {
+   "name": "Visible transcript",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -51369,6 +51441,46 @@
    "string": 0.85,
    "cosine": 0.884,
    "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "claude-opus-4-8",
+   "b": "Claude Opus 4",
+   "b_id": "claude-opus-4",
+   "string": 0.929,
+   "cosine": 0.919,
+   "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reasoning summary",
+   "b": "reasoning summaries",
+   "b_id": "reasoning-summaries",
+   "string": 0.914,
+   "cosine": 0.895,
+   "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Stored reasoning traces",
+   "b": "reasoning trace",
+   "b_id": "reasoning-trace",
+   "string": 0.811,
+   "cosine": 0.883,
+   "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Thinking-token count",
+   "b": "thinking-token ratio",
+   "b_id": "thinking-token-ratio",
+   "string": 0.8,
+   "cosine": 0.878,
+   "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

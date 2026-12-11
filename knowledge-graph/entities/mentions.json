@@ -36033,7 +36033,7 @@
   "type": "Concept",
   "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns",
   "id": "multi-turn-agent-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36042,7 +36042,7 @@
   "type": "Concept",
   "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns",
   "id": "single-turn-llm-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36051,7 +36051,7 @@
   "type": "Concept",
   "quote": "Errors compound silently across turns.",
   "id": "errors-compound-across-turns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36060,7 +36060,7 @@
   "type": "Concept",
   "quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals.",
   "id": "final-output-only-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36069,7 +36069,7 @@
   "type": "Concept",
   "quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals.",
   "id": "full-trajectory-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36078,7 +36078,7 @@
   "type": "Paper",
   "quote": "According to Wei et al., 2023, agents evaluated only on final-output quality pass 20-40% more test cases than full trajectory evaluation reveals.",
   "id": "wei-et-al.-2023",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36105,7 +36105,7 @@
   "type": "Concept",
   "quote": "Trajectory-level metrics go beyond final answer.",
   "id": "trajectory-level-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36114,7 +36114,7 @@
   "type": "Metric",
   "quote": "The article names goal completion rate, conversation coherence, tool use correctness, recovery from misunderstandings, and step efficiency as the metrics that catch multi-turn failures.",
   "id": "goal-completion-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36123,7 +36123,7 @@
   "type": "Concept",
   "quote": "Evaluating context maintenance across 12 turns requires the full conversation trace: intermediate tool calls, internal reasoning steps, and state at each turn.",
   "id": "full-conversation-trace",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
@@ -36132,7 +36132,7 @@
   "type": "Organization",
   "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation",
   "id": "latitude",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaluation-drift",
@@ -57978,6 +57978,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "Stolen Thoughts",
+  "type": "Paper",
+  "quote": "Stolen Thoughts research result (arXiv:2608.09867) from MATS",
+  "id": "stolen-thoughts",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "Elena Marsh",
+  "type": "Person",
+  "quote": "Replyant's Elena Marsh reports a Stolen Thoughts research result",
+  "id": "elena-marsh",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "Replyant",
+  "type": "Organization",
+  "quote": "Replyant's Elena Marsh reports a Stolen Thoughts research result",
+  "id": "replyant",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "MATS",
+  "type": "Organization",
+  "quote": "from MATS, the ELLIS Institute Tübingen",
+  "id": "mats",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "claude-opus-4-8",
+  "type": "Tool",
+  "quote": "a claude-opus-4-8 trace decoded by claude-haiku-4-5",
+  "id": "claude-opus-4-8",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "claude-haiku-4-5",
+  "type": "Tool",
+  "quote": "a claude-opus-4-8 trace decoded by claude-haiku-4-5",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "reasoning summary",
+  "type": "Concept",
+  "quote": "The API's reasoning summary launders the actual chain of thought",
+  "id": "reasoning-summary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "chain of thought",
+  "type": "Concept",
+  "quote": "The API's reasoning summary launders the actual chain of thought",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "MCP middleware",
+  "type": "Tool",
+  "quote": "Session shares, app logs, eval datasets, observability pipelines, MCP middleware, and memory stores all persist signed blocks",
+  "id": "mcp-middleware",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+  "kind": "source-note",
+  "surface": "signed blocks",
+  "type": "Concept",
+  "quote": "Session shares, app logs, eval datasets, observability pipelines, MCP middleware, and memory stores all persist signed blocks",
+  "id": "signed-blocks",
+  "how": "new"
+ },
+ {
   "note": "notes-on-stop-flaky-ai-agent-evals-from-gating-releases",
   "kind": "source-note",
   "surface": "release gates",
@@ -73491,7 +73581,7 @@
   "type": "Method",
   "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
   "id": "repeated-scenario-passes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
@@ -73500,7 +73590,7 @@
   "type": "Concept",
   "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
   "id": "single-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
@@ -73509,7 +73599,7 @@
   "type": "Concept",
   "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
   "id": "intermittent-trajectory-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
@@ -73518,7 +73608,7 @@
   "type": "Concept",
   "quote": "The compounding error shape explains why this has to happen before deployment.",
   "id": "compounding-error-shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
@@ -73554,7 +73644,7 @@
   "type": "Metric",
   "quote": "conversation coherence asks whether it held constraints and understanding across turns",
   "id": "conversation-coherence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
@@ -73563,7 +73653,7 @@
   "type": "Metric",
   "quote": "tool-use correctness asks whether arguments, including data passed forward from prior turns, were constructed correctly",
   "id": "tool-use-correctness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
@@ -73572,7 +73662,7 @@
   "type": "Metric",
   "quote": "recovery asks whether the agent updated when the user clarified",
   "id": "recovery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
@@ -73581,7 +73671,7 @@
   "type": "Metric",
   "quote": "step efficiency asks whether the actual path matched the optimal one or spun into loops",
   "id": "step-efficiency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",
@@ -77973,6 +78063,87 @@
   "type": "Metric",
   "quote": "In Chatbot Arena-style reporting the calibrated score tracks the human baseline across models",
   "id": "calibrated-score",
+  "how": "alias"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "Stored reasoning traces",
+  "type": "Concept",
+  "quote": "Stored reasoning traces are secret-bearing artifacts, not log lines.",
+  "id": "stored-reasoning-traces",
+  "how": "new"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "Chain of thought",
+  "type": "Method",
+  "quote": "The API returns the chain of thought as an encrypted, portable envelope",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "Opus 4.8",
+  "type": "Tool",
+  "quote": "for some AIME problems Opus 4.8 states the answer before deriving it",
+  "id": "opus-4.8",
+  "how": "alias"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "AIME",
+  "type": "Dataset",
+  "quote": "for some AIME problems Opus 4.8 states the answer before deriving it",
+  "id": "aime",
+  "how": "alias"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "Codeforces",
+  "type": "Dataset",
+  "quote": "Across 120 Codeforces problems the decoded token count tracked the billed thinking-token count along the y=x diagonal",
+  "id": "codeforces",
+  "how": "new"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "Thinking-token count",
+  "type": "Metric",
+  "quote": "Across 120 Codeforces problems the decoded token count tracked the billed thinking-token count along the y=x diagonal",
+  "id": "thinking-token-count",
+  "how": "new"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "Hidden traces",
+  "type": "Concept",
+  "quote": "64 of those 704 appeared only inside the hidden traces",
+  "id": "hidden-traces",
+  "how": "new"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "Visible transcript",
+  "type": "Concept",
+  "quote": "so sanitizing the visible transcript protects nothing",
+  "id": "visible-transcript",
+  "how": "new"
+ },
+ {
+  "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
+  "kind": "evergreen",
+  "surface": "MATS",
+  "type": "Organization",
+  "quote": "researchers from MATS, the ELLIS Institute Tübingen, the Max Planck Institute, and Snyk recovered the hidden reasoning",
+  "id": "mats",
   "how": "alias"
  },
  {
