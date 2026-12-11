@@ -1,0 +1,54 @@
+{
+ "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1038,
+ "completion_tokens": 489,
+ "reasoning_tokens": 306,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.4,
+ "completion_tokens_all": 489,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Routing model",
+   "relation": "uses",
+   "target": "Smoke suite",
+   "verdict": "supported",
+   "reason": "Routing model always adds a smoke suite."
+  },
+  {
+   "id": 1,
+   "source": "Routing model",
+   "relation": "uses",
+   "target": "Full regression",
+   "verdict": "supported",
+   "reason": "Routing model schedules full regression nightly and before release."
+  },
+  {
+   "id": 2,
+   "source": "Versioning",
+   "relation": "improves_on",
+   "target": "Aging rules",
+   "verdict": "supported",
+   "reason": "Versioning fills what aging rules cannot."
+  },
+  {
+   "id": 3,
+   "source": "Frozen slice",
+   "relation": "contrasts_with",
+   "target": "Rolling set",
+   "verdict": "supported",
+   "reason": "Frozen slice stays fixed; rolling set tracks live traffic."
+  },
+  {
+   "id": 4,
+   "source": "Golden set",
+   "relation": "contrasts_with",
+   "target": "Captured snapshot",
+   "verdict": "supported",
+   "reason": "Golden set is contrasted with a captured snapshot."
+  }
+ ]
+}

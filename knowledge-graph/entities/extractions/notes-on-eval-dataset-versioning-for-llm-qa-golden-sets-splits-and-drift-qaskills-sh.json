@@ -1,0 +1,149 @@
+{
+ "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9c929fa32e3215b2",
+ "extracted_at": "2026-12-11T08:20:55-05:00",
+ "prompt_tokens": 1612,
+ "completion_tokens": 4581,
+ "reasoning_tokens": 3551,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 392.3,
+ "completion_tokens_all": 16581,
+ "entities": [
+  {
+   "name": "Eval dataset versioning",
+   "type": "Concept",
+   "quote": "The source treats eval dataset versioning as an engineering system: a routing layer that reads change evidence (git diff, dependency map, risk tier, history) and picks the smallest responsible checks for a change, with a smoke suite always on"
+  },
+  {
+   "name": "Golden set",
+   "type": "Concept",
+   "quote": "the golden set and its mappings age like code, need a review cadence with owners"
+  },
+  {
+   "name": "git diff",
+   "type": "Tool",
+   "quote": "The change signal comes from git diff, dependency mapping, and risk tiering."
+  },
+  {
+   "name": "review cadence",
+   "type": "Concept",
+   "quote": "need a review cadence with owners"
+  },
+  {
+   "name": "Stale mappings",
+   "type": "Concept",
+   "quote": "Stale mappings are a first-order failure."
+  },
+  {
+   "name": "Quarantine",
+   "type": "Concept",
+   "quote": "Quarantine is tracked, not deletion"
+  },
+  {
+   "name": "Deletion",
+   "type": "Concept",
+   "quote": "Quarantine is tracked, not deletion"
+  },
+  {
+   "name": "Shared ownership",
+   "type": "Concept",
+   "quote": "shared ownership is slower at first and faster later"
+  },
+  {
+   "name": "Central QA ownership",
+   "type": "Concept",
+   "quote": "Central QA ownership without product participation creates stale rules"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "CI should fail loudly when selection itself fails"
+  },
+  {
+   "name": "Smoke suite",
+   "type": "Method",
+   "quote": "with a smoke suite always on"
+  },
+  {
+   "name": "Silent skips",
+   "type": "Concept",
+   "quote": "Silent skips and failures to select are the worst outputs."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Eval dataset versioning",
+   "relation": "uses",
+   "target": "git diff",
+   "quote": "The source treats eval dataset versioning as an engineering system: a routing layer that reads change evidence (git diff, dependency map, risk tier, history) and picks the smallest responsible checks for a change, with a smoke suite always on",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the routing layer reads git diff as change evidence.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Eval dataset versioning",
+   "relation": "uses",
+   "target": "Smoke suite",
+   "quote": "The source treats eval dataset versioning as an engineering system: a routing layer that reads change evidence (git diff, dependency map, risk tier, history) and picks the smallest responsible checks for a change, with a smoke suite always on",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a smoke suite is always on alongside checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Golden set",
+   "relation": "depends_on",
+   "target": "review cadence",
+   "quote": "the golden set and its mappings age like code, need a review cadence with owners",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the golden set needs a review cadence with owners."
+  },
+  {
+   "source": "Quarantine",
+   "relation": "contrasts_with",
+   "target": "Deletion",
+   "quote": "Quarantine is tracked, not deletion",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts quarantine with deletion."
+  },
+  {
+   "source": "Shared ownership",
+   "relation": "contrasts_with",
+   "target": "Central QA ownership",
+   "quote": "Central QA ownership without product participation creates stale rules; product ownership without QA review creates optimistic rules; shared ownership is slower at first and faster later",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets shared ownership against central QA ownership."
+  },
+  {
+   "source": "Silent skips",
+   "relation": "contrasts_with",
+   "target": "CI",
+   "quote": "Silent skips and failures to select are the worst outputs. CI should fail loudly when selection itself fails",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts silent skips with loud CI failure."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Stale mappings",
+   "relation": "depends_on",
+   "target": "review cadence",
+   "quote": "Stale mappings are a first-order failure. A mapping accurate in January can be misleading in July because product architecture changes, shared libraries move, prompts evolve, and datasets drift; the map needs a review cadence",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions stale mappings and review cadence but assigns cadence to the map."
+  }
+ ]
+}

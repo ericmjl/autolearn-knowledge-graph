@@ -8602,7 +8602,9 @@
   "model-routing": {
    "name": "Model routing",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Routing model"
+   ],
    "status": "auto"
   },
   "judge-tax": {
@@ -23848,7 +23850,9 @@
   "git-diffs": {
    "name": "Git diffs",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "git diff"
+   ],
    "status": "auto"
   },
   "contradictions": {
@@ -35577,6 +35581,84 @@
   },
   "broken-benchmarks": {
    "name": "Broken benchmarks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smoke-suite": {
+   "name": "Smoke suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-regression": {
+   "name": "Full regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aging-rules": {
+   "name": "Aging rules",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "versioning": {
+   "name": "Versioning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-slice": {
+   "name": "Frozen slice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "captured-snapshot": {
+   "name": "Captured snapshot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-dataset-versioning": {
+   "name": "Eval dataset versioning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "review-cadence": {
+   "name": "review cadence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-mappings": {
+   "name": "Stale mappings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deletion": {
+   "name": "Deletion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-ownership": {
+   "name": "Shared ownership",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "central-qa-ownership": {
+   "name": "Central QA ownership",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-skips": {
+   "name": "Silent skips",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -51675,6 +51757,66 @@
    "string": 0.857,
    "cosine": 0.899,
    "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Smoke suite",
+   "b": "task suite",
+   "b_id": "task-suite",
+   "string": 0.762,
+   "cosine": 0.744,
+   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Aging rules",
+   "b": "grading rules",
+   "b_id": "grading-rules",
+   "string": 0.818,
+   "cosine": 0.726,
+   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Frozen slice",
+   "b": "frozen set",
+   "b_id": "frozen-set",
+   "string": 0.818,
+   "cosine": 0.823,
+   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Eval dataset versioning",
+   "b": "dataset versioning",
+   "b_id": "dataset-versioning",
+   "string": 0.878,
+   "cosine": 0.861,
+   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Deletion",
+   "b": "selection",
+   "b_id": "selection",
+   "string": 0.824,
+   "cosine": 0.733,
+   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Shared ownership",
+   "b": "ownership",
+   "b_id": "ownership",
+   "string": 0.72,
+   "cosine": 0.872,
+   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

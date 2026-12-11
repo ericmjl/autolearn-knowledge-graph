@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1170,
+ "completion_tokens": 1040,
+ "reasoning_tokens": 773,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.2,
+ "completion_tokens_all": 1040,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Eval dataset versioning",
+   "relation": "uses",
+   "target": "git diff",
+   "verdict": "supported",
+   "reason": "Quote says the routing layer reads git diff as change evidence."
+  },
+  {
+   "id": 1,
+   "source": "Eval dataset versioning",
+   "relation": "uses",
+   "target": "Smoke suite",
+   "verdict": "supported",
+   "reason": "Quote says a smoke suite is always on alongside checks."
+  },
+  {
+   "id": 2,
+   "source": "Golden set",
+   "relation": "depends_on",
+   "target": "review cadence",
+   "verdict": "supported",
+   "reason": "Quote says the golden set needs a review cadence with owners."
+  },
+  {
+   "id": 3,
+   "source": "Stale mappings",
+   "relation": "depends_on",
+   "target": "review cadence",
+   "verdict": "co_mention",
+   "reason": "Quote mentions stale mappings and review cadence but assigns cadence to the map."
+  },
+  {
+   "id": 4,
+   "source": "Quarantine",
+   "relation": "contrasts_with",
+   "target": "Deletion",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts quarantine with deletion."
+  },
+  {
+   "id": 5,
+   "source": "Shared ownership",
+   "relation": "contrasts_with",
+   "target": "Central QA ownership",
+   "verdict": "supported",
+   "reason": "Quote sets shared ownership against central QA ownership."
+  },
+  {
+   "id": 6,
+   "source": "Silent skips",
+   "relation": "contrasts_with",
+   "target": "CI",
+   "verdict": "supported",
+   "reason": "Quote contrasts silent skips with loud CI failure."
+  }
+ ]
+}

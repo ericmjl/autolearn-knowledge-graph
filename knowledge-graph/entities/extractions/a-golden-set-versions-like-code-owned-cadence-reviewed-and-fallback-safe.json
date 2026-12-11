@@ -1,0 +1,117 @@
+{
+ "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "574d5ba07144781c",
+ "extracted_at": "2026-12-11T08:20:49-05:00",
+ "prompt_tokens": 1416,
+ "completion_tokens": 5168,
+ "reasoning_tokens": 4448,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 386.1,
+ "completion_tokens_all": 17168,
+ "entities": [
+  {
+   "name": "Golden set",
+   "type": "Concept",
+   "quote": "Version the golden set like a reviewed policy, not a captured snapshot."
+  },
+  {
+   "name": "Routing model",
+   "type": "Tool",
+   "quote": "The routing model in the dataset-versioning source reads the change, the dependency map, and the risk tier, then picks the smallest responsible checks"
+  },
+  {
+   "name": "Smoke suite",
+   "type": "Concept",
+   "quote": "always adds a smoke suite that covers the areas the selector cannot decide"
+  },
+  {
+   "name": "Full regression",
+   "type": "Concept",
+   "quote": "schedules full regression nightly and before release"
+  },
+  {
+   "name": "Aging rules",
+   "type": "Concept",
+   "quote": "The aging rules come from the refresh-cadence note"
+  },
+  {
+   "name": "Versioning",
+   "type": "Concept",
+   "quote": "Versioning fills what the aging rules cannot"
+  },
+  {
+   "name": "Frozen slice",
+   "type": "Concept",
+   "quote": "The frozen slice stays fixed and the rolling set tracks live traffic"
+  },
+  {
+   "name": "Rolling set",
+   "type": "Concept",
+   "quote": "the rolling set tracks live traffic"
+  },
+  {
+   "name": "Captured snapshot",
+   "type": "Concept",
+   "quote": "not a captured snapshot"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Routing model",
+   "relation": "uses",
+   "target": "Smoke suite",
+   "quote": "The routing model in the dataset-versioning source reads the change, the dependency map, and the risk tier, then picks the smallest responsible checks, always adds a smoke suite that covers the areas the selector cannot decide",
+   "verifier": "supported",
+   "verifier_reason": "Routing model always adds a smoke suite.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Routing model",
+   "relation": "uses",
+   "target": "Full regression",
+   "quote": "The routing model in the dataset-versioning source reads the change, the dependency map, and the risk tier, then picks the smallest responsible checks, always adds a smoke suite that covers the areas the selector cannot decide, and schedules full regression nightly and before release",
+   "verifier": "supported",
+   "verifier_reason": "Routing model schedules full regression nightly and before release.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Versioning",
+   "relation": "improves_on",
+   "target": "Aging rules",
+   "quote": "Versioning fills what the aging rules cannot",
+   "verifier": "supported",
+   "verifier_reason": "Versioning fills what aging rules cannot."
+  },
+  {
+   "source": "Frozen slice",
+   "relation": "contrasts_with",
+   "target": "Rolling set",
+   "quote": "The frozen slice stays fixed and the rolling set tracks live traffic",
+   "verifier": "supported",
+   "verifier_reason": "Frozen slice stays fixed; rolling set tracks live traffic."
+  },
+  {
+   "source": "Golden set",
+   "relation": "contrasts_with",
+   "target": "Captured snapshot",
+   "quote": "Version the golden set like a reviewed policy, not a captured snapshot",
+   "verifier": "supported",
+   "verifier_reason": "Golden set is contrasted with a captured snapshot."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

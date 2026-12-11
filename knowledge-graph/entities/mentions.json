@@ -990,6 +990,87 @@
   "how": "alias"
  },
  {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Golden set",
+  "type": "Concept",
+  "quote": "Version the golden set like a reviewed policy, not a captured snapshot.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Routing model",
+  "type": "Tool",
+  "quote": "The routing model in the dataset-versioning source reads the change, the dependency map, and the risk tier, then picks the smallest responsible checks",
+  "id": "model-routing",
+  "how": "auto-merge string=1.00 cos=0.95"
+ },
+ {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Smoke suite",
+  "type": "Concept",
+  "quote": "always adds a smoke suite that covers the areas the selector cannot decide",
+  "id": "smoke-suite",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Full regression",
+  "type": "Concept",
+  "quote": "schedules full regression nightly and before release",
+  "id": "full-regression",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Aging rules",
+  "type": "Concept",
+  "quote": "The aging rules come from the refresh-cadence note",
+  "id": "aging-rules",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Versioning",
+  "type": "Concept",
+  "quote": "Versioning fills what the aging rules cannot",
+  "id": "versioning",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Frozen slice",
+  "type": "Concept",
+  "quote": "The frozen slice stays fixed and the rolling set tracks live traffic",
+  "id": "frozen-slice",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Rolling set",
+  "type": "Concept",
+  "quote": "the rolling set tracks live traffic",
+  "id": "rolling-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+  "kind": "evergreen",
+  "surface": "Captured snapshot",
+  "type": "Concept",
+  "quote": "not a captured snapshot",
+  "id": "captured-snapshot",
+  "how": "new"
+ },
+ {
   "note": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
   "kind": "evergreen",
   "surface": "held-out gain",
@@ -3849,7 +3930,7 @@
   "type": "Concept",
   "quote": "An agentic evaluation decays like any instrument: built, adopted, optimized against, and then no longer separating the systems it was made to compare.",
   "id": "agentic-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
@@ -3894,7 +3975,7 @@
   "type": "Method",
   "quote": "A shortcut solution guessed the peak heights and widths and divided the D height by the G height, still returned the expected defect ratio on all eight adapted tasks without fitting a single peak.",
   "id": "shortcut-solution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
@@ -3903,7 +3984,7 @@
   "type": "Metric",
   "quote": "A shortcut solution guessed the peak heights and widths and divided the D height by the G height, still returned the expected defect ratio on all eight adapted tasks without fitting a single peak.",
   "id": "defect-ratio",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
@@ -3939,7 +4020,7 @@
   "type": "Concept",
   "quote": "re-check the verifier against shortcuts and do-nothing agents",
   "id": "do-nothing-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
@@ -35658,6 +35739,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Eval dataset versioning",
+  "type": "Concept",
+  "quote": "The source treats eval dataset versioning as an engineering system: a routing layer that reads change evidence (git diff, dependency map, risk tier, history) and picks the smallest responsible checks for a change, with a smoke suite always on",
+  "id": "eval-dataset-versioning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Golden set",
+  "type": "Concept",
+  "quote": "the golden set and its mappings age like code, need a review cadence with owners",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "git diff",
+  "type": "Tool",
+  "quote": "The change signal comes from git diff, dependency mapping, and risk tiering.",
+  "id": "git-diffs",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "review cadence",
+  "type": "Concept",
+  "quote": "need a review cadence with owners",
+  "id": "review-cadence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Stale mappings",
+  "type": "Concept",
+  "quote": "Stale mappings are a first-order failure.",
+  "id": "stale-mappings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Quarantine",
+  "type": "Concept",
+  "quote": "Quarantine is tracked, not deletion",
+  "id": "quarantine",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Deletion",
+  "type": "Concept",
+  "quote": "Quarantine is tracked, not deletion",
+  "id": "deletion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Shared ownership",
+  "type": "Concept",
+  "quote": "shared ownership is slower at first and faster later",
+  "id": "shared-ownership",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Central QA ownership",
+  "type": "Concept",
+  "quote": "Central QA ownership without product participation creates stale rules",
+  "id": "central-qa-ownership",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "CI should fail loudly when selection itself fails",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Smoke suite",
+  "type": "Method",
+  "quote": "with a smoke suite always on",
+  "id": "smoke-suite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Silent skips",
+  "type": "Concept",
+  "quote": "Silent skips and failures to select are the worst outputs.",
+  "id": "silent-skips",
+  "how": "new"
+ },
+ {
   "note": "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
   "kind": "source-note",
   "surface": "Eval Drift",
@@ -40866,7 +41055,7 @@
   "type": "Dataset",
   "quote": "MMLU became MMLU-Redux",
   "id": "mmlu-redux",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
@@ -40911,7 +41100,7 @@
   "type": "Concept",
   "quote": "Broken benchmarks are common and move scores a lot.",
   "id": "broken-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
