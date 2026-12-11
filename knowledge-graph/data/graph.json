@@ -25538,6 +25538,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe.md"
+    },
+    {
+      "id": "raw-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "type": "RawArticle",
+      "label": "Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+      "title": "Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+      "url": "https://it-blue.com/blog/agent-evals-in-ci",
+      "hash_sha256": "23c0cb72474f4ff9",
+      "fetched_at": "2026-12-11T14:02:11Z",
+      "fetch_status": "ok",
+      "domain": "it-blue.com",
+      "path": "raw/agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls.md",
+      "created_at": "2026-12-11T14:17:53Z"
+    },
+    {
+      "id": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+      "title": "Notes on: Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
+      "raw": "agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "url": "https://it-blue.com/blog/agent-evals-in-ci",
+      "created_at": "2026-12-11T14:03:26Z",
+      "updated_at": "2026-12-11T14:03:26Z",
+      "path": "source-notes/notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls.md"
+    },
+    {
+      "id": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "type": "EvergreenNote",
+      "label": "Repeated scenario passes graduate into tiered regression gates",
+      "title": "Repeated scenario passes graduate into tiered regression gates",
+      "slug": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "inputs": [
+        "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+        "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+      ],
+      "provenance_urls": [
+        "https://it-blue.com/blog/agent-evals-in-ci",
+        "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-11T14:10:53Z",
+      "updated_at": "2026-12-11T14:13:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/repeated-scenario-passes-graduate-into-tiered-regression-gates.md"
     }
   ],
   "edges": [
@@ -38116,6 +38166,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -38174,6 +38238,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting",
       "target": "raw-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "raw-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls"
     },
     {
       "type": "SUMMARIZES",
@@ -45202,6 +45271,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "target": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "target": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",
       "target": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
     },
@@ -46855,15 +46934,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
-      "target": "routing",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
-      "target": "routing",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

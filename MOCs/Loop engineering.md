@@ -241,6 +241,7 @@
 - [[sparse-harness-evolution-gains-need-floors-and-rendered-context-audits|Sparse harness-evolution gains need floors and rendered-context audits]]
 - [[repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide|Repeated scenario passes expose intermittent trajectory failures that single checks hide]]
 - [[a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe|A golden set versions like code: owned, cadence-reviewed, and fallback-safe]]
+- [[repeated-scenario-passes-graduate-into-tiered-regression-gates|Repeated scenario passes graduate into tiered regression gates]]
 
 ## Open questions
 
