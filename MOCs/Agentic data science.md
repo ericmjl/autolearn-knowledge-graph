@@ -16,6 +16,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 ## Notes
 
 - [[final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument|Final task scores miss compaction harm; constraint preservation is the instrument]]
+- [[stored-reasoning-traces-are-secret-bearing-artifacts|Stored reasoning traces are secret-bearing artifacts]]
 
 ## Open questions
 

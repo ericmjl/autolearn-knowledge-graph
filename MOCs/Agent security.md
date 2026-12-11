@@ -81,6 +81,7 @@
 - [[notes-on-knowledge-database-or-poison-base-detecting-rag-poisoning-attack-through-llm-activations|Knowledge Database or Poison Base? Detecting RAG Poisoning Attack through LLM Activations Thanks: *Corresponding Authors: Profs. Ping Chen and Xiaoyan Sun.]]
 - [[notes-on-detecting-safety-violations-across-many-agent-traces|Detecting Safety Violations Across Many Agent Traces]]
 - [[notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy|Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy]]
+- [[notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets|Stolen Thoughts: How Encrypted Reasoning Traces Leak Secrets]]
 
 ## Notes
 
@@ -160,6 +161,7 @@
 - [[compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening|Compaction summaries need provenance labels, session logging, and class-level screening]]
 - [[activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss|Activation patterns expose RAG poisoning that retrieval filters miss]]
 - [[sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed|Sealed holdouts stay honest only while every adaptation channel stays sealed]]
+- [[stored-reasoning-traces-are-secret-bearing-artifacts|Stored reasoning traces are secret-bearing artifacts]]
 
 ## Open questions
 
