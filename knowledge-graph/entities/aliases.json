@@ -13093,7 +13093,9 @@
   "qwen2.5-coder-1.5b-instruct": {
    "name": "Qwen2.5-Coder-1.5B-Instruct",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Qwen2.5-Coder-32B-Instruct"
+   ],
    "status": "auto"
   },
   "context-driven-decomposition": {
@@ -35872,6 +35874,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "disposition-direction": {
+   "name": "disposition direction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen2.5-coder": {
+   "name": "Qwen2.5-Coder",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefill-probe-paradigm": {
+   "name": "prefill-probe paradigm",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summitbridge-style-tool-action-rollouts": {
+   "name": "SummitBridge-style tool-action rollouts",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "goodfire-monitor": {
+   "name": "Goodfire monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "think-boundary": {
+   "name": "</think> boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "emotion-concept-directions": {
+   "name": "Emotion-concept directions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen-coder-insecure-fine-tune": {
+   "name": "Qwen-Coder-Insecure fine-tune",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "behavioral-prefill-probes": {
+   "name": "behavioral prefill probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "emotion-concept-vectors": {
+   "name": "emotion-concept vectors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summitbridge-blackmail-scenario": {
+   "name": "SummitBridge blackmail scenario",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blackmail-rate": {
+   "name": "blackmail rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "512-unit-mlp": {
+   "name": "512-unit MLP",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -52187,6 +52267,16 @@
    "string": 0.788,
    "cosine": 0.831,
    "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "emotion-concept vectors",
+   "b": "Emotion-concept directions",
+   "b_id": "emotion-concept-directions",
+   "string": 0.851,
+   "cosine": 0.837,
+   "note": "notes-on-1-introduction-d39377",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

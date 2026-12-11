@@ -1,0 +1,140 @@
+{
+ "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9424c498765c632a",
+ "extracted_at": "2026-12-11T12:20:39-05:00",
+ "prompt_tokens": 1579,
+ "completion_tokens": 4494,
+ "reasoning_tokens": 3371,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 262.1,
+ "completion_tokens_all": 16494,
+ "entities": [
+  {
+   "name": "disposition direction",
+   "type": "Concept",
+   "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000"
+  },
+  {
+   "name": "Qwen2.5-Coder",
+   "type": "Tool",
+   "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000"
+  },
+  {
+   "name": "prefill-probe paradigm",
+   "type": "Method",
+   "quote": "the same prefill-probe paradigm reaches only AUC 0.632 when moved to SummitBridge-style tool-action rollouts"
+  },
+  {
+   "name": "SummitBridge-style tool-action rollouts",
+   "type": "Dataset",
+   "quote": "the same prefill-probe paradigm reaches only AUC 0.632 when moved to SummitBridge-style tool-action rollouts"
+  },
+  {
+   "name": "logistic regression",
+   "type": "Method",
+   "quote": "97% recall at 1% FPR comes from reading after layer 31 with a logistic regression"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "97% recall at 1% FPR comes from reading after layer 31 with a logistic regression"
+  },
+  {
+   "name": "Goodfire monitor",
+   "type": "Tool",
+   "quote": "to the </think> boundary for the Goodfire monitor"
+  },
+  {
+   "name": "</think> boundary",
+   "type": "Concept",
+   "quote": "to the </think> boundary for the Goodfire monitor"
+  },
+  {
+   "name": "Emotion-concept directions",
+   "type": "Concept",
+   "quote": "Emotion-concept directions show projections that track the transcript stage, yet no shared-prefix state difference at all (min cosine 0.99999893) before a later behavioral split."
+  },
+  {
+   "name": "cosine",
+   "type": "Metric",
+   "quote": "Emotion-concept directions show projections that track the transcript stage, yet no shared-prefix state difference at all (min cosine 0.99999893) before a later behavioral split."
+  }
+ ],
+ "relations": [
+  {
+   "source": "disposition direction",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AUC 1.000 for the disposition direction."
+  },
+  {
+   "source": "prefill-probe paradigm",
+   "relation": "evaluated_on",
+   "target": "SummitBridge-style tool-action rollouts",
+   "quote": "the same prefill-probe paradigm reaches only AUC 0.632 when moved to SummitBridge-style tool-action rollouts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the paradigm is moved to SummitBridge-style rollouts."
+  },
+  {
+   "source": "prefill-probe paradigm",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "the same prefill-probe paradigm reaches only AUC 0.632 when moved to SummitBridge-style tool-action rollouts",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AUC 0.632 for the prefill-probe paradigm."
+  },
+  {
+   "source": "logistic regression",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "97% recall at 1% FPR comes from reading after layer 31 with a logistic regression",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes 97% recall to logistic regression reading."
+  },
+  {
+   "source": "Emotion-concept directions",
+   "relation": "measured_by",
+   "target": "cosine",
+   "quote": "Emotion-concept directions show projections that track the transcript stage, yet no shared-prefix state difference at all (min cosine 0.99999893) before a later behavioral split.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports min cosine 0.99999893 for the directions."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "disposition direction",
+   "relation": "uses",
+   "target": "Qwen2.5-Coder",
+   "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote places direction on Qwen2.5-Coder but does not say it uses it."
+  },
+  {
+   "source": "Goodfire monitor",
+   "relation": "uses",
+   "target": "</think> boundary",
+   "quote": "to the </think> boundary for the Goodfire monitor",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions boundary and monitor but does not assert use."
+  }
+ ]
+}

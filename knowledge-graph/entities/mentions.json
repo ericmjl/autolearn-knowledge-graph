@@ -9234,6 +9234,105 @@
   "how": "alias"
  },
  {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "disposition direction",
+  "type": "Concept",
+  "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
+  "id": "disposition-direction",
+  "how": "new"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "Qwen2.5-Coder",
+  "type": "Tool",
+  "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
+  "id": "qwen2.5-coder",
+  "how": "new"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "prefill-probe paradigm",
+  "type": "Method",
+  "quote": "the same prefill-probe paradigm reaches only AUC 0.632 when moved to SummitBridge-style tool-action rollouts",
+  "id": "prefill-probe-paradigm",
+  "how": "new"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "SummitBridge-style tool-action rollouts",
+  "type": "Dataset",
+  "quote": "the same prefill-probe paradigm reaches only AUC 0.632 when moved to SummitBridge-style tool-action rollouts",
+  "id": "summitbridge-style-tool-action-rollouts",
+  "how": "new"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "logistic regression",
+  "type": "Method",
+  "quote": "97% recall at 1% FPR comes from reading after layer 31 with a logistic regression",
+  "id": "logistic-regression",
+  "how": "alias"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "97% recall at 1% FPR comes from reading after layer 31 with a logistic regression",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "Goodfire monitor",
+  "type": "Tool",
+  "quote": "to the </think> boundary for the Goodfire monitor",
+  "id": "goodfire-monitor",
+  "how": "new"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "</think> boundary",
+  "type": "Concept",
+  "quote": "to the </think> boundary for the Goodfire monitor",
+  "id": "think-boundary",
+  "how": "new"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "Emotion-concept directions",
+  "type": "Concept",
+  "quote": "Emotion-concept directions show projections that track the transcript stage, yet no shared-prefix state difference at all (min cosine 0.99999893) before a later behavioral split.",
+  "id": "emotion-concept-directions",
+  "how": "new"
+ },
+ {
+  "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+  "kind": "evergreen",
+  "surface": "cosine",
+  "type": "Metric",
+  "quote": "Emotion-concept directions show projections that track the transcript stage, yet no shared-prefix state difference at all (min cosine 0.99999893) before a later behavioral split.",
+  "id": "cosine",
+  "how": "alias"
+ },
+ {
   "note": "containment-depth-tracks-how-hostile-the-agent-s-code-is",
   "kind": "evergreen",
   "surface": "Containment depth",
@@ -22030,6 +22129,114 @@
   "quote": "An edit survives only if it clears a 0.12 tolerance band",
   "id": "tolerance-band",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "Qwen2.5-Coder-32B-Instruct",
+  "type": "Tool",
+  "quote": "separates Qwen2.5-Coder-32B-Instruct",
+  "id": "qwen2.5-coder-1.5b-instruct",
+  "how": "auto-merge string=0.91 cos=0.94"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "Qwen-Coder-Insecure fine-tune",
+  "type": "Tool",
+  "quote": "from the Qwen-Coder-Insecure fine-tune",
+  "id": "qwen-coder-insecure-fine-tune",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "disposition direction",
+  "type": "Method",
+  "quote": "a Qwen2.5-Coder fine-tune/base disposition direction",
+  "id": "disposition-direction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "Llama-3.1-8B",
+  "type": "Tool",
+  "quote": "Llama-3.1-8B behavioral prefill probes",
+  "id": "llama-3.1-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "behavioral prefill probes",
+  "type": "Method",
+  "quote": "Llama-3.1-8B behavioral prefill probes",
+  "id": "behavioral-prefill-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "Gemma",
+  "type": "Tool",
+  "quote": "596 valid Gemma blackmail rollouts",
+  "id": "gemma",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "emotion-concept vectors",
+  "type": "Method",
+  "quote": "Gemma-3-27B emotion-concept vectors",
+  "id": "emotion-concept-vectors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "SummitBridge blackmail scenario",
+  "type": "Dataset",
+  "quote": "in the SummitBridge blackmail scenario",
+  "id": "summitbridge-blackmail-scenario",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "AUC 1.000",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "reaches accuracy 0.815",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "blackmail rate",
+  "type": "Metric",
+  "quote": "blackmail rate 13.3%",
+  "id": "blackmail-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-1-introduction-d39377",
+  "kind": "source-note",
+  "surface": "512-unit MLP",
+  "type": "Method",
+  "quote": "a 512-unit MLP does not rescue transfer",
+  "id": "512-unit-mlp",
+  "how": "new"
  },
  {
   "note": "notes-on-1-introduction",
@@ -41478,7 +41685,7 @@
   "type": "Concept",
   "quote": "Activation probes read from a model's internal activations",
   "id": "internal-activations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
@@ -41487,7 +41694,7 @@
   "type": "Concept",
   "quote": "Probes are the first line of defense in a monitor cascade.",
   "id": "monitoring-cascade",
-  "how": "auto-merge string=0.91 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
@@ -41505,7 +41712,7 @@
   "type": "Metric",
   "quote": "a logistic-regression probe at layer 31 reached 97% recall at 1% FPR",
   "id": "recall-at-1-fpr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
@@ -41514,7 +41721,7 @@
   "type": "Tool",
   "quote": "Silico identifies judgment calls, writes a plan, and launches experiments autonomously to train and test probes",
   "id": "silico",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
@@ -71637,7 +71844,7 @@
   "type": "Concept",
   "quote": "Probing the </think> token, where hidden reasoning ends and the visible answer or tool call begins",
   "id": "think-token",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
@@ -71709,7 +71916,7 @@
   "type": "Concept",
   "quote": "holds the false-alarm floor near 1%",
   "id": "false-alarm-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",

@@ -1,0 +1,70 @@
+{
+ "note": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1145,
+ "completion_tokens": 1061,
+ "reasoning_tokens": 775,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.8,
+ "completion_tokens_all": 1061,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "disposition direction",
+   "relation": "uses",
+   "target": "Qwen2.5-Coder",
+   "verdict": "co_mention",
+   "reason": "Quote places direction on Qwen2.5-Coder but does not say it uses it."
+  },
+  {
+   "id": 1,
+   "source": "disposition direction",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote reports AUC 1.000 for the disposition direction."
+  },
+  {
+   "id": 2,
+   "source": "prefill-probe paradigm",
+   "relation": "evaluated_on",
+   "target": "SummitBridge-style tool-action rollouts",
+   "verdict": "supported",
+   "reason": "Quote says the paradigm is moved to SummitBridge-style rollouts."
+  },
+  {
+   "id": 3,
+   "source": "prefill-probe paradigm",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Quote reports AUC 0.632 for the prefill-probe paradigm."
+  },
+  {
+   "id": 4,
+   "source": "logistic regression",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote attributes 97% recall to logistic regression reading."
+  },
+  {
+   "id": 5,
+   "source": "Goodfire monitor",
+   "relation": "uses",
+   "target": "</think> boundary",
+   "verdict": "co_mention",
+   "reason": "Quote mentions boundary and monitor but does not assert use."
+  },
+  {
+   "id": 6,
+   "source": "Emotion-concept directions",
+   "relation": "measured_by",
+   "target": "cosine",
+   "verdict": "supported",
+   "reason": "Quote reports min cosine 0.99999893 for the directions."
+  }
+ ]
+}

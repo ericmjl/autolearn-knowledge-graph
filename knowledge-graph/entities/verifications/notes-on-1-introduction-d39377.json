@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-1-introduction-d39377",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1260,
+ "completion_tokens": 1425,
+ "reasoning_tokens": 1142,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.2,
+ "completion_tokens_all": 1425,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen2.5-Coder-32B-Instruct",
+   "relation": "contrasts_with",
+   "target": "Qwen-Coder-Insecure fine-tune",
+   "verdict": "supported",
+   "reason": "Quote says the direction separates the two models."
+  },
+  {
+   "id": 1,
+   "source": "Llama-3.1-8B",
+   "relation": "uses",
+   "target": "behavioral prefill probes",
+   "verdict": "co_mention",
+   "reason": "Names appear together but no use is asserted."
+  },
+  {
+   "id": 2,
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "blackmail rate",
+   "verdict": "supported",
+   "reason": "Gemma rollouts are reported with blackmail rate 13.3%."
+  },
+  {
+   "id": 3,
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "co_mention",
+   "reason": "AUC is reached by the probe, not Gemma itself."
+  },
+  {
+   "id": 4,
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy lift is mentioned but not as Gemma's metric."
+  },
+  {
+   "id": 5,
+   "source": "512-unit MLP",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Best MLP AUC 0.788 is reported for the 512-unit MLP."
+  },
+  {
+   "id": 6,
+   "source": "Qwen2.5-Coder-32B-Instruct",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "co_mention",
+   "reason": "AUC describes separation of the direction, not Qwen2.5."
+  }
+ ]
+}

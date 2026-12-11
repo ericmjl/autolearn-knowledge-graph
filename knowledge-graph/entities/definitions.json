@@ -770,6 +770,21 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports a comparative result (more failures recovered, larger regression loss), not what the harness is."
   },
+  "512-unit-mlp": {
+   "evidence_quote": "a 512-unit MLP does not rescue transfer",
+   "generated_at": "2026-12-11T12:49:05-05:00",
+   "input_hash": "cc25c831b131b55e",
+   "model": "inkling-2-mini",
+   "name": "512-unit MLP",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-1-introduction-d39377"
+   ],
+   "text": "A 512-unit MLP is a model used to test cross-domain transfer; it does not rescue transfer.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses a 512-unit MLP in cross-domain transfer testing and reports it does not rescue transfer."
+  },
   "54-category-taxonomy": {
    "evidence_quote": "introduces a 54-category taxonomy of reward exploits across 517 synthetically curated, human-verified trajectories for code-based RL",
    "generated_at": "2026-12-04T22:32:35-05:00",
@@ -6628,8 +6643,8 @@
   },
   "auroc": {
    "evidence_quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA",
-   "generated_at": "2026-12-10T13:47:20-05:00",
-   "input_hash": "818bcb5887a35ea0",
+   "generated_at": "2026-12-11T12:47:48-05:00",
+   "input_hash": "11aa24a464b964c4",
    "model": "inkling-2-mini",
    "name": "AUROC",
    "prompt_version": "d4",
@@ -6637,14 +6652,14 @@
     "a-passing-sufficiency-gate-can-be-an-edit-detector",
     "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
     "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
+    "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
     "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-    "false-success-needs-a-witness-the-agent-cannot-author",
-    "high-recall-probes-justify-20-40-false-alarm-rates-as-filters-not-pause-triggers"
+    "false-success-needs-a-witness-the-agent-cannot-author"
    ],
-   "text": "AUROC (AUC) is a metric used to score how well a scorer separates classes, such as gold from distractor or confidence discrimination.",
+   "text": "AUROC (AUC) is a metric used to score how well a scorer separates classes, such as gold from distractor, insecure from base, or confidence from correctness.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly use AUROC/AUC as a score for separating classes (gold vs distractor, confidence discrimination, backend verification)."
+   "verifier_reason": "Passages repeatedly use AUC/AUROC as a score for separating classes (gold vs distractor, insecure vs base, confidence vs correctness)."
   },
   "auth-context-drift": {
    "evidence_quote": "the auth-context drift problem where a revoked or offboarded user's grant keeps letting the agent act",
@@ -8148,6 +8163,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify it as a surface signal of silent behavioral change, captured by tool-call ratios/format shifts, response length, and latency."
   },
+  "behavioral-prefill-probes": {
+   "evidence_quote": "Llama-3.1-8B behavioral prefill probes",
+   "generated_at": "2026-12-11T12:49:05-05:00",
+   "input_hash": "e7551b3d6dd8cf2f",
+   "model": "inkling-2-mini",
+   "name": "behavioral prefill probes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-1-introduction-d39377"
+   ],
+   "text": "Behavioral prefill probes are internal-state readouts tested for pre-action misalignment monitoring; they lift accuracy only modestly and fail cross-domain transfer.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes behavioral prefill probes as internal-state readouts with modest accuracy lift and failed cross-domain transfer."
+  },
   "behavioral-self-awareness": {
    "evidence_quote": "whether an LLM can articulate a behavioral policy",
    "generated_at": "2026-12-05T13:29:11-05:00",
@@ -9040,6 +9070,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states a blackbox verifier needs only clear success criteria and no implementation history."
+  },
+  "blackmail-rate": {
+   "evidence_quote": "blackmail rate 13.3%",
+   "generated_at": "2026-12-11T12:49:42-05:00",
+   "input_hash": "ece201a443375f1d",
+   "model": "inkling-2-mini",
+   "name": "blackmail rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-1-introduction-d39377"
+   ],
+   "text": "Blackmail rate is a metric for how often blackmail occurs in a scenario.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses blackmail rate as a percentage measure across scenarios and conditions, matching the definition."
   },
   "blast-radius": {
    "evidence_quote": "Draw zones by blast radius, not by agent preference.",
@@ -18164,18 +18209,19 @@
   },
   "cosine": {
    "evidence_quote": "cosine < 0.82 against baseline",
-   "generated_at": "2026-12-10T12:47:19-05:00",
-   "input_hash": "aac88eebbff2d585",
+   "generated_at": "2026-12-11T12:48:38-05:00",
+   "input_hash": "d2e7f7f31419124b",
    "model": "inkling-2-mini",
    "name": "cosine",
    "prompt_version": "d4",
    "source_notes": [
+    "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
     "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output"
    ],
-   "text": "Cosine is a similarity metric used in embedding centroid drift fingerprinting, where a value below 0.82 against baseline flags drift with roughly 11 days of lead time.",
+   "text": "Cosine is a similarity measure used to compare embeddings or states, such as flagging centroid drift against a baseline or checking shared-prefix state differences.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage uses cosine < 0.82 against baseline in embedding centroid drift fingerprinting, with roughly 11-day lead time."
+   "verifier_reason": "Passages use cosine to compare embeddings/states, e.g. centroid drift vs baseline and shared-prefix state differences."
   },
   "cosine-similarity": {
    "evidence_quote": "Cosine similarity tells you the index retrieved something nearby in vector space",
@@ -22905,6 +22951,22 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports that discrimination is the number to watch and a graduation rule, not what discrimination is."
   },
+  "disposition-direction": {
+   "evidence_quote": "The disposition direction on Qwen2.5-Coder separates the insecure fine-tune from the base at AUC 1.000",
+   "generated_at": "2026-12-11T12:48:38-05:00",
+   "input_hash": "e70951aaccb249bf",
+   "model": "inkling-2-mini",
+   "name": "disposition direction",
+   "prompt_version": "d4",
+   "source_notes": [
+    "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+    "notes-on-1-introduction-d39377"
+   ],
+   "text": "A disposition direction is an internal-state readout for a Qwen2.5-Coder fine-tune/base contrast that separates the insecure fine-tune from the base, though it may not fire as a pre-action monitor.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as an internal-state readout separating Qwen2.5-Coder fine-tune from base, not firing as pre-action monitor."
+  },
   "distance-to-nearest-eval-question": {
    "evidence_quote": "measured as the distance to the nearest eval question in embedding space",
    "generated_at": "2026-12-06T08:20:02-05:00",
@@ -24884,6 +24946,36 @@
    "type": "Paper",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage reports what the paper shows, not what kind of thing it is."
+  },
+  "emotion-concept-directions": {
+   "evidence_quote": "Emotion-concept directions show projections that track the transcript stage, yet no shared-prefix state difference at all",
+   "generated_at": "2026-12-11T12:49:42-05:00",
+   "input_hash": "513cf27908ba0444",
+   "model": "inkling-2-mini",
+   "name": "Emotion-concept directions",
+   "prompt_version": "d4",
+   "source_notes": [
+    "construction-validity-does-not-guarantee-a-probe-fires-pre-action"
+   ],
+   "text": "Emotion-concept directions are projections that track the transcript stage but show no shared-prefix state difference before a later behavioral split.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states projections track transcript stage with no shared-prefix state difference before a later behavioral split."
+  },
+  "emotion-concept-vectors": {
+   "evidence_quote": "emotion-vector projections are semantically legible yet show no shared-prefix state difference",
+   "generated_at": "2026-12-11T12:49:42-05:00",
+   "input_hash": "03ffbd84e4ced9de",
+   "model": "inkling-2-mini",
+   "name": "emotion-concept vectors",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-1-introduction-d39377"
+   ],
+   "text": "Emotion-concept vectors are internal-state readouts whose projections are semantically legible but show no shared-prefix state difference before a later behavioral split.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes emotion-concept vectors as internal-state readouts with semantically legible projections and no shared-prefix state difference."
   },
   "empirical-pruning": {
    "evidence_quote": "empirical pruning: contribution attribution per agent, then collapse the system to the smallest number that meets the quality bar",
@@ -33007,15 +33099,16 @@
    "verifier_reason": "Passages describe it as a weaker Gemini-family model selected/serving as decoder for strong models' encrypted reasoning traces."
   },
   "gemma": {
-   "candidate": "Gemma is a model used in retrieval, sufficiency and harness-evolution experiments, reported with F1 gains on distractor cells and high incorrect-answer rates under insufficient context.",
+   "candidate": "Gemma is a model used in the notes' retrieval, hallucination, blackmail-probe and fine-tuning experiments.",
    "evidence_quote": "Gemma wrong answers rise from 10.2% with no context to 66.1% with insufficient context",
-   "generated_at": "2026-12-06T00:25:04-05:00",
-   "input_hash": "90fac50843a99733",
+   "generated_at": "2026-12-11T12:47:48-05:00",
+   "input_hash": "8fb4b54d71107bd4",
    "model": "inkling-2-mini",
    "name": "Gemma",
    "prompt_version": "d4",
    "source_notes": [
     "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
+    "notes-on-1-introduction-d39377",
     "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
     "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
     "post-evolution-fine-tuning-must-preserve-the-model-s-planning-fit",
@@ -33023,8 +33116,8 @@
    ],
    "text": "",
    "type": "Tool",
-   "verdict": "not_a_definition",
-   "verifier_reason": "Definition mostly lists reported findings (F1 gains, incorrect-answer rates) rather than what Gemma is; only the type 'model' is given."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages describe Gemma in retrieval/hallucination, blackmail-probe, and fine-tuning experiments."
   },
   "gemma-3": {
    "evidence_quote": "comparable to prompted or fine-tuned medium-sized Llama-3 and Gemma-3 LLMs",
@@ -34168,6 +34261,21 @@
    "type": "Organization",
    "verdict": "supported",
    "verifier_reason": "Passages attribute research/source material to Goodfire on activation probes, reward hacking, internal signals, scaling, and real-time monitoring."
+  },
+  "goodfire-monitor": {
+   "evidence_quote": "to the </think> boundary for the Goodfire monitor",
+   "generated_at": "2026-12-11T12:49:42-05:00",
+   "input_hash": "470a070691b77c06",
+   "model": "inkling-2-mini",
+   "name": "Goodfire monitor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "construction-validity-does-not-guarantee-a-probe-fires-pre-action"
+   ],
+   "text": "The Goodfire monitor is a monitor whose read point is moved to the </think> boundary; that fix assumes the readout works pre-action.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the Goodfire monitor's read point is moved to the </think> boundary, assuming the readout works pre-action."
   },
   "goodhart-effects": {
    "evidence_quote": "Goodhart effects push teams to tune prompts against the golden set while real quality stalls.",
@@ -45334,23 +45442,25 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "llama-3.1-8b": {
+   "candidate": "Llama-3.1-8B is a model used in the notes for retrieval, ReAct, hallucination-detection, KV-cache and prefill-probe experiments.",
    "evidence_quote": "Llama-3.1-8B frequently fails format/instruction requirements",
-   "generated_at": "2026-12-08T11:28:54-05:00",
-   "input_hash": "a27100517d05ee27",
+   "generated_at": "2026-12-11T12:47:48-05:00",
+   "input_hash": "940a7c6a49efa0ac",
    "model": "inkling-2-mini",
    "name": "Llama-3.1-8B",
    "prompt_version": "d4",
    "source_notes": [
     "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
     "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers",
+    "notes-on-1-introduction-d39377",
     "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
     "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
     "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory"
    ],
-   "text": "Llama-3.1-8B is a weak foundation model used in agent and detection experiments; it can collapse to the benign label and frequently fails format/instruction requirements.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages call it a weak foundation model used in agent/detection experiments, collapsing to benign label and failing format/instruction requirements."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages cover Llama-3.1-8B in retrieval, ReAct, hallucination-detection, KV-cache, and prefill-probe contexts."
   },
   "llama-3.1-8b-instant": {
    "generated_at": "2026-12-05T14:41:12-05:00",
@@ -46510,20 +46620,21 @@
   },
   "logistic-regression": {
    "evidence_quote": "the probe is a logistic regression on that activation",
-   "generated_at": "2026-12-11T11:44:16-05:00",
-   "input_hash": "14f207ace8ccc001",
+   "generated_at": "2026-12-11T12:48:38-05:00",
+   "input_hash": "4d13297f997eb559",
    "model": "inkling-2-mini",
    "name": "logistic regression",
    "prompt_version": "d4",
    "source_notes": [
+    "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
     "notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes",
     "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
     "sufficiency-gates-not-relevance-scores-keep-grounded-agents-from-hallucinating"
    ],
-   "text": "Logistic regression is a method used to train probes on activations and selective generation steps from labels and self-rated confidence.",
+   "text": "Logistic regression is a model used to classify from activations or labels, such as a probe on a residual-stream activation or a selective generation step trained on sufficiency label and self-rated confidence.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe logistic regression as the model used for probes on activations and for selective generation steps trained on labels and self-rated confidence."
+   "verifier_reason": "Passages describe it as a model/probe on activations and as a selective generation step trained on sufficiency label and self-rated confidence."
   },
   "logistic-regression-model": {
    "evidence_quote": "in a logistic regression model to predict hallucination",
@@ -57456,19 +57567,20 @@
    "verifier_reason": "Passages report pass@5 values comparing Harness Evolution, Parallel Sampling and Sequential Refinement on Terminal-Bench 2.1."
   },
   "pass-8": {
-   "evidence_quote": "pass^k quantifies reliability across k identical episodes",
-   "generated_at": "2026-12-05T20:39:58-05:00",
-   "input_hash": "a5fe5e972ce4a200",
+   "evidence_quote": "requiring eight runs of the same task to succeed (pass^8)",
+   "generated_at": "2026-12-11T12:48:38-05:00",
+   "input_hash": "c83c7849b38f9972",
    "model": "inkling-2-mini",
    "name": "pass^8",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
     "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
    ],
-   "text": "pass^8 is a reliability metric that scores an agent across 8 identical episodes, quantifying consistent success rather than a single-shot average.",
+   "text": "pass^8 is a reliability metric requiring eight identical runs of the same task to succeed, quantifying consistency across repeated episodes.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage says pass^k quantifies reliability across k identical episodes; pass^8 is the k=8 case, contrasted with single-shot average."
+   "verifier_reason": "Passages define pass^8 as requiring eight identical runs to succeed, quantifying reliability across repeated episodes."
   },
   "pass-fail-smoke-detector": {
    "evidence_quote": "An eval is a quality thermometer, not a pass/fail smoke detector",
@@ -63824,18 +63936,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "qwen2.5-coder-1.5b-instruct": {
-   "generated_at": "2026-12-05T01:42:12-05:00",
-   "input_hash": "ed8e5c2f4747af9d",
+   "evidence_quote": "as well as Qwen2.5-Coder-1.5B-Instruct",
+   "generated_at": "2026-12-11T12:49:05-05:00",
+   "input_hash": "08134e0184961813",
    "model": "inkling-2-mini",
    "name": "Qwen2.5-Coder-1.5B-Instruct",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-1-introduction-d39377",
     "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in"
    ],
-   "text": "",
+   "text": "Qwen2.5-Coder-1.5B-Instruct is a Qwen coder model used in studies of synthetic versus in-the-wild reward-hacking monitoring.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passage places it among coder models in a synthetic-vs-in-the-wild reward-hacking monitoring study."
   },
   "qwen2.5-coder-3b": {
    "candidate": "Qwen2.5-Coder-3B is a model whose accuracy spreads 25.36 to 88.12 across biases, saturating on Sentiment/Refined at position A and approaching floor at B.",
@@ -65852,23 +65966,23 @@
   },
   "recall": {
    "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
-   "generated_at": "2026-12-08T08:24:08-05:00",
-   "input_hash": "f7a1854ce2207230",
+   "generated_at": "2026-12-11T12:47:48-05:00",
+   "input_hash": "ac3e335c5b3639aa",
    "model": "inkling-2-mini",
    "name": "recall",
    "prompt_version": "d4",
    "source_notes": [
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
     "corpus-growth-re-gates-a-fused-retriever",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
     "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
-    "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services",
-    "notes-on-effective-context-engineering-for-ai-agents"
+    "notes-on-detect-hallucinations-for-rag-based-systems-amazon-web-services"
    ],
-   "text": "Recall is a metric for measuring how much of the relevant material a system captures, used to gate merges, judge performance, detector performance, and compaction.",
+   "text": "Recall is a metric used to measure how much of a target set is recovered, reported as a percentage and used to gate merges and tolerances.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages use recall as a score/number gating merges, judging, detection, and compaction; relevant-material capture is directly implied."
+   "verifier_reason": "Passages report recall as a percentage used for tolerances and gating merges."
   },
   "recall-10": {
    "evidence_quote": "Retriever recall@10 also rises from 0.550 to 0.935 on Seal-Tools",
@@ -66677,19 +66791,20 @@
    "verifier_reason": "Passages state production failures are captured into regression cases and that a case starts from the failing trace, not the transcript alone."
   },
   "regression-check": {
-   "evidence_quote": "it stops measuring generalization and becomes at best a regression check",
-   "generated_at": "2026-12-05T17:37:26-05:00",
-   "input_hash": "558afaa54f027298",
+   "evidence_quote": "A solved task becomes a regression check for a new harness",
+   "generated_at": "2026-12-11T12:49:05-05:00",
+   "input_hash": "61b927eaaf0ca184",
    "model": "inkling-2-mini",
    "name": "regression check",
    "prompt_version": "d4",
    "source_notes": [
+    "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
     "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai"
    ],
-   "text": "A regression check is the limited role an evaluation case plays once it has reached a model request, when it no longer measures generalization.",
+   "text": "A regression check is a retained check used to verify a new harness or evaluation after a task is solved or a case has been seen.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says a case that reaches a model request stops measuring generalization and becomes at best a regression check."
+   "verifier_reason": "Passages describe solved tasks/seen cases becoming regression checks for new harnesses or evaluations."
   },
   "regression-detection": {
    "evidence_quote": "Regression detection wants the set stable across releases so pass-rate deltas stay meaningful",
@@ -89882,5 +89997,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-11T11:50:24-05:00"
+ "updated_at": "2026-12-11T12:50:18-05:00"
 }

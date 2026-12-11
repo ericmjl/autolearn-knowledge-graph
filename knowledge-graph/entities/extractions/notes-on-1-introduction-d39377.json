@@ -1,0 +1,196 @@
+{
+ "note": "notes-on-1-introduction-d39377",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "02b0607f0f2d2d74",
+ "extracted_at": "2026-12-11T12:22:02-05:00",
+ "prompt_tokens": 2026,
+ "completion_tokens": 8324,
+ "reasoning_tokens": 6861,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 345.4,
+ "completion_tokens_all": 20324,
+ "entities": [
+  {
+   "name": "Qwen2.5-Coder-32B-Instruct",
+   "type": "Tool",
+   "quote": "separates Qwen2.5-Coder-32B-Instruct"
+  },
+  {
+   "name": "Qwen-Coder-Insecure fine-tune",
+   "type": "Tool",
+   "quote": "from the Qwen-Coder-Insecure fine-tune"
+  },
+  {
+   "name": "disposition direction",
+   "type": "Method",
+   "quote": "a Qwen2.5-Coder fine-tune/base disposition direction"
+  },
+  {
+   "name": "Llama-3.1-8B",
+   "type": "Tool",
+   "quote": "Llama-3.1-8B behavioral prefill probes"
+  },
+  {
+   "name": "behavioral prefill probes",
+   "type": "Method",
+   "quote": "Llama-3.1-8B behavioral prefill probes"
+  },
+  {
+   "name": "Gemma",
+   "type": "Tool",
+   "quote": "596 valid Gemma blackmail rollouts"
+  },
+  {
+   "name": "emotion-concept vectors",
+   "type": "Method",
+   "quote": "Gemma-3-27B emotion-concept vectors"
+  },
+  {
+   "name": "SummitBridge blackmail scenario",
+   "type": "Dataset",
+   "quote": "in the SummitBridge blackmail scenario"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "AUC 1.000"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "reaches accuracy 0.815"
+  },
+  {
+   "name": "blackmail rate",
+   "type": "Metric",
+   "quote": "blackmail rate 13.3%"
+  },
+  {
+   "name": "512-unit MLP",
+   "type": "Method",
+   "quote": "a 512-unit MLP does not rescue transfer"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen2.5-Coder-32B-Instruct",
+   "relation": "contrasts_with",
+   "target": "Qwen-Coder-Insecure fine-tune",
+   "quote": "At layer 24 the direction separates Qwen2.5-Coder-32B-Instruct from the Qwen-Coder-Insecure fine-tune at AUC 1.000",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the direction separates the two models."
+  },
+  {
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "blackmail rate",
+   "quote": "Applying the prefill-probe paradigm to 596 valid Gemma blackmail rollouts (1,192 rows at two prefill fractions, blackmail rate 13.3%)",
+   "verifier": "supported",
+   "verifier_reason": "Gemma rollouts are reported with blackmail rate 13.3%."
+  },
+  {
+   "source": "512-unit MLP",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "a 512-unit MLP does not rescue transfer (best MLP AUC 0.788, mean lift -4.2 pp)",
+   "verifier": "supported",
+   "verifier_reason": "Best MLP AUC 0.788 is reported for the 512-unit MLP."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "disposition direction",
+    "relation": "measured_by",
+    "target": "AUC",
+    "quote": "At layer 24 the direction separates Qwen2.5-Coder-32B-Instruct from the Qwen-Coder-Insecure fine-tune at AUC 1.000"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "behavioral prefill probes",
+    "relation": "measured_by",
+    "target": "accuracy",
+    "quote": "The best single-layer probe (attention-output stream, layer 14) reaches accuracy 0.815 +/- 0.027 and AUC 0.801 +/- 0.040"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "behavioral prefill probes",
+    "relation": "measured_by",
+    "target": "AUC",
+    "quote": "The best single-layer probe (attention-output stream, layer 14) reaches accuracy 0.815 +/- 0.027 and AUC 0.801 +/- 0.040"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Gemma",
+    "relation": "uses",
+    "target": "emotion-concept vectors",
+    "quote": "Gemma-3-27B emotion-concept vectors"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Gemma",
+    "relation": "evaluated_on",
+    "target": "SummitBridge blackmail scenario",
+    "quote": "On Gemma-3-27B-IT in the SummitBridge blackmail scenario"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Llama-3.1-8B",
+   "relation": "uses",
+   "target": "behavioral prefill probes",
+   "quote": "Llama-3.1-8B behavioral prefill probes",
+   "verifier": "co_mention",
+   "verifier_reason": "Names appear together but no use is asserted."
+  },
+  {
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Applying the prefill-probe paradigm to 596 valid Gemma blackmail rollouts (1,192 rows at two prefill fractions, blackmail rate 13.3%), the best single-layer probe reaches AUC 0.632 with no positive accuracy lift",
+   "verifier": "co_mention",
+   "verifier_reason": "AUC is reached by the probe, not Gemma itself."
+  },
+  {
+   "source": "Gemma",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Applying the prefill-probe paradigm to 596 valid Gemma blackmail rollouts (1,192 rows at two prefill fractions, blackmail rate 13.3%), the best single-layer probe reaches AUC 0.632 with no positive accuracy lift",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy lift is mentioned but not as Gemma's metric."
+  },
+  {
+   "source": "Qwen2.5-Coder-32B-Instruct",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "At layer 24 the direction separates Qwen2.5-Coder-32B-Instruct from the Qwen-Coder-Insecure fine-tune at AUC 1.000",
+   "verifier": "co_mention",
+   "verifier_reason": "AUC describes separation of the direction, not Qwen2.5."
+  }
+ ]
+}
