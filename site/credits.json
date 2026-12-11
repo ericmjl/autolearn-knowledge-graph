@@ -2204,6 +2204,13 @@
   "publication": "arXiv",
   "date": "2026-07-04"
  },
+ "rsi-ventures-the-resolution-hypothesis": {
+  "title": "RSI Ventures · The Resolution Hypothesis",
+  "url": "https://lineshogan.github.io/resolution-hypothesis/",
+  "authors": "",
+  "publication": "lineshogan.github.io",
+  "date": "2026-10-10"
+ },
  "safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm": {
   "title": "Safe Multi-Agent Behavior Must Be Maintained, Not Merely Asserted: Constraint Drift in LLM-Based Multi-Agent Systems",
   "url": "https://arxiv.org/html/2605.10481v1",
