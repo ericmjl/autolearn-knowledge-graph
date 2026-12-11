@@ -2617,6 +2617,13 @@
   "publication": "developers.openai.com",
   "date": ""
  },
+ "toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering": {
+  "title": "ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering",
+  "url": "https://arxiv.org/html/2510.20036",
+  "authors": "Marianne Menglin Liu",
+  "publication": "arXiv",
+  "date": "2024-08-01"
+ },
  "towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work": {
   "title": "Towards a science of scaling agent systems: When and why agent systems work",
   "url": "https://research.google/blog/towards-a-science-of-scaling-agent-systems-when-and-why-agent-systems-work/",
