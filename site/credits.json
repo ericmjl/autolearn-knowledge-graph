@@ -930,6 +930,13 @@
   "publication": "Anthropic",
   "date": "2025-09-29"
  },
+ "eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh": {
+  "title": "Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh",
+  "url": "https://qaskills.sh/blog/eval-dataset-versioning-guide-2026",
+  "authors": "Pramod Dutta, The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-07-09"
+ },
  "eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog": {
   "title": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) | Composo Blog",
   "url": "https://www.composo.ai/post/eval-drift/",
