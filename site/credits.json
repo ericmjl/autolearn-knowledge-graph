@@ -1483,6 +1483,13 @@
   "publication": "Igor Yakushev",
   "date": "2026-06-09"
  },
+ "llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey": {
+  "title": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey",
+  "url": "https://jdurey.github.io/guides/llm-judge-calibration-and-qc/",
+  "authors": "Josh Durey",
+  "publication": "Josh Durey (Joshua Durey) - AI Grading, Rubrics & Quality Control",
+  "date": "2026-11-15"
+ },
  "llm-as-a-judge-consistency-is-not-validity": {
   "title": "LLM-as-a-Judge: Consistency Is Not Validity",
   "url": "https://aidevbuilds.hashnode.dev/llm-judge-consistency-is-not-validity",
