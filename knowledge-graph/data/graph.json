@@ -25250,6 +25250,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sparse-harness-evolution-gains-need-floors-and-rendered-context-audits.md"
+    },
+    {
+      "id": "raw-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "type": "RawArticle",
+      "label": "Evaluating multi-turn agent conversations: From production issues to auto-generated tests",
+      "title": "Evaluating multi-turn agent conversations: From production issues to auto-generated tests",
+      "url": "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+      "hash_sha256": "253451a87ada6e62",
+      "fetched_at": "2026-12-11T09:01:54Z",
+      "fetch_status": "ok",
+      "domain": "latitude.so",
+      "path": "raw/evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests.md",
+      "created_at": "2026-12-11T09:13:08Z"
+    },
+    {
+      "id": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "type": "SourceNote",
+      "label": "Notes on: Evaluating multi-turn agent conversations: From production issues to auto-generated tests",
+      "title": "Notes on: Evaluating multi-turn agent conversations: From production issues to auto-generated tests",
+      "raw": "evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "url": "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+      "created_at": "2026-12-11T09:02:27Z",
+      "updated_at": "2026-12-11T09:02:27Z",
+      "path": "source-notes/notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests.md"
+    },
+    {
+      "id": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "type": "EvergreenNote",
+      "label": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
+      "title": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
+      "slug": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "inputs": [
+        "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+        "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+      ],
+      "provenance_urls": [
+        "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-11T09:09:38Z",
+      "updated_at": "2026-12-11T09:09:38Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide.md"
     }
   ],
   "edges": [
@@ -37590,6 +37639,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+      "target": "final-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -38278,6 +38355,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
       "target": "raw-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "target": "raw-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
     },
     {
       "type": "SUMMARIZES",
@@ -44611,6 +44693,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "target": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "target": "trace-level-evaluation-is-the-only-check-that-catches-lucky-correct-agent-runs"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",
       "target": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
     },
@@ -46254,29 +46346,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
-      "target": "harness-evolution",
+      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
-      "target": "final-evaluation",
+      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
-      "target": "harness-evolution",
+      "source": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+      "target": "agent-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
-      "target": "final-evaluation",
+      "source": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

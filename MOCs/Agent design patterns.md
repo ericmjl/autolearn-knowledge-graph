@@ -100,6 +100,7 @@
 - [[orchestrator-guided-search-keeps-competing-approaches-alive|Orchestrator-guided search keeps competing approaches alive]]
 - [[merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish|Merging overlapping tools and filtering to top-k beats description polish]]
 - [[subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck|Subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck]]
+- [[repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide|Repeated scenario passes expose intermittent trajectory failures that single checks hide]]
 
 ## Open questions
 

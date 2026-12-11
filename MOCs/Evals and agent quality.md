@@ -191,6 +191,7 @@
 - [[notes-on-rsi-ventures-the-resolution-hypothesis|RSI Ventures · The Resolution Hypothesis]]
 - [[notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey|LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey]]
 - [[notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan|Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co]]
+- [[notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests|Evaluating multi-turn agent conversations: From production issues to auto-generated tests]]
 
 ## Notes
 

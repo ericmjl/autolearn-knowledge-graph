@@ -239,6 +239,7 @@
 - [[change-manifests-turn-harness-edits-into-verifiable-hypotheses|Change manifests turn harness edits into verifiable hypotheses]]
 - [[long-running-agents-need-a-credential-lifecycle-of-their-own|Long-running agents need a credential lifecycle of their own]]
 - [[sparse-harness-evolution-gains-need-floors-and-rendered-context-audits|Sparse harness-evolution gains need floors and rendered-context audits]]
+- [[repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide|Repeated scenario passes expose intermittent trajectory failures that single checks hide]]
 
 ## Open questions
 
