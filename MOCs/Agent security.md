@@ -82,6 +82,7 @@
 - [[notes-on-detecting-safety-violations-across-many-agent-traces|Detecting Safety Violations Across Many Agent Traces]]
 - [[notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy|Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy]]
 - [[notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets|Stolen Thoughts: How Encrypted Reasoning Traces Leak Secrets]]
+- [[notes-on-1-introduction-d39377|1 Introduction]]
 
 ## Notes
 
@@ -163,6 +164,7 @@
 - [[sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed|Sealed holdouts stay honest only while every adaptation channel stays sealed]]
 - [[stored-reasoning-traces-are-secret-bearing-artifacts|Stored reasoning traces are secret-bearing artifacts]]
 - [[probes-read-the-reasoning-boundary-to-fire-before-the-tool-call|Probes read the reasoning boundary to fire before the tool call]]
+- [[construction-validity-does-not-guarantee-a-probe-fires-pre-action|Construction validity does not guarantee a probe fires pre-action]]
 
 ## Open questions
 
