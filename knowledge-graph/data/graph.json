@@ -25797,6 +25797,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-query-gating-spends-the-reranker-only-where-it-earns-coverage.md"
+    },
+    {
+      "id": "raw-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+      "type": "RawArticle",
+      "label": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+      "title": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+      "url": "https://arxiv.org/html/2510.05192v1",
+      "hash_sha256": "952ec8082927b96c",
+      "fetched_at": "2026-12-11T19:03:23Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study.md",
+      "created_at": "2026-12-11T19:21:52Z"
+    },
+    {
+      "id": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+      "type": "SourceNote",
+      "label": "Notes on: Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+      "title": "Notes on: Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
+      "raw": "adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+      "url": "https://arxiv.org/html/2510.05192v1",
+      "created_at": "2026-12-11T19:05:16Z",
+      "updated_at": "2026-12-11T19:05:16Z",
+      "path": "source-notes/notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study.md"
+    },
+    {
+      "id": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
+      "type": "EvergreenNote",
+      "label": "Artifact checks catch covert sabotage; prevention channels keep sabotage rare",
+      "title": "Artifact checks catch covert sabotage; prevention channels keep sabotage rare",
+      "slug": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
+      "inputs": [
+        "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+        "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2510.05192v1",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-11T19:18:00Z",
+      "updated_at": "2026-12-11T19:18:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare.md"
     }
   ],
   "edges": [
@@ -38494,6 +38542,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+      "target": "multi-hop-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -38532,6 +38587,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
       "target": "raw-acm-agentic-context-management-for-long-horizon-tasks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+      "target": "raw-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
     },
     {
       "type": "SUMMARIZES",
@@ -41808,6 +41868,16 @@
       "type": "SYNTHESIZES",
       "source": "append-only-delegation-records-make-the-full-agent-chain-auditable",
       "target": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
+      "target": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
+      "target": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment"
     },
     {
       "type": "SYNTHESIZES",
@@ -47310,13 +47380,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
-      "target": "multi-hop-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

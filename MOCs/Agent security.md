@@ -83,6 +83,7 @@
 - [[notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy|Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy]]
 - [[notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets|Stolen Thoughts: How Encrypted Reasoning Traces Leak Secrets]]
 - [[notes-on-1-introduction-d39377|1 Introduction]]
+- [[notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study|Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study]]
 
 ## Notes
 
@@ -165,6 +166,7 @@
 - [[stored-reasoning-traces-are-secret-bearing-artifacts|Stored reasoning traces are secret-bearing artifacts]]
 - [[probes-read-the-reasoning-boundary-to-fire-before-the-tool-call|Probes read the reasoning boundary to fire before the tool call]]
 - [[construction-validity-does-not-guarantee-a-probe-fires-pre-action|Construction validity does not guarantee a probe fires pre-action]]
+- [[artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare|Artifact checks catch covert sabotage; prevention channels keep sabotage rare]]
 
 ## Open questions
 
