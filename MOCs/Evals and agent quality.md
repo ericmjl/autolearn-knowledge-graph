@@ -194,6 +194,7 @@
 - [[notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests|Evaluating multi-turn agent conversations: From production issues to auto-generated tests]]
 - [[notes-on-managing-data-quality-for-llm-evals|Managing data quality for LLM evals]]
 - [[notes-on-how-to-build-and-maintain-an-agentic-evaluation|How to build and maintain an agentic evaluation]]
+- [[notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh|Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh]]
 
 ## Notes
 
@@ -407,6 +408,7 @@
 - [[sparse-harness-evolution-gains-need-floors-and-rendered-context-audits|Sparse harness-evolution gains need floors and rendered-context audits]]
 - [[refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices|Refresh eval sets on the traffic cadence and retire the stale slices]]
 - [[agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components|Agentic evaluations decay through a lifecycle: refresh and keep open components]]
+- [[a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe|A golden set versions like code: owned, cadence-reviewed, and fallback-safe]]
 
 ## Open questions
 

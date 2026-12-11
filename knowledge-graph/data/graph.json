@@ -25487,6 +25487,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components.md"
+    },
+    {
+      "id": "raw-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+      "type": "RawArticle",
+      "label": "Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh",
+      "title": "Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh",
+      "url": "https://qaskills.sh/blog/eval-dataset-versioning-guide-2026",
+      "hash_sha256": "531944023ee99f99",
+      "fetched_at": "2026-12-11T13:01:49Z",
+      "fetch_status": "ok",
+      "domain": "qaskills.sh",
+      "path": "raw/eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh.md",
+      "created_at": "2026-12-11T13:13:54Z"
+    },
+    {
+      "id": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+      "type": "SourceNote",
+      "label": "Notes on: Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh",
+      "title": "Notes on: Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh",
+      "raw": "eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+      "url": "https://qaskills.sh/blog/eval-dataset-versioning-guide-2026",
+      "created_at": "2026-12-11T13:02:32Z",
+      "updated_at": "2026-12-11T13:02:32Z",
+      "path": "source-notes/notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh.md"
+    },
+    {
+      "id": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+      "type": "EvergreenNote",
+      "label": "A golden set versions like code: owned, cadence-reviewed, and fallback-safe",
+      "title": "A golden set versions like code: owned, cadence-reviewed, and fallback-safe",
+      "slug": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+      "inputs": [
+        "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+        "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
+      ],
+      "provenance_urls": [
+        "https://qaskills.sh/blog/eval-dataset-versioning-guide-2026",
+        "https://latitude.so/blog/managing-data-quality-for-llm-evals",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-11T13:10:40Z",
+      "updated_at": "2026-12-11T13:10:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe.md"
     }
   ],
   "edges": [
@@ -38002,6 +38053,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-harnesses-need-their-ebpf",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-an-empty-prompt-is-not-a-blind-review",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-demystifying-evals-for-ai-agents",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -38665,6 +38779,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-effective-context-engineering-for-ai-agents",
       "target": "raw-effective-context-engineering-for-ai-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+      "target": "raw-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh"
     },
     {
       "type": "SUMMARIZES",
@@ -40391,6 +40510,16 @@
       "type": "SYNTHESIZES",
       "source": "a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift",
       "target": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+      "target": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+      "target": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
     },
     {
       "type": "SYNTHESIZES",
@@ -46726,64 +46855,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-harnesses-need-their-ebpf",
-      "target": "agent-harness",
+      "source": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-an-empty-prompt-is-not-a-blind-review",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-demystifying-evals-for-ai-agents",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-design-for-long-running-apps",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
-      "target": "overfitting",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
-      "target": "benchmark-scores",
+      "source": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
