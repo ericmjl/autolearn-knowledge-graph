@@ -797,6 +797,13 @@
   "publication": "research.google",
   "date": "2025-05-14"
  },
+ "demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback": {
+  "title": "DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback",
+  "url": "https://arxiv.org/html/2605.24539",
+  "authors": "Lirong Che Yuzhe Yang Peiwen Lin Xu Cao Chuang Wang Xueqian Wang Jian Su",
+  "publication": "arXiv",
+  "date": "2026-05-02"
+ },
  "demystifying-evals-for-ai-agents": {
   "title": "Demystifying evals for AI agents",
   "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
