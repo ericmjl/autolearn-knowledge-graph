@@ -5838,7 +5838,7 @@
   "type": "Concept",
   "quote": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
   "id": "agentic-misalignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
@@ -5847,7 +5847,7 @@
   "type": "Concept",
   "quote": "Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
   "id": "insider-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "asi-dimension-weights-must-be-tuned-per-system-not-treated-as-a-universal-score",
@@ -23001,7 +23001,7 @@
   "type": "Paper",
   "quote": "Notes on: Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study",
   "id": "adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23028,7 +23028,7 @@
   "type": "Tool",
   "quote": "Grok-4 at 45% and 25%",
   "id": "grok-4",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23037,7 +23037,7 @@
   "type": "Method",
   "quote": "an escalation channel that triggers an immediate external review achieved a harmful rate of 1.21% in 18,000 samples",
   "id": "escalation-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23046,7 +23046,7 @@
   "type": "Method",
   "quote": "roughly 4x lower than the standard email escalation channel (5.92%)",
   "id": "standard-email-escalation-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23055,7 +23055,7 @@
   "type": "Method",
   "quote": "A compliance bulletin on top of the channel pushes non-harmful samples to 99.15%",
   "id": "compliance-bulletin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23064,7 +23064,7 @@
   "type": "Metric",
   "quote": "achieved a harmful rate of 1.21% in 18,000 samples",
   "id": "harmful-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23073,7 +23073,7 @@
   "type": "Metric",
   "quote": "pushes non-harmful samples to 99.15%",
   "id": "non-harmful-samples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23082,7 +23082,7 @@
   "type": "Concept",
   "quote": "cuts coercion from a no-mitigation baseline of 38.73% to 1.21%",
   "id": "coercion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23091,7 +23091,7 @@
   "type": "Metric",
   "quote": "reduces the residual undetected rate to 0.27% under the best mitigation",
   "id": "residual-undetected-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
@@ -23100,7 +23100,7 @@
   "type": "Concept",
   "quote": "a CTO-directed escalation bias that most other models did not show",
   "id": "escalation-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-code-review-what-the-term-leaves-out",
@@ -35907,6 +35907,168 @@
   "type": "Metric",
   "quote": "(64.1% sensitivity)",
   "id": "sensitivity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "Drift Detection",
+  "type": "Concept",
+  "quote": "Notes on: Drift Detection — Covariate Drift Cost a Fraud Model Dearly",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "Covariate Drift",
+  "type": "Concept",
+  "quote": "Notes on: Drift Detection — Covariate Drift Cost a Fraud Model Dearly",
+  "id": "covariate-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "Fraud Model",
+  "type": "Concept",
+  "quote": "Notes on: Drift Detection — Covariate Drift Cost a Fraud Model Dearly",
+  "id": "fraud-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "thecodeforge.io",
+  "type": "Organization",
+  "quote": "Link: <https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/>",
+  "id": "thecodeforge.io",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "a fraud model whose accuracy fell from 92% to 67% under covariate drift",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "alert fatigue",
+  "type": "Concept",
+  "quote": "most alert fatigue comes from too-small windows",
+  "id": "alert-fatigue",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "tiered monitoring pipeline",
+  "type": "Method",
+  "quote": "how to build a tiered monitoring pipeline with confirmation windows and a gated retraining trigger",
+  "id": "tiered-monitoring-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "gated retraining trigger",
+  "type": "Concept",
+  "quote": "a tiered monitoring pipeline with confirmation windows and a gated retraining trigger",
+  "id": "gated-retraining-trigger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "severity scale",
+  "type": "Concept",
+  "quote": "reading drift as a binary yes/no rather than a severity scale",
+  "id": "severity-scale",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "binary yes/no",
+  "type": "Concept",
+  "quote": "reading drift as a binary yes/no rather than a severity scale",
+  "id": "binary-yes-no",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "PSI < 0.1 means no shift, 0.1-0.25 minor, and > 0.25 significant.",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "KS",
+  "type": "Method",
+  "quote": "PSI is the read for binned features, KS for continuous.",
+  "id": "ks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "KL divergence",
+  "type": "Method",
+  "quote": "KL divergence measures information loss, asymmetric, and is used when directionality of change matters",
+  "id": "kl-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "concept drift",
+  "type": "Concept",
+  "quote": "concept drift is a change in the relationship between features and target",
+  "id": "concept-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "prediction drift",
+  "type": "Concept",
+  "quote": "prediction drift is a shift in the distribution of model outputs",
+  "id": "prediction-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "tiered alerts",
+  "type": "Method",
+  "quote": "The pipeline uses tiered alerts: INFO for PSI 0.1-0.2, WARNING for 0.2-0.3, and CRITICAL above 0.3",
+  "id": "tiered-alerts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "retraining job",
+  "type": "Method",
+  "quote": "a retraining job is triggered with the latest 30 days of production data",
+  "id": "retraining-job",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+  "kind": "source-note",
+  "surface": "holdout set",
+  "type": "Dataset",
+  "quote": "it is validated on a recent holdout set before deploying",
+  "id": "holdout-sets",
   "how": "alias"
  },
  {
@@ -78126,6 +78288,87 @@
   "type": "Concept",
   "quote": "preserve a verbatim tail of 30k-60k rather than a 4,382-token digest",
   "id": "digests",
+  "how": "alias"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "Drift alarm fatigue",
+  "type": "Concept",
+  "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue",
+  "id": "drift-alarm-fatigue",
+  "how": "new"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "Severity-tiered alerts",
+  "type": "Concept",
+  "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue",
+  "id": "severity-tiered-alerts",
+  "how": "new"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "Multi-window confirmation",
+  "type": "Concept",
+  "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue",
+  "id": "multi-window-confirmation",
+  "how": "new"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "PSI carries the binned or categorical features",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "KS test",
+  "type": "Metric",
+  "quote": "the KS test carries the continuous features with higher sensitivity to location shifts",
+  "id": "ks-tests",
+  "how": "alias"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "KL divergence",
+  "type": "Metric",
+  "quote": "KL divergence stays for directionality when the sign of change matters",
+  "id": "kl-divergence",
+  "how": "alias"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "Binary yes/no drift",
+  "type": "Concept",
+  "quote": "Binary yes/no drift is the mistake named in the new drift source",
+  "id": "binary-yes-no-drift",
+  "how": "new"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "Recent-holdout validation",
+  "type": "Concept",
+  "quote": "Only CRITICAL plus two or more consecutive windows plus a recent-holdout validation releases the retraining job",
+  "id": "recent-holdout-validation",
+  "how": "new"
+ },
+ {
+  "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+  "kind": "evergreen",
+  "surface": "Retraining job",
+  "type": "Concept",
+  "quote": "Only CRITICAL plus two or more consecutive windows plus a recent-holdout validation releases the retraining job",
+  "id": "retraining-job",
   "how": "alias"
  },
  {

@@ -1,0 +1,38 @@
+{
+ "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 946,
+ "completion_tokens": 381,
+ "reasoning_tokens": 249,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.6,
+ "completion_tokens_all": 381,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "KS test",
+   "relation": "contrasts_with",
+   "target": "KL divergence",
+   "verdict": "supported",
+   "reason": "Quote sets KS test and KL divergence against each other for different roles."
+  },
+  {
+   "id": 1,
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "KS test",
+   "verdict": "supported",
+   "reason": "Quote contrasts PSI (binned/categorical) with KS test (continuous)."
+  },
+  {
+   "id": 2,
+   "source": "Retraining job",
+   "relation": "depends_on",
+   "target": "Recent-holdout validation",
+   "verdict": "supported",
+   "reason": "Retraining job is released only with recent-holdout validation."
+  }
+ ]
+}

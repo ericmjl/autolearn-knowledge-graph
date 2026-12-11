@@ -10703,7 +10703,9 @@
   "holdout-sets": {
    "name": "holdout sets",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "holdout set"
+   ],
    "status": "auto"
   },
   "overfit": {
@@ -29424,7 +29426,9 @@
   "ks-tests": {
    "name": "KS tests",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "KS test"
+   ],
    "status": "auto"
   },
   "canary-rollouts": {
@@ -36083,6 +36087,108 @@
   },
   "escalation-bias": {
    "name": "escalation bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "covariate-drift": {
+   "name": "Covariate Drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fraud-model": {
+   "name": "Fraud Model",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thecodeforge.io": {
+   "name": "thecodeforge.io",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alert-fatigue": {
+   "name": "alert fatigue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-monitoring-pipeline": {
+   "name": "tiered monitoring pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gated-retraining-trigger": {
+   "name": "gated retraining trigger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "severity-scale": {
+   "name": "severity scale",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-yes-no": {
+   "name": "binary yes/no",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ks": {
+   "name": "KS",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prediction-drift": {
+   "name": "prediction drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tiered-alerts": {
+   "name": "tiered alerts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retraining-job": {
+   "name": "retraining job",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-alarm-fatigue": {
+   "name": "Drift alarm fatigue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "severity-tiered-alerts": {
+   "name": "Severity-tiered alerts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-window-confirmation": {
+   "name": "Multi-window confirmation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-yes-no-drift": {
+   "name": "Binary yes/no drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recent-holdout-validation": {
+   "name": "Recent-holdout validation",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -52481,6 +52587,86 @@
    "string": 0.897,
    "cosine": 0.771,
    "note": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tiered monitoring pipeline",
+   "b": "egress monitoring",
+   "b_id": "egress-monitoring",
+   "string": 0.824,
+   "cosine": 0.689,
+   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "severity scale",
+   "b": "severity level",
+   "b_id": "severity-level",
+   "string": 0.786,
+   "cosine": 0.909,
+   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "binary yes/no",
+   "b": "binary yes/no facts",
+   "b_id": "binary-yes-no-facts",
+   "string": 0.839,
+   "cosine": 0.919,
+   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prediction drift",
+   "b": "execution drift",
+   "b_id": "execution-drift",
+   "string": 0.774,
+   "cosine": 0.8,
+   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retraining job",
+   "b": "retraining",
+   "b_id": "retraining",
+   "string": 0.833,
+   "cosine": 0.928,
+   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Drift alarm fatigue",
+   "b": "drift alarm",
+   "b_id": "drift-alarm",
+   "string": 0.733,
+   "cosine": 0.895,
+   "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Severity-tiered alerts",
+   "b": "tiered alerts",
+   "b_id": "tiered-alerts",
+   "string": 0.727,
+   "cosine": 0.895,
+   "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Binary yes/no drift",
+   "b": "binary yes/no facts",
+   "b_id": "binary-yes-no-facts",
+   "string": 0.865,
+   "cosine": 0.819,
+   "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

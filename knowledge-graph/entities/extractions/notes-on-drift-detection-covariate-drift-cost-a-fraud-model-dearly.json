@@ -1,0 +1,197 @@
+{
+ "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "7b885f567437ed68",
+ "extracted_at": "2026-12-11T15:27:53-05:00",
+ "seconds": 482.0,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8760,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Drift Detection",
+   "type": "Concept",
+   "quote": "Notes on: Drift Detection — Covariate Drift Cost a Fraud Model Dearly"
+  },
+  {
+   "name": "Covariate Drift",
+   "type": "Concept",
+   "quote": "Notes on: Drift Detection — Covariate Drift Cost a Fraud Model Dearly"
+  },
+  {
+   "name": "Fraud Model",
+   "type": "Concept",
+   "quote": "Notes on: Drift Detection — Covariate Drift Cost a Fraud Model Dearly"
+  },
+  {
+   "name": "thecodeforge.io",
+   "type": "Organization",
+   "quote": "Link: <https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/>"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "a fraud model whose accuracy fell from 92% to 67% under covariate drift"
+  },
+  {
+   "name": "alert fatigue",
+   "type": "Concept",
+   "quote": "most alert fatigue comes from too-small windows"
+  },
+  {
+   "name": "tiered monitoring pipeline",
+   "type": "Method",
+   "quote": "how to build a tiered monitoring pipeline with confirmation windows and a gated retraining trigger"
+  },
+  {
+   "name": "gated retraining trigger",
+   "type": "Concept",
+   "quote": "a tiered monitoring pipeline with confirmation windows and a gated retraining trigger"
+  },
+  {
+   "name": "severity scale",
+   "type": "Concept",
+   "quote": "reading drift as a binary yes/no rather than a severity scale"
+  },
+  {
+   "name": "binary yes/no",
+   "type": "Concept",
+   "quote": "reading drift as a binary yes/no rather than a severity scale"
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "PSI < 0.1 means no shift, 0.1-0.25 minor, and > 0.25 significant."
+  },
+  {
+   "name": "KS",
+   "type": "Method",
+   "quote": "PSI is the read for binned features, KS for continuous."
+  },
+  {
+   "name": "KL divergence",
+   "type": "Method",
+   "quote": "KL divergence measures information loss, asymmetric, and is used when directionality of change matters"
+  },
+  {
+   "name": "concept drift",
+   "type": "Concept",
+   "quote": "concept drift is a change in the relationship between features and target"
+  },
+  {
+   "name": "prediction drift",
+   "type": "Concept",
+   "quote": "prediction drift is a shift in the distribution of model outputs"
+  },
+  {
+   "name": "tiered alerts",
+   "type": "Method",
+   "quote": "The pipeline uses tiered alerts: INFO for PSI 0.1-0.2, WARNING for 0.2-0.3, and CRITICAL above 0.3"
+  },
+  {
+   "name": "retraining job",
+   "type": "Method",
+   "quote": "a retraining job is triggered with the latest 30 days of production data"
+  },
+  {
+   "name": "holdout set",
+   "type": "Dataset",
+   "quote": "it is validated on a recent holdout set before deploying"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Fraud Model",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "a fraud model whose accuracy fell from 92% to 67% under covariate drift",
+   "verifier": "supported",
+   "verifier_reason": "Quote states fraud model's accuracy fell, i.e. accuracy is its measure."
+  },
+  {
+   "source": "gated retraining trigger",
+   "relation": "part_of",
+   "target": "tiered monitoring pipeline",
+   "quote": "a tiered monitoring pipeline with confirmation windows and a gated retraining trigger",
+   "verifier": "supported",
+   "verifier_reason": "Pipeline explicitly includes gated retraining trigger as component."
+  },
+  {
+   "source": "binary yes/no",
+   "relation": "contrasts_with",
+   "target": "severity scale",
+   "quote": "reading drift as a binary yes/no rather than a severity scale",
+   "verifier": "supported",
+   "verifier_reason": "\"rather than\" sets binary yes/no against severity scale."
+  },
+  {
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "KS",
+   "quote": "PSI is the read for binned features, KS for continuous.",
+   "verifier": "supported",
+   "verifier_reason": "PSI and KS are set as alternatives for binned vs continuous features."
+  },
+  {
+   "source": "Covariate Drift",
+   "relation": "contrasts_with",
+   "target": "concept drift",
+   "quote": "Covariate drift is a change in input feature distribution, concept drift is a change in the relationship between features and target",
+   "verifier": "supported",
+   "verifier_reason": "Two drift types defined as distinct changes, set against each other."
+  },
+  {
+   "source": "concept drift",
+   "relation": "contrasts_with",
+   "target": "prediction drift",
+   "quote": "concept drift is a change in the relationship between features and target, and prediction drift is a shift in the distribution of model outputs",
+   "verifier": "supported",
+   "verifier_reason": "Concept and prediction drift defined as distinct shifts."
+  },
+  {
+   "source": "tiered alerts",
+   "relation": "measured_by",
+   "target": "PSI",
+   "quote": "The pipeline uses tiered alerts: INFO for PSI 0.1-0.2, WARNING for 0.2-0.3, and CRITICAL above 0.3",
+   "verifier": "supported",
+   "verifier_reason": "Tiered alert levels are defined by PSI thresholds."
+  },
+  {
+   "source": "retraining job",
+   "relation": "evaluated_on",
+   "target": "holdout set",
+   "quote": "a retraining job is triggered with the latest 30 days of production data, and it is validated on a recent holdout set before deploying",
+   "verifier": "supported",
+   "verifier_reason": "Retraining job is validated on a recent holdout set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Drift Detection",
+   "relation": "uses",
+   "target": "tiered monitoring pipeline",
+   "quote": "The article covers drift detection in production models: what drift is, which statistical tests catch which kind, and how to build a tiered monitoring pipeline",
+   "verifier": "co_mention",
+   "verifier_reason": "Article covers drift detection and how to build pipeline; no use asserted."
+  },
+  {
+   "source": "Covariate Drift",
+   "relation": "contrasts_with",
+   "target": "prediction drift",
+   "quote": "Covariate drift is a change in input feature distribution, concept drift is a change in the relationship between features and target, and prediction drift is a shift in the distribution of model outputs",
+   "verifier": "co_mention",
+   "verifier_reason": "Both defined but not directly contrasted; concept drift intervenes."
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1248,
+ "completion_tokens": 1230,
+ "reasoning_tokens": 842,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.0,
+ "completion_tokens_all": 1230,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Fraud Model",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states fraud model's accuracy fell, i.e. accuracy is its measure."
+  },
+  {
+   "id": 1,
+   "source": "Drift Detection",
+   "relation": "uses",
+   "target": "tiered monitoring pipeline",
+   "verdict": "co_mention",
+   "reason": "Article covers drift detection and how to build pipeline; no use asserted."
+  },
+  {
+   "id": 2,
+   "source": "gated retraining trigger",
+   "relation": "part_of",
+   "target": "tiered monitoring pipeline",
+   "verdict": "supported",
+   "reason": "Pipeline explicitly includes gated retraining trigger as component."
+  },
+  {
+   "id": 3,
+   "source": "binary yes/no",
+   "relation": "contrasts_with",
+   "target": "severity scale",
+   "verdict": "supported",
+   "reason": "\"rather than\" sets binary yes/no against severity scale."
+  },
+  {
+   "id": 4,
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "KS",
+   "verdict": "supported",
+   "reason": "PSI and KS are set as alternatives for binned vs continuous features."
+  },
+  {
+   "id": 5,
+   "source": "Covariate Drift",
+   "relation": "contrasts_with",
+   "target": "concept drift",
+   "verdict": "supported",
+   "reason": "Two drift types defined as distinct changes, set against each other."
+  },
+  {
+   "id": 6,
+   "source": "concept drift",
+   "relation": "contrasts_with",
+   "target": "prediction drift",
+   "verdict": "supported",
+   "reason": "Concept and prediction drift defined as distinct shifts."
+  },
+  {
+   "id": 7,
+   "source": "Covariate Drift",
+   "relation": "contrasts_with",
+   "target": "prediction drift",
+   "verdict": "co_mention",
+   "reason": "Both defined but not directly contrasted; concept drift intervenes."
+  },
+  {
+   "id": 8,
+   "source": "tiered alerts",
+   "relation": "measured_by",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "Tiered alert levels are defined by PSI thresholds."
+  },
+  {
+   "id": 9,
+   "source": "retraining job",
+   "relation": "evaluated_on",
+   "target": "holdout set",
+   "verdict": "supported",
+   "reason": "Retraining job is validated on a recent holdout set."
+  }
+ ]
+}

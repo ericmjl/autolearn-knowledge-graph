@@ -1,0 +1,97 @@
+{
+ "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "17a4ce19d6e3098f",
+ "extracted_at": "2026-12-11T15:21:02-05:00",
+ "prompt_tokens": 1463,
+ "completion_tokens": 3480,
+ "reasoning_tokens": 2855,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 76.4,
+ "completion_tokens_all": 3480,
+ "entities": [
+  {
+   "name": "Drift alarm fatigue",
+   "type": "Concept",
+   "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue"
+  },
+  {
+   "name": "Severity-tiered alerts",
+   "type": "Concept",
+   "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue"
+  },
+  {
+   "name": "Multi-window confirmation",
+   "type": "Concept",
+   "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue"
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "PSI carries the binned or categorical features"
+  },
+  {
+   "name": "KS test",
+   "type": "Metric",
+   "quote": "the KS test carries the continuous features with higher sensitivity to location shifts"
+  },
+  {
+   "name": "KL divergence",
+   "type": "Metric",
+   "quote": "KL divergence stays for directionality when the sign of change matters"
+  },
+  {
+   "name": "Binary yes/no drift",
+   "type": "Concept",
+   "quote": "Binary yes/no drift is the mistake named in the new drift source"
+  },
+  {
+   "name": "Recent-holdout validation",
+   "type": "Concept",
+   "quote": "Only CRITICAL plus two or more consecutive windows plus a recent-holdout validation releases the retraining job"
+  },
+  {
+   "name": "Retraining job",
+   "type": "Concept",
+   "quote": "Only CRITICAL plus two or more consecutive windows plus a recent-holdout validation releases the retraining job"
+  }
+ ],
+ "relations": [
+  {
+   "source": "KS test",
+   "relation": "contrasts_with",
+   "target": "KL divergence",
+   "quote": "the KS test carries the continuous features with higher sensitivity to location shifts, and KL divergence stays for directionality when the sign of change matters",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets KS test and KL divergence against each other for different roles."
+  },
+  {
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "KS test",
+   "quote": "PSI carries the binned or categorical features, the KS test carries the continuous features with higher sensitivity to location shifts",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts PSI (binned/categorical) with KS test (continuous)."
+  },
+  {
+   "source": "Retraining job",
+   "relation": "depends_on",
+   "target": "Recent-holdout validation",
+   "quote": "Only CRITICAL plus two or more consecutive windows plus a recent-holdout validation releases the retraining job",
+   "verifier": "supported",
+   "verifier_reason": "Retraining job is released only with recent-holdout validation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}
