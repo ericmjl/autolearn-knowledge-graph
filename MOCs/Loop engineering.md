@@ -236,6 +236,7 @@
 - [[long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance|Long-horizon fleets need message-level semantic audit, not protocol compliance]]
 - [[calibrated-and-floors-keep-harness-gains-above-noise|Calibrated σ and τ floors keep harness gains above noise]]
 - [[change-manifests-turn-harness-edits-into-verifiable-hypotheses|Change manifests turn harness edits into verifiable hypotheses]]
+- [[long-running-agents-need-a-credential-lifecycle-of-their-own|Long-running agents need a credential lifecycle of their own]]
 
 ## Open questions
 

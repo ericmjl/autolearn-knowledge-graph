@@ -25033,6 +25033,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires.md"
+    },
+    {
+      "id": "raw-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "type": "RawArticle",
+      "label": "Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+      "title": "Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+      "url": "https://tianpan.co/blog/2026-04-23-oauth-tokens-expire-mid-task-long-running-agents",
+      "hash_sha256": "455c130dbecdc0f9",
+      "fetched_at": "2026-12-11T05:01:59Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan.md",
+      "created_at": "2026-12-11T05:15:24Z"
+    },
+    {
+      "id": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "type": "SourceNote",
+      "label": "Notes on: Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+      "title": "Notes on: Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+      "raw": "your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "url": "https://tianpan.co/blog/2026-04-23-oauth-tokens-expire-mid-task-long-running-agents",
+      "created_at": "2026-12-11T05:03:05Z",
+      "updated_at": "2026-12-11T05:03:05Z",
+      "path": "source-notes/notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan.md"
+    },
+    {
+      "id": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "type": "EvergreenNote",
+      "label": "Long-running agents need a credential lifecycle of their own",
+      "title": "Long-running agents need a credential lifecycle of their own",
+      "slug": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "inputs": [
+        "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+        "short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026-04-23-oauth-tokens-expire-mid-task-long-running-agents",
+        "https://blog.cloudflare.com/the-agent-access-model",
+        "https://workos.com/blog/agent-sandbox-egress-defaults",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-11T05:11:39Z",
+      "updated_at": "2026-12-11T05:11:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/long-running-agents-need-a-credential-lifecycle-of-their-own.md"
     }
   ],
   "edges": [
@@ -37156,6 +37205,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "target": "total-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -39314,6 +39391,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough",
       "target": "raw-your-llm-judge-s-secret-drift-why-80-agreement-isn-t-enough"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "raw-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
     },
     {
       "type": "SUMMARIZES",
@@ -43040,6 +43122,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "short-lived-task-scoped-credentials-beat-standing-keys-at-the-tool-boundary"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
       "target": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
     },
@@ -45760,29 +45852,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
-      "target": "output-tokens",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
-      "target": "total-tokens",
+      "source": "notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-need-a-credential-lifecycle-of-their-own",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -21,6 +21,7 @@
 - [[notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by|My Subagents Were Eating 48% of My Tokens. So I Gave Them Hard Budget Caps — Enforced by Hooks, Not Dashboards]]
 - [[notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering|Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering]]
 - [[notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets|AI Agent API Cost Horror Story 2026: How Runaway Agents Burn Token Budgets]]
+- [[notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan|Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co]]
 
 ## Notes
 

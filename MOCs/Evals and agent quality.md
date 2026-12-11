@@ -190,6 +190,7 @@
 - [[notes-on-detecting-safety-violations-across-many-agent-traces|Detecting Safety Violations Across Many Agent Traces]]
 - [[notes-on-rsi-ventures-the-resolution-hypothesis|RSI Ventures · The Resolution Hypothesis]]
 - [[notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey|LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey]]
+- [[notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan|Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co]]
 
 ## Notes
 
