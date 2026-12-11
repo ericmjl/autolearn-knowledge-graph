@@ -3023,6 +3023,13 @@
   "publication": "Khetwal",
   "date": "2026-02-10"
  },
+ "your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan": {
+  "title": "Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co",
+  "url": "https://tianpan.co/blog/2026-04-23-oauth-tokens-expire-mid-task-long-running-agents",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-23"
+ },
  "your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical": {
   "title": "Your Static Evals Are Lying to You: The LLM Production Drift Problem — Codexical",
   "url": "https://www.codexical.com/posts/2026-06-18-llm-production-drift-reference-dataset",
