@@ -193,6 +193,7 @@
 - [[notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan|Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co]]
 - [[notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests|Evaluating multi-turn agent conversations: From production issues to auto-generated tests]]
 - [[notes-on-managing-data-quality-for-llm-evals|Managing data quality for LLM evals]]
+- [[notes-on-how-to-build-and-maintain-an-agentic-evaluation|How to build and maintain an agentic evaluation]]
 
 ## Notes
 
@@ -405,6 +406,7 @@
 - [[cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change|Cross-vendor agreement and binary facts attribute judge change from dataset change]]
 - [[sparse-harness-evolution-gains-need-floors-and-rendered-context-audits|Sparse harness-evolution gains need floors and rendered-context audits]]
 - [[refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices|Refresh eval sets on the traffic cadence and retire the stale slices]]
+- [[agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components|Agentic evaluations decay through a lifecycle: refresh and keep open components]]
 
 ## Open questions
 

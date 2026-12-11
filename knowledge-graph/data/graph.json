@@ -25418,6 +25418,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices.md"
+    },
+    {
+      "id": "agent-harness",
+      "type": "Concept",
+      "label": "Agent Harness",
+      "created_at": "2026-12-11T12:16:28.118495Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-agent-harnesses-need-their-ebpf",
+        "notes-on-an-empty-prompt-is-not-a-blind-review",
+        "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+        "notes-on-demystifying-evals-for-ai-agents",
+        "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+        "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+        "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+        "notes-on-verifier-harness-co-evolution-for-training-free-self-improvement-on-open-ended-tasks"
+      ]
+    },
+    {
+      "id": "raw-how-to-build-and-maintain-an-agentic-evaluation",
+      "type": "RawArticle",
+      "label": "How to build and maintain an agentic evaluation",
+      "title": "How to build and maintain an agentic evaluation",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "hash_sha256": "c4d1ca50835658f2",
+      "fetched_at": "2026-12-11T12:01:56Z",
+      "fetch_status": "ok",
+      "domain": "huggingface.co",
+      "path": "raw/how-to-build-and-maintain-an-agentic-evaluation.md",
+      "created_at": "2026-12-11T12:16:28Z"
+    },
+    {
+      "id": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: How to build and maintain an agentic evaluation",
+      "title": "Notes on: How to build and maintain an agentic evaluation",
+      "raw": "how-to-build-and-maintain-an-agentic-evaluation",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "created_at": "2026-12-11T12:02:45Z",
+      "updated_at": "2026-12-11T12:02:45Z",
+      "path": "source-notes/notes-on-how-to-build-and-maintain-an-agentic-evaluation.md"
+    },
+    {
+      "id": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+      "type": "EvergreenNote",
+      "label": "Agentic evaluations decay through a lifecycle: refresh and keep open components",
+      "title": "Agentic evaluations decay through a lifecycle: refresh and keep open components",
+      "slug": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+      "inputs": [
+        "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+        "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
+      ],
+      "provenance_urls": [
+        "https://huggingface.co/blog/agentic-evals",
+        "https://arxiv.org/html/2602.16763v4",
+        "https://www.codexical.com/posts/2026-06-18-llm-production-drift-reference-dataset",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-11T12:12:52Z",
+      "updated_at": "2026-12-11T12:12:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components.md"
     }
   ],
   "edges": [
@@ -37856,6 +37925,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "ai-helps-juniors-on-familiar-work-slows-experienced-engineers",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "growing-capability-makes-proxy-rewards-less-reliable",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "simple-benchmark-scores-overstate-real-world-agent-reliability",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -38764,6 +38910,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-build-agent-evals-from-traces",
       "target": "raw-how-to-build-agent-evals-from-traces"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+      "target": "raw-how-to-build-and-maintain-an-agentic-evaluation"
     },
     {
       "type": "SUMMARIZES",
@@ -40824,6 +40975,16 @@
       "type": "SYNTHESIZES",
       "source": "agentic-coding-expands-what-s-buildable-but-atrophies-skills",
       "target": "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+      "target": "notes-on-how-to-build-and-maintain-an-agentic-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
+      "target": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
     },
     {
       "type": "SYNTHESIZES",
@@ -46565,77 +46726,63 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-benchmarks-are-surprisingly-compaction-friendly",
-      "target": "benchmark-scores",
+      "source": "notes-on-agent-harnesses-need-their-ebpf",
+      "target": "agent-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
-      "target": "benchmark-scores",
+      "source": "notes-on-an-empty-prompt-is-not-a-blind-review",
+      "target": "agent-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "source": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-demystifying-evals-for-ai-agents",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
       "target": "overfitting",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-managing-data-quality-for-llm-evals",
-      "target": "benchmark-scores",
+      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+      "target": "agent-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-managing-data-quality-for-llm-evals",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "ai-helps-juniors-on-familiar-work-slows-experienced-engineers",
-      "target": "benchmark-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
-      "target": "benchmark-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "growing-capability-makes-proxy-rewards-less-reliable",
-      "target": "benchmark-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
-      "target": "benchmark-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "simple-benchmark-scores-overstate-real-world-agent-reliability",
-      "target": "benchmark-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "stratified-search-plus-proposer-hidden-selection-tasks-keep-harness-evolution-honest",
+      "source": "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
       "target": "benchmark-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
