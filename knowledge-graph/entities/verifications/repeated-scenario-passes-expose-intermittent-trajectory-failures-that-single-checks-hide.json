@@ -1,0 +1,22 @@
+{
+ "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 848,
+ "completion_tokens": 170,
+ "reasoning_tokens": 117,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.5,
+ "completion_tokens_all": 170,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "repeated scenario passes",
+   "relation": "improves_on",
+   "target": "single checks",
+   "verdict": "supported",
+   "reason": "Quote says repeated passes expose failures that single checks hide, showing they do better."
+  }
+ ]
+}

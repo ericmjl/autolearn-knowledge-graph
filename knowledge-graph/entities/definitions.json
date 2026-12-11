@@ -829,6 +829,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states judge calibration arithmetic: 50 stratified traces for balanced binary criteria, 200 to 400 for a 6 percent minority class."
   },
+  "60-40-split": {
+   "evidence_quote": "STS2 follows the same 60/40 split",
+   "generated_at": "2026-12-11T04:42:55-05:00",
+   "input_hash": "f0fd4042b9a97bab",
+   "model": "inkling-2-mini",
+   "name": "60/40 split",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "The 60/40 split is a seed allocation in which 60% of seeds are used for development and 40% are held out for final evaluation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage implies 3 development seeds and 2 held-out seeds, i.e. 60/40 split."
+  },
   "67-cost-swing": {
    "evidence_quote": "the benchmark's 67% cost swing across five runs",
    "generated_at": "2026-12-04T13:29:28-05:00",
@@ -996,6 +1011,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage states 91.49% of visible resolutions still required an explicit human correction."
+  },
+  "95-ci": {
+   "evidence_quote": "95% CI [1.60, 8.67]",
+   "generated_at": "2026-12-11T04:42:55-05:00",
+   "input_hash": "91dab1935934c6f2",
+   "model": "inkling-2-mini",
+   "name": "95% CI",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "A 95% CI is a confidence interval used to report the range of confirmed gains.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports confirmed gains with 95% CI ranges."
   },
   "a2-naive-control": {
    "evidence_quote": "the compute-budgeted A2' naive control",
@@ -7487,6 +7517,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage says balanced prompt edits are scored by Scott's π with paired bootstrap intervals and a separate uncurated validation split."
   },
+  "balatro": {
+   "evidence_quote": "Balatro mean capped final-round progress 16.83 to 20.00",
+   "generated_at": "2026-12-11T04:41:48-05:00",
+   "input_hash": "f0761b9124e2ad44",
+   "model": "inkling-2-mini",
+   "name": "Balatro",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "Balatro is a long-horizon, sparse-feedback task used to measure held-out harness-evolution gains, reported as mean capped final-round progress.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Balatro as a long-horizon, sparse-feedback task used to measure held-out harness-evolution gains, reported as mean capped final-round progress."
+  },
   "balrog": {
    "generated_at": "2026-12-06T18:23:00-05:00",
    "input_hash": "bf314649c3caa35b",
@@ -7557,6 +7603,20 @@
    ],
    "text": "",
    "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "base-harnesses": {
+   "generated_at": "2026-12-11T04:43:17-05:00",
+   "input_hash": "f7b5c9ad06942cc3",
+   "model": "inkling-2-mini",
+   "name": "base harnesses",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "",
+   "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -13494,20 +13554,21 @@
   },
   "closed-loop": {
    "evidence_quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
-   "generated_at": "2026-12-10T21:47:55-05:00",
-   "input_hash": "f5d0b6d915e9c170",
+   "generated_at": "2026-12-11T04:41:48-05:00",
+   "input_hash": "937475f92a99f9db",
    "model": "inkling-2-mini",
    "name": "Closed loop",
    "prompt_version": "d4",
    "source_notes": [
     "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
     "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
     "per-agent-calibration-not-static-thresholds-tunes-guardrails-in-production"
    ],
-   "text": "Closed loop is a feedback cycle in which an agent or harness is evaluated, diagnosed, modified, verified and rolled back, turning edits into falsifiable claims; in guardrails it also measures false blocks and false allows against real behavior.",
+   "text": "Closed loop is a recurring cycle of evaluate, diagnose, modify, verify, and rollback that turns every edit into a falsifiable claim; in production trajectory evaluation it appears as observe, cluster, annotate, generate, test.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state the closed loop is evaluate, diagnose, modify, verify, rollback, turning edits into falsifiable claims, and in guardrails measures false blocks/allows."
+   "verifier_reason": "Passages state the closed loop as evaluate, diagnose, modify, verify, rollback turning edits into falsifiable claims, and production trajectory evaluation as Observe, Cluster, Annotate, Generate, Test."
   },
   "closed-loop-mitigation": {
    "evidence_quote": "EST triggers closed-loop mitigation (format penalty, judge randomization, data filtering) that cuts RL hacking by 54.6% and lifts the LLM human win-rate by 8.3 points",
@@ -15134,6 +15195,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage frames the wiki as a compounding artifact with cross-references, lint, confidence, reinforcement/decay, supersession, and retention decay."
+  },
+  "compounding-error-shape": {
+   "evidence_quote": "A turn 2 misunderstanding can corrupt the state, a bad tool call at turn 4, and a confidently wrong answer at turn 8, and no individual step flags the error.",
+   "generated_at": "2026-12-11T04:43:17-05:00",
+   "input_hash": "7674e7c695d29c48",
+   "model": "inkling-2-mini",
+   "name": "compounding error shape",
+   "prompt_version": "d4",
+   "source_notes": [
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "A compounding error shape is a failure pattern in which errors at different turns corrupt state and lead to a wrong final answer, with no individual step flagging the error.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes errors across turns corrupting state and yielding a confidently wrong final answer with no individual step flagging it."
   },
   "compounding-errors": {
    "candidate": "Compounding errors are the errors noted for autonomous agents and redundant multi-agent systems, which demand sandboxed testing and guardrails.",
@@ -17468,6 +17544,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage ties budget B to affordable independent optimizer runs and states the controlled search budget excludes final scorecard evaluation."
+  },
+  "conversation-coherence": {
+   "evidence_quote": "conversation coherence asks whether it held constraints and understanding across turns",
+   "generated_at": "2026-12-11T04:43:17-05:00",
+   "input_hash": "6c7dc86c2e71ec20",
+   "model": "inkling-2-mini",
+   "name": "conversation coherence",
+   "prompt_version": "d4",
+   "source_notes": [
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "Conversation coherence is a metric that asks whether an agent held constraints and understanding across turns.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines conversation coherence as asking whether the agent held constraints and understanding across turns."
   },
   "conversation-history": {
    "evidence_quote": "FaithfulnessEvaluator that scores the most recent agent turn against the full conversation history",
@@ -21241,6 +21332,37 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage ties Delta_test >= 0 on held-out tasks to gated promotions and notes strictly positive values, implying improvement over non-regression."
+  },
+  "demoevolve": {
+   "evidence_quote": "DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback",
+   "generated_at": "2026-12-11T04:42:32-05:00",
+   "input_hash": "4d19b86919c1713c",
+   "model": "inkling-2-mini",
+   "name": "DemoEvolve",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "DemoEvolve is a paper on demonstration-guided harness evolution under sparse feedback.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passages identify DemoEvolve as a paper titled Demonstration-Guided Harness Evolution under Sparse Feedback."
+  },
+  "demonstration-guided-evolution": {
+   "evidence_quote": "human trajectories collected in the same observation-action format as agent rollouts to give the coding proposer aligned state-action-outcome evidence",
+   "generated_at": "2026-12-11T04:43:17-05:00",
+   "input_hash": "9acaf551fa8c3f6e",
+   "model": "inkling-2-mini",
+   "name": "demonstration-guided evolution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Demonstration-guided evolution is a method that uses human trajectories in the same observation-action format as agent rollouts to give a coding proposer aligned state-action-outcome evidence.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states human trajectories in the same observation-action format as agent rollouts give the coding proposer aligned state-action-outcome evidence."
   },
   "demotion-to-human-review": {
    "evidence_quote": "treat a trip of the gate as a demotion to human review rather than an error",
@@ -25123,6 +25245,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe Epi-Scale as a synthetic stress test of 2,250 adversarial records used to compare CDD and Standard RAG on controlled-conflict robustness."
   },
+  "episode-level-and-segment-level-summary-baselines": {
+   "candidate": "Episode-level and segment-level summary baselines are summary-based baselines built from nine demonstrations and 3,080 decisions; they match or underperform the base harness on held-out seeds.",
+   "evidence_quote": "Episode-level and segment-level summary baselines (nine demonstrations, 3,080 decisions) match or underperform the base harness on held-out seeds",
+   "generated_at": "2026-12-11T04:43:36-05:00",
+   "input_hash": "a84b07e8306d5133",
+   "model": "inkling-2-mini",
+   "name": "Episode-level and segment-level summary baselines",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports performance results and counts, not what the baselines are or do."
+  },
   "episodic-memory-consolidation": {
    "evidence_quote": "Episodic memory consolidation periodically compresses what the system remembers",
    "generated_at": "2026-12-05T07:35:03-05:00",
@@ -25335,6 +25473,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage lists errors alongside call counts, tokens, and verifier-checked outcomes on held-out tasks."
+  },
+  "errors-compound-across-turns": {
+   "evidence_quote": "Errors compound silently across turns. A misunderstanding at turn 2 can corrupt the context, produce a bad tool call at turn 4, and yield a confidently incorrect final answer at turn 8, with no individual step flagging an error.",
+   "generated_at": "2026-12-11T04:43:36-05:00",
+   "input_hash": "7d43a31edd7698e2",
+   "model": "inkling-2-mini",
+   "name": "errors compound across turns",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+   ],
+   "text": "Errors compound across turns is the failure mode where an early misunderstanding silently corrupts context, produces a bad tool call later, and yields a confidently incorrect final answer with no individual step flagging an error.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes the failure mode: misunderstanding corrupts context, bad tool call, confidently wrong final answer, no step flags error."
   },
   "errors-compound-in-long-running-agents": {
    "evidence_quote": "Agents maintain state across many tool calls and minor failures can be catastrophic",
@@ -28882,6 +29035,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage explicitly defines it as judging only what the end result produced, regardless of path."
   },
+  "final-output-only-evaluation": {
+   "evidence_quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals.",
+   "generated_at": "2026-12-11T04:43:36-05:00",
+   "input_hash": "76dbe68be44600b3",
+   "model": "inkling-2-mini",
+   "name": "final-output-only evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+   ],
+   "text": "Final-output-only evaluation is an evaluation approach that checks only final-output quality; it passes 20-40% more test cases than full trajectory evaluation reveals.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage supports it as an approach evaluating only final-output quality, with the 20-40% comparison also stated."
+  },
   "final-scorecard-evaluation": {
    "generated_at": "2026-12-04T23:34:11-05:00",
    "input_hash": "b1fc7fdeb8184ae8",
@@ -31555,6 +31723,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage defines full-adapter output contract as runner exporting patch from repo state."
   },
+  "full-conversation-trace": {
+   "evidence_quote": "Evaluating context maintenance across 12 turns requires the full conversation trace: intermediate tool calls, internal reasoning steps, and state at each turn.",
+   "generated_at": "2026-12-11T04:43:36-05:00",
+   "input_hash": "e01cbae754a0f8fc",
+   "model": "inkling-2-mini",
+   "name": "full conversation trace",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+   ],
+   "text": "A full conversation trace is the complete record needed to evaluate context maintenance across turns, including intermediate tool calls, internal reasoning steps, and state at each turn.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is required for evaluating context maintenance and lists its contents."
+  },
   "full-conversational-history": {
    "generated_at": "2026-12-06T01:25:14-05:00",
    "input_hash": "0c42d3843b59aa78",
@@ -31780,6 +31963,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage recommends scoring the full trajectory across grounding/context use, UX quality, and security/safety; agent steps implied."
+  },
+  "full-trajectory-evaluation": {
+   "evidence_quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals.",
+   "generated_at": "2026-12-11T04:44:16-05:00",
+   "input_hash": "2c82f88263e9ac03",
+   "model": "inkling-2-mini",
+   "name": "full trajectory evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+   ],
+   "text": "Full trajectory evaluation is an evaluation method that reveals errors compounding silently across turns, showing fewer passing test cases than final-output-only evaluation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it reveals errors compounding silently across turns and shows fewer passing test cases than final-output-only evaluation."
   },
   "full-turn-evals": {
    "evidence_quote": "Full-turn evals must grade response, trajectory, and state changes, not just say-things.",
@@ -32714,18 +32912,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gepa": {
-   "generated_at": "2026-12-05T03:24:57-05:00",
-   "input_hash": "e9b1bf377daedd0f",
+   "evidence_quote": "auto-generate eval cases from the annotations (GEPA)",
+   "generated_at": "2026-12-11T04:42:32-05:00",
+   "input_hash": "4823987462dbaa50",
    "model": "inkling-2-mini",
    "name": "GEPA",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
     "notes-on-guard-stabilizing-recursive-self-improvement-with-regret-guidance"
    ],
-   "text": "",
+   "text": "GEPA is a method that auto-generates eval cases from annotations.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly says GEPA auto-generates eval cases from annotations."
   },
   "get_access_token": {
    "evidence_quote": "exposes a get_access_token(principal, scopes) primitive with proactive rotation and the concurrent-refresh lock",
@@ -33262,6 +33462,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage says supervisor pattern keeps independent scratchpads and appends only final responses to a global scratchpad."
+  },
+  "goal-completion-rate": {
+   "evidence_quote": "Goal completion rate asks whether the agent accomplished the user's original intent by the end",
+   "generated_at": "2026-12-11T04:42:32-05:00",
+   "input_hash": "19b85b3c6a4596cd",
+   "model": "inkling-2-mini",
+   "name": "goal completion rate",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "Goal completion rate is a trajectory-level metric that asks whether the agent accomplished the user's original intent by the end.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it is a trajectory-level metric asking whether the agent accomplished the user's original intent by the end."
   },
   "goal-drift": {
    "evidence_quote": "goal drift gets a periodic re-read of the goal and plan with an explicit alignment check",
@@ -36465,6 +36681,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state it stays outside the loop as a post-selection gate/final audit, not guiding adaptation in the loop."
   },
+  "held-out-panel": {
+   "evidence_quote": "one rollout per development seed during search, three independent rollouts on every seed for final evaluation",
+   "generated_at": "2026-12-11T04:44:16-05:00",
+   "input_hash": "25a40ae2ab04758f",
+   "model": "inkling-2-mini",
+   "name": "held-out panel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "A held-out panel is the evaluation setup paired with the audit: one rollout per development seed during search and three independent rollouts on every seed for final evaluation.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as the setup paired with the audit: one rollout per development seed during search, three independent rollouts per seed for final evaluation."
+  },
   "held-out-partition": {
    "evidence_quote": "a held-out partition that gates deployment",
    "generated_at": "2026-12-04T14:36:37-05:00",
@@ -36508,6 +36739,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage directly states it moves from driver of adaptation to post-selection check with dense traces steering."
+  },
+  "held-out-seeds": {
+   "evidence_quote": "The protocol reserves held-out seeds and multi-rollout final evaluation.",
+   "generated_at": "2026-12-11T04:44:16-05:00",
+   "input_hash": "49d5f20f2f532764",
+   "model": "inkling-2-mini",
+   "name": "held-out seeds",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Held-out seeds are reserved seeds used with multi-rollout final evaluation after development-seed search.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the protocol reserves held-out seeds and multi-rollout final evaluation after development-seed search."
   },
   "held-out-set": {
    "evidence_quote": "Harness evolution stays honest when the held-out set is never consulted during the loop",
@@ -38262,6 +38508,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage states human testing remains essential for hallucinations, system failures, and source-quality errors automation misses; manual review is a reasonable gloss."
   },
+  "human-trajectories": {
+   "evidence_quote": "The authors use human trajectories collected in the same observation-action format as agent rollouts",
+   "generated_at": "2026-12-11T04:44:16-05:00",
+   "input_hash": "92547221c12be907",
+   "model": "inkling-2-mini",
+   "name": "human trajectories",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Human trajectories are human-collected trajectories in the same observation-action format as agent rollouts, used to give the coding proposer aligned state-action-outcome evidence.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says human trajectories are collected in the same observation-action format as agent rollouts to give the coding proposer aligned state-action-outcome evidence."
+  },
   "human-versus-judge-agreement": {
    "evidence_quote": "human-versus-judge agreement over time",
    "generated_at": "2026-12-06T10:26:51-05:00",
@@ -39577,6 +39838,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes adversarial content reaching the model, being interpreted as instruction, and causing outbound data exfiltration."
   },
+  "inert-edit": {
+   "evidence_quote": "an inert edit can be selected when sparse rewards and low-sample search make an inactive candidate look better",
+   "generated_at": "2026-12-11T04:44:43-05:00",
+   "input_hash": "ce63ad75939d9f22",
+   "model": "inkling-2-mini",
+   "name": "inert edit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "An inert edit is an inactive candidate edit that can be selected when sparse rewards and low-sample search make it look better.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines an inert edit as an inactive candidate selected when sparse rewards and low-sample search make it look better."
+  },
   "inf-orm": {
    "generated_at": "2026-12-05T22:28:54-05:00",
    "input_hash": "8be041a24176db3f",
@@ -40338,6 +40614,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage directly states the technique: agent queries external sources each step, helping induce/track/recover action plans and reducing hallucination and error propagation."
+  },
+  "intermittent-trajectory-failures": {
+   "evidence_quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
+   "generated_at": "2026-12-11T04:44:43-05:00",
+   "input_hash": "b24be5e5f30d774f",
+   "model": "inkling-2-mini",
+   "name": "intermittent trajectory failures",
+   "prompt_version": "d4",
+   "source_notes": [
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "Intermittent trajectory failures are failures in trajectories that repeated scenario passes expose but single checks hide.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states repeated scenario passes expose intermittent trajectory failures that single checks hide."
   },
   "intern-test": {
    "evidence_quote": "could an intern use this given nothing but what the model is given?",
@@ -43156,6 +43447,22 @@
    "type": "Paper",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "latitude": {
+   "evidence_quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation",
+   "generated_at": "2026-12-11T04:42:32-05:00",
+   "input_hash": "975cb2b82a8fda56",
+   "model": "inkling-2-mini",
+   "name": "Latitude",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "Latitude is an organization whose source argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation.",
+   "type": "Organization",
+   "verdict": "supported",
+   "verifier_reason": "Passage says Latitude argues multi-turn agent evaluation is categorically different from single-turn LLM evaluation."
   },
   "lats": {
    "candidate": "LATS is a tree-search agent that scored 88.0% on the HumanEval coding benchmark at a total cost of $134.50 per run.",
@@ -47686,6 +47993,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "mean-capped-final-round-progress": {
+   "evidence_quote": "mean capped final-round progress from 16.83 to 20.00 in Balatro",
+   "generated_at": "2026-12-11T04:44:43-05:00",
+   "input_hash": "a5b5e609cfa112d9",
+   "model": "inkling-2-mini",
+   "name": "mean capped final-round progress",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Mean capped final-round progress is a metric for final-round progress in Balatro.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses it as the Balatro measure improved from 16.83 to 20.00."
+  },
   "mean-cutoff": {
    "evidence_quote": "replaces the mean cutoff that oscillates inside normal disagreement",
    "generated_at": "2026-12-06T01:25:40-05:00",
@@ -47744,6 +48066,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states verbatim that a mean-field theorem predicts peer count k and rounds τ enter debate dynamics only through kτ."
+  },
+  "mean-floor-reached": {
+   "evidence_quote": "mean floor reached from 18.17 to 28.83 in Slay the Spire 2",
+   "generated_at": "2026-12-11T04:44:43-05:00",
+   "input_hash": "d1596301424dab1e",
+   "model": "inkling-2-mini",
+   "name": "mean floor reached",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Mean floor reached is a metric for floors reached in Slay the Spire 2.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage uses it as the Slay the Spire 2 measure improved from 18.17 to 28.83."
   },
   "mean-held-out-lift": {
    "evidence_quote": "mean held-out lifts of 14.2, 14.9, and 10.1 percentage points",
@@ -48350,9 +48687,9 @@
    "verifier_reason": "Passages define the meta-evolver as rewriting the evolver's strategy under a frozen outer anchor."
   },
   "meta-harness": {
-   "evidence_quote": "Meta-Harness, by Yoonho Lee et al., optimizes the full coding harness",
-   "generated_at": "2026-12-05T10:23:03-05:00",
-   "input_hash": "b4fa0354ace7093c",
+   "evidence_quote": "Meta-Harness optimizes harness code, not prompts.",
+   "generated_at": "2026-12-11T04:41:48-05:00",
+   "input_hash": "8c07afd558fd9d04",
    "model": "inkling-2-mini",
    "name": "Meta-Harness",
    "prompt_version": "d4",
@@ -48360,14 +48697,14 @@
     "a-held-out-partition-inside-the-benchmark-hides-harness-overfitting",
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop",
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
     "notes-on-harness-engineering-for-self-improvement",
-    "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
-    "notes-on-rrsi-regularized-recursive-self-improvement-of-agent-harnesses"
+    "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses"
    ],
-   "text": "Meta-Harness is a method that optimizes the full coding harness, giving a proposer a filesystem of source, scores, and execution traces and running online evolution over harness candidates.",
+   "text": "Meta-Harness is a method that optimizes the full coding harness, including system prompts, tool definitions, completion-checking logic, and context management, by giving a proposer a filesystem of source, scores, and execution traces for prior candidates.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Meta-Harness optimizing the full coding harness, with a proposer given a filesystem of source, scores, and traces, running online evolution."
+   "verifier_reason": "Passages explicitly state Meta-Harness optimizes the full coding harness (prompts, tools, completion-checking, context management) via a proposer given a filesystem of source, scores, and execution traces."
   },
   "meta-judge": {
    "generated_at": "2026-12-10T08:49:06-05:00",
@@ -51029,6 +51366,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes 5- or 7-point scales with effort on adjacent-rating boundaries, reducing throughput and consistency."
   },
+  "multi-rollout-final-evaluation": {
+   "evidence_quote": "then three independent rollouts on all five seeds for final evaluation",
+   "generated_at": "2026-12-11T04:45:11-05:00",
+   "input_hash": "c51e029baab7fe48",
+   "model": "inkling-2-mini",
+   "name": "multi-rollout final evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Multi-rollout final evaluation is the final evaluation step in a harness-search protocol that runs multiple independent rollouts across held-out and development seeds.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes final evaluation with independent rollouts across development and held-out seeds in a harness-search protocol."
+  },
   "multi-signal-eval-system": {
    "evidence_quote": "A multi-signal eval system is a maintained property of evaluation infrastructure, not of the model or the prompt.",
    "generated_at": "2026-12-07T06:19:49-05:00",
@@ -51072,6 +51424,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "multi-turn-agent-evaluation": {
+   "evidence_quote": "multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns",
+   "generated_at": "2026-12-11T04:45:11-05:00",
+   "input_hash": "e14973f2005fe352",
+   "model": "inkling-2-mini",
+   "name": "multi-turn agent evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+   ],
+   "text": "Multi-turn agent evaluation is the evaluation of agent conversations across turns, where errors compound and an early misparse can corrupt later context.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says it evaluates agent conversations across turns, with compounding errors and early misparse corrupting later context."
   },
   "multi-turn-drift": {
    "generated_at": "2026-12-04T15:12:59-05:00",
@@ -52415,6 +52782,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages compare compaction strategies against the no-summarization baseline across benchmarks, indicating it is a comparison baseline for evaluation."
+  },
+  "noise-calibrated-floor": {
+   "evidence_quote": "a noise-calibrated floor that says the score is real",
+   "generated_at": "2026-12-11T04:45:11-05:00",
+   "input_hash": "10dcdf0822c8b13b",
+   "model": "inkling-2-mini",
+   "name": "noise-calibrated floor",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "A noise-calibrated floor is a gate that checks whether a harness score is real before a sparse-feedback harness gain counts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as a gate confirming the harness score is real before a sparse-feedback gain counts."
   },
   "noise-floor": {
    "evidence_quote": "Run the detector on two random splits of the golden set to get the noise floor",
@@ -65054,6 +65436,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says trajectory mode reads recorded agent runs and flags more major tasks while exposing environment drift."
   },
+  "recovery": {
+   "evidence_quote": "recovery asks whether the agent updated when the user clarified",
+   "generated_at": "2026-12-11T04:45:11-05:00",
+   "input_hash": "5ce38e729d3e9cf8",
+   "model": "inkling-2-mini",
+   "name": "recovery",
+   "prompt_version": "d4",
+   "source_notes": [
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "Recovery is a trajectory metric that asks whether the agent updated when the user clarified.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage states recovery asks whether the agent updated when the user clarified, within trajectory metrics."
+  },
   "recovery-path": {
    "evidence_quote": "Abstention needs a recovery path.",
    "generated_at": "2026-12-05T09:34:22-05:00",
@@ -66155,6 +66552,36 @@
    "verdict": "supported",
    "verifier_reason": "Passages define it as a budgeted reliable-lift estimator: 5th-percentile selected held-out lift over repeated uses."
   },
+  "rendered-context-audit": {
+   "evidence_quote": "a rendered-context audit that says the edit fired",
+   "generated_at": "2026-12-11T04:45:40-05:00",
+   "input_hash": "bc858cc5e488a078",
+   "model": "inkling-2-mini",
+   "name": "rendered-context audit",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "A rendered-context audit is a gate that checks whether the edit fired, alongside a noise-calibrated floor that says the score is real.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly calls it a gate that says the edit fired, alongside the noise-calibrated floor."
+  },
+  "rendered-execution-path": {
+   "evidence_quote": "audit the rendered execution path",
+   "generated_at": "2026-12-11T04:45:40-05:00",
+   "input_hash": "122357f12b044986",
+   "model": "inkling-2-mini",
+   "name": "rendered execution path",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "A rendered execution path is the path selected edits are audited against, to verify that the intended prompt block, hook output, memory entry, or tool schema is active at the decision states where it should apply.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says selected edits are audited at rendered-context/execution level to verify intended blocks/hooks/memory/schema are active at decision states."
+  },
   "repair-split": {
    "evidence_quote": "Runs whose final repair-split reliability falls below 0.5 are excluded as infrastructure failures",
    "generated_at": "2026-12-04T23:41:10-05:00",
@@ -66249,6 +66676,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe running cases/evaluations multiple times and aggregating results to stabilize unstable runs and make flips/decisions reliable."
+  },
+  "repeated-scenario-passes": {
+   "evidence_quote": "running the same starting scenario 20 or more times, scoring across the distribution of paths taken",
+   "generated_at": "2026-12-11T04:45:40-05:00",
+   "input_hash": "13ee20c5ea63a2ef",
+   "model": "inkling-2-mini",
+   "name": "repeated scenario passes",
+   "prompt_version": "d4",
+   "source_notes": [
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "Repeated scenario passes are running the same starting scenario many times and scoring across the distribution of paths taken, to expose intermittent agent failures that a single pass hides.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines it as running the same starting scenario repeatedly and scoring across path distribution to expose intermittent failures."
   },
   "repeated-words-replication-task": {
    "evidence_quote": "a synthetic repeated-words replication task",
@@ -68564,6 +69006,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages identify σ² as a variance component of the scored signal, alongside τ², defining the resolution floor/high-pass filter."
   },
+  "rollout-variance": {
+   "evidence_quote": "ordinary rollout variance makes its score appear better than the reference",
+   "generated_at": "2026-12-11T04:45:40-05:00",
+   "input_hash": "7b715f4652eb74ba",
+   "model": "inkling-2-mini",
+   "name": "rollout variance",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Rollout variance is the variation across rollouts that can make an inert edit's score appear better than the reference when only a few long rollouts are used per candidate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties ordinary rollout variance to an inert edit appearing better than the reference with few long rollouts per candidate."
+  },
   "roster-of-models": {
    "evidence_quote": "a specific roster of models",
    "generated_at": "2026-12-04T19:40:25-05:00",
@@ -70703,6 +71160,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly defines it as a 150-300 item set drawn from the actual task distribution, spanning every quality level, used to calibrate candidate judges."
   },
+  "seed-stratified-exact-permutation-tests": {
+   "evidence_quote": "seed-stratified exact permutation tests with Holm correction",
+   "generated_at": "2026-12-11T04:42:55-05:00",
+   "input_hash": "f2e8fce79fc8e57d",
+   "model": "inkling-2-mini",
+   "name": "seed-stratified exact permutation tests",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "Seed-stratified exact permutation tests are a statistical method used to confirm held-out gains, with Holm correction.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state these tests confirm held-out gains with Holm correction."
+  },
   "seeing-the-whole-elephant-a-benchmark-for-failure-attribution-in-llm-based-multi-agent-systems": {
    "generated_at": "2026-12-05T11:26:36-05:00",
    "input_hash": "dfe8d4250ee9d92f",
@@ -71110,6 +71583,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "self-generated-rollouts": {
+   "evidence_quote": "self-generated rollouts improve held-out performance in all six comparisons",
+   "generated_at": "2026-12-11T04:46:18-05:00",
+   "input_hash": "9dad3cf07ecc97ee",
+   "model": "inkling-2-mini",
+   "name": "self-generated rollouts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Self-generated rollouts are rollouts used in self-rollout evolution; they improve held-out performance.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage ties self-generated rollouts to self-rollout evolution and reports they improve held-out performance in all six comparisons."
+  },
   "self-harness": {
    "evidence_quote": "Self-Harness runs a propose-evaluate-accept loop",
    "generated_at": "2026-12-05T04:19:05-05:00",
@@ -71320,6 +71808,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages state self-reports are inaccurate and overoptimistic and overstate AI's effect on productivity."
+  },
+  "self-rollout-evolution": {
+   "evidence_quote": "Self-rollout evolution is sufficient when failures are locally attributable, but becomes unreliable in long-horizon settings where terminal rewards are sparse and high-variance",
+   "generated_at": "2026-12-11T04:46:18-05:00",
+   "input_hash": "c397378f8e1fab57",
+   "model": "inkling-2-mini",
+   "name": "Self-rollout evolution",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Self-rollout evolution is a method for evolving harnesses for frozen-model agents; it is sufficient when failures are locally attributable but unreliable in long-horizon settings with sparse, high-variance terminal rewards.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it evolves harnesses for frozen-model agents, sufficient with locally attributable failures, unreliable in long-horizon sparse high-variance terminal-reward settings."
   },
   "self-trust": {
    "generated_at": "2026-12-04T19:41:21-05:00",
@@ -73528,19 +74031,20 @@
   },
   "simulation": {
    "evidence_quote": "simulation is the only honest check of what emerges from the wiring",
-   "generated_at": "2026-12-05T23:27:38-05:00",
-   "input_hash": "62c554b395e7ffea",
+   "generated_at": "2026-12-11T04:41:48-05:00",
+   "input_hash": "c82739ea84e5a3fd",
    "model": "inkling-2-mini",
    "name": "simulation",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-multi-agent-simulation-how-to-test-complex-agentic-workflows-in-a-sandbox-before-they",
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
     "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates"
    ],
-   "text": "Simulation is the film of behavior over time, used to check what emerges from a swarm's wiring rather than only its parts.",
+   "text": "Simulation is the pre-deployment check of what emerges from an agent or swarm's wiring: synthetic users or seeded runs exercise behavior over time, exposing handoffs, shared state, non-deterministic planning, and adversarial paths that single checks miss.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define simulation as the film of behavior over time and the check of what emerges from a swarm's wiring."
+   "verifier_reason": "Passages describe simulation as pre-deployment check of what emerges from wiring, with synthetic users/seeded runs exercising behavior over time and exposing handoffs, shared state, non-deterministic planning, adversarial paths."
   },
   "simulator-assumptions": {
    "evidence_quote": "Simulator assumptions hide real-world failure modes.",
@@ -73698,6 +74202,20 @@
    ],
    "text": "",
    "type": "Metric",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "single-checks": {
+   "generated_at": "2026-12-11T04:46:18-05:00",
+   "input_hash": "9d072c161f832a6b",
+   "model": "inkling-2-mini",
+   "name": "single checks",
+   "prompt_version": "d4",
+   "source_notes": [
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "",
+   "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
@@ -74101,6 +74619,20 @@
    "verdict": "not_a_definition",
    "verifier_reason": "Definition mostly lists reported effects (AUROC gains, regressions, probability-quality and cross-track collapse) rather than what the method is."
   },
+  "single-turn-llm-evaluation": {
+   "generated_at": "2026-12-11T04:46:18-05:00",
+   "input_hash": "f5f18bc7334558b4",
+   "model": "inkling-2-mini",
+   "name": "single-turn LLM evaluation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "single-use-refresh-tokens": {
    "generated_at": "2026-12-11T02:49:44-05:00",
    "input_hash": "b593e910612bf5a8",
@@ -74283,6 +74815,22 @@
    "type": "Tool",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "slay-the-spire-2": {
+   "evidence_quote": "Slay the Spire 2 mean floor reached 18.17 to 28.83",
+   "generated_at": "2026-12-11T04:42:55-05:00",
+   "input_hash": "a9cdfdb5ecbfc88a",
+   "model": "inkling-2-mini",
+   "name": "Slay the Spire 2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "Slay the Spire 2 is a benchmark used to report held-out gains in harness evolution, measured as mean floor reached and floor gains.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages report Slay the Spire 2 held-out gains as mean floor reached and floor gains."
   },
   "slice-analysis": {
    "evidence_quote": "Slice analysis exposes drift that aggregate accuracy hides.",
@@ -74984,6 +75532,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says to pin source authentication and ingestion validation at the boundary, implying a boundary check."
   },
+  "source-level-diffs": {
+   "evidence_quote": "source-level diffs are insufficient",
+   "generated_at": "2026-12-11T04:47:04-05:00",
+   "input_hash": "8e9e9bf4d81ff02d",
+   "model": "inkling-2-mini",
+   "name": "Source-level diffs",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Source-level diffs are insufficient evidence that an edit is active; selected edits should be audited at the rendered-context or execution level.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states source-level diffs are insufficient and edits need rendered-context/execution audits."
+  },
   "span-tree": {
    "evidence_quote": "model the run as a span tree (workflow, agent, model, retrieval, tool, validation, policy, human-approval spans)",
    "generated_at": "2026-12-04T20:23:16-05:00",
@@ -75014,6 +75577,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passages define it as activating only trees with valid-output nodes, cutting LLM invocations while keeping highest accuracy."
+  },
+  "sparse-feedback-harness-search": {
+   "evidence_quote": "A sparse-feedback harness search can hand the winning slot to an inert edit",
+   "generated_at": "2026-12-11T04:47:04-05:00",
+   "input_hash": "d0ab0a433c552a89",
+   "model": "inkling-2-mini",
+   "name": "sparse-feedback harness search",
+   "prompt_version": "d4",
+   "source_notes": [
+    "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits"
+   ],
+   "text": "A sparse-feedback harness search can hand the winning slot to an inert edit, so a harness gain needs a noise-calibrated floor and a rendered-context audit before it counts.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states it can select an inert edit and requires a noise-calibrated floor plus rendered-context audit."
   },
   "spc": {
    "evidence_quote": "SPC on output-format conformance, tool-call success rate, mean trajectory length, and judge score distribution",
@@ -76723,6 +77301,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "step-efficiency": {
+   "evidence_quote": "step efficiency asks whether the actual path matched the optimal one or spun into loops",
+   "generated_at": "2026-12-11T04:47:04-05:00",
+   "input_hash": "d5d91e641506a141",
+   "model": "inkling-2-mini",
+   "name": "step efficiency",
+   "prompt_version": "d4",
+   "source_notes": [
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "Step efficiency is a metric that asks whether the actual path matched the optimal one or spun into loops.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage defines step efficiency as asking whether the actual path matched optimal or spun into loops."
+  },
   "step-level-metrics": {
    "evidence_quote": "Production monitoring tracks step-level metrics (tool call failures, retrieval degradation, reasoning errors)",
    "generated_at": "2026-12-07T05:24:40-05:00",
@@ -77630,6 +78223,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states per-call authorization leaves the sequence of individually permitted calls open to structuring attacks."
+  },
+  "sts2": {
+   "evidence_quote": "STS2 follows the same 60/40 split",
+   "generated_at": "2026-12-11T04:47:04-05:00",
+   "input_hash": "eefc7748144b6227",
+   "model": "inkling-2-mini",
+   "name": "STS2",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "STS2 is a dataset that follows the same 60/40 development/held-out seed split, with a low-sample development protocol.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage says STS2 follows the same 60/40 split and uses a low-sample development protocol."
   },
   "style-bias": {
    "candidate": "Style bias is the tendency of judges to score presentational style rather than substantive quality, awarding higher scores to markdown-formatted responses than to identical plain prose.",
@@ -79161,6 +79769,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "task-balanced-macro-reward": {
+   "evidence_quote": "with the task-balanced macro reward rising from 0.392 to 0.800",
+   "generated_at": "2026-12-11T04:47:46-05:00",
+   "input_hash": "912e725c1075f097",
+   "model": "inkling-2-mini",
+   "name": "task-balanced macro reward",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "Task-balanced macro reward is a metric reported for held-out performance in the TextArena Liar's Dice positive control.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage reports the metric rising in the TextArena Liar's Dice positive control alongside held-out performance."
+  },
   "task-completion-accuracy": {
    "evidence_quote": "Unchecked agent drift can lead to substantial reductions in task completion accuracy",
    "generated_at": "2026-12-04T20:23:36-05:00",
@@ -80266,6 +80889,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states text.format is an updated field whose latest explicitly set value is carried in a fresh configuration_update after automatic compaction."
+  },
+  "textarena-liar-s-dice": {
+   "evidence_quote": "In the TextArena Liar's Dice positive control, self-generated rollouts improve held-out performance in all six comparisons",
+   "generated_at": "2026-12-11T04:47:46-05:00",
+   "input_hash": "30e24ee42072d905",
+   "model": "inkling-2-mini",
+   "name": "TextArena Liar's Dice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback"
+   ],
+   "text": "TextArena Liar's Dice is a positive control used to evaluate self-generated rollouts.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage identifies it as a positive control where self-generated rollouts are evaluated via held-out performance."
   },
   "textworld": {
    "generated_at": "2026-12-06T18:24:10-05:00",
@@ -82044,6 +82682,21 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "tool-use-correctness": {
+   "evidence_quote": "tool-use correctness asks whether arguments, including data passed forward from prior turns, were constructed correctly",
+   "generated_at": "2026-12-11T04:47:46-05:00",
+   "input_hash": "5d0deb581eed16ac",
+   "model": "inkling-2-mini",
+   "name": "tool-use correctness",
+   "prompt_version": "d4",
+   "source_notes": [
+    "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide"
+   ],
+   "text": "Tool-use correctness is a metric that asks whether arguments, including data passed forward from prior turns, were constructed correctly.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly defines it as asking whether arguments, including data passed forward from prior turns, were constructed correctly."
+  },
   "tool-use-examples": {
    "evidence_quote": "sample calls that show usage patterns JSON schemas cannot express",
    "generated_at": "2026-12-06T01:23:28-05:00",
@@ -82919,6 +83572,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "trajectory-level-metrics": {
+   "evidence_quote": "Trajectory-level metrics go beyond final answer.",
+   "generated_at": "2026-12-11T04:47:46-05:00",
+   "input_hash": "cfd9e1f60df9bb14",
+   "model": "inkling-2-mini",
+   "name": "trajectory-level metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+   ],
+   "text": "Trajectory-level metrics go beyond final answer and catch multi-turn failures, including goal completion rate, conversation coherence, tool use correctness, recovery from misunderstandings, and step efficiency.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says they go beyond final answer and names the listed metrics that catch multi-turn failures."
   },
   "trajectory-mode": {
    "evidence_quote": "Trajectory mode, which reads recorded agent runs, flags 8.5% more major tasks than static mode and exposes environment drift that static inspection misses.",
@@ -87130,6 +87798,20 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "wei-et-al.-2023": {
+   "generated_at": "2026-12-11T04:48:36-05:00",
+   "input_hash": "a1b0d2ffcad4dfb9",
+   "model": "inkling-2-mini",
+   "name": "Wei et al., 2023",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests"
+   ],
+   "text": "",
+   "type": "Paper",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "weights-biases": {
    "generated_at": "2026-12-05T09:36:18-05:00",
    "input_hash": "b348fb62106ba533",
@@ -88508,5 +89190,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-11T02:50:22-05:00"
+ "updated_at": "2026-12-11T04:48:44-05:00"
 }

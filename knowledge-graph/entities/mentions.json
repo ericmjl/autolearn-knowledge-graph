@@ -33450,7 +33450,7 @@
   "type": "Paper",
   "quote": "Notes on: DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback",
   "id": "demoevolve",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33459,7 +33459,7 @@
   "type": "Method",
   "quote": "Self-rollout evolution is sufficient when failures are locally attributable, but becomes unreliable in long-horizon settings where terminal rewards are sparse and high-variance",
   "id": "self-rollout-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33468,7 +33468,7 @@
   "type": "Method",
   "quote": "demonstration-guided evolution produces the most consistent held-out gains",
   "id": "demonstration-guided-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33477,7 +33477,7 @@
   "type": "Concept",
   "quote": "The authors use human trajectories collected in the same observation-action format as agent rollouts",
   "id": "human-trajectories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33495,7 +33495,7 @@
   "type": "Dataset",
   "quote": "Balatro mean capped final-round progress 16.83 to 20.00",
   "id": "balatro",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33504,7 +33504,7 @@
   "type": "Dataset",
   "quote": "Slay the Spire 2 mean floor reached 18.17 to 28.83",
   "id": "slay-the-spire-2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33513,7 +33513,7 @@
   "type": "Method",
   "quote": "statistically confirmed by seed-stratified exact permutation tests with Holm correction",
   "id": "seed-stratified-exact-permutation-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33522,7 +33522,7 @@
   "type": "Method",
   "quote": "self-generated rollouts improve held-out performance in all six comparisons",
   "id": "self-generated-rollouts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33531,7 +33531,7 @@
   "type": "Method",
   "quote": "Episode-level and segment-level summary baselines (nine demonstrations, 3,080 decisions) match or underperform the base harness on held-out seeds",
   "id": "episode-level-and-segment-level-summary-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33540,7 +33540,7 @@
   "type": "Dataset",
   "quote": "In the TextArena Liar's Dice positive control, self-generated rollouts improve held-out performance in all six comparisons",
   "id": "textarena-liar-s-dice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33549,7 +33549,7 @@
   "type": "Metric",
   "quote": "with the task-balanced macro reward rising from 0.392 to 0.800",
   "id": "task-balanced-macro-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33558,7 +33558,7 @@
   "type": "Metric",
   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro",
   "id": "mean-capped-final-round-progress",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33567,7 +33567,7 @@
   "type": "Metric",
   "quote": "mean floor reached from 18.17 to 28.83 in Slay the Spire 2",
   "id": "mean-floor-reached",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33576,7 +33576,7 @@
   "type": "Method",
   "quote": "DemoEvolve improves mean capped final-round progress from 16.83 to 20.00 in Balatro (p_Holm = .023) and mean floor reached from 18.17 to 28.83 in Slay the Spire 2 (p_Holm < .001) over base harnesses",
   "id": "base-harnesses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33585,7 +33585,7 @@
   "type": "Dataset",
   "quote": "STS2 follows the same 60/40 split",
   "id": "sts2",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33594,7 +33594,7 @@
   "type": "Concept",
   "quote": "The protocol reserves held-out seeds and multi-rollout final evaluation.",
   "id": "held-out-seeds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33603,7 +33603,7 @@
   "type": "Concept",
   "quote": "The protocol reserves held-out seeds and multi-rollout final evaluation.",
   "id": "multi-rollout-final-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33612,7 +33612,7 @@
   "type": "Concept",
   "quote": "ordinary rollout variance makes its score appear better than the reference",
   "id": "rollout-variance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33621,7 +33621,7 @@
   "type": "Concept",
   "quote": "an inert edit can be selected",
   "id": "inert-edit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33630,7 +33630,7 @@
   "type": "Concept",
   "quote": "audit the rendered execution path",
   "id": "rendered-execution-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33639,7 +33639,7 @@
   "type": "Concept",
   "quote": "Source-level diffs are insufficient",
   "id": "source-level-diffs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demoevolve-demonstration-guided-harness-evolution-under-sparse-feedback",
@@ -33648,7 +33648,7 @@
   "type": "Concept",
   "quote": "STS2 follows the same 60/40 split",
   "id": "60-40-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-demystifying-evals-for-ai-agents",
@@ -36025,6 +36025,114 @@
   "quote": "dropped the judge score from 5.0 to 3.0 (40%)",
   "id": "judge-score",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "multi-turn agent evaluation",
+  "type": "Concept",
+  "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns",
+  "id": "multi-turn-agent-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "single-turn LLM evaluation",
+  "type": "Concept",
+  "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns",
+  "id": "single-turn-llm-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "errors compound across turns",
+  "type": "Concept",
+  "quote": "Errors compound silently across turns.",
+  "id": "errors-compound-across-turns",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "final-output-only evaluation",
+  "type": "Concept",
+  "quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals.",
+  "id": "final-output-only-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "full trajectory evaluation",
+  "type": "Concept",
+  "quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals.",
+  "id": "full-trajectory-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "Wei et al., 2023",
+  "type": "Paper",
+  "quote": "According to Wei et al., 2023, agents evaluated only on final-output quality pass 20-40% more test cases than full trajectory evaluation reveals.",
+  "id": "wei-et-al.-2023",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "GEPA",
+  "type": "Method",
+  "quote": "auto-generate eval cases from the annotations (GEPA)",
+  "id": "gepa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "closed loop",
+  "type": "Method",
+  "quote": "The article maps production trajectory evaluation onto a closed loop (Observe, Cluster, Annotate, Generate, Test)",
+  "id": "closed-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "trajectory-level metrics",
+  "type": "Concept",
+  "quote": "Trajectory-level metrics go beyond final answer.",
+  "id": "trajectory-level-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "goal completion rate",
+  "type": "Metric",
+  "quote": "The article names goal completion rate, conversation coherence, tool use correctness, recovery from misunderstandings, and step efficiency as the metrics that catch multi-turn failures.",
+  "id": "goal-completion-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "full conversation trace",
+  "type": "Concept",
+  "quote": "Evaluating context maintenance across 12 turns requires the full conversation trace: intermediate tool calls, internal reasoning steps, and state at each turn.",
+  "id": "full-conversation-trace",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+  "kind": "source-note",
+  "surface": "Latitude",
+  "type": "Organization",
+  "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation",
+  "id": "latitude",
+  "how": "new"
  },
  {
   "note": "notes-on-evaluation-drift",
@@ -73377,6 +73485,105 @@
   "how": "alias"
  },
  {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "repeated scenario passes",
+  "type": "Method",
+  "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
+  "id": "repeated-scenario-passes",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "single checks",
+  "type": "Concept",
+  "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
+  "id": "single-checks",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "intermittent trajectory failures",
+  "type": "Concept",
+  "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
+  "id": "intermittent-trajectory-failures",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "compounding error shape",
+  "type": "Concept",
+  "quote": "The compounding error shape explains why this has to happen before deployment.",
+  "id": "compounding-error-shape",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "Latitude",
+  "type": "Organization",
+  "quote": "In the Latitude source, a 10-step agent with 3 conditional branches has 2^3 = 8 possible execution paths",
+  "id": "latitude",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "Simulation",
+  "type": "Method",
+  "quote": "Simulation is the pre-deployment layer of this work: a synthetic LLM user follows a persona and a goal, responds dynamically, and forces the agent through adversarial paths",
+  "id": "simulation",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "Goal completion rate",
+  "type": "Metric",
+  "quote": "Goal completion rate asks whether the agent accomplished the user's original intent by the end",
+  "id": "goal-completion-rate",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "conversation coherence",
+  "type": "Metric",
+  "quote": "conversation coherence asks whether it held constraints and understanding across turns",
+  "id": "conversation-coherence",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "tool-use correctness",
+  "type": "Metric",
+  "quote": "tool-use correctness asks whether arguments, including data passed forward from prior turns, were constructed correctly",
+  "id": "tool-use-correctness",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "recovery",
+  "type": "Metric",
+  "quote": "recovery asks whether the agent updated when the user clarified",
+  "id": "recovery",
+  "how": "new"
+ },
+ {
+  "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+  "kind": "evergreen",
+  "surface": "step efficiency",
+  "type": "Metric",
+  "quote": "step efficiency asks whether the actual path matched the optimal one or spun into loops",
+  "id": "step-efficiency",
+  "how": "new"
+ },
+ {
   "note": "reporting-faithfulness-is-a-separate-measurable-score-that-benchmarks-ignore",
   "kind": "evergreen",
   "surface": "reporting faithfulness",
@@ -77082,7 +77289,7 @@
   "type": "Concept",
   "quote": "A sparse-feedback harness search can hand the winning slot to an inert edit, so a harness gain needs two gates before it counts",
   "id": "sparse-feedback-harness-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
@@ -77091,7 +77298,7 @@
   "type": "Concept",
   "quote": "a noise-calibrated floor that says the score is real, and a rendered-context audit that says the edit fired",
   "id": "noise-calibrated-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
@@ -77100,7 +77307,7 @@
   "type": "Concept",
   "quote": "a noise-calibrated floor that says the score is real, and a rendered-context audit that says the edit fired",
   "id": "rendered-context-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
@@ -77154,7 +77361,7 @@
   "type": "Metric",
   "quote": "Balatro +5.07 rounds, 95% CI [1.60, 8.67]",
   "id": "95-ci",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
@@ -77163,7 +77370,7 @@
   "type": "Concept",
   "quote": "The source's own protocol pairs the audit with a held-out panel: one rollout per development seed during search, three independent rollouts on every seed for final evaluation",
   "id": "held-out-panel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",

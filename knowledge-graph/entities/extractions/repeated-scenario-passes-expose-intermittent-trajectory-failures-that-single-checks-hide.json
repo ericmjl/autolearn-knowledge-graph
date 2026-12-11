@@ -1,0 +1,91 @@
+{
+ "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ee586d270a3bee6d",
+ "extracted_at": "2026-12-11T04:15:17-05:00",
+ "prompt_tokens": 1427,
+ "completion_tokens": 3724,
+ "reasoning_tokens": 3138,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.2,
+ "completion_tokens_all": 3724,
+ "entities": [
+  {
+   "name": "repeated scenario passes",
+   "type": "Method",
+   "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide"
+  },
+  {
+   "name": "single checks",
+   "type": "Concept",
+   "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide"
+  },
+  {
+   "name": "intermittent trajectory failures",
+   "type": "Concept",
+   "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide"
+  },
+  {
+   "name": "compounding error shape",
+   "type": "Concept",
+   "quote": "The compounding error shape explains why this has to happen before deployment."
+  },
+  {
+   "name": "Latitude",
+   "type": "Organization",
+   "quote": "In the Latitude source, a 10-step agent with 3 conditional branches has 2^3 = 8 possible execution paths"
+  },
+  {
+   "name": "Simulation",
+   "type": "Method",
+   "quote": "Simulation is the pre-deployment layer of this work: a synthetic LLM user follows a persona and a goal, responds dynamically, and forces the agent through adversarial paths"
+  },
+  {
+   "name": "Goal completion rate",
+   "type": "Metric",
+   "quote": "Goal completion rate asks whether the agent accomplished the user's original intent by the end"
+  },
+  {
+   "name": "conversation coherence",
+   "type": "Metric",
+   "quote": "conversation coherence asks whether it held constraints and understanding across turns"
+  },
+  {
+   "name": "tool-use correctness",
+   "type": "Metric",
+   "quote": "tool-use correctness asks whether arguments, including data passed forward from prior turns, were constructed correctly"
+  },
+  {
+   "name": "recovery",
+   "type": "Metric",
+   "quote": "recovery asks whether the agent updated when the user clarified"
+  },
+  {
+   "name": "step efficiency",
+   "type": "Metric",
+   "quote": "step efficiency asks whether the actual path matched the optimal one or spun into loops"
+  }
+ ],
+ "relations": [
+  {
+   "source": "repeated scenario passes",
+   "relation": "improves_on",
+   "target": "single checks",
+   "quote": "Repeated scenario passes expose intermittent trajectory failures that single checks hide",
+   "verifier": "supported",
+   "verifier_reason": "Quote says repeated passes expose failures that single checks hide, showing they do better."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

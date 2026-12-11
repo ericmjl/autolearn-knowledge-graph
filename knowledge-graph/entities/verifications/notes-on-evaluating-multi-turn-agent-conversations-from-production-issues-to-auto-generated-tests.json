@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1020,
+ "completion_tokens": 487,
+ "reasoning_tokens": 316,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.2,
+ "completion_tokens_all": 487,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "multi-turn agent evaluation",
+   "relation": "contrasts_with",
+   "target": "single-turn LLM evaluation",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts multi-turn agent evaluation with single-turn LLM evaluation."
+  },
+  {
+   "id": 1,
+   "source": "final-output-only evaluation",
+   "relation": "contrasts_with",
+   "target": "full trajectory evaluation",
+   "verdict": "supported",
+   "reason": "Quote sets final-output-only evaluation against full trajectory evaluation."
+  },
+  {
+   "id": 2,
+   "source": "errors compound across turns",
+   "relation": "part_of",
+   "target": "multi-turn agent evaluation",
+   "verdict": "co_mention",
+   "reason": "Errors compound across turns is a reason, not a component of multi-turn evaluation."
+  },
+  {
+   "id": 3,
+   "source": "goal completion rate",
+   "relation": "part_of",
+   "target": "trajectory-level metrics",
+   "verdict": "supported",
+   "reason": "Goal completion rate is named as one of the trajectory-level metrics."
+  }
+ ]
+}

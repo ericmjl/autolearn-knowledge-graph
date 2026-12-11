@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e873e0a825c9263e",
+ "extracted_at": "2026-12-11T04:15:19-05:00",
+ "prompt_tokens": 1596,
+ "completion_tokens": 4297,
+ "reasoning_tokens": 3299,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 99.4,
+ "completion_tokens_all": 4297,
+ "entities": [
+  {
+   "name": "multi-turn agent evaluation",
+   "type": "Concept",
+   "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns"
+  },
+  {
+   "name": "single-turn LLM evaluation",
+   "type": "Concept",
+   "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns"
+  },
+  {
+   "name": "errors compound across turns",
+   "type": "Concept",
+   "quote": "Errors compound silently across turns."
+  },
+  {
+   "name": "final-output-only evaluation",
+   "type": "Concept",
+   "quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals."
+  },
+  {
+   "name": "full trajectory evaluation",
+   "type": "Concept",
+   "quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals."
+  },
+  {
+   "name": "Wei et al., 2023",
+   "type": "Paper",
+   "quote": "According to Wei et al., 2023, agents evaluated only on final-output quality pass 20-40% more test cases than full trajectory evaluation reveals."
+  },
+  {
+   "name": "GEPA",
+   "type": "Method",
+   "quote": "auto-generate eval cases from the annotations (GEPA)"
+  },
+  {
+   "name": "closed loop",
+   "type": "Method",
+   "quote": "The article maps production trajectory evaluation onto a closed loop (Observe, Cluster, Annotate, Generate, Test)"
+  },
+  {
+   "name": "trajectory-level metrics",
+   "type": "Concept",
+   "quote": "Trajectory-level metrics go beyond final answer."
+  },
+  {
+   "name": "goal completion rate",
+   "type": "Metric",
+   "quote": "The article names goal completion rate, conversation coherence, tool use correctness, recovery from misunderstandings, and step efficiency as the metrics that catch multi-turn failures."
+  },
+  {
+   "name": "full conversation trace",
+   "type": "Concept",
+   "quote": "Evaluating context maintenance across 12 turns requires the full conversation trace: intermediate tool calls, internal reasoning steps, and state at each turn."
+  },
+  {
+   "name": "Latitude",
+   "type": "Organization",
+   "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "multi-turn agent evaluation",
+   "relation": "contrasts_with",
+   "target": "single-turn LLM evaluation",
+   "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts multi-turn agent evaluation with single-turn LLM evaluation."
+  },
+  {
+   "source": "final-output-only evaluation",
+   "relation": "contrasts_with",
+   "target": "full trajectory evaluation",
+   "quote": "Final-output-only evaluation passes 20-40% more test cases than full trajectory evaluation reveals.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets final-output-only evaluation against full trajectory evaluation."
+  },
+  {
+   "source": "goal completion rate",
+   "relation": "part_of",
+   "target": "trajectory-level metrics",
+   "quote": "Trajectory-level metrics go beyond final answer. The article names goal completion rate, conversation coherence, tool use correctness, recovery from misunderstandings, and step efficiency as the metrics that catch multi-turn failures.",
+   "verifier": "supported",
+   "verifier_reason": "Goal completion rate is named as one of the trajectory-level metrics."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Latitude",
+    "relation": "uses",
+    "target": "closed loop",
+    "quote": "The article maps production trajectory evaluation onto a closed loop (Observe, Cluster, Annotate, Generate, Test)"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "errors compound across turns",
+   "relation": "part_of",
+   "target": "multi-turn agent evaluation",
+   "quote": "Latitude argues that multi-turn agent evaluation is categorically different from single-turn LLM evaluation because errors compound across turns",
+   "verifier": "co_mention",
+   "verifier_reason": "Errors compound across turns is a reason, not a component of multi-turn evaluation."
+  }
+ ]
+}

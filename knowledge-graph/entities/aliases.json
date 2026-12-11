@@ -35276,6 +35276,114 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "multi-turn-agent-evaluation": {
+   "name": "multi-turn agent evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-turn-llm-evaluation": {
+   "name": "single-turn LLM evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "errors-compound-across-turns": {
+   "name": "errors compound across turns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-output-only-evaluation": {
+   "name": "final-output-only evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-trajectory-evaluation": {
+   "name": "full trajectory evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wei-et-al.-2023": {
+   "name": "Wei et al., 2023",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-level-metrics": {
+   "name": "trajectory-level metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "goal-completion-rate": {
+   "name": "goal completion rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-conversation-trace": {
+   "name": "full conversation trace",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latitude": {
+   "name": "Latitude",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "repeated-scenario-passes": {
+   "name": "repeated scenario passes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-checks": {
+   "name": "single checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intermittent-trajectory-failures": {
+   "name": "intermittent trajectory failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compounding-error-shape": {
+   "name": "compounding error shape",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conversation-coherence": {
+   "name": "conversation coherence",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-use-correctness": {
+   "name": "tool-use correctness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recovery": {
+   "name": "recovery",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-efficiency": {
+   "name": "step efficiency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -51201,6 +51309,66 @@
    "string": 0.815,
    "cosine": 0.84,
    "note": "sparse-harness-evolution-gains-need-floors-and-rendered-context-audits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "final-output-only evaluation",
+   "b": "output-only evaluation",
+   "b_id": "output-only-evaluation",
+   "string": 0.88,
+   "cosine": 0.924,
+   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full trajectory evaluation",
+   "b": "trajectory evaluation",
+   "b_id": "trajectory-evaluation",
+   "string": 0.894,
+   "cosine": 0.905,
+   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full conversation trace",
+   "b": "full conversational history",
+   "b_id": "full-conversational-history",
+   "string": 0.8,
+   "cosine": 0.84,
+   "note": "notes-on-evaluating-multi-turn-agent-conversations-from-production-issues-to-auto-generated-tests",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single checks",
+   "b": "missing check",
+   "b_id": "missing-check",
+   "string": 0.8,
+   "cosine": 0.74,
+   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "intermittent trajectory failures",
+   "b": "trajectory failure",
+   "b_id": "trajectory-failure",
+   "string": 0.735,
+   "cosine": 0.881,
+   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compounding error shape",
+   "b": "compounding errors",
+   "b_id": "compounding-errors",
+   "string": 0.85,
+   "cosine": 0.884,
+   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
