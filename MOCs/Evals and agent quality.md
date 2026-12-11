@@ -411,6 +411,7 @@
 - [[agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components|Agentic evaluations decay through a lifecycle: refresh and keep open components]]
 - [[a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe|A golden set versions like code: owned, cadence-reviewed, and fallback-safe]]
 - [[repeated-scenario-passes-graduate-into-tiered-regression-gates|Repeated scenario passes graduate into tiered regression gates]]
+- [[agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings|Agent benchmark scores need the harness, cost per solved task, and trial endings]]
 
 ## Open questions
 

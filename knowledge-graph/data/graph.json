@@ -25588,6 +25588,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/repeated-scenario-passes-graduate-into-tiered-regression-gates.md"
+    },
+    {
+      "id": "raw-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "type": "RawArticle",
+      "label": "Same model, same tasks, 4.4\u00d7 the cost: the harness nobody reports",
+      "title": "Same model, same tasks, 4.4\u00d7 the cost: the harness nobody reports",
+      "url": "https://toloka.ai/blog/same-model-same-tasks-4-times-the-cost-the-harness-nobody-reports/",
+      "hash_sha256": "e59e984bd0e4e4dd",
+      "fetched_at": "2026-12-11T15:03:35Z",
+      "fetch_status": "ok",
+      "domain": "toloka.ai",
+      "path": "raw/same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports.md",
+      "created_at": "2026-12-11T15:17:00Z"
+    },
+    {
+      "id": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "type": "SourceNote",
+      "label": "Notes on: Same model, same tasks, 4.4\u00d7 the cost: the harness nobody reports",
+      "title": "Notes on: Same model, same tasks, 4.4\u00d7 the cost: the harness nobody reports",
+      "raw": "same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "url": "https://toloka.ai/blog/same-model-same-tasks-4-times-the-cost-the-harness-nobody-reports/",
+      "created_at": "2026-12-11T15:05:29Z",
+      "updated_at": "2026-12-11T15:05:29Z",
+      "path": "source-notes/notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports.md"
+    },
+    {
+      "id": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+      "type": "EvergreenNote",
+      "label": "Agent benchmark scores need the harness, cost per solved task, and trial endings",
+      "title": "Agent benchmark scores need the harness, cost per solved task, and trial endings",
+      "slug": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+      "inputs": [
+        "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+        "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+      ],
+      "provenance_urls": [
+        "https://toloka.ai/blog/same-model-same-tasks-4-times-the-cost-the-harness-nobody-reports/",
+        "https://arena.ai/blog/coding-agents-harness-tax",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-11T15:13:10Z",
+      "updated_at": "2026-12-11T15:13:10Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings.md"
     }
   ],
   "edges": [
@@ -38180,6 +38233,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -39816,6 +39911,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "target": "raw-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-scaling-test-time-compute-for-llm-agents",
       "target": "raw-scaling-test-time-compute-for-llm-agents"
     },
@@ -41126,6 +41226,16 @@
       "type": "SYNTHESIZES",
       "source": "adversarial-independence-is-three-properties-not-one-frame",
       "target": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+      "target": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+      "target": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
     },
     {
       "type": "SYNTHESIZES",
@@ -46934,42 +47044,35 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
-      "target": "input-tokens",
+      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "target": "reasoning-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
-      "target": "agents-need",
+      "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
+      "target": "every-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
-      "target": "input-tokens",
+      "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
+      "target": "benchmark-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+      "source": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
