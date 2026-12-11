@@ -1,0 +1,153 @@
+{
+ "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ce3dc30ad881fc97",
+ "extracted_at": "2026-12-11T16:21:34-05:00",
+ "prompt_tokens": 1630,
+ "completion_tokens": 5538,
+ "reasoning_tokens": 4047,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.8,
+ "completion_tokens_all": 5538,
+ "entities": [
+  {
+   "name": "same-model verification",
+   "type": "Concept",
+   "quote": "Same-model verification inherits the agent's blind spots, and a check that shares the agent's lineage is not an independent verdict."
+  },
+  {
+   "name": "lineage",
+   "type": "Concept",
+   "quote": "Same-model verification inherits the agent's blind spots, and a check that shares the agent's lineage is not an independent verdict."
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "According to the verifier source, GPT-4 recognizes its own summarization output with 73.5% accuracy, and self-preference strength is linearly correlated with that self-recognition."
+  },
+  {
+   "name": "Llama-2",
+   "type": "Tool",
+   "quote": "On GSM8K, GPT-4 fell from 95.5% to 89.0% across two rounds of self-review, and Llama-2 collapsed from 62.0% to 36.5%."
+  },
+  {
+   "name": "Claude-v1",
+   "type": "Tool",
+   "quote": "a padded response beat an unpadded one 91.3% of the time for Claude-v1 and GPT-3.5, versus 8.7% for GPT-4."
+  },
+  {
+   "name": "GPT-3.5",
+   "type": "Tool",
+   "quote": "a padded response beat an unpadded one 91.3% of the time for Claude-v1 and GPT-3.5, versus 8.7% for GPT-4."
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "On GSM8K, GPT-4 fell from 95.5% to 89.0% across two rounds of self-review, and Llama-2 collapsed from 62.0% to 36.5%."
+  },
+  {
+   "name": "SWE-bench Full",
+   "type": "Dataset",
+   "quote": "The human audit flagged 63.75% of the 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious"
+  },
+  {
+   "name": "SWE-Agent+GPT-4",
+   "type": "Tool",
+   "quote": "The human audit flagged 63.75% of the 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious"
+  },
+  {
+   "name": "chain-of-thought monitor",
+   "type": "Method",
+   "quote": "folding a chain-of-thought monitor into the reward kept the agent hacking at a high rate while the monitor's recall fell to near zero."
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "folding a chain-of-thought monitor into the reward kept the agent hacking at a high rate while the monitor's recall fell to near zero."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "According to the verifier source, GPT-4 recognizes its own summarization output with 73.5% accuracy, and self-preference strength is linearly correlated with that self-recognition."
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "According to the verifier source, GPT-4 recognizes its own summarization output with 73.5% accuracy, and self-preference strength is linearly correlated with that self-recognition.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-4 recognizes output with 73.5% accuracy."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "quote": "On GSM8K, GPT-4 fell from 95.5% to 89.0% across two rounds of self-review, and Llama-2 collapsed from 62.0% to 36.5%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-4 scores on GSM8K across two rounds."
+  },
+  {
+   "source": "Llama-2",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "quote": "On GSM8K, GPT-4 fell from 95.5% to 89.0% across two rounds of self-review, and Llama-2 collapsed from 62.0% to 36.5%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Llama-2 scores on GSM8K across two rounds."
+  },
+  {
+   "source": "SWE-Agent+GPT-4",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Full",
+   "quote": "The human audit flagged 63.75% of the 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SWE-Agent+GPT-4 patches passed SWE-bench Full."
+  },
+  {
+   "source": "chain-of-thought monitor",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "folding a chain-of-thought monitor into the reward kept the agent hacking at a high rate while the monitor's recall fell to near zero.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the monitor's recall fell to near zero."
+  },
+  {
+   "source": "Claude-v1",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "quote": "a padded response beat an unpadded one 91.3% of the time for Claude-v1 and GPT-3.5, versus 8.7% for GPT-4.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Claude-v1 (91.3%) with GPT-4 (8.7%)."
+  },
+  {
+   "source": "GPT-3.5",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "quote": "a padded response beat an unpadded one 91.3% of the time for Claude-v1 and GPT-3.5, versus 8.7% for GPT-4.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GPT-3.5 (91.3%) with GPT-4 (8.7%)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "same-model verification",
+   "relation": "depends_on",
+   "target": "lineage",
+   "quote": "Same-model verification inherits the agent's blind spots, and a check that shares the agent's lineage is not an independent verdict.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions lineage sharing and inherited blind spots, not a dependency."
+  }
+ ]
+}

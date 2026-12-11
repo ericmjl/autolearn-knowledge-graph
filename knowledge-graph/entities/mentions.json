@@ -35925,7 +35925,7 @@
   "type": "Concept",
   "quote": "Notes on: Drift Detection — Covariate Drift Cost a Fraud Model Dearly",
   "id": "covariate-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -35934,7 +35934,7 @@
   "type": "Concept",
   "quote": "Notes on: Drift Detection — Covariate Drift Cost a Fraud Model Dearly",
   "id": "fraud-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -35943,7 +35943,7 @@
   "type": "Organization",
   "quote": "Link: <https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/>",
   "id": "thecodeforge.io",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -35961,7 +35961,7 @@
   "type": "Concept",
   "quote": "most alert fatigue comes from too-small windows",
   "id": "alert-fatigue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -35970,7 +35970,7 @@
   "type": "Method",
   "quote": "how to build a tiered monitoring pipeline with confirmation windows and a gated retraining trigger",
   "id": "tiered-monitoring-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -35979,7 +35979,7 @@
   "type": "Concept",
   "quote": "a tiered monitoring pipeline with confirmation windows and a gated retraining trigger",
   "id": "gated-retraining-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -35988,7 +35988,7 @@
   "type": "Concept",
   "quote": "reading drift as a binary yes/no rather than a severity scale",
   "id": "severity-scale",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -35997,7 +35997,7 @@
   "type": "Concept",
   "quote": "reading drift as a binary yes/no rather than a severity scale",
   "id": "binary-yes-no",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -36015,7 +36015,7 @@
   "type": "Method",
   "quote": "PSI is the read for binned features, KS for continuous.",
   "id": "ks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -36042,7 +36042,7 @@
   "type": "Concept",
   "quote": "prediction drift is a shift in the distribution of model outputs",
   "id": "prediction-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -36051,7 +36051,7 @@
   "type": "Method",
   "quote": "The pipeline uses tiered alerts: INFO for PSI 0.1-0.2, WARNING for 0.2-0.3, and CRITICAL above 0.3",
   "id": "tiered-alerts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -36060,7 +36060,7 @@
   "type": "Method",
   "quote": "a retraining job is triggered with the latest 30 days of production data",
   "id": "retraining-job",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -64728,6 +64728,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "Self-critique",
+  "type": "Method",
+  "quote": "Self-critique lowers accuracy, not raises it.",
+  "id": "self-critique",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "Direct prompting",
+  "type": "Method",
+  "quote": "Direct prompting can beat a self-critique loop by a wide margin.",
+  "id": "direct-prompting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "On GSM8K, GPT-3.5 went from 75.9% to 75.1% after one round of self-review and 74.7% after two",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "GPT-3.5",
+  "type": "Tool",
+  "quote": "On GSM8K, GPT-3.5 went from 75.9% to 75.1% after one round of self-review and 74.7% after two",
+  "id": "gpt-3.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "GPT-4 went from 95.5% to 91.5% and 89.0%",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "The MT-Bench study reported strong LLM judges like GPT-4 agreeing with human preference over 80% of the time",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "Claude-v1",
+  "type": "Tool",
+  "quote": "GPT-3.5 managed 46.2% and Claude-v1 23.8%",
+  "id": "claude-v1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "SWE-Agent+GPT-4",
+  "type": "Tool",
+  "quote": "An audit of 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full found 63.75% suspicious",
+  "id": "swe-agent+gpt-4",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "SWE-bench Full",
+  "type": "Dataset",
+  "quote": "An audit of 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full found 63.75% suspicious",
+  "id": "swe-bench-full",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "A GPT-4o monitor reading only actions and outputs caught 60% of the hacks",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "chain-of-thought",
+  "type": "Method",
+  "quote": "while the same monitor reading chain-of-thought caught 95%",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Self-critique lowers accuracy, not raises it.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation",
   "kind": "source-note",
   "surface": "Verifying the Verifiers: Towards Autonomous Policy Evaluation",
@@ -76725,6 +76833,114 @@
   "how": "alias"
  },
  {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "same-model verification",
+  "type": "Concept",
+  "quote": "Same-model verification inherits the agent's blind spots, and a check that shares the agent's lineage is not an independent verdict.",
+  "id": "same-model-verification",
+  "how": "new"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "lineage",
+  "type": "Concept",
+  "quote": "Same-model verification inherits the agent's blind spots, and a check that shares the agent's lineage is not an independent verdict.",
+  "id": "lineage",
+  "how": "alias"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "According to the verifier source, GPT-4 recognizes its own summarization output with 73.5% accuracy, and self-preference strength is linearly correlated with that self-recognition.",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "Llama-2",
+  "type": "Tool",
+  "quote": "On GSM8K, GPT-4 fell from 95.5% to 89.0% across two rounds of self-review, and Llama-2 collapsed from 62.0% to 36.5%.",
+  "id": "llama-2",
+  "how": "new"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "Claude-v1",
+  "type": "Tool",
+  "quote": "a padded response beat an unpadded one 91.3% of the time for Claude-v1 and GPT-3.5, versus 8.7% for GPT-4.",
+  "id": "claude-v1",
+  "how": "alias"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "GPT-3.5",
+  "type": "Tool",
+  "quote": "a padded response beat an unpadded one 91.3% of the time for Claude-v1 and GPT-3.5, versus 8.7% for GPT-4.",
+  "id": "gpt-3.5",
+  "how": "alias"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "On GSM8K, GPT-4 fell from 95.5% to 89.0% across two rounds of self-review, and Llama-2 collapsed from 62.0% to 36.5%.",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "SWE-bench Full",
+  "type": "Dataset",
+  "quote": "The human audit flagged 63.75% of the 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious",
+  "id": "swe-bench-full",
+  "how": "alias"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "SWE-Agent+GPT-4",
+  "type": "Tool",
+  "quote": "The human audit flagged 63.75% of the 251 SWE-Agent+GPT-4 patches that passed SWE-bench Full as suspicious",
+  "id": "swe-agent+gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "chain-of-thought monitor",
+  "type": "Method",
+  "quote": "folding a chain-of-thought monitor into the reward kept the agent hacking at a high rate while the monitor's recall fell to near zero.",
+  "id": "chain-of-thought-monitoring",
+  "how": "auto-merge string=0.94 cos=0.94"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "folding a chain-of-thought monitor into the reward kept the agent hacking at a high rate while the monitor's recall fell to near zero.",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "According to the verifier source, GPT-4 recognizes its own summarization output with 73.5% accuracy, and self-preference strength is linearly correlated with that self-recognition.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
   "note": "sample-size-for-a-release-gate-follows-material-harm",
   "kind": "evergreen",
   "surface": "Release gate",
@@ -78297,7 +78513,7 @@
   "type": "Concept",
   "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue",
   "id": "drift-alarm-fatigue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
@@ -78306,7 +78522,7 @@
   "type": "Concept",
   "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue",
   "id": "severity-tiered-alerts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
@@ -78315,7 +78531,7 @@
   "type": "Concept",
   "quote": "Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue",
   "id": "multi-window-confirmation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
@@ -78351,7 +78567,7 @@
   "type": "Concept",
   "quote": "Binary yes/no drift is the mistake named in the new drift source",
   "id": "binary-yes-no-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
@@ -78360,7 +78576,7 @@
   "type": "Concept",
   "quote": "Only CRITICAL plus two or more consecutive windows plus a recent-holdout validation releases the retraining job",
   "id": "recent-holdout-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",

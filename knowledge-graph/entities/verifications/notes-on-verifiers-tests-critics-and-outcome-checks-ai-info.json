@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1348,
+ "completion_tokens": 1525,
+ "reasoning_tokens": 1190,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.2,
+ "completion_tokens_all": 1525,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-3.5",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-3.5 scores on GSM8K."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-4 scores on GSM8K."
+  },
+  {
+   "id": 2,
+   "source": "Self-critique",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote ties self-critique to accuracy."
+  },
+  {
+   "id": 3,
+   "source": "Direct prompting",
+   "relation": "contrasts_with",
+   "target": "Self-critique",
+   "verdict": "supported",
+   "reason": "Direct prompting is set against self-critique loop."
+  },
+  {
+   "id": 4,
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "MT-Bench study reports GPT-4 agreement with humans."
+  },
+  {
+   "id": 5,
+   "source": "GPT-4",
+   "relation": "contrasts_with",
+   "target": "Claude-v1",
+   "verdict": "supported",
+   "reason": "GPT-4 and Claude-v1 are compared in same metric."
+  },
+  {
+   "id": 6,
+   "source": "SWE-Agent+GPT-4",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Full",
+   "verdict": "supported",
+   "reason": "Patches passed SWE-bench Full before audit."
+  },
+  {
+   "id": 7,
+   "source": "GPT-4o",
+   "relation": "uses",
+   "target": "chain-of-thought",
+   "verdict": "supported",
+   "reason": "GPT-4o monitor reads chain-of-thought."
+  },
+  {
+   "id": 8,
+   "source": "GPT-3.5",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "GPT-3.5 and GPT-4 scores are compared."
+  }
+ ]
+}

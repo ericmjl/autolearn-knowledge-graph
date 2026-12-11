@@ -3347,7 +3347,9 @@
   "chain-of-thought-monitoring": {
    "name": "Chain-of-thought monitoring",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "chain-of-thought monitor"
+   ],
    "status": "auto"
   },
   "reasoning-trace": {
@@ -36192,6 +36194,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "self-critique": {
+   "name": "Self-critique",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-prompting": {
+   "name": "Direct prompting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-v1": {
+   "name": "Claude-v1",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swe-agent+gpt-4": {
+   "name": "SWE-Agent+GPT-4",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swe-bench-full": {
+   "name": "SWE-bench Full",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "same-model-verification": {
+   "name": "same-model verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llama-2": {
+   "name": "Llama-2",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -52667,6 +52711,46 @@
    "string": 0.865,
    "cosine": 0.819,
    "note": "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Direct prompting",
+   "b": "Naive prompting",
+   "b_id": "naive-prompting",
+   "string": 0.774,
+   "cosine": 0.801,
+   "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SWE-bench Full",
+   "b": "SWE-bench Lite",
+   "b_id": "swe-bench-lite",
+   "string": 0.786,
+   "cosine": 0.878,
+   "note": "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "same-model verification",
+   "b": "claim-level verification",
+   "b_id": "claim-level-verification",
+   "string": 0.766,
+   "cosine": 0.76,
+   "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Llama-2",
+   "b": "Llama-3",
+   "b_id": "llama-3",
+   "string": 0.857,
+   "cosine": 0.877,
+   "note": "same-model-verification-inherits-the-agent-s-blind-spots",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

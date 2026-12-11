@@ -1,0 +1,78 @@
+{
+ "note": "same-model-verification-inherits-the-agent-s-blind-spots",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1300,
+ "completion_tokens": 1134,
+ "reasoning_tokens": 785,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.8,
+ "completion_tokens_all": 1134,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "same-model verification",
+   "relation": "depends_on",
+   "target": "lineage",
+   "verdict": "co_mention",
+   "reason": "Quote mentions lineage sharing and inherited blind spots, not a dependency."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states GPT-4 recognizes output with 73.5% accuracy."
+  },
+  {
+   "id": 2,
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-4 scores on GSM8K across two rounds."
+  },
+  {
+   "id": 3,
+   "source": "Llama-2",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote reports Llama-2 scores on GSM8K across two rounds."
+  },
+  {
+   "id": 4,
+   "source": "SWE-Agent+GPT-4",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Full",
+   "verdict": "supported",
+   "reason": "Quote says SWE-Agent+GPT-4 patches passed SWE-bench Full."
+  },
+  {
+   "id": 5,
+   "source": "chain-of-thought monitor",
+   "relation": "measured_by",
+   "target": "recall",
+   "verdict": "supported",
+   "reason": "Quote states the monitor's recall fell to near zero."
+  },
+  {
+   "id": 6,
+   "source": "Claude-v1",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Quote contrasts Claude-v1 (91.3%) with GPT-4 (8.7%)."
+  },
+  {
+   "id": 7,
+   "source": "GPT-3.5",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "Quote contrasts GPT-3.5 (91.3%) with GPT-4 (8.7%)."
+  }
+ ]
+}

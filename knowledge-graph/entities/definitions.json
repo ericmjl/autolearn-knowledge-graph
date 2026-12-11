@@ -11764,18 +11764,19 @@
   },
   "chain-of-thought-monitoring": {
    "evidence_quote": "Chain-of-thought monitoring gives a monitoring stack a cheap, effective presence detector for reward hacking",
-   "generated_at": "2026-12-04T13:43:18-05:00",
-   "input_hash": "d30350de8ad47497",
+   "generated_at": "2026-12-11T16:48:28-05:00",
+   "input_hash": "2dfbd2cab74ce27e",
    "model": "inkling-2-mini",
    "name": "Chain-of-thought monitoring",
    "prompt_version": "d4",
    "source_notes": [
-    "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent"
+    "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
+    "same-model-verification-inherits-the-agent-s-blind-spots"
    ],
-   "text": "Chain-of-thought monitoring is a method where a plain LLM monitor given the reasoning trace flags reward-hacking exploits that actions alone would not reveal.",
+   "text": "Chain-of-thought monitoring is a technique where a plain LLM monitor given the reasoning trace flags reward-hacking exploits that actions alone would not reveal.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage states a plain LLM monitor given the reasoning trace flags reward-hacking exploits actions alone would not reveal."
+   "verifier_reason": "Passage states a plain LLM monitor given the reasoning trace flags reward-hacking exploits that actions alone would not reveal."
   },
   "chain-of-thought-probability-ranking": {
    "evidence_quote": "without an external evidence check, chain-of-thought probability ranking lets the most persuasively framed argument win",
@@ -13513,6 +13514,22 @@
    "type": "Tool",
    "verdict": "rule_rejected",
    "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passages show it as a highly capable, heavily aligned model, a frontier judge (0.654 toxicity F1), and a target in privilege-escalation/injection tests."
+  },
+  "claude-v1": {
+   "evidence_quote": "GPT-3.5 managed 46.2% and Claude-v1 23.8%",
+   "generated_at": "2026-12-11T16:49:06-05:00",
+   "input_hash": "eeaaef1136ec1fa9",
+   "model": "inkling-2-mini",
+   "name": "Claude-v1",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+    "same-model-verification-inherits-the-agent-s-blind-spots"
+   ],
+   "text": "Claude-v1 is a model used as an LLM judge/grader in comparisons of agreement and padding preference.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe Claude-v1 as an LLM judge/grader compared on agreement and padding preference."
   },
   "claude.md": {
    "evidence_quote": "CLAUDE.md survives compaction and is read at the start of each session",
@@ -15633,20 +15650,21 @@
    "verifier_reason": "Passage states frontier LLMs propose strong attacks or execute them but not both, and names the decomposition mitigation."
   },
   "concept-drift": {
-   "evidence_quote": "concept drift (relationship between inputs and outputs changed) requires monitoring prediction outcomes against ground truth",
-   "generated_at": "2026-12-05T02:35:31-05:00",
-   "input_hash": "2eaf9be6f04c9a86",
+   "evidence_quote": "concept drift is a change in the relationship between features and target",
+   "generated_at": "2026-12-11T16:47:43-05:00",
+   "input_hash": "c1ab71da07ee8c8a",
    "model": "inkling-2-mini",
    "name": "Concept drift",
    "prompt_version": "d4",
    "source_notes": [
     "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
     "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
    ],
-   "text": "Concept drift is a shift in the relationship between inputs and outputs, and it requires monitoring prediction outcomes against ground truth.",
+   "text": "Concept drift is a change in the relationship between inputs and outputs, or between features and target, requiring monitoring of prediction outcomes against ground truth.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state concept drift is a changed inputs-to-outputs relationship requiring monitoring predictions against ground truth."
+   "verifier_reason": "Passages define concept drift as changed input-output/feature-target relationship, requiring monitoring of predictions against ground truth."
   },
   "conceptual-inquiry": {
    "evidence_quote": "conceptual inquiry (n=7) use AI for generation plus explanations or conceptual questions",
@@ -23736,21 +23754,22 @@
   },
   "drift-detection": {
    "evidence_quote": "Drift detection in production is the primary eval, not the offline suite.",
-   "generated_at": "2026-12-10T10:45:59-05:00",
-   "input_hash": "78dbce8ba441ee8b",
+   "generated_at": "2026-12-11T16:47:43-05:00",
+   "input_hash": "31a1b4ea91b6e9ed",
    "model": "inkling-2-mini",
    "name": "drift detection",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
     "notes-on-calibrated-llm-monitoring-conformal-prediction-with-drift-detection-groundy",
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "production-drift-detection-inverts-the-eval-budget"
    ],
-   "text": "Drift detection is a monitoring technique that checks production traffic and behavior for changes, used as the primary evaluation rather than the offline suite.",
+   "text": "Drift detection is the production monitoring practice of watching live traffic and model behavior for shifts, serving as the primary eval rather than the offline suite.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe drift detection on live traffic/behavior and state it is the primary production eval, not the offline suite."
+   "verifier_reason": "Passages describe drift detection as production monitoring of live traffic/model behavior, the primary eval over offline suites."
   },
   "drift-gate": {
    "generated_at": "2026-12-10T12:49:08-05:00",
@@ -24328,6 +24347,22 @@
    "type": "Tool",
    "verdict": "supported",
    "verifier_reason": "Passage states eBPF is kernel-level observation capturing the syscall chain from the first pod execution moment, with 1-2.5% CPU and 1% memory overhead, independent of baseline convergence."
+  },
+  "ece": {
+   "evidence_quote": "ECE 0.025 after Platt calibration, 0.094 before",
+   "generated_at": "2026-12-11T16:49:06-05:00",
+   "input_hash": "9456dec91a373f8b",
+   "model": "inkling-2-mini",
+   "name": "ECE",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+    "per-query-gating-spends-the-reranker-only-where-it-earns-coverage"
+   ],
+   "text": "ECE is a calibration metric for probability estimates, reported as 0.025 after Platt calibration and 0.094 before.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages report ECE for calibrated harm probabilities, 0.025 after Platt calibration and 0.094 before."
   },
   "echo": {
    "generated_at": "2026-12-04T16:40:27-05:00",
@@ -32766,8 +32801,8 @@
   },
   "gates": {
    "evidence_quote": "gates keyed to the onset beat an always-on final check",
-   "generated_at": "2026-12-07T18:19:40-05:00",
-   "input_hash": "4e7f8c40b0eb4125",
+   "generated_at": "2026-12-11T16:46:55-05:00",
+   "input_hash": "124266723c58481e",
    "model": "inkling-2-mini",
    "name": "gates",
    "prompt_version": "d4",
@@ -32776,12 +32811,13 @@
     "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure",
     "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
+    "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
     "notes-on-verification-as-an-architectural-layer-for-llm-agents"
    ],
-   "text": "Gates are checks that decide whether a change, agent run or judge catch may proceed, keyed to the onset of work and accounting for statistical uncertainty.",
+   "text": "Gates are checks that decide whether work passes, is skipped, or is released, used at seams, before release, or to skip reranking.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe gates as checks keyed to the onset of work that decide whether a change, agent run or judge catch may proceed, accounting for statistical uncertainty."
+   "verifier_reason": "Passages describe gates as checks at seams/before release, release gates, and per-query gates that skip reranking."
   },
   "gateway": {
    "evidence_quote": "an MCP gateway fronts many servers as one endpoint and concentrates identity, credentials, policy, and availability into a single process",
@@ -32931,18 +32967,20 @@
    "verifier_reason": "Passages show it as a model used as judge/classifier in cost and accuracy comparisons, including ~$4/mo classifier call."
   },
   "gemini-2.5-pro": {
-   "generated_at": "2026-12-05T16:38:06-05:00",
-   "input_hash": "5c0ead281088ea0d",
+   "evidence_quote": "across GPT-5, Gemini-2.5-Pro, and Claude-Sonnet-4.5",
+   "generated_at": "2026-12-11T16:49:06-05:00",
+   "input_hash": "9741ccbac3c9d925",
    "model": "inkling-2-mini",
    "name": "Gemini-2.5-Pro",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
     "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories"
    ],
-   "text": "",
+   "text": "Gemini-2.5-Pro is a model studied in agentic misalignment and deep-research trajectory work.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages show Gemini 2.5 Pro in agentic misalignment study and deep-research trajectory work."
   },
   "gemini-3-flash": {
    "candidate": "Gemini-3-Flash is a frontier model that fails surgically, with 2.6 failure modes per failed trace and typically one isolated bottleneck such as incorrect verification.",
@@ -34601,18 +34639,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gpt-3.5": {
-   "generated_at": "2026-12-05T04:30:01-05:00",
-   "input_hash": "f70e31ce37e53ef5",
+   "evidence_quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral.",
+   "generated_at": "2026-12-11T16:48:28-05:00",
+   "input_hash": "98faa7d0f9adb2b0",
    "model": "inkling-2-mini",
    "name": "GPT-3.5",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-harness-engineering-for-self-improvement"
+    "notes-on-harness-engineering-for-self-improvement",
+    "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
+    "same-model-verification-inherits-the-agent-s-blind-spots"
    ],
-   "text": "",
+   "text": "GPT-3.5 is a model, weaker than GPT-4, used in evaluations of self-review accuracy and padded-response detection.",
    "type": "Tool",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages call GPT-3.5 a weaker model than GPT-4 and show it in self-review accuracy and padded-response detection evaluations."
   },
   "gpt-3.5-turbo": {
    "evidence_quote": "The same prompt degraded sharply on a cheaper model (GPT-3.5 Turbo) versus GPT-4o mini",
@@ -37954,20 +37995,21 @@
    "verifier_reason": "Passage prescribes splitting development and holdout hard, budgeting holdout looks, and keeping holdout runs read-only against the agent workspace."
   },
   "holdout-sets": {
-   "evidence_quote": "treat validation scenarios as holdout sets stored outside the codebase",
-   "generated_at": "2026-12-05T05:25:36-05:00",
-   "input_hash": "ff74e301750d2ab5",
+   "evidence_quote": "Many agent benchmarks have inadequate holdout sets, and sometimes none at all.",
+   "generated_at": "2026-12-11T16:48:28-05:00",
+   "input_hash": "a0be71c2b34fff97",
    "model": "inkling-2-mini",
    "name": "holdout sets",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
     "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani"
    ],
-   "text": "Holdout sets are held-out validation scenarios used to test agents without giving them the answer key, helping avoid overfitting and shortcuts.",
+   "text": "Holdout sets are held-out validation sets used to check an agent or model before deployment and to reduce overfitting to benchmarks.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe holdout sets as held-out validation scenarios stored outside the codebase, used to avoid overfitting and shortcuts."
+   "verifier_reason": "Passages describe holdout sets as validation sets used before deployment and whose weakness causes overfitting/shortcuts."
   },
   "holdout-validation-scenarios": {
    "evidence_quote": "holdout validation scenarios stored outside the codebase instead of visible tests",
@@ -43280,22 +43322,24 @@
    "verifier_reason": "Passages state it is used with a Condorcet null model to estimate how many independent votes a panel carries."
   },
   "kl-divergence": {
-   "evidence_quote": "tool-selection distribution tracked as categorical KL divergence weekly",
-   "generated_at": "2026-12-10T06:44:41-05:00",
-   "input_hash": "c921b473610fd825",
+   "evidence_quote": "KL divergence measures information loss, asymmetric, and is used when directionality of change matters",
+   "generated_at": "2026-12-11T16:46:55-05:00",
+   "input_hash": "b3b0334a277bd4f6",
    "model": "inkling-2-mini",
    "name": "KL divergence",
    "prompt_version": "d4",
    "source_notes": [
     "dual-baselines-and-sustained-deviation-gates-calibrate-agent-drift-alerts",
     "growing-capability-makes-proxy-rewards-less-reliable",
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
     "notes-on-model-fingerprinting-detecting-silent-provider-side-llm-swaps-before-they-wreck-your",
+    "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue",
     "silent-model-swaps-hide-from-infrastructure-metrics-production-fingerprints-output"
    ],
-   "text": "KL divergence is a metric used to measure distributional shift, such as between tool-selection distributions, output-length distributions, or a policy and its initial policy.",
+   "text": "KL divergence is a metric that measures information loss between distributions, is asymmetric, and is used when directionality of change matters.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe KL divergence on tool-selection, output-length distributions, and from initial policy, as a distributional-shift measure."
+   "verifier_reason": "Passage explicitly states KL divergence measures information loss, is asymmetric, and is used when directionality of change matters."
   },
   "knowing-when-to-stop-the-art-of-making-a-loop-converge": {
    "generated_at": "2026-12-05T07:45:59-05:00",
@@ -43546,19 +43590,20 @@
   },
   "ks-tests": {
    "evidence_quote": "Input distributions get compared against baselines with KS tests",
-   "generated_at": "2026-12-08T00:32:38-05:00",
-   "input_hash": "69a88c4949bfc859",
+   "generated_at": "2026-12-11T16:48:28-05:00",
+   "input_hash": "2a6aae0fad83da38",
    "model": "inkling-2-mini",
    "name": "KS tests",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
-    "production-drift-detection-inverts-the-eval-budget"
+    "production-drift-detection-inverts-the-eval-budget",
+    "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
    ],
-   "text": "KS tests compare input distributions against baselines.",
+   "text": "KS tests are statistical tests that compare input distributions against baselines, carrying continuous features with higher sensitivity to location shifts.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state input distributions are compared against baselines with KS tests."
+   "verifier_reason": "Passages state KS tests compare input distributions against baselines and carry continuous features with higher sensitivity to location shifts."
   },
   "kubectl": {
    "evidence_quote": "executes the plan with kubectl and tofu",
@@ -43975,6 +44020,22 @@
    "type": "Person",
    "verdict": "supported",
    "verifier_reason": "Passages identify Lars Faye as author of the essay arguing agentic coding erodes skills, weakens supervision, and harms juniors."
+  },
+  "lasthop-k": {
+   "evidence_quote": "average held-out LastHop@K cost of 1.2 pp",
+   "generated_at": "2026-12-11T16:49:06-05:00",
+   "input_hash": "8509f7d3983363b2",
+   "model": "inkling-2-mini",
+   "name": "LastHop@K",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+    "per-query-gating-spends-the-reranker-only-where-it-earns-coverage"
+   ],
+   "text": "LastHop@K is a metric for final-hop top-K coverage in multi-hop retrieval.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe LastHop@K as final-hop top-K coverage in multi-hop retrieval cells."
   },
   "late-first-alerts": {
    "generated_at": "2026-12-05T10:37:15-05:00",
@@ -51576,9 +51637,9 @@
    "verifier_reason": "Passage directly states MS Teams Graph calls return HTTP 200 with valid token and empty media list, leaving agent to process nothing."
   },
   "mt-bench": {
-   "evidence_quote": "MT-Bench could preserve rough ranking order while failing much harder on separability",
-   "generated_at": "2026-12-10T06:43:02-05:00",
-   "input_hash": "8403b3556e442e57",
+   "evidence_quote": "run across MT-Bench, JudgeBench, and RewardBench",
+   "generated_at": "2026-12-11T16:46:55-05:00",
+   "input_hash": "496fd38eb0666385",
    "model": "inkling-2-mini",
    "name": "MT-Bench",
    "prompt_version": "d4",
@@ -51587,12 +51648,13 @@
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
     "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
     "notes-on-llm-judges-are-measurement-systems-not-oracles-opentrain-ai",
-    "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models"
+    "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
+    "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info"
    ],
-   "text": "MT-Bench is a benchmark for evaluating LLM judges, used to measure agreement and separability; it can preserve rough ranking order while failing much harder on separability.",
+   "text": "MT-Bench is a benchmark used to evaluate LLM judges and pairwise preference judgments.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe MT-Bench as a benchmark for evaluating judges, measuring agreement (kappa) and separability, preserving rough ranking while failing on separability."
+   "verifier_reason": "Passages use MT-Bench as a benchmark for evaluating LLM judges and pairwise preference judgments."
   },
   "mujoco": {
    "evidence_quote": "MuJoCo lowest (16.2%)",
@@ -52280,9 +52342,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "musique": {
-   "evidence_quote": "MuSiQue 4-hop",
-   "generated_at": "2026-12-10T13:47:20-05:00",
-   "input_hash": "34267da5acef61cf",
+   "evidence_quote": "across MuSiQue, 2WikiMultiHopQA and HotpotQA",
+   "generated_at": "2026-12-11T16:47:43-05:00",
+   "input_hash": "3ac6c5352d31ecb6",
    "model": "inkling-2-mini",
    "name": "MuSiQue",
    "prompt_version": "d4",
@@ -52292,12 +52354,12 @@
     "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to",
     "notes-on-multi-hop-rag-when-decomposing-questions-beats-retrieving-once-groundy",
     "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
-    "notes-on-single-agent-llms-outperform-multi-agent-systems-on-multi-hop-reasoning-under-equal"
+    "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval"
    ],
-   "text": "MuSiQue is a multi-hop question-answering dataset used to test decomposition, retrieval, and reasoning, including 4-hop settings.",
+   "text": "MuSiQue is a multi-hop question dataset used to evaluate retrieval, decomposition, entailment and readout systems.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe MuSiQue as a multi-hop QA dataset (including 4-hop settings) used to test decomposition, retrieval, and reasoning."
+   "verifier_reason": "Passages use MuSiQue as a multi-hop benchmark for retrieval, decomposition, entailment and readout evaluation."
   },
   "musique-4-hop": {
    "generated_at": "2026-12-05T23:31:27-05:00",
@@ -62782,20 +62844,22 @@
    "verifier_reason": "Passage places proxy routing in agent egress control and states it adds latency compounding across tool chains."
   },
   "psi": {
-   "evidence_quote": "The Population Stability Index on features like query length, intent label distribution, or retrieved-document identity, with a 0.10-to-0.25 band, gives an early warning that golden-set coverage is ageing even while judge scores hold steady.",
-   "generated_at": "2026-12-07T02:26:51-05:00",
-   "input_hash": "d0a9eb5639883a32",
+   "evidence_quote": "PSI < 0.1 means no shift, 0.1-0.25 minor, and > 0.25 significant.",
+   "generated_at": "2026-12-11T16:47:43-05:00",
+   "input_hash": "02b09eedebd4aff7",
    "model": "inkling-2-mini",
    "name": "PSI",
    "prompt_version": "d4",
    "source_notes": [
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
-    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals"
+    "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+    "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+    "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
    ],
-   "text": "PSI is the Population Stability Index on input features, used to flag golden-set coverage aging and give early warning before judge scores drop.",
+   "text": "PSI (Population Stability Index) is a metric for binned or categorical features that measures distribution shift, with 0.10-0.25 minor and above 0.25 significant.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define PSI on input features as flagging golden-set coverage aging and giving early warning before scores drop."
+   "verifier_reason": "Passages define PSI for binned/categorical features, measuring distribution shift, with 0.10-0.25 minor and >0.25 significant."
   },
   "public-agent-trajectories": {
    "evidence_quote": "public agent trajectories with 315,320 decoded reasoning blocks",
@@ -89997,5 +90061,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-11T12:50:18-05:00"
+ "updated_at": "2026-12-11T16:50:07-05:00"
 }
