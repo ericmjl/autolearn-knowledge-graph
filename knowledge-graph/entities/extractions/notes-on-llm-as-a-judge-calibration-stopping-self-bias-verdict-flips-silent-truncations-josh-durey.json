@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dc22099723eb89e6",
+ "extracted_at": "2026-12-10T22:16:40-05:00",
+ "prompt_tokens": 1630,
+ "completion_tokens": 7464,
+ "reasoning_tokens": 6570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 236.0,
+ "completion_tokens_all": 7464,
+ "entities": [
+  {
+   "name": "Josh Durey",
+   "type": "Person",
+   "quote": "Josh Durey lays out four habits for making an LLM-as-a-judge trustworthy"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "Josh Durey lays out four habits for making an LLM-as-a-judge trustworthy"
+  },
+  {
+   "name": "binary yes/no facts",
+   "type": "Concept",
+   "quote": "decompose vague star ratings into binary yes/no facts"
+  },
+  {
+   "name": "cross-vendor judge panel",
+   "type": "Method",
+   "quote": "split the writer model from a cross-vendor judge panel"
+  },
+  {
+   "name": "human golden set",
+   "type": "Dataset",
+   "quote": "Lock a 30-50 item human golden set before trusting any automated rubric."
+  },
+  {
+   "name": "false-pass rate",
+   "type": "Metric",
+   "quote": "False-pass rate is the share of defective outputs the automated judge mistakenly marks as acceptable"
+  },
+  {
+   "name": "exact pass/fail match",
+   "type": "Metric",
+   "quote": "track exact pass/fail match and false-pass rate"
+  },
+  {
+   "name": "raw average score",
+   "type": "Metric",
+   "quote": "minimizing false passes matters more than the raw average score"
+  },
+  {
+   "name": "star ratings",
+   "type": "Concept",
+   "quote": "1-to-5 star ratings cluster around 4 and flip with prompt formatting."
+  },
+  {
+   "name": "silent truncation",
+   "type": "Concept",
+   "quote": "Silent truncation hides partial replies behind HTTP 200 OK."
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "binary yes/no facts",
+   "quote": "making an LLM-as-a-judge trustworthy: decompose vague star ratings into binary yes/no facts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM-as-a-judge is made trustworthy by decomposing ratings into binary yes/no facts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "cross-vendor judge panel",
+   "quote": "making an LLM-as-a-judge trustworthy: decompose vague star ratings into binary yes/no facts, split the writer model from a cross-vendor judge panel",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to split the writer model from a cross-vendor judge panel.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "human golden set",
+   "relation": "measured_by",
+   "target": "exact pass/fail match",
+   "quote": "Lock a 30-50 item human golden set before trusting any automated rubric. Grade 30 to 50 real items by a domain expert across clean passes, borderline calls, and realistic defects, track exact pass/fail match and false-pass rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote says grade golden-set items and track exact pass/fail match."
+  },
+  {
+   "source": "false-pass rate",
+   "relation": "contrasts_with",
+   "target": "raw average score",
+   "quote": "False-pass rate is the share of defective outputs the automated judge mistakenly marks as acceptable; in customer-facing or instructional systems, minimizing false passes matters more than the raw average score.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts minimizing false passes with raw average score."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "cross-vendor judge panel",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "quote": "making an LLM-as-a-judge trustworthy: decompose vague star ratings into binary yes/no facts, split the writer model from a cross-vendor judge panel",
+   "verifier": "co_mention",
+   "verifier_reason": "Panel is mentioned as separate from writer model, not explicitly as part of LLM-as-a-judge."
+  }
+ ]
+}

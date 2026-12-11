@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1118,
+ "completion_tokens": 1269,
+ "reasoning_tokens": 1046,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 48.1,
+ "completion_tokens_all": 1269,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "binary yes/no facts",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-a-judge is made trustworthy by decomposing ratings into binary yes/no facts."
+  },
+  {
+   "id": 1,
+   "source": "LLM-as-a-judge",
+   "relation": "uses",
+   "target": "cross-vendor judge panel",
+   "verdict": "supported",
+   "reason": "Quote says to split the writer model from a cross-vendor judge panel."
+  },
+  {
+   "id": 2,
+   "source": "cross-vendor judge panel",
+   "relation": "part_of",
+   "target": "LLM-as-a-judge",
+   "verdict": "co_mention",
+   "reason": "Panel is mentioned as separate from writer model, not explicitly as part of LLM-as-a-judge."
+  },
+  {
+   "id": 3,
+   "source": "human golden set",
+   "relation": "measured_by",
+   "target": "exact pass/fail match",
+   "verdict": "supported",
+   "reason": "Quote says grade golden-set items and track exact pass/fail match."
+  },
+  {
+   "id": 4,
+   "source": "false-pass rate",
+   "relation": "contrasts_with",
+   "target": "raw average score",
+   "verdict": "supported",
+   "reason": "Quote contrasts minimizing false passes with raw average score."
+  }
+ ]
+}

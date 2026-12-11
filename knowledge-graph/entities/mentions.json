@@ -6846,7 +6846,7 @@
   "type": "Concept",
   "quote": "every modification lands in a manifest that names what it fixes and what it might harm",
   "id": "manifest",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
@@ -6855,7 +6855,7 @@
   "type": "Concept",
   "quote": "Harness edits become falsifiable hypotheses when every modification lands in a manifest",
   "id": "harness-edits",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
@@ -6864,7 +6864,7 @@
   "type": "Tool",
   "quote": "after each edit the evolve agent writes a change manifest",
   "id": "evolve-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
@@ -6882,7 +6882,7 @@
   "type": "Concept",
   "quote": "the closed loop is evaluate, diagnose, modify, verify, rollback",
   "id": "rollback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
@@ -6891,7 +6891,7 @@
   "type": "Method",
   "quote": "A shortcut decomposition tells the team what to measure",
   "id": "shortcut-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
@@ -6900,7 +6900,7 @@
   "type": "Method",
   "quote": "a manifest-backed loop tells the team whether the measurement survived",
   "id": "manifest-backed-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
@@ -6909,7 +6909,7 @@
   "type": "Concept",
   "quote": "The manifest gives the held-out gate a ledger",
   "id": "held-out-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
@@ -6936,7 +6936,7 @@
   "type": "Concept",
   "quote": "one that does not becomes a rollback event, not a silent cost",
   "id": "silent-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
@@ -6945,7 +6945,7 @@
   "type": "Concept",
   "quote": "one that does not becomes a rollback event, not a silent cost",
   "id": "rollback-event",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkable-goals-replace-imperative-steps-for-agents",
@@ -10303,6 +10303,114 @@
   "quote": "cross-corpus Pro V2 (24.07% vs 30.37%, RawHarness 27.04%)",
   "id": "rawharness",
   "how": "alias"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "binary-fact rubric",
+  "type": "Concept",
+  "quote": "the binary-fact rubric replaces 1-to-5 star scales",
+  "id": "binary-fact-rubric",
+  "how": "new"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "1-to-5 star scales",
+  "type": "Concept",
+  "quote": "the binary-fact rubric replaces 1-to-5 star scales",
+  "id": "1-to-5-star-scales",
+  "how": "new"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "cross-vendor panels",
+  "type": "Method",
+  "quote": "cross-vendor panels cut false passes from 5% to 0.0% on seeded bugs",
+  "id": "cross-vendor-panels",
+  "how": "new"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "false-pass rate",
+  "type": "Metric",
+  "quote": "a false-pass rate, not a mean score, is the honest headline",
+  "id": "false-pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "calibration gate",
+  "type": "Concept",
+  "quote": "the calibration gate re-checks a fixed 30-50 item set every time the rubric or judge changes",
+  "id": "calibration-gate",
+  "how": "alias"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "refresh cycle",
+  "type": "Method",
+  "quote": "the refresh cycle publishes a versioned dataset with source window and scorer versions",
+  "id": "refresh-cycle",
+  "how": "alias"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "silent truncation",
+  "type": "Concept",
+  "quote": "silent truncation checked in Python keeps the judge honest on the front edge",
+  "id": "silent-truncation",
+  "how": "new"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "Python",
+  "type": "Tool",
+  "quote": "stop reasons are checked in Python before any grade is trusted",
+  "id": "python",
+  "how": "new"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "judge-side change",
+  "type": "Concept",
+  "quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff",
+  "id": "judge-side-change",
+  "how": "new"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "dataset-side change",
+  "type": "Concept",
+  "quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff",
+  "id": "dataset-side-change",
+  "how": "new"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "Josh Durey",
+  "type": "Person",
+  "quote": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey",
+  "id": "josh-durey",
+  "how": "new"
+ },
+ {
+  "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+  "kind": "evergreen",
+  "surface": "LLM-as-a-Judge Calibration",
+  "type": "Paper",
+  "quote": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey",
+  "id": "llm-as-a-judge-calibration",
+  "how": "new"
  },
  {
   "note": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
@@ -24945,7 +25053,7 @@
   "type": "Concept",
   "quote": "Every modification lands in files with a change manifest.",
   "id": "change-manifest",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
@@ -24954,7 +25062,7 @@
   "type": "Concept",
   "quote": "prompt-only variants actually decreased while memory, tools, and middleware showed the more significant improvements",
   "id": "prompt-only-variants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
@@ -24972,7 +25080,7 @@
   "type": "Concept",
   "quote": "Three observability layers keep evolution honest.",
   "id": "three-observability-layers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
@@ -24990,7 +25098,7 @@
   "type": "Concept",
   "quote": "Regression risk remains the weak predictor.",
   "id": "regression-risk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-evaluations-task-suites-and-pass-criteria",
@@ -43557,6 +43665,96 @@
   "type": "Concept",
   "quote": "Failed sessions, escalations, and anomalous trajectory lengths become new regression tasks",
   "id": "regression-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "Josh Durey",
+  "type": "Person",
+  "quote": "Josh Durey lays out four habits for making an LLM-as-a-judge trustworthy",
+  "id": "josh-durey",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "Josh Durey lays out four habits for making an LLM-as-a-judge trustworthy",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "binary yes/no facts",
+  "type": "Concept",
+  "quote": "decompose vague star ratings into binary yes/no facts",
+  "id": "binary-yes-no-facts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "cross-vendor judge panel",
+  "type": "Method",
+  "quote": "split the writer model from a cross-vendor judge panel",
+  "id": "cross-vendor-judge-panel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "human golden set",
+  "type": "Dataset",
+  "quote": "Lock a 30-50 item human golden set before trusting any automated rubric.",
+  "id": "human-golden-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "false-pass rate",
+  "type": "Metric",
+  "quote": "False-pass rate is the share of defective outputs the automated judge mistakenly marks as acceptable",
+  "id": "false-pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "exact pass/fail match",
+  "type": "Metric",
+  "quote": "track exact pass/fail match and false-pass rate",
+  "id": "exact-pass-fail-match",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "raw average score",
+  "type": "Metric",
+  "quote": "minimizing false passes matters more than the raw average score",
+  "id": "raw-average-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "star ratings",
+  "type": "Concept",
+  "quote": "1-to-5 star ratings cluster around 4 and flip with prompt formatting.",
+  "id": "star-ratings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+  "kind": "source-note",
+  "surface": "silent truncation",
+  "type": "Concept",
+  "quote": "Silent truncation hides partial replies behind HTTP 200 OK.",
+  "id": "silent-truncation",
   "how": "alias"
  },
  {

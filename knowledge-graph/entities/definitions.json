@@ -91,6 +91,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes 1,794 annotated trajectories across 7 frontier models and 3 scaffolds used to study failure as a process."
   },
+  "1-to-5-star-scales": {
+   "generated_at": "2026-12-10T22:47:59-05:00",
+   "input_hash": "aee8efa0b6a9f69f",
+   "model": "inkling-2-mini",
+   "name": "1-to-5 star scales",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "1.65x-contagion-multiplier": {
    "generated_at": "2026-12-10T19:48:12-05:00",
    "input_hash": "a340d8e9f866c90a",
@@ -8479,6 +8493,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage ties binary ECE to calibration (calibration improves binary ECE), supporting it as a calibration metric."
   },
+  "binary-fact-rubric": {
+   "evidence_quote": "the binary-fact rubric replaces 1-to-5 star scales",
+   "generated_at": "2026-12-10T22:47:59-05:00",
+   "input_hash": "876d6f46e45551cf",
+   "model": "inkling-2-mini",
+   "name": "binary-fact rubric",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change"
+   ],
+   "text": "The binary-fact rubric is a rubric that replaces 1-to-5 star scales.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly states the binary-fact rubric replaces 1-to-5 star scales."
+  },
   "binary-labels": {
    "evidence_quote": "Binary labels outperform multi-point scales.",
    "generated_at": "2026-12-06T10:26:25-05:00",
@@ -8569,6 +8598,21 @@
    "type": "Concept",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "binary-yes-no-facts": {
+   "evidence_quote": "decompose vague star ratings into binary yes/no facts",
+   "generated_at": "2026-12-10T22:47:59-05:00",
+   "input_hash": "f3f7e38ac60e5586",
+   "model": "inkling-2-mini",
+   "name": "binary yes/no facts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+   ],
+   "text": "Binary yes/no facts are the specific checks into which vague star ratings are decomposed for an LLM-as-a-judge.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says vague star ratings are decomposed into binary yes/no facts for an LLM-as-a-judge."
   },
   "binding": {
    "evidence_quote": "Binding and fingerprinting together close replayable reasoning attacks",
@@ -10280,21 +10324,22 @@
   },
   "calibration-gate": {
    "evidence_quote": "the calibration gate itself is discriminability screening, self-preference screening, and human-label agreement above roughly 0.80",
-   "generated_at": "2026-12-06T15:31:00-05:00",
-   "input_hash": "2d36d805909ef236",
+   "generated_at": "2026-12-10T22:47:10-05:00",
+   "input_hash": "a133fcbe6d2fcc0f",
    "model": "inkling-2-mini",
    "name": "calibration gate",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
     "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
     "notes-on-your-llm-judge-is-untested-software-gate-it-like-the-rest-of-the-suite",
     "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
    ],
-   "text": "A calibration gate is a screening step a judge must pass before it can block merges, checking discriminability, self-preference, and human-label agreement above roughly 0.80.",
+   "text": "A calibration gate is a screening step for an LLM judge that checks discriminability, self-preference, and human-label agreement above roughly 0.80, and re-checks a fixed 30-50 item set when the rubric or judge changes, before the judge can block a merge.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define the gate as discriminability, self-preference, and human-label agreement above ~0.80, required before a judge blocks merges."
+   "verifier_reason": "Passages state it is discriminability/self-preference/human-label agreement screening above ~0.80, re-checks a fixed 30-50 item set on rubric/judge change, and gates merge-blocking."
   },
   "calibration-loop": {
    "evidence_quote": "the calibration loop, where reviewers adjudicate disagreements and tighten requirements until verdicts stabilize",
@@ -18803,6 +18848,37 @@
    "verdict": "supported",
    "verifier_reason": "Passage says shortcut visible only by comparing early and late checkpoints; score visibility does not substitute."
   },
+  "cross-vendor-judge-panel": {
+   "evidence_quote": "split the writer model from a cross-vendor judge panel",
+   "generated_at": "2026-12-10T22:48:21-05:00",
+   "input_hash": "1de6ecf97fa31e44",
+   "model": "inkling-2-mini",
+   "name": "cross-vendor judge panel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+   ],
+   "text": "A cross-vendor judge panel is a panel of judges from different vendors, used to keep grading separate from the writer model.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to split the writer model from a cross-vendor judge panel, implying separate grading judges from different vendors."
+  },
+  "cross-vendor-panels": {
+   "candidate": "Cross-vendor panels are a technique that cut false passes from 5% to 0.0% on seeded bugs, unlike re-asking one model, which only proves agreement with its own blindspots.",
+   "evidence_quote": "cross-vendor panels cut false passes from 5% to 0.0% on seeded bugs",
+   "generated_at": "2026-12-10T22:48:21-05:00",
+   "input_hash": "622fe6c1547f93cf",
+   "model": "inkling-2-mini",
+   "name": "cross-vendor panels",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change"
+   ],
+   "text": "",
+   "type": "Method",
+   "verdict": "not_a_definition",
+   "verifier_reason": "Passage reports a specific result (5% to 0.0% false passes) and comparison, not what the technique is."
+  },
   "crossover-arithmetic": {
    "evidence_quote": "price consequence with crossover arithmetic from public benchmark data",
    "generated_at": "2026-12-04T20:11:34-05:00",
@@ -19601,6 +19677,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states it is a controlled process detecting drift, refreshing samples, preserving regressions, and distinguishing contract change from model degradation."
+  },
+  "dataset-side-change": {
+   "evidence_quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff",
+   "generated_at": "2026-12-10T22:48:21-05:00",
+   "input_hash": "3b12da59e17548d6",
+   "model": "inkling-2-mini",
+   "name": "dataset-side change",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change"
+   ],
+   "text": "The dataset-side change is the change in the labeled candidates under the current rubric, isolated from the judge-side change by the frozen window and the published diff.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly defines it as re-labeling candidates under the current rubric, isolated from judge-side change by frozen window and published diff."
   },
   "dataset-versioning": {
    "evidence_quote": "bump the dataset version, document what changed and why",
@@ -26404,6 +26495,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says forcing rationale before score measurably improved exact-match agreement across the benchmark."
   },
+  "exact-pass-fail-match": {
+   "evidence_quote": "track exact pass/fail match and false-pass rate",
+   "generated_at": "2026-12-10T22:48:21-05:00",
+   "input_hash": "5f0fe80d3f1a7ca9",
+   "model": "inkling-2-mini",
+   "name": "exact pass/fail match",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+   ],
+   "text": "Exact pass/fail match is a metric tracked when re-running a human-labeled golden set after every rubric edit.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage says to track exact pass/fail match and re-run the human golden set items after every rubric edit."
+  },
   "exact-reasoning-traces": {
    "evidence_quote": "Exact reasoning traces transfer more capability than reasoning summaries",
    "generated_at": "2026-12-04T23:33:49-05:00",
@@ -27792,19 +27898,21 @@
    "verifier_reason": "Passage calls them known failure modes and notes overly strict evaluation can mark reasonable inferences unfaithful."
   },
   "false-pass-rate": {
-   "evidence_quote": "a full-hop set must gate as one set, with a false-pass rate reported",
-   "generated_at": "2026-12-04T14:26:09-05:00",
-   "input_hash": "ea8131ba116063af",
+   "evidence_quote": "False-pass rate is the share of defective outputs the automated judge mistakenly marks as acceptable",
+   "generated_at": "2026-12-10T22:47:10-05:00",
+   "input_hash": "483328434e9950bc",
    "model": "inkling-2-mini",
    "name": "false-pass rate",
    "prompt_version": "d4",
    "source_notes": [
-    "a-passing-sufficiency-gate-can-be-an-edit-detector"
+    "a-passing-sufficiency-gate-can-be-an-edit-detector",
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
    ],
-   "text": "A false-pass rate is a reported measure for a full-hop set gated as one set, with retrieval treated as a separate control from passage relevance.",
+   "text": "False-pass rate is the share of defective outputs an automated judge mistakenly marks as acceptable, tracked alongside exact pass/fail match and reported instead of a raw mean score.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage says a full-hop set gates as one set with a false-pass rate reported and retrieval treated as a separate control from passage relevance."
+   "verifier_reason": "Passages define it as share of defective outputs judge marks acceptable, tracked with exact pass/fail match and reported instead of raw mean score."
   },
   "false-pass-regime": {
    "evidence_quote": "the false-pass regime in multi-hop where no single passage contains the full answer",
@@ -37439,6 +37547,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage frames it as the reference for agreement with a judge model; human labels/agreement are implied."
   },
+  "human-golden-set": {
+   "evidence_quote": "Lock a 30-50 item human golden set before trusting any automated rubric.",
+   "generated_at": "2026-12-10T22:48:54-05:00",
+   "input_hash": "327c7f06db3e4d80",
+   "model": "inkling-2-mini",
+   "name": "human golden set",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+   ],
+   "text": "A 30-50 item set of real items graded by a domain expert across clean passes, borderline calls and realistic defects, used to check an automated rubric before trusting it.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passage directly describes a 30-50 item real-item set graded by a domain expert across clean passes, borderline calls and defects, used before trusting a rubric."
+  },
   "human-in-the-loop-loop": {
    "evidence_quote": "a weekly human-in-the-loop loop that samples about 300 generated explanations",
    "generated_at": "2026-12-05T23:26:07-05:00",
@@ -40694,6 +40817,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes harness evolution and the model on top as coupled halves of a joint system, both at risk of adapting to a slice."
   },
+  "josh-durey": {
+   "evidence_quote": "Josh Durey lays out four habits for making an LLM-as-a-judge trustworthy",
+   "generated_at": "2026-12-10T22:47:10-05:00",
+   "input_hash": "a4eb7f7380c45b61",
+   "model": "inkling-2-mini",
+   "name": "Josh Durey",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+   ],
+   "text": "Josh Durey is a person who lays out four habits for making an LLM-as-a-judge trustworthy, including binary yes/no facts, cross-vendor judge panels, API cutoff checks, and a re-run human-labeled golden set.",
+   "type": "Person",
+   "verdict": "supported",
+   "verifier_reason": "Passage explicitly says Josh Durey lays out four habits for making an LLM-as-a-judge trustworthy, matching the definition."
+  },
   "json-rpc-2.0": {
    "evidence_quote": "Google's A2A protocol (JSON-RPC 2.0 over HTTPS, Agent Cards, 50+ partners)",
    "generated_at": "2026-12-04T20:19:31-05:00",
@@ -41141,6 +41280,21 @@
    "type": "Metric",
    "verdict": "supported",
    "verifier_reason": "Passage directly defines Judge Sensitivity Score as measuring verdict shifts from meaning-preserving prompt paraphrase."
+  },
+  "judge-side-change": {
+   "evidence_quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff",
+   "generated_at": "2026-12-10T22:48:54-05:00",
+   "input_hash": "b6eae9d99890d017",
+   "model": "inkling-2-mini",
+   "name": "judge-side change",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change"
+   ],
+   "text": "The change on the judge side, isolated from the dataset-side change by re-running the same fixed items after every rubric edit and tracking exact pass/fail match and false-pass rate.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says judge-side delta is isolated by re-running the same items after rubric edits and tracking exact pass/fail match and false-pass rate."
   },
   "judge-tax": {
    "evidence_quote": "the price gap between cheap and frontier models covers the judge tax",
@@ -44224,6 +44378,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passages describe a model scoring/labeling outputs, claims, or traces for subjective assessments, faithfulness checks, and evaluation."
+  },
+  "llm-as-a-judge-calibration": {
+   "evidence_quote": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey",
+   "generated_at": "2026-12-10T22:48:54-05:00",
+   "input_hash": "e6b76e363450398f",
+   "model": "inkling-2-mini",
+   "name": "LLM-as-a-Judge Calibration",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change"
+   ],
+   "text": "A paper by Josh Durey on stopping self-bias, verdict flips and silent truncations in LLM-as-a-Judge calibration.",
+   "type": "Paper",
+   "verdict": "supported",
+   "verifier_reason": "Passage gives the title and author, implying a paper by Josh Durey on self-bias, verdict flips and silent truncations."
   },
   "llm-as-a-judge-evaluations": {
    "evidence_quote": "A statistical framework for reporting LLM-as-a-judge evaluations",
@@ -61274,6 +61443,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage directly states it packages zero-LLM strategies plus LLM summarization with a TieredCompaction orchestrator escalating only as needed."
   },
+  "python": {
+   "generated_at": "2026-12-10T22:48:54-05:00",
+   "input_hash": "1fd3286ddfb54592",
+   "model": "inkling-2-mini",
+   "name": "Python",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change"
+   ],
+   "text": "",
+   "type": "Tool",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "python-evaluators": {
    "evidence_quote": "Evaluator matches traces by event type, name and properties",
    "generated_at": "2026-12-04T16:28:56-05:00",
@@ -62985,6 +63168,22 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe raw agreement as a judge-validation measure that overstates reliability and chance-corrected discriminative ability relative to Cohen's kappa."
   },
+  "raw-average-score": {
+   "candidate": "Raw average score is a metric for judging outputs; the notes say false-pass rate matters more than it.",
+   "evidence_quote": "minimizing false passes matters more than the raw average score",
+   "generated_at": "2026-12-10T22:49:21-05:00",
+   "input_hash": "f215599099b60552",
+   "model": "inkling-2-mini",
+   "name": "raw average score",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+   ],
+   "text": "",
+   "type": "Metric",
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: talks about the notes instead of the entity; verifier: Passage contrasts raw average score with false-pass rate in judging outputs and notes false-pass rate matters more."
+  },
   "raw-context-clearing": {
    "evidence_quote": "clearing every assistant message breaks the pollution but also deletes drafts, decisions, and tool-call results that later turns refer back to",
    "generated_at": "2026-12-08T04:24:06-05:00",
@@ -64619,18 +64818,19 @@
   },
   "refresh-cycle": {
    "evidence_quote": "a repeatable refresh cycle (freeze a window, generate candidates, deduplicate, stratified labeling, re-run calibration, publish a new immutable version)",
-   "generated_at": "2026-12-04T19:40:11-05:00",
-   "input_hash": "17f304c31a97696d",
+   "generated_at": "2026-12-10T22:47:10-05:00",
+   "input_hash": "84bb247d7e48acda",
    "model": "inkling-2-mini",
    "name": "refresh cycle",
    "prompt_version": "d4",
    "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
     "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow"
    ],
-   "text": "A refresh cycle is a repeatable process that freezes a window, generates candidates, deduplicates, does stratified labeling, re-runs calibration, and publishes a new immutable version.",
+   "text": "A refresh cycle is a repeatable workflow that freezes a production window, generates and deduplicates candidates, applies stratified labeling, re-runs calibration, and publishes a new immutable versioned dataset with source window and scorer versions.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage explicitly defines the repeatable refresh cycle with the same steps listed in the definition."
+   "verifier_reason": "Passages describe a repeatable cycle: freeze window, generate/deduplicate candidates, stratified labeling, re-run calibration, publish immutable versioned dataset with source window and scorer versions."
   },
   "refresh-loop": {
    "evidence_quote": "the fix is a refresh loop that samples production traces",
@@ -72360,6 +72560,20 @@
    "verdict": "supported",
    "verifier_reason": "Passage describes comparing every run against a known-good baseline with meaningful delta plus ~2-sigma, z-test for rates, SE of difference for continuous metrics."
   },
+  "silent-cost": {
+   "generated_at": "2026-12-10T22:49:21-05:00",
+   "input_hash": "cea878086b63e8d2",
+   "model": "inkling-2-mini",
+   "name": "silent cost",
+   "prompt_version": "d4",
+   "source_notes": [
+    "change-manifests-turn-harness-edits-into-verifiable-hypotheses"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
   "silent-drift": {
    "evidence_quote": "The wrong choice for a corpus type causes silent drift",
    "generated_at": "2026-12-05T08:42:56-05:00",
@@ -72510,6 +72724,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage contrasts silent success with loud crashes, says it compounds, and context describes agents reporting success while processing nothing."
+  },
+  "silent-truncation": {
+   "evidence_quote": "Silent truncation hides partial replies behind HTTP 200 OK.",
+   "generated_at": "2026-12-10T22:47:59-05:00",
+   "input_hash": "c301482a7787f638",
+   "model": "inkling-2-mini",
+   "name": "silent truncation",
+   "prompt_version": "d4",
+   "source_notes": [
+    "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+   ],
+   "text": "Silent truncation is a failure mode where partial replies are hidden behind HTTP 200 OK, such as finish_reason = length or empty thinking blocks, so stop reasons are checked in Python before grading.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passages define it as partial replies hidden behind HTTP 200 OK (finish_reason=length or empty thinking blocks), with stop reasons checked in Python before grading."
   },
   "simon-willison": {
    "candidate": "Simon Willison is a person who writes notes and reports on AI-agent risks, including the lethal trifecta, compaction-prompt subversion, and encrypted chain-of-thought blocks.",
@@ -75106,6 +75336,21 @@
    "type": "Paper",
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a Stanford/Berkeley study comparing March vs June 2023 GPT-4, finding drops in prime-number identification and directly executable code output."
+  },
+  "star-ratings": {
+   "evidence_quote": "1-to-5 star ratings cluster around 4 and flip with prompt formatting.",
+   "generated_at": "2026-12-10T22:49:21-05:00",
+   "input_hash": "f0ea01bd0586d98b",
+   "model": "inkling-2-mini",
+   "name": "star ratings",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey"
+   ],
+   "text": "Star ratings are 1-to-5 ratings a model gives, which cluster around 4 and can flip with prompt formatting.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states 1-to-5 ratings cluster around 4 and flip with prompt formatting."
   },
   "starcoder-data": {
    "evidence_quote": "8-18% of HumanEval-overlapping content in pretraining corpora like RedPajama-Data-1T and StarCoder-Data",
@@ -79610,6 +79855,21 @@
    "type": "Method",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "three-observability-layers": {
+   "evidence_quote": "Component observability knows where every harness part lives and how it registers changes; experience observability compresses raw traces into failure reports; decision observability holds each modification to its manifest predictions.",
+   "generated_at": "2026-12-10T22:49:21-05:00",
+   "input_hash": "6c8e496a37cf1c61",
+   "model": "inkling-2-mini",
+   "name": "Three observability layers",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve"
+   ],
+   "text": "Three observability layers are component, experience, and decision observability; they keep evolution honest by tracking harness parts, compressing traces into failure reports, and checking modifications against manifest predictions.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage names component, experience, and decision observability with matching functions."
   },
   "three-part-detector": {
    "evidence_quote": "A three-part detector flags SILENT_FAILURE and UNDERSHOOTING.",
@@ -87370,5 +87630,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-10T21:50:25-05:00"
+ "updated_at": "2026-12-10T22:49:47-05:00"
 }

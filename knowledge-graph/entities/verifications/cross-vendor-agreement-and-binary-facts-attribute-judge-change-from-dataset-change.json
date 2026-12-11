@@ -1,0 +1,46 @@
+{
+ "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 998,
+ "completion_tokens": 869,
+ "reasoning_tokens": 678,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 869,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "binary-fact rubric",
+   "relation": "contrasts_with",
+   "target": "1-to-5 star scales",
+   "verdict": "supported",
+   "reason": "Quote says binary-fact rubric replaces 1-to-5 star scales, an alternative/replacement."
+  },
+  {
+   "id": 1,
+   "source": "judge-side change",
+   "relation": "contrasts_with",
+   "target": "dataset-side change",
+   "verdict": "co_mention",
+   "reason": "Quote only says dataset-side change is isolated from judge-side change; no contrast asserted."
+  },
+  {
+   "id": 2,
+   "source": "LLM-as-a-Judge Calibration",
+   "relation": "proposed_by",
+   "target": "Josh Durey",
+   "verdict": "supported",
+   "reason": "Title lists Josh Durey as author/source of the calibration work."
+  },
+  {
+   "id": 3,
+   "source": "silent truncation",
+   "relation": "depends_on",
+   "target": "Python",
+   "verdict": "co_mention",
+   "reason": "Quote says truncation is checked in Python; does not assert truncation depends on Python."
+  }
+ ]
+}

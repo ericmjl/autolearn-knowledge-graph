@@ -34671,6 +34671,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "binary-fact-rubric": {
+   "name": "binary-fact rubric",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "1-to-5-star-scales": {
+   "name": "1-to-5 star scales",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-vendor-panels": {
+   "name": "cross-vendor panels",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-truncation": {
+   "name": "silent truncation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "python": {
+   "name": "Python",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-side-change": {
+   "name": "judge-side change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dataset-side-change": {
+   "name": "dataset-side change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "josh-durey": {
+   "name": "Josh Durey",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-a-judge-calibration": {
+   "name": "LLM-as-a-Judge Calibration",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-yes-no-facts": {
+   "name": "binary yes/no facts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-vendor-judge-panel": {
+   "name": "cross-vendor judge panel",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-golden-set": {
+   "name": "human golden set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-pass-fail-match": {
+   "name": "exact pass/fail match",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-average-score": {
+   "name": "raw average score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "star-ratings": {
+   "name": "star ratings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -50286,6 +50376,76 @@
    "string": 0.867,
    "cosine": 0.743,
    "note": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "binary-fact rubric",
+   "b": "binary rubrics",
+   "b_id": "binary-rubrics",
+   "string": 0.839,
+   "cosine": 0.878,
+   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Python",
+   "b": "Python scripts",
+   "b_id": "python-scripts",
+   "string": 0.632,
+   "cosine": 0.871,
+   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dataset-side change",
+   "b": "judge-side change",
+   "b_id": "judge-side-change",
+   "string": 0.778,
+   "cosine": 0.792,
+   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cross-vendor judge panel",
+   "b": "cross-vendor panels",
+   "b_id": "cross-vendor-panels",
+   "string": 0.857,
+   "cosine": 0.921,
+   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human golden set",
+   "b": "Human gold set",
+   "b_id": "human-gold-set",
+   "string": 0.933,
+   "cosine": 0.901,
+   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exact pass/fail match",
+   "b": "exact match",
+   "b_id": "exact-match",
+   "string": 0.688,
+   "cosine": 0.867,
+   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "raw average score",
+   "b": "single average score",
+   "b_id": "single-average-score",
+   "string": 0.757,
+   "cosine": 0.771,
+   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

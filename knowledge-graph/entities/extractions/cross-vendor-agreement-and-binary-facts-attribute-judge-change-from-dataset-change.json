@@ -1,0 +1,121 @@
+{
+ "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "464447f373e07aab",
+ "extracted_at": "2026-12-10T22:20:31-05:00",
+ "prompt_tokens": 1607,
+ "completion_tokens": 8287,
+ "reasoning_tokens": 7388,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 463.4,
+ "completion_tokens_all": 20287,
+ "entities": [
+  {
+   "name": "binary-fact rubric",
+   "type": "Concept",
+   "quote": "the binary-fact rubric replaces 1-to-5 star scales"
+  },
+  {
+   "name": "1-to-5 star scales",
+   "type": "Concept",
+   "quote": "the binary-fact rubric replaces 1-to-5 star scales"
+  },
+  {
+   "name": "cross-vendor panels",
+   "type": "Method",
+   "quote": "cross-vendor panels cut false passes from 5% to 0.0% on seeded bugs"
+  },
+  {
+   "name": "false-pass rate",
+   "type": "Metric",
+   "quote": "a false-pass rate, not a mean score, is the honest headline"
+  },
+  {
+   "name": "calibration gate",
+   "type": "Concept",
+   "quote": "the calibration gate re-checks a fixed 30-50 item set every time the rubric or judge changes"
+  },
+  {
+   "name": "refresh cycle",
+   "type": "Method",
+   "quote": "the refresh cycle publishes a versioned dataset with source window and scorer versions"
+  },
+  {
+   "name": "silent truncation",
+   "type": "Concept",
+   "quote": "silent truncation checked in Python keeps the judge honest on the front edge"
+  },
+  {
+   "name": "Python",
+   "type": "Tool",
+   "quote": "stop reasons are checked in Python before any grade is trusted"
+  },
+  {
+   "name": "judge-side change",
+   "type": "Concept",
+   "quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff"
+  },
+  {
+   "name": "dataset-side change",
+   "type": "Concept",
+   "quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff"
+  },
+  {
+   "name": "Josh Durey",
+   "type": "Person",
+   "quote": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey"
+  },
+  {
+   "name": "LLM-as-a-Judge Calibration",
+   "type": "Paper",
+   "quote": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey"
+  }
+ ],
+ "relations": [
+  {
+   "source": "binary-fact rubric",
+   "relation": "contrasts_with",
+   "target": "1-to-5 star scales",
+   "quote": "the binary-fact rubric replaces 1-to-5 star scales",
+   "verifier": "supported",
+   "verifier_reason": "Quote says binary-fact rubric replaces 1-to-5 star scales, an alternative/replacement."
+  },
+  {
+   "source": "LLM-as-a-Judge Calibration",
+   "relation": "proposed_by",
+   "target": "Josh Durey",
+   "quote": "LLM-as-a-Judge Calibration: Stopping Self-Bias, Verdict Flips & Silent Truncations · Josh Durey",
+   "verifier": "supported",
+   "verifier_reason": "Title lists Josh Durey as author/source of the calibration work."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judge-side change",
+   "relation": "contrasts_with",
+   "target": "dataset-side change",
+   "quote": "the dataset-side change is isolated from the judge-side change by the frozen window and the published diff",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only says dataset-side change is isolated from judge-side change; no contrast asserted."
+  },
+  {
+   "source": "silent truncation",
+   "relation": "depends_on",
+   "target": "Python",
+   "quote": "silent truncation checked in Python keeps the judge honest on the front edge",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says truncation is checked in Python; does not assert truncation depends on Python."
+  }
+ ]
+}
