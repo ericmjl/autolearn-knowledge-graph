@@ -55,6 +55,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-reward-hacking-behavior-can-generalize-across-tasks-lesswrong|Reward hacking behavior can generalize across tasks — LessWrong]]
 - [[notes-on-rag-is-read-only-memory|RAG Is Read-Only Memory]]
 - [[notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and|Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]]
+- [[notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval|Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval]]
 
 ## Notes
 
@@ -99,6 +100,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand|Tool retrieval keeps names and descriptions visible while schemas load on demand]]
 - [[surface-matching-cannot-certify-a-rewritten-benchmark-prompt|Surface matching cannot certify a rewritten benchmark prompt]]
 - [[a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed|A compiled wiki stays current by recompiling the claims whose sources changed]]
+- [[per-query-gating-spends-the-reranker-only-where-it-earns-coverage|Per-query gating spends the reranker only where it earns coverage]]
 
 ## See also
 

@@ -25749,6 +25749,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/construction-validity-does-not-guarantee-a-probe-fires-pre-action.md"
+    },
+    {
+      "id": "raw-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+      "type": "RawArticle",
+      "label": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+      "title": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+      "url": "https://arxiv.org/abs/2609.22880",
+      "hash_sha256": "3aab089bcb64c570",
+      "fetched_at": "2026-12-11T18:04:24Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/per-query-gating-of-llm-rerankers-for-multi-hop-retrieval.md",
+      "created_at": "2026-12-11T18:16:29Z"
+    },
+    {
+      "id": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+      "type": "SourceNote",
+      "label": "Notes on: Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+      "title": "Notes on: Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+      "raw": "per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+      "url": "https://arxiv.org/abs/2609.22880",
+      "created_at": "2026-12-11T18:05:33Z",
+      "updated_at": "2026-12-11T18:05:33Z",
+      "path": "source-notes/notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval.md"
+    },
+    {
+      "id": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+      "type": "EvergreenNote",
+      "label": "Per-query gating spends the reranker only where it earns coverage",
+      "title": "Per-query gating spends the reranker only where it earns coverage",
+      "slug": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+      "inputs": [
+        "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+        "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2609.22880",
+        "https://en.wikipedia.org/wiki/Rag",
+        "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-11T18:12:40Z",
+      "updated_at": "2026-12-11T18:12:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-query-gating-spends-the-reranker-only-where-it-earns-coverage.md"
     }
   ],
   "edges": [
@@ -38439,6 +38487,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -39927,6 +39982,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-patterns-for-building-cybersecurity-evals",
       "target": "raw-patterns-for-building-cybersecurity-evals"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+      "target": "raw-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval"
     },
     {
       "type": "SUMMARIZES",
@@ -44890,6 +44950,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+      "target": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
+      "target": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
       "target": "notes-on-verifying-the-verifiers-towards-autonomous-policy-evaluation"
     },
@@ -47243,8 +47313,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
-      "target": "tool-results",
+      "source": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
+      "target": "multi-hop-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
