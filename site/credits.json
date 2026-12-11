@@ -2085,6 +2085,13 @@
   "publication": "eugeneyan.com",
   "date": "2026-06-21"
  },
+ "per-query-gating-of-llm-rerankers-for-multi-hop-retrieval": {
+  "title": "Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval",
+  "url": "https://arxiv.org/abs/2609.22880",
+  "authors": "Bacellar, Andre",
+  "publication": "arXiv.org",
+  "date": "2026-09-19"
+ },
  "performance-drift-in-agent-systems": {
   "title": "Performance Drift in Agent Systems",
   "url": "https://metix.ai/research/agent-performance-drift",
