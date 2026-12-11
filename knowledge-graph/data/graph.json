@@ -24833,6 +24833,100 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/calibrated-and-floors-keep-harness-gains-above-noise.md"
+    },
+    {
+      "id": "tool-descriptions",
+      "type": "Concept",
+      "label": "Tool Descriptions",
+      "created_at": "2026-12-11T02:17:01.692914Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+        "harness-configuration-is-per-model-across-every-knob",
+        "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+        "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+        "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+        "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+        "notes-on-writing-effective-tools-for-ai-agents",
+        "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change"
+      ]
+    },
+    {
+      "id": "agent-writes",
+      "type": "Concept",
+      "label": "Agent Writes",
+      "created_at": "2026-12-11T02:17:01.692914Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+        "compaction-summaries-recycle-instructions-into-trusted-state",
+        "notes-on-agentic-verification",
+        "notes-on-harness-design-for-long-running-apps",
+        "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+        "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+        "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+        "typed-invariants-turn-compaction-boundaries-into-testable-checkpoints"
+      ]
+    },
+    {
+      "id": "raw-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "type": "RawArticle",
+      "label": "AHE Deep Dive: How Coding Agent Harnesses Automatically Evolve",
+      "title": "AHE Deep Dive: How Coding Agent Harnesses Automatically Evolve",
+      "url": "https://dev.to/luhuidev/ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve-2him",
+      "hash_sha256": "705a58ede8466854",
+      "fetched_at": "2026-12-11T02:03:23Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve.md",
+      "created_at": "2026-12-11T02:17:01Z"
+    },
+    {
+      "id": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "type": "SourceNote",
+      "label": "Notes on: AHE Deep Dive: How Coding Agent Harnesses Automatically Evolve",
+      "title": "Notes on: AHE Deep Dive: How Coding Agent Harnesses Automatically Evolve",
+      "raw": "ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "url": "https://dev.to/luhuidev/ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve-2him",
+      "created_at": "2026-12-11T02:09:02Z",
+      "updated_at": "2026-12-11T02:09:02Z",
+      "path": "source-notes/notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve.md"
+    },
+    {
+      "id": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "type": "EvergreenNote",
+      "label": "Change manifests turn harness edits into verifiable hypotheses",
+      "title": "Change manifests turn harness edits into verifiable hypotheses",
+      "slug": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "inputs": [
+        "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+        "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+        "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
+      ],
+      "provenance_urls": [
+        "https://dev.to/luhuidev/ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve-2him",
+        "https://wenwen-d.github.io/blog/harness-delta-attribution/",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3"
+      ],
+      "created_at": "2026-12-11T02:13:40Z",
+      "updated_at": "2026-12-11T02:13:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/change-manifests-turn-harness-edits-into-verifiable-hypotheses.md"
     }
   ],
   "edges": [
@@ -36809,6 +36903,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -36977,6 +37078,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why",
       "target": "raw-agreement-measurement-for-rubric-based-llm-judges-what-to-report-and-why"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "raw-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve"
     },
     {
       "type": "SUMMARIZES",
@@ -40280,6 +40386,21 @@
       "target": "aggregate-checkpoint-metrics-hide-localized-reward-hacking",
       "why": "Note B independently corroborates Note A\u2019s claim that presence detection and exact localization are separate problems, while adding a different mechanism/scope rather than making the identical claim.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle"
     },
     {
       "type": "SYNTHESIZES",
@@ -45358,8 +45479,141 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "calibrated-and-floors-keep-harness-gains-above-noise",
+      "source": "notes-on-agentic-verification",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
       "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-writing-effective-tools-for-ai-agents",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
+      "target": "evolved-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-summaries-recycle-instructions-into-trusted-state",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-configuration-is-per-model-across-every-knob",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "pinning-in-context-constraints-is-necessary-but-not-sufficient",
+      "target": "agent-writes",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "typed-invariants-turn-compaction-boundaries-into-testable-checkpoints",
+      "target": "agent-writes",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

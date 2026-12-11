@@ -123,6 +123,7 @@
 - [[notes-on-monitorability-is-trainable-post-training-for-chain-of-thought-monitorability|Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability]]
 - [[notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery|SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery]]
 - [[notes-on-rsi-ventures-the-resolution-hypothesis|RSI Ventures · The Resolution Hypothesis]]
+- [[notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve|AHE Deep Dive: How Coding Agent Harnesses Automatically Evolve]]
 
 ## Notes
 
@@ -234,6 +235,7 @@
 - [[a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline|A held-out gain counts only if it clears a matched-budget baseline]]
 - [[long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance|Long-horizon fleets need message-level semantic audit, not protocol compliance]]
 - [[calibrated-and-floors-keep-harness-gains-above-noise|Calibrated σ and τ floors keep harness gains above noise]]
+- [[change-manifests-turn-harness-edits-into-verifiable-hypotheses|Change manifests turn harness edits into verifiable hypotheses]]
 
 ## Open questions
 
