@@ -25147,6 +25147,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish.md"
+    },
+    {
+      "id": "raw-how-to-build-multi-agent-systems-with-claude-code",
+      "type": "RawArticle",
+      "label": "How to Build Multi-Agent Systems with Claude Code",
+      "title": "How to Build Multi-Agent Systems with Claude Code",
+      "url": "https://brycewatson.com/blog/15-multi-agent-guidelines/",
+      "hash_sha256": "5a766bdaed1faf07",
+      "fetched_at": "2026-12-11T07:03:11Z",
+      "fetch_status": "ok",
+      "domain": "brycewatson.com",
+      "path": "raw/how-to-build-multi-agent-systems-with-claude-code.md",
+      "created_at": "2026-12-11T07:17:28Z"
+    },
+    {
+      "id": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "type": "SourceNote",
+      "label": "Notes on: How to Build Multi-Agent Systems with Claude Code",
+      "title": "Notes on: How to Build Multi-Agent Systems with Claude Code",
+      "raw": "how-to-build-multi-agent-systems-with-claude-code",
+      "url": "https://brycewatson.com/blog/15-multi-agent-guidelines/",
+      "created_at": "2026-12-11T07:03:38Z",
+      "updated_at": "2026-12-11T07:03:38Z",
+      "path": "source-notes/notes-on-how-to-build-multi-agent-systems-with-claude-code.md"
+    },
+    {
+      "id": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+      "type": "EvergreenNote",
+      "label": "Subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck",
+      "title": "Subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck",
+      "slug": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+      "inputs": [
+        "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+        "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+      ],
+      "provenance_urls": [
+        "https://brycewatson.com/blog/15-multi-agent-guidelines/",
+        "https://claude.com/resources/articles/multi-agent-coordination-patterns",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-11T07:13:56Z",
+      "updated_at": "2026-12-11T07:13:56Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck.md"
     }
   ],
   "edges": [
@@ -37347,6 +37394,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-language-models",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-trueforge-context-compaction-explained",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction",
       "target": "raw-1-introduction"
@@ -38245,6 +38390,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-build-agent-evals-from-traces",
       "target": "raw-how-to-build-agent-evals-from-traces"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "raw-how-to-build-multi-agent-systems-with-claude-code"
     },
     {
       "type": "SUMMARIZES",
@@ -45158,6 +45308,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+      "target": "notes-on-how-to-build-multi-agent-systems-with-claude-code"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+      "target": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "subagent-reports-are-auditable-only-against-the-transcript",
       "target": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents"
     },
@@ -45981,99 +46141,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-language-models",
-      "target": "context-length",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
-      "target": "context-length",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "multi-agent-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
-      "target": "context-length",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "multi-agent-coordination",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
-      "target": "context-length",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-trueforge-context-compaction-explained",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-static-evals-are-lying-to-you-the-llm-production-drift-problem-codexical",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
+      "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
       "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
+      "target": "multi-agent-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

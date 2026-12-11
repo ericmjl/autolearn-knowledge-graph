@@ -60,6 +60,7 @@
 - [[notes-on-context-compaction-is-a-decision-not-a-threshold|Context Compaction Is a Decision, Not a Threshold]]
 - [[notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery|SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery]]
 - [[notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy|Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy]]
+- [[notes-on-how-to-build-multi-agent-systems-with-claude-code|How to Build Multi-Agent Systems with Claude Code]]
 
 ## Notes
 
@@ -98,6 +99,7 @@
 - [[semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work|Semantic compaction boundaries move the trigger from the counter into the work]]
 - [[orchestrator-guided-search-keeps-competing-approaches-alive|Orchestrator-guided search keeps competing approaches alive]]
 - [[merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish|Merging overlapping tools and filtering to top-k beats description polish]]
+- [[subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck|Subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck]]
 
 ## Open questions
 
