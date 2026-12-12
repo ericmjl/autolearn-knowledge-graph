@@ -3044,6 +3044,13 @@
   "publication": "arXiv",
   "date": "2026-05-24"
  },
+ "where-just-in-time-context-retrieval-silently-breaks-john-young": {
+  "title": "Where Just-in-Time Context Retrieval Silently Breaks — John Young",
+  "url": "https://jyoung.dev/blog/jit-context-retrieval-failure/",
+  "authors": "John Young",
+  "publication": "John Young",
+  "date": "2026-06-22"
+ },
  "which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model": {
   "title": "Which Model Is Actually Serving You? IRIS: Budgeted Black-Box Auditing of Model Substitution and Routing Dilution in LLM Gateways",
   "url": "https://arxiv.org/abs/2607.20860",
