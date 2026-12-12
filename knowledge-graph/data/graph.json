@@ -26372,6 +26372,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-signed-trust-card-gates-every-model-swap-before-the-bake-off.md"
+    },
+    {
+      "id": "raw-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+      "type": "RawArticle",
+      "label": "LLM-as-Judge Reliability: The Cohen's Kappa Every Production Eval Needs \u2014 Gen\u03b1i",
+      "title": "LLM-as-Judge Reliability: The Cohen's Kappa Every Production Eval Needs \u2014 Gen\u03b1i",
+      "url": "https://genalphai.com/llm-as-judge-reliability-the-cohens-kappa-every-production-eval-needs/",
+      "hash_sha256": "9db626d0c6e2f3a4",
+      "fetched_at": "2026-12-12T06:03:04Z",
+      "fetch_status": "ok",
+      "domain": "genalphai.com",
+      "path": "raw/llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i.md",
+      "created_at": "2026-12-12T06:19:15Z"
+    },
+    {
+      "id": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-Judge Reliability: The Cohen's Kappa Every Production Eval Needs \u2014 Gen\u03b1i",
+      "title": "Notes on: LLM-as-Judge Reliability: The Cohen's Kappa Every Production Eval Needs \u2014 Gen\u03b1i",
+      "raw": "llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+      "url": "https://genalphai.com/llm-as-judge-reliability-the-cohens-kappa-every-production-eval-needs/",
+      "created_at": "2026-12-12T06:05:03Z",
+      "updated_at": "2026-12-12T06:05:03Z",
+      "path": "source-notes/notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i.md"
+    },
+    {
+      "id": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+      "type": "EvergreenNote",
+      "label": "Judge reliability, not raw agreement, sets the release bar",
+      "title": "Judge reliability, not raw agreement, sets the release bar",
+      "slug": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+      "inputs": [
+        "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+        "claim-level-judges-need-repeated-re-validation-not-one-time-calibration"
+      ],
+      "provenance_urls": [
+        "https://genalphai.com/llm-as-judge-reliability-the-cohens-kappa-every-production-eval-needs/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-12T06:15:41Z",
+      "updated_at": "2026-12-12T06:15:41Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-reliability-not-raw-agreement-sets-the-release-bar.md"
     }
   ],
   "edges": [
@@ -39216,6 +39264,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40399,6 +40524,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co",
       "target": "raw-llm-as-judge-drift-when-your-evaluator-upgrades-and-all-your-numbers-move-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+      "target": "raw-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i"
     },
     {
       "type": "SUMMARIZES",
@@ -45123,6 +45253,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+      "target": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+      "target": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
       "target": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges"
     },
@@ -48200,78 +48340,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
-      "target": "eval-scores",
+      "source": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+      "target": "judge-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-confidence-intervals-for-llm-eval-release-gates",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores",
-      "target": "eval-scores",
+      "source": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+      "target": "judge-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

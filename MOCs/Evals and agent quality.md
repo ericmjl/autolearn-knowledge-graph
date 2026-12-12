@@ -205,6 +205,7 @@
 - [[notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow|Integrating Evaluation into AI Workflows: 2026 Guide | MLflow]]
 - [[notes-on-benchmark-contamination-in-llms-detection|Benchmark Contamination in LLMs: Detection]]
 - [[notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off|Agent eval set, model swap, trust: the two-number trust card before you read the bake-off]]
+- [[notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i|LLM-as-Judge Reliability: The Cohen's Kappa Every Production Eval Needs — Genαi]]
 
 ## Notes
 
@@ -431,6 +432,7 @@
 - [[scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias|Scheduled re-calibration fixes error-rate bias, not authorship bias]]
 - [[content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt|Content-level overlap, not substring matching, certifies a rewritten benchmark prompt]]
 - [[a-signed-trust-card-gates-every-model-swap-before-the-bake-off|A signed trust card gates every model swap before the bake-off]]
+- [[judge-reliability-not-raw-agreement-sets-the-release-bar|Judge reliability, not raw agreement, sets the release bar]]
 
 ## Open questions
 
