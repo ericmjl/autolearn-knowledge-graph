@@ -84,6 +84,7 @@
 - [[notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets|Stolen Thoughts: How Encrypted Reasoning Traces Leak Secrets]]
 - [[notes-on-1-introduction-d39377|1 Introduction]]
 - [[notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study|Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study]]
+- [[notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length|Classifier Context Rot: Monitor Performance Degrades with Context Length]]
 
 ## Notes
 

@@ -443,6 +443,7 @@
 - [[one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review|One evidence-bearing objection beats majority voting for adversarial review]]
 - [[risk-graded-retention-keeps-agent-traces-useful-at-production-scale|Risk-graded retention keeps agent traces useful at production scale]]
 - [[contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness|Contamination audits bound a conclusion's robustness, never the benchmark's cleanliness]]
+- [[long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript|Long context blinds the classifier, so production measurement must chunk the transcript]]
 
 ## Open questions
 

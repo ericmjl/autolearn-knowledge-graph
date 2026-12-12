@@ -27284,6 +27284,90 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models.md"
+    },
+    {
+      "id": "agent-traces",
+      "type": "Concept",
+      "label": "Agent Traces",
+      "created_at": "2026-12-12T21:18:40.465796Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
+        "notes-on-agent-evaluation-readiness-checklist",
+        "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+        "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+        "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
+        "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+        "notes-on-detecting-safety-violations-across-many-agent-traces",
+        "risk-graded-retention-keeps-agent-traces-useful-at-production-scale"
+      ]
+    },
+    {
+      "id": "long-context",
+      "type": "Concept",
+      "label": "Long Context",
+      "created_at": "2026-12-12T21:18:40.465796Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+        "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+        "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+        "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+        "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+        "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+        "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+        "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
+      ]
+    },
+    {
+      "id": "raw-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "type": "RawArticle",
+      "label": "Classifier Context Rot: Monitor Performance Degrades with Context Length",
+      "title": "Classifier Context Rot: Monitor Performance Degrades with Context Length",
+      "url": "https://theweatherreport.ai/posts/classifier-context-rot/",
+      "hash_sha256": "45c9c0de9e597031",
+      "fetched_at": "2026-12-12T21:04:52Z",
+      "fetch_status": "ok",
+      "domain": "theweatherreport.ai",
+      "path": "raw/classifier-context-rot-monitor-performance-degrades-with-context-length.md",
+      "created_at": "2026-12-12T21:18:40Z"
+    },
+    {
+      "id": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "type": "SourceNote",
+      "label": "Notes on: Classifier Context Rot: Monitor Performance Degrades with Context Length",
+      "title": "Notes on: Classifier Context Rot: Monitor Performance Degrades with Context Length",
+      "raw": "classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "url": "https://theweatherreport.ai/posts/classifier-context-rot/",
+      "created_at": "2026-12-12T21:05:59Z",
+      "updated_at": "2026-12-12T21:05:59Z",
+      "path": "source-notes/notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length.md"
+    },
+    {
+      "id": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+      "type": "EvergreenNote",
+      "label": "Long context blinds the classifier, so production measurement must chunk the transcript",
+      "title": "Long context blinds the classifier, so production measurement must chunk the transcript",
+      "slug": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+      "inputs": [
+        "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+        "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
+      ],
+      "provenance_urls": [
+        "https://theweatherreport.ai/posts/classifier-context-rot/",
+        "https://www.trychroma.com/research/context-rot",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-12T21:15:14Z",
+      "updated_at": "2026-12-12T21:15:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript.md"
     }
   ],
   "edges": [
@@ -40849,6 +40933,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-patterns-for-building-cybersecurity-evals",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-should-the-model-decide-when-to-compact-its-context",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -41352,6 +41520,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
       "target": "raw-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "raw-classifier-context-rot-monitor-performance-degrades-with-context-length"
     },
     {
       "type": "SUMMARIZES",
@@ -47064,6 +47237,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+      "target": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+      "target": "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
       "target": "notes-on-acm-agentic-context-management-for-long-horizon-tasks"
     },
@@ -50073,85 +50256,218 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
-      "target": "harness-choice",
+      "source": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
+      "target": "agent-traces",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-affects-cost-more-than-correctness",
-      "target": "harness-choice",
+      "source": "notes-on-agent-evaluation-readiness-checklist",
+      "target": "agent-traces",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
-      "target": "harness-choice",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
-      "target": "harness-choice",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "agent-traces",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-patterns-for-building-cybersecurity-evals",
-      "target": "harness-choice",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "agent-traces",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-should-the-model-decide-when-to-compact-its-context",
-      "target": "harness-choice",
+      "source": "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
+      "target": "agent-traces",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
-      "target": "agent-evaluation",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
-      "target": "coding-agents",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "agent-traces",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
-      "target": "harness-choice",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
-      "target": "token-cost",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
-      "target": "harness-choice",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "agent-traces",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
-      "target": "harness-choice",
+      "source": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probes-in-production",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-retrieval-augmented-generation-with-conflicting-evidence",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

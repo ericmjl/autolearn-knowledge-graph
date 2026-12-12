@@ -104,6 +104,7 @@
 - [[subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck|Subagent filesystem handoffs at 15x tokens relieve the orchestrator bottleneck]]
 - [[repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide|Repeated scenario passes expose intermittent trajectory failures that single checks hide]]
 - [[sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent|Sub-agent budgets carve from the parent's authority, not granted per agent]]
+- [[long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript|Long context blinds the classifier, so production measurement must chunk the transcript]]
 
 ## Open questions
 

@@ -13,6 +13,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-finding-widespread-cheating-on-popular-agent-benchmarks|Finding Widespread Cheating on Popular Agent Benchmarks]]
 - [[notes-on-drift-detection-for-ai-agents-catching-behavioral-shifts-before-users-do|Drift Detection for AI Agents: Catching Behavioral Shifts Before Users Do]]
 - [[notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes|How to build fast, efficient monitors for AI models using probes]]
+- [[notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length|Classifier Context Rot: Monitor Performance Degrades with Context Length]]
 
 ## Notes
 
