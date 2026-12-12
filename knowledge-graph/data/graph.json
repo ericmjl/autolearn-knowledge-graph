@@ -26980,6 +26980,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review.md"
+    },
+    {
+      "id": "raw-do-coding-agents-make-developers-faster-the-trials-metaroles",
+      "type": "RawArticle",
+      "label": "Do Coding Agents Make Developers Faster? The Trials | MetaRoles",
+      "title": "Do Coding Agents Make Developers Faster? The Trials | MetaRoles",
+      "url": "https://metaroles.ai/posts/coding-agents-developer-productivity",
+      "hash_sha256": "c1de2f2c46774e05",
+      "fetched_at": "2026-12-12T16:02:06Z",
+      "fetch_status": "ok",
+      "domain": "metaroles.ai",
+      "path": "raw/do-coding-agents-make-developers-faster-the-trials-metaroles.md",
+      "created_at": "2026-12-12T16:16:25Z"
+    },
+    {
+      "id": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+      "type": "SourceNote",
+      "label": "Notes on: Do Coding Agents Make Developers Faster? The Trials | MetaRoles",
+      "title": "Notes on: Do Coding Agents Make Developers Faster? The Trials | MetaRoles",
+      "raw": "do-coding-agents-make-developers-faster-the-trials-metaroles",
+      "url": "https://metaroles.ai/posts/coding-agents-developer-productivity",
+      "created_at": "2026-12-12T16:03:43Z",
+      "updated_at": "2026-12-12T16:03:43Z",
+      "path": "source-notes/notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles.md"
+    },
+    {
+      "id": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+      "type": "EvergreenNote",
+      "label": "Randomized slowdowns failed to replicate; observational gains took over",
+      "title": "Randomized slowdowns failed to replicate; observational gains took over",
+      "slug": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+      "inputs": [
+        "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+        "ai-helps-juniors-on-familiar-work-slows-experienced-engineers",
+        "surveys-overstate-ai-productivity-because-they-measure-speed-not-value"
+      ],
+      "provenance_urls": [
+        "https://metaroles.ai/posts/coding-agents-developer-productivity",
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://x.com/karpathy/status/2015883857489522876",
+        "https://metr.org/blog/2026-05-11-ai-usage-survey/"
+      ],
+      "created_at": "2026-12-12T16:12:54Z",
+      "updated_at": "2026-12-12T16:12:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/randomized-slowdowns-failed-to-replicate-observational-gains-took-over.md"
     }
   ],
   "edges": [
@@ -41105,6 +41155,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+      "target": "raw-do-coding-agents-make-developers-faster-the-trials-metaroles"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
       "target": "raw-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in"
     },
@@ -47582,6 +47637,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+      "target": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+      "target": "ai-helps-juniors-on-familiar-work-slows-experienced-engineers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+      "target": "surveys-overstate-ai-productivity-because-they-measure-speed-not-value"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
       "target": "notes-on-why-your-llm-evaluators-are-miscalibrated-and-the-data-first-fix-tianpan-co"
     },
@@ -49560,6 +49630,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

@@ -131,6 +131,7 @@
 - [[notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group|What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group]]
 - [[notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks|MiMo Code: Scaling Coding Agents to Long-Horizon Tasks]]
 - [[notes-on-ai-agent-silent-failures-in-production|AI Agent Silent Failures in Production]]
+- [[notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles|Do Coding Agents Make Developers Faster? The Trials | MetaRoles]]
 
 ## Notes
 
@@ -253,6 +254,7 @@
 - [[severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue|Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue]]
 - [[production-misalignment-is-a-count-not-a-rate|Production misalignment is a count, not a rate]]
 - [[per-step-spend-signatures-turn-silent-failures-into-visible-anomalies|Per-step spend signatures turn silent failures into visible anomalies]]
+- [[randomized-slowdowns-failed-to-replicate-observational-gains-took-over|Randomized slowdowns failed to replicate; observational gains took over]]
 
 ## Open questions
 
