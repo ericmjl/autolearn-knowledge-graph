@@ -1,0 +1,129 @@
+{
+ "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "62e4415f4e30b948",
+ "extracted_at": "2026-12-11T21:20:01-05:00",
+ "prompt_tokens": 1332,
+ "completion_tokens": 3661,
+ "reasoning_tokens": 2856,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.5,
+ "completion_tokens_all": 3661,
+ "entities": [
+  {
+   "name": "Scheduled re-calibration",
+   "type": "Method",
+   "quote": "Scheduled re-calibration keeps the error-rate channel honest"
+  },
+  {
+   "name": "error-rate channel",
+   "type": "Concept",
+   "quote": "keeps the error-rate channel honest"
+  },
+  {
+   "name": "authorship channel",
+   "type": "Concept",
+   "quote": "it does not touch the authorship channel"
+  },
+  {
+   "name": "authorship cue",
+   "type": "Concept",
+   "quote": "while the authorship cue survives the correction"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "with kappa below 0.75 firing immediate re-calibration"
+  },
+  {
+   "name": "MLflow guide",
+   "type": "Paper",
+   "quote": "According to the 2026 MLflow guide"
+  },
+  {
+   "name": "MLflow",
+   "type": "Organization",
+   "quote": "Integrating Evaluation into AI Workflows: 2026 Guide | MLflow"
+  },
+  {
+   "name": "calibration",
+   "type": "Method",
+   "quote": "calibration corrects the average error rate of judging behavior"
+  },
+  {
+   "name": "sensitivity",
+   "type": "Metric",
+   "quote": "estimating sensitivity and specificity"
+  },
+  {
+   "name": "human-labeled calibration set",
+   "type": "Dataset",
+   "quote": "from a human-labeled calibration set"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MLflow guide",
+   "relation": "proposed_by",
+   "target": "MLflow",
+   "quote": "Integrating Evaluation into AI Workflows: 2026 Guide | MLflow",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes the 2026 guide to MLflow."
+  },
+  {
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "authorship cue",
+   "quote": "calibration corrects the average error rate of judging behavior by estimating sensitivity and specificity from a human-labeled calibration set, while the authorship cue survives the correction",
+   "verifier": "supported",
+   "verifier_reason": "Calibration corrects error rate while authorship cue survives."
+  },
+  {
+   "source": "calibration",
+   "relation": "depends_on",
+   "target": "human-labeled calibration set",
+   "quote": "calibration corrects the average error rate of judging behavior by estimating sensitivity and specificity from a human-labeled calibration set",
+   "verifier": "supported",
+   "verifier_reason": "Calibration estimates sensitivity/specificity from a human-labeled set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Scheduled re-calibration",
+   "relation": "contrasts_with",
+   "target": "authorship channel",
+   "quote": "Scheduled re-calibration keeps the error-rate channel honest, but it does not touch the authorship channel.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts error-rate and authorship channels, not scheduled re-calibration vs authorship channel."
+  },
+  {
+   "source": "MLflow guide",
+   "relation": "uses",
+   "target": "kappa",
+   "quote": "According to the 2026 MLflow guide, judges need re-calibration against fresh human annotations every four to six weeks, with kappa below 0.75 firing immediate re-calibration",
+   "verifier": "co_mention",
+   "verifier_reason": "Kappa is a threshold/metric mentioned by the guide, not a tool the guide uses.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "calibration",
+   "relation": "uses",
+   "target": "sensitivity",
+   "quote": "calibration corrects the average error rate of judging behavior by estimating sensitivity and specificity from a human-labeled calibration set",
+   "verifier": "supported",
+   "verifier_reason": "Calibration estimates sensitivity and specificity.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

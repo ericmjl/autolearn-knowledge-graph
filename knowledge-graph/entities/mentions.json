@@ -19644,7 +19644,7 @@
   "type": "Tool",
   "quote": "Required behavior, regressions, repository state, builds, type checks, lint, security rules, schema changes, and command outcomes live in executable graders in the harness, not in the model.",
   "id": "executable-graders",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
@@ -19653,7 +19653,7 @@
   "type": "Concept",
   "quote": "The judge handles contextual criteria only: patch scope, explanation-to-change match, trajectory evidence handling, repository-convention fit, and tradeoff acceptability.",
   "id": "contextual-criteria",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
@@ -19671,7 +19671,7 @@
   "type": "Method",
   "quote": "the side-by-side comparison on a shared held-out set, with old-and-new deltas, is the unit that turns a component change into a release decision",
   "id": "side-by-side-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
@@ -19680,7 +19680,7 @@
   "type": "Metric",
   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions",
   "id": "criterion-distributions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
@@ -19689,7 +19689,7 @@
   "type": "Metric",
   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions",
   "id": "disagreement-with-human-decisions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
@@ -19716,7 +19716,7 @@
   "type": "Concept",
   "quote": "Recalibration runs on change events and drift alarms.",
   "id": "change-events",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
@@ -44298,6 +44298,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "MLflow",
+  "type": "Tool",
+  "quote": "The MLflow guide presents eval-driven development",
+  "id": "mlflow",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "eval-driven development",
+  "type": "Concept",
+  "quote": "The MLflow guide presents eval-driven development",
+  "id": "eval-driven-development",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "golden datasets",
+  "type": "Concept",
+  "quote": "Golden datasets decay and need continuous refresh.",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "continuous refresh",
+  "type": "Concept",
+  "quote": "Golden datasets decay and need continuous refresh.",
+  "id": "continuous-refresh",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Method",
+  "quote": "Re-calibrate LLM judges against fresh human annotations every four to six weeks",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "human annotations",
+  "type": "Concept",
+  "quote": "Re-calibrate LLM judges against fresh human annotations every four to six weeks",
+  "id": "human-annotations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "track Cohen's kappa over time",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "DAG-based step-level evaluation",
+  "type": "Method",
+  "quote": "DAG-based step-level evaluation achieves 22 percentage points higher failure detection recall",
+  "id": "dag-based-step-level-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "flat end-to-end evaluation",
+  "type": "Method",
+  "quote": "than flat end-to-end evaluation",
+  "id": "flat-end-to-end-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+  "kind": "source-note",
+  "surface": "CI/CD regression gating",
+  "type": "Concept",
+  "quote": "CI/CD regression gating",
+  "id": "ci-cd-regression-gating",
+  "how": "new"
+ },
+ {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
   "kind": "source-note",
   "surface": "within-session drift",
@@ -46122,7 +46212,7 @@
   "type": "Organization",
   "quote": "Datrick's calibration guide for code-evaluation LLM judges",
   "id": "datrick",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
@@ -46131,7 +46221,7 @@
   "type": "Dataset",
   "quote": "Independent human anchor set with adjudication.",
   "id": "independent-human-anchor-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
@@ -46158,7 +46248,7 @@
   "type": "Metric",
   "quote": "severity-weighted error so low-risk confusion does not count like an authorization bypass",
   "id": "severity-weighted-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
@@ -78081,6 +78171,96 @@
   "type": "Concept",
   "quote": "At enterprise scale the catalog is the structurally equivalent layer: curated summaries, lineage, certification status, freshness propagation, and RBAC, connected to LLMs via MCP or API.",
   "id": "rbac",
+  "how": "alias"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "Scheduled re-calibration",
+  "type": "Method",
+  "quote": "Scheduled re-calibration keeps the error-rate channel honest",
+  "id": "scheduled-re-calibration",
+  "how": "new"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "error-rate channel",
+  "type": "Concept",
+  "quote": "keeps the error-rate channel honest",
+  "id": "error-rate-channel",
+  "how": "new"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "authorship channel",
+  "type": "Concept",
+  "quote": "it does not touch the authorship channel",
+  "id": "authorship-channel",
+  "how": "new"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "authorship cue",
+  "type": "Concept",
+  "quote": "while the authorship cue survives the correction",
+  "id": "authorship-cue",
+  "how": "new"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "with kappa below 0.75 firing immediate re-calibration",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "MLflow guide",
+  "type": "Paper",
+  "quote": "According to the 2026 MLflow guide",
+  "id": "mlflow-guide",
+  "how": "new"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "MLflow",
+  "type": "Organization",
+  "quote": "Integrating Evaluation into AI Workflows: 2026 Guide | MLflow",
+  "id": "mlflow",
+  "how": "alias"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "calibration",
+  "type": "Method",
+  "quote": "calibration corrects the average error rate of judging behavior",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "sensitivity",
+  "type": "Metric",
+  "quote": "estimating sensitivity and specificity",
+  "id": "sensitivity",
+  "how": "alias"
+ },
+ {
+  "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+  "kind": "evergreen",
+  "surface": "human-labeled calibration set",
+  "type": "Dataset",
+  "quote": "from a human-labeled calibration set",
+  "id": "human-labeled-calibration-dataset",
   "how": "alias"
  },
  {

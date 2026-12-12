@@ -6245,7 +6245,9 @@
   "golden-dataset": {
    "name": "Golden dataset",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "golden datasets"
+   ],
    "status": "auto"
   },
   "distribution-match": {
@@ -36589,6 +36591,72 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "eval-driven-development": {
+   "name": "eval-driven development",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-refresh": {
+   "name": "continuous refresh",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-annotations": {
+   "name": "human annotations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dag-based-step-level-evaluation": {
+   "name": "DAG-based step-level evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flat-end-to-end-evaluation": {
+   "name": "flat end-to-end evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-cd-regression-gating": {
+   "name": "CI/CD regression gating",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheduled-re-calibration": {
+   "name": "Scheduled re-calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-rate-channel": {
+   "name": "error-rate channel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authorship-channel": {
+   "name": "authorship channel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authorship-cue": {
+   "name": "authorship cue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mlflow-guide": {
+   "name": "MLflow guide",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -53314,6 +53382,56 @@
    "string": 0.737,
    "cosine": 0.907,
    "note": "production-misalignment-is-a-count-not-a-rate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI/CD regression gating",
+   "b": "non-regression gating",
+   "b_id": "non-regression-gating",
+   "string": 0.818,
+   "cosine": 0.82,
+   "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Scheduled re-calibration",
+   "b": "Scheduled re-baseline",
+   "b_id": "scheduled-re-baseline",
+   "string": 0.756,
+   "cosine": 0.836,
+   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "error-rate channel",
+   "b": "error-rate bias",
+   "b_id": "error-rate-bias",
+   "string": 0.75,
+   "cosine": 0.834,
+   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authorship channel",
+   "b": "authorship bias",
+   "b_id": "authorship-bias",
+   "string": 0.75,
+   "cosine": 0.761,
+   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authorship cue",
+   "b": "authorship channel",
+   "b_id": "authorship-channel",
+   "string": 0.812,
+   "cosine": 0.834,
+   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

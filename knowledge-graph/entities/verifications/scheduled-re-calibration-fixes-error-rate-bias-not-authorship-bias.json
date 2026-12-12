@@ -1,0 +1,62 @@
+{
+ "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1080,
+ "completion_tokens": 970,
+ "reasoning_tokens": 726,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.4,
+ "completion_tokens_all": 970,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Scheduled re-calibration",
+   "relation": "contrasts_with",
+   "target": "authorship channel",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts error-rate and authorship channels, not scheduled re-calibration vs authorship channel."
+  },
+  {
+   "id": 1,
+   "source": "MLflow guide",
+   "relation": "uses",
+   "target": "kappa",
+   "verdict": "co_mention",
+   "reason": "Kappa is a threshold/metric mentioned by the guide, not a tool the guide uses."
+  },
+  {
+   "id": 2,
+   "source": "MLflow guide",
+   "relation": "proposed_by",
+   "target": "MLflow",
+   "verdict": "supported",
+   "reason": "Title attributes the 2026 guide to MLflow."
+  },
+  {
+   "id": 3,
+   "source": "calibration",
+   "relation": "uses",
+   "target": "sensitivity",
+   "verdict": "supported",
+   "reason": "Calibration estimates sensitivity and specificity."
+  },
+  {
+   "id": 4,
+   "source": "calibration",
+   "relation": "contrasts_with",
+   "target": "authorship cue",
+   "verdict": "supported",
+   "reason": "Calibration corrects error rate while authorship cue survives."
+  },
+  {
+   "id": 5,
+   "source": "calibration",
+   "relation": "depends_on",
+   "target": "human-labeled calibration set",
+   "verdict": "supported",
+   "reason": "Calibration estimates sensitivity/specificity from a human-labeled set."
+  }
+ ]
+}

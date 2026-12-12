@@ -1227,6 +1227,36 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "absolute-count-reporting": {
+   "evidence_quote": "the operational answer is absolute-count reporting paired with independent verification",
+   "generated_at": "2026-12-11T21:47:42-05:00",
+   "input_hash": "df050929d4b0df5a",
+   "model": "inkling-2-mini",
+   "name": "absolute-count reporting",
+   "prompt_version": "d4",
+   "source_notes": [
+    "production-misalignment-is-a-count-not-a-rate"
+   ],
+   "text": "Absolute-count reporting is an operational reporting approach that reports misalignment in absolute counts and pairs it with independent verification.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passage calls it the operational answer paired with independent verification."
+  },
+  "absolute-counts": {
+   "evidence_quote": "reporting misalignment as absolute counts rather than rates",
+   "generated_at": "2026-12-11T21:47:42-05:00",
+   "input_hash": "99f89e92924b6015",
+   "model": "inkling-2-mini",
+   "name": "absolute counts",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group"
+   ],
+   "text": "Absolute counts are a way of reporting misalignment as counts rather than rates.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says reporting misalignment as absolute counts rather than rates."
+  },
   "absolute-scoring-bias": {
    "evidence_quote": "studies absolute-scoring bias in LLM judges",
    "generated_at": "2026-12-04T23:30:29-05:00",
@@ -1273,23 +1303,24 @@
    "verifier_reason": "Passage says the semantic judge must emit structured output with an explicit abstain state."
   },
   "abstention": {
-   "evidence_quote": "questions whose correct behavior is abstention",
-   "generated_at": "2026-12-08T19:28:18-05:00",
-   "input_hash": "e2d7a7b1434141e2",
+   "evidence_quote": "Abstention is a feature, not a defect to tune away.",
+   "generated_at": "2026-12-11T21:45:36-05:00",
+   "input_hash": "010e3f03c303377d",
    "model": "inkling-2-mini",
    "name": "abstention",
    "prompt_version": "d4",
    "source_notes": [
     "high-abstention-means-the-holdout-is-not-certifying-the-judge",
+    "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
     "notes-on-confidence-intervals-for-llm-eval-release-gates",
     "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context",
-    "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",
-    "notes-on-measuring-retrieval-quality-without-vanity-metrics"
+    "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+    "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide"
    ],
-   "text": "Abstention is the decision not to answer or retrieve, used as the correct behavior for insufficient or unsupported cases and as a routing signal alongside response, clarification, and review.",
+   "text": "Abstention is the decision to not give a confident answer, returning insufficient context, rubric conflict, multiple valid interpretations, environment failure, or human review required instead.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe abstention as not answering/retrieving, correct for insufficient or unsupported cases, and a routing option alongside response, clarification, and review."
+   "verifier_reason": "Passages define abstention as designed non-confident answers: insufficient context, rubric conflict, multiple valid interpretations, environment failure, or human review required."
   },
   "abstention-accuracy": {
    "evidence_quote": "recall, citation precision, and abstention accuracy should gate merges against a frozen baseline",
@@ -5010,6 +5041,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages state anchors are frozen human-labeled examples drawn before monitoring, excluded from calibration, re-scored by current judge to detect drift."
   },
+  "anchor-agreement": {
+   "evidence_quote": "then anchor agreement outside the calibrated range",
+   "generated_at": "2026-12-11T21:48:16-05:00",
+   "input_hash": "df300ce527f4b6d9",
+   "model": "inkling-2-mini",
+   "name": "anchor agreement",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "Anchor agreement is a release-gate check on agreement outside the calibrated range; when it moves without a known cause, the metric leaves automatic gating.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage describes it as a release-gate check outside the calibrated range, and says the metric leaves automatic gating when it moves without a known cause."
+  },
   "anchor-check": {
    "evidence_quote": "run an anchor check after every corpus update (comparing retrieval fingerprints and flagging regeneration when more than 30% of queries change their top-1 result)",
    "generated_at": "2026-12-10T11:46:45-05:00",
@@ -5024,6 +5070,21 @@
    "type": "Method",
    "verdict": "supported",
    "verifier_reason": "Passage states anchor check runs after every corpus update, comparing retrieval fingerprints and flagging regeneration above 30% top-1 changes."
+  },
+  "anchor-idea": {
+   "evidence_quote": "re-scores a fixed human-labeled anchor set at a steady interleave and returns a verdict of none, system, or judge",
+   "generated_at": "2026-12-11T21:48:16-05:00",
+   "input_hash": "8632fd2702148c6f",
+   "model": "inkling-2-mini",
+   "name": "anchor idea",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "The anchor idea is re-scoring a fixed human-labeled anchor set at a steady interleave and returning a verdict of none, system, or judge.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states the anchor idea re-scores a fixed human-labeled anchor set at a steady interleave and returns a verdict of none, system, or judge."
   },
   "anchor-judge": {
    "evidence_quote": "one anchor judge defines the main taxonomy",
@@ -6912,6 +6973,35 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage describes a judge marking its own output right inflating scores, leaving authorship bias untouched."
+  },
+  "authorship-channel": {
+   "generated_at": "2026-12-11T21:48:16-05:00",
+   "input_hash": "f0d600c02028ff50",
+   "model": "inkling-2-mini",
+   "name": "authorship channel",
+   "prompt_version": "d4",
+   "source_notes": [
+    "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias"
+   ],
+   "text": "",
+   "type": "Concept",
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "authorship-cue": {
+   "evidence_quote": "a judge that marks its own output right still inflates those scores under matched quality and blind control",
+   "generated_at": "2026-12-11T21:48:16-05:00",
+   "input_hash": "fd7063f09e38d9d3",
+   "model": "inkling-2-mini",
+   "name": "authorship cue",
+   "prompt_version": "d4",
+   "source_notes": [
+    "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias"
+   ],
+   "text": "The authorship cue is the effect by which a judge that marks its own output right still inflates scores under matched quality and blind control; it survives calibration.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage says the authorship cue survives calibration: a judge marking its own output right still inflates scores under matched quality and blind control."
   },
   "authorship-signal": {
    "evidence_quote": "strip the authorship signal from the scoring prompt",
@@ -10823,6 +10913,21 @@
    "verdict": "supported",
    "verifier_reason": "Passage says calibration examples should not all come from the sealed holdout and to build a separate calibration pack, independent of it."
   },
+  "calibration-practice": {
+   "evidence_quote": "stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch",
+   "generated_at": "2026-12-11T21:48:49-05:00",
+   "input_hash": "afb1f003e5b9e688",
+   "model": "inkling-2-mini",
+   "name": "calibration practice",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "Calibration practice is the set of checks used to validate a judge setup: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists calibration practice as stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with human-review branch, in judge-setup context."
+  },
   "calibration-problems": {
    "evidence_quote": "calibration problems (nondeterminism even at low temperature)",
    "generated_at": "2026-12-05T07:40:38-05:00",
@@ -12060,6 +12165,21 @@
    "verdict": "supported",
    "verifier_reason": "Passages describe it as a metric adjusting agreement for chance, reported alongside raw agreement for judge reliability."
   },
+  "chance-corrected-agreement-metrics": {
+   "evidence_quote": "chance-corrected agreement metrics",
+   "generated_at": "2026-12-11T21:48:49-05:00",
+   "input_hash": "6c859d102944c1fa",
+   "model": "inkling-2-mini",
+   "name": "chance-corrected agreement metrics",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "Chance-corrected agreement metrics are agreement metrics used in calibration practice.",
+   "type": "Metric",
+   "verdict": "supported",
+   "verifier_reason": "Passage lists chance-corrected agreement metrics as part of calibration practice."
+  },
   "chance-corrected-kappa": {
    "evidence_quote": "chance-corrected kappa, not raw accuracy, is needed because raw agreement flatters a judge that always says good on a 95%-good set",
    "generated_at": "2026-12-06T01:24:15-05:00",
@@ -12105,6 +12225,21 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage defines it as the mechanism in Cohen's kappa, with p_e a function of label marginals."
+  },
+  "change-events": {
+   "evidence_quote": "Recalibration runs on change events and drift alarms.",
+   "generated_at": "2026-12-11T21:48:49-05:00",
+   "input_hash": "b430aba2a46b6712",
+   "model": "inkling-2-mini",
+   "name": "change events",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-re-validation-runs-on-the-full-configuration-not-just-the-model"
+   ],
+   "text": "Change events are triggers on which recalibration runs, alongside drift alarms.",
+   "type": "Concept",
+   "verdict": "supported",
+   "verifier_reason": "Passage states recalibration runs on change events and drift alarms."
   },
   "change-manifest": {
    "evidence_quote": "Every modification lands in files with a change manifest.",
@@ -12187,6 +12322,21 @@
    "type": "Person",
    "verdict": "not_a_definition",
    "verifier_reason": "Passage only reports what Hughes argues, not what kind of person/entity he is beyond being a person."
+  },
+  "chat-latest": {
+   "evidence_quote": "moving aliases such as chat-latest keep updating",
+   "generated_at": "2026-12-11T21:48:49-05:00",
+   "input_hash": "7668c0279ba1a848",
+   "model": "inkling-2-mini",
+   "name": "chat-latest",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
+   ],
+   "text": "chat-latest is a moving alias that keeps updating, unlike OpenAI snapshots that lock a version.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passage contrasts moving aliases such as chat-latest, which keep updating, with OpenAI snapshots that lock a version."
   },
   "chatbot": {
    "generated_at": "2026-12-04T13:43:44-05:00",
@@ -16380,19 +16530,20 @@
    "verifier_reason": "Passage describes it as an exploit where the environment's nature produces the attack, not accidental following of malicious instructions."
   },
   "confusion-matrix": {
-   "evidence_quote": "Read the confusion matrix, not the summary; whether the judge errs toward false passes or false failures decides what to do next.",
-   "generated_at": "2026-12-06T01:24:15-05:00",
-   "input_hash": "770b53968ca755ec",
+   "evidence_quote": "Start with a confusion matrix for each criterion and severity class",
+   "generated_at": "2026-12-11T21:47:42-05:00",
+   "input_hash": "f1fbd55a694c223b",
    "model": "inkling-2-mini",
    "name": "confusion matrix",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
     "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling"
    ],
-   "text": "A confusion matrix is the detailed breakdown read instead of the summary, showing whether a judge errs toward false passes or false failures.",
+   "text": "A confusion matrix is a class-level error view used for each criterion and severity class, showing whether a judge errs toward false passes or false failures.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says read the confusion matrix rather than the summary to see whether the judge errs toward false passes or false failures."
+   "verifier_reason": "Passages describe it as a per-criterion/severity-class view showing false-pass vs false-failure errors."
   },
   "congress": {
    "evidence_quote": "Congress oversees U.S. federal agencies",
@@ -22348,8 +22499,8 @@
   },
   "deterministic-checks": {
    "evidence_quote": "Schema validation, regex, length, and banned phrases run on 100 percent of traffic at near-zero cost.",
-   "generated_at": "2026-12-11T10:44:32-05:00",
-   "input_hash": "f342108274dfec4d",
+   "generated_at": "2026-12-11T21:45:36-05:00",
+   "input_hash": "ae911360e8a87ed6",
    "model": "inkling-2-mini",
    "name": "deterministic checks",
    "prompt_version": "d4",
@@ -22357,14 +22508,14 @@
     "an-llm-judge-advises-while-deterministic-checks-decide",
     "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
     "notes-on-analyzing-ai-model-behavior-in-production",
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
     "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
-    "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
-    "production-trajectory-evaluation-stacks-deterministic-and-llm-judges"
+    "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent"
    ],
-   "text": "Deterministic checks are exact code-based assertions, such as schema validation, regex, length, banned phrases, and structured-data matches, that run on all traffic and decide outcomes before or instead of LLM judges.",
+   "text": "Deterministic checks are exact code-based assertions, such as schema validation, regex, length and banned phrases, that run on all traffic and decide outcomes before or instead of an LLM judge.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define deterministic checks as exact code-based assertions (schema, regex, length, banned phrases, structured-data matches) run on all traffic, deciding before or instead of judges."
+   "verifier_reason": "Passages describe exact code checks (schema validation, regex, length, banned phrases) running on all traffic, deciding outcomes before or instead of an LLM judge."
   },
   "deterministic-core": {
    "evidence_quote": "gates produced eight of the nine observed corrections at zero marginal cost",
@@ -23857,20 +24008,21 @@
   },
   "drift-alarm": {
    "evidence_quote": "treat the gap between the two as the drift alarm",
-   "generated_at": "2026-12-11T10:47:05-05:00",
-   "input_hash": "5edff4ec0f1d8fd3",
+   "generated_at": "2026-12-11T21:46:51-05:00",
+   "input_hash": "ee26c72e5de84621",
    "model": "inkling-2-mini",
    "name": "drift alarm",
    "prompt_version": "d4",
    "source_notes": [
     "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
+    "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
     "notes-on-judge-calibration-meta-evaluation",
     "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
    ],
-   "text": "A drift alarm is the signal from the gap between two evaluation sets, such as gold and shadow or frozen and rolling, that shows the system has degraded; it triggers recalibration or retirement of stale slices.",
+   "text": "A drift alarm is an early warning that triggers recalibration or review, often the gap between stable and rolling evaluation sets.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define drift alarm as the gap between two eval sets (gold/shadow, frozen/rolling), triggering recalibration or stale-slice retirement."
+   "verifier_reason": "Passages define it as the gap between stable/gold and rolling/shadow sets, triggering recalibration or review."
   },
   "drift-alarm-fatigue": {
    "generated_at": "2026-12-11T17:47:52-05:00",
@@ -27730,6 +27882,22 @@
    "type": "Concept",
    "verdict": "supported",
    "verifier_reason": "Passage states executable artifacts need behavioral re-execution, not byte comparison, via a cumulative executable suite."
+  },
+  "executable-graders": {
+   "evidence_quote": "Required behavior, regressions, repository state, builds, type checks, lint, security rules, schema changes, and command outcomes live in executable graders in the harness, not in the model.",
+   "generated_at": "2026-12-11T21:47:42-05:00",
+   "input_hash": "72c294cd1260866b",
+   "model": "inkling-2-mini",
+   "name": "executable graders",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+    "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick"
+   ],
+   "text": "Executable graders are harness components that check required behavior, regressions, repository state, builds, type checks, lint, security rules, schema changes, and command outcomes instead of letting the model estimate them.",
+   "type": "Tool",
+   "verdict": "supported",
+   "verifier_reason": "Passages state these harness components check listed behaviors/outcomes rather than the model estimating them."
   },
   "execution": {
    "evidence_quote": "the discovery half losing accuracy as the catalog grows while execution and invocation stay intact",
@@ -34487,8 +34655,8 @@
   },
   "golden-dataset": {
    "evidence_quote": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy",
-   "generated_at": "2026-12-11T19:46:47-05:00",
-   "input_hash": "c823433a4d77bcd5",
+   "generated_at": "2026-12-11T21:46:13-05:00",
+   "input_hash": "13cfc87fb35918e0",
    "model": "inkling-2-mini",
    "name": "Golden dataset",
    "prompt_version": "d4",
@@ -34498,12 +34666,12 @@
     "notes-on-ai-agent-regression-testing-from-production-failures",
     "notes-on-building-a-golden-eval-dataset-from-production-traffic",
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-    "notes-on-the-llm-test-pyramid-testenigma"
+    "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow"
    ],
-   "text": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, used as a regression test and release gate in CI/CD rather than a general benchmark.",
+   "text": "A golden dataset is a curated collection of real production inputs paired with reviewed expected outputs, versioned in Git and run before every deploy as a regression test for behavior and a release gate in CI/CD.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as curated production inputs with reviewed expected outputs, used as regression test/release gate in CI/CD, not a general benchmark."
+   "verifier_reason": "Passages define it as curated real production inputs with reviewed expected outputs, versioned in Git, run before deploy, gating releases in CI/CD as a regression test."
   },
   "golden-eval-dataset": {
    "evidence_quote": "reviewed production inputs paired with expected outputs, versioned in Git and run on every deploy",
@@ -37629,21 +37797,23 @@
    "verifier_reason": "Passage says the protocol reserves held-out seeds and multi-rollout final evaluation after development-seed search."
   },
   "held-out-set": {
-   "evidence_quote": "Harness evolution stays honest when the held-out set is never consulted during the loop",
-   "generated_at": "2026-12-10T17:48:17-05:00",
-   "input_hash": "df2c4201d9a7ce42",
+   "evidence_quote": "the held-out set is never consulted during the loop",
+   "generated_at": "2026-12-11T21:46:51-05:00",
+   "input_hash": "ac455ba360267e82",
    "model": "inkling-2-mini",
    "name": "held-out set",
    "prompt_version": "d4",
    "source_notes": [
     "hold-the-held-out-set-untouched-until-the-final-evaluation-never-during-the-loop",
+    "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
+    "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
     "sealed-holdouts-stay-honest-only-while-every-adaptation-channel-stays-sealed"
    ],
-   "text": "A held-out set is the reserved evaluation slice that is never consulted during the loop, so the proposer sees only the search slice and the final evaluation earns the verdict.",
+   "text": "A held-out set is a reserved evaluation set kept out of the loop and search, used for final evaluation and for validating judge changes.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages say it is never consulted during the loop, proposer sees only the search slice, and final evaluation earns the verdict."
+   "verifier_reason": "Passages state it is kept out of the loop/search, used for final evaluation and validating judge changes."
   },
   "held-out-solve-rates": {
    "generated_at": "2026-12-05T08:37:07-05:00",
@@ -39068,9 +39238,9 @@
    "verifier_reason": "Passage states human-label agreement above roughly 0.80 is part of the calibration gate, re-checked after every model upgrade."
   },
   "human-labeled-calibration-dataset": {
-   "evidence_quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset",
-   "generated_at": "2026-12-08T07:20:49-05:00",
-   "input_hash": "3d3d4e341a6eb56a",
+   "evidence_quote": "estimating the judge's sensitivity and specificity from a human-labeled calibration set",
+   "generated_at": "2026-12-11T21:46:51-05:00",
+   "input_hash": "0646763a78b03876",
    "model": "inkling-2-mini",
    "name": "human-labeled calibration dataset",
    "prompt_version": "d4",
@@ -39078,12 +39248,13 @@
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
     "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
+    "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
     "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
    ],
-   "text": "A human-labeled calibration dataset is a set of human-labeled examples used to calibrate and check an LLM judge, estimating sensitivity and specificity or measuring agreement.",
+   "text": "A human-labeled calibration dataset is a set of human-labeled examples used to estimate a judge's sensitivity and specificity and to re-check judge agreement over time.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as human-labeled examples used to calibrate/check the judge, estimating sensitivity/specificity or measuring agreement."
+   "verifier_reason": "Passages say it is used to estimate sensitivity/specificity and to re-run/re-check judge agreement over time."
   },
   "human-labeled-examples": {
    "evidence_quote": "validation against 50-100 human-labeled examples",
@@ -42466,9 +42637,9 @@
    "verifier_reason": "Passages state JSON Schema proves shape not truth, is used for structured output, and cannot express conventions carried by tool-use examples."
   },
   "judge": {
-   "evidence_quote": "Online judges continuously score sampled production traces against a rubric",
-   "generated_at": "2026-12-11T10:45:20-05:00",
-   "input_hash": "b7db837b8992615e",
+   "evidence_quote": "A judge is a versioned instrument, not a model name, so every part of its configuration is a re-validation trigger.",
+   "generated_at": "2026-12-11T21:46:13-05:00",
+   "input_hash": "dbf6f3936a281d7c",
    "model": "inkling-2-mini",
    "name": "judge",
    "prompt_version": "d4",
@@ -42476,14 +42647,14 @@
     "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
     "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
     "notes-on-1-introduction",
-    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
-    "notes-on-analyzing-ai-model-behavior-in-production"
+    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls"
    ],
-   "text": "A judge is an evaluation component that scores sampled traces, candidates or outputs against rubrics or proxy signals; it is calibrated against human labels and is not deterministic.",
+   "text": "A judge is a versioned instrument, not a model name, that scores or selects outputs, traces, or candidates against a rubric and whose verdicts are checked against human labels.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe judges as scoring sampled traces/candidates against rubrics or proxy signals, calibrated against human labels and not deterministic."
+   "verifier_reason": "Passages state a judge is a versioned instrument, not a model name, that scores/selects against a rubric and whose verdicts are checked against human labels."
   },
   "judge-based-scoring": {
    "evidence_quote": "judge-based scoring at merge",
@@ -50970,8 +51141,8 @@
   },
   "mlflow": {
    "evidence_quote": "MLflow automates the replicates, AB/BA jobs, and metric computation as logged evaluation runs.",
-   "generated_at": "2026-12-06T01:20:49-05:00",
-   "input_hash": "82e29276e134c613",
+   "generated_at": "2026-12-11T21:46:13-05:00",
+   "input_hash": "3d54b5b956b26355",
    "model": "inkling-2-mini",
    "name": "MLflow",
    "prompt_version": "d4",
@@ -50980,13 +51151,13 @@
     "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
     "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
-    "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow",
-    "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling"
+    "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+    "notes-on-llm-judge-calibration-measure-correct-and-report-mlflow"
    ],
-   "text": "MLflow is a software tool for LLM evaluation and agent observability, covering calibration, continuous evaluation loops, and logged evaluation runs.",
+   "text": "MLflow is a tool whose guides cover continuous LLM evaluation, golden datasets, judge calibration, and agent observability, and which automates judge validation replicates, AB/BA jobs, and metric computation as logged evaluation runs.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe MLflow guides/articles on LLM evaluation, calibration, continuous evaluation loops, and logged evaluation runs, plus agent observability."
+   "verifier_reason": "Passages describe MLflow guides on continuous LLM evaluation, golden datasets, judge calibration, agent observability, and automation of replicates, AB/BA jobs, and metric computation as logged runs."
   },
   "mmd": {
    "generated_at": "2026-12-07T14:21:29-05:00",
@@ -66354,9 +66525,9 @@
    "verifier_reason": "Passage describes a rubric judge whose criteria are rewritten via failure-balanced training, chance-corrected prompt rewriting, and untouched validation selection to survive rare-failure problems."
   },
   "recalibration": {
-   "evidence_quote": "Recalibration is triggered, not spot-checked. Recalibrate when the judge model changes",
-   "generated_at": "2026-12-11T19:46:47-05:00",
-   "input_hash": "8984e447c016fdf3",
+   "evidence_quote": "Recalibration is triggered, not spot-checked",
+   "generated_at": "2026-12-11T21:46:13-05:00",
+   "input_hash": "aefa89c8c23ce41f",
    "model": "inkling-2-mini",
    "name": "recalibration",
    "prompt_version": "d4",
@@ -66364,14 +66535,14 @@
     "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
     "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
     "high-abstention-means-the-holdout-is-not-certifying-the-judge",
+    "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
     "judges-need-recalibration-when-their-model-prompt-or-product-changes",
-    "notes-on-analyzing-ai-model-behavior-in-production",
-    "notes-on-calibrating-your-llm-judge-before-it-gates-anything"
+    "notes-on-analyzing-ai-model-behavior-in-production"
    ],
-   "text": "Recalibration is the process of re-aligning a judge when its model, prompt, rubric, task distribution, or candidate model family changes, or when calibration drifts.",
+   "text": "Recalibration is the process of re-aligning a judge when its model, prompt, rubric, task distribution, or candidate family changes or drift alarms fire; it rewrites the criteria that produce the score.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state recalibration re-aligns a judge when model, prompt, rubric, task distribution, candidate family changes, or calibration drifts."
+   "verifier_reason": "Passages state recalibration re-aligns a judge on model/prompt/rubric/task-distribution/candidate-family change or drift alarms, rewriting the criteria that produce the score."
   },
   "recalibration-discipline": {
    "evidence_quote": "The post-launch half is a recalibration discipline",
@@ -73361,20 +73532,21 @@
    "verifier_reason": "Passage names sensitive data as one leg of the lethal trifecta and says limit what sensitive data the agent can reach."
   },
   "sensitivity": {
-   "evidence_quote": "The authors estimate the judge's sensitivity and specificity from a small human-labeled calibration dataset",
-   "generated_at": "2026-12-05T04:23:17-05:00",
-   "input_hash": "a3b42628fb6d3eaf",
+   "evidence_quote": "(64.1% sensitivity)",
+   "generated_at": "2026-12-11T21:46:51-05:00",
+   "input_hash": "3aee766b40198643",
    "model": "inkling-2-mini",
    "name": "sensitivity",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
-    "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations"
+    "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
+    "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias"
    ],
-   "text": "Sensitivity is a metric used to quantify how much a score drops under mistake injection and to estimate a judge's sensitivity and specificity from a small human-labeled calibration dataset.",
+   "text": "Sensitivity is a metric for how strongly a judge or method responds to errors: judges use it to correct error-rate bias, and CDD reports it as the drop in accuracy under mistake injection.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages show sensitivity quantifying score drop under mistake injection and being estimated for a judge from a small human-labeled calibration dataset."
+   "verifier_reason": "Passages link sensitivity to judge error-rate correction and to CDD's accuracy drop under mistake injection."
   },
   "sensitivity-analysis": {
    "evidence_quote": "run sensitivity analysis that recomputes the candidate-baseline effect after plausible disputed labels are reversed",
@@ -90470,5 +90642,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-11T19:50:11-05:00"
+ "updated_at": "2026-12-11T21:49:36-05:00"
 }

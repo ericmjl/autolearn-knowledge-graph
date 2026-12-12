@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1110,
+ "completion_tokens": 738,
+ "reasoning_tokens": 491,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.0,
+ "completion_tokens_all": 738,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MLflow",
+   "relation": "uses",
+   "target": "eval-driven development",
+   "verdict": "co_mention",
+   "reason": "Quote says the MLflow guide presents eval-driven development, not that MLflow uses it."
+  },
+  {
+   "id": 1,
+   "source": "golden datasets",
+   "relation": "depends_on",
+   "target": "continuous refresh",
+   "verdict": "supported",
+   "reason": "Golden datasets decay and need continuous refresh."
+  },
+  {
+   "id": 2,
+   "source": "LLM judges",
+   "relation": "depends_on",
+   "target": "human annotations",
+   "verdict": "supported",
+   "reason": "LLM judges are re-calibrated against fresh human annotations."
+  },
+  {
+   "id": 3,
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Cohen's kappa is tracked over time for LLM judges."
+  },
+  {
+   "id": 4,
+   "source": "DAG-based step-level evaluation",
+   "relation": "improves_on",
+   "target": "flat end-to-end evaluation",
+   "verdict": "supported",
+   "reason": "DAG-based evaluation beats flat end-to-end on recall and accuracy."
+  },
+  {
+   "id": 5,
+   "source": "CI/CD regression gating",
+   "relation": "part_of",
+   "target": "eval-driven development",
+   "verdict": "supported",
+   "reason": "Eval-driven development covers CI/CD regression gating as a component."
+  }
+ ]
+}

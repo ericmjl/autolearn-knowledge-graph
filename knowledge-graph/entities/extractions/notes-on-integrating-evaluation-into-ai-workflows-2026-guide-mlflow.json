@@ -1,0 +1,127 @@
+{
+ "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fa167cd7995e547e",
+ "extracted_at": "2026-12-11T21:20:23-05:00",
+ "prompt_tokens": 1482,
+ "completion_tokens": 4396,
+ "reasoning_tokens": 3536,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 126.1,
+ "completion_tokens_all": 4396,
+ "entities": [
+  {
+   "name": "MLflow",
+   "type": "Tool",
+   "quote": "The MLflow guide presents eval-driven development"
+  },
+  {
+   "name": "eval-driven development",
+   "type": "Concept",
+   "quote": "The MLflow guide presents eval-driven development"
+  },
+  {
+   "name": "golden datasets",
+   "type": "Concept",
+   "quote": "Golden datasets decay and need continuous refresh."
+  },
+  {
+   "name": "continuous refresh",
+   "type": "Concept",
+   "quote": "Golden datasets decay and need continuous refresh."
+  },
+  {
+   "name": "LLM judges",
+   "type": "Method",
+   "quote": "Re-calibrate LLM judges against fresh human annotations every four to six weeks"
+  },
+  {
+   "name": "human annotations",
+   "type": "Concept",
+   "quote": "Re-calibrate LLM judges against fresh human annotations every four to six weeks"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "track Cohen's kappa over time"
+  },
+  {
+   "name": "DAG-based step-level evaluation",
+   "type": "Method",
+   "quote": "DAG-based step-level evaluation achieves 22 percentage points higher failure detection recall"
+  },
+  {
+   "name": "flat end-to-end evaluation",
+   "type": "Method",
+   "quote": "than flat end-to-end evaluation"
+  },
+  {
+   "name": "CI/CD regression gating",
+   "type": "Concept",
+   "quote": "CI/CD regression gating"
+  }
+ ],
+ "relations": [
+  {
+   "source": "golden datasets",
+   "relation": "depends_on",
+   "target": "continuous refresh",
+   "quote": "Golden datasets decay and need continuous refresh.",
+   "verifier": "supported",
+   "verifier_reason": "Golden datasets decay and need continuous refresh."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "depends_on",
+   "target": "human annotations",
+   "quote": "Re-calibrate LLM judges against fresh human annotations every four to six weeks",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges are re-calibrated against fresh human annotations."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "Re-calibrate LLM judges against fresh human annotations every four to six weeks, track Cohen's kappa over time",
+   "verifier": "supported",
+   "verifier_reason": "Cohen's kappa is tracked over time for LLM judges."
+  },
+  {
+   "source": "DAG-based step-level evaluation",
+   "relation": "improves_on",
+   "target": "flat end-to-end evaluation",
+   "quote": "DAG-based step-level evaluation achieves 22 percentage points higher failure detection recall and 34 points higher root cause accuracy than flat end-to-end evaluation.",
+   "verifier": "supported",
+   "verifier_reason": "DAG-based evaluation beats flat end-to-end on recall and accuracy."
+  },
+  {
+   "source": "CI/CD regression gating",
+   "relation": "part_of",
+   "target": "eval-driven development",
+   "quote": "The MLflow guide presents eval-driven development: embedding continuous, automated quality assessment inside AI development pipelines, not treating evaluation as a one-time QA step. It covers the golden dataset as a living asset, tiered evaluation suites, DAG-based step-level scoring, CI/CD regression gating, and a concrete judge calibration cadence.",
+   "verifier": "supported",
+   "verifier_reason": "Eval-driven development covers CI/CD regression gating as a component."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MLflow",
+   "relation": "uses",
+   "target": "eval-driven development",
+   "quote": "The MLflow guide presents eval-driven development",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says the MLflow guide presents eval-driven development, not that MLflow uses it."
+  }
+ ]
+}
