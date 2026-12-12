@@ -307,6 +307,13 @@
   "publication": "arthur.ai",
   "date": "2026-06-12"
  },
+ "ai-agent-silent-failures-in-production": {
+  "title": "AI Agent Silent Failures in Production",
+  "url": "https://runcycles.io/blog/ai-agent-silent-failures-why-200-ok-is-the-most-dangerous-response",
+  "authors": "",
+  "publication": "Cycles",
+  "date": "2026-03-26"
+ },
  "ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan": {
   "title": "AI Agents That Matter (Kapoor, Stroebl, Siegel, Nadgir, Narayanan)",
   "url": "https://arxiv.org/abs/2407.01502",
