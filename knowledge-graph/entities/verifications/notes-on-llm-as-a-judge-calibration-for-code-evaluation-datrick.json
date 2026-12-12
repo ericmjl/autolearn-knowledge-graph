@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1035,
+ "completion_tokens": 858,
+ "reasoning_tokens": 678,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.1,
+ "completion_tokens_all": 858,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "executable graders",
+   "verdict": "supported",
+   "reason": "Quote sets LLM judge against executable graders, saying judge should not estimate what harness can run."
+  },
+  {
+   "id": 1,
+   "source": "abstention",
+   "relation": "part_of",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Quote lists abstention rules as included in a judge system."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "uses",
+   "target": "held-out set",
+   "verdict": "co_mention",
+   "reason": "Quote mentions held-out set for validating judge changes, not judge using it."
+  },
+  {
+   "id": 3,
+   "source": "judge",
+   "relation": "uses",
+   "target": "abstention",
+   "verdict": "supported",
+   "reason": "Quote says abstention is a judge feature and judge should return abstention outcomes."
+  }
+ ]
+}

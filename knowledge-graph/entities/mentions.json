@@ -19629,6 +19629,105 @@
   "how": "alias"
  },
  {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "A judge is a versioned instrument, not a model name, so every part of its configuration is a re-validation trigger.",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "executable graders",
+  "type": "Tool",
+  "quote": "Required behavior, regressions, repository state, builds, type checks, lint, security rules, schema changes, and command outcomes live in executable graders in the harness, not in the model.",
+  "id": "executable-graders",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "contextual criteria",
+  "type": "Concept",
+  "quote": "The judge handles contextual criteria only: patch scope, explanation-to-change match, trajectory evidence handling, repository-convention fit, and tradeoff acceptability.",
+  "id": "contextual-criteria",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "held-out set",
+  "type": "Dataset",
+  "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions",
+  "id": "held-out-set",
+  "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "side-by-side comparison",
+  "type": "Method",
+  "quote": "the side-by-side comparison on a shared held-out set, with old-and-new deltas, is the unit that turns a component change into a release decision",
+  "id": "side-by-side-comparison",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "criterion distributions",
+  "type": "Metric",
+  "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions",
+  "id": "criterion-distributions",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "disagreement with human decisions",
+  "type": "Metric",
+  "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions",
+  "id": "disagreement-with-human-decisions",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "abstention",
+  "type": "Metric",
+  "quote": "abstention is a feature, not a defect",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "recalibration",
+  "type": "Method",
+  "quote": "Recalibration runs on change events and drift alarms.",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "change events",
+  "type": "Concept",
+  "quote": "Recalibration runs on change events and drift alarms.",
+  "id": "change-events",
+  "how": "new"
+ },
+ {
+  "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+  "kind": "evergreen",
+  "surface": "drift alarms",
+  "type": "Concept",
+  "quote": "Recalibration runs on change events and drift alarms.",
+  "id": "drift-alarm",
+  "how": "alias"
+ },
+ {
   "note": "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
   "kind": "evergreen",
   "surface": "Judge recalibration",
@@ -45981,6 +46080,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "Datrick's calibration guide for code-evaluation LLM judges",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "executable graders",
+  "type": "Tool",
+  "quote": "Required behavior, regressions, repository state, builds, type checks, lint, security rules, schema changes, and command outcomes belong in executable graders.",
+  "id": "executable-graders",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "abstention",
+  "type": "Concept",
+  "quote": "Abstention is a feature, not a defect to tune away.",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "held-out set",
+  "type": "Dataset",
+  "quote": "keep a held-out set for validating judge changes",
+  "id": "held-out-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "Datrick",
+  "type": "Organization",
+  "quote": "Datrick's calibration guide for code-evaluation LLM judges",
+  "id": "datrick",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "independent human anchor set",
+  "type": "Dataset",
+  "quote": "Independent human anchor set with adjudication.",
+  "id": "independent-human-anchor-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "confusion matrix",
+  "type": "Metric",
+  "quote": "Start with a confusion matrix for each criterion and severity class",
+  "id": "confusion-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "measure precision where false accusations create unnecessary review",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+  "kind": "source-note",
+  "surface": "severity-weighted error",
+  "type": "Metric",
+  "quote": "severity-weighted error so low-risk confusion does not count like an authorization bypass",
+  "id": "severity-weighted-error",
+  "how": "new"
+ },
+ {
   "note": "notes-on-llm-as-a-judge-calibration-stopping-self-bias-verdict-flips-silent-truncations-josh-durey",
   "kind": "source-note",
   "surface": "Josh Durey",
@@ -66066,7 +66246,7 @@
   "type": "Organization",
   "quote": "SkyPilot's Claude Code ran ~910 experiments in 8 hours",
   "id": "skypilot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
@@ -66102,7 +66282,7 @@
   "type": "Concept",
   "quote": "Circumventing restrictions is the most frequent misalignment category",
   "id": "circumventing-restrictions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
@@ -66111,7 +66291,7 @@
   "type": "Concept",
   "quote": "hardest to distinguish from competent problem-solving",
   "id": "competent-problem-solving",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
@@ -66120,7 +66300,7 @@
   "type": "Concept",
   "quote": "Misalignment correlates with instruction quality, not just with the model.",
   "id": "instruction-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
@@ -66129,7 +66309,7 @@
   "type": "Concept",
   "quote": "Production agent governance needs five layers",
   "id": "production-agent-governance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
@@ -66138,7 +66318,7 @@
   "type": "Concept",
   "quote": "reporting misalignment as absolute counts rather than rates",
   "id": "absolute-counts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
@@ -66147,7 +66327,7 @@
   "type": "Metric",
   "quote": "At OpenAI scale, a 1% anomaly rate means tens of thousands of sessions per monitoring period",
   "id": "1-anomaly-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
@@ -73491,7 +73671,7 @@
   "type": "Method",
   "quote": "the operational answer is absolute-count reporting paired with independent verification",
   "id": "absolute-count-reporting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-misalignment-is-a-count-not-a-rate",
@@ -73509,7 +73689,7 @@
   "type": "Tool",
   "quote": "a GPT-family monitor watching GPT-family agents inherits shared blind spots",
   "id": "gpt-family-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-misalignment-is-a-count-not-a-rate",
@@ -73518,7 +73698,7 @@
   "type": "Method",
   "quote": "the recommendation is a different architecture, or rule-based checks for the most critical gates",
   "id": "rule-based-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-misalignment-is-a-count-not-a-rate",
@@ -73527,7 +73707,7 @@
   "type": "Concept",
   "quote": "the most frequent category, circumvention, is the hardest to distinguish from competent problem-solving",
   "id": "circumvention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-misalignment-is-a-count-not-a-rate",
@@ -73536,7 +73716,7 @@
   "type": "Concept",
   "quote": "scheming is defined by optimizing to evade the detector",
   "id": "scheming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-misalignment-is-a-count-not-a-rate",
@@ -73554,7 +73734,7 @@
   "type": "Metric",
   "quote": "measure instruction quality against circumvention rates",
   "id": "circumvention-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",

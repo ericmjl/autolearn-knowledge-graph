@@ -1,0 +1,157 @@
+{
+ "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "776985fcd018e5a7",
+ "extracted_at": "2026-12-11T20:25:19-05:00",
+ "prompt_tokens": 1603,
+ "completion_tokens": 5099,
+ "reasoning_tokens": 3845,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 313.3,
+ "completion_tokens_all": 17099,
+ "entities": [
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "A judge is a versioned instrument, not a model name, so every part of its configuration is a re-validation trigger."
+  },
+  {
+   "name": "executable graders",
+   "type": "Tool",
+   "quote": "Required behavior, regressions, repository state, builds, type checks, lint, security rules, schema changes, and command outcomes live in executable graders in the harness, not in the model."
+  },
+  {
+   "name": "contextual criteria",
+   "type": "Concept",
+   "quote": "The judge handles contextual criteria only: patch scope, explanation-to-change match, trajectory evidence handling, repository-convention fit, and tradeoff acceptability."
+  },
+  {
+   "name": "held-out set",
+   "type": "Dataset",
+   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions"
+  },
+  {
+   "name": "side-by-side comparison",
+   "type": "Method",
+   "quote": "the side-by-side comparison on a shared held-out set, with old-and-new deltas, is the unit that turns a component change into a release decision"
+  },
+  {
+   "name": "criterion distributions",
+   "type": "Metric",
+   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions"
+  },
+  {
+   "name": "disagreement with human decisions",
+   "type": "Metric",
+   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions"
+  },
+  {
+   "name": "abstention",
+   "type": "Metric",
+   "quote": "abstention is a feature, not a defect"
+  },
+  {
+   "name": "recalibration",
+   "type": "Method",
+   "quote": "Recalibration runs on change events and drift alarms."
+  },
+  {
+   "name": "change events",
+   "type": "Concept",
+   "quote": "Recalibration runs on change events and drift alarms."
+  },
+  {
+   "name": "drift alarms",
+   "type": "Concept",
+   "quote": "Recalibration runs on change events and drift alarms."
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge",
+   "relation": "uses",
+   "target": "contextual criteria",
+   "quote": "The judge handles contextual criteria only: patch scope, explanation-to-change match, trajectory evidence handling, repository-convention fit, and tradeoff acceptability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the judge handles contextual criteria only.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "executable graders",
+   "quote": "The judge never estimates what tools can prove. Required behavior, regressions, repository state, builds, type checks, lint, security rules, schema changes, and command outcomes live in executable graders in the harness, not in the model.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts judge with executable graders in the harness."
+  },
+  {
+   "source": "judge",
+   "relation": "evaluated_on",
+   "target": "held-out set",
+   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions",
+   "verifier": "supported",
+   "verifier_reason": "Judge versions are run on the same held-out set."
+  },
+  {
+   "source": "side-by-side comparison",
+   "relation": "evaluated_on",
+   "target": "held-out set",
+   "quote": "the side-by-side comparison on a shared held-out set, with old-and-new deltas, is the unit that turns a component change into a release decision",
+   "verifier": "supported",
+   "verifier_reason": "Side-by-side comparison is on a shared held-out set."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "criterion distributions",
+   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions",
+   "verifier": "supported",
+   "verifier_reason": "Judge versions are compared on criterion distributions."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "disagreement with human decisions",
+   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions",
+   "verifier": "supported",
+   "verifier_reason": "Judge versions are compared on disagreement with human decisions."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "abstention",
+   "quote": "old and new judge versions are run on the same held-out set and compared on criterion distributions, class-level errors, abstention, cost, latency, and disagreement with human decisions",
+   "verifier": "supported",
+   "verifier_reason": "Judge versions are compared on abstention."
+  },
+  {
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "change events",
+   "quote": "Recalibration runs on change events and drift alarms.",
+   "verifier": "supported",
+   "verifier_reason": "Recalibration runs on change events."
+  },
+  {
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "drift alarms",
+   "quote": "Recalibration runs on change events and drift alarms.",
+   "verifier": "supported",
+   "verifier_reason": "Recalibration runs on drift alarms."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

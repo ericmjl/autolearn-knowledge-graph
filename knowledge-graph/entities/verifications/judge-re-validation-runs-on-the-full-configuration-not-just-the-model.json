@@ -1,0 +1,86 @@
+{
+ "note": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1254,
+ "completion_tokens": 1010,
+ "reasoning_tokens": 689,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.7,
+ "completion_tokens_all": 1010,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge",
+   "relation": "uses",
+   "target": "contextual criteria",
+   "verdict": "supported",
+   "reason": "Quote says the judge handles contextual criteria only."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "executable graders",
+   "verdict": "supported",
+   "reason": "Quote contrasts judge with executable graders in the harness."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "evaluated_on",
+   "target": "held-out set",
+   "verdict": "supported",
+   "reason": "Judge versions are run on the same held-out set."
+  },
+  {
+   "id": 3,
+   "source": "side-by-side comparison",
+   "relation": "evaluated_on",
+   "target": "held-out set",
+   "verdict": "supported",
+   "reason": "Side-by-side comparison is on a shared held-out set."
+  },
+  {
+   "id": 4,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "criterion distributions",
+   "verdict": "supported",
+   "reason": "Judge versions are compared on criterion distributions."
+  },
+  {
+   "id": 5,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "disagreement with human decisions",
+   "verdict": "supported",
+   "reason": "Judge versions are compared on disagreement with human decisions."
+  },
+  {
+   "id": 6,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "abstention",
+   "verdict": "supported",
+   "reason": "Judge versions are compared on abstention."
+  },
+  {
+   "id": 7,
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "change events",
+   "verdict": "supported",
+   "reason": "Recalibration runs on change events."
+  },
+  {
+   "id": 8,
+   "source": "recalibration",
+   "relation": "depends_on",
+   "target": "drift alarms",
+   "verdict": "supported",
+   "reason": "Recalibration runs on drift alarms."
+  }
+ ]
+}

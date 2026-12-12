@@ -29091,7 +29091,8 @@
    "name": "drift alarm",
    "type": "Concept",
    "aliases": [
-    "Drift alarms"
+    "Drift alarms",
+    "drift alarms"
    ],
    "status": "auto"
   },
@@ -36531,6 +36532,60 @@
   },
   "circumvention-rates": {
    "name": "circumvention rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "executable-graders": {
+   "name": "executable graders",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contextual-criteria": {
+   "name": "contextual criteria",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "side-by-side-comparison": {
+   "name": "side-by-side comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "criterion-distributions": {
+   "name": "criterion distributions",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "disagreement-with-human-decisions": {
+   "name": "disagreement with human decisions",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-events": {
+   "name": "change events",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "datrick": {
+   "name": "Datrick",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-human-anchor-set": {
+   "name": "independent human anchor set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "severity-weighted-error": {
+   "name": "severity-weighted error",
    "type": "Metric",
    "aliases": [],
    "status": "auto"
