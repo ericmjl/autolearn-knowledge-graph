@@ -26578,6 +26578,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model.md"
+    },
+    {
+      "id": "roughly-tokens",
+      "type": "Concept",
+      "label": "Roughly Tokens",
+      "created_at": "2026-12-12T09:20:44.900320Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
+        "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+        "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+        "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+        "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+        "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",
+        "stored-reasoning-traces-are-secret-bearing-artifacts",
+        "the-focused-vs-full-prompt-gap-is-the-metric-that-tells-you-which-tokens-carry-signal"
+      ]
+    },
+    {
+      "id": "raw-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "type": "RawArticle",
+      "label": "Where Just-in-Time Context Retrieval Silently Breaks \u2014 John Young",
+      "title": "Where Just-in-Time Context Retrieval Silently Breaks \u2014 John Young",
+      "url": "https://jyoung.dev/blog/jit-context-retrieval-failure/",
+      "hash_sha256": "59fb4a1e8597e165",
+      "fetched_at": "2026-12-12T09:04:46Z",
+      "fetch_status": "ok",
+      "domain": "jyoung.dev",
+      "path": "raw/where-just-in-time-context-retrieval-silently-breaks-john-young.md",
+      "created_at": "2026-12-12T09:20:44Z"
+    },
+    {
+      "id": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "type": "SourceNote",
+      "label": "Notes on: Where Just-in-Time Context Retrieval Silently Breaks \u2014 John Young",
+      "title": "Notes on: Where Just-in-Time Context Retrieval Silently Breaks \u2014 John Young",
+      "raw": "where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "url": "https://jyoung.dev/blog/jit-context-retrieval-failure/",
+      "created_at": "2026-12-12T09:05:57Z",
+      "updated_at": "2026-12-12T09:05:57Z",
+      "path": "source-notes/notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young.md"
+    },
+    {
+      "id": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "type": "EvergreenNote",
+      "label": "Catalog pruning is necessary, but retrieval must also fail loud",
+      "title": "Catalog pruning is necessary, but retrieval must also fail loud",
+      "slug": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "inputs": [
+        "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+        "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
+      ],
+      "provenance_urls": [
+        "https://jyoung.dev/blog/jit-context-retrieval-failure/",
+        "https://arxiv.org/html/2510.20036",
+        "https://agentengineering.org/articles/designing-tools-for-agents/",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-12T09:16:54Z",
+      "updated_at": "2026-12-12T09:16:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud.md"
     }
   ],
   "edges": [
@@ -39632,6 +39698,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-token-is-not-a-unit-of-work",
+      "target": "public-benchmark",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+      "target": "public-benchmark",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "public-benchmark",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+      "target": "public-benchmark",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+      "target": "public-benchmark",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+      "target": "public-benchmark",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
+      "target": "public-benchmark",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "target": "public-benchmark",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -41808,6 +41930,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "raw-where-just-in-time-context-retrieval-silently-breaks-john-young"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model",
       "target": "raw-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model"
     },
@@ -43314,6 +43441,16 @@
       "target": "layered-evals-work-best-split-across-separate-calls",
       "why": "Note A builds on Note B's layered/separate-call placement and adds the capability-to-regression lifecycle and promotion rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "target": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "target": "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
     },
     {
       "type": "SYNTHESIZES",
@@ -48661,57 +48798,50 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-token-is-not-a-unit-of-work",
-      "target": "public-benchmark",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "wrong-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
-      "target": "public-benchmark",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "tool-descriptions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
-      "target": "public-benchmark",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
-      "target": "public-benchmark",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
-      "target": "public-benchmark",
+      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "target": "wrong-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
-      "target": "public-benchmark",
+      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
-      "target": "public-benchmark",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
-      "target": "public-benchmark",
+      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
