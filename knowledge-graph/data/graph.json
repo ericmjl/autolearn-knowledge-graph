@@ -27418,6 +27418,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration.md"
+    },
+    {
+      "id": "raw-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+      "type": "RawArticle",
+      "label": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+      "title": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+      "url": "https://arxiv.org/html/2403.00393v1",
+      "hash_sha256": "9acab50c5e3151d1",
+      "fetched_at": "2026-12-12T23:02:05Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms.md",
+      "created_at": "2026-12-12T23:15:05Z"
+    },
+    {
+      "id": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+      "type": "SourceNote",
+      "label": "Notes on: Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+      "title": "Notes on: Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+      "raw": "private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+      "url": "https://arxiv.org/html/2403.00393v1",
+      "created_at": "2026-12-12T23:03:23Z",
+      "updated_at": "2026-12-12T23:03:23Z",
+      "path": "source-notes/notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms.md"
+    },
+    {
+      "id": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+      "type": "EvergreenNote",
+      "label": "Private benchmarks pair sealed evaluation with sampled quality audits",
+      "title": "Private benchmarks pair sealed evaluation with sampled quality audits",
+      "slug": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+      "inputs": [
+        "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+        "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2403.00393v1",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-12T23:11:22Z",
+      "updated_at": "2026-12-12T23:11:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits.md"
     }
   ],
   "edges": [
@@ -42900,6 +42952,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+      "target": "raw-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via",
       "target": "raw-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via"
     },
@@ -48193,6 +48250,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+      "target": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+      "target": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
       "target": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for"
     },
@@ -50535,6 +50602,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
