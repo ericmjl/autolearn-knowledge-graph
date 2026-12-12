@@ -825,6 +825,13 @@
   "publication": "Gradients & Tides",
   "date": "2026-08-15"
  },
+ "ctxagent-self-controlled-context-management-of-llm-agents": {
+  "title": "CTXAgent Self-Controlled Context Management of LLM Agents",
+  "url": "https://arxiv.org/html/2610.34425",
+  "authors": "",
+  "publication": "arXiv",
+  "date": "2000-01-10"
+ },
  "dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation": {
   "title": "DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation",
   "url": "https://arxiv.org/abs/2503.23013",
