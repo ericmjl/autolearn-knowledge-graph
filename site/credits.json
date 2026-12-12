@@ -503,6 +503,13 @@
   "publication": "Michael Brenndoerfer",
   "date": "2026-03-05"
  },
+ "benchmark-leakage-and-contamination-checks-dipankar-sarkar": {
+  "title": "Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+  "url": "https://www.dipankar.cc/methods/benchmark-leakage-and-contamination/",
+  "authors": "Dipankar Sarkar",
+  "publication": "Sarkar-Dipankar (Research Github Org)",
+  "date": "2026-10-07"
+ },
  "benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code": {
   "title": "Benchmarking LLMs and LLM-based Agents in Practical Vulnerability Detection for Code Repositories",
   "url": "https://arxiv.org/html/2503.03586",
