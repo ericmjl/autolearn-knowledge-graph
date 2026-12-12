@@ -1,0 +1,110 @@
+{
+ "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1403,
+ "completion_tokens": 1966,
+ "reasoning_tokens": 1541,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.6,
+ "completion_tokens_all": 1966,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Judge reliability",
+   "relation": "contrasts_with",
+   "target": "Raw agreement",
+   "verdict": "supported",
+   "reason": "Quote sets judge reliability against raw agreement."
+  },
+  {
+   "id": 1,
+   "source": "Release gate",
+   "relation": "uses",
+   "target": "Kappa",
+   "verdict": "supported",
+   "reason": "Gate must track kappa."
+  },
+  {
+   "id": 2,
+   "source": "Release gate",
+   "relation": "uses",
+   "target": "Bias",
+   "verdict": "supported",
+   "reason": "Gate must track bias."
+  },
+  {
+   "id": 3,
+   "source": "Measurement stack",
+   "relation": "depends_on",
+   "target": "Genαi",
+   "verdict": "supported",
+   "reason": "Stack comes from Genαi source."
+  },
+  {
+   "id": 4,
+   "source": "Drift-attribution machinery",
+   "relation": "uses",
+   "target": "Betting e-process",
+   "verdict": "wrong_type",
+   "reason": "Quote asserts betting e-process is a component, not merely used."
+  },
+  {
+   "id": 5,
+   "source": "Drift-attribution machinery",
+   "relation": "uses",
+   "target": "anchor set",
+   "verdict": "wrong_type",
+   "reason": "Quote asserts anchor set is a component, not merely used."
+  },
+  {
+   "id": 6,
+   "source": "Drift-attribution machinery",
+   "relation": "uses",
+   "target": "Decision function",
+   "verdict": "wrong_type",
+   "reason": "Quote asserts decision function is a component, not merely used."
+  },
+  {
+   "id": 7,
+   "source": "Raw rolling z-tests",
+   "relation": "contrasts_with",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Raw z-tests are set against the trustworthy anchor set."
+  },
+  {
+   "id": 8,
+   "source": "Decision function",
+   "relation": "uses",
+   "target": "Kappa",
+   "verdict": "supported",
+   "reason": "Decision function triggers on kappa drop."
+  },
+  {
+   "id": 9,
+   "source": "anchor set",
+   "relation": "part_of",
+   "target": "Drift-attribution machinery",
+   "verdict": "supported",
+   "reason": "Anchor set is listed as part of machinery."
+  },
+  {
+   "id": 10,
+   "source": "Betting e-process",
+   "relation": "part_of",
+   "target": "Drift-attribution machinery",
+   "verdict": "supported",
+   "reason": "Betting e-process is listed as part of machinery."
+  },
+  {
+   "id": 11,
+   "source": "Decision function",
+   "relation": "part_of",
+   "target": "Drift-attribution machinery",
+   "verdict": "supported",
+   "reason": "Decision function is listed as part of machinery."
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1ee9f620ce24c5bf",
+ "extracted_at": "2026-12-12T01:22:21-05:00",
+ "prompt_tokens": 1599,
+ "completion_tokens": 5636,
+ "reasoning_tokens": 4267,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 166.4,
+ "completion_tokens_all": 5636,
+ "entities": [
+  {
+   "name": "Judge reliability",
+   "type": "Concept",
+   "quote": "Judge reliability, not raw agreement, sets the release bar"
+  },
+  {
+   "name": "Raw agreement",
+   "type": "Concept",
+   "quote": "Judge reliability, not raw agreement, sets the release bar"
+  },
+  {
+   "name": "Release gate",
+   "type": "Concept",
+   "quote": "A release gate holds only as long as the judge's own measured reliability holds"
+  },
+  {
+   "name": "Kappa",
+   "type": "Metric",
+   "quote": "Gate every release on a measured kappa and bias bar"
+  },
+  {
+   "name": "Bias",
+   "type": "Concept",
+   "quote": "Gate every release on a measured kappa and bias bar"
+  },
+  {
+   "name": "Measurement stack",
+   "type": "Concept",
+   "quote": "The measurement stack comes from the Genαi source"
+  },
+  {
+   "name": "Genαi",
+   "type": "Organization",
+   "quote": "The measurement stack comes from the Genαi source"
+  },
+  {
+   "name": "Drift-attribution machinery",
+   "type": "Method",
+   "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals"
+  },
+  {
+   "name": "Betting e-process",
+   "type": "Method",
+   "quote": "a betting e-process for anytime-valid inference"
+  },
+  {
+   "name": "anchor set",
+   "type": "Concept",
+   "quote": "the anchor set is the only trustworthy clock"
+  },
+  {
+   "name": "Decision function",
+   "type": "Method",
+   "quote": "a decision function that forces RE-ALIGN on a model-version change"
+  },
+  {
+   "name": "Raw rolling z-tests",
+   "type": "Method",
+   "quote": "Raw rolling z-tests false-alarm on 75% of drift-free streams"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Judge reliability",
+   "relation": "contrasts_with",
+   "target": "Raw agreement",
+   "quote": "Judge reliability, not raw agreement, sets the release bar",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets judge reliability against raw agreement."
+  },
+  {
+   "source": "Release gate",
+   "relation": "uses",
+   "target": "Bias",
+   "quote": "A release gate holds only as long as the judge's own measured reliability holds, so the gate must track kappa and bias",
+   "verifier": "supported",
+   "verifier_reason": "Gate must track bias.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Measurement stack",
+   "relation": "depends_on",
+   "target": "Genαi",
+   "quote": "The measurement stack comes from the Genαi source",
+   "verifier": "supported",
+   "verifier_reason": "Stack comes from Genαi source."
+  },
+  {
+   "source": "Raw rolling z-tests",
+   "relation": "contrasts_with",
+   "target": "anchor set",
+   "quote": "Raw rolling z-tests false-alarm on 75% of drift-free streams, so the anchor set is the only trustworthy clock.",
+   "verifier": "supported",
+   "verifier_reason": "Raw z-tests are set against the trustworthy anchor set."
+  },
+  {
+   "source": "anchor set",
+   "relation": "part_of",
+   "target": "Drift-attribution machinery",
+   "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals",
+   "verifier": "supported",
+   "verifier_reason": "Anchor set is listed as part of machinery."
+  },
+  {
+   "source": "Betting e-process",
+   "relation": "part_of",
+   "target": "Drift-attribution machinery",
+   "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals, a betting e-process for anytime-valid inference",
+   "verifier": "supported",
+   "verifier_reason": "Betting e-process is listed as part of machinery."
+  },
+  {
+   "source": "Decision function",
+   "relation": "part_of",
+   "target": "Drift-attribution machinery",
+   "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals, a betting e-process for anytime-valid inference, and a decision function that forces RE-ALIGN",
+   "verifier": "supported",
+   "verifier_reason": "Decision function is listed as part of machinery."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Release gate",
+   "relation": "uses",
+   "target": "Kappa",
+   "quote": "A release gate holds only as long as the judge's own measured reliability holds, so the gate must track kappa and bias",
+   "verifier": "supported",
+   "verifier_reason": "Gate must track kappa.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Drift-attribution machinery",
+   "relation": "uses",
+   "target": "Betting e-process",
+   "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals, a betting e-process for anytime-valid inference",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote asserts betting e-process is a component, not merely used."
+  },
+  {
+   "source": "Drift-attribution machinery",
+   "relation": "uses",
+   "target": "anchor set",
+   "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote asserts anchor set is a component, not merely used."
+  },
+  {
+   "source": "Drift-attribution machinery",
+   "relation": "uses",
+   "target": "Decision function",
+   "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals, a betting e-process for anytime-valid inference, and a decision function that forces RE-ALIGN",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote asserts decision function is a component, not merely used."
+  },
+  {
+   "source": "Decision function",
+   "relation": "uses",
+   "target": "Kappa",
+   "quote": "a decision function that forces RE-ALIGN on a model-version change, a pass-rate at or above 95% or at or below 5%, or a kappa drop of 0.05 or more",
+   "verifier": "supported",
+   "verifier_reason": "Decision function triggers on kappa drop.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

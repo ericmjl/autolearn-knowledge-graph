@@ -36933,6 +36933,66 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "judge-reliability": {
+   "name": "Judge reliability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measurement-stack": {
+   "name": "Measurement stack",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "genαi": {
+   "name": "Genαi",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-attribution-machinery": {
+   "name": "Drift-attribution machinery",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "betting-e-process": {
+   "name": "Betting e-process",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-function": {
+   "name": "Decision function",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-rolling-z-tests": {
+   "name": "Raw rolling z-tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "length-controlled-alpacaeval": {
+   "name": "Length-Controlled AlpacaEval",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spearman-correlation": {
+   "name": "Spearman correlation",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-attribution-framework": {
+   "name": "drift-attribution framework",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -53888,6 +53948,36 @@
    "string": 0.8,
    "cosine": 0.864,
    "note": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Measurement stack",
+   "b": "measurement drift",
+   "b_id": "measurement-drift",
+   "string": 0.765,
+   "cosine": 0.769,
+   "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Spearman correlation",
+   "b": "rank correlation",
+   "b_id": "rank-correlation",
+   "string": 0.833,
+   "cosine": 0.759,
+   "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift-attribution framework",
+   "b": "attribution",
+   "b_id": "attribution",
+   "string": 0.786,
+   "cosine": 0.788,
+   "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

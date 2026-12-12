@@ -2481,7 +2481,7 @@
   "type": "Concept",
   "quote": "The trust card re-gates at the swap moment with a different instrument set: kappa on the gold set, rho on the trailing 14 days, and snapshot pins.",
   "id": "trust-card",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
@@ -2508,7 +2508,7 @@
   "type": "Concept",
   "quote": "snapshot pins",
   "id": "snapshot-pins",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
@@ -2553,7 +2553,7 @@
   "type": "Metric",
   "quote": "relabel flip rate",
   "id": "relabel-flip-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
@@ -19998,6 +19998,114 @@
   "how": "alias"
  },
  {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Judge reliability",
+  "type": "Concept",
+  "quote": "Judge reliability, not raw agreement, sets the release bar",
+  "id": "judge-reliability",
+  "how": "new"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Raw agreement",
+  "type": "Concept",
+  "quote": "Judge reliability, not raw agreement, sets the release bar",
+  "id": "raw-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Release gate",
+  "type": "Concept",
+  "quote": "A release gate holds only as long as the judge's own measured reliability holds",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Kappa",
+  "type": "Metric",
+  "quote": "Gate every release on a measured kappa and bias bar",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Bias",
+  "type": "Concept",
+  "quote": "Gate every release on a measured kappa and bias bar",
+  "id": "bias",
+  "how": "alias"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Measurement stack",
+  "type": "Concept",
+  "quote": "The measurement stack comes from the Genαi source",
+  "id": "measurement-stack",
+  "how": "new"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Genαi",
+  "type": "Organization",
+  "quote": "The measurement stack comes from the Genαi source",
+  "id": "genαi",
+  "how": "new"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Drift-attribution machinery",
+  "type": "Method",
+  "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals",
+  "id": "drift-attribution-machinery",
+  "how": "new"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Betting e-process",
+  "type": "Method",
+  "quote": "a betting e-process for anytime-valid inference",
+  "id": "betting-e-process",
+  "how": "new"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "anchor set",
+  "type": "Concept",
+  "quote": "the anchor set is the only trustworthy clock",
+  "id": "anchor-set",
+  "how": "alias"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Decision function",
+  "type": "Method",
+  "quote": "a decision function that forces RE-ALIGN on a model-version change",
+  "id": "decision-function",
+  "how": "new"
+ },
+ {
+  "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+  "kind": "evergreen",
+  "surface": "Raw rolling z-tests",
+  "type": "Method",
+  "quote": "Raw rolling z-tests false-alarm on 75% of drift-free streams",
+  "id": "raw-rolling-z-tests",
+  "how": "new"
+ },
+ {
   "note": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
   "kind": "evergreen",
   "surface": "discriminability",
@@ -23973,7 +24081,7 @@
   "type": "Concept",
   "quote": "Three gates must pass before the bake-off result is read.",
   "id": "bake-off",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
@@ -24000,7 +24108,7 @@
   "type": "Metric",
   "quote": "Gate 2: Spearman rho between per-case eval scores and per-case production grades over the trailing 14 days clears 0.7.",
   "id": "spearman-rho",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
@@ -24027,7 +24135,7 @@
   "type": "Concept",
   "quote": "The eval set is a drifting instrument, not ground truth.",
   "id": "ground-truth",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
@@ -24054,7 +24162,7 @@
   "type": "Tool",
   "quote": "Pinning to gpt-4.1-2025-04-14 makes the bake-off compare the same instrument across runs.",
   "id": "gpt-4.1-2025-04-14",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
@@ -48030,6 +48138,114 @@
   "type": "Concept",
   "quote": "Judge metadata must be a first-class eval column.",
   "id": "judge-metadata",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "judge reliability, measured by Cohen's kappa rather than raw agreement",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "raw agreement",
+  "type": "Metric",
+  "quote": "judge reliability, measured by Cohen's kappa rather than raw agreement",
+  "id": "raw-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "Length-Controlled AlpacaEval",
+  "type": "Dataset",
+  "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
+  "id": "length-controlled-alpacaeval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "AlpacaEval",
+  "type": "Dataset",
+  "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
+  "id": "alpacaeval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "Spearman correlation",
+  "type": "Metric",
+  "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
+  "id": "spearman-correlation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "Self-preference bias",
+  "type": "Concept",
+  "quote": "Self-preference bias is driven by perplexity, not identity.",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "perplexity",
+  "type": "Metric",
+  "quote": "Self-preference bias is driven by perplexity, not identity.",
+  "id": "perplexity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "drift-attribution framework",
+  "type": "Method",
+  "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process",
+  "id": "drift-attribution-framework",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "betting e-process",
+  "type": "Method",
+  "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process",
+  "id": "betting-e-process",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "Li (June 2026)",
+  "type": "Person",
+  "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process",
+  "id": "li",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "few-shot prompting almost alleviated GPT-4's bias but moved GPT-3.5's bias from the first position to the second.",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+  "kind": "source-note",
+  "surface": "GPT-3.5",
+  "type": "Tool",
+  "quote": "few-shot prompting almost alleviated GPT-4's bias but moved GPT-3.5's bias from the first position to the second.",
+  "id": "gpt-3.5",
   "how": "alias"
  },
  {

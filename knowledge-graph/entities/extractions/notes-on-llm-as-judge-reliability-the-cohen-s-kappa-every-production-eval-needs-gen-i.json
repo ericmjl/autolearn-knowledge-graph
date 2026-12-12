@@ -1,0 +1,154 @@
+{
+ "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9a7cc1d8292df90f",
+ "extracted_at": "2026-12-12T01:26:41-05:00",
+ "prompt_tokens": 1978,
+ "completion_tokens": 6353,
+ "reasoning_tokens": 4989,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 423.2,
+ "completion_tokens_all": 18353,
+ "entities": [
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "judge reliability, measured by Cohen's kappa rather than raw agreement"
+  },
+  {
+   "name": "raw agreement",
+   "type": "Metric",
+   "quote": "judge reliability, measured by Cohen's kappa rather than raw agreement"
+  },
+  {
+   "name": "Length-Controlled AlpacaEval",
+   "type": "Dataset",
+   "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98."
+  },
+  {
+   "name": "AlpacaEval",
+   "type": "Dataset",
+   "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98."
+  },
+  {
+   "name": "Spearman correlation",
+   "type": "Metric",
+   "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98."
+  },
+  {
+   "name": "Self-preference bias",
+   "type": "Concept",
+   "quote": "Self-preference bias is driven by perplexity, not identity."
+  },
+  {
+   "name": "perplexity",
+   "type": "Metric",
+   "quote": "Self-preference bias is driven by perplexity, not identity."
+  },
+  {
+   "name": "drift-attribution framework",
+   "type": "Method",
+   "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process"
+  },
+  {
+   "name": "betting e-process",
+   "type": "Method",
+   "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process"
+  },
+  {
+   "name": "Li (June 2026)",
+   "type": "Person",
+   "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "few-shot prompting almost alleviated GPT-4's bias but moved GPT-3.5's bias from the first position to the second."
+  },
+  {
+   "name": "GPT-3.5",
+   "type": "Tool",
+   "quote": "few-shot prompting almost alleviated GPT-4's bias but moved GPT-3.5's bias from the first position to the second."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "raw agreement",
+   "quote": "judge reliability, measured by Cohen's kappa rather than raw agreement",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Cohen's kappa against raw agreement as alternatives."
+  },
+  {
+   "source": "Length-Controlled AlpacaEval",
+   "relation": "improves_on",
+   "target": "AlpacaEval",
+   "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
+   "verifier": "supported",
+   "verifier_reason": "Length-Controlled reaches 0.98 vs raw AlpacaEval's 0.93/0.94."
+  },
+  {
+   "source": "Length-Controlled AlpacaEval",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Length-Controlled AlpacaEval reaches 0.98 Spearman correlation."
+  },
+  {
+   "source": "AlpacaEval",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states raw AlpacaEval has Spearman correlation 0.93/0.94."
+  },
+  {
+   "source": "Self-preference bias",
+   "relation": "depends_on",
+   "target": "perplexity",
+   "quote": "Self-preference bias is driven by perplexity, not identity.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says self-preference bias is driven by perplexity."
+  },
+  {
+   "source": "drift-attribution framework",
+   "relation": "proposed_by",
+   "target": "Li (June 2026)",
+   "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Li introduced the drift-attribution framework."
+  },
+  {
+   "source": "drift-attribution framework",
+   "relation": "uses",
+   "target": "betting e-process",
+   "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the framework uses a betting e-process.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-4",
+   "relation": "contrasts_with",
+   "target": "GPT-3.5",
+   "quote": "few-shot prompting almost alleviated GPT-4's bias but moved GPT-3.5's bias from the first position to the second.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GPT-4 and GPT-3.5 bias responses to few-shot prompting."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

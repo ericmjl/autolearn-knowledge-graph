@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1258,
+ "completion_tokens": 1017,
+ "reasoning_tokens": 679,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.0,
+ "completion_tokens_all": 1017,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "raw agreement",
+   "verdict": "supported",
+   "reason": "Quote sets Cohen's kappa against raw agreement as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "Length-Controlled AlpacaEval",
+   "relation": "improves_on",
+   "target": "AlpacaEval",
+   "verdict": "supported",
+   "reason": "Length-Controlled reaches 0.98 vs raw AlpacaEval's 0.93/0.94."
+  },
+  {
+   "id": 2,
+   "source": "Length-Controlled AlpacaEval",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "verdict": "supported",
+   "reason": "Quote states Length-Controlled AlpacaEval reaches 0.98 Spearman correlation."
+  },
+  {
+   "id": 3,
+   "source": "AlpacaEval",
+   "relation": "measured_by",
+   "target": "Spearman correlation",
+   "verdict": "supported",
+   "reason": "Quote states raw AlpacaEval has Spearman correlation 0.93/0.94."
+  },
+  {
+   "id": 4,
+   "source": "Self-preference bias",
+   "relation": "depends_on",
+   "target": "perplexity",
+   "verdict": "supported",
+   "reason": "Quote says self-preference bias is driven by perplexity."
+  },
+  {
+   "id": 5,
+   "source": "drift-attribution framework",
+   "relation": "proposed_by",
+   "target": "Li (June 2026)",
+   "verdict": "supported",
+   "reason": "Quote says Li introduced the drift-attribution framework."
+  },
+  {
+   "id": 6,
+   "source": "drift-attribution framework",
+   "relation": "uses",
+   "target": "betting e-process",
+   "verdict": "supported",
+   "reason": "Quote says the framework uses a betting e-process."
+  },
+  {
+   "id": 7,
+   "source": "GPT-4",
+   "relation": "contrasts_with",
+   "target": "GPT-3.5",
+   "verdict": "supported",
+   "reason": "Quote contrasts GPT-4 and GPT-3.5 bias responses to few-shot prompting."
+  }
+ ]
+}
