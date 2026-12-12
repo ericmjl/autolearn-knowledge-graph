@@ -2904,6 +2904,13 @@
   "publication": "AIThinkerLab",
   "date": "2026-05-30"
  },
+ "what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group": {
+  "title": "What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group",
+  "url": "https://victorinollc.com/thinking/agent-monitoring-misalignment-scale",
+  "authors": "Thiago Victorino",
+  "publication": "Victorino Group",
+  "date": "2026-03-20"
+ },
  "what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous": {
   "title": "What we learned evaluating an LLM classifier and a code parser against their previous results | Endor Labs",
   "url": "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
