@@ -1,0 +1,54 @@
+{
+ "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1046,
+ "completion_tokens": 851,
+ "reasoning_tokens": 652,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.6,
+ "completion_tokens_all": 851,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Incremental monitoring",
+   "relation": "improves_on",
+   "target": "Reminder insertion",
+   "verdict": "supported",
+   "reason": "Quote says incremental monitoring is strongest; reminder insertion only catches obvious attacks."
+  },
+  {
+   "id": 1,
+   "source": "Incremental monitoring",
+   "relation": "improves_on",
+   "target": "Fine-tuning",
+   "verdict": "supported",
+   "reason": "Quote contrasts strongest incremental monitoring with fine-tuning not fixing it."
+  },
+  {
+   "id": 2,
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "Extended thinking",
+   "verdict": "supported",
+   "reason": "Quote explicitly describes extended thinking on Opus 4.6."
+  },
+  {
+   "id": 3,
+   "source": "Activation probes",
+   "relation": "contrasts_with",
+   "target": "LLM-based classifiers",
+   "verdict": "supported",
+   "reason": "Quote calls activation probes an alternative to LLM-based classifiers."
+  },
+  {
+   "id": 4,
+   "source": "Activation probes",
+   "relation": "proposed_by",
+   "target": "DeepMind",
+   "verdict": "supported",
+   "reason": "Quote attributes activation probes to DeepMind."
+  }
+ ]
+}

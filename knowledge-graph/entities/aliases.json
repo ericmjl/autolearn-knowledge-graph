@@ -38094,6 +38094,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "classifier-context-rot": {
+   "name": "Classifier Context Rot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-based-classifiers": {
+   "name": "LLM-based classifiers",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weather-report": {
+   "name": "Weather Report",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "incremental-monitoring": {
+   "name": "Incremental monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reminder-insertion": {
+   "name": "Reminder insertion",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "extended-thinking": {
+   "name": "Extended thinking",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "positional-degradation": {
+   "name": "Positional degradation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitorbench": {
+   "name": "MonitorBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attention-and-positional-drift": {
+   "name": "Attention and positional drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -55749,6 +55803,36 @@
    "string": 0.811,
    "cosine": 0.914,
    "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Classifier Context Rot",
+   "b": "context rot",
+   "b_id": "context-rot",
+   "string": 0.667,
+   "cosine": 0.894,
+   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-based classifiers",
+   "b": "LLM classifiers",
+   "b_id": "llm-classifiers",
+   "string": 0.824,
+   "cosine": 0.956,
+   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MonitorBench",
+   "b": "MonitoringBench",
+   "b_id": "monitoringbench",
+   "string": 0.889,
+   "cosine": 0.9,
+   "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

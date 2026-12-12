@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 987,
+ "completion_tokens": 702,
+ "reasoning_tokens": 534,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.2,
+ "completion_tokens_all": 702,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "Extended thinking",
+   "verdict": "supported",
+   "reason": "Quote describes Extended thinking as a feature applied to Opus 4.6."
+  },
+  {
+   "id": 1,
+   "source": "Activation probes",
+   "relation": "proposed_by",
+   "target": "DeepMind",
+   "verdict": "supported",
+   "reason": "DeepMind's activation probes implies DeepMind introduced them."
+  },
+  {
+   "id": 2,
+   "source": "Activation probes",
+   "relation": "contrasts_with",
+   "target": "LLM-based classifiers",
+   "verdict": "supported",
+   "reason": "Activation probes are described as an alternative to LLM-based classifiers."
+  },
+  {
+   "id": 3,
+   "source": "Fine-tuning",
+   "relation": "evaluated_on",
+   "target": "MonitorBench",
+   "verdict": "supported",
+   "reason": "Fine-tuning is measured via padded MonitorBench performance."
+  }
+ ]
+}

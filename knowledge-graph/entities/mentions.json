@@ -17340,7 +17340,7 @@
   "type": "Tool",
   "quote": "Goose fails REASON-dominated (20/15 REASON failures for Qwen/MiniMax, zero VERIFY; the agent stops when stuck)",
   "id": "goose",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -17349,7 +17349,7 @@
   "type": "Tool",
   "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)",
   "id": "openhands-sdk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -17367,7 +17367,7 @@
   "type": "Concept",
   "quote": "The failure fingerprint is the dimension that checklist leaves out",
   "id": "failure-fingerprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -17376,7 +17376,7 @@
   "type": "Metric",
   "quote": "OpenCode averages 2.0-2.16 no-action turns per task against 0.2-0.3 for Goose",
   "id": "no-action-turns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -17394,7 +17394,7 @@
   "type": "Concept",
   "quote": "the harness, the cost per solved task, and the trial endings are the minimum for a model comparison",
   "id": "trial-endings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -17412,7 +17412,7 @@
   "type": "Concept",
   "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)",
   "id": "verify",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -17421,7 +17421,7 @@
   "type": "Concept",
   "quote": "OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)",
   "id": "time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -17430,7 +17430,7 @@
   "type": "Concept",
   "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)",
   "id": "max_turns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -17439,7 +17439,7 @@
   "type": "Concept",
   "quote": "OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)",
   "id": "hang",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-configuration-is-per-model-across-every-knob",
@@ -21454,6 +21454,105 @@
   "quote": "A 0.75-accuracy LLM detector is an instrument only after it clears Wilson intervals",
   "id": "wilson-interval",
   "how": "alias"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Classifier Context Rot",
+  "type": "Concept",
+  "quote": "Classifier Context Rot: Monitor Performance Degrades with Context Length",
+  "id": "classifier-context-rot",
+  "how": "new"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "LLM-based classifiers",
+  "type": "Tool",
+  "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers",
+  "id": "llm-based-classifiers",
+  "how": "new"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Weather Report",
+  "type": "Paper",
+  "quote": "The mechanics come from the Weather Report piece: LLM classifiers that monitor agent trajectories miss dangerous actions",
+  "id": "weather-report",
+  "how": "new"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Incremental monitoring",
+  "type": "Method",
+  "quote": "Incremental monitoring, running the classifier on truncated subtranscripts, is the strongest mitigation",
+  "id": "incremental-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Reminder insertion",
+  "type": "Method",
+  "quote": "reminder insertion only catches obvious attacks",
+  "id": "reminder-insertion",
+  "how": "new"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Extended thinking",
+  "type": "Method",
+  "quote": "extended thinking on Opus 4.6 resists positional degradation best",
+  "id": "extended-thinking",
+  "how": "new"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Opus 4.6",
+  "type": "Tool",
+  "quote": "extended thinking on Opus 4.6 resists positional degradation best",
+  "id": "opus-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Fine-tuning",
+  "type": "Method",
+  "quote": "fine-tuning does not fix it, since synthetic needle training fails to transfer and proxy task training degrades padded monitor performance",
+  "id": "fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Activation probes",
+  "type": "Method",
+  "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers",
+  "id": "activation-probes",
+  "how": "alias"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "DeepMind",
+  "type": "Organization",
+  "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers",
+  "id": "deepmind",
+  "how": "alias"
+ },
+ {
+  "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+  "kind": "evergreen",
+  "surface": "Positional degradation",
+  "type": "Concept",
+  "quote": "extended thinking on Opus 4.6 resists positional degradation best",
+  "id": "positional-degradation",
+  "how": "new"
  },
  {
   "note": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
@@ -33973,6 +34072,114 @@
   "quote": "FaithDetector attains 93.06% macro-F1 versus 80.42% for a baseline",
   "id": "macro-f1",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "Classifier context rot",
+  "type": "Concept",
+  "quote": "Classifier Context Rot: Monitor Performance Degrades with Context Length",
+  "id": "classifier-context-rot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "LLM-based classifiers",
+  "type": "Concept",
+  "quote": "LLM-based classifiers used to monitor AI agents get worse as their context grows.",
+  "id": "llm-based-classifiers",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "Extended thinking",
+  "type": "Method",
+  "quote": "Extended thinking on Opus 4.6 resists positional degradation best.",
+  "id": "extended-thinking",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "Opus 4.6",
+  "type": "Tool",
+  "quote": "Extended thinking on Opus 4.6 resists positional degradation best.",
+  "id": "opus-4.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "Opus 4.6, GPT-5.4, and Gemini 3.1 Pro all break under long context.",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "Gemini 3.1 Pro",
+  "type": "Tool",
+  "quote": "Opus 4.6, GPT-5.4, and Gemini 3.1 Pro all break under long context.",
+  "id": "gemini-3.1-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "Incremental monitoring",
+  "type": "Method",
+  "quote": "Incremental monitoring, running the classifier on every truncated subtranscript, is the strongest mitigation",
+  "id": "incremental-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "Fine-tuning",
+  "type": "Method",
+  "quote": "Fine-tuning didn't fix it: synthetic needle training failed to transfer, and proxy task training degraded padded MonitorBench performance.",
+  "id": "fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "MonitorBench",
+  "type": "Dataset",
+  "quote": "proxy task training degraded padded MonitorBench performance.",
+  "id": "monitorbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "DeepMind",
+  "type": "Organization",
+  "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers in the 1M-token regime",
+  "id": "deepmind",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "Activation probes",
+  "type": "Method",
+  "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers in the 1M-token regime",
+  "id": "activation-probes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+  "kind": "source-note",
+  "surface": "Attention and positional drift",
+  "type": "Concept",
+  "quote": "The root cause is attention and positional drift.",
+  "id": "attention-and-positional-drift",
+  "how": "new"
  },
  {
   "note": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
@@ -65805,7 +66012,7 @@
   "type": "Paper",
   "quote": "Notes on: The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation",
   "id": "scaffold-effect",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
@@ -65841,7 +66048,7 @@
   "type": "Tool",
   "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro",
   "id": "qwen-3.6-plus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
@@ -65850,7 +66057,7 @@
   "type": "Tool",
   "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro",
   "id": "minimax-m2.5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
@@ -65859,7 +66066,7 @@
   "type": "Dataset",
   "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro",
   "id": "terminal-bench-pro",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
@@ -65868,7 +66075,7 @@
   "type": "Concept",
   "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose",
   "id": "tokens-per-solved-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
@@ -65895,7 +66102,7 @@
   "type": "Metric",
   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
   "id": "failure-category-vector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
@@ -65904,7 +66111,7 @@
   "type": "Concept",
   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
   "id": "harness-model-pair",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",

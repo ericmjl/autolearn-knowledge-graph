@@ -1,0 +1,122 @@
+{
+ "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0830e5c3fc5f55f1",
+ "extracted_at": "2026-12-12T16:21:47-05:00",
+ "prompt_tokens": 1543,
+ "completion_tokens": 4393,
+ "reasoning_tokens": 3520,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 151.7,
+ "completion_tokens_all": 4393,
+ "entities": [
+  {
+   "name": "Classifier context rot",
+   "type": "Concept",
+   "quote": "Classifier Context Rot: Monitor Performance Degrades with Context Length"
+  },
+  {
+   "name": "LLM-based classifiers",
+   "type": "Concept",
+   "quote": "LLM-based classifiers used to monitor AI agents get worse as their context grows."
+  },
+  {
+   "name": "Extended thinking",
+   "type": "Method",
+   "quote": "Extended thinking on Opus 4.6 resists positional degradation best."
+  },
+  {
+   "name": "Opus 4.6",
+   "type": "Tool",
+   "quote": "Extended thinking on Opus 4.6 resists positional degradation best."
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "Opus 4.6, GPT-5.4, and Gemini 3.1 Pro all break under long context."
+  },
+  {
+   "name": "Gemini 3.1 Pro",
+   "type": "Tool",
+   "quote": "Opus 4.6, GPT-5.4, and Gemini 3.1 Pro all break under long context."
+  },
+  {
+   "name": "Incremental monitoring",
+   "type": "Method",
+   "quote": "Incremental monitoring, running the classifier on every truncated subtranscript, is the strongest mitigation"
+  },
+  {
+   "name": "Fine-tuning",
+   "type": "Method",
+   "quote": "Fine-tuning didn't fix it: synthetic needle training failed to transfer, and proxy task training degraded padded MonitorBench performance."
+  },
+  {
+   "name": "MonitorBench",
+   "type": "Dataset",
+   "quote": "proxy task training degraded padded MonitorBench performance."
+  },
+  {
+   "name": "DeepMind",
+   "type": "Organization",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers in the 1M-token regime"
+  },
+  {
+   "name": "Activation probes",
+   "type": "Method",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers in the 1M-token regime"
+  },
+  {
+   "name": "Attention and positional drift",
+   "type": "Concept",
+   "quote": "The root cause is attention and positional drift."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "Extended thinking",
+   "quote": "Extended thinking on Opus 4.6 resists positional degradation best.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes Extended thinking as a feature applied to Opus 4.6.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Activation probes",
+   "relation": "proposed_by",
+   "target": "DeepMind",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers in the 1M-token regime",
+   "verifier": "supported",
+   "verifier_reason": "DeepMind's activation probes implies DeepMind introduced them."
+  },
+  {
+   "source": "Activation probes",
+   "relation": "contrasts_with",
+   "target": "LLM-based classifiers",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers in the 1M-token regime",
+   "verifier": "supported",
+   "verifier_reason": "Activation probes are described as an alternative to LLM-based classifiers."
+  },
+  {
+   "source": "Fine-tuning",
+   "relation": "evaluated_on",
+   "target": "MonitorBench",
+   "quote": "Fine-tuning didn't fix it: synthetic needle training failed to transfer, and proxy task training degraded padded MonitorBench performance.",
+   "verifier": "supported",
+   "verifier_reason": "Fine-tuning is measured via padded MonitorBench performance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

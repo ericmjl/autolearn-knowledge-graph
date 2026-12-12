@@ -1,0 +1,125 @@
+{
+ "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "45c0aa9afea92228",
+ "extracted_at": "2026-12-12T16:22:05-05:00",
+ "prompt_tokens": 1340,
+ "completion_tokens": 4547,
+ "reasoning_tokens": 3685,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 170.6,
+ "completion_tokens_all": 4547,
+ "entities": [
+  {
+   "name": "Classifier Context Rot",
+   "type": "Concept",
+   "quote": "Classifier Context Rot: Monitor Performance Degrades with Context Length"
+  },
+  {
+   "name": "LLM-based classifiers",
+   "type": "Tool",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers"
+  },
+  {
+   "name": "Weather Report",
+   "type": "Paper",
+   "quote": "The mechanics come from the Weather Report piece: LLM classifiers that monitor agent trajectories miss dangerous actions"
+  },
+  {
+   "name": "Incremental monitoring",
+   "type": "Method",
+   "quote": "Incremental monitoring, running the classifier on truncated subtranscripts, is the strongest mitigation"
+  },
+  {
+   "name": "Reminder insertion",
+   "type": "Method",
+   "quote": "reminder insertion only catches obvious attacks"
+  },
+  {
+   "name": "Extended thinking",
+   "type": "Method",
+   "quote": "extended thinking on Opus 4.6 resists positional degradation best"
+  },
+  {
+   "name": "Opus 4.6",
+   "type": "Tool",
+   "quote": "extended thinking on Opus 4.6 resists positional degradation best"
+  },
+  {
+   "name": "Fine-tuning",
+   "type": "Method",
+   "quote": "fine-tuning does not fix it, since synthetic needle training fails to transfer and proxy task training degrades padded monitor performance"
+  },
+  {
+   "name": "Activation probes",
+   "type": "Method",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers"
+  },
+  {
+   "name": "DeepMind",
+   "type": "Organization",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers"
+  },
+  {
+   "name": "Positional degradation",
+   "type": "Concept",
+   "quote": "extended thinking on Opus 4.6 resists positional degradation best"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Incremental monitoring",
+   "relation": "improves_on",
+   "target": "Reminder insertion",
+   "quote": "Incremental monitoring, running the classifier on truncated subtranscripts, is the strongest mitigation; reminder insertion only catches obvious attacks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says incremental monitoring is strongest; reminder insertion only catches obvious attacks."
+  },
+  {
+   "source": "Incremental monitoring",
+   "relation": "improves_on",
+   "target": "Fine-tuning",
+   "quote": "Incremental monitoring, running the classifier on truncated subtranscripts, is the strongest mitigation; reminder insertion only catches obvious attacks; extended thinking on Opus 4.6 resists positional degradation best; and fine-tuning does not fix it",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts strongest incremental monitoring with fine-tuning not fixing it."
+  },
+  {
+   "source": "Opus 4.6",
+   "relation": "uses",
+   "target": "Extended thinking",
+   "quote": "extended thinking on Opus 4.6 resists positional degradation best",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly describes extended thinking on Opus 4.6.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Activation probes",
+   "relation": "contrasts_with",
+   "target": "LLM-based classifiers",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls activation probes an alternative to LLM-based classifiers."
+  },
+  {
+   "source": "Activation probes",
+   "relation": "proposed_by",
+   "target": "DeepMind",
+   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes activation probes to DeepMind."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
