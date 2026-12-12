@@ -2260,6 +2260,13 @@
   "publication": "The Testing Academy",
   "date": "2026-07-11"
  },
+ "private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms": {
+  "title": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+  "url": "https://arxiv.org/html/2403.00393v1",
+  "authors": "Nishanth Chandran",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via": {
   "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
   "url": "https://arxiv.org/html/2611.37159v1",
