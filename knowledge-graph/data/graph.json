@@ -27156,6 +27156,61 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/risk-graded-retention-keeps-agent-traces-useful-at-production-scale.md"
+    },
+    {
+      "id": "raw-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+      "type": "RawArticle",
+      "label": "Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+      "title": "Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+      "url": "https://www.dipankar.cc/methods/benchmark-leakage-and-contamination/",
+      "hash_sha256": "8f3c1757ec85a0e0",
+      "fetched_at": "2026-12-12T19:03:41Z",
+      "fetch_status": "ok",
+      "domain": "www.dipankar.cc",
+      "path": "raw/benchmark-leakage-and-contamination-checks-dipankar-sarkar.md",
+      "created_at": "2026-12-12T19:15:07Z"
+    },
+    {
+      "id": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+      "type": "SourceNote",
+      "label": "Notes on: Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+      "title": "Notes on: Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+      "raw": "benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+      "url": "https://www.dipankar.cc/methods/benchmark-leakage-and-contamination/",
+      "created_at": "2026-12-12T19:04:31Z",
+      "updated_at": "2026-12-12T19:04:31Z",
+      "path": "source-notes/notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar.md"
+    },
+    {
+      "id": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+      "type": "EvergreenNote",
+      "label": "Contamination audits bound a conclusion's robustness, never the benchmark's cleanliness",
+      "title": "Contamination audits bound a conclusion's robustness, never the benchmark's cleanliness",
+      "slug": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+      "inputs": [
+        "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+        "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model"
+      ],
+      "provenance_urls": [
+        "https://www.dipankar.cc/methods/benchmark-leakage-and-contamination/",
+        "https://arxiv.org/html/2609.22183",
+        "https://arxiv.org/abs/2607.20911",
+        "https://arxiv.org/html/2606.12344v2",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-12T19:11:14Z",
+      "updated_at": "2026-12-12T19:11:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness.md"
     }
   ],
   "edges": [
@@ -40651,6 +40706,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-ca1da2",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -41009,6 +41134,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-benchmark-contamination-in-llms-detection",
       "target": "raw-benchmark-contamination-in-llms-detection"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+      "target": "raw-benchmark-leakage-and-contamination-checks-dipankar-sarkar"
     },
     {
       "type": "SUMMARIZES",
@@ -44814,6 +44944,16 @@
       "target": "safety-classifiers-fail-unattended-agents-need-a-real-sandbox",
       "why": "Note A builds on Note B's classifier-failure evidence and adds the structural containment ladder, selection questions, and operational constraints.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+      "target": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+      "target": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model"
     },
     {
       "type": "SYNTHESIZES",
@@ -49842,76 +49982,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-ca1da2",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
