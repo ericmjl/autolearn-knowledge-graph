@@ -26930,6 +26930,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/tool-selection-is-a-selectivity-problem-not-a-coverage-problem.md"
+    },
+    {
+      "id": "raw-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+      "type": "RawArticle",
+      "label": "Adversarial verification when AI reviewers share blind spots \u00b7 Latere",
+      "title": "Adversarial verification when AI reviewers share blind spots \u00b7 Latere",
+      "url": "https://latere.ai/blog/adversarial-verification",
+      "hash_sha256": "25ef93e094c0a8d4",
+      "fetched_at": "2026-12-12T15:02:32Z",
+      "fetch_status": "ok",
+      "domain": "latere.ai",
+      "path": "raw/adversarial-verification-when-ai-reviewers-share-blind-spots-latere.md",
+      "created_at": "2026-12-12T15:15:21Z"
+    },
+    {
+      "id": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+      "type": "SourceNote",
+      "label": "Notes on: Adversarial verification when AI reviewers share blind spots \u00b7 Latere",
+      "title": "Notes on: Adversarial verification when AI reviewers share blind spots \u00b7 Latere",
+      "raw": "adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+      "url": "https://latere.ai/blog/adversarial-verification",
+      "created_at": "2026-12-12T15:04:30Z",
+      "updated_at": "2026-12-12T15:04:30Z",
+      "path": "source-notes/notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere.md"
+    },
+    {
+      "id": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+      "type": "EvergreenNote",
+      "label": "One evidence-bearing objection beats majority voting for adversarial review",
+      "title": "One evidence-bearing objection beats majority voting for adversarial review",
+      "slug": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+      "inputs": [
+        "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+        "adversarial-independence-is-three-properties-not-one-frame"
+      ],
+      "provenance_urls": [
+        "https://latere.ai/blog/adversarial-verification",
+        "https://counterproof.io/adversarial-code-review/",
+        "https://hexisteme.github.io/notes/an-empty-prompt-is-not-a-blind-review.html",
+        "https://arxiv.org/html/2609.31937v1",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-12T15:11:28Z",
+      "updated_at": "2026-12-12T15:11:28Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review.md"
     }
   ],
   "edges": [
@@ -40257,6 +40307,118 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-effective-agents-anthropic",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-spend-is-engineered-not-priced-by-the-token",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-workflows-trade-latency-and-cost-for-performance",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "simple-composable-patterns-beat-complex-frameworks",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-design-deserves-prompt-engineering-attention",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40305,6 +40467,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-adversarial-code-review-what-the-term-leaves-out",
       "target": "raw-adversarial-code-review-what-the-term-leaves-out"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+      "target": "raw-adversarial-verification-when-ai-reviewers-share-blind-spots-latere"
     },
     {
       "type": "SUMMARIZES",
@@ -46715,6 +46882,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+      "target": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+      "target": "adversarial-independence-is-three-properties-not-one-frame"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
       "target": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
     },
@@ -49383,118 +49560,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-effective-agents-anthropic",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
-      "target": "wrong-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agentic-spend-is-engineered-not-priced-by-the-token",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agentic-workflows-trade-latency-and-cost-for-performance",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "simple-composable-patterns-beat-complex-frameworks",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-design-deserves-prompt-engineering-attention",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
