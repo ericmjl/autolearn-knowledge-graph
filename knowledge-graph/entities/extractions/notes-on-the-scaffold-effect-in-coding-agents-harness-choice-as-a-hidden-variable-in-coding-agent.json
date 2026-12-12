@@ -1,0 +1,182 @@
+{
+ "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ddc5d58b419fa466",
+ "extracted_at": "2026-12-12T15:19:59-05:00",
+ "prompt_tokens": 1685,
+ "completion_tokens": 5557,
+ "reasoning_tokens": 4051,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.9,
+ "completion_tokens_all": 5557,
+ "entities": [
+  {
+   "name": "The Scaffold Effect",
+   "type": "Paper",
+   "quote": "Notes on: The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation"
+  },
+  {
+   "name": "Goose",
+   "type": "Tool",
+   "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose"
+  },
+  {
+   "name": "OpenHands-SDK",
+   "type": "Tool",
+   "quote": "OpenHands-SDK is VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS)"
+  },
+  {
+   "name": "Qwen 3.6 Plus",
+   "type": "Tool",
+   "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro"
+  },
+  {
+   "name": "MiniMax M2.5",
+   "type": "Tool",
+   "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro"
+  },
+  {
+   "name": "Terminal-Bench Pro",
+   "type": "Dataset",
+   "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro"
+  },
+  {
+   "name": "tokens per solved task",
+   "type": "Concept",
+   "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose"
+  },
+  {
+   "name": "pass-rate",
+   "type": "Metric",
+   "quote": "paired within-model pass-rate differences stay within 0-8 percentage points"
+  },
+  {
+   "name": "no-action turns",
+   "type": "Metric",
+   "quote": "OpenCode averages 2.0-2.16 no-action turns per task versus 0.2-0.3 for Goose"
+  },
+  {
+   "name": "failure-category vector",
+   "type": "Metric",
+   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate"
+  },
+  {
+   "name": "harness-model pair",
+   "type": "Concept",
+   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Qwen 3.6 Plus",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench Pro",
+   "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Qwen 3.6 Plus on a Terminal-Bench Pro subset."
+  },
+  {
+   "source": "MiniMax M2.5",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench Pro",
+   "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro",
+   "verifier": "supported",
+   "verifier_reason": "Quote places MiniMax M2.5 on a Terminal-Bench Pro subset."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "contrasts_with",
+   "target": "Goose",
+   "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts OpenCode and Goose token consumption."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "measured_by",
+   "target": "tokens per solved task",
+   "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports OpenCode's tokens per solved task."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "measured_by",
+   "target": "no-action turns",
+   "quote": "OpenCode averages 2.0-2.16 no-action turns per task versus 0.2-0.3 for Goose",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports OpenCode's no-action turns per task."
+  },
+  {
+   "source": "Goose",
+   "relation": "measured_by",
+   "target": "no-action turns",
+   "quote": "OpenCode averages 2.0-2.16 no-action turns per task versus 0.2-0.3 for Goose",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Goose's no-action turns per task."
+  },
+  {
+   "source": "Goose",
+   "relation": "contrasts_with",
+   "target": "OpenHands-SDK",
+   "quote": "Goose is REASON-dominated (20/15 REASON failures, zero VERIFY), OpenHands-SDK is VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Goose and OpenHands-SDK failure profiles against each other."
+  },
+  {
+   "source": "OpenHands-SDK",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "quote": "OpenHands-SDK is VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS), and OpenCode is TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets OpenHands-SDK and OpenCode failure profiles against each other."
+  },
+  {
+   "source": "tokens per solved task",
+   "relation": "part_of",
+   "target": "harness-model pair",
+   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists tokens per solved task as part of harness-model pairs."
+  },
+  {
+   "source": "no-action turns",
+   "relation": "part_of",
+   "target": "harness-model pair",
+   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists average no-action turns as part of harness-model pairs."
+  },
+  {
+   "source": "failure-category vector",
+   "relation": "part_of",
+   "target": "harness-model pair",
+   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists failure-category vector as part of harness-model pairs."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens per solved task",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

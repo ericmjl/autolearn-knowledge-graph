@@ -1,0 +1,70 @@
+{
+ "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1252,
+ "completion_tokens": 1099,
+ "reasoning_tokens": 802,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.0,
+ "completion_tokens_all": 1099,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Goose",
+   "relation": "contrasts_with",
+   "target": "OpenHands-SDK",
+   "verdict": "supported",
+   "reason": "Quote sets Goose and OpenHands-SDK against each other with different failure modes."
+  },
+  {
+   "id": 1,
+   "source": "OpenHands-SDK",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "verdict": "supported",
+   "reason": "Quote contrasts OpenHands-SDK and OpenCode failure patterns directly."
+  },
+  {
+   "id": 2,
+   "source": "OpenCode",
+   "relation": "contrasts_with",
+   "target": "Goose",
+   "verdict": "supported",
+   "reason": "Quote compares OpenCode vs Goose token cost and turn count."
+  },
+  {
+   "id": 3,
+   "source": "OpenCode",
+   "relation": "measured_by",
+   "target": "no-action turns",
+   "verdict": "supported",
+   "reason": "Quote reports OpenCode's average no-action turns per task."
+  },
+  {
+   "id": 4,
+   "source": "Goose",
+   "relation": "measured_by",
+   "target": "no-action turns",
+   "verdict": "supported",
+   "reason": "Quote reports Goose's 0.2-0.3 no-action turns per task."
+  },
+  {
+   "id": 5,
+   "source": "failure fingerprint",
+   "relation": "contrasts_with",
+   "target": "cost per solved task",
+   "verdict": "supported",
+   "reason": "Quote contrasts failure fingerprint with the checklist including cost per solved task."
+  },
+  {
+   "id": 6,
+   "source": "trial endings",
+   "relation": "contrasts_with",
+   "target": "failure fingerprint",
+   "verdict": "supported",
+   "reason": "Quote contrasts trial endings (checklist) with failure fingerprint (left out)."
+  }
+ ]
+}

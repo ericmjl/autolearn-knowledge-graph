@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1402,
+ "completion_tokens": 1216,
+ "reasoning_tokens": 781,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.2,
+ "completion_tokens_all": 1216,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen 3.6 Plus",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench Pro",
+   "verdict": "supported",
+   "reason": "Quote places Qwen 3.6 Plus on a Terminal-Bench Pro subset."
+  },
+  {
+   "id": 1,
+   "source": "MiniMax M2.5",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench Pro",
+   "verdict": "supported",
+   "reason": "Quote places MiniMax M2.5 on a Terminal-Bench Pro subset."
+  },
+  {
+   "id": 2,
+   "source": "OpenCode",
+   "relation": "contrasts_with",
+   "target": "Goose",
+   "verdict": "supported",
+   "reason": "Quote contrasts OpenCode and Goose token consumption."
+  },
+  {
+   "id": 3,
+   "source": "OpenCode",
+   "relation": "measured_by",
+   "target": "tokens per solved task",
+   "verdict": "supported",
+   "reason": "Quote reports OpenCode's tokens per solved task."
+  },
+  {
+   "id": 4,
+   "source": "OpenCode",
+   "relation": "measured_by",
+   "target": "no-action turns",
+   "verdict": "supported",
+   "reason": "Quote reports OpenCode's no-action turns per task."
+  },
+  {
+   "id": 5,
+   "source": "Goose",
+   "relation": "measured_by",
+   "target": "no-action turns",
+   "verdict": "supported",
+   "reason": "Quote reports Goose's no-action turns per task."
+  },
+  {
+   "id": 6,
+   "source": "Goose",
+   "relation": "contrasts_with",
+   "target": "OpenHands-SDK",
+   "verdict": "supported",
+   "reason": "Quote sets Goose and OpenHands-SDK failure profiles against each other."
+  },
+  {
+   "id": 7,
+   "source": "OpenHands-SDK",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "verdict": "supported",
+   "reason": "Quote sets OpenHands-SDK and OpenCode failure profiles against each other."
+  },
+  {
+   "id": 8,
+   "source": "tokens per solved task",
+   "relation": "part_of",
+   "target": "harness-model pair",
+   "verdict": "supported",
+   "reason": "Quote lists tokens per solved task as part of harness-model pairs."
+  },
+  {
+   "id": 9,
+   "source": "no-action turns",
+   "relation": "part_of",
+   "target": "harness-model pair",
+   "verdict": "supported",
+   "reason": "Quote lists average no-action turns as part of harness-model pairs."
+  },
+  {
+   "id": 10,
+   "source": "failure-category vector",
+   "relation": "part_of",
+   "target": "harness-model pair",
+   "verdict": "supported",
+   "reason": "Quote lists failure-category vector as part of harness-model pairs."
+  }
+ ]
+}

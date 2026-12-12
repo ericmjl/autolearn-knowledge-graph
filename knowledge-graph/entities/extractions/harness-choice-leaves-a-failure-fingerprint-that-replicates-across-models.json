@@ -1,0 +1,144 @@
+{
+ "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e51f8708529e690f",
+ "extracted_at": "2026-12-12T15:19:29-05:00",
+ "prompt_tokens": 1477,
+ "completion_tokens": 5086,
+ "reasoning_tokens": 3777,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 134.3,
+ "completion_tokens_all": 5086,
+ "entities": [
+  {
+   "name": "Goose",
+   "type": "Tool",
+   "quote": "Goose fails REASON-dominated (20/15 REASON failures for Qwen/MiniMax, zero VERIFY; the agent stops when stuck)"
+  },
+  {
+   "name": "OpenHands-SDK",
+   "type": "Tool",
+   "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)"
+  },
+  {
+   "name": "failure fingerprint",
+   "type": "Concept",
+   "quote": "The failure fingerprint is the dimension that checklist leaves out"
+  },
+  {
+   "name": "no-action turns",
+   "type": "Metric",
+   "quote": "OpenCode averages 2.0-2.16 no-action turns per task against 0.2-0.3 for Goose"
+  },
+  {
+   "name": "cost per solved task",
+   "type": "Metric",
+   "quote": "the harness, the cost per solved task, and the trial endings are the minimum for a model comparison"
+  },
+  {
+   "name": "trial endings",
+   "type": "Concept",
+   "quote": "the harness, the cost per solved task, and the trial endings are the minimum for a model comparison"
+  },
+  {
+   "name": "REASON",
+   "type": "Concept",
+   "quote": "Goose fails REASON-dominated (20/15 REASON failures for Qwen/MiniMax, zero VERIFY; the agent stops when stuck)"
+  },
+  {
+   "name": "VERIFY",
+   "type": "Concept",
+   "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)"
+  },
+  {
+   "name": "TIME",
+   "type": "Concept",
+   "quote": "OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)"
+  },
+  {
+   "name": "MAX_TURNS",
+   "type": "Concept",
+   "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)"
+  },
+  {
+   "name": "HANG",
+   "type": "Concept",
+   "quote": "OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Goose",
+   "relation": "contrasts_with",
+   "target": "OpenHands-SDK",
+   "quote": "Goose fails REASON-dominated (20/15 REASON failures for Qwen/MiniMax, zero VERIFY; the agent stops when stuck), OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Goose and OpenHands-SDK against each other with different failure modes."
+  },
+  {
+   "source": "OpenHands-SDK",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure), and OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts OpenHands-SDK and OpenCode failure patterns directly."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "contrasts_with",
+   "target": "Goose",
+   "quote": "OpenCode consumes up to 40x more tokens per solved task than Goose at only ~1.2x the average turn count",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares OpenCode vs Goose token cost and turn count."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "measured_by",
+   "target": "no-action turns",
+   "quote": "OpenCode averages 2.0-2.16 no-action turns per task against 0.2-0.3 for Goose",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports OpenCode's average no-action turns per task."
+  },
+  {
+   "source": "Goose",
+   "relation": "measured_by",
+   "target": "no-action turns",
+   "quote": "OpenCode averages 2.0-2.16 no-action turns per task against 0.2-0.3 for Goose",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Goose's 0.2-0.3 no-action turns per task."
+  },
+  {
+   "source": "failure fingerprint",
+   "relation": "contrasts_with",
+   "target": "cost per solved task",
+   "quote": "the harness, the cost per solved task, and the trial endings are the minimum for a model comparison. The failure fingerprint is the dimension that checklist leaves out",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts failure fingerprint with the checklist including cost per solved task."
+  },
+  {
+   "source": "trial endings",
+   "relation": "contrasts_with",
+   "target": "failure fingerprint",
+   "quote": "the harness, the cost per solved task, and the trial endings are the minimum for a model comparison. The failure fingerprint is the dimension that checklist leaves out",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts trial endings (checklist) with failure fingerprint (left out)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -37998,6 +37998,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "goose": {
+   "name": "Goose",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openhands-sdk": {
+   "name": "OpenHands-SDK",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-fingerprint": {
+   "name": "failure fingerprint",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-action-turns": {
+   "name": "no-action turns",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trial-endings": {
+   "name": "trial endings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verify": {
+   "name": "VERIFY",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time": {
+   "name": "TIME",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "max_turns": {
+   "name": "MAX_TURNS",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hang": {
+   "name": "HANG",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scaffold-effect": {
+   "name": "The Scaffold Effect",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen-3.6-plus": {
+   "name": "Qwen 3.6 Plus",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minimax-m2.5": {
+   "name": "MiniMax M2.5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "terminal-bench-pro": {
+   "name": "Terminal-Bench Pro",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tokens-per-solved-task": {
+   "name": "tokens per solved task",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-category-vector": {
+   "name": "failure-category vector",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-model-pair": {
+   "name": "harness-model pair",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -55593,6 +55689,66 @@
    "string": 0.889,
    "cosine": 0.773,
    "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "OpenHands-SDK",
+   "b": "OpenHands SaaS",
+   "b_id": "openhands-saas",
+   "string": 0.846,
+   "cosine": 0.851,
+   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MAX_TURNS",
+   "b": "all_turns",
+   "b_id": "all_turns",
+   "string": 0.75,
+   "cosine": 0.805,
+   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "HANG",
+   "b": "HRAG",
+   "b_id": "hrag",
+   "string": 0.75,
+   "cosine": 0.649,
+   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen 3.6 Plus",
+   "b": "Qwen 3.6-flash",
+   "b_id": "qwen-3.6-flash",
+   "string": 0.769,
+   "cosine": 0.889,
+   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Terminal-Bench Pro",
+   "b": "Terminal-Bench 2.0",
+   "b_id": "terminal-bench-2.0",
+   "string": 0.882,
+   "cosine": 0.909,
+   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tokens per solved task",
+   "b": "tokens per task",
+   "b_id": "tokens-per-task",
+   "string": 0.811,
+   "cosine": 0.914,
+   "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

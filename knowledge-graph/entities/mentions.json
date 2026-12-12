@@ -9978,7 +9978,7 @@
   "type": "Concept",
   "quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate.",
   "id": "contamination-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
@@ -9987,7 +9987,7 @@
   "type": "Concept",
   "quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate.",
   "id": "cleanliness-certificate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
@@ -9996,7 +9996,7 @@
   "type": "Concept",
   "quote": "reports an untested-routes statement so a reader knows where the residual risk sits",
   "id": "untested-routes-statement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
@@ -10005,7 +10005,7 @@
   "type": "Method",
   "quote": "The method in the contamination-checks protocol starts from the conclusion at risk.",
   "id": "contamination-checks-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
@@ -10014,7 +10014,7 @@
   "type": "Method",
   "quote": "runs direct overlap checks against every corpus actually accessible",
   "id": "direct-overlap-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
@@ -10032,7 +10032,7 @@
   "type": "Method",
   "quote": "Its matched-form audit reports an interval for the public-form advantage rather than a verdict",
   "id": "matched-form-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
@@ -10041,7 +10041,7 @@
   "type": "Person",
   "quote": "Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
   "id": "dipankar-sarkar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
@@ -10059,7 +10059,7 @@
   "type": "Concept",
   "quote": "Use a contamination check as a robustness interval on a named conclusion",
   "id": "robustness-interval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
@@ -17332,6 +17332,114 @@
   "quote": "gold reward falling as KL divergence from the initial policy grows",
   "id": "kl-divergence",
   "how": "alias"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "Goose",
+  "type": "Tool",
+  "quote": "Goose fails REASON-dominated (20/15 REASON failures for Qwen/MiniMax, zero VERIFY; the agent stops when stuck)",
+  "id": "goose",
+  "how": "new"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "OpenHands-SDK",
+  "type": "Tool",
+  "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)",
+  "id": "openhands-sdk",
+  "how": "new"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "failure fingerprint",
+  "type": "Concept",
+  "quote": "The failure fingerprint is the dimension that checklist leaves out",
+  "id": "failure-fingerprint",
+  "how": "new"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "no-action turns",
+  "type": "Metric",
+  "quote": "OpenCode averages 2.0-2.16 no-action turns per task against 0.2-0.3 for Goose",
+  "id": "no-action-turns",
+  "how": "new"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "cost per solved task",
+  "type": "Metric",
+  "quote": "the harness, the cost per solved task, and the trial endings are the minimum for a model comparison",
+  "id": "cost-per-solved-task",
+  "how": "alias"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "trial endings",
+  "type": "Concept",
+  "quote": "the harness, the cost per solved task, and the trial endings are the minimum for a model comparison",
+  "id": "trial-endings",
+  "how": "new"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "REASON",
+  "type": "Concept",
+  "quote": "Goose fails REASON-dominated (20/15 REASON failures for Qwen/MiniMax, zero VERIFY; the agent stops when stuck)",
+  "id": "reason",
+  "how": "alias"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "VERIFY",
+  "type": "Concept",
+  "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)",
+  "id": "verify",
+  "how": "new"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "TIME",
+  "type": "Concept",
+  "quote": "OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)",
+  "id": "time",
+  "how": "new"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "MAX_TURNS",
+  "type": "Concept",
+  "quote": "OpenHands-SDK fails VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS; the agent persists toward closure)",
+  "id": "max_turns",
+  "how": "new"
+ },
+ {
+  "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+  "kind": "evergreen",
+  "surface": "HANG",
+  "type": "Concept",
+  "quote": "OpenCode fails TIME + idle spinning (5/10 TIME, 4/1 HANG, zero VERIFY; runs run out of wall-clock)",
+  "id": "hang",
+  "how": "new"
  },
  {
   "note": "harness-configuration-is-per-model-across-every-knob",
@@ -30768,7 +30876,7 @@
   "type": "Paper",
   "quote": "Notes on: Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
   "id": "benchmark-leakage-and-contamination-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
@@ -30786,7 +30894,7 @@
   "type": "Concept",
   "quote": "A contamination audit asks a narrower question than whether a benchmark is clean",
   "id": "contamination-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
@@ -30804,7 +30912,7 @@
   "type": "Method",
   "quote": "uses indirect probes where data cannot be inspected",
   "id": "indirect-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
@@ -30840,7 +30948,7 @@
   "type": "Concept",
   "quote": "Canary strings, time splits relative to stated cutoffs, and perturbation sensitivity on meaning-preserving rewrites",
   "id": "canary-strings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
@@ -30849,7 +30957,7 @@
   "type": "Concept",
   "quote": "perturbation sensitivity on meaning-preserving rewrites with re-drawn values",
   "id": "perturbation-sensitivity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
@@ -30858,7 +30966,7 @@
   "type": "Concept",
   "quote": "The verdict is phrased as robust or not robust to detectable overlap, never as clean",
   "id": "detectable-overlap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
@@ -65689,6 +65797,114 @@
   "quote": "a $0.10 budget can afford three retries of a simple tool call but not even one retry of a complex multi-tool sequence",
   "id": "complex-multi-tool-sequence",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "The Scaffold Effect",
+  "type": "Paper",
+  "quote": "Notes on: The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation",
+  "id": "scaffold-effect",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "Goose",
+  "type": "Tool",
+  "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose",
+  "id": "goose",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "OpenHands-SDK",
+  "type": "Tool",
+  "quote": "OpenHands-SDK is VERIFY + MAX_TURNS (6/8 VERIFY, 6/6 MAX_TURNS)",
+  "id": "openhands-sdk",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "Qwen 3.6 Plus",
+  "type": "Tool",
+  "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro",
+  "id": "qwen-3.6-plus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "MiniMax M2.5",
+  "type": "Tool",
+  "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro",
+  "id": "minimax-m2.5",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "Terminal-Bench Pro",
+  "type": "Dataset",
+  "quote": "across Qwen 3.6 Plus and MiniMax M2.5 on a 50-task subset of Terminal-Bench Pro",
+  "id": "terminal-bench-pro",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "tokens per solved task",
+  "type": "Concept",
+  "quote": "OpenCode consumes roughly 40x more tokens per solved task than Goose",
+  "id": "tokens-per-solved-task",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "pass-rate",
+  "type": "Metric",
+  "quote": "paired within-model pass-rate differences stay within 0-8 percentage points",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "no-action turns",
+  "type": "Metric",
+  "quote": "OpenCode averages 2.0-2.16 no-action turns per task versus 0.2-0.3 for Goose",
+  "id": "no-action-turns",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "failure-category vector",
+  "type": "Metric",
+  "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
+  "id": "failure-category-vector",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+  "kind": "source-note",
+  "surface": "harness-model pair",
+  "type": "Concept",
+  "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
+  "id": "harness-model-pair",
+  "how": "new"
  },
  {
   "note": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
