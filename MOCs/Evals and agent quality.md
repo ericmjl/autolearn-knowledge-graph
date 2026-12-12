@@ -209,6 +209,7 @@
 - [[notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds|CleanScore: Black-Box Benchmark Audits with Negative Controls and Sensitivity Bounds]]
 - [[notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co|Eval Sets Have Seasons: Why Quality Drops on the First Monday of Tax Season - TianPan.co]]
 - [[notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere|Adversarial verification when AI reviewers share blind spots · Latere]]
+- [[notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub|Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub]]
 
 ## Notes
 
@@ -439,6 +440,7 @@
 - [[a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model|A paraphrase audit misses most of what a leak gains a model]]
 - [[psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest|PSI trips and a weekly shadow eval keep a stale gate honest]]
 - [[one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review|One evidence-bearing objection beats majority voting for adversarial review]]
+- [[risk-graded-retention-keeps-agent-traces-useful-at-production-scale|Risk-graded retention keeps agent traces useful at production scale]]
 
 ## Open questions
 

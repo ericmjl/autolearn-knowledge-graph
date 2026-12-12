@@ -27080,6 +27080,82 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compaction-earns-its-keep-when-drift-and-recovery-are-priced-in.md"
+    },
+    {
+      "id": "agent-observability",
+      "type": "Concept",
+      "label": "Agent Observability",
+      "created_at": "2026-12-12T18:19:40.393842Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "agent-observability-is-a-lifecycle-not-a-dashboard",
+        "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+        "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+        "notes-on-agent-observability-splunk",
+        "notes-on-agent-observability-splunk-ca1da2",
+        "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+        "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+        "risk-graded-retention-keeps-agent-traces-useful-at-production-scale"
+      ]
+    },
+    {
+      "id": "raw-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "type": "RawArticle",
+      "label": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
+      "title": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
+      "url": "https://oh-bug.com/posts/agent-observability-from-trace-to-eval-production-loop/",
+      "hash_sha256": "ccdc3239b94f568d",
+      "fetched_at": "2026-12-12T18:02:32Z",
+      "fetch_status": "ok",
+      "domain": "oh-bug.com",
+      "path": "raw/agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub.md",
+      "created_at": "2026-12-12T18:19:40Z"
+    },
+    {
+      "id": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
+      "title": "Notes on: Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
+      "raw": "agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "url": "https://oh-bug.com/posts/agent-observability-from-trace-to-eval-production-loop/",
+      "created_at": "2026-12-12T18:03:46Z",
+      "updated_at": "2026-12-12T18:03:46Z",
+      "path": "source-notes/notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub.md"
+    },
+    {
+      "id": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "type": "EvergreenNote",
+      "label": "Risk-graded retention keeps agent traces useful at production scale",
+      "title": "Risk-graded retention keeps agent traces useful at production scale",
+      "slug": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "inputs": [
+        "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+        "agent-observability-is-a-lifecycle-not-a-dashboard"
+      ],
+      "provenance_urls": [
+        "https://oh-bug.com/posts/agent-observability-from-trace-to-eval-production-loop/",
+        "https://mlflow.org/articles/agent-observability-patterns/",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-12T18:15:50Z",
+      "updated_at": "2026-12-12T18:15:50Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/risk-graded-retention-keeps-agent-traces-useful-at-production-scale.md"
     }
   ],
   "edges": [
@@ -40540,6 +40616,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40648,6 +40759,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-memory-poisoning-provenance-can-t-buy-truth",
       "target": "raw-agent-memory-poisoning-provenance-can-t-buy-truth"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "raw-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub"
     },
     {
       "type": "SUMMARIZES",
@@ -48096,6 +48212,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "agent-observability-is-a-lifecycle-not-a-dashboard"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "rollout-model-diversity-beats-deeper-search-in-one-tree",
       "target": "notes-on-scaling-test-time-compute-for-llm-agents"
     },
@@ -49719,36 +49845,71 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
-      "target": "context-compaction",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "agent-observability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
-      "target": "input-tokens",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
-      "target": "agent-context",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "agent-observability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
-      "target": "tool-calls",
+      "source": "notes-on-agent-observability-splunk-ca1da2",
+      "target": "agent-observability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
-      "target": "tool-calls",
+      "source": "notes-on-agent-observability-splunk",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agent-observability-is-a-lifecycle-not-a-dashboard",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
