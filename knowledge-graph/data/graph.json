@@ -26762,6 +26762,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/on-a-long-window-compaction-moves-into-the-model.md"
+    },
+    {
+      "id": "raw-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+      "type": "RawArticle",
+      "label": "Eval Sets Have Seasons: Why Quality Drops on the First Monday of Tax Season - TianPan.co",
+      "title": "Eval Sets Have Seasons: Why Quality Drops on the First Monday of Tax Season - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/04/28/eval-sets-have-seasons-tax-monday-traffic-drift",
+      "hash_sha256": "1dccf0d6e99c9605",
+      "fetched_at": "2026-12-12T12:02:02Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co.md",
+      "created_at": "2026-12-12T12:17:38Z"
+    },
+    {
+      "id": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: Eval Sets Have Seasons: Why Quality Drops on the First Monday of Tax Season - TianPan.co",
+      "title": "Notes on: Eval Sets Have Seasons: Why Quality Drops on the First Monday of Tax Season - TianPan.co",
+      "raw": "eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+      "url": "https://tianpan.co/blog/2026/04/28/eval-sets-have-seasons-tax-monday-traffic-drift",
+      "created_at": "2026-12-12T12:03:30Z",
+      "updated_at": "2026-12-12T12:03:30Z",
+      "path": "source-notes/notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co.md"
+    },
+    {
+      "id": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "type": "EvergreenNote",
+      "label": "PSI trips and a weekly shadow eval keep a stale gate honest",
+      "title": "PSI trips and a weekly shadow eval keep a stale gate honest",
+      "slug": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "inputs": [
+        "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+        "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/04/28/eval-sets-have-seasons-tax-monday-traffic-drift",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-12T12:13:59Z",
+      "updated_at": "2026-12-12T12:13:59Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest.md"
     }
   ],
   "edges": [
@@ -40005,6 +40055,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "output-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40738,6 +40844,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
       "target": "raw-eval-set-drift-how-to-know-when-your-golden-set-went-stale"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+      "target": "raw-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co"
     },
     {
       "type": "SUMMARIZES",
@@ -47006,6 +47117,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "target": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "target": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
       "target": "notes-on-how-public-evals-work-and-fail-and-what-should-change"
     },
@@ -49084,57 +49205,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
-      "target": "context-window",
+      "source": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
-      "target": "context-management",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
-      "target": "output-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "on-a-long-window-compaction-moves-into-the-model",
-      "target": "output-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "on-a-long-window-compaction-moves-into-the-model",
-      "target": "lower-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "on-a-long-window-compaction-moves-into-the-model",
-      "target": "claude-code",
+      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
