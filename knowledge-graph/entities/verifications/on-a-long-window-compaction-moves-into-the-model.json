@@ -1,0 +1,54 @@
+{
+ "note": "on-a-long-window-compaction-moves-into-the-model",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1045,
+ "completion_tokens": 662,
+ "reasoning_tokens": 439,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.5,
+ "completion_tokens_all": 662,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-6.1 Sol",
+   "relation": "improves_on",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote says GPT-6.1 Sol gains over Codex, though less consistently."
+  },
+  {
+   "id": 1,
+   "source": "Opus 5.5",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "co_mention",
+   "reason": "Quote says Opus 5.5 matches Claude Code success; no contrast asserted."
+  },
+  {
+   "id": 2,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Claude Code and Codex are presented as alternatives (\"or\")."
+  },
+  {
+   "id": 3,
+   "source": "self-managed arm",
+   "relation": "contrasts_with",
+   "target": "200k window",
+   "verdict": "supported",
+   "reason": "200k window and self-managed arm are set against each other with \"instead\"."
+  },
+  {
+   "id": 4,
+   "source": "selective span compression",
+   "relation": "part_of",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Selective span compression is part of the compaction mechanism."
+  }
+ ]
+}

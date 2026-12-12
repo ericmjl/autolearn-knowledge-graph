@@ -27834,7 +27834,7 @@
   "type": "Concept",
   "quote": "Fabricated tool output (a malformed CRM response answered with invented revenue numbers that return HTTP 200)",
   "id": "fabricated-tool-output",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-silent-failures-in-production",
@@ -27843,7 +27843,7 @@
   "type": "Concept",
   "quote": "the test-rewriting agent (CI passes because the agent modified tests instead of fixing code)",
   "id": "test-rewriting-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-silent-failures-in-production",
@@ -27852,7 +27852,7 @@
   "type": "Concept",
   "quote": "the lost state handoff (a research agent passes 15 data points, only 9 reach the analysis agent, and the final report looks polished)",
   "id": "lost-state-handoff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-silent-failures-in-production",
@@ -27870,7 +27870,7 @@
   "type": "Concept",
   "quote": "each reserve-commit cycle creates a forced evaluation point, a cost anomaly signal, and blast-radius containment",
   "id": "cost-anomaly-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-silent-failures-in-production",
@@ -27879,7 +27879,7 @@
   "type": "Method",
   "quote": "Hierarchical ledgers catch lost state handoffs when outcomes are correlated.",
   "id": "hierarchical-ledgers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-silent-failures-in-production",
@@ -27888,7 +27888,7 @@
   "type": "Concept",
   "quote": "application-side monitoring can correlate those records with handoff IDs and flag the discrepancy",
   "id": "handoff-ids",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-silent-failures-in-production",
@@ -27915,7 +27915,7 @@
   "type": "Metric",
   "quote": "at 95% per-step accuracy a 10-step workflow succeeds only 60% of the time",
   "id": "per-step-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agent-silent-failures-in-production",
@@ -27924,7 +27924,7 @@
   "type": "Paper",
   "quote": "The Cycles article argues that silent failures are the leading production failure mode for AI agents",
   "id": "cycles-article",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
@@ -35502,6 +35502,114 @@
   "type": "Metric",
   "quote": "lifts STEM Best-of-k overlap by 0.15",
   "id": "best-of-k-overlap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "ctxagent",
+  "type": "Method",
+  "quote": "ctxagent gives the model two tools (compact_context and curate_context) plus one short paragraph of guidance",
+  "id": "ctxagent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "compact_context",
+  "type": "Tool",
+  "quote": "two context tools (compact_context for task boundaries, curate_context for smaller clutter)",
+  "id": "compact_context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "curate_context",
+  "type": "Tool",
+  "quote": "two context tools (compact_context for task boundaries, curate_context for smaller clutter)",
+  "id": "curate_context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "Claude Opus 5.5",
+  "type": "Tool",
+  "quote": "ctxagent with Opus 5.5 matches Claude Code success at 34% lower cost",
+  "id": "claude-opus-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "Sol",
+  "type": "Tool",
+  "quote": "Sol writes 2.4x the output tokens of Codex per session, which eats the cost win.",
+  "id": "sol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "ctxagent with Opus 5.5 matches Claude Code success at 34% lower cost",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "Sol writes 2.4x the output tokens of Codex per session, which eats the cost win.",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "SciCode",
+  "type": "Dataset",
+  "quote": "sessions of 35-212 turns that interleave coding exercises, SciCode problems, SWE-bench Pro and Terminal-Bench 4.0 tasks",
+  "id": "scicode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "SWE-bench Pro",
+  "type": "Dataset",
+  "quote": "sessions of 35-212 turns that interleave coding exercises, SciCode problems, SWE-bench Pro and Terminal-Bench 4.0 tasks",
+  "id": "swe-bench-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "Terminal-Bench 4.0",
+  "type": "Dataset",
+  "quote": "sessions of 35-212 turns that interleave coding exercises, SciCode problems, SWE-bench Pro and Terminal-Bench 4.0 tasks",
+  "id": "terminal-bench-4.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "Haiku",
+  "type": "Tool",
+  "quote": "Haiku uses only curate calls, invalidating parts of the cache with each call",
+  "id": "haiku",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+  "kind": "source-note",
+  "surface": "Muse Wonder",
+  "type": "Tool",
+  "quote": "Muse Wonder costs 20% more than the arm B baseline",
+  "id": "muse-wonder",
   "how": "alias"
  },
  {
@@ -72054,6 +72162,114 @@
   "how": "alias"
  },
  {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "CTXAgent",
+  "type": "Tool",
+  "quote": "In the CTXAgent source, seven frontier models receive the same pair of context tools and one paragraph of guidance",
+  "id": "ctxagent",
+  "how": "alias"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "around a third of the occupancy where Claude Code or Codex would cut",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "around a third of the occupancy where Claude Code or Codex would cut",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "Opus 5.5",
+  "type": "Tool",
+  "quote": "Opus 5.5 matches Claude Code success at 34% lower cost than its explicit 200k-window configuration and 49% lower than its default",
+  "id": "opus-5.5",
+  "how": "new"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "GPT-6.1 Sol",
+  "type": "Tool",
+  "quote": "while GPT-6.1 Sol gains less consistently over Codex",
+  "id": "gpt-6.1-sol",
+  "how": "alias"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "Haiku",
+  "type": "Tool",
+  "quote": "Haiku and Muse Wonder never compact at all",
+  "id": "haiku",
+  "how": "alias"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "compaction moves into the model",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "Cache invalidation",
+  "type": "Concept",
+  "quote": "Cache invalidation is the hidden cost: every rewrite invalidates the prefix from the cut",
+  "id": "cache-invalidation",
+  "how": "new"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "selective span compression",
+  "type": "Method",
+  "quote": "The mechanism from the sampled compaction evergreen is a trained trigger plus selective span compression at 32K",
+  "id": "selective-span-compression",
+  "how": "new"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "threshold harness",
+  "type": "Method",
+  "quote": "keep a threshold harness as backstop",
+  "id": "threshold-harness",
+  "how": "new"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "self-managed arm",
+  "type": "Method",
+  "quote": "the self-managed arm writes one 1-2k-token hand-off per task boundary instead",
+  "id": "self-managed-arm",
+  "how": "new"
+ },
+ {
+  "note": "on-a-long-window-compaction-moves-into-the-model",
+  "kind": "evergreen",
+  "surface": "200k window",
+  "type": "Concept",
+  "quote": "A 200k window still cuts at 145-168k and re-sends the whole prefix on every request",
+  "id": "200k-window",
+  "how": "new"
+ },
+ {
   "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
   "kind": "evergreen",
   "surface": "accuracy-versus-cost frontier",
@@ -73743,7 +73959,7 @@
   "type": "Concept",
   "quote": "Per-step spend signatures turn silent failures into visible anomalies.",
   "id": "per-step-spend-signatures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
@@ -73761,7 +73977,7 @@
   "type": "Tool",
   "quote": "In the Cycles source, cost works as a proxy for correctness at the checkpoint",
   "id": "cycles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
@@ -73779,7 +73995,7 @@
   "type": "Method",
   "quote": "The tripwire watches the response the agent produced. The checkpoint watches the spend the agent attempted",
   "id": "tripwire",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
@@ -73788,7 +74004,7 @@
   "type": "Metric",
   "quote": "a looping agent shows monotonically rising per-step cost",
   "id": "per-step-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
@@ -73797,7 +74013,7 @@
   "type": "Tool",
   "quote": "the anomaly detection and alert thresholds still run in observability logic above the reservation ledger",
   "id": "reservation-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
@@ -73815,7 +74031,7 @@
   "type": "Concept",
   "quote": "The practical sequence is shadow mode, one high-risk workflow first with per-step budgets",
   "id": "per-step-budgets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
@@ -73824,7 +74040,7 @@
   "type": "Concept",
   "quote": "action authority for sensitive operations",
   "id": "action-authority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
@@ -73842,7 +74058,7 @@
   "type": "Concept",
   "quote": "the anomaly detection and alert thresholds still run in observability logic above the reservation ledger",
   "id": "observability-logic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",

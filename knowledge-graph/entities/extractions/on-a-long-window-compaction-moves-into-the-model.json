@@ -1,0 +1,129 @@
+{
+ "note": "on-a-long-window-compaction-moves-into-the-model",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "535f7ddd3f86193b",
+ "extracted_at": "2026-12-12T06:27:18-05:00",
+ "prompt_tokens": 1434,
+ "completion_tokens": 6234,
+ "reasoning_tokens": 5321,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 182.3,
+ "completion_tokens_all": 6234,
+ "entities": [
+  {
+   "name": "CTXAgent",
+   "type": "Tool",
+   "quote": "In the CTXAgent source, seven frontier models receive the same pair of context tools and one paragraph of guidance"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "around a third of the occupancy where Claude Code or Codex would cut"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "around a third of the occupancy where Claude Code or Codex would cut"
+  },
+  {
+   "name": "Opus 5.5",
+   "type": "Tool",
+   "quote": "Opus 5.5 matches Claude Code success at 34% lower cost than its explicit 200k-window configuration and 49% lower than its default"
+  },
+  {
+   "name": "GPT-6.1 Sol",
+   "type": "Tool",
+   "quote": "while GPT-6.1 Sol gains less consistently over Codex"
+  },
+  {
+   "name": "Haiku",
+   "type": "Tool",
+   "quote": "Haiku and Muse Wonder never compact at all"
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "compaction moves into the model"
+  },
+  {
+   "name": "Cache invalidation",
+   "type": "Concept",
+   "quote": "Cache invalidation is the hidden cost: every rewrite invalidates the prefix from the cut"
+  },
+  {
+   "name": "selective span compression",
+   "type": "Method",
+   "quote": "The mechanism from the sampled compaction evergreen is a trained trigger plus selective span compression at 32K"
+  },
+  {
+   "name": "threshold harness",
+   "type": "Method",
+   "quote": "keep a threshold harness as backstop"
+  },
+  {
+   "name": "self-managed arm",
+   "type": "Method",
+   "quote": "the self-managed arm writes one 1-2k-token hand-off per task boundary instead"
+  },
+  {
+   "name": "200k window",
+   "type": "Concept",
+   "quote": "A 200k window still cuts at 145-168k and re-sends the whole prefix on every request"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-6.1 Sol",
+   "relation": "improves_on",
+   "target": "Codex",
+   "quote": "while GPT-6.1 Sol gains less consistently over Codex",
+   "verifier": "supported",
+   "verifier_reason": "Quote says GPT-6.1 Sol gains over Codex, though less consistently."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "quote": "around a third of the occupancy where Claude Code or Codex would cut",
+   "verifier": "supported",
+   "verifier_reason": "Claude Code and Codex are presented as alternatives (\"or\")."
+  },
+  {
+   "source": "self-managed arm",
+   "relation": "contrasts_with",
+   "target": "200k window",
+   "quote": "A 200k window still cuts at 145-168k and re-sends the whole prefix on every request; the self-managed arm writes one 1-2k-token hand-off per task boundary instead",
+   "verifier": "supported",
+   "verifier_reason": "200k window and self-managed arm are set against each other with \"instead\"."
+  },
+  {
+   "source": "selective span compression",
+   "relation": "part_of",
+   "target": "compaction",
+   "quote": "The mechanism from the sampled compaction evergreen is a trained trigger plus selective span compression at 32K",
+   "verifier": "supported",
+   "verifier_reason": "Selective span compression is part of the compaction mechanism."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Opus 5.5",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "Opus 5.5 matches Claude Code success at 34% lower cost than its explicit 200k-window configuration and 49% lower than its default",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Opus 5.5 matches Claude Code success; no contrast asserted."
+  }
+ ]
+}

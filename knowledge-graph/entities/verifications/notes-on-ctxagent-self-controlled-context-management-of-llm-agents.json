@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1029,
+ "completion_tokens": 972,
+ "reasoning_tokens": 735,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.1,
+ "completion_tokens_all": 972,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ctxagent",
+   "relation": "uses",
+   "target": "compact_context",
+   "verdict": "co_mention",
+   "reason": "Quote says ctxagent gives the model compact_context; does not say ctxagent itself uses it."
+  },
+  {
+   "id": 1,
+   "source": "ctxagent",
+   "relation": "uses",
+   "target": "curate_context",
+   "verdict": "co_mention",
+   "reason": "Quote says ctxagent gives the model curate_context; does not say ctxagent itself uses it."
+  },
+  {
+   "id": 2,
+   "source": "Claude Opus 5.5",
+   "relation": "uses",
+   "target": "ctxagent",
+   "verdict": "supported",
+   "reason": "Quote says \"ctxagent with Opus 5.5\", indicating Opus 5.5 is used with ctxagent."
+  },
+  {
+   "id": 3,
+   "source": "ctxagent",
+   "relation": "improves_on",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote says ctxagent matches Claude Code success at lower cost, indicating improvement."
+  },
+  {
+   "id": 4,
+   "source": "Sol",
+   "relation": "contrasts_with",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Quote compares Sol and Codex output tokens, setting them against each other."
+  }
+ ]
+}

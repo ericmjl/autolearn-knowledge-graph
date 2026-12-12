@@ -14951,7 +14951,9 @@
   "terminal-bench-4.0": {
    "name": "Terminal Bench 4.0",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "Terminal-Bench 4.0"
+   ],
    "status": "auto"
   },
   "gdpval": {
@@ -37364,6 +37366,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "ctxagent": {
+   "name": "ctxagent",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compact_context": {
+   "name": "compact_context",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "curate_context": {
+   "name": "curate_context",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sol": {
+   "name": "Sol",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scicode": {
+   "name": "SciCode",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opus-5.5": {
+   "name": "Opus 5.5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache-invalidation": {
+   "name": "Cache invalidation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selective-span-compression": {
+   "name": "selective span compression",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threshold-harness": {
+   "name": "threshold harness",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-managed-arm": {
+   "name": "self-managed arm",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "200k-window": {
+   "name": "200k window",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -54589,6 +54657,56 @@
    "string": 0.833,
    "cosine": 0.832,
    "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ctxagent",
+   "b": "agents",
+   "b_id": "agents",
+   "string": 0.769,
+   "cosine": 0.617,
+   "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "curate_context",
+   "b": "compact_context",
+   "b_id": "compact_context",
+   "string": 0.759,
+   "cosine": 0.757,
+   "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Opus 5.5",
+   "b": "Opus 4.5",
+   "b_id": "opus-4.5",
+   "string": 0.875,
+   "cosine": 0.918,
+   "note": "on-a-long-window-compaction-moves-into-the-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cache invalidation",
+   "b": "schema validation",
+   "b_id": "schema-validation",
+   "string": 0.8,
+   "cosine": 0.676,
+   "note": "on-a-long-window-compaction-moves-into-the-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "threshold harness",
+   "b": "shared harness",
+   "b_id": "shared-harness",
+   "string": 0.774,
+   "cosine": 0.766,
+   "note": "on-a-long-window-compaction-moves-into-the-model",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
