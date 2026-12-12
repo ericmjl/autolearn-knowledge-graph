@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0632e30854d07096",
+ "extracted_at": "2026-12-12T12:26:26-05:00",
+ "prompt_tokens": 1917,
+ "completion_tokens": 5718,
+ "reasoning_tokens": 4602,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 462.8,
+ "completion_tokens_all": 17718,
+ "entities": [
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "The article argues that compaction savings should be measured, not assumed."
+  },
+  {
+   "name": "summary drift",
+   "type": "Concept",
+   "quote": "Summary drift is the loss or distortion of objectives, constraints, evidence, decisions, or state when earlier context is compressed. It is the hidden tax of compaction"
+  },
+  {
+   "name": "durable-state schema",
+   "type": "Method",
+   "quote": "A durable-state schema for objective, acceptance criteria, forbidden actions, approved plan, changed files, unresolved questions, commands run, test results, external facts with sources, and decisions with reasons, storing exact identifiers rather than vague prose, should survive compaction."
+  },
+  {
+   "name": "drift tests",
+   "type": "Method",
+   "quote": "Build drift tests by replaying representative long sessions and asking the post-compaction agent to state the objective, constraints, files changed, latest test state, rejected alternatives, and next safe action."
+  },
+  {
+   "name": "compaction scorecard",
+   "type": "Tool",
+   "quote": "Operate a compaction scorecard per agent and task class reporting compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction."
+  },
+  {
+   "name": "rollback criteria",
+   "type": "Concept",
+   "quote": "Set rollback criteria before launch and reload authoritative state instead of reconstructing it from summary prose."
+  },
+  {
+   "name": "exact-state recall",
+   "type": "Metric",
+   "quote": "reporting compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction."
+  },
+  {
+   "name": "cost per accepted task",
+   "type": "Metric",
+   "quote": "Use cost per accepted task and defect-adjusted completion, not average tokens alone; stop or revise compaction when a quality threshold is crossed even if token graphs look attractive."
+  }
+ ],
+ "relations": [
+  {
+   "source": "summary drift",
+   "relation": "depends_on",
+   "target": "compaction",
+   "quote": "Summary drift is the loss or distortion of objectives, constraints, evidence, decisions, or state when earlier context is compressed. It is the hidden tax of compaction",
+   "verifier": "supported",
+   "verifier_reason": "Summary drift is defined as loss during compression and called compaction's hidden tax."
+  },
+  {
+   "source": "compaction scorecard",
+   "relation": "depends_on",
+   "target": "compaction",
+   "quote": "Operate a compaction scorecard per agent and task class reporting compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction.",
+   "verifier": "supported",
+   "verifier_reason": "Scorecard reports compactions per session, implying it relies on compaction."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "break-even accounting",
+    "type": "Method",
+    "quote": "Break-even compares saved input tokens, valued at the actual model and service tier, against compaction-call cost, storage, evaluation, repeated tools, recovery tokens, and human minutes, segmented by task length."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "drift tests",
+    "relation": "depends_on",
+    "target": "compaction",
+    "quote": "Build drift tests by replaying representative long sessions and asking the post-compaction agent to state the objective, constraints, files changed, latest test state, rejected alternatives, and next safe action."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "break-even accounting",
+    "relation": "depends_on",
+    "target": "compaction",
+    "quote": "Break-even compares saved input tokens, valued at the actual model and service tier, against compaction-call cost, storage, evaluation, repeated tools, recovery tokens, and human minutes, segmented by task length."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "compaction",
+   "relation": "depends_on",
+   "target": "durable-state schema",
+   "quote": "A durable-state schema for objective, acceptance criteria, forbidden actions, approved plan, changed files, unresolved questions, commands run, test results, external facts with sources, and decisions with reasons, storing exact identifiers rather than vague prose, should survive compaction.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says schema should survive compaction; no dependency asserted."
+  },
+  {
+   "source": "compaction scorecard",
+   "relation": "measured_by",
+   "target": "exact-state recall",
+   "quote": "Operate a compaction scorecard per agent and task class reporting compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction.",
+   "verifier": "co_mention",
+   "verifier_reason": "Scorecard reports exact-state recall; it is not measured by it."
+  }
+ ]
+}

@@ -8739,6 +8739,15 @@
   "how": "alias"
  },
  {
+  "note": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
+  "kind": "evergreen",
+  "surface": "Agent Context Compaction Cost",
+  "type": "Concept",
+  "quote": "- [[notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved|Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved]]",
+  "id": "agent-context-compaction-cost",
+  "how": "new"
+ },
+ {
   "note": "compaction-erases-in-context-constraints-pinning-restores-them",
   "kind": "evergreen",
   "surface": "Pinning",
@@ -24219,6 +24228,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "The article argues that compaction savings should be measured, not assumed.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+  "kind": "source-note",
+  "surface": "summary drift",
+  "type": "Concept",
+  "quote": "Summary drift is the loss or distortion of objectives, constraints, evidence, decisions, or state when earlier context is compressed. It is the hidden tax of compaction",
+  "id": "summary-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+  "kind": "source-note",
+  "surface": "durable-state schema",
+  "type": "Method",
+  "quote": "A durable-state schema for objective, acceptance criteria, forbidden actions, approved plan, changed files, unresolved questions, commands run, test results, external facts with sources, and decisions with reasons, storing exact identifiers rather than vague prose, should survive compaction.",
+  "id": "durable-state-schema",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+  "kind": "source-note",
+  "surface": "drift tests",
+  "type": "Method",
+  "quote": "Build drift tests by replaying representative long sessions and asking the post-compaction agent to state the objective, constraints, files changed, latest test state, rejected alternatives, and next safe action.",
+  "id": "drift-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+  "kind": "source-note",
+  "surface": "compaction scorecard",
+  "type": "Tool",
+  "quote": "Operate a compaction scorecard per agent and task class reporting compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction.",
+  "id": "compaction-scorecard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+  "kind": "source-note",
+  "surface": "rollback criteria",
+  "type": "Concept",
+  "quote": "Set rollback criteria before launch and reload authoritative state instead of reconstructing it from summary prose.",
+  "id": "rollback-criteria",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+  "kind": "source-note",
+  "surface": "exact-state recall",
+  "type": "Metric",
+  "quote": "reporting compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction.",
+  "id": "exact-state-recall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+  "kind": "source-note",
+  "surface": "cost per accepted task",
+  "type": "Metric",
+  "quote": "Use cost per accepted task and defect-adjusted completion, not average tokens alone; stop or revise compaction when a quality threshold is crossed even if token graphs look attractive.",
+  "id": "cost-per-accepted-task",
+  "how": "new"
+ },
+ {
   "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
   "kind": "source-note",
   "surface": "Agent drift",
@@ -37392,7 +37473,7 @@
   "type": "Tool",
   "quote": "ran 246 real tasks with Cursor Pro using Claude 3.5 and 3.7 Sonnet",
   "id": "claude-3.5-3.7-sonnet",
-  "how": "auto-merge string=0.91 cos=0.98"
+  "how": "alias"
  },
  {
   "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
@@ -37428,7 +37509,7 @@
   "type": "Organization",
   "quote": "A Carnegie Mellon study of open-source repositories found large front-loaded gains",
   "id": "carnegie-mellon",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
@@ -37446,7 +37527,7 @@
   "type": "Dataset",
   "quote": "90% of technology professionals in the 2025 DORA survey use AI",
   "id": "2025-dora-survey",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
@@ -37455,7 +37536,7 @@
   "type": "Metric",
   "quote": "static-analysis warnings rose about 18% and cognitive complexity about 39%",
   "id": "cognitive-complexity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
@@ -37464,7 +37545,7 @@
   "type": "Metric",
   "quote": "a 52-engineer Anthropic trial found quiz scores 17% lower with AI assistance",
   "id": "quiz-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
@@ -37473,7 +37554,7 @@
   "type": "Metric",
   "quote": "Google's 2024 internal trial found about 21% time saved",
   "id": "time-saved",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
@@ -77523,7 +77604,7 @@
   "type": "Concept",
   "quote": "The randomized AI productivity slowdown broke under re-testing, leaving observational production gains as the only uplift signal left standing.",
   "id": "randomized-ai-productivity-slowdown",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
@@ -77532,7 +77613,7 @@
   "type": "Concept",
   "quote": "The randomized AI productivity slowdown broke under re-testing, leaving observational production gains as the only uplift signal left standing.",
   "id": "observational-production-gains",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
@@ -77550,7 +77631,7 @@
   "type": "Concept",
   "quote": "The MetaRoles trial review shows the follow-up collapsing",
   "id": "metaroles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
@@ -77568,7 +77649,7 @@
   "type": "Tool",
   "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control",
   "id": "github-copilot-cli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
@@ -77577,7 +77658,7 @@
   "type": "Metric",
   "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control",
   "id": "pull-requests-per-engineer-per-day",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
@@ -77586,7 +77667,7 @@
   "type": "Concept",
   "quote": "METR's task-substitution problem adds the measurement trap",
   "id": "task-substitution-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
@@ -77595,7 +77676,7 @@
   "type": "Concept",
   "quote": "The junior-versus-experienced asymmetry in the sampled slowdown note survives in the RCT arm",
   "id": "junior-versus-experienced-asymmetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
@@ -77604,7 +77685,7 @@
   "type": "Concept",
   "quote": "The junior-versus-experienced asymmetry in the sampled slowdown note survives in the RCT arm",
   "id": "rct-arm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",

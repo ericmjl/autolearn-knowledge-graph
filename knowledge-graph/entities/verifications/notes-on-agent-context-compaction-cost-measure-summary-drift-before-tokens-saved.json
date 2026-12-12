@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1073,
+ "completion_tokens": 867,
+ "reasoning_tokens": 694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.1,
+ "completion_tokens_all": 867,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compaction",
+   "relation": "depends_on",
+   "target": "durable-state schema",
+   "verdict": "co_mention",
+   "reason": "Quote says schema should survive compaction; no dependency asserted."
+  },
+  {
+   "id": 1,
+   "source": "summary drift",
+   "relation": "depends_on",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Summary drift is defined as loss during compression and called compaction's hidden tax."
+  },
+  {
+   "id": 2,
+   "source": "compaction scorecard",
+   "relation": "depends_on",
+   "target": "compaction",
+   "verdict": "supported",
+   "reason": "Scorecard reports compactions per session, implying it relies on compaction."
+  },
+  {
+   "id": 3,
+   "source": "compaction scorecard",
+   "relation": "measured_by",
+   "target": "exact-state recall",
+   "verdict": "co_mention",
+   "reason": "Scorecard reports exact-state recall; it is not measured by it."
+  }
+ ]
+}

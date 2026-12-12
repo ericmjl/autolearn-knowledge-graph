@@ -37810,6 +37810,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "agent-context-compaction-cost": {
+   "name": "Agent Context Compaction Cost",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summary-drift": {
+   "name": "summary drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "durable-state-schema": {
+   "name": "durable-state schema",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-tests": {
+   "name": "drift tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-scorecard": {
+   "name": "compaction scorecard",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rollback-criteria": {
+   "name": "rollback criteria",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-state-recall": {
+   "name": "exact-state recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-accepted-task": {
+   "name": "cost per accepted task",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -55265,6 +55313,46 @@
    "string": 0.81,
    "cosine": 0.92,
    "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agent Context Compaction Cost",
+   "b": "context compaction",
+   "b_id": "context-compaction",
+   "string": 0.766,
+   "cosine": 0.826,
+   "note": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift tests",
+   "b": "Drift gate",
+   "b_id": "drift-gate",
+   "string": 0.8,
+   "cosine": 0.772,
+   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rollback criteria",
+   "b": "rollback trigger",
+   "b_id": "rollback-trigger",
+   "string": 0.788,
+   "cosine": 0.848,
+   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost per accepted task",
+   "b": "cost per accepted unit",
+   "b_id": "cost-per-accepted-unit",
+   "string": 0.864,
+   "cosine": 0.843,
+   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
