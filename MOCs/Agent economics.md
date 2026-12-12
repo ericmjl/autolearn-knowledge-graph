@@ -49,6 +49,7 @@
 - [[atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact|Atomic reserve-before-spend keeps fan-out agent budgets intact]]
 - [[a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires|A shared ledger and early warning signals stop fan-out spend before the cap fires]]
 - [[sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent|Sub-agent budgets carve from the parent's authority, not granted per agent]]
+- [[per-step-spend-signatures-turn-silent-failures-into-visible-anomalies|Per-step spend signatures turn silent failures into visible anomalies]]
 
 ## Open questions
 

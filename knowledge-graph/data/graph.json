@@ -26644,6 +26644,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud.md"
+    },
+    {
+      "id": "research-agent",
+      "type": "Concept",
+      "label": "Research Agent",
+      "created_at": "2026-12-12T10:14:57.088783Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+        "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+        "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+        "notes-on-ai-agent-silent-failures-in-production",
+        "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+        "notes-on-how-reward-hacking-detection-works-in-ari",
+        "notes-on-stop-summarizing-your-context-start-querying-it",
+        "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent"
+      ]
+    },
+    {
+      "id": "raw-ai-agent-silent-failures-in-production",
+      "type": "RawArticle",
+      "label": "AI Agent Silent Failures in Production",
+      "title": "AI Agent Silent Failures in Production",
+      "url": "https://runcycles.io/blog/ai-agent-silent-failures-why-200-ok-is-the-most-dangerous-response",
+      "hash_sha256": "7b96ccb825d6d061",
+      "fetched_at": "2026-12-12T10:01:58Z",
+      "fetch_status": "ok",
+      "domain": "runcycles.io",
+      "path": "raw/ai-agent-silent-failures-in-production.md",
+      "created_at": "2026-12-12T10:14:57Z"
+    },
+    {
+      "id": "notes-on-ai-agent-silent-failures-in-production",
+      "type": "SourceNote",
+      "label": "Notes on: AI Agent Silent Failures in Production",
+      "title": "Notes on: AI Agent Silent Failures in Production",
+      "raw": "ai-agent-silent-failures-in-production",
+      "url": "https://runcycles.io/blog/ai-agent-silent-failures-why-200-ok-is-the-most-dangerous-response",
+      "created_at": "2026-12-12T10:03:04Z",
+      "updated_at": "2026-12-12T10:03:04Z",
+      "path": "source-notes/notes-on-ai-agent-silent-failures-in-production.md"
+    },
+    {
+      "id": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "type": "EvergreenNote",
+      "label": "Per-step spend signatures turn silent failures into visible anomalies",
+      "title": "Per-step spend signatures turn silent failures into visible anomalies",
+      "slug": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "inputs": [
+        "notes-on-ai-agent-silent-failures-in-production",
+        "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+      ],
+      "provenance_urls": [
+        "https://runcycles.io/blog/ai-agent-silent-failures-why-200-ok-is-the-most-dangerous-response",
+        "https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://dev.to/oolongtea2026/the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing-55co"
+      ],
+      "created_at": "2026-12-12T10:11:38Z",
+      "updated_at": "2026-12-12T10:11:38Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-step-spend-signatures-turn-silent-failures-into-visible-anomalies.md"
     }
   ],
   "edges": [
@@ -39754,6 +39821,55 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -39972,6 +40088,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agent-regression-testing-from-production-failures",
       "target": "raw-ai-agent-regression-testing-from-production-failures"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "raw-ai-agent-silent-failures-in-production"
     },
     {
       "type": "SUMMARIZES",
@@ -46422,6 +46543,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "target": "notes-on-ai-agent-silent-failures-in-production"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "target": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
       "target": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
     },
@@ -48798,50 +48929,85 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
-      "target": "wrong-tool",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "research-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
-      "target": "tool-descriptions",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "token-usage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
-      "target": "tool-definitions",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "research-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
-      "target": "routing",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "tool-output",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
-      "target": "wrong-tool",
+      "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+      "target": "research-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
-      "target": "context-length",
+      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
+      "target": "research-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
-      "target": "routing",
+      "source": "notes-on-stop-summarizing-your-context-start-querying-it",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "target": "research-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

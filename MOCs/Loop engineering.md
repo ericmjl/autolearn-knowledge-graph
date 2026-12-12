@@ -130,6 +130,7 @@
 - [[notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly|Drift Detection — Covariate Drift Cost a Fraud Model Dearly]]
 - [[notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group|What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group]]
 - [[notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks|MiMo Code: Scaling Coding Agents to Long-Horizon Tasks]]
+- [[notes-on-ai-agent-silent-failures-in-production|AI Agent Silent Failures in Production]]
 
 ## Notes
 
@@ -251,6 +252,7 @@
 - [[probes-read-the-reasoning-boundary-to-fire-before-the-tool-call|Probes read the reasoning boundary to fire before the tool call]]
 - [[severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue|Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue]]
 - [[production-misalignment-is-a-count-not-a-rate|Production misalignment is a count, not a rate]]
+- [[per-step-spend-signatures-turn-silent-failures-into-visible-anomalies|Per-step spend signatures turn silent failures into visible anomalies]]
 
 ## Open questions
 
