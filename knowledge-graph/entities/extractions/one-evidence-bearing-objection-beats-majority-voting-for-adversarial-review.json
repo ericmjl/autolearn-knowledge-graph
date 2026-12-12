@@ -1,0 +1,144 @@
+{
+ "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ff62065575949694",
+ "extracted_at": "2026-12-12T10:21:37-05:00",
+ "prompt_tokens": 1636,
+ "completion_tokens": 7793,
+ "reasoning_tokens": 6340,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 341.1,
+ "completion_tokens_all": 7793,
+ "entities": [
+  {
+   "name": "evidence-bearing objection",
+   "type": "Concept",
+   "quote": "One evidence-bearing objection beats majority voting for adversarial review"
+  },
+  {
+   "name": "majority voting",
+   "type": "Method",
+   "quote": "One evidence-bearing objection beats majority voting for adversarial review"
+  },
+  {
+   "name": "one-objection rule",
+   "type": "Method",
+   "quote": "with p = 0.3, a subtle flaw survives majority voting with probability 0.70, 0.78, and 0.84 at 1, 3, and 5 reviewers, while the one-objection rule survives at 0.70, 0.34, and 0.17"
+  },
+  {
+   "name": "false-objection rate",
+   "type": "Metric",
+   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers."
+  },
+  {
+   "name": "reviewer count",
+   "type": "Concept",
+   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers."
+  },
+  {
+   "name": "structured evidence",
+   "type": "Method",
+   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers."
+  },
+  {
+   "name": "proposer rounds",
+   "type": "Method",
+   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers."
+  },
+  {
+   "name": "contention score",
+   "type": "Metric",
+   "quote": "Unresolved objections are ranked by a contention score, rounds survived plus a re-attack flag, and go to a person, not to a pooled number."
+  },
+  {
+   "name": "unresolved objections",
+   "type": "Concept",
+   "quote": "Unresolved objections are ranked by a contention score, rounds survived plus a re-attack flag, and go to a person, not to a pooled number."
+  },
+  {
+   "name": "aggregation rule",
+   "type": "Concept",
+   "quote": "the synthesis is that a review without an aggregation rule still leaves the decision to the weakest leg, the cast vote."
+  },
+  {
+   "name": "cast vote",
+   "type": "Concept",
+   "quote": "the synthesis is that a review without an aggregation rule still leaves the decision to the weakest leg, the cast vote."
+  },
+  {
+   "name": "fenced reproduction",
+   "type": "Concept",
+   "quote": "There, every objection carries an id, an anchor, a claim, an expected violation, and a fenced reproduction; it resolves only by concession or withdrawal, never by being outvoted."
+  }
+ ],
+ "relations": [
+  {
+   "source": "evidence-bearing objection",
+   "relation": "improves_on",
+   "target": "majority voting",
+   "quote": "One evidence-bearing objection beats majority voting for adversarial review",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says one evidence-bearing objection beats majority voting."
+  },
+  {
+   "source": "one-objection rule",
+   "relation": "improves_on",
+   "target": "majority voting",
+   "quote": "with p = 0.3, a subtle flaw survives majority voting with probability 0.70, 0.78, and 0.84 at 1, 3, and 5 reviewers, while the one-objection rule survives at 0.70, 0.34, and 0.17",
+   "verifier": "supported",
+   "verifier_reason": "One-objection rule has lower flaw-survival probability than majority voting."
+  },
+  {
+   "source": "false-objection rate",
+   "relation": "depends_on",
+   "target": "reviewer count",
+   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states false-objection rate grows with reviewer count."
+  },
+  {
+   "source": "structured evidence",
+   "relation": "improves_on",
+   "target": "false-objection rate",
+   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote names structured evidence as mitigation for false-objection rate."
+  },
+  {
+   "source": "proposer rounds",
+   "relation": "improves_on",
+   "target": "false-objection rate",
+   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote names proposer rounds as mitigation for false-objection rate."
+  },
+  {
+   "source": "unresolved objections",
+   "relation": "measured_by",
+   "target": "contention score",
+   "quote": "Unresolved objections are ranked by a contention score, rounds survived plus a re-attack flag, and go to a person, not to a pooled number.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says unresolved objections are ranked by a contention score."
+  },
+  {
+   "source": "aggregation rule",
+   "relation": "contrasts_with",
+   "target": "cast vote",
+   "quote": "the synthesis is that a review without an aggregation rule still leaves the decision to the weakest leg, the cast vote.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts aggregation rule with leaving decision to cast vote."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

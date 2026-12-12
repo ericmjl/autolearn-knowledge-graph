@@ -37622,6 +37622,114 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "changkun-ou": {
+   "name": "Changkun Ou",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latere": {
+   "name": "Latere",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-disagreement": {
+   "name": "structured disagreement",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-objection-with-evidence-rule": {
+   "name": "one-objection-with-evidence rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "byzantine-fault-tolerance": {
+   "name": "Byzantine fault tolerance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kim-et-al.": {
+   "name": "Kim et al.",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "append-only-ledger": {
+   "name": "append-only ledger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contention-score": {
+   "name": "contention score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-bearing-objection": {
+   "name": "evidence-bearing objection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-objection-rule": {
+   "name": "one-objection rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-objection-rate": {
+   "name": "false-objection rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reviewer-count": {
+   "name": "reviewer count",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-evidence": {
+   "name": "structured evidence",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proposer-rounds": {
+   "name": "proposer rounds",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unresolved-objections": {
+   "name": "unresolved objections",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregation-rule": {
+   "name": "aggregation rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cast-vote": {
+   "name": "cast vote",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fenced-reproduction": {
+   "name": "fenced reproduction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -55007,6 +55115,46 @@
    "string": 0.75,
    "cosine": 0.613,
    "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Byzantine fault tolerance",
+   "b": "Fault tolerance",
+   "b_id": "fault-tolerance",
+   "string": 0.75,
+   "cosine": 0.825,
+   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Kim et al.",
+   "b": "Qin et al.",
+   "b_id": "qin-et-al.",
+   "string": 0.8,
+   "cosine": 0.79,
+   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "one-objection rule",
+   "b": "detection rules",
+   "b_id": "detection-rules",
+   "string": 0.75,
+   "cosine": 0.663,
+   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "proposer rounds",
+   "b": "Proposer",
+   "b_id": "proposer",
+   "string": 0.727,
+   "cosine": 0.864,
+   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

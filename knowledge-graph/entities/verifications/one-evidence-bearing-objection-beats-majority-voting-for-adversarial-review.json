@@ -1,0 +1,70 @@
+{
+ "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1262,
+ "completion_tokens": 1610,
+ "reasoning_tokens": 1333,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 57.1,
+ "completion_tokens_all": 1610,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "evidence-bearing objection",
+   "relation": "improves_on",
+   "target": "majority voting",
+   "verdict": "supported",
+   "reason": "Quote explicitly says one evidence-bearing objection beats majority voting."
+  },
+  {
+   "id": 1,
+   "source": "one-objection rule",
+   "relation": "improves_on",
+   "target": "majority voting",
+   "verdict": "supported",
+   "reason": "One-objection rule has lower flaw-survival probability than majority voting."
+  },
+  {
+   "id": 2,
+   "source": "false-objection rate",
+   "relation": "depends_on",
+   "target": "reviewer count",
+   "verdict": "supported",
+   "reason": "Quote states false-objection rate grows with reviewer count."
+  },
+  {
+   "id": 3,
+   "source": "structured evidence",
+   "relation": "improves_on",
+   "target": "false-objection rate",
+   "verdict": "supported",
+   "reason": "Quote names structured evidence as mitigation for false-objection rate."
+  },
+  {
+   "id": 4,
+   "source": "proposer rounds",
+   "relation": "improves_on",
+   "target": "false-objection rate",
+   "verdict": "supported",
+   "reason": "Quote names proposer rounds as mitigation for false-objection rate."
+  },
+  {
+   "id": 5,
+   "source": "unresolved objections",
+   "relation": "measured_by",
+   "target": "contention score",
+   "verdict": "supported",
+   "reason": "Quote says unresolved objections are ranked by a contention score."
+  },
+  {
+   "id": 6,
+   "source": "aggregation rule",
+   "relation": "contrasts_with",
+   "target": "cast vote",
+   "verdict": "supported",
+   "reason": "Quote contrasts aggregation rule with leaving decision to cast vote."
+  }
+ ]
+}

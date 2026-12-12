@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 968,
+ "completion_tokens": 370,
+ "reasoning_tokens": 273,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.3,
+ "completion_tokens_all": 370,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "one-objection-with-evidence rule",
+   "relation": "improves_on",
+   "target": "majority vote",
+   "verdict": "supported",
+   "reason": "Quote shows lower flaw-survival probability for one-objection rule vs majority vote."
+  },
+  {
+   "id": 1,
+   "source": "structured disagreement",
+   "relation": "contrasts_with",
+   "target": "Byzantine fault tolerance",
+   "verdict": "supported",
+   "reason": "Quote contrasts Byzantine fault tolerance's failure with structured disagreement as fix."
+  }
+ ]
+}

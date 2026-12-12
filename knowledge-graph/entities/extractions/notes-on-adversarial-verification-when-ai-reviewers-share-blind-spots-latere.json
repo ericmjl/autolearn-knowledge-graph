@@ -1,0 +1,89 @@
+{
+ "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "85a1cdc8ab28266b",
+ "extracted_at": "2026-12-12T10:24:29-05:00",
+ "prompt_tokens": 1867,
+ "completion_tokens": 4827,
+ "reasoning_tokens": 4018,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 510.3,
+ "completion_tokens_all": 16827,
+ "entities": [
+  {
+   "name": "Changkun Ou",
+   "type": "Person",
+   "quote": "Latere's Changkun Ou argues that agreement among language-model reviewers is weak evidence of correctness, because the parties making it share architecture, providers, and data, so their errors correlate."
+  },
+  {
+   "name": "Latere",
+   "type": "Organization",
+   "quote": "Latere's Changkun Ou argues that agreement among language-model reviewers is weak evidence of correctness, because the parties making it share architecture, providers, and data, so their errors correlate."
+  },
+  {
+   "name": "structured disagreement",
+   "type": "Method",
+   "quote": "His fix is a protocol of structured disagreement: a proposer defends the work, critics attack it with structured, evidence-bearing objections spread across attack surfaces, and unresolved objections go to a person, rather than being averaged into one score."
+  },
+  {
+   "name": "majority vote",
+   "type": "Method",
+   "quote": "majority vote leaves the flaw surviving with probability 0.70, 0.78, and 0.84 for 1, 3, and 5 reviewers"
+  },
+  {
+   "name": "one-objection-with-evidence rule",
+   "type": "Method",
+   "quote": "while the one-objection-with-evidence rule leaves survival at 0.70, 0.34, and 0.17."
+  },
+  {
+   "name": "Byzantine fault tolerance",
+   "type": "Concept",
+   "quote": "Byzantine fault tolerance does not transfer either, since it guarantees consistency, not correctness, and its independence assumption collapses under correlated failure."
+  },
+  {
+   "name": "Kim et al.",
+   "type": "Paper",
+   "quote": "Kim et al. evaluated more than 350 models on two public leaderboards and a resume-screening task"
+  },
+  {
+   "name": "append-only ledger",
+   "type": "Concept",
+   "quote": "The engine keeps an append-only ledger of objections, each with fixed fields: id, anchor, claim, expected violation, and a fenced reproduction."
+  },
+  {
+   "name": "contention score",
+   "type": "Metric",
+   "quote": "unresolved objections ranked by a contention score (rounds survived plus a re-attack flag) go to a person, not to a pooled average."
+  }
+ ],
+ "relations": [
+  {
+   "source": "one-objection-with-evidence rule",
+   "relation": "improves_on",
+   "target": "majority vote",
+   "quote": "majority vote leaves the flaw surviving with probability 0.70, 0.78, and 0.84 for 1, 3, and 5 reviewers, while the one-objection-with-evidence rule leaves survival at 0.70, 0.34, and 0.17.",
+   "verifier": "supported",
+   "verifier_reason": "Quote shows lower flaw-survival probability for one-objection rule vs majority vote."
+  },
+  {
+   "source": "structured disagreement",
+   "relation": "contrasts_with",
+   "target": "Byzantine fault tolerance",
+   "quote": "Byzantine fault tolerance does not transfer either, since it guarantees consistency, not correctness, and its independence assumption collapses under correlated failure. His fix is a protocol of structured disagreement",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Byzantine fault tolerance's failure with structured disagreement as fix."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

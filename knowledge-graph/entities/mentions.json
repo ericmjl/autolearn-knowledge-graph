@@ -24138,6 +24138,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "Changkun Ou",
+  "type": "Person",
+  "quote": "Latere's Changkun Ou argues that agreement among language-model reviewers is weak evidence of correctness, because the parties making it share architecture, providers, and data, so their errors correlate.",
+  "id": "changkun-ou",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "Latere",
+  "type": "Organization",
+  "quote": "Latere's Changkun Ou argues that agreement among language-model reviewers is weak evidence of correctness, because the parties making it share architecture, providers, and data, so their errors correlate.",
+  "id": "latere",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "structured disagreement",
+  "type": "Method",
+  "quote": "His fix is a protocol of structured disagreement: a proposer defends the work, critics attack it with structured, evidence-bearing objections spread across attack surfaces, and unresolved objections go to a person, rather than being averaged into one score.",
+  "id": "structured-disagreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "majority vote",
+  "type": "Method",
+  "quote": "majority vote leaves the flaw surviving with probability 0.70, 0.78, and 0.84 for 1, 3, and 5 reviewers",
+  "id": "majority-vote",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "one-objection-with-evidence rule",
+  "type": "Method",
+  "quote": "while the one-objection-with-evidence rule leaves survival at 0.70, 0.34, and 0.17.",
+  "id": "one-objection-with-evidence-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "Byzantine fault tolerance",
+  "type": "Concept",
+  "quote": "Byzantine fault tolerance does not transfer either, since it guarantees consistency, not correctness, and its independence assumption collapses under correlated failure.",
+  "id": "byzantine-fault-tolerance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "Kim et al.",
+  "type": "Paper",
+  "quote": "Kim et al. evaluated more than 350 models on two public leaderboards and a resume-screening task",
+  "id": "kim-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "append-only ledger",
+  "type": "Concept",
+  "quote": "The engine keeps an append-only ledger of objections, each with fixed fields: id, anchor, claim, expected violation, and a fenced reproduction.",
+  "id": "append-only-ledger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
+  "kind": "source-note",
+  "surface": "contention score",
+  "type": "Metric",
+  "quote": "unresolved objections ranked by a contention score (rounds survived plus a re-attack flag) go to a person, not to a pooled average.",
+  "id": "contention-score",
+  "how": "new"
+ },
+ {
   "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
   "kind": "source-note",
   "surface": "Agent drift",
@@ -63249,7 +63330,7 @@
   "type": "Metric",
   "quote": "Bits-over-Random measures retrieval selectivity against a random-chance baseline instead of raw hit rates.",
   "id": "bits-over-random",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
@@ -63258,7 +63339,7 @@
   "type": "Metric",
   "quote": "Near-perfect Success@K can hide random-level performance.",
   "id": "success-k",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
@@ -63267,7 +63348,7 @@
   "type": "Dataset",
   "quote": "On 20 Newsgroups, raising K from 10 to 100 lifted Success@K to 100% while a modern instruction-tuned LLM's accuracy dropped from 66% to 50% and token cost rose 10x.",
   "id": "20-newsgroups",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
@@ -63294,7 +63375,7 @@
   "type": "Tool",
   "quote": "recall@1000 ranges from 85.7% (BM25) to 98.7% (SimLM)",
   "id": "simlm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
@@ -63312,7 +63393,7 @@
   "type": "Tool",
   "quote": "100K+ with integrations like Jira",
   "id": "jira",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
@@ -63321,7 +63402,7 @@
   "type": "Method",
   "quote": "calls for aggressive filtering: two-stage retrieval, dynamic tool loading, and clustering by function domain",
   "id": "two-stage-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
@@ -63330,7 +63411,7 @@
   "type": "Method",
   "quote": "calls for aggressive filtering: two-stage retrieval, dynamic tool loading, and clustering by function domain",
   "id": "dynamic-tool-loading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
@@ -63339,7 +63420,7 @@
   "type": "Method",
   "quote": "calls for aggressive filtering: two-stage retrieval, dynamic tool loading, and clustering by function domain",
   "id": "clustering-by-function-domain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
@@ -72529,6 +72610,114 @@
   "quote": "A 200k window still cuts at 145-168k and re-sends the whole prefix on every request",
   "id": "200k-window",
   "how": "alias"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "evidence-bearing objection",
+  "type": "Concept",
+  "quote": "One evidence-bearing objection beats majority voting for adversarial review",
+  "id": "evidence-bearing-objection",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "majority voting",
+  "type": "Method",
+  "quote": "One evidence-bearing objection beats majority voting for adversarial review",
+  "id": "majority-voting",
+  "how": "alias"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "one-objection rule",
+  "type": "Method",
+  "quote": "with p = 0.3, a subtle flaw survives majority voting with probability 0.70, 0.78, and 0.84 at 1, 3, and 5 reviewers, while the one-objection rule survives at 0.70, 0.34, and 0.17",
+  "id": "one-objection-rule",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "false-objection rate",
+  "type": "Metric",
+  "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
+  "id": "false-objection-rate",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "reviewer count",
+  "type": "Concept",
+  "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
+  "id": "reviewer-count",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "structured evidence",
+  "type": "Method",
+  "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
+  "id": "structured-evidence",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "proposer rounds",
+  "type": "Method",
+  "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
+  "id": "proposer-rounds",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "contention score",
+  "type": "Metric",
+  "quote": "Unresolved objections are ranked by a contention score, rounds survived plus a re-attack flag, and go to a person, not to a pooled number.",
+  "id": "contention-score",
+  "how": "alias"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "unresolved objections",
+  "type": "Concept",
+  "quote": "Unresolved objections are ranked by a contention score, rounds survived plus a re-attack flag, and go to a person, not to a pooled number.",
+  "id": "unresolved-objections",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "aggregation rule",
+  "type": "Concept",
+  "quote": "the synthesis is that a review without an aggregation rule still leaves the decision to the weakest leg, the cast vote.",
+  "id": "aggregation-rule",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "cast vote",
+  "type": "Concept",
+  "quote": "the synthesis is that a review without an aggregation rule still leaves the decision to the weakest leg, the cast vote.",
+  "id": "cast-vote",
+  "how": "new"
+ },
+ {
+  "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+  "kind": "evergreen",
+  "surface": "fenced reproduction",
+  "type": "Concept",
+  "quote": "There, every objection carries an id, an anchor, a claim, an expected violation, and a fenced reproduction; it resolves only by concession or withdrawal, never by being outvoted.",
+  "id": "fenced-reproduction",
+  "how": "new"
  },
  {
   "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
@@ -86460,7 +86649,7 @@
   "type": "Concept",
   "quote": "Tool selection is a selectivity problem, not a coverage problem.",
   "id": "coverage-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
@@ -86469,7 +86658,7 @@
   "type": "Concept",
   "quote": "The mechanism is a ratio, lambda: the number of items on display times the average number of relevant items per task, divided by the pool size.",
   "id": "lambda",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
@@ -86478,7 +86667,7 @@
   "type": "Concept",
   "quote": "lambda of 3 to 5 marks the collapse zone, where random selection already wins and even a perfect selector approaches 0 bits of selectivity.",
   "id": "collapse-zone",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
@@ -86523,7 +86712,7 @@
   "type": "Concept",
   "quote": "The durable rule: match the candidate pool to the selectivity ceiling, not to the catalog size.",
   "id": "durable-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
@@ -86532,7 +86721,7 @@
   "type": "Concept",
   "quote": "The durable rule: match the candidate pool to the selectivity ceiling, not to the catalog size.",
   "id": "selectivity-ceiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
@@ -86541,7 +86730,7 @@
   "type": "Concept",
   "quote": "Smallest viable pool: filter before visibility, not just after the choice.",
   "id": "smallest-viable-pool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
@@ -86550,7 +86739,7 @@
   "type": "Concept",
   "quote": "Names and descriptions are the selection surface, and once every tool rests on that surface the visible pool stops identifying the right tool.",
   "id": "selection-surface",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",
