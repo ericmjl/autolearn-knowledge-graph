@@ -15936,7 +15936,8 @@
    "name": "Tool Search Tool",
    "type": "Method",
    "aliases": [
-    "tool search"
+    "tool search",
+    "search tool"
    ],
    "status": "auto"
   },
@@ -37169,6 +37170,102 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "catalog-pruning": {
+   "name": "Catalog pruning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-length": {
+   "name": "context length",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-merger": {
+   "name": "automated merger",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "correct-merge-decisions": {
+   "name": "correct merge decisions",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refusal-rate": {
+   "name": "refusal rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-contract": {
+   "name": "failure contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "loud-error": {
+   "name": "loud error",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "john-young": {
+   "name": "John Young",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "runtime-retrieval": {
+   "name": "runtime retrieval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "preloading": {
+   "name": "preloading",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jit-loop": {
+   "name": "JIT loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-fabrication": {
+   "name": "silent fabrication",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stop-rule": {
+   "name": "stop rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "augmented-descriptions": {
+   "name": "augmented descriptions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fallback-path": {
+   "name": "fallback path",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-payload": {
+   "name": "raw payload",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -54244,6 +54341,86 @@
    "string": 0.857,
    "cosine": 0.862,
    "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automated merger",
+   "b": "Automated judges",
+   "b_id": "automated-judges",
+   "string": 0.774,
+   "cosine": 0.752,
+   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "refusal rate",
+   "b": "False-refusal rate",
+   "b_id": "false-refusal-rate",
+   "string": 0.8,
+   "cosine": 0.917,
+   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "failure contract",
+   "b": "fixture contract",
+   "b_id": "fixture-contract",
+   "string": 0.875,
+   "cosine": 0.735,
+   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "runtime retrieval",
+   "b": "Just-in-time retrieval",
+   "b_id": "just-in-time-retrieval",
+   "string": 0.821,
+   "cosine": 0.775,
+   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "preloading",
+   "b": "pre-loading",
+   "b_id": "pre-loading",
+   "string": 0.952,
+   "cosine": 0.908,
+   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "JIT loop",
+   "b": "drift loop",
+   "b_id": "drift-loop",
+   "string": 0.778,
+   "cosine": 0.747,
+   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent fabrication",
+   "b": "silent truncation",
+   "b_id": "silent-truncation",
+   "string": 0.8,
+   "cosine": 0.771,
+   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stop rule",
+   "b": "stopping rule",
+   "b_id": "stopping-rule",
+   "string": 0.818,
+   "cosine": 0.958,
+   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

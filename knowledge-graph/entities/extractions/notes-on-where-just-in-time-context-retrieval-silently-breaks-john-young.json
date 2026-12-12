@@ -1,0 +1,140 @@
+{
+ "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cbd10a08464a9a3f",
+ "extracted_at": "2026-12-12T04:23:20-05:00",
+ "prompt_tokens": 1782,
+ "completion_tokens": 4816,
+ "reasoning_tokens": 3895,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.2,
+ "completion_tokens_all": 4816,
+ "entities": [
+  {
+   "name": "John Young",
+   "type": "Person",
+   "quote": "Notes on: Where Just-in-Time Context Retrieval Silently Breaks — John Young"
+  },
+  {
+   "name": "runtime retrieval",
+   "type": "Concept",
+   "quote": "Runtime retrieval is slower than preloading and only as good as the tooling underneath"
+  },
+  {
+   "name": "preloading",
+   "type": "Concept",
+   "quote": "Runtime retrieval is slower than preloading and only as good as the tooling underneath"
+  },
+  {
+   "name": "JIT loop",
+   "type": "Concept",
+   "quote": "Every break in the JIT loop defaults to silent fabrication, not an error."
+  },
+  {
+   "name": "silent fabrication",
+   "type": "Concept",
+   "quote": "Every break in the JIT loop defaults to silent fabrication, not an error."
+  },
+  {
+   "name": "retrieval loop",
+   "type": "Concept",
+   "quote": "A retrieval loop without a stop rule is a budget fire."
+  },
+  {
+   "name": "stop rule",
+   "type": "Concept",
+   "quote": "A retrieval loop without a stop rule is a budget fire."
+  },
+  {
+   "name": "tool descriptions",
+   "type": "Concept",
+   "quote": "A 2025 study of MCP tool descriptions found 97.1% contain at least one quality issue"
+  },
+  {
+   "name": "augmented descriptions",
+   "type": "Method",
+   "quote": "augmented descriptions improved task success by 5.85 percentage points"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "A 2025 study of MCP tool descriptions found 97.1% contain at least one quality issue"
+  },
+  {
+   "name": "fallback path",
+   "type": "Concept",
+   "quote": "A single fallback path should cap, check for evidence, abstain honestly, and never re-inject the raw payload."
+  },
+  {
+   "name": "raw payload",
+   "type": "Concept",
+   "quote": "A single fallback path should cap, check for evidence, abstain honestly, and never re-inject the raw payload."
+  }
+ ],
+ "relations": [
+  {
+   "source": "runtime retrieval",
+   "relation": "contrasts_with",
+   "target": "preloading",
+   "quote": "Runtime retrieval is slower than preloading and only as good as the tooling underneath",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares runtime retrieval as slower than preloading."
+  },
+  {
+   "source": "fallback path",
+   "relation": "contrasts_with",
+   "target": "raw payload",
+   "quote": "A single fallback path should cap, check for evidence, abstain honestly, and never re-inject the raw payload.",
+   "verifier": "supported",
+   "verifier_reason": "Fallback path is set against raw payload: never re-inject it."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "augmented descriptions",
+    "relation": "improves_on",
+    "target": "tool descriptions",
+    "quote": "augmented descriptions improved task success by 5.85 percentage points"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "silent fabrication",
+   "relation": "part_of",
+   "target": "JIT loop",
+   "quote": "Every break in the JIT loop defaults to silent fabrication, not an error.",
+   "verifier": "co_mention",
+   "verifier_reason": "Silent fabrication is a default outcome of JIT loop breaks, not a component."
+  },
+  {
+   "source": "stop rule",
+   "relation": "part_of",
+   "target": "retrieval loop",
+   "quote": "A retrieval loop without a stop rule is a budget fire.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote implies retrieval loop needs a stop rule but does not assert part_of."
+  },
+  {
+   "source": "MCP",
+   "relation": "uses",
+   "target": "tool descriptions",
+   "quote": "A 2025 study of MCP tool descriptions found 97.1% contain at least one quality issue",
+   "verifier": "co_mention",
+   "verifier_reason": "Study of MCP tool descriptions; no assertion that MCP uses them."
+  }
+ ]
+}

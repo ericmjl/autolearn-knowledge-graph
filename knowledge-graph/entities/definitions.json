@@ -36689,23 +36689,23 @@
   },
   "gsm8k": {
    "evidence_quote": "with striking gains on benchmarks such as GSM8K",
-   "generated_at": "2026-12-05T02:31:38-05:00",
-   "input_hash": "91434b6f89516bd1",
+   "generated_at": "2026-12-12T04:49:01-05:00",
+   "input_hash": "fbaf6b400fb7fe75",
    "model": "inkling-2-mini",
    "name": "GSM8K",
    "prompt_version": "d4",
    "source_notes": [
+    "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
     "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
     "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
     "multi-path-reasoning-extends-chain-of-thought-to-planning",
     "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
-    "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al",
-    "notes-on-forest-of-thought-scaling-test-time-compute-for-enhancing-llm-reasoning"
+    "notes-on-chain-of-thought-prompting-elicits-reasoning-in-large-language-models-wei-et-al"
    ],
-   "text": "GSM8K is a benchmark used to measure large language model reasoning accuracy, especially arithmetic, with results reported as accuracy scores.",
+   "text": "GSM8K is a benchmark used to measure arithmetic reasoning accuracy of large language models.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly cite GSM8K as a benchmark with accuracy scores for LLM reasoning, especially arithmetic."
+   "verifier_reason": "Passages repeatedly cite GSM8K as a benchmark for arithmetic reasoning with accuracy scores (e.g., 97.33%, striking gains)."
   },
   "guard": {
    "evidence_quote": "the mechanism is to decompose each task into a pre-execution checklist of atomic binary predicates",
@@ -49376,9 +49376,9 @@
    "verifier_reason": "Passage states it is for paired comparisons, examining only discordant pairs and testing significance of the split."
   },
   "mcp": {
-   "evidence_quote": "The Model Context Protocol replaces static, developer-controlled API integrations with dynamic, user-driven agent systems",
-   "generated_at": "2026-12-10T19:46:32-05:00",
-   "input_hash": "bfe5c2db11aae353",
+   "evidence_quote": "dynamic tool discovery at runtime",
+   "generated_at": "2026-12-12T04:49:01-05:00",
+   "input_hash": "5c384f0e1ec2f6a0",
    "model": "inkling-2-mini",
    "name": "MCP",
    "prompt_version": "d4",
@@ -49386,14 +49386,14 @@
     "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
     "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path",
     "an-mcp-gateway-turns-tool-policy-into-a-class-level-invariant",
+    "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
     "context-packing-and-tailored-interfaces-rival-model-choice",
-    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
-    "long-horizon-fleets-need-message-level-semantic-audit-not-protocol-compliance"
+    "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain"
    ],
-   "text": "MCP (Model Context Protocol) is a protocol that lets agents discover capabilities and connect to tools and servers dynamically, replacing static developer-controlled API integrations with dynamic, user-driven agent systems.",
+   "text": "MCP is a protocol that lets agents discover capabilities and tools dynamically at runtime, replacing static developer-controlled API integrations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe MCP as a protocol where agents discover capabilities and connect to tools/servers dynamically, replacing static developer-controlled API integrations."
+   "verifier_reason": "Passages describe MCP as the Model Context Protocol enabling dynamic tool discovery/capabilities at runtime, replacing static developer-controlled API integrations."
   },
   "mcp-authorization-spec": {
    "evidence_quote": "OAuth 2.1 and the MCP authorization spec rotate refresh tokens on every use.",
@@ -65858,23 +65858,24 @@
    "verifier_reason": "Passages define raw accuracy as percent agreement that flatters a judge when one label dominates and hides minority-class failures."
   },
   "raw-agreement": {
-   "evidence_quote": "raw agreement overstates chance-corrected discriminative ability by 33-41 percentage points",
-   "generated_at": "2026-12-11T19:47:38-05:00",
-   "input_hash": "084a2731b2ac25ba",
+   "evidence_quote": "Raw agreement is not certification.",
+   "generated_at": "2026-12-12T04:49:01-05:00",
+   "input_hash": "d29c273384ed66c5",
    "model": "inkling-2-mini",
    "name": "Raw agreement",
    "prompt_version": "d4",
    "source_notes": [
     "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+    "judge-reliability-not-raw-agreement-sets-the-release-bar",
     "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check",
     "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
     "notes-on-fix-llm-judge-consistency-for-engineers-mvvp-mlflow-mlflow",
     "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
    ],
-   "text": "Raw agreement is a judge-validation metric that counts how often a judge matches human labels; it overstates chance-corrected discriminative ability.",
+   "text": "Raw agreement is a judge-scoring measure that counts agreement with labels or human judgments but overstates reliability and is not certification.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as judge-vs-human label agreement that overstates chance-corrected discriminative ability."
+   "verifier_reason": "Passages describe raw agreement as a judge-scoring measure that overstates reliability and is not certification."
   },
   "raw-average-score": {
    "candidate": "Raw average score is a metric for judging outputs; the notes say false-pass rate matters more than it.",
@@ -68111,23 +68112,23 @@
   },
   "release-gate": {
    "evidence_quote": "Release gates are binary with a red gate blocking the promote.",
-   "generated_at": "2026-12-11T19:47:38-05:00",
-   "input_hash": "f30d747528854705",
+   "generated_at": "2026-12-12T04:49:01-05:00",
+   "input_hash": "e9955a620c541981",
    "model": "inkling-2-mini",
    "name": "Release gate",
    "prompt_version": "d4",
    "source_notes": [
     "fresh-state-bound-receipts-gate-release-not-green-tests",
+    "judge-reliability-not-raw-agreement-sets-the-release-bar",
     "notes-on-confidence-intervals-for-llm-eval-release-gates",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
     "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
-    "notes-on-llm-judge-groundedness-evaluation-calibration-protocol",
-    "notes-on-stop-flaky-ai-agent-evals-from-gating-releases"
+    "notes-on-llm-judge-groundedness-evaluation-calibration-protocol"
    ],
-   "text": "A release gate is a decision step that checks evaluation evidence before a release and blocks promotion when checks fail.",
+   "text": "A release gate is a checkpoint that decides whether a change can be promoted, using evidence such as judge reliability, intervals and per-class metrics rather than a green badge or raw pass rate.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a decision step checking evidence before release, with red gates blocking promotion."
+   "verifier_reason": "Passages describe a release gate as a checkpoint deciding promote/ship using judge reliability, intervals, per-class metrics, not raw pass rates."
   },
   "release-rule": {
    "evidence_quote": "The release rule is registered before any number moves",
@@ -91106,5 +91107,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-12T02:49:30-05:00"
+ "updated_at": "2026-12-12T04:49:50-05:00"
 }

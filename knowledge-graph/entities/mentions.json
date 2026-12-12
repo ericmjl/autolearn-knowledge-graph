@@ -1860,7 +1860,7 @@
   "type": "Method",
   "quote": "A paraphrase audit misses most of what a leak gains a model",
   "id": "paraphrase-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1869,7 +1869,7 @@
   "type": "Method",
   "quote": "The registered five-model audit on 200 GSM8K and 200 ARC-Challenge items found no exposure-consistent advantage",
   "id": "five-model-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1887,7 +1887,7 @@
   "type": "Dataset",
   "quote": "The registered five-model audit on 200 GSM8K and 200 ARC-Challenge items found no exposure-consistent advantage",
   "id": "arc-challenge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1896,7 +1896,7 @@
   "type": "Concept",
   "quote": "The positive controls expose what that null leaves out: four models from four families, each fine-tuned on the public wording of 100 audited items under four seeds, gained 25 points on the leaked wording and 19 points on paraphrases the model never saw, a pooled transferred share of 76% with a 95% interval of 50% to 113%.",
   "id": "positive-controls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1905,7 +1905,7 @@
   "type": "Metric",
   "quote": "gained 25 points on the leaked wording and 19 points on paraphrases the model never saw, a pooled transferred share of 76% with a 95% interval of 50% to 113%",
   "id": "pooled-transferred-share",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1914,7 +1914,7 @@
   "type": "Concept",
   "quote": "a sensitivity interval over a transport radius rho separates the exposure-related component from ordinary form mismatch",
   "id": "transport-radius-rho",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1932,7 +1932,7 @@
   "type": "Method",
   "quote": "Dual intervals (a conservative bound and a finite-population Wald estimate) carry the sampling noise, with the distribution-free bound primary when fewer than 200 parents are audited.",
   "id": "dual-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1941,7 +1941,7 @@
   "type": "Method",
   "quote": "Dual intervals (a conservative bound and a finite-population Wald estimate) carry the sampling noise, with the distribution-free bound primary when fewer than 200 parents are audited.",
   "id": "distribution-free-bound",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1950,7 +1950,7 @@
   "type": "Metric",
   "quote": "Measure a paraphrase audit as an interval on surface-form advantage with a sensitivity radius, not as a verdict",
   "id": "surface-form-advantage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
@@ -1959,7 +1959,7 @@
   "type": "Concept",
   "quote": "Measure a paraphrase audit as an interval on surface-form advantage with a sensitivity radius, not as a verdict",
   "id": "sensitivity-radius",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
@@ -7441,6 +7441,114 @@
   "quote": "Watch for saturation in the capability layer",
   "id": "saturation",
   "how": "alias"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "Catalog pruning",
+  "type": "Concept",
+  "quote": "Catalog pruning is necessary, but retrieval must also fail loud",
+  "id": "catalog-pruning",
+  "how": "new"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "hybrid sparse-plus-dense retriever",
+  "type": "Method",
+  "quote": "a hybrid sparse-plus-dense retriever cuts average context length from 32,563 to 469 tokens on BFCL (98.6%)",
+  "id": "hybrid-sparse-plus-dense-retriever",
+  "how": "alias"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "BFCL",
+  "type": "Dataset",
+  "quote": "cuts average context length from 32,563 to 469 tokens on BFCL (98.6%)",
+  "id": "bfcl",
+  "how": "alias"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "selection accuracy",
+  "type": "Metric",
+  "quote": "while lifting selection accuracy 8.8% to 38.6%",
+  "id": "selection-accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "context length",
+  "type": "Metric",
+  "quote": "cuts average context length from 32,563 to 469 tokens",
+  "id": "context-length",
+  "how": "new"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "automated merger",
+  "type": "Method",
+  "quote": "an automated merger consolidates overlapping tools",
+  "id": "automated-merger",
+  "how": "new"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "correct merge decisions",
+  "type": "Metric",
+  "quote": "95.4% correct merge decisions",
+  "id": "correct-merge-decisions",
+  "how": "new"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "97.1% of MCP descriptions carry at least one quality issue",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "refusal rate",
+  "type": "Metric",
+  "quote": "refusal rate rose from 0.767 to 0.828 once retrieval could report absence",
+  "id": "refusal-rate",
+  "how": "new"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "failure contract",
+  "type": "Concept",
+  "quote": "treat the failure contract as the part of the pipeline the loop can trust",
+  "id": "failure-contract",
+  "how": "new"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "search tool",
+  "type": "Tool",
+  "quote": "Keep the long tail reachable behind a search tool",
+  "id": "tool-search-tool",
+  "how": "auto-merge string=1.00 cos=0.94"
+ },
+ {
+  "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+  "kind": "evergreen",
+  "surface": "loud error",
+  "type": "Concept",
+  "quote": "Surface a loud error on a dead or empty resolution",
+  "id": "loud-error",
+  "how": "new"
  },
  {
   "note": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
@@ -33360,7 +33468,7 @@
   "type": "Method",
   "quote": "CleanScore is a black-box audit of a public benchmark that needs only a correct-or-incorrect answer per form, not training data or weights.",
   "id": "cleanscore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
@@ -33369,7 +33477,7 @@
   "type": "Metric",
   "quote": "The public-form advantage Delta splits into exposure-related part tau and ordinary form gap b",
   "id": "public-form-advantage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
@@ -33378,7 +33486,7 @@
   "type": "Concept",
   "quote": "The public-form advantage Delta splits into exposure-related part tau and ordinary form gap b",
   "id": "ordinary-form-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
@@ -33387,7 +33495,7 @@
   "type": "Concept",
   "quote": "A never-public control bank plus a transport radius bounds ordinary form mismatch.",
   "id": "never-public-control-bank",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
@@ -33396,7 +33504,7 @@
   "type": "Concept",
   "quote": "A never-public control bank plus a transport radius bounds ordinary form mismatch.",
   "id": "transport-radius",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
@@ -33423,7 +33531,7 @@
   "type": "Method",
   "quote": "The registered claim rule flags far less than the primary interval.",
   "id": "registered-claim-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
@@ -33432,7 +33540,7 @@
   "type": "Metric",
   "quote": "The registered claim rule flags far less than the primary interval.",
   "id": "primary-interval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
@@ -68722,6 +68830,114 @@
   "quote": "generic auditing frameworks such as Codex and Claude Code",
   "id": "codex",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "John Young",
+  "type": "Person",
+  "quote": "Notes on: Where Just-in-Time Context Retrieval Silently Breaks — John Young",
+  "id": "john-young",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "runtime retrieval",
+  "type": "Concept",
+  "quote": "Runtime retrieval is slower than preloading and only as good as the tooling underneath",
+  "id": "runtime-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "preloading",
+  "type": "Concept",
+  "quote": "Runtime retrieval is slower than preloading and only as good as the tooling underneath",
+  "id": "preloading",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "JIT loop",
+  "type": "Concept",
+  "quote": "Every break in the JIT loop defaults to silent fabrication, not an error.",
+  "id": "jit-loop",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "silent fabrication",
+  "type": "Concept",
+  "quote": "Every break in the JIT loop defaults to silent fabrication, not an error.",
+  "id": "silent-fabrication",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "retrieval loop",
+  "type": "Concept",
+  "quote": "A retrieval loop without a stop rule is a budget fire.",
+  "id": "retrieval-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "stop rule",
+  "type": "Concept",
+  "quote": "A retrieval loop without a stop rule is a budget fire.",
+  "id": "stop-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "tool descriptions",
+  "type": "Concept",
+  "quote": "A 2025 study of MCP tool descriptions found 97.1% contain at least one quality issue",
+  "id": "tool-descriptions",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "augmented descriptions",
+  "type": "Method",
+  "quote": "augmented descriptions improved task success by 5.85 percentage points",
+  "id": "augmented-descriptions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "A 2025 study of MCP tool descriptions found 97.1% contain at least one quality issue",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "fallback path",
+  "type": "Concept",
+  "quote": "A single fallback path should cap, check for evidence, abstain honestly, and never re-inject the raw payload.",
+  "id": "fallback-path",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+  "kind": "source-note",
+  "surface": "raw payload",
+  "type": "Concept",
+  "quote": "A single fallback path should cap, check for evidence, abstain honestly, and never re-inject the raw payload.",
+  "id": "raw-payload",
+  "how": "new"
  },
  {
   "note": "notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model",

@@ -1,0 +1,46 @@
+{
+ "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1050,
+ "completion_tokens": 696,
+ "reasoning_tokens": 525,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.7,
+ "completion_tokens_all": 696,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports the retriever's result on BFCL."
+  },
+  {
+   "id": 1,
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "verdict": "supported",
+   "reason": "Quote states selection accuracy is lifted from 8.8% to 38.6%."
+  },
+  {
+   "id": 2,
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "measured_by",
+   "target": "context length",
+   "verdict": "supported",
+   "reason": "Quote reports average context length reduced from 32,563 to 469 tokens."
+  },
+  {
+   "id": 3,
+   "source": "automated merger",
+   "relation": "measured_by",
+   "target": "correct merge decisions",
+   "verdict": "supported",
+   "reason": "Quote reports 95.4% correct merge decisions as a metric."
+  }
+ ]
+}

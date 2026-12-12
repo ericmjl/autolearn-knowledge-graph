@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 995,
+ "completion_tokens": 1050,
+ "reasoning_tokens": 838,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.9,
+ "completion_tokens_all": 1050,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "runtime retrieval",
+   "relation": "contrasts_with",
+   "target": "preloading",
+   "verdict": "supported",
+   "reason": "Quote directly compares runtime retrieval as slower than preloading."
+  },
+  {
+   "id": 1,
+   "source": "silent fabrication",
+   "relation": "part_of",
+   "target": "JIT loop",
+   "verdict": "co_mention",
+   "reason": "Silent fabrication is a default outcome of JIT loop breaks, not a component."
+  },
+  {
+   "id": 2,
+   "source": "stop rule",
+   "relation": "part_of",
+   "target": "retrieval loop",
+   "verdict": "co_mention",
+   "reason": "Quote implies retrieval loop needs a stop rule but does not assert part_of."
+  },
+  {
+   "id": 3,
+   "source": "MCP",
+   "relation": "uses",
+   "target": "tool descriptions",
+   "verdict": "co_mention",
+   "reason": "Study of MCP tool descriptions; no assertion that MCP uses them."
+  },
+  {
+   "id": 4,
+   "source": "fallback path",
+   "relation": "contrasts_with",
+   "target": "raw payload",
+   "verdict": "supported",
+   "reason": "Fallback path is set against raw payload: never re-inject it."
+  }
+ ]
+}

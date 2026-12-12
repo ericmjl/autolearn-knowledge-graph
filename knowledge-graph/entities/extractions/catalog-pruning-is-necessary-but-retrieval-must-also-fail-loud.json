@@ -1,0 +1,120 @@
+{
+ "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "222cee14e4341d89",
+ "extracted_at": "2026-12-12T04:23:31-05:00",
+ "prompt_tokens": 1467,
+ "completion_tokens": 5127,
+ "reasoning_tokens": 4256,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.3,
+ "completion_tokens_all": 5127,
+ "entities": [
+  {
+   "name": "Catalog pruning",
+   "type": "Concept",
+   "quote": "Catalog pruning is necessary, but retrieval must also fail loud"
+  },
+  {
+   "name": "hybrid sparse-plus-dense retriever",
+   "type": "Method",
+   "quote": "a hybrid sparse-plus-dense retriever cuts average context length from 32,563 to 469 tokens on BFCL (98.6%)"
+  },
+  {
+   "name": "BFCL",
+   "type": "Dataset",
+   "quote": "cuts average context length from 32,563 to 469 tokens on BFCL (98.6%)"
+  },
+  {
+   "name": "selection accuracy",
+   "type": "Metric",
+   "quote": "while lifting selection accuracy 8.8% to 38.6%"
+  },
+  {
+   "name": "context length",
+   "type": "Metric",
+   "quote": "cuts average context length from 32,563 to 469 tokens"
+  },
+  {
+   "name": "automated merger",
+   "type": "Method",
+   "quote": "an automated merger consolidates overlapping tools"
+  },
+  {
+   "name": "correct merge decisions",
+   "type": "Metric",
+   "quote": "95.4% correct merge decisions"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "97.1% of MCP descriptions carry at least one quality issue"
+  },
+  {
+   "name": "refusal rate",
+   "type": "Metric",
+   "quote": "refusal rate rose from 0.767 to 0.828 once retrieval could report absence"
+  },
+  {
+   "name": "failure contract",
+   "type": "Concept",
+   "quote": "treat the failure contract as the part of the pipeline the loop can trust"
+  },
+  {
+   "name": "search tool",
+   "type": "Tool",
+   "quote": "Keep the long tail reachable behind a search tool"
+  },
+  {
+   "name": "loud error",
+   "type": "Concept",
+   "quote": "Surface a loud error on a dead or empty resolution"
+  }
+ ],
+ "relations": [
+  {
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "quote": "a hybrid sparse-plus-dense retriever cuts average context length from 32,563 to 469 tokens on BFCL (98.6%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports the retriever's result on BFCL."
+  },
+  {
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "measured_by",
+   "target": "selection accuracy",
+   "quote": "a hybrid sparse-plus-dense retriever cuts average context length from 32,563 to 469 tokens on BFCL (98.6%) while lifting selection accuracy 8.8% to 38.6%",
+   "verifier": "supported",
+   "verifier_reason": "Quote states selection accuracy is lifted from 8.8% to 38.6%."
+  },
+  {
+   "source": "hybrid sparse-plus-dense retriever",
+   "relation": "measured_by",
+   "target": "context length",
+   "quote": "a hybrid sparse-plus-dense retriever cuts average context length from 32,563 to 469 tokens on BFCL (98.6%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports average context length reduced from 32,563 to 469 tokens."
+  },
+  {
+   "source": "automated merger",
+   "relation": "measured_by",
+   "target": "correct merge decisions",
+   "quote": "an automated merger consolidates overlapping tools (82-95% call-level coverage, 80-96% capability coverage, 95.4% correct merge decisions)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 95.4% correct merge decisions as a metric."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
