@@ -678,6 +678,13 @@
   "publication": "arXiv",
   "date": "2026-04-16"
  },
+ "cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds": {
+  "title": "CleanScore: Black-Box Benchmark Audits with Negative Controls and Sensitivity Bounds",
+  "url": "https://arxiv.org/html/2609.22183",
+  "authors": "PAPER",
+  "publication": "arXiv",
+  "date": "2026-08-22"
+ },
  "closing-the-loop-production-drift-detection-for-llm-evals": {
   "title": "Closing the Loop: Production Drift Detection for LLM Evals",
   "url": "https://aitechconnect.in/tips/production-drift-detection-llm-evals",
