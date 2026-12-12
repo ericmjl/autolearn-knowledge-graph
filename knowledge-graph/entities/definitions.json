@@ -5983,6 +5983,22 @@
    "verdict": "supported",
    "verifier_reason": "Passage places ARC-AGI-3 in long-horizon game settings where task-specific harness evolution beats fixed-harness sequential refinement by roughly 80%."
   },
+  "arc-challenge": {
+   "evidence_quote": "A registered five-model audit of GSM8K and ARC-Challenge finds no exposure-consistent advantage.",
+   "generated_at": "2026-12-12T07:48:22-05:00",
+   "input_hash": "399f7a26f464dd7d",
+   "model": "inkling-2-mini",
+   "name": "ARC-Challenge",
+   "prompt_version": "d4",
+   "source_notes": [
+    "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+    "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds"
+   ],
+   "text": "ARC-Challenge is a benchmark of items audited in a registered five-model audit, with 200 sampled parents per benchmark and ARC scored from option log probabilities.",
+   "type": "Dataset",
+   "verdict": "supported",
+   "verifier_reason": "Passages state a registered five-model audit of GSM8K and ARC-Challenge, 200 sampled parents per benchmark, ARC scored from option log probabilities."
+  },
   "architectural-diversity": {
    "evidence_quote": "Only architectural diversity, meaning heterogeneous teams whose roles start from distinct priors, lowers c and escapes the hard ceiling.",
    "generated_at": "2026-12-08T10:26:48-05:00",
@@ -8811,6 +8827,22 @@
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
   },
+  "betting-e-process": {
+   "evidence_quote": "a betting e-process for anytime-valid inference",
+   "generated_at": "2026-12-12T07:49:12-05:00",
+   "input_hash": "fd47ea75bd8e9648",
+   "model": "inkling-2-mini",
+   "name": "Betting e-process",
+   "prompt_version": "d4",
+   "source_notes": [
+    "judge-reliability-not-raw-agreement-sets-the-release-bar",
+    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i"
+   ],
+   "text": "A betting e-process is a method for anytime-valid inference used in drift attribution alongside a fixed human-labeled anchor set.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as a betting e-process for anytime-valid inference used with a fixed human-labeled anchor set in drift attribution."
+  },
   "between-tier-agreement": {
    "evidence_quote": "between-tier agreement is wider than within-tier agreement",
    "generated_at": "2026-12-09T08:37:04-05:00",
@@ -8886,19 +8918,20 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "bias": {
-   "evidence_quote": "the corrected estimator reduces bias toward zero for six models",
-   "generated_at": "2026-12-05T04:25:35-05:00",
-   "input_hash": "d58de28087546743",
+   "evidence_quote": "Gate every release on a measured kappa and bias bar",
+   "generated_at": "2026-12-12T07:49:12-05:00",
+   "input_hash": "ce0ed004fb8ee454",
    "model": "inkling-2-mini",
    "name": "bias",
    "prompt_version": "d4",
    "source_notes": [
+    "judge-reliability-not-raw-agreement-sets-the-release-bar",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations"
    ],
-   "text": "Bias is the error tracked in LLM-as-a-judge evaluation estimators, where a corrected estimator reduces bias toward zero for six models.",
+   "text": "Bias is a measure tracked in release gates and reduced toward zero by corrected estimators.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passage frames bias as an error property of LLM-as-a-judge estimators, with a corrected estimator reducing it toward zero for six models."
+   "verifier_reason": "Passages mention a bias bar gating releases and corrected estimators reducing bias toward zero."
   },
   "bias-floor": {
    "evidence_quote": "a measured bias floor that stays below threshold",
@@ -13870,23 +13903,24 @@
    "verifier_reason": "Passages place Claude Opus 5 in routing/cost comparisons, HackBench localization, and overclaiming-propensity evaluation as a frontier model."
   },
   "claude-opus-5.5": {
-   "evidence_quote": "within 1.3 points of Claude Opus 5.5 at 0.884",
-   "generated_at": "2026-12-05T23:24:07-05:00",
-   "input_hash": "e58909f7e8ef06a5",
+   "evidence_quote": "ctxagent with Opus 5.5 matches Claude Code success at 34% lower cost",
+   "generated_at": "2026-12-12T07:45:44-05:00",
+   "input_hash": "a46b07d2574e4e1d",
    "model": "inkling-2-mini",
    "name": "Claude Opus 5.5",
    "prompt_version": "d4",
    "source_notes": [
     "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
+    "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
     "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
     "notes-on-llm-judge-model-frontier-small-or-decision-model-trueiq",
     "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
    ],
-   "text": "Claude Opus 5.5 is a frontier model used as a judge/evaluator, compared with tuned evaluators and cheaper judges on accuracy, recall and cost.",
+   "text": "Claude Opus 5.5 is a model used in evaluations and agent runs, compared on accuracy, cost, and context-management behavior.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a frontier judge/evaluator compared on accuracy, recall and cost with tuned evaluators and cheaper judges."
+   "verifier_reason": "Passages show it used in evaluations/agent runs, compared on accuracy, cost, and context-management behavior."
   },
   "claude-sonnet-3.7-4-4.5": {
    "evidence_quote": "eight frontier LLMs (Claude Sonnet 3.7/4/4.5, GPT-5, GPT-5.2, Qwen3-Coder-480B, Kimi-K2, Gemini-3-Pro) via OpenHands on SWE-bench Verified",
@@ -14793,9 +14827,9 @@
    "verifier_reason": "Passages directly define CodeShield as a fast, extensible online static analysis engine preventing coding agents from generating insecure or dangerous code."
   },
   "codex": {
-   "evidence_quote": "Codex abstracts across behavioral history",
-   "generated_at": "2026-12-07T13:19:29-05:00",
-   "input_hash": "9525ae4c9ec9d4ec",
+   "evidence_quote": "four role-typed harnesses (Codex, Gemini CLI, Qwen Code, Continue)",
+   "generated_at": "2026-12-12T07:45:44-05:00",
+   "input_hash": "7fcccf68cb0b2885",
    "model": "inkling-2-mini",
    "name": "Codex",
    "prompt_version": "d4",
@@ -14805,12 +14839,12 @@
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "independent-live-verification-beats-agent-self-grading",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
-    "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents"
+    "notes-on-ctxagent-self-controlled-context-management-of-llm-agents"
    ],
-   "text": "Codex is a coding-agent harness; it is role-typed, abstracts across behavioral history, and is compared with other harnesses on Terminal-Bench-2.",
+   "text": "Codex is a coding-agent harness used in benchmarks and evaluations, compared on success, cost, output tokens, and compaction behavior.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Codex as a role-typed harness, abstracting across behavioral history, and compared with other harnesses on Terminal-Bench-2."
+   "verifier_reason": "Passages show Codex as a coding-agent harness in benchmarks/evaluations, compared on success, cost, output tokens, and compaction behavior."
   },
   "codex-5.5": {
    "generated_at": "2026-12-05T15:37:35-05:00",
@@ -16169,20 +16203,21 @@
   },
   "concept-drift": {
    "evidence_quote": "concept drift is a change in the relationship between features and target",
-   "generated_at": "2026-12-11T16:47:43-05:00",
-   "input_hash": "c1ab71da07ee8c8a",
+   "generated_at": "2026-12-12T07:47:31-05:00",
+   "input_hash": "c2b56fabcb32996a",
    "model": "inkling-2-mini",
    "name": "Concept drift",
    "prompt_version": "d4",
    "source_notes": [
     "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
     "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+    "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
     "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it"
    ],
-   "text": "Concept drift is a change in the relationship between inputs and outputs, or between features and target, requiring monitoring of prediction outcomes against ground truth.",
+   "text": "Concept drift is a change in the relationship between features and target, or between inputs and outputs, and is treated as the dangerous kind of drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define concept drift as changed input-output/feature-target relationship, requiring monitoring of predictions against ground truth."
+   "verifier_reason": "Passages define concept drift as shifted feature-target/input-output relationship and call it the dangerous kind."
   },
   "conceptual-inquiry": {
    "evidence_quote": "conceptual inquiry (n=7) use AI for generation plus explanations or conceptual questions",
@@ -19276,19 +19311,20 @@
   },
   "coverage": {
    "evidence_quote": "calibrates LLM judges against human-labeled reference sets with precision, recall, and coverage",
-   "generated_at": "2026-12-05T04:20:54-05:00",
-   "input_hash": "2c73d3d1c15f0136",
+   "generated_at": "2026-12-12T07:47:31-05:00",
+   "input_hash": "7a17f890f801baab",
    "model": "inkling-2-mini",
    "name": "coverage",
    "prompt_version": "d4",
    "source_notes": [
+    "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
     "notes-on-how-to-build-agent-evals-from-traces",
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations"
    ],
-   "text": "Coverage is a metric used to score calibration and interval estimates, reported alongside precision and recall when calibrating LLM judges against human-labeled reference sets.",
+   "text": "Coverage is a metric used to score intervals and LLM-judge calibration against reference sets.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages report coverage alongside precision and recall for calibrating judges and as interval coverage near 95%."
+   "verifier_reason": "Passages use coverage for intervals and for calibrating LLM judges against reference sets."
   },
   "coverage-drift": {
    "evidence_quote": "coverage drift (fraction of the corpus past its staleness threshold)",
@@ -20084,6 +20120,22 @@
    "type": "Metric",
    "verdict": "no_evidence",
    "verifier_reason": "generator: passages do not say what the entity is"
+  },
+  "ctxagent": {
+   "evidence_quote": "ctxagent gives the model two tools (compact_context and curate_context) plus one short paragraph of guidance",
+   "generated_at": "2026-12-12T07:49:12-05:00",
+   "input_hash": "d32d424c687b3a23",
+   "model": "inkling-2-mini",
+   "name": "ctxagent",
+   "prompt_version": "d4",
+   "source_notes": [
+    "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+    "on-a-long-window-compaction-moves-into-the-model"
+   ],
+   "text": "ctxagent is a prompt-only context-management policy that gives the model compact_context and curate_context tools plus one short paragraph of guidance, with the engine appending a one-line review hint every 25 tool batches or after 20k new tokens without acting on it.",
+   "type": "Method",
+   "verdict": "supported",
+   "verifier_reason": "Passages state it is a prompt-only policy giving two context tools plus one paragraph of guidance, with a non-acted-on review hint."
   },
   "cuga": {
    "candidate": "CUGA is an open-weight agent whose pull requests run against regression splits of benchmarks.",
@@ -27244,24 +27296,24 @@
    "verifier_reason": "Passage describes the eval pyramid with fast deterministic tests at the bottom, online satisfaction at the top, and Layer 1 as exact-match/regex/schema unit tests per commit."
   },
   "eval-set": {
-   "evidence_quote": "The eval set is a drifting instrument, not ground truth.",
-   "generated_at": "2026-12-12T00:42:32-05:00",
-   "input_hash": "5bf8f3b6c15b33a6",
+   "evidence_quote": "An eval set is a frozen sample of a non-stationary distribution.",
+   "generated_at": "2026-12-12T07:45:44-05:00",
+   "input_hash": "114232512e6790e9",
    "model": "inkling-2-mini",
    "name": "eval set",
    "prompt_version": "d4",
    "source_notes": [
     "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
     "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+    "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
     "notes-on-monitoring-judge-drift",
     "notes-on-monitoring-rag-quality-in-production-rag-eval",
-    "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
-    "per-slice-mmd-turns-a-stale-set-trigger-into-a-sized-refresh"
+    "notes-on-naive-retries-are-quietly-wrecking-your-production-agent"
    ],
-   "text": "An eval set is a frozen set of cases used to score and gate model and judge behavior, which drifts as production traffic shifts and is refreshed from logs.",
+   "text": "An eval set is a frozen sample of a non-stationary distribution used to measure model and agent quality; it drifts as traffic shifts and is refreshed from logs and failure cases.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe the eval set as a frozen set of cases that ages as production traffic shifts, is refreshed from logs, and anchors offline scoring/gating."
+   "verifier_reason": "Passages define it as a frozen sample of a non-stationary distribution that drifts and is refreshed from logs and failure cases."
   },
   "eval-set-overfitting": {
    "evidence_quote": "every cycle of looking at failing cases and tuning the prompt leaks signal into the eval set, so its score trends upward while production quality stays flat",
@@ -35956,8 +36008,8 @@
   },
   "gpt-6.1-sol": {
    "evidence_quote": "the best LLM judge, GPT 6 Sol, reached 0.902",
-   "generated_at": "2026-12-05T23:24:07-05:00",
-   "input_hash": "93287c45e7081c76",
+   "generated_at": "2026-12-12T07:46:29-05:00",
+   "input_hash": "9afae7a2221712f1",
    "model": "inkling-2-mini",
    "name": "GPT-6.1 Sol",
    "prompt_version": "d4",
@@ -35965,12 +36017,13 @@
     "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
     "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
     "notes-on-should-the-model-decide-when-to-compact-its-context",
+    "on-a-long-window-compaction-moves-into-the-model",
     "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
    ],
-   "text": "GPT-6.1 Sol is a model used as an LLM judge and in model-driven compaction experiments.",
+   "text": "GPT-6.1 Sol is a model used as an LLM judge and in long-context compaction evaluations, improving sharply at tight budgets and reaching strong judge scores.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show it as an LLM judge (best LLM judge) and in model-driven compaction experiments."
+   "verifier_reason": "Passages show GPT-6.1 Sol as a model used in compaction evaluations and as an LLM judge, improving sharply at tight budgets and scoring strongly."
   },
   "gpt-family": {
    "generated_at": "2026-12-04T14:34:04-05:00",
@@ -36907,8 +36960,8 @@
   },
   "haiku": {
    "evidence_quote": "Small models (Haiku/Mini-class) cover formatting, classification and simple Q&A",
-   "generated_at": "2026-12-11T10:45:20-05:00",
-   "input_hash": "5e77155bcb1886c0",
+   "generated_at": "2026-12-12T07:45:44-05:00",
+   "input_hash": "581b8d76452bb154",
    "model": "inkling-2-mini",
    "name": "Haiku",
    "prompt_version": "d4",
@@ -36916,14 +36969,14 @@
     "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "notes-on-agent-harnesses-need-their-ebpf",
     "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+    "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
     "notes-on-how-we-used-agentic-ai-to-automate-fixes-for-flaky-tests",
-    "self-verifying-agents-need-fast-oracle-backed-loops-not-just-stronger-models",
-    "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows"
+    "on-a-long-window-compaction-moves-into-the-model"
    ],
-   "text": "Haiku is a small model used for cheap formatting, classification, simple Q&A and verifier subagents that poll reruns and filter noise; it carries a 0.25x effective-token multiplier.",
+   "text": "Haiku is a small model used for formatting, classification, simple Q&A, verification subagents, and long-horizon runs, compared on cost and success.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages identify Haiku as a small/cheap model for formatting, classification, simple Q&A and verifier subagents polling reruns, with a 0.25x multiplier."
+   "verifier_reason": "Passages show Haiku as a small model used for formatting, classification, Q&A, verification subagents, and long-horizon runs, compared on cost and success."
   },
   "haiku-4.5": {
    "evidence_quote": "Haiku 4.5 in the Claude ecosystem",
@@ -40166,18 +40219,19 @@
   },
   "hybrid-sparse-plus-dense-retriever": {
    "evidence_quote": "a hybrid sparse-plus-dense retriever passes only the top-k tools to the agent",
-   "generated_at": "2026-12-11T01:49:51-05:00",
-   "input_hash": "83b9536ac36d3703",
+   "generated_at": "2026-12-12T07:49:12-05:00",
+   "input_hash": "fa83d055bca5a882",
    "model": "inkling-2-mini",
    "name": "hybrid sparse-plus-dense retriever",
    "prompt_version": "d4",
    "source_notes": [
+    "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
     "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish"
    ],
-   "text": "A hybrid sparse-plus-dense retriever selects and passes only the top-k tools to the agent, cutting context length and improving selection accuracy.",
+   "text": "A hybrid sparse-plus-dense retriever is a retrieval method that passes only the top-k tools to the agent, cutting average context length and lifting selection accuracy.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passage says it passes only top-k tools, cuts context length, and raises selection accuracy."
+   "verifier_reason": "Passages state it passes only top-k tools to the agent, cutting context length and lifting selection accuracy."
   },
   "hybrid-store": {
    "evidence_quote": "a hybrid store, an append-only raw log plus a semantic summary that navigates it",
@@ -47690,19 +47744,20 @@
   },
   "long-context": {
    "evidence_quote": "Clip-context beats window and long context by breaking inertia, not by keeping more information.",
-   "generated_at": "2026-12-08T04:23:11-05:00",
-   "input_hash": "6031e10626256211",
+   "generated_at": "2026-12-12T07:47:31-05:00",
+   "input_hash": "d7e6a880d33701fa",
    "model": "inkling-2-mini",
    "name": "long context",
    "prompt_version": "d4",
    "source_notes": [
+    "clip-context-clears-the-habit-early-extraction-preserves-the-state",
     "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
     "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "Long context is a context-management approach that keeps more information in the input, but longer contexts exhibit stronger conversational inertia and score lower than clip-context.",
+   "text": "Long context is a context-management approach that keeps longer input histories; it is compared against sliding-window and clip-context management and scores lower on Qwen3-8B.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages contrast longer input contexts with stronger inertia and lower scores (54.4%) versus clip-context (68.9%)."
+   "verifier_reason": "Passages compare long context with sliding-window and clip-context, scoring 54.4% on Qwen3-8B."
   },
   "long-horizon-agentic-tasks": {
    "generated_at": "2026-12-05T09:32:22-05:00",
@@ -63810,9 +63865,9 @@
    "verifier_reason": "Passage places proxy routing in agent egress control and states it adds latency compounding across tool chains."
   },
   "psi": {
-   "evidence_quote": "PSI < 0.1 means no shift, 0.1-0.25 minor, and > 0.25 significant.",
-   "generated_at": "2026-12-11T16:47:43-05:00",
-   "input_hash": "02b09eedebd4aff7",
+   "evidence_quote": "PSI on key input features that flags golden-set coverage aging while scores still look flat",
+   "generated_at": "2026-12-12T07:46:29-05:00",
+   "input_hash": "8bc3371b5f6f15e6",
    "model": "inkling-2-mini",
    "name": "PSI",
    "prompt_version": "d4",
@@ -63820,12 +63875,14 @@
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
     "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
     "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+    "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+    "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
     "severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue"
    ],
-   "text": "PSI (Population Stability Index) is a metric for binned or categorical features that measures distribution shift, with 0.10-0.25 minor and above 0.25 significant.",
+   "text": "PSI is the Population Stability Index, a measure of shift in binned or categorical input features between current traffic and a reference set; it flags golden-set coverage aging and drift before scores drop.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages define PSI for binned/categorical features, measuring distribution shift, with 0.10-0.25 minor and >0.25 significant."
+   "verifier_reason": "Passages define PSI as Population Stability Index measuring shift in binned/categorical features between current traffic and reference, flagging coverage aging/drift before scores drop."
   },
   "public-agent-trajectories": {
    "evidence_quote": "public agent trajectories with 315,320 decoded reasoning blocks",
@@ -68122,8 +68179,8 @@
   },
   "release-gate": {
    "evidence_quote": "Release gates are binary with a red gate blocking the promote.",
-   "generated_at": "2026-12-12T04:49:01-05:00",
-   "input_hash": "e9955a620c541981",
+   "generated_at": "2026-12-12T07:46:29-05:00",
+   "input_hash": "45b2dcfa7d52cf1b",
    "model": "inkling-2-mini",
    "name": "Release gate",
    "prompt_version": "d4",
@@ -68131,14 +68188,14 @@
     "fresh-state-bound-receipts-gate-release-not-green-tests",
     "judge-reliability-not-raw-agreement-sets-the-release-bar",
     "notes-on-confidence-intervals-for-llm-eval-release-gates",
+    "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
     "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
-    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
-    "notes-on-llm-judge-groundedness-evaluation-calibration-protocol"
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
    ],
-   "text": "A release gate is a checkpoint that decides whether a change can be promoted, using evidence such as judge reliability, intervals and per-class metrics rather than a green badge or raw pass rate.",
+   "text": "A release gate is the decision point that decides whether a candidate can ship, checking evidence, judge reliability, eval-set freshness and predeclared checks before a promote; a red gate blocks the release.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a release gate as a checkpoint deciding promote/ship using judge reliability, intervals, per-class metrics, not raw pass rates."
+   "verifier_reason": "Passages describe release gate as binary decision point checking evidence, judge reliability, eval-set freshness and predeclared checks, with red gate blocking promote."
   },
   "release-rule": {
    "evidence_quote": "The release rule is registered before any number moves",
@@ -73506,19 +73563,20 @@
   },
   "self-preference-bias": {
    "evidence_quote": "Self-preference bias is driven by output familiarity (low perplexity)",
-   "generated_at": "2026-12-05T12:38:59-05:00",
-   "input_hash": "4173e547cf6fb857",
+   "generated_at": "2026-12-12T07:47:31-05:00",
+   "input_hash": "080fe2531b0db14c",
    "model": "inkling-2-mini",
    "name": "Self-Preference Bias",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
     "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges",
     "notes-on-self-preference-bias-in-llm-as-a-judge"
    ],
-   "text": "Self-Preference Bias is the systematic favoring of a judge's own outputs, driven by output familiarity (low perplexity).",
+   "text": "Self-Preference Bias is the systematic favoring of a judge's own outputs, driven by output familiarity and low perplexity.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state SPB is systematic favoring of a judge's own outputs, driven by output familiarity/low perplexity."
+   "verifier_reason": "Passages define SPB as systematic favoring of a judge's own outputs, driven by familiarity/low perplexity."
   },
   "self-preference-bias-in-llm-as-a-judge": {
    "evidence_quote": "introduce a quantitative metric for self-preference bias in LLM-as-a-judge evaluation and show that it is driven by output familiarity rather than identity",
@@ -74997,19 +75055,20 @@
   },
   "shadow-set": {
    "evidence_quote": "A shadow set is rebuilt from recent production traffic.",
-   "generated_at": "2026-12-07T18:20:01-05:00",
-   "input_hash": "6ad90c1fd73d730c",
+   "generated_at": "2026-12-12T07:48:22-05:00",
+   "input_hash": "508c4affae33f776",
    "model": "inkling-2-mini",
    "name": "Shadow set",
    "prompt_version": "d4",
    "source_notes": [
     "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
-    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co"
+    "notes-on-your-gold-eval-set-has-drifted-and-its-pass-rate-is-the-reason-you-can-t-see-it-tianpan-co",
+    "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest"
    ],
-   "text": "A shadow set is a set rebuilt from recent production traffic, constructed from a stratified sample on a continuous or near-continuous cadence, that surfaces drift the gold dashboard cannot see and is not a gate.",
+   "text": "A shadow set is a set rebuilt from recent production traffic, constructed from a stratified sample on a continuous or near-continuous cadence with fresh items every cycle and items aging out once they pass the cycle window. It is not a gate; it disagrees with the gold set to surface drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is rebuilt from recent production traffic as a stratified sample on continuous/near-continuous cadence, surfaces drift the gold dashboard cannot see, and is not a gate."
+   "verifier_reason": "Passages state it is rebuilt from recent production traffic, stratified on continuous/near-continuous cadence, fresh items each cycle, aging out, non-gate, disagrees with gold set to surface drift."
   },
   "shannon-diversity-index": {
    "evidence_quote": "Shannon diversity index showed vocabulary diversity collapsing 23-43% and sentiment 12-60%",
@@ -76764,20 +76823,20 @@
    "verifier_reason": "Passages directly state it keeps responses real-time/running while headroom remains, but loses immediate access to old turns."
   },
   "sliding-windows": {
-   "evidence_quote": "against 64.9% for sliding windows",
-   "generated_at": "2026-12-08T04:23:11-05:00",
-   "input_hash": "031407b07bb77fc2",
+   "generated_at": "2026-12-12T07:48:22-05:00",
+   "input_hash": "d3c89b412473d9e6",
    "model": "inkling-2-mini",
    "name": "sliding windows",
    "prompt_version": "d4",
    "source_notes": [
+    "clip-context-clears-the-habit-early-extraction-preserves-the-state",
     "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
     "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "Sliding windows are a context-management method that retains a window of history; on Qwen3-8B they reach 64.9% average across eight environments, below clip-context.",
+   "text": "",
    "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passages report sliding windows at 64.9% average on Qwen3-8B across eight environments, below clip-context's 68.9%."
+   "verdict": "no_evidence",
+   "verifier_reason": "generator: passages do not say what the entity is"
   },
   "slightly-better-model": {
    "generated_at": "2026-12-04T21:42:44-05:00",
@@ -80905,23 +80964,25 @@
    "verifier_reason": "Passages state it is a coding-agent benchmark whose non-Python containers retained Git history beyond the base commit, enabling repair-commit lookup and patch copying."
   },
   "swe-bench-pro": {
+   "candidate": "SWE-bench Pro is a software-engineering benchmark of tasks used to evaluate coding agents and to measure whether scores reflect solving or answer retrieval.",
    "evidence_quote": "On SWE-bench Pro, 63% of successful Opus 4.8 Max resolutions retrieved the fix rather than derived it",
-   "generated_at": "2026-12-12T05:47:01-05:00",
-   "input_hash": "c4d4a04e2b62cfe4",
+   "generated_at": "2026-12-12T07:46:29-05:00",
+   "input_hash": "148fd791f46995c3",
    "model": "inkling-2-mini",
    "name": "SWE-bench Pro",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
     "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
     "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
     "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",
     "notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution",
     "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
    ],
-   "text": "SWE-bench Pro is a benchmark of software-engineering tasks used to measure coding-agent performance and whether successful resolutions derive fixes or retrieve them.",
+   "text": "",
    "type": "Dataset",
-   "verdict": "supported",
-   "verifier_reason": "Passages treat it as a software-engineering benchmark used to measure coding-agent performance and whether resolutions derive fixes or retrieve them."
+   "verdict": "rule_rejected",
+   "verifier_reason": "rule: calls it 'coding agent', which the passages do not say; verifier: Passages present SWE-bench Pro as a benchmark of tasks for coding agents, used to assess whether scores reflect solving versus answer retrieval."
   },
   "swe-bench-pro-v2": {
    "evidence_quote": "On SWE-Bench Pro V2 certification tasks",
@@ -82431,20 +82492,21 @@
    "verifier_reason": "Passages describe Terminal-Bench 2.0/2.1 as a benchmark measuring agent success and pass rates on terminal tasks."
   },
   "terminal-bench-4.0": {
-   "evidence_quote": "41 of 65 Terminal Bench 4.0 tasks scored on unstated requirements",
-   "generated_at": "2026-12-05T19:29:27-05:00",
-   "input_hash": "6b4b155fd37724d6",
+   "evidence_quote": "Reviewers found 41 of 65 Terminal Bench 4.0 tasks graded on unstated requirements",
+   "generated_at": "2026-12-12T07:48:22-05:00",
+   "input_hash": "436fe358d631b8f5",
    "model": "inkling-2-mini",
    "name": "Terminal Bench 4.0",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
     "notes-on-how-public-evals-work-and-fail-and-what-should-change",
     "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits"
    ],
-   "text": "Terminal Bench 4.0 is a public benchmark/eval with tasks that are graded.",
+   "text": "Terminal Bench 4.0 is a benchmark of tasks used in agentic coding sessions and public evals. Reviewers found 41 of its 65 tasks graded on unstated requirements.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe Terminal Bench 4.0 as a public eval/benchmark whose tasks are graded (some on unstated requirements)."
+   "verifier_reason": "Passages place Terminal-Bench 4.0 tasks in agentic coding sessions and public evals, and report 41 of 65 tasks graded on unstated requirements."
   },
   "terminal-bench-science": {
    "evidence_quote": "An unstated tie-break in Terminal Bench Science",
@@ -91120,5 +91182,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-12T05:49:56-05:00"
+ "updated_at": "2026-12-12T07:49:58-05:00"
 }

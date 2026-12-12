@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 964,
+ "completion_tokens": 778,
+ "reasoning_tokens": 604,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.9,
+ "completion_tokens_all": 778,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Seasonal drift",
+   "relation": "contrasts_with",
+   "target": "Concept drift",
+   "verdict": "supported",
+   "reason": "Quote contrasts expected/predictable seasonal drift with dangerous concept drift."
+  },
+  {
+   "id": 1,
+   "source": "Eval set",
+   "relation": "measured_by",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "PSI is computed between current traffic and the eval set as the tripwire."
+  },
+  {
+   "id": 2,
+   "source": "Traffic-distribution dashboard",
+   "relation": "uses",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "Dashboard includes a single PSI number as one of its three panels."
+  },
+  {
+   "id": 3,
+   "source": "Release gate",
+   "relation": "depends_on",
+   "target": "Eval set",
+   "verdict": "supported",
+   "reason": "Release gate tightens when the eval set is stale, tying it to eval set state."
+  }
+ ]
+}

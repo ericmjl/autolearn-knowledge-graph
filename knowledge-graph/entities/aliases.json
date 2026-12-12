@@ -37432,6 +37432,36 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "seasonal-drift": {
+   "name": "Seasonal drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traffic-distribution-dashboard": {
+   "name": "Traffic-distribution dashboard",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-shadow-eval": {
+   "name": "weekly shadow eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-gate": {
+   "name": "stale gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-calendar": {
+   "name": "fixed calendar",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -54707,6 +54737,36 @@
    "string": 0.774,
    "cosine": 0.766,
    "note": "on-a-long-window-compaction-moves-into-the-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Seasonal drift",
+   "b": "separable drift",
+   "b_id": "separable-drift",
+   "string": 0.759,
+   "cosine": 0.768,
+   "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weekly shadow eval",
+   "b": "shadow eval",
+   "b_id": "shadow-eval",
+   "string": 0.759,
+   "cosine": 0.922,
+   "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stale gate",
+   "b": "stable cases",
+   "b_id": "stable-cases",
+   "string": 0.762,
+   "cosine": 0.545,
+   "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

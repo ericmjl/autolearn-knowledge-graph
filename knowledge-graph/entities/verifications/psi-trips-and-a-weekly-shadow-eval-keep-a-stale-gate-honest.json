@@ -1,0 +1,46 @@
+{
+ "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 957,
+ "completion_tokens": 550,
+ "reasoning_tokens": 387,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.9,
+ "completion_tokens_all": 550,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "weekly shadow eval",
+   "relation": "contrasts_with",
+   "target": "fixed calendar",
+   "verdict": "supported",
+   "reason": "Quote sets weekly shadow eval against \"not a fixed calendar\"."
+  },
+  {
+   "id": 1,
+   "source": "stale gate",
+   "relation": "uses",
+   "target": "PSI",
+   "verdict": "supported",
+   "reason": "PSI trips are used to keep the stale gate honest."
+  },
+  {
+   "id": 2,
+   "source": "stale gate",
+   "relation": "uses",
+   "target": "weekly shadow eval",
+   "verdict": "supported",
+   "reason": "Weekly shadow eval is used to keep the stale gate honest."
+  },
+  {
+   "id": 3,
+   "source": "shadow set",
+   "relation": "contrasts_with",
+   "target": "gold set",
+   "verdict": "supported",
+   "reason": "Shadow set disagrees with gold set to surface drift."
+  }
+ ]
+}

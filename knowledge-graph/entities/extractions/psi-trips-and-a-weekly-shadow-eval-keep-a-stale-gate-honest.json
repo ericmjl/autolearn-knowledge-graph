@@ -1,0 +1,104 @@
+{
+ "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "28bf22f1dd8a9900",
+ "extracted_at": "2026-12-12T07:20:29-05:00",
+ "prompt_tokens": 1494,
+ "completion_tokens": 4156,
+ "reasoning_tokens": 3558,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 138.0,
+ "completion_tokens_all": 4156,
+ "entities": [
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "PSI below 0.1 means no meaningful change"
+  },
+  {
+   "name": "weekly shadow eval",
+   "type": "Method",
+   "quote": "PSI trips and a weekly shadow eval keep a stale gate honest"
+  },
+  {
+   "name": "traffic-distribution dashboard",
+   "type": "Tool",
+   "quote": "the honest fix is a traffic-distribution dashboard, a PSI tripwire and a weekly shadow eval, not a fixed calendar."
+  },
+  {
+   "name": "gold set",
+   "type": "Dataset",
+   "quote": "an 800-row gold set built six months earlier had nothing to say about either."
+  },
+  {
+   "name": "stale gate",
+   "type": "Concept",
+   "quote": "PSI trips and a weekly shadow eval keep a stale gate honest"
+  },
+  {
+   "name": "fixed calendar",
+   "type": "Concept",
+   "quote": "not a fixed calendar"
+  },
+  {
+   "name": "shadow set",
+   "type": "Dataset",
+   "quote": "the shadow set stays a non-gate: it disagrees with the gold set to surface drift."
+  },
+  {
+   "name": "Tianpan",
+   "type": "Organization",
+   "quote": "In the Tianpan source, a fintech support assistant dropped three points"
+  }
+ ],
+ "relations": [
+  {
+   "source": "weekly shadow eval",
+   "relation": "contrasts_with",
+   "target": "fixed calendar",
+   "quote": "the honest fix is a traffic-distribution dashboard, a PSI tripwire and a weekly shadow eval, not a fixed calendar.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets weekly shadow eval against \"not a fixed calendar\"."
+  },
+  {
+   "source": "stale gate",
+   "relation": "uses",
+   "target": "weekly shadow eval",
+   "quote": "PSI trips and a weekly shadow eval keep a stale gate honest",
+   "verifier": "supported",
+   "verifier_reason": "Weekly shadow eval is used to keep the stale gate honest.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "shadow set",
+   "relation": "contrasts_with",
+   "target": "gold set",
+   "quote": "the shadow set stays a non-gate: it disagrees with the gold set to surface drift.",
+   "verifier": "supported",
+   "verifier_reason": "Shadow set disagrees with gold set to surface drift."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "stale gate",
+   "relation": "uses",
+   "target": "PSI",
+   "quote": "PSI trips and a weekly shadow eval keep a stale gate honest",
+   "verifier": "supported",
+   "verifier_reason": "PSI trips are used to keep the stale gate honest.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

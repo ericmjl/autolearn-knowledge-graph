@@ -35511,7 +35511,7 @@
   "type": "Method",
   "quote": "ctxagent gives the model two tools (compact_context and curate_context) plus one short paragraph of guidance",
   "id": "ctxagent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
@@ -35520,7 +35520,7 @@
   "type": "Tool",
   "quote": "two context tools (compact_context for task boundaries, curate_context for smaller clutter)",
   "id": "compact_context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
@@ -35529,7 +35529,7 @@
   "type": "Tool",
   "quote": "two context tools (compact_context for task boundaries, curate_context for smaller clutter)",
   "id": "curate_context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
@@ -35547,7 +35547,7 @@
   "type": "Tool",
   "quote": "Sol writes 2.4x the output tokens of Codex per session, which eats the cost win.",
   "id": "sol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
@@ -35574,7 +35574,7 @@
   "type": "Dataset",
   "quote": "sessions of 35-212 turns that interleave coding exercises, SciCode problems, SWE-bench Pro and Terminal-Bench 4.0 tasks",
   "id": "scicode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
@@ -38563,6 +38563,60 @@
   "quote": "feature drift changes the embedding or chunking features",
   "id": "feature-drift",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+  "kind": "source-note",
+  "surface": "Eval set",
+  "type": "Concept",
+  "quote": "An eval set is a frozen sample of a non-stationary distribution.",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+  "kind": "source-note",
+  "surface": "Seasonal drift",
+  "type": "Concept",
+  "quote": "Seasonal drift is expected and predictable; concept drift is the dangerous kind.",
+  "id": "seasonal-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+  "kind": "source-note",
+  "surface": "Concept drift",
+  "type": "Concept",
+  "quote": "Seasonal drift is expected and predictable; concept drift is the dangerous kind.",
+  "id": "concept-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+  "kind": "source-note",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "PSI between current traffic and the eval set is the tripwire.",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+  "kind": "source-note",
+  "surface": "Release gate",
+  "type": "Concept",
+  "quote": "The release gate tightens when the eval set is stale.",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+  "kind": "source-note",
+  "surface": "Traffic-distribution dashboard",
+  "type": "Tool",
+  "quote": "A traffic-distribution dashboard complements the quality dashboard.",
+  "id": "traffic-distribution-dashboard",
+  "how": "new"
  },
  {
   "note": "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust",
@@ -72195,7 +72249,7 @@
   "type": "Tool",
   "quote": "Opus 5.5 matches Claude Code success at 34% lower cost than its explicit 200k-window configuration and 49% lower than its default",
   "id": "opus-5.5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "on-a-long-window-compaction-moves-into-the-model",
@@ -72231,7 +72285,7 @@
   "type": "Concept",
   "quote": "Cache invalidation is the hidden cost: every rewrite invalidates the prefix from the cut",
   "id": "cache-invalidation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "on-a-long-window-compaction-moves-into-the-model",
@@ -72240,7 +72294,7 @@
   "type": "Method",
   "quote": "The mechanism from the sampled compaction evergreen is a trained trigger plus selective span compression at 32K",
   "id": "selective-span-compression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "on-a-long-window-compaction-moves-into-the-model",
@@ -72249,7 +72303,7 @@
   "type": "Method",
   "quote": "keep a threshold harness as backstop",
   "id": "threshold-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "on-a-long-window-compaction-moves-into-the-model",
@@ -72258,7 +72312,7 @@
   "type": "Method",
   "quote": "the self-managed arm writes one 1-2k-token hand-off per task boundary instead",
   "id": "self-managed-arm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "on-a-long-window-compaction-moves-into-the-model",
@@ -72267,7 +72321,7 @@
   "type": "Concept",
   "quote": "A 200k window still cuts at 145-168k and re-sends the whole prefix on every request",
   "id": "200k-window",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
@@ -76218,6 +76272,78 @@
   "type": "Organization",
   "quote": "all three providers (Anthropic, OpenAI, Google) shipped mitigations before publication",
   "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+  "kind": "evergreen",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "PSI below 0.1 means no meaningful change",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+  "kind": "evergreen",
+  "surface": "weekly shadow eval",
+  "type": "Method",
+  "quote": "PSI trips and a weekly shadow eval keep a stale gate honest",
+  "id": "weekly-shadow-eval",
+  "how": "new"
+ },
+ {
+  "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+  "kind": "evergreen",
+  "surface": "traffic-distribution dashboard",
+  "type": "Tool",
+  "quote": "the honest fix is a traffic-distribution dashboard, a PSI tripwire and a weekly shadow eval, not a fixed calendar.",
+  "id": "traffic-distribution-dashboard",
+  "how": "alias"
+ },
+ {
+  "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+  "kind": "evergreen",
+  "surface": "gold set",
+  "type": "Dataset",
+  "quote": "an 800-row gold set built six months earlier had nothing to say about either.",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+  "kind": "evergreen",
+  "surface": "stale gate",
+  "type": "Concept",
+  "quote": "PSI trips and a weekly shadow eval keep a stale gate honest",
+  "id": "stale-gate",
+  "how": "new"
+ },
+ {
+  "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+  "kind": "evergreen",
+  "surface": "fixed calendar",
+  "type": "Concept",
+  "quote": "not a fixed calendar",
+  "id": "fixed-calendar",
+  "how": "new"
+ },
+ {
+  "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+  "kind": "evergreen",
+  "surface": "shadow set",
+  "type": "Dataset",
+  "quote": "the shadow set stays a non-gate: it disagrees with the gold set to surface drift.",
+  "id": "shadow-set",
+  "how": "alias"
+ },
+ {
+  "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+  "kind": "evergreen",
+  "surface": "Tianpan",
+  "type": "Organization",
+  "quote": "In the Tianpan source, a fintech support assistant dropped three points",
+  "id": "tianpan",
   "how": "alias"
  },
  {
