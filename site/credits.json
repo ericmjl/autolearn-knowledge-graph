@@ -958,6 +958,13 @@
   "publication": "OpenAI",
   "date": "2026-09-30"
  },
+ "do-coding-agents-make-developers-faster-the-trials-metaroles": {
+  "title": "Do Coding Agents Make Developers Faster? The Trials | MetaRoles",
+  "url": "https://metaroles.ai/posts/coding-agents-developer-productivity",
+  "authors": "",
+  "publication": "MetaRoles",
+  "date": "2026-10-13"
+ },
  "do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in": {
   "title": "Do Synthetic Trajectories Reflect Real Reward Hacking? A Systematic Study on Monitoring In-the-Wild Hacking in Code Generation",
   "url": "https://arxiv.org/html/2604.23488v1",
