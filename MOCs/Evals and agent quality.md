@@ -211,6 +211,7 @@
 - [[notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere|Adversarial verification when AI reviewers share blind spots · Latere]]
 - [[notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub|Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub]]
 - [[notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar|Benchmark Leakage and Contamination Checks | Dipankar Sarkar]]
+- [[notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing|A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.]]
 
 ## Notes
 
@@ -444,6 +445,7 @@
 - [[risk-graded-retention-keeps-agent-traces-useful-at-production-scale|Risk-graded retention keeps agent traces useful at production scale]]
 - [[contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness|Contamination audits bound a conclusion's robustness, never the benchmark's cleanliness]]
 - [[long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript|Long context blinds the classifier, so production measurement must chunk the transcript]]
+- [[a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration|A weekly meta-evaluation gate with rotated different-family judges keeps calibration honest]]
 
 ## Open questions
 

@@ -27368,6 +27368,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript.md"
+    },
+    {
+      "id": "raw-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+      "type": "RawArticle",
+      "label": "A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.",
+      "title": "A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.",
+      "url": "https://dev.to/gabrielanhaia/a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing-up-16b0",
+      "hash_sha256": "0fdaa2f4664a5aaf",
+      "fetched_at": "2026-12-12T22:03:12Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing.md",
+      "created_at": "2026-12-12T22:20:03Z"
+    },
+    {
+      "id": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+      "type": "SourceNote",
+      "label": "Notes on: A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.",
+      "title": "Notes on: A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.",
+      "raw": "a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+      "url": "https://dev.to/gabrielanhaia/a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing-up-16b0",
+      "created_at": "2026-12-12T22:04:27Z",
+      "updated_at": "2026-12-12T22:04:27Z",
+      "path": "source-notes/notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing.md"
+    },
+    {
+      "id": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+      "type": "EvergreenNote",
+      "label": "A weekly meta-evaluation gate with rotated different-family judges keeps calibration honest",
+      "title": "A weekly meta-evaluation gate with rotated different-family judges keeps calibration honest",
+      "slug": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+      "inputs": [
+        "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+        "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest"
+      ],
+      "provenance_urls": [
+        "https://dev.to/gabrielanhaia/a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing-up-16b0",
+        "https://selfship.ai/blog/llm-as-a-judge/",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-12T22:16:10Z",
+      "updated_at": "2026-12-12T22:16:10Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration.md"
     }
   ],
   "edges": [
@@ -41017,6 +41067,223 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evaluation-readiness-checklist",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-probes-in-production",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-retrieval-augmented-generation-with-conflicting-evidence",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "agent-traces",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+      "target": "long-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -41040,6 +41307,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center",
       "target": "raw-a-practitioner-s-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock-aws-builder-center"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+      "target": "raw-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing"
     },
     {
       "type": "SUMMARIZES",
@@ -43968,6 +44240,16 @@
       "target": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
       "why": "A builds on B\u2019s trigger-based re-audit idea by adding a pre-registered release rule, frozen set, paired re-test, and triage thresholds.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+      "target": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+      "target": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest"
     },
     {
       "type": "SYNTHESIZES",
@@ -50253,223 +50535,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-evaluation-readiness-checklist",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-detecting-safety-violations-across-many-agent-traces",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-mitigating-conversational-inertia-in-multi-turn-agents",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-probe-monitors-reading-activations-not-the-scratchpad",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-probes-in-production",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-retrieval-augmented-generation-with-conflicting-evidence",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-coding-agent-shouldn-t-grade-its-own-homework",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "contribution-attribution-turns-multi-agent-traces-into-a-work-ledger",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
-      "target": "agent-trajectories",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
-      "target": "agent-traces",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
-      "target": "long-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
