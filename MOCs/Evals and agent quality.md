@@ -202,6 +202,7 @@
 - [[notes-on-the-llm-test-pyramid-testenigma|The LLM Test Pyramid | TestEnigma]]
 - [[notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression|LLM-as-a-Judge Drift: How to Tell It From a Real Regression]]
 - [[notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick|LLM-as-a-Judge Calibration for Code Evaluation | Datrick]]
+- [[notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow|Integrating Evaluation into AI Workflows: 2026 Guide | MLflow]]
 
 ## Notes
 
@@ -425,6 +426,7 @@
 - [[an-unattributed-judge-score-change-stays-out-of-the-release-decision|An unattributed judge score change stays out of the release decision]]
 - [[production-misalignment-is-a-count-not-a-rate|Production misalignment is a count, not a rate]]
 - [[judge-re-validation-runs-on-the-full-configuration-not-just-the-model|Judge re-validation runs on the full configuration, not just the model]]
+- [[scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias|Scheduled re-calibration fixes error-rate bias, not authorship bias]]
 
 ## Open questions
 

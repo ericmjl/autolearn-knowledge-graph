@@ -26152,6 +26152,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-re-validation-runs-on-the-full-configuration-not-just-the-model.md"
+    },
+    {
+      "id": "raw-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+      "type": "RawArticle",
+      "label": "Integrating Evaluation into AI Workflows: 2026 Guide | MLflow",
+      "title": "Integrating Evaluation into AI Workflows: 2026 Guide | MLflow",
+      "url": "https://mlflow.org/articles/integrating-evaluation-into-ai-workflows-2026-guide/",
+      "hash_sha256": "3196bec31d487df6",
+      "fetched_at": "2026-12-12T02:02:40Z",
+      "fetch_status": "ok",
+      "domain": "mlflow.org",
+      "path": "raw/integrating-evaluation-into-ai-workflows-2026-guide-mlflow.md",
+      "created_at": "2026-12-12T02:17:28Z"
+    },
+    {
+      "id": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+      "type": "SourceNote",
+      "label": "Notes on: Integrating Evaluation into AI Workflows: 2026 Guide | MLflow",
+      "title": "Notes on: Integrating Evaluation into AI Workflows: 2026 Guide | MLflow",
+      "raw": "integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+      "url": "https://mlflow.org/articles/integrating-evaluation-into-ai-workflows-2026-guide/",
+      "created_at": "2026-12-12T02:03:34Z",
+      "updated_at": "2026-12-12T02:03:34Z",
+      "path": "source-notes/notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow.md"
+    },
+    {
+      "id": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+      "type": "EvergreenNote",
+      "label": "Scheduled re-calibration fixes error-rate bias, not authorship bias",
+      "title": "Scheduled re-calibration fixes error-rate bias, not authorship bias",
+      "slug": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+      "inputs": [
+        "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+        "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
+      ],
+      "provenance_urls": [
+        "https://mlflow.org/articles/integrating-evaluation-into-ai-workflows-2026-guide/",
+        "https://arxiv.org/html/2511.21140",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-12T02:13:54Z",
+      "updated_at": "2026-12-12T02:13:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias.md"
     }
   ],
   "edges": [
@@ -38947,6 +38996,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -39980,6 +40036,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-inspect-cyber",
       "target": "raw-inspect-cyber"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+      "target": "raw-integrating-evaluation-into-ai-workflows-2026-guide-mlflow"
     },
     {
       "type": "SUMMARIZES",
@@ -46415,6 +46476,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+      "target": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+      "target": "statistical-calibration-corrects-error-rate-bias-but-not-authorship-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
       "target": "notes-on-harness-affects-cost-more-than-correctness"
     },
@@ -47871,8 +47942,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
-      "target": "agent-harness",
+      "source": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+      "target": "judge-reliability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
