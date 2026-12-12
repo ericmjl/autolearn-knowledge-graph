@@ -97,6 +97,7 @@
 - [[an-mcp-gateway-must-be-more-reliable-than-the-servers-it-fronts|An MCP gateway must be more reliable than the servers it fronts]]
 - [[compaction-re-derives-state-at-every-window-boundary|Compaction re-derives state at every window boundary]]
 - [[merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish|Merging overlapping tools and filtering to top-k beats description polish]]
+- [[clip-context-clears-the-habit-early-extraction-preserves-the-state|Clip-context clears the habit; early extraction preserves the state]]
 
 ## Open questions
 

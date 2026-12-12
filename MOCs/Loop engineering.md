@@ -129,6 +129,7 @@
 - [[notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes|How to build fast, efficient monitors for AI models using probes]]
 - [[notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly|Drift Detection — Covariate Drift Cost a Fraud Model Dearly]]
 - [[notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group|What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group]]
+- [[notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks|MiMo Code: Scaling Coding Agents to Long-Horizon Tasks]]
 
 ## Notes
 

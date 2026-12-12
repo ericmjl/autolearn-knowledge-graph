@@ -26420,6 +26420,92 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-reliability-not-raw-agreement-sets-the-release-bar.md"
+    },
+    {
+      "id": "main-agent",
+      "type": "Concept",
+      "label": "Main Agent",
+      "created_at": "2026-12-12T07:20:40.555007Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "append-only-delegation-records-make-the-full-agent-chain-auditable",
+        "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
+        "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+        "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+        "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+        "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+        "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+        "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+        "subagent-reports-are-auditable-only-against-the-transcript"
+      ]
+    },
+    {
+      "id": "source-tool",
+      "type": "Concept",
+      "label": "Source Tool",
+      "created_at": "2026-12-12T07:20:40.555007Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-before-the-tool-call-deterministic-pre-action-authorization-for-autonomous-ai-agents",
+        "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+        "notes-on-introducing-advanced-tool-use-for-claude",
+        "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+        "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+        "notes-on-token-level-truth-real-time-hallucination-detection-for-production-llms",
+        "notes-on-tool-search-openai-api",
+        "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow"
+      ]
+    },
+    {
+      "id": "raw-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "type": "RawArticle",
+      "label": "MiMo Code: Scaling Coding Agents to Long-Horizon Tasks",
+      "title": "MiMo Code: Scaling Coding Agents to Long-Horizon Tasks",
+      "url": "https://mimo.xiaomi.com/blog/mimo-code-long-horizon",
+      "hash_sha256": "6b48b607bb11ec98",
+      "fetched_at": "2026-12-12T07:03:20Z",
+      "fetch_status": "ok",
+      "domain": "mimo.xiaomi.com",
+      "path": "raw/mimo-code-scaling-coding-agents-to-long-horizon-tasks.md",
+      "created_at": "2026-12-12T07:20:40Z"
+    },
+    {
+      "id": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "type": "SourceNote",
+      "label": "Notes on: MiMo Code: Scaling Coding Agents to Long-Horizon Tasks",
+      "title": "Notes on: MiMo Code: Scaling Coding Agents to Long-Horizon Tasks",
+      "raw": "mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "url": "https://mimo.xiaomi.com/blog/mimo-code-long-horizon",
+      "created_at": "2026-12-12T07:04:25Z",
+      "updated_at": "2026-12-12T07:04:25Z",
+      "path": "source-notes/notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks.md"
+    },
+    {
+      "id": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "type": "EvergreenNote",
+      "label": "Clip-context clears the habit; early extraction preserves the state",
+      "title": "Clip-context clears the habit; early extraction preserves the state",
+      "slug": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "inputs": [
+        "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+        "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
+      ],
+      "provenance_urls": [
+        "https://mimo.xiaomi.com/blog/mimo-code-long-horizon",
+        "https://arxiv.org/html/2602.03664v2",
+        "https://www.trychroma.com/research/context-rot",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-12T07:17:00Z",
+      "updated_at": "2026-12-12T07:17:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/clip-context-clears-the-habit-early-extraction-preserves-the-state.md"
     }
   ],
   "edges": [
@@ -39341,6 +39427,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "judge-reliability-not-raw-agreement-sets-the-release-bar",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40669,6 +40769,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
       "target": "raw-meta-harness-end-to-end-optimization-of-model-harnesses"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "raw-mimo-code-scaling-coding-agents-to-long-horizon-tasks"
     },
     {
       "type": "SUMMARIZES",
@@ -43154,6 +43259,16 @@
       "target": "context-signals-outrank-context-size",
       "why": "Note A builds on Note B's signal-over-size claim and adds concrete mechanisms, division of labor, and tuning details.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents"
     },
     {
       "type": "SYNTHESIZES",
@@ -48340,15 +48455,120 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
-      "target": "judge-reliability",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "main-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "judge-reliability-not-raw-agreement-sets-the-release-bar",
-      "target": "judge-reliability",
+      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "append-only-delegation-records-make-the-full-agent-chain-auditable",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-reports-are-auditable-only-against-the-transcript",
+      "target": "main-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
