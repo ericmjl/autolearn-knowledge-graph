@@ -83,6 +83,13 @@
   "publication": "ericmjl.github.io",
   "date": "2026-10-14"
  },
+ "agent-context-compaction-cost-measure-summary-drift-before-tokens-saved": {
+  "title": "Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved",
+  "url": "https://ai-cost-estimator.com/blog/agent-context-compaction-summary-drift-cost-guide",
+  "authors": "Eric Bush",
+  "publication": "AI Cost Estimator",
+  "date": "2026-08-27"
+ },
  "agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended": {
   "title": "Agent Drift: Quantifying Behavioral Degradation in Multi-Agent LLM Systems Over Extended Interactions",
   "url": "https://arxiv.org/abs/2601.04170",
