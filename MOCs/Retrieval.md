@@ -101,6 +101,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[surface-matching-cannot-certify-a-rewritten-benchmark-prompt|Surface matching cannot certify a rewritten benchmark prompt]]
 - [[a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed|A compiled wiki stays current by recompiling the claims whose sources changed]]
 - [[per-query-gating-spends-the-reranker-only-where-it-earns-coverage|Per-query gating spends the reranker only where it earns coverage]]
+- [[content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt|Content-level overlap, not substring matching, certifies a rewritten benchmark prompt]]
 
 ## See also
 

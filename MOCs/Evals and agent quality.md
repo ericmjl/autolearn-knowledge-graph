@@ -203,6 +203,7 @@
 - [[notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression|LLM-as-a-Judge Drift: How to Tell It From a Real Regression]]
 - [[notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick|LLM-as-a-Judge Calibration for Code Evaluation | Datrick]]
 - [[notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow|Integrating Evaluation into AI Workflows: 2026 Guide | MLflow]]
+- [[notes-on-benchmark-contamination-in-llms-detection|Benchmark Contamination in LLMs: Detection]]
 
 ## Notes
 
@@ -427,6 +428,7 @@
 - [[production-misalignment-is-a-count-not-a-rate|Production misalignment is a count, not a rate]]
 - [[judge-re-validation-runs-on-the-full-configuration-not-just-the-model|Judge re-validation runs on the full configuration, not just the model]]
 - [[scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias|Scheduled re-calibration fixes error-rate bias, not authorship bias]]
+- [[content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt|Content-level overlap, not substring matching, certifies a rewritten benchmark prompt]]
 
 ## Open questions
 

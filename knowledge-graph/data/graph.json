@@ -26201,6 +26201,61 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias.md"
+    },
+    {
+      "id": "raw-benchmark-contamination-in-llms-detection",
+      "type": "RawArticle",
+      "label": "Benchmark Contamination in LLMs: Detection",
+      "title": "Benchmark Contamination in LLMs: Detection",
+      "url": "https://mbrenndoerfer.com/writing/benchmark-contamination-llm-detection-mitigation",
+      "hash_sha256": "8a60b1b8543e8bb4",
+      "fetched_at": "2026-12-12T03:03:22Z",
+      "fetch_status": "ok",
+      "domain": "mbrenndoerfer.com",
+      "path": "raw/benchmark-contamination-in-llms-detection.md",
+      "created_at": "2026-12-12T03:18:00Z"
+    },
+    {
+      "id": "notes-on-benchmark-contamination-in-llms-detection",
+      "type": "SourceNote",
+      "label": "Notes on: Benchmark Contamination in LLMs: Detection",
+      "title": "Notes on: Benchmark Contamination in LLMs: Detection",
+      "raw": "benchmark-contamination-in-llms-detection",
+      "url": "https://mbrenndoerfer.com/writing/benchmark-contamination-llm-detection-mitigation",
+      "created_at": "2026-12-12T03:11:36Z",
+      "updated_at": "2026-12-12T03:11:36Z",
+      "path": "source-notes/notes-on-benchmark-contamination-in-llms-detection.md"
+    },
+    {
+      "id": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+      "type": "EvergreenNote",
+      "label": "Content-level overlap, not substring matching, certifies a rewritten benchmark prompt",
+      "title": "Content-level overlap, not substring matching, certifies a rewritten benchmark prompt",
+      "slug": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+      "inputs": [
+        "notes-on-benchmark-contamination-in-llms-detection",
+        "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+      ],
+      "provenance_urls": [
+        "https://mbrenndoerfer.com/writing/benchmark-contamination-llm-detection-mitigation",
+        "https://nexbytelab.com/ngram-dedup-paraphrase-benchmark-leak-detection/",
+        "https://arxiv.org/abs/2607.20911",
+        "https://arxiv.org/html/2606.12344v2",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-12T03:14:11Z",
+      "updated_at": "2026-12-12T03:14:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt.md"
     }
   ],
   "edges": [
@@ -39003,6 +39058,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -39326,6 +39388,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
       "target": "raw-benchmark-contamination-detection-n-grams-miss-paraphrases"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-benchmark-contamination-in-llms-detection",
+      "target": "raw-benchmark-contamination-in-llms-detection"
     },
     {
       "type": "SUMMARIZES",
@@ -43060,6 +43127,16 @@
       "target": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
       "why": "Note B builds on Note A's harness-leakage claim and adds the prompt/task-text contamination channel as a second required side.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+      "target": "notes-on-benchmark-contamination-in-llms-detection"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+      "target": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
     },
     {
       "type": "SYNTHESIZES",
@@ -47942,8 +48019,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
-      "target": "judge-reliability",
+      "source": "notes-on-benchmark-contamination-in-llms-detection",
+      "target": "evaluation-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
