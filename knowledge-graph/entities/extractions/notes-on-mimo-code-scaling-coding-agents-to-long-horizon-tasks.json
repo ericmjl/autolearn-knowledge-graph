@@ -1,0 +1,109 @@
+{
+ "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "71470e312506a987",
+ "extracted_at": "2026-12-12T02:22:53-05:00",
+ "prompt_tokens": 1762,
+ "completion_tokens": 3097,
+ "reasoning_tokens": 2368,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 96.1,
+ "completion_tokens_all": 3097,
+ "entities": [
+  {
+   "name": "MiMo Code",
+   "type": "Tool",
+   "quote": "The MiMo team describes MiMo Code, a terminal-based coding agent built on OpenCode"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "The MiMo team describes MiMo Code, a terminal-based coding agent built on OpenCode"
+  },
+  {
+   "name": "SWE-Bench Pro",
+   "type": "Dataset",
+   "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost."
+  },
+  {
+   "name": "Max Mode",
+   "type": "Method",
+   "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost."
+  },
+  {
+   "name": "parallel sampling",
+   "type": "Method",
+   "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost."
+  },
+  {
+   "name": "win rate",
+   "type": "Metric",
+   "quote": "MiMo Code's win rate rises above 65% once tasks pass 200 steps."
+  },
+  {
+   "name": "serial completion verifier",
+   "type": "Method",
+   "quote": "it combines parallel sampling and a serial completion verifier for single-turn reliability"
+  },
+  {
+   "name": "Dream",
+   "type": "Method",
+   "quote": "Dream runs every 7 days to merge and deduplicate memory and verify path validity"
+  },
+  {
+   "name": "Distill",
+   "type": "Method",
+   "quote": "Distill runs every 30 days to extract recurring work patterns into reusable skills"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MiMo Code",
+   "relation": "uses",
+   "target": "OpenCode",
+   "quote": "The MiMo team describes MiMo Code, a terminal-based coding agent built on OpenCode",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MiMo Code is built on OpenCode.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Max Mode",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro",
+   "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports gains on SWE-Bench Pro."
+  },
+  {
+   "source": "MiMo Code",
+   "relation": "measured_by",
+   "target": "win rate",
+   "quote": "MiMo Code's win rate rises above 65% once tasks pass 200 steps.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states MiMo Code's win rate rises above 65%."
+  },
+  {
+   "source": "Max Mode",
+   "relation": "uses",
+   "target": "parallel sampling",
+   "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Max Mode to parallel sampling gains.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

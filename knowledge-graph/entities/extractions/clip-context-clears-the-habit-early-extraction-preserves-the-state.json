@@ -1,0 +1,114 @@
+{
+ "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1ab5b3d1911a7bbf",
+ "extracted_at": "2026-12-12T02:23:16-05:00",
+ "prompt_tokens": 1537,
+ "completion_tokens": 4277,
+ "reasoning_tokens": 3077,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.4,
+ "completion_tokens_all": 4277,
+ "entities": [
+  {
+   "name": "Clip-context management",
+   "type": "Method",
+   "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context."
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context."
+  },
+  {
+   "name": "sliding windows",
+   "type": "Method",
+   "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context."
+  },
+  {
+   "name": "long context",
+   "type": "Concept",
+   "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context."
+  },
+  {
+   "name": "MiMo Code",
+   "type": "Tool",
+   "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk."
+  },
+  {
+   "name": "writer subagent",
+   "type": "Method",
+   "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk."
+  },
+  {
+   "name": "11-field structured checkpoint",
+   "type": "Concept",
+   "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk."
+  },
+  {
+   "name": "early extraction",
+   "type": "Method",
+   "quote": "Early extraction preserves the task state; it does not fix the per-turn reflex that pulls attention toward the model's own past outputs."
+  },
+  {
+   "name": "diagonal-attention habit",
+   "type": "Concept",
+   "quote": "Clip-context breaks the diagonal-attention habit that makes a long trace mimic itself"
+  },
+  {
+   "name": "double-blind A/B",
+   "type": "Method",
+   "quote": "The operational evidence is a double-blind A/B over 1,213 pairs in real developer projects, in which MiMo Code's margin widens past 65% once tasks exceed 200 execution steps"
+  },
+  {
+   "name": "rebuild",
+   "type": "Method",
+   "quote": "A rebuild near the limit cuts the window, opens a new one, and reconstructs working context from the persisted files, within roughly 65K tokens."
+  },
+  {
+   "name": "task state",
+   "type": "Concept",
+   "quote": "Early extraction preserves the task state; it does not fix the per-turn reflex that pulls attention toward the model's own past outputs."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Clip-context management",
+   "relation": "improves_on",
+   "target": "sliding windows",
+   "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says clip-context management lifts average to 68.9% against 64.9% for sliding windows."
+  },
+  {
+   "source": "Clip-context management",
+   "relation": "improves_on",
+   "target": "long context",
+   "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says clip-context management lifts average to 68.9% against 54.4% for long context."
+  },
+  {
+   "source": "MiMo Code",
+   "relation": "uses",
+   "target": "writer subagent",
+   "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MiMo Code runtime dispatches an independent writer subagent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

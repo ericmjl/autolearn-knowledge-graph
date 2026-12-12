@@ -8154,6 +8154,114 @@
   "how": "alias"
  },
  {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "Clip-context management",
+  "type": "Method",
+  "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context.",
+  "id": "clip-context-management",
+  "how": "alias"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context.",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "sliding windows",
+  "type": "Method",
+  "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context.",
+  "id": "sliding-windows",
+  "how": "alias"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "long context",
+  "type": "Concept",
+  "quote": "Clip-context management, a periodic clear to a short retention window, lifts the average across eight environments to 68.9% on Qwen3-8B against 64.9% for sliding windows and 54.4% for long context.",
+  "id": "long-context",
+  "how": "alias"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "MiMo Code",
+  "type": "Tool",
+  "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk.",
+  "id": "mimo-code",
+  "how": "new"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "writer subagent",
+  "type": "Method",
+  "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk.",
+  "id": "writer-subagent",
+  "how": "new"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "11-field structured checkpoint",
+  "type": "Concept",
+  "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk.",
+  "id": "11-field-structured-checkpoint",
+  "how": "new"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "early extraction",
+  "type": "Method",
+  "quote": "Early extraction preserves the task state; it does not fix the per-turn reflex that pulls attention toward the model's own past outputs.",
+  "id": "early-extraction",
+  "how": "new"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "diagonal-attention habit",
+  "type": "Concept",
+  "quote": "Clip-context breaks the diagonal-attention habit that makes a long trace mimic itself",
+  "id": "diagonal-attention-habit",
+  "how": "new"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "double-blind A/B",
+  "type": "Method",
+  "quote": "The operational evidence is a double-blind A/B over 1,213 pairs in real developer projects, in which MiMo Code's margin widens past 65% once tasks exceed 200 execution steps",
+  "id": "double-blind-a-b",
+  "how": "new"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "rebuild",
+  "type": "Method",
+  "quote": "A rebuild near the limit cuts the window, opens a new one, and reconstructs working context from the persisted files, within roughly 65K tokens.",
+  "id": "rebuild-method",
+  "how": "alias"
+ },
+ {
+  "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+  "kind": "evergreen",
+  "surface": "task state",
+  "type": "Concept",
+  "quote": "Early extraction preserves the task state; it does not fix the per-turn reflex that pulls attention toward the model's own past outputs.",
+  "id": "task-state",
+  "how": "new"
+ },
+ {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
   "kind": "evergreen",
   "surface": "Qwen",
@@ -20004,7 +20112,7 @@
   "type": "Concept",
   "quote": "Judge reliability, not raw agreement, sets the release bar",
   "id": "judge-reliability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
@@ -20049,7 +20157,7 @@
   "type": "Concept",
   "quote": "The measurement stack comes from the Genαi source",
   "id": "measurement-stack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
@@ -20058,7 +20166,7 @@
   "type": "Organization",
   "quote": "The measurement stack comes from the Genαi source",
   "id": "genαi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
@@ -20067,7 +20175,7 @@
   "type": "Method",
   "quote": "the drift-attribution machinery itself: a fixed human-labeled anchor set re-scored at steady intervals",
   "id": "drift-attribution-machinery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
@@ -20076,7 +20184,7 @@
   "type": "Method",
   "quote": "a betting e-process for anytime-valid inference",
   "id": "betting-e-process",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
@@ -20094,7 +20202,7 @@
   "type": "Method",
   "quote": "a decision function that forces RE-ALIGN on a model-version change",
   "id": "decision-function",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-reliability-not-raw-agreement-sets-the-release-bar",
@@ -20103,7 +20211,7 @@
   "type": "Method",
   "quote": "Raw rolling z-tests false-alarm on 75% of drift-free streams",
   "id": "raw-rolling-z-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
@@ -48165,7 +48273,7 @@
   "type": "Dataset",
   "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
   "id": "length-controlled-alpacaeval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
@@ -48183,7 +48291,7 @@
   "type": "Metric",
   "quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98.",
   "id": "spearman-correlation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
@@ -48210,7 +48318,7 @@
   "type": "Method",
   "quote": "Li (June 2026) introduced a drift-attribution framework using a fixed human-labeled anchor set re-scored at steady intervals plus a betting e-process",
   "id": "drift-attribution-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
@@ -51145,6 +51253,87 @@
   "quote": "TerminalBench-2 evaluates LLM agents on 89 Dockerized tasks spanning code translation, distributed ML setup, systems programming, bioinformatics, and cryptanalysis, with binary pass/fail grading and 5 independent trials per task",
   "id": "binary-pass-fail-grading",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "MiMo Code",
+  "type": "Tool",
+  "quote": "The MiMo team describes MiMo Code, a terminal-based coding agent built on OpenCode",
+  "id": "mimo-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "The MiMo team describes MiMo Code, a terminal-based coding agent built on OpenCode",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "SWE-Bench Pro",
+  "type": "Dataset",
+  "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost.",
+  "id": "swe-bench-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "Max Mode",
+  "type": "Method",
+  "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost.",
+  "id": "max-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "parallel sampling",
+  "type": "Method",
+  "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost.",
+  "id": "parallel-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "win rate",
+  "type": "Metric",
+  "quote": "MiMo Code's win rate rises above 65% once tasks pass 200 steps.",
+  "id": "win-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "serial completion verifier",
+  "type": "Method",
+  "quote": "it combines parallel sampling and a serial completion verifier for single-turn reliability",
+  "id": "serial-completion-verifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "Dream",
+  "type": "Method",
+  "quote": "Dream runs every 7 days to merge and deduplicate memory and verify path validity",
+  "id": "dream",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "Distill",
+  "type": "Method",
+  "quote": "Distill runs every 30 days to extract recurring work patterns into reusable skills",
+  "id": "distill",
+  "how": "new"
  },
  {
   "note": "notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak",

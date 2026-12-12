@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 983,
+ "completion_tokens": 567,
+ "reasoning_tokens": 413,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.5,
+ "completion_tokens_all": 567,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MiMo Code",
+   "relation": "uses",
+   "target": "OpenCode",
+   "verdict": "supported",
+   "reason": "Quote says MiMo Code is built on OpenCode."
+  },
+  {
+   "id": 1,
+   "source": "Max Mode",
+   "relation": "evaluated_on",
+   "target": "SWE-Bench Pro",
+   "verdict": "supported",
+   "reason": "Quote reports gains on SWE-Bench Pro."
+  },
+  {
+   "id": 2,
+   "source": "MiMo Code",
+   "relation": "measured_by",
+   "target": "win rate",
+   "verdict": "supported",
+   "reason": "Quote states MiMo Code's win rate rises above 65%."
+  },
+  {
+   "id": 3,
+   "source": "Max Mode",
+   "relation": "uses",
+   "target": "parallel sampling",
+   "verdict": "supported",
+   "reason": "Quote ties Max Mode to parallel sampling gains."
+  }
+ ]
+}

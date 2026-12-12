@@ -510,9 +510,9 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "2wikimultihopqa": {
-   "evidence_quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
-   "generated_at": "2026-12-10T13:48:05-05:00",
-   "input_hash": "1569a038f5dfca55",
+   "evidence_quote": "Entailment scoring reaches 0.643, 0.523 and 0.560 AUC on HotpotQA, 2WikiMultihopQA and MuSiQue",
+   "generated_at": "2026-12-12T02:48:30-05:00",
+   "input_hash": "9f4ea2863783eebb",
    "model": "inkling-2-mini",
    "name": "2WikiMultiHopQA",
    "prompt_version": "d4",
@@ -521,12 +521,13 @@
     "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
     "notes-on-chaincheck-near-perfect-evidence-sufficiency-scores-can-conceal-sensitivity-to",
     "notes-on-paper-page-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag",
+    "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval",
     "notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and"
    ],
-   "text": "2WikiMultiHopQA is a multi-hop question-answering dataset used to evaluate retrieval and verification; entailment separates gold from distractor at 0.523 AUC on it.",
+   "text": "2WikiMultiHopQA is a multi-hop question-answering dataset used to test retrieval, entailment and judge behavior across hops.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages identify it as a multi-hop dataset and report entailment separating gold from distractor at 0.523 AUC on it."
+   "verifier_reason": "Passages repeatedly place it among multi-hop QA datasets used to test entailment, retrieval and judge behavior across hops."
   },
   "3.5-flash": {
    "evidence_quote": "A silent gemini-3.1-pro to 3.5-flash bump is detected as judge drift",
@@ -5162,23 +5163,24 @@
    "verifier_reason": "Passage says periodic anchor refresh re-establishes baseline when labels or true quality standard become stale, restoring judge-drift reading."
   },
   "anchor-set": {
-   "evidence_quote": "The method is a frozen, versioned anchor set with human labels",
-   "generated_at": "2026-12-10T04:49:24-05:00",
-   "input_hash": "cf2803747667f321",
+   "evidence_quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
+   "generated_at": "2026-12-12T02:48:30-05:00",
+   "input_hash": "801b577b10a36df3",
    "model": "inkling-2-mini",
    "name": "anchor set",
    "prompt_version": "d4",
    "source_notes": [
     "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+    "judge-reliability-not-raw-agreement-sets-the-release-bar",
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
-    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines",
-    "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency"
+    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
    ],
-   "text": "An anchor set is a frozen, versioned set of outputs with human labels used to re-score judges and detect judge drift.",
+   "text": "An anchor set is a frozen, human-labeled set of inputs, outputs, context and adjudicated labels used to re-score judges and detect drift.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define a frozen, versioned, human-labeled set re-scored to detect judge drift."
+   "verifier_reason": "Passages describe a frozen, human-labeled set of inputs, outputs, context and adjudicated labels re-scored to detect judge drift."
   },
   "anchor-set-calibration": {
    "evidence_quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
@@ -56134,9 +56136,9 @@
    "verifier_reason": "Passages describe OpenClaw as an open-source agent harness evaluated in coding-task and workflow benchmarks, compared on full-credit attainment, mean score and API cost."
   },
   "opencode": {
-   "evidence_quote": "OpenCode leads mean score at 66.3",
-   "generated_at": "2026-12-05T00:24:17-05:00",
-   "input_hash": "89b2a3b0065a421b",
+   "evidence_quote": "AHE beats human-designed harnesses (OpenCode, Terminus-2, Codex) on Terminal-Bench-2",
+   "generated_at": "2026-12-12T02:48:30-05:00",
+   "input_hash": "a2935f5f086229f1",
    "model": "inkling-2-mini",
    "name": "OpenCode",
    "prompt_version": "d4",
@@ -56145,12 +56147,13 @@
     "harness-evolution-makes-the-harness-itself-the-optimization-target",
     "notes-on-compaction-laundering-provenance-destruction-in-context-compacting-coding-agents",
     "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",
+    "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
     "re-measure-per-model-harness-fit-when-models-or-the-task-mix-change"
    ],
-   "text": "OpenCode is a human-designed agent harness; it is a flattening harness and leads mean score at 66.3 in Harness Bench.",
+   "text": "OpenCode is a human-designed coding-agent harness evaluated on Terminal-Bench-2 and Harness Bench; MiMo Code is built on it.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages call OpenCode a human-designed and flattening harness and state it leads mean score at 66.3."
+   "verifier_reason": "Passages call OpenCode a human-designed harness evaluated on Terminal-Bench-2 and Harness Bench, and MiMo Code is built on it."
   },
   "openevolve": {
    "generated_at": "2026-12-05T07:48:21-05:00",
@@ -64814,23 +64817,23 @@
   },
   "qwen-3-8b": {
    "evidence_quote": "A stock small verifier (Qwen3-8B) recovers barely anything, 60.1 to 62.5",
-   "generated_at": "2026-12-10T16:39:12-05:00",
-   "input_hash": "9bef39d642027806",
+   "generated_at": "2026-12-12T02:48:30-05:00",
+   "input_hash": "f472393fe3922e9c",
    "model": "inkling-2-mini",
    "name": "Qwen 3 8B",
    "prompt_version": "d4",
    "source_notes": [
     "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+    "clip-context-clears-the-habit-early-extraction-preserves-the-state",
     "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
     "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "independent-verification-beats-shared-visibility-for-agent-quality",
-    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
-    "notes-on-llm-as-a-judge-consistency-is-not-validity"
+    "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations"
    ],
-   "text": "Qwen 3 8B is an 8B language model used as a judge, verifier, and benchmark model.",
+   "text": "Qwen 3 8B is a small language model used as a verifier/judge and in agent, context-management and RAG evaluations.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show Qwen 3 8B used as a judge, a verifier, and in benchmarks."
+   "verifier_reason": "Passages use Qwen3-8B as a verifier/judge and in context-management and RAG evaluations."
   },
   "qwen-3.6-flash": {
    "evidence_quote": "Qwen 3.6-flash 62.8%",
@@ -91103,5 +91106,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-12T00:50:12-05:00"
+ "updated_at": "2026-12-12T02:49:30-05:00"
 }

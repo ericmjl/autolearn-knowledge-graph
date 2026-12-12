@@ -1,0 +1,38 @@
+{
+ "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1036,
+ "completion_tokens": 366,
+ "reasoning_tokens": 215,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.1,
+ "completion_tokens_all": 366,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Clip-context management",
+   "relation": "improves_on",
+   "target": "sliding windows",
+   "verdict": "supported",
+   "reason": "Quote says clip-context management lifts average to 68.9% against 64.9% for sliding windows."
+  },
+  {
+   "id": 1,
+   "source": "Clip-context management",
+   "relation": "improves_on",
+   "target": "long context",
+   "verdict": "supported",
+   "reason": "Quote says clip-context management lifts average to 68.9% against 54.4% for long context."
+  },
+  {
+   "id": 2,
+   "source": "MiMo Code",
+   "relation": "uses",
+   "target": "writer subagent",
+   "verdict": "supported",
+   "reason": "Quote says MiMo Code runtime dispatches an independent writer subagent."
+  }
+ ]
+}
