@@ -38148,6 +38148,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "weekly-meta-evaluation-gate": {
+   "name": "weekly meta-evaluation gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-human-labels": {
+   "name": "held-out human labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rotated-different-family-judges": {
+   "name": "rotated different-family judges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "percent-agreement": {
+   "name": "percent agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-verdicts-that-flip-with-position": {
+   "name": "pairwise verdicts that flip with position",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "review-of-100-public-ai-incident-postmortems": {
+   "name": "A Review of 100 Public AI Incident Postmortems",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-judge-rotation": {
+   "name": "quarterly judge rotation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "read-the-payload-not-the-envelope": {
+   "name": "read the payload, not the envelope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "justice-or-prejudice": {
+   "name": "Justice or Prejudice",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -55833,6 +55887,26 @@
    "string": 0.889,
    "cosine": 0.9,
    "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out human labels",
+   "b": "held-out panel",
+   "b_id": "held-out-panel",
+   "string": 0.765,
+   "cosine": 0.837,
+   "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "percent agreement",
+   "b": "raw percent agreement",
+   "b_id": "raw-percent-agreement",
+   "string": 0.895,
+   "cosine": 0.858,
+   "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

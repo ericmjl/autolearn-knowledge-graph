@@ -1,0 +1,38 @@
+{
+ "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 997,
+ "completion_tokens": 563,
+ "reasoning_tokens": 433,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.4,
+ "completion_tokens_all": 563,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "weekly meta-evaluation gate",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "co_mention",
+   "reason": "Kappa is named as a threshold within the gate, not as a measurement basis."
+  },
+  {
+   "id": 1,
+   "source": "weekly meta-evaluation gate",
+   "relation": "uses",
+   "target": "held-out human labels",
+   "verdict": "supported",
+   "reason": "Quote says the gate is built with held-out human labels."
+  },
+  {
+   "id": 2,
+   "source": "rotated different-family judges",
+   "relation": "part_of",
+   "target": "weekly meta-evaluation gate",
+   "verdict": "supported",
+   "reason": "Quote lists rotated different-family judges as part of the gate."
+  }
+ ]
+}

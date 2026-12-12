@@ -1,0 +1,117 @@
+{
+ "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9c74ce487210537a",
+ "extracted_at": "2026-12-12T17:29:40-05:00",
+ "prompt_tokens": 1771,
+ "completion_tokens": 3766,
+ "reasoning_tokens": 2998,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 539.1,
+ "completion_tokens_all": 15766,
+ "entities": [
+  {
+   "name": "A Review of 100 Public AI Incident Postmortems",
+   "type": "Paper",
+   "quote": "# Notes on: A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up."
+  },
+  {
+   "name": "meta-evaluation",
+   "type": "Method",
+   "quote": "The instrument that answers how often an LLM judge goes stale is meta-evaluation of the judge"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "if agreement with human labels is under 0.7 Cohen's kappa, the judge is broken"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "how often an LLM judge goes stale"
+  },
+  {
+   "name": "quarterly judge rotation",
+   "type": "Method",
+   "quote": "quarterly judge rotation"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "the GPT-4o update became noticeably more sycophantic on April 25-28, 2025"
+  },
+  {
+   "name": "offline evals",
+   "type": "Concept",
+   "quote": "Offline evals run on a frozen, curated dataset while real users send edge cases"
+  },
+  {
+   "name": "read the payload, not the envelope",
+   "type": "Concept",
+   "quote": "they read the payload, not the envelope"
+  },
+  {
+   "name": "Justice or Prejudice",
+   "type": "Paper",
+   "quote": "Justice or Prejudice (arXiv:2410.02736) on verbosity bias"
+  },
+  {
+   "name": "Self-Preference Bias in LLM-as-a-Judge",
+   "type": "Paper",
+   "quote": "Self-Preference Bias in LLM-as-a-Judge (arXiv:2410.21819)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-4o",
+   "relation": "contrasts_with",
+   "target": "offline evals",
+   "quote": "the GPT-4o update became noticeably more sycophantic on April 25-28, 2025, offline evals passed",
+   "verifier": "supported",
+   "verifier_reason": "Quote juxtaposes GPT-4o becoming more sycophantic with offline evals passing, setting them in contrast."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM judge",
+    "relation": "measured_by",
+    "target": "Cohen's kappa",
+    "quote": "if agreement with human labels is under 0.7 Cohen's kappa, the judge is broken"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "quarterly judge rotation",
+    "relation": "proposed_by",
+    "target": "A Review of 100 Public AI Incident Postmortems",
+    "quote": "The review prescribes a different provider family for the judge than for the generator, quarterly judge rotation"
+   },
+   "reason": "proposed_by target is Paper"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "meta-evaluation",
+    "relation": "uses",
+    "target": "LLM judge",
+    "quote": "meta-evaluation of the judge"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

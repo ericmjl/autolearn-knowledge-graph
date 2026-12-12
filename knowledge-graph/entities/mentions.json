@@ -2943,6 +2943,69 @@
   "how": "alias"
  },
  {
+  "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+  "kind": "evergreen",
+  "surface": "weekly meta-evaluation gate",
+  "type": "Method",
+  "quote": "A weekly meta-evaluation gate, with held-out human labels, a named kappa threshold, and rotated different-family judges, keeps a calibrated judge honest over time.",
+  "id": "weekly-meta-evaluation-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+  "kind": "evergreen",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "calibration on last quarter's scores decays silently when the product changes",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "any judge scoring under 0.7 Cohen's kappa treated as broken",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+  "kind": "evergreen",
+  "surface": "held-out human labels",
+  "type": "Concept",
+  "quote": "with held-out human labels",
+  "id": "held-out-human-labels",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+  "kind": "evergreen",
+  "surface": "rotated different-family judges",
+  "type": "Concept",
+  "quote": "rotated different-family judges",
+  "id": "rotated-different-family-judges",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+  "kind": "evergreen",
+  "surface": "percent agreement",
+  "type": "Metric",
+  "quote": "percent agreement hides the gap between the judge's notion of good and the outcome the business counts.",
+  "id": "percent-agreement",
+  "how": "new"
+ },
+ {
+  "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+  "kind": "evergreen",
+  "surface": "pairwise verdicts that flip with position",
+  "type": "Concept",
+  "quote": "Pairwise verdicts that flip with position are thrown out.",
+  "id": "pairwise-verdicts-that-flip-with-position",
+  "how": "new"
+ },
+ {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
   "kind": "evergreen",
   "surface": "written signal hierarchy",
@@ -21462,7 +21525,7 @@
   "type": "Concept",
   "quote": "Classifier Context Rot: Monitor Performance Degrades with Context Length",
   "id": "classifier-context-rot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
@@ -21471,7 +21534,7 @@
   "type": "Tool",
   "quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers",
   "id": "llm-based-classifiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
@@ -21480,7 +21543,7 @@
   "type": "Paper",
   "quote": "The mechanics come from the Weather Report piece: LLM classifiers that monitor agent trajectories miss dangerous actions",
   "id": "weather-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
@@ -21489,7 +21552,7 @@
   "type": "Method",
   "quote": "Incremental monitoring, running the classifier on truncated subtranscripts, is the strongest mitigation",
   "id": "incremental-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
@@ -21498,7 +21561,7 @@
   "type": "Method",
   "quote": "reminder insertion only catches obvious attacks",
   "id": "reminder-insertion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
@@ -21507,7 +21570,7 @@
   "type": "Method",
   "quote": "extended thinking on Opus 4.6 resists positional degradation best",
   "id": "extended-thinking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
@@ -21552,7 +21615,7 @@
   "type": "Concept",
   "quote": "extended thinking on Opus 4.6 resists positional degradation best",
   "id": "positional-degradation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
@@ -23964,6 +24027,96 @@
   "type": "Tool",
   "quote": "statistically significant improvements for Claude-family judges",
   "id": "claude-family-judges",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "A Review of 100 Public AI Incident Postmortems",
+  "type": "Paper",
+  "quote": "# Notes on: A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.",
+  "id": "review-of-100-public-ai-incident-postmortems",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "meta-evaluation",
+  "type": "Method",
+  "quote": "The instrument that answers how often an LLM judge goes stale is meta-evaluation of the judge",
+  "id": "meta-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "if agreement with human labels is under 0.7 Cohen's kappa, the judge is broken",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "how often an LLM judge goes stale",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "quarterly judge rotation",
+  "type": "Method",
+  "quote": "quarterly judge rotation",
+  "id": "quarterly-judge-rotation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "the GPT-4o update became noticeably more sycophantic on April 25-28, 2025",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "offline evals",
+  "type": "Concept",
+  "quote": "Offline evals run on a frozen, curated dataset while real users send edge cases",
+  "id": "offline-evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "read the payload, not the envelope",
+  "type": "Concept",
+  "quote": "they read the payload, not the envelope",
+  "id": "read-the-payload-not-the-envelope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "Justice or Prejudice",
+  "type": "Paper",
+  "quote": "Justice or Prejudice (arXiv:2410.02736) on verbosity bias",
+  "id": "justice-or-prejudice",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
+  "kind": "source-note",
+  "surface": "Self-Preference Bias in LLM-as-a-Judge",
+  "type": "Paper",
+  "quote": "Self-Preference Bias in LLM-as-a-Judge (arXiv:2410.21819)",
+  "id": "self-preference-bias-in-llm-as-a-judge",
   "how": "alias"
  },
  {
@@ -34152,7 +34305,7 @@
   "type": "Dataset",
   "quote": "proxy task training degraded padded MonitorBench performance.",
   "id": "monitorbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
@@ -34179,7 +34332,7 @@
   "type": "Concept",
   "quote": "The root cause is attention and positional drift.",
   "id": "attention-and-positional-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",

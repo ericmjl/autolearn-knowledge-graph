@@ -1,0 +1,90 @@
+{
+ "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "67b518a04403cdbf",
+ "extracted_at": "2026-12-12T17:23:32-05:00",
+ "prompt_tokens": 1440,
+ "completion_tokens": 3410,
+ "reasoning_tokens": 2692,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 174.6,
+ "completion_tokens_all": 3410,
+ "entities": [
+  {
+   "name": "weekly meta-evaluation gate",
+   "type": "Method",
+   "quote": "A weekly meta-evaluation gate, with held-out human labels, a named kappa threshold, and rotated different-family judges, keeps a calibrated judge honest over time."
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "calibration on last quarter's scores decays silently when the product changes"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "any judge scoring under 0.7 Cohen's kappa treated as broken"
+  },
+  {
+   "name": "held-out human labels",
+   "type": "Concept",
+   "quote": "with held-out human labels"
+  },
+  {
+   "name": "rotated different-family judges",
+   "type": "Concept",
+   "quote": "rotated different-family judges"
+  },
+  {
+   "name": "percent agreement",
+   "type": "Metric",
+   "quote": "percent agreement hides the gap between the judge's notion of good and the outcome the business counts."
+  },
+  {
+   "name": "pairwise verdicts that flip with position",
+   "type": "Concept",
+   "quote": "Pairwise verdicts that flip with position are thrown out."
+  }
+ ],
+ "relations": [
+  {
+   "source": "weekly meta-evaluation gate",
+   "relation": "uses",
+   "target": "held-out human labels",
+   "quote": "A weekly meta-evaluation gate, with held-out human labels, a named kappa threshold, and rotated different-family judges, keeps a calibrated judge honest over time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the gate is built with held-out human labels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "rotated different-family judges",
+   "relation": "part_of",
+   "target": "weekly meta-evaluation gate",
+   "quote": "A weekly meta-evaluation gate, with held-out human labels, a named kappa threshold, and rotated different-family judges, keeps a calibrated judge honest over time.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists rotated different-family judges as part of the gate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "weekly meta-evaluation gate",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "A weekly meta-evaluation gate, with held-out human labels, a named kappa threshold, and rotated different-family judges, keeps a calibrated judge honest over time.",
+   "verifier": "co_mention",
+   "verifier_reason": "Kappa is named as a threshold within the gate, not as a measurement basis."
+  }
+ ]
+}
