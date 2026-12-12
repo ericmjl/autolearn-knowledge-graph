@@ -26304,6 +26304,74 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent.md"
+    },
+    {
+      "id": "eval-scores",
+      "type": "Concept",
+      "label": "Eval Scores",
+      "created_at": "2026-12-12T05:13:10.611227Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+        "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
+        "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+        "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+        "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+        "notes-on-confidence-intervals-for-llm-eval-release-gates",
+        "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+        "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores"
+      ]
+    },
+    {
+      "id": "raw-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+      "type": "RawArticle",
+      "label": "Agent eval set, model swap, trust: the two-number trust card before you read the bake-off",
+      "title": "Agent eval set, model swap, trust: the two-number trust card before you read the bake-off",
+      "url": "https://fde10x.com/t/agent-eval-set-model-swap-trust",
+      "hash_sha256": "5c23f80e340869d2",
+      "fetched_at": "2026-12-12T05:01:30Z",
+      "fetch_status": "ok",
+      "domain": "fde10x.com",
+      "path": "raw/agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off.md",
+      "created_at": "2026-12-12T05:13:10Z"
+    },
+    {
+      "id": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+      "type": "SourceNote",
+      "label": "Notes on: Agent eval set, model swap, trust: the two-number trust card before you read the bake-off",
+      "title": "Notes on: Agent eval set, model swap, trust: the two-number trust card before you read the bake-off",
+      "raw": "agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+      "url": "https://fde10x.com/t/agent-eval-set-model-swap-trust",
+      "created_at": "2026-12-12T05:02:29Z",
+      "updated_at": "2026-12-12T05:02:29Z",
+      "path": "source-notes/notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off.md"
+    },
+    {
+      "id": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+      "type": "EvergreenNote",
+      "label": "A signed trust card gates every model swap before the bake-off",
+      "title": "A signed trust card gates every model swap before the bake-off",
+      "slug": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+      "inputs": [
+        "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+        "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model"
+      ],
+      "provenance_urls": [
+        "https://fde10x.com/t/agent-eval-set-model-swap-trust",
+        "https://fde10x.com/t/agent-eval-gold-set-drift",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-12T05:09:43Z",
+      "updated_at": "2026-12-12T05:09:43Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-signed-trust-card-gates-every-model-swap-before-the-bake-off.md"
     }
   ],
   "edges": [
@@ -39120,6 +39188,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "code-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "target": "code-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -39188,6 +39284,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting",
       "target": "raw-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+      "target": "raw-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off"
     },
     {
       "type": "SUMMARIZES",
@@ -41894,6 +41995,16 @@
       "type": "SYNTHESIZES",
       "source": "a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires",
       "target": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+      "target": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+      "target": "gold-set-drift-signals-re-baseline-the-eval-itself-not-just-the-model"
     },
     {
       "type": "SYNTHESIZES",
@@ -48089,29 +48200,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
-      "target": "single-agent",
+      "source": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+      "target": "eval-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
-      "target": "code-execution",
+      "source": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
-      "target": "code-execution",
+      "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+      "target": "eval-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
-      "target": "agent-cannot",
+      "source": "notes-on-confidence-intervals-for-llm-eval-release-gates",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-eval-automation-trap-when-your-pipeline-drifts-away-from-what-users-actually-want",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "meta-evaluation-on-the-evaluator-keeps-automated-judges-honest",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tune-decision-model-thresholds-and-calibration-before-trusting-eval-scores",
+      "target": "eval-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

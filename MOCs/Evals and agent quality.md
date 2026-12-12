@@ -204,6 +204,7 @@
 - [[notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick|LLM-as-a-Judge Calibration for Code Evaluation | Datrick]]
 - [[notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow|Integrating Evaluation into AI Workflows: 2026 Guide | MLflow]]
 - [[notes-on-benchmark-contamination-in-llms-detection|Benchmark Contamination in LLMs: Detection]]
+- [[notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off|Agent eval set, model swap, trust: the two-number trust card before you read the bake-off]]
 
 ## Notes
 
@@ -429,6 +430,7 @@
 - [[judge-re-validation-runs-on-the-full-configuration-not-just-the-model|Judge re-validation runs on the full configuration, not just the model]]
 - [[scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias|Scheduled re-calibration fixes error-rate bias, not authorship bias]]
 - [[content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt|Content-level overlap, not substring matching, certifies a rewritten benchmark prompt]]
+- [[a-signed-trust-card-gates-every-model-swap-before-the-bake-off|A signed trust card gates every model swap before the bake-off]]
 
 ## Open questions
 
