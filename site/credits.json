@@ -1861,6 +1861,13 @@
   "publication": "Yoonho Lee",
   "date": "2026-01-01"
  },
+ "mimo-code-scaling-coding-agents-to-long-horizon-tasks": {
+  "title": "MiMo Code: Scaling Coding Agents to Long-Horizon Tasks",
+  "url": "https://mimo.xiaomi.com/blog/mimo-code-long-horizon",
+  "authors": "",
+  "publication": "mimo.xiaomi.com",
+  "date": "2026-06-10"
+ },
  "misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak": {
   "title": "Misalignment signals in Kimi K3: What probes flag and where they peak",
   "url": "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
