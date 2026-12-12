@@ -26256,6 +26256,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt.md"
+    },
+    {
+      "id": "raw-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "type": "RawArticle",
+      "label": "Agent Swarm Cost Control: Hierarchical Budgets for Agents",
+      "title": "Agent Swarm Cost Control: Hierarchical Budgets for Agents",
+      "url": "https://satgate.io/blog/agent-swarms-cost-governance",
+      "hash_sha256": "f93c0b9485cbb2b5",
+      "fetched_at": "2026-12-12T04:02:58Z",
+      "fetch_status": "ok",
+      "domain": "satgate.io",
+      "path": "raw/agent-swarm-cost-control-hierarchical-budgets-for-agents.md",
+      "created_at": "2026-12-12T04:17:05Z"
+    },
+    {
+      "id": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Swarm Cost Control: Hierarchical Budgets for Agents",
+      "title": "Notes on: Agent Swarm Cost Control: Hierarchical Budgets for Agents",
+      "raw": "agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "url": "https://satgate.io/blog/agent-swarms-cost-governance",
+      "created_at": "2026-12-12T04:04:13Z",
+      "updated_at": "2026-12-12T04:04:13Z",
+      "path": "source-notes/notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents.md"
+    },
+    {
+      "id": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "type": "EvergreenNote",
+      "label": "Sub-agent budgets carve from the parent's authority, not granted per agent",
+      "title": "Sub-agent budgets carve from the parent's authority, not granted per agent",
+      "slug": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "inputs": [
+        "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+        "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
+      ],
+      "provenance_urls": [
+        "https://satgate.io/blog/agent-swarms-cost-governance",
+        "https://lenvanderhof.com/en/blog/agent-runtime-budget/",
+        "https://arxiv.org/html/2604.22750v3",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-12T04:13:36Z",
+      "updated_at": "2026-12-12T04:13:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent.md"
     }
   ],
   "edges": [
@@ -39065,6 +39113,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmark-contamination-in-llms-detection",
+      "target": "evaluation-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -39193,6 +39248,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-sandbox-egress-control-outbound-allow-listing-blaxel",
       "target": "raw-agent-sandbox-egress-control-outbound-allow-listing-blaxel"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "raw-agent-swarm-cost-control-hierarchical-budgets-for-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -47186,6 +47246,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "target": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "target": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "subagent-filesystem-handoffs-at-15x-tokens-relieve-the-orchestrator-bottleneck",
       "target": "notes-on-how-to-build-multi-agent-systems-with-claude-code"
     },
@@ -48019,8 +48089,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-benchmark-contamination-in-llms-detection",
-      "target": "evaluation-set",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "code-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "target": "code-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

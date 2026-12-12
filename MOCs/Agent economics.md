@@ -22,6 +22,7 @@
 - [[notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering|Cost Control & Token Budgets - Preventing $10K Surprises | Intentional / Deliberate / Engineering]]
 - [[notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets|AI Agent API Cost Horror Story 2026: How Runaway Agents Burn Token Budgets]]
 - [[notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan|Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co]]
+- [[notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents|Agent Swarm Cost Control: Hierarchical Budgets for Agents]]
 
 ## Notes
 
@@ -47,6 +48,7 @@
 - [[semantic-compaction-boundaries-move-the-trigger-from-the-counter-into-the-work|Semantic compaction boundaries move the trigger from the counter into the work]]
 - [[atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact|Atomic reserve-before-spend keeps fan-out agent budgets intact]]
 - [[a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires|A shared ledger and early warning signals stop fan-out spend before the cap fires]]
+- [[sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent|Sub-agent budgets carve from the parent's authority, not granted per agent]]
 
 ## Open questions
 
