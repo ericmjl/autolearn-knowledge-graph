@@ -27211,6 +27211,79 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness.md"
+    },
+    {
+      "id": "harness-choice",
+      "type": "Concept",
+      "label": "Harness Choice",
+      "created_at": "2026-12-12T20:16:41.673407Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+        "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
+        "notes-on-harness-affects-cost-more-than-correctness",
+        "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
+        "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+        "notes-on-patterns-for-building-cybersecurity-evals",
+        "notes-on-should-the-model-decide-when-to-compact-its-context",
+        "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+        "sealed-harnesses-leave-harness-choice-as-a-hidden-confound"
+      ]
+    },
+    {
+      "id": "raw-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "type": "RawArticle",
+      "label": "The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation",
+      "title": "The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation",
+      "url": "https://arxiv.org/html/2607.22585",
+      "hash_sha256": "8eeb57d4954ba65a",
+      "fetched_at": "2026-12-12T20:01:34Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent.md",
+      "created_at": "2026-12-12T20:16:41Z"
+    },
+    {
+      "id": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "type": "SourceNote",
+      "label": "Notes on: The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation",
+      "title": "Notes on: The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation",
+      "raw": "the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "url": "https://arxiv.org/html/2607.22585",
+      "created_at": "2026-12-12T20:02:03Z",
+      "updated_at": "2026-12-12T20:02:03Z",
+      "path": "source-notes/notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent.md"
+    },
+    {
+      "id": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+      "type": "EvergreenNote",
+      "label": "Harness choice leaves a failure fingerprint that replicates across models",
+      "title": "Harness choice leaves a failure fingerprint that replicates across models",
+      "slug": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+      "inputs": [
+        "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+        "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2607.22585",
+        "https://toloka.ai/blog/same-model-same-tasks-4-times-the-cost-the-harness-nobody-reports/",
+        "https://arena.ai/blog/coding-agents-harness-tax",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-12T20:13:16Z",
+      "updated_at": "2026-12-12T20:13:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models.md"
     }
   ],
   "edges": [
@@ -42797,6 +42870,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "raw-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
       "target": "raw-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents"
     },
@@ -46274,6 +46352,16 @@
       "target": "simple-benchmark-scores-overstate-real-world-agent-reliability",
       "why": "Note A builds on Note B's benchmark-overstatement claim by adding high-optimization-pressure proxy divergence, eval/deployment effects, and self-verifying-loop conditions.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+      "target": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+      "target": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings"
     },
     {
       "type": "SYNTHESIZES",
@@ -49982,6 +50070,90 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harnessopt-bench-evaluating-llms-at-harness-optimization",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-patterns-for-building-cybersecurity-evals",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-should-the-model-decide-when-to-compact-its-context",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sealed-harnesses-leave-harness-choice-as-a-hidden-confound",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
