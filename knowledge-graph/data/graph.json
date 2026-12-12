@@ -26864,6 +26864,72 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge.md"
+    },
+    {
+      "id": "agentic-systems",
+      "type": "Concept",
+      "label": "Agentic Systems",
+      "created_at": "2026-12-12T14:16:25.238205Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "agentic-spend-is-engineered-not-priced-by-the-token",
+        "agentic-workflows-trade-latency-and-cost-for-performance",
+        "notes-on-building-effective-agents-anthropic",
+        "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+        "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+        "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming",
+        "simple-composable-patterns-beat-complex-frameworks",
+        "tool-design-deserves-prompt-engineering-attention"
+      ]
+    },
+    {
+      "id": "raw-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "type": "RawArticle",
+      "label": "The 99% Success Paradox: When Near-Perfect Retrieval Equals Random Selection",
+      "title": "The 99% Success Paradox: When Near-Perfect Retrieval Equals Random Selection",
+      "url": "https://iclr-blogposts.github.io/2026/blog/2026/bits-over-random/",
+      "hash_sha256": "b2f46ddf83f3160b",
+      "fetched_at": "2026-12-12T14:02:32Z",
+      "fetch_status": "ok",
+      "domain": "iclr-blogposts.github.io",
+      "path": "raw/the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection.md",
+      "created_at": "2026-12-12T14:16:25Z"
+    },
+    {
+      "id": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "type": "SourceNote",
+      "label": "Notes on: The 99% Success Paradox: When Near-Perfect Retrieval Equals Random Selection",
+      "title": "Notes on: The 99% Success Paradox: When Near-Perfect Retrieval Equals Random Selection",
+      "raw": "the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "url": "https://iclr-blogposts.github.io/2026/blog/2026/bits-over-random/",
+      "created_at": "2026-12-12T14:04:08Z",
+      "updated_at": "2026-12-12T14:04:08Z",
+      "path": "source-notes/notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection.md"
+    },
+    {
+      "id": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "type": "EvergreenNote",
+      "label": "Tool selection is a selectivity problem, not a coverage problem",
+      "title": "Tool selection is a selectivity problem, not a coverage problem",
+      "slug": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "inputs": [
+        "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+        "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+      ],
+      "provenance_urls": [
+        "https://iclr-blogposts.github.io/2026/blog/2026/bits-over-random/",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-12T14:13:00Z",
+      "updated_at": "2026-12-12T14:13:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/tool-selection-is-a-selectivity-problem-not-a-coverage-problem.md"
     }
   ],
   "edges": [
@@ -40177,6 +40243,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-query-adaptive-hybrid-search",
+      "target": "hybrid-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+      "target": "per-query-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -42100,6 +42180,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-80-problem-in-agentic-coding",
       "target": "raw-the-80-problem-in-agentic-coding"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "raw-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection"
     },
     {
       "type": "SUMMARIZES",
@@ -48832,6 +48917,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",
       "target": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents"
     },
@@ -49291,15 +49386,113 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-query-adaptive-hybrid-search",
-      "target": "hybrid-search",
+      "source": "notes-on-building-effective-agents-anthropic",
+      "target": "agentic-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
-      "target": "per-query-retrieval",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-spend-is-engineered-not-priced-by-the-token",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-workflows-trade-latency-and-cost-for-performance",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "simple-composable-patterns-beat-complex-frameworks",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-design-deserves-prompt-engineering-attention",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

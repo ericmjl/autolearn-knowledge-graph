@@ -58,6 +58,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval|Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval]]
 - [[notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young|Where Just-in-Time Context Retrieval Silently Breaks — John Young]]
 - [[notes-on-query-adaptive-hybrid-search|Query-Adaptive Hybrid Search]]
+- [[notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection|The 99% Success Paradox: When Near-Perfect Retrieval Equals Random Selection]]
 
 ## Notes
 
@@ -106,6 +107,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt|Content-level overlap, not substring matching, certifies a rewritten benchmark prompt]]
 - [[catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud|Catalog pruning is necessary, but retrieval must also fail loud]]
 - [[the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge|The hybrid weight lives in the query embedding, not in the judge]]
+- [[tool-selection-is-a-selectivity-problem-not-a-coverage-problem|Tool selection is a selectivity problem, not a coverage problem]]
 
 ## See also
 
