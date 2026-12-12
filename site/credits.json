@@ -2694,6 +2694,13 @@
   "publication": "Elevate",
   "date": "2026-01-28"
  },
+ "the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection": {
+  "title": "The 99% Success Paradox: When Near-Perfect Retrieval Equals Random Selection",
+  "url": "https://iclr-blogposts.github.io/2026/blog/2026/bits-over-random/",
+  "authors": "ICLR Blog",
+  "publication": "iclr-blogposts.github.io",
+  "date": "2026-04-27"
+ },
  "the-agent-access-model": {
   "title": "The Agent Access Model",
   "url": "https://blog.cloudflare.com/the-agent-access-model",
