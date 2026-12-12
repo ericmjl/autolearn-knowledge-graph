@@ -8745,7 +8745,7 @@
   "type": "Concept",
   "quote": "- [[notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved|Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved]]",
   "id": "agent-context-compaction-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-erases-in-context-constraints-pinning-restores-them",
@@ -24243,7 +24243,7 @@
   "type": "Concept",
   "quote": "Summary drift is the loss or distortion of objectives, constraints, evidence, decisions, or state when earlier context is compressed. It is the hidden tax of compaction",
   "id": "summary-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -24252,7 +24252,7 @@
   "type": "Method",
   "quote": "A durable-state schema for objective, acceptance criteria, forbidden actions, approved plan, changed files, unresolved questions, commands run, test results, external facts with sources, and decisions with reasons, storing exact identifiers rather than vague prose, should survive compaction.",
   "id": "durable-state-schema",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -24261,7 +24261,7 @@
   "type": "Method",
   "quote": "Build drift tests by replaying representative long sessions and asking the post-compaction agent to state the objective, constraints, files changed, latest test state, rejected alternatives, and next safe action.",
   "id": "drift-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -24270,7 +24270,7 @@
   "type": "Tool",
   "quote": "Operate a compaction scorecard per agent and task class reporting compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction.",
   "id": "compaction-scorecard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -24279,7 +24279,7 @@
   "type": "Concept",
   "quote": "Set rollback criteria before launch and reload authoritative state instead of reconstructing it from summary prose.",
   "id": "rollback-criteria",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -24288,7 +24288,7 @@
   "type": "Metric",
   "quote": "reporting compactions per session, tokens before and after, summary-generation cost, exact-state recall, repeated tool calls, recovery turns, defects, and human correction.",
   "id": "exact-state-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -24297,7 +24297,7 @@
   "type": "Metric",
   "quote": "Use cost per accepted task and defect-adjusted completion, not average tokens alone; stop or revise compaction when a quality threshold is crossed even if token graphs look attractive.",
   "id": "cost-per-accepted-task",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
@@ -25467,6 +25467,51 @@
   "type": "Metric",
   "quote": "76.8% attack success",
   "id": "attack-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+  "kind": "source-note",
+  "surface": "Agent observability",
+  "type": "Concept",
+  "quote": "Agent observability in production runs as four closed loops: trace reconstructs the execution chain, eval turns quality into comparable metrics, dataset solidifies failures into offline regression samples, and governance controls redaction, permissions, sampling, and retention.",
+  "id": "agent-observability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+  "kind": "source-note",
+  "surface": "trace",
+  "type": "Concept",
+  "quote": "A trace represents a complete business workflow, not a single HTTP request.",
+  "id": "trace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+  "kind": "source-note",
+  "surface": "eval",
+  "type": "Concept",
+  "quote": "eval turns quality into comparable metrics",
+  "id": "evals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+  "kind": "source-note",
+  "surface": "dataset",
+  "type": "Concept",
+  "quote": "dataset solidifies failures into offline regression samples",
+  "id": "dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+  "kind": "source-note",
+  "surface": "governance",
+  "type": "Concept",
+  "quote": "governance controls redaction, permissions, sampling, and retention",
+  "id": "governance",
   "how": "alias"
  },
  {
@@ -80071,6 +80116,114 @@
   "quote": "Ablations show the ratio of benign to hacked trajectories and the analysis cluster size substantially move detection performance",
   "id": "analysis-cluster-sizes",
   "how": "alias"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Risk-graded retention",
+  "type": "Method",
+  "quote": "Risk-graded retention reverses the split, keeping full payloads for the traces that matter and structured summaries for the rest.",
+  "id": "risk-graded-retention",
+  "how": "new"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Agent observability",
+  "type": "Concept",
+  "quote": "Agent observability fails at scale not by having too few traces but by keeping too much of the wrong data",
+  "id": "agent-observability",
+  "how": "alias"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Governance loop",
+  "type": "Concept",
+  "quote": "The mechanism runs in four loops, and the governance loop is what enforces the split.",
+  "id": "governance-loop",
+  "how": "new"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Trace schema",
+  "type": "Concept",
+  "quote": "unify the trace schema first, instrument the critical paths before any payload",
+  "id": "trace-schema",
+  "how": "new"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Span tree",
+  "type": "Concept",
+  "quote": "trace the whole run as a span tree, collect four streams instead of one",
+  "id": "span-tree",
+  "how": "alias"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Four streams",
+  "type": "Concept",
+  "quote": "collect four streams instead of one (traces, metrics, logs, evaluations)",
+  "id": "four-streams",
+  "how": "new"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Regression sample",
+  "type": "Concept",
+  "quote": "extract it as a regression sample, and run offline evaluation before the next prompt",
+  "id": "regression-sample",
+  "how": "new"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Offline evaluation",
+  "type": "Method",
+  "quote": "run offline evaluation before the next prompt, model, RAG or toolchain change",
+  "id": "offline-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Sampling rules",
+  "type": "Concept",
+  "quote": "The sampling rules are the sharpest part.",
+  "id": "sampling-rules",
+  "how": "new"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Agent Observability in Practice",
+  "type": "Paper",
+  "quote": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
+  "id": "agent-observability-in-practice",
+  "how": "new"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "LLM Pioneer Hub",
+  "type": "Organization",
+  "quote": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
+  "id": "llm-pioneer-hub",
+  "how": "new"
+ },
+ {
+  "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+  "kind": "evergreen",
+  "surface": "Quality system",
+  "type": "Concept",
+  "quote": "the two joined on the same run turn debugging into a quality system",
+  "id": "quality-system",
+  "how": "new"
  },
  {
   "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",

@@ -1,0 +1,38 @@
+{
+ "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 993,
+ "completion_tokens": 581,
+ "reasoning_tokens": 443,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 581,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Agent observability",
+   "relation": "contrasts_with",
+   "target": "Risk-graded retention",
+   "verdict": "supported",
+   "reason": "Quote sets agent observability's over-retention against risk-graded retention reversing the split."
+  },
+  {
+   "id": 1,
+   "source": "Risk-graded retention",
+   "relation": "depends_on",
+   "target": "Governance loop",
+   "verdict": "supported",
+   "reason": "Governance loop is stated as what enforces the split in the retention mechanism."
+  },
+  {
+   "id": 2,
+   "source": "Agent Observability in Practice",
+   "relation": "proposed_by",
+   "target": "LLM Pioneer Hub",
+   "verdict": "supported",
+   "reason": "Title format attributes the piece to LLM Pioneer Hub as its source/introducer."
+  }
+ ]
+}

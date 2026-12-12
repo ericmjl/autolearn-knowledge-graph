@@ -1,0 +1,112 @@
+{
+ "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "86d02eb773d3b27a",
+ "extracted_at": "2026-12-12T13:22:20-05:00",
+ "prompt_tokens": 1610,
+ "completion_tokens": 5298,
+ "reasoning_tokens": 4481,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.3,
+ "completion_tokens_all": 5298,
+ "entities": [
+  {
+   "name": "Risk-graded retention",
+   "type": "Method",
+   "quote": "Risk-graded retention reverses the split, keeping full payloads for the traces that matter and structured summaries for the rest."
+  },
+  {
+   "name": "Agent observability",
+   "type": "Concept",
+   "quote": "Agent observability fails at scale not by having too few traces but by keeping too much of the wrong data"
+  },
+  {
+   "name": "Governance loop",
+   "type": "Concept",
+   "quote": "The mechanism runs in four loops, and the governance loop is what enforces the split."
+  },
+  {
+   "name": "Trace schema",
+   "type": "Concept",
+   "quote": "unify the trace schema first, instrument the critical paths before any payload"
+  },
+  {
+   "name": "Span tree",
+   "type": "Concept",
+   "quote": "trace the whole run as a span tree, collect four streams instead of one"
+  },
+  {
+   "name": "Four streams",
+   "type": "Concept",
+   "quote": "collect four streams instead of one (traces, metrics, logs, evaluations)"
+  },
+  {
+   "name": "Regression sample",
+   "type": "Concept",
+   "quote": "extract it as a regression sample, and run offline evaluation before the next prompt"
+  },
+  {
+   "name": "Offline evaluation",
+   "type": "Method",
+   "quote": "run offline evaluation before the next prompt, model, RAG or toolchain change"
+  },
+  {
+   "name": "Sampling rules",
+   "type": "Concept",
+   "quote": "The sampling rules are the sharpest part."
+  },
+  {
+   "name": "Agent Observability in Practice",
+   "type": "Paper",
+   "quote": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub"
+  },
+  {
+   "name": "LLM Pioneer Hub",
+   "type": "Organization",
+   "quote": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub"
+  },
+  {
+   "name": "Quality system",
+   "type": "Concept",
+   "quote": "the two joined on the same run turn debugging into a quality system"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agent observability",
+   "relation": "contrasts_with",
+   "target": "Risk-graded retention",
+   "quote": "Agent observability fails at scale not by having too few traces but by keeping too much of the wrong data: teams keep every prompt and output, then cannot find the one run that misbehaved. Risk-graded retention reverses the split",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets agent observability's over-retention against risk-graded retention reversing the split."
+  },
+  {
+   "source": "Risk-graded retention",
+   "relation": "depends_on",
+   "target": "Governance loop",
+   "quote": "Risk-graded retention reverses the split, keeping full payloads for the traces that matter and structured summaries for the rest. The mechanism runs in four loops, and the governance loop is what enforces the split.",
+   "verifier": "supported",
+   "verifier_reason": "Governance loop is stated as what enforces the split in the retention mechanism."
+  },
+  {
+   "source": "Agent Observability in Practice",
+   "relation": "proposed_by",
+   "target": "LLM Pioneer Hub",
+   "quote": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
+   "verifier": "supported",
+   "verifier_reason": "Title format attributes the piece to LLM Pioneer Hub as its source/introducer."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}
