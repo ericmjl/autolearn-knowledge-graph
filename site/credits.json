@@ -97,6 +97,13 @@
   "publication": "Fde10X",
   "date": "2026-05-07"
  },
+ "agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off": {
+  "title": "Agent eval set, model swap, trust: the two-number trust card before you read the bake-off",
+  "url": "https://fde10x.com/t/agent-eval-set-model-swap-trust",
+  "authors": "",
+  "publication": "Fde10X",
+  "date": "2026-04-28"
+ },
  "agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls": {
   "title": "Agent Evals in CI: Regression Gates for Trajectories and Tool Calls",
   "url": "https://it-blue.com/blog/agent-evals-in-ci",
