@@ -32276,7 +32276,9 @@
   "anchor": {
    "name": "anchor",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "anchors"
+   ],
    "status": "auto"
   },
   "judge-to-system-misattribution": {
@@ -34258,7 +34260,9 @@
   "chance-corrected-metric": {
    "name": "chance-corrected metric",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "chance-corrected metrics"
+   ],
    "status": "auto"
   },
   "version-check": {
@@ -36300,6 +36304,156 @@
   "tool-use": {
    "name": "tool use",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-order-gate": {
+   "name": "fixed-order gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measurement-defect": {
+   "name": "measurement defect",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fail-precision": {
+   "name": "fail precision",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "persona-reweighting": {
+   "name": "persona reweighting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leave-one-stratum-out": {
+   "name": "leave-one-stratum-out",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-a-judge-drift": {
+   "name": "LLM-as-a-Judge Drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "product-regression": {
+   "name": "product regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-labeled-anchor-set": {
+   "name": "human-labeled anchor set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-practice": {
+   "name": "calibration practice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stressed-calibration-sets": {
+   "name": "stressed calibration sets",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-human-labeling": {
+   "name": "independent human labeling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chance-corrected-agreement-metrics": {
+   "name": "chance-corrected agreement metrics",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-order-release-gate": {
+   "name": "fixed-order release gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "side-by-side-migration-procedure": {
+   "name": "side-by-side migration procedure",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-idea": {
+   "name": "anchor idea",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retained-record": {
+   "name": "retained record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-scoring": {
+   "name": "re-scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "who-drifted-the-system-or-the-judge": {
+   "name": "Who Drifted: the System or the Judge?",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chat-latest": {
+   "name": "chat-latest",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "determinism": {
+   "name": "determinism",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fail-recall": {
+   "name": "fail recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anchor-agreement": {
+   "name": "anchor agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frozen-output-repeatability": {
+   "name": "frozen-output repeatability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-boundary-decision": {
+   "name": "policy-boundary decision",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-experts": {
+   "name": "human experts",
+   "type": "Person",
    "aliases": [],
    "status": "auto"
   }
@@ -52877,6 +53031,136 @@
    "string": 0.889,
    "cosine": 0.947,
    "note": "notes-on-the-llm-test-pyramid-testenigma",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "measurement defect",
+   "b": "measurement drift",
+   "b_id": "measurement-drift",
+   "string": 0.857,
+   "cosine": 0.77,
+   "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fail precision",
+   "b": "precision",
+   "b_id": "precision",
+   "string": 0.783,
+   "cosine": 0.872,
+   "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-as-a-Judge Drift",
+   "b": "LLM-as-a-judge",
+   "b_id": "llm-as-a-judge",
+   "string": 0.824,
+   "cosine": 0.879,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "product regression",
+   "b": "Category A product regression",
+   "b_id": "category-a-product-regression",
+   "string": 0.766,
+   "cosine": 0.899,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-labeled anchor set",
+   "b": "human-labeled set",
+   "b_id": "human-labeled-set",
+   "string": 0.829,
+   "cosine": 0.898,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration practice",
+   "b": "calibration gate",
+   "b_id": "calibration-gate",
+   "string": 0.833,
+   "cosine": 0.794,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stressed calibration sets",
+   "b": "frozen calibration set",
+   "b_id": "frozen-calibration-set",
+   "string": 0.783,
+   "cosine": 0.815,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chance-corrected agreement metrics",
+   "b": "chance-corrected agreement",
+   "b_id": "chance-corrected-agreement",
+   "string": 0.881,
+   "cosine": 0.913,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fixed-order release gate",
+   "b": "fixed-order gate",
+   "b_id": "fixed-order-gate",
+   "string": 0.8,
+   "cosine": 0.911,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "anchor idea",
+   "b": "anchor judge",
+   "b_id": "anchor-judge",
+   "string": 0.783,
+   "cosine": 0.746,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-scoring",
+   "b": "scoring pipeline",
+   "b_id": "scoring-pipeline",
+   "string": 0.824,
+   "cosine": 0.691,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "determinism",
+   "b": "non-determinism",
+   "b_id": "non-determinism",
+   "string": 0.846,
+   "cosine": 0.887,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "policy-boundary decision",
+   "b": "decision policy",
+   "b_id": "decision-policy",
+   "string": 0.667,
+   "cosine": 0.861,
+   "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

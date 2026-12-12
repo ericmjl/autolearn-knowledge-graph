@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+ "verifier_version": "v2",
+ "candidates": 19,
+ "prompt_tokens": 1747,
+ "completion_tokens": 1856,
+ "reasoning_tokens": 1204,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.3,
+ "completion_tokens_all": 1856,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "drift",
+   "relation": "contrasts_with",
+   "target": "product regression",
+   "verdict": "supported",
+   "reason": "Quote explicitly tells drift from product regression."
+  },
+  {
+   "id": 1,
+   "source": "stressed calibration sets",
+   "relation": "part_of",
+   "target": "calibration practice",
+   "verdict": "supported",
+   "reason": "Listed as component of calibration practice."
+  },
+  {
+   "id": 2,
+   "source": "independent human labeling",
+   "relation": "part_of",
+   "target": "calibration practice",
+   "verdict": "supported",
+   "reason": "Listed as component of calibration practice."
+  },
+  {
+   "id": 3,
+   "source": "chance-corrected agreement metrics",
+   "relation": "part_of",
+   "target": "calibration practice",
+   "verdict": "supported",
+   "reason": "Listed as component of calibration practice."
+  },
+  {
+   "id": 4,
+   "source": "fixed-order release gate",
+   "relation": "part_of",
+   "target": "calibration practice",
+   "verdict": "supported",
+   "reason": "Listed as component of calibration practice."
+  },
+  {
+   "id": 5,
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "product regression",
+   "verdict": "supported",
+   "reason": "Quote separates judge drift from product regression."
+  },
+  {
+   "id": 6,
+   "source": "judge drift",
+   "relation": "depends_on",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Judge drift must be read against frozen anchor set."
+  },
+  {
+   "id": 7,
+   "source": "Who Drifted: the System or the Judge?",
+   "relation": "uses",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Preprint re-scores a fixed human-labeled anchor set."
+  },
+  {
+   "id": 8,
+   "source": "re-scoring",
+   "relation": "depends_on",
+   "target": "retained record",
+   "verdict": "supported",
+   "reason": "Retained record makes re-scoring possible."
+  },
+  {
+   "id": 9,
+   "source": "Anthropic",
+   "relation": "contrasts_with",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Anthropic and OpenAI approaches set against each other."
+  },
+  {
+   "id": 10,
+   "source": "Temperature 0",
+   "relation": "contrasts_with",
+   "target": "determinism",
+   "verdict": "supported",
+   "reason": "Temperature 0 no longer works as determinism advice."
+  },
+  {
+   "id": 11,
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Raw agreement hides failure miss rates; kappa given alongside."
+  },
+  {
+   "id": 12,
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "fail recall",
+   "verdict": "co_mention",
+   "reason": "Quote only lists raw agreement and fail recall values."
+  },
+  {
+   "id": 13,
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "fail precision",
+   "verdict": "co_mention",
+   "reason": "Quote only lists raw agreement and fail precision values."
+  },
+  {
+   "id": 14,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "deterministic checks",
+   "verdict": "supported",
+   "reason": "Deterministic checks are first gate step."
+  },
+  {
+   "id": 15,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "anchor agreement",
+   "verdict": "supported",
+   "reason": "Anchor agreement is a gate step."
+  },
+  {
+   "id": 16,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "frozen-output repeatability",
+   "verdict": "supported",
+   "reason": "Frozen-output repeatability is a gate step."
+  },
+  {
+   "id": 17,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "policy-boundary decision",
+   "verdict": "supported",
+   "reason": "Policy-boundary decision is a gate step."
+  },
+  {
+   "id": 18,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "human review",
+   "verdict": "supported",
+   "reason": "Everything else routed to human review."
+  }
+ ]
+}

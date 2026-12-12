@@ -1,0 +1,78 @@
+{
+ "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1141,
+ "completion_tokens": 1493,
+ "reasoning_tokens": 1166,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.7,
+ "completion_tokens_all": 1493,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "frozen replay",
+   "relation": "uses",
+   "target": "fixed-order gate",
+   "verdict": "supported",
+   "reason": "Quote says the mechanism pairs frozen replay with a fixed-order gate."
+  },
+  {
+   "id": 1,
+   "source": "replay",
+   "relation": "contrasts_with",
+   "target": "holdout",
+   "verdict": "supported",
+   "reason": "Quote sets replay and holdout as asking different questions."
+  },
+  {
+   "id": 2,
+   "source": "recalibration",
+   "relation": "contrasts_with",
+   "target": "replay",
+   "verdict": "supported",
+   "reason": "Quote explicitly calls recalibration and replay two different instruments."
+  },
+  {
+   "id": 3,
+   "source": "anchors",
+   "relation": "measured_by",
+   "target": "raw agreement",
+   "verdict": "co_mention",
+   "reason": "Raw agreement is reported for a judge on anchors, not for anchors."
+  },
+  {
+   "id": 4,
+   "source": "anchors",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "co_mention",
+   "reason": "Kappa is reported for the judge, not for the anchors."
+  },
+  {
+   "id": 5,
+   "source": "anchors",
+   "relation": "measured_by",
+   "target": "fail precision",
+   "verdict": "co_mention",
+   "reason": "Fail precision is reported for the judge, not for the anchors."
+  },
+  {
+   "id": 6,
+   "source": "persona reweighting",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "supported",
+   "reason": "Quote says persona reweighting lifts in-sample rho."
+  },
+  {
+   "id": 7,
+   "source": "leave-one-stratum-out",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "co_mention",
+   "reason": "Rho falls under leave-one-stratum-out; no measured_by relation asserted."
+  }
+ ]
+}

@@ -5544,6 +5544,123 @@
   "how": "alias"
  },
  {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "frozen replay",
+  "type": "Method",
+  "quote": "The mechanism pairs a frozen replay with a fixed-order gate.",
+  "id": "frozen-replay",
+  "how": "alias"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "fixed-order gate",
+  "type": "Method",
+  "quote": "The mechanism pairs a frozen replay with a fixed-order gate.",
+  "id": "fixed-order-gate",
+  "how": "new"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "measurement defect",
+  "type": "Concept",
+  "quote": "until the replays say otherwise, it is a measurement defect, not a product verdict.",
+  "id": "measurement-defect",
+  "how": "new"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "anchors",
+  "type": "Dataset",
+  "quote": "on 200 anchors",
+  "id": "anchor",
+  "how": "alias"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "raw agreement",
+  "type": "Metric",
+  "quote": "a judge reaching 93% raw agreement on 200 anchors",
+  "id": "raw-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "with kappa 0.59 and fail precision 67%",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "fail precision",
+  "type": "Metric",
+  "quote": "with kappa 0.59 and fail precision 67%",
+  "id": "fail-precision",
+  "how": "new"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "rho",
+  "type": "Metric",
+  "quote": "persona reweighting lifting in-sample rho from 0.71 to 0.80",
+  "id": "rho",
+  "how": "alias"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "persona reweighting",
+  "type": "Method",
+  "quote": "persona reweighting lifting in-sample rho from 0.71 to 0.80",
+  "id": "persona-reweighting",
+  "how": "new"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "leave-one-stratum-out",
+  "type": "Method",
+  "quote": "only for it to fall to rho=0.68 under leave-one-stratum-out",
+  "id": "leave-one-stratum-out",
+  "how": "new"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "recalibration",
+  "type": "Method",
+  "quote": "recalibration and replay are two different instruments",
+  "id": "recalibration",
+  "how": "alias"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "replay",
+  "type": "Method",
+  "quote": "recalibration and replay are two different instruments",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
+  "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+  "kind": "evergreen",
+  "surface": "holdout",
+  "type": "Concept",
+  "quote": "the holdout asks whether the construct holds",
+  "id": "holdout",
+  "how": "alias"
+ },
+ {
   "note": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
   "kind": "evergreen",
   "surface": "judge drift",
@@ -12030,7 +12147,7 @@
   "type": "Method",
   "quote": "deterministic unit tests for prompt rendering and parsing run in milliseconds on every push with no model call",
   "id": "deterministic-unit-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
@@ -12039,7 +12156,7 @@
   "type": "Method",
   "quote": "golden-dataset component evals gate every PR that touches a prompt",
   "id": "golden-dataset-component-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
@@ -12048,7 +12165,7 @@
   "type": "Method",
   "quote": "a snapshot regression harness checks output stability nightly and on model upgrades",
   "id": "snapshot-regression-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
@@ -12057,7 +12174,7 @@
   "type": "Method",
   "quote": "LLM-as-judge evals cover semantic quality nightly and on merge to main",
   "id": "llm-as-judge-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
@@ -12066,7 +12183,7 @@
   "type": "Method",
   "quote": "end-to-end agent evals run at pre-release as a manually triggered job",
   "id": "end-to-end-agent-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
@@ -12084,7 +12201,7 @@
   "type": "Concept",
   "quote": "an all-judge suite burns CI trust as people re-run red checks until they are green",
   "id": "all-judge-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
@@ -12093,7 +12210,7 @@
   "type": "Concept",
   "quote": "an all-deterministic suite stays fast and green while a prompt change ships subtle quality damage",
   "id": "all-deterministic-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
@@ -12102,7 +12219,7 @@
   "type": "Concept",
   "quote": "the check splits into six layers",
   "id": "six-layers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
@@ -46044,6 +46161,330 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge Drift",
+  "type": "Concept",
+  "quote": "Notes on: LLM-as-a-Judge Drift: How to Tell It From a Real Regression",
+  "id": "llm-as-a-judge-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "LLM-as-a-judge",
+  "type": "Method",
+  "quote": "telling LLM-as-a-judge drift from a real product regression",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "telling LLM-as-a-judge drift from a real product regression",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "product regression",
+  "type": "Concept",
+  "quote": "telling LLM-as-a-judge drift from a real product regression",
+  "id": "product-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "human-labeled anchor set",
+  "type": "Dataset",
+  "quote": "re-scoring a fixed human-labeled anchor set",
+  "id": "human-labeled-anchor-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "calibration practice",
+  "type": "Concept",
+  "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+  "id": "calibration-practice",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "stressed calibration sets",
+  "type": "Dataset",
+  "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+  "id": "stressed-calibration-sets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "independent human labeling",
+  "type": "Method",
+  "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+  "id": "independent-human-labeling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "chance-corrected agreement metrics",
+  "type": "Metric",
+  "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+  "id": "chance-corrected-agreement-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "fixed-order release gate",
+  "type": "Concept",
+  "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+  "id": "fixed-order-release-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "side-by-side migration procedure",
+  "type": "Method",
+  "quote": "lays out a side-by-side migration procedure for switching judges",
+  "id": "side-by-side-migration-procedure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "judge drift",
+  "type": "Concept",
+  "quote": "Judge drift must be read against a frozen anchor set.",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "anchor idea",
+  "type": "Concept",
+  "quote": "The anchor idea is formalized by the June 2026 arXiv preprint Who Drifted: the System or the Judge?",
+  "id": "anchor-idea",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "anchor set",
+  "type": "Concept",
+  "quote": "Judge drift must be read against a frozen anchor set.",
+  "id": "anchor-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "retained record",
+  "type": "Concept",
+  "quote": "The article says the retained record for each grade (case ID, dataset and product versions, stored output, generation and judge settings, rubric and parser versions, request ID) is what makes re-scoring possible after the fact.",
+  "id": "retained-record",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "re-scoring",
+  "type": "Method",
+  "quote": "The article says the retained record for each grade (case ID, dataset and product versions, stored output, generation and judge settings, rubric and parser versions, request ID) is what makes re-scoring possible after the fact.",
+  "id": "re-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "Who Drifted: the System or the Judge?",
+  "type": "Paper",
+  "quote": "The anchor idea is formalized by the June 2026 arXiv preprint Who Drifted: the System or the Judge?, which re-scores a fixed human-labeled anchor set at a steady interleave and returns a verdict of none, system, or judge.",
+  "id": "who-drifted-the-system-or-the-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic says a pinned Claude model ID keeps the underlying weights constant",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's snapshots lock a version while moving aliases such as chat-latest keep updating.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.7",
+  "type": "Tool",
+  "quote": "Claude Opus 4.7 and later reject the parameter",
+  "id": "claude-opus-4.7",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "chat-latest",
+  "type": "Tool",
+  "quote": "moving aliases such as chat-latest keep updating",
+  "id": "chat-latest",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "Temperature 0",
+  "type": "Concept",
+  "quote": "Temperature 0 no longer works as determinism advice",
+  "id": "temperature-0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "determinism",
+  "type": "Concept",
+  "quote": "Temperature 0 no longer works as determinism advice",
+  "id": "determinism",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "raw agreement",
+  "type": "Metric",
+  "quote": "93% raw agreement",
+  "id": "raw-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "kappa 0.59",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "fail recall",
+  "type": "Metric",
+  "quote": "60% fail recall",
+  "id": "fail-recall",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "fail precision",
+  "type": "Metric",
+  "quote": "67% fail precision",
+  "id": "fail-precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "chance-corrected metrics",
+  "type": "Concept",
+  "quote": "chance-corrected metrics",
+  "id": "chance-corrected-metric",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "release gate",
+  "type": "Concept",
+  "quote": "The release gate asks questions in a fixed order.",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "deterministic checks",
+  "type": "Method",
+  "quote": "Deterministic checks first, then anchor agreement outside the calibrated range",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "anchor agreement",
+  "type": "Concept",
+  "quote": "then anchor agreement outside the calibrated range",
+  "id": "anchor-agreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "frozen-output repeatability",
+  "type": "Concept",
+  "quote": "then frozen-output repeatability, then a policy-boundary decision",
+  "id": "frozen-output-repeatability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "policy-boundary decision",
+  "type": "Concept",
+  "quote": "then a policy-boundary decision, with everything else routed to human review",
+  "id": "policy-boundary-decision",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "human review",
+  "type": "Concept",
+  "quote": "with everything else routed to human review",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Tool",
+  "quote": "when the judge was switched and the category is not re-calibrated",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+  "kind": "source-note",
+  "surface": "human experts",
+  "type": "Person",
+  "quote": "when human experts cannot agree with each other",
+  "id": "human-experts",
+  "how": "new"
+ },
+ {
   "note": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
   "kind": "source-note",
   "surface": "LLM judge",
@@ -62322,7 +62763,7 @@
   "type": "Concept",
   "quote": "The LLM Test Pyramid redraws the classic test pyramid for systems with an LLM in the loop.",
   "id": "llm-test-pyramid",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-test-pyramid-testenigma",
@@ -62349,7 +62790,7 @@
   "type": "Method",
   "quote": "Component evals and regression harnesses anchor the middle layers.",
   "id": "component-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-test-pyramid-testenigma",
@@ -62376,7 +62817,7 @@
   "type": "Concept",
   "quote": "Layer 5 checks full multi-turn tasks with tool use and branching state",
   "id": "tool-use",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",

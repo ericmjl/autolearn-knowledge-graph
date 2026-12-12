@@ -1,0 +1,382 @@
+{
+ "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "dda1d27529df4000",
+ "extracted_at": "2026-12-11T18:33:28-05:00",
+ "seconds": 780.3,
+ "chunks": 5,
+ "chunk_errors": [],
+ "completion_tokens_all": 27662,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM-as-a-Judge Drift",
+   "type": "Concept",
+   "quote": "Notes on: LLM-as-a-Judge Drift: How to Tell It From a Real Regression"
+  },
+  {
+   "name": "LLM-as-a-judge",
+   "type": "Method",
+   "quote": "telling LLM-as-a-judge drift from a real product regression"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "telling LLM-as-a-judge drift from a real product regression"
+  },
+  {
+   "name": "product regression",
+   "type": "Concept",
+   "quote": "telling LLM-as-a-judge drift from a real product regression"
+  },
+  {
+   "name": "human-labeled anchor set",
+   "type": "Dataset",
+   "quote": "re-scoring a fixed human-labeled anchor set"
+  },
+  {
+   "name": "calibration practice",
+   "type": "Concept",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch."
+  },
+  {
+   "name": "stressed calibration sets",
+   "type": "Dataset",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch."
+  },
+  {
+   "name": "independent human labeling",
+   "type": "Method",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch."
+  },
+  {
+   "name": "chance-corrected agreement metrics",
+   "type": "Metric",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch."
+  },
+  {
+   "name": "fixed-order release gate",
+   "type": "Concept",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch."
+  },
+  {
+   "name": "side-by-side migration procedure",
+   "type": "Method",
+   "quote": "lays out a side-by-side migration procedure for switching judges"
+  },
+  {
+   "name": "judge drift",
+   "type": "Concept",
+   "quote": "Judge drift must be read against a frozen anchor set."
+  },
+  {
+   "name": "anchor idea",
+   "type": "Concept",
+   "quote": "The anchor idea is formalized by the June 2026 arXiv preprint Who Drifted: the System or the Judge?"
+  },
+  {
+   "name": "anchor set",
+   "type": "Concept",
+   "quote": "Judge drift must be read against a frozen anchor set."
+  },
+  {
+   "name": "retained record",
+   "type": "Concept",
+   "quote": "The article says the retained record for each grade (case ID, dataset and product versions, stored output, generation and judge settings, rubric and parser versions, request ID) is what makes re-scoring possible after the fact."
+  },
+  {
+   "name": "re-scoring",
+   "type": "Method",
+   "quote": "The article says the retained record for each grade (case ID, dataset and product versions, stored output, generation and judge settings, rubric and parser versions, request ID) is what makes re-scoring possible after the fact."
+  },
+  {
+   "name": "Who Drifted: the System or the Judge?",
+   "type": "Paper",
+   "quote": "The anchor idea is formalized by the June 2026 arXiv preprint Who Drifted: the System or the Judge?, which re-scores a fixed human-labeled anchor set at a steady interleave and returns a verdict of none, system, or judge."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic says a pinned Claude model ID keeps the underlying weights constant"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's snapshots lock a version while moving aliases such as chat-latest keep updating."
+  },
+  {
+   "name": "Claude Opus 4.7",
+   "type": "Tool",
+   "quote": "Claude Opus 4.7 and later reject the parameter"
+  },
+  {
+   "name": "chat-latest",
+   "type": "Tool",
+   "quote": "moving aliases such as chat-latest keep updating"
+  },
+  {
+   "name": "Temperature 0",
+   "type": "Concept",
+   "quote": "Temperature 0 no longer works as determinism advice"
+  },
+  {
+   "name": "determinism",
+   "type": "Concept",
+   "quote": "Temperature 0 no longer works as determinism advice"
+  },
+  {
+   "name": "raw agreement",
+   "type": "Metric",
+   "quote": "93% raw agreement"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "kappa 0.59"
+  },
+  {
+   "name": "fail recall",
+   "type": "Metric",
+   "quote": "60% fail recall"
+  },
+  {
+   "name": "fail precision",
+   "type": "Metric",
+   "quote": "67% fail precision"
+  },
+  {
+   "name": "chance-corrected metrics",
+   "type": "Concept",
+   "quote": "chance-corrected metrics"
+  },
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "The release gate asks questions in a fixed order."
+  },
+  {
+   "name": "deterministic checks",
+   "type": "Method",
+   "quote": "Deterministic checks first, then anchor agreement outside the calibrated range"
+  },
+  {
+   "name": "anchor agreement",
+   "type": "Concept",
+   "quote": "then anchor agreement outside the calibrated range"
+  },
+  {
+   "name": "frozen-output repeatability",
+   "type": "Concept",
+   "quote": "then frozen-output repeatability, then a policy-boundary decision"
+  },
+  {
+   "name": "policy-boundary decision",
+   "type": "Concept",
+   "quote": "then a policy-boundary decision, with everything else routed to human review"
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "with everything else routed to human review"
+  },
+  {
+   "name": "judge",
+   "type": "Tool",
+   "quote": "when the judge was switched and the category is not re-calibrated"
+  },
+  {
+   "name": "human experts",
+   "type": "Person",
+   "quote": "when human experts cannot agree with each other"
+  }
+ ],
+ "relations": [
+  {
+   "source": "drift",
+   "relation": "contrasts_with",
+   "target": "product regression",
+   "quote": "telling LLM-as-a-judge drift from a real product regression",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly tells drift from product regression."
+  },
+  {
+   "source": "stressed calibration sets",
+   "relation": "part_of",
+   "target": "calibration practice",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+   "verifier": "supported",
+   "verifier_reason": "Listed as component of calibration practice."
+  },
+  {
+   "source": "independent human labeling",
+   "relation": "part_of",
+   "target": "calibration practice",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+   "verifier": "supported",
+   "verifier_reason": "Listed as component of calibration practice."
+  },
+  {
+   "source": "chance-corrected agreement metrics",
+   "relation": "part_of",
+   "target": "calibration practice",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+   "verifier": "supported",
+   "verifier_reason": "Listed as component of calibration practice."
+  },
+  {
+   "source": "fixed-order release gate",
+   "relation": "part_of",
+   "target": "calibration practice",
+   "quote": "closes with calibration practice: stressed calibration sets, independent human labeling, chance-corrected agreement metrics, and a fixed-order release gate with a human-review branch.",
+   "verifier": "supported",
+   "verifier_reason": "Listed as component of calibration practice."
+  },
+  {
+   "source": "judge drift",
+   "relation": "contrasts_with",
+   "target": "product regression",
+   "quote": "Two frozen re-runs separate judge drift from product regression.",
+   "verifier": "supported",
+   "verifier_reason": "Quote separates judge drift from product regression."
+  },
+  {
+   "source": "judge drift",
+   "relation": "depends_on",
+   "target": "anchor set",
+   "quote": "Judge drift must be read against a frozen anchor set.",
+   "verifier": "supported",
+   "verifier_reason": "Judge drift must be read against frozen anchor set."
+  },
+  {
+   "source": "Who Drifted: the System or the Judge?",
+   "relation": "uses",
+   "target": "anchor set",
+   "quote": "The anchor idea is formalized by the June 2026 arXiv preprint Who Drifted: the System or the Judge?, which re-scores a fixed human-labeled anchor set at a steady interleave",
+   "verifier": "supported",
+   "verifier_reason": "Preprint re-scores a fixed human-labeled anchor set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "re-scoring",
+   "relation": "depends_on",
+   "target": "retained record",
+   "quote": "The article says the retained record for each grade (case ID, dataset and product versions, stored output, generation and judge settings, rubric and parser versions, request ID) is what makes re-scoring possible after the fact.",
+   "verifier": "supported",
+   "verifier_reason": "Retained record makes re-scoring possible."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "contrasts_with",
+   "target": "OpenAI",
+   "quote": "Anthropic says a pinned Claude model ID keeps the underlying weights constant but the request router, safety classifiers and sampling logic can change, occasionally producing minor behavior differences on an unchanged ID. OpenAI's snapshots lock a version while moving aliases such as chat-latest keep updating.",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic and OpenAI approaches set against each other."
+  },
+  {
+   "source": "Temperature 0",
+   "relation": "contrasts_with",
+   "target": "determinism",
+   "quote": "Temperature 0 no longer works as determinism advice",
+   "verifier": "supported",
+   "verifier_reason": "Temperature 0 no longer works as determinism advice."
+  },
+  {
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "kappa",
+   "quote": "Raw agreement with human labels hides failure miss rates. In the worked example, 200 anchors with 20 human FAIL labels give 93% raw agreement, kappa 0.59",
+   "verifier": "supported",
+   "verifier_reason": "Raw agreement hides failure miss rates; kappa given alongside."
+  },
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "deterministic checks",
+   "quote": "The release gate asks questions in a fixed order. Deterministic checks first, then anchor agreement outside the calibrated range",
+   "verifier": "supported",
+   "verifier_reason": "Deterministic checks are first gate step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "anchor agreement",
+   "quote": "The release gate asks questions in a fixed order. Deterministic checks first, then anchor agreement outside the calibrated range",
+   "verifier": "supported",
+   "verifier_reason": "Anchor agreement is a gate step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "frozen-output repeatability",
+   "quote": "The release gate asks questions in a fixed order. Deterministic checks first, then anchor agreement outside the calibrated range, then frozen-output repeatability",
+   "verifier": "supported",
+   "verifier_reason": "Frozen-output repeatability is a gate step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "policy-boundary decision",
+   "quote": "The release gate asks questions in a fixed order. Deterministic checks first, then anchor agreement outside the calibrated range, then frozen-output repeatability, then a policy-boundary decision",
+   "verifier": "supported",
+   "verifier_reason": "Policy-boundary decision is a gate step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "human review",
+   "quote": "The release gate asks questions in a fixed order. Deterministic checks first, then anchor agreement outside the calibrated range, then frozen-output repeatability, then a policy-boundary decision, with everything else routed to human review.",
+   "verifier": "supported",
+   "verifier_reason": "Everything else routed to human review.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "anchor idea",
+    "relation": "proposed_by",
+    "target": "Who Drifted: the System or the Judge?",
+    "quote": "The anchor idea is formalized by the June 2026 arXiv preprint Who Drifted: the System or the Judge?"
+   },
+   "reason": "proposed_by target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 38,
+  "relations": 20
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "fail recall",
+   "quote": "93% raw agreement, kappa 0.59, 60% fail recall and 67% fail precision",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only lists raw agreement and fail recall values."
+  },
+  {
+   "source": "raw agreement",
+   "relation": "contrasts_with",
+   "target": "fail precision",
+   "quote": "93% raw agreement, kappa 0.59, 60% fail recall and 67% fail precision",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only lists raw agreement and fail precision values."
+  }
+ ]
+}

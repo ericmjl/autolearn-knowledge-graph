@@ -1,0 +1,160 @@
+{
+ "note": "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "edb077d528ce186b",
+ "extracted_at": "2026-12-11T18:22:10-05:00",
+ "prompt_tokens": 1500,
+ "completion_tokens": 3855,
+ "reasoning_tokens": 2780,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 111.1,
+ "completion_tokens_all": 3855,
+ "entities": [
+  {
+   "name": "frozen replay",
+   "type": "Method",
+   "quote": "The mechanism pairs a frozen replay with a fixed-order gate."
+  },
+  {
+   "name": "fixed-order gate",
+   "type": "Method",
+   "quote": "The mechanism pairs a frozen replay with a fixed-order gate."
+  },
+  {
+   "name": "measurement defect",
+   "type": "Concept",
+   "quote": "until the replays say otherwise, it is a measurement defect, not a product verdict."
+  },
+  {
+   "name": "anchors",
+   "type": "Dataset",
+   "quote": "on 200 anchors"
+  },
+  {
+   "name": "raw agreement",
+   "type": "Metric",
+   "quote": "a judge reaching 93% raw agreement on 200 anchors"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "with kappa 0.59 and fail precision 67%"
+  },
+  {
+   "name": "fail precision",
+   "type": "Metric",
+   "quote": "with kappa 0.59 and fail precision 67%"
+  },
+  {
+   "name": "rho",
+   "type": "Metric",
+   "quote": "persona reweighting lifting in-sample rho from 0.71 to 0.80"
+  },
+  {
+   "name": "persona reweighting",
+   "type": "Method",
+   "quote": "persona reweighting lifting in-sample rho from 0.71 to 0.80"
+  },
+  {
+   "name": "leave-one-stratum-out",
+   "type": "Method",
+   "quote": "only for it to fall to rho=0.68 under leave-one-stratum-out"
+  },
+  {
+   "name": "recalibration",
+   "type": "Method",
+   "quote": "recalibration and replay are two different instruments"
+  },
+  {
+   "name": "replay",
+   "type": "Method",
+   "quote": "recalibration and replay are two different instruments"
+  },
+  {
+   "name": "holdout",
+   "type": "Concept",
+   "quote": "the holdout asks whether the construct holds"
+  }
+ ],
+ "relations": [
+  {
+   "source": "frozen replay",
+   "relation": "uses",
+   "target": "fixed-order gate",
+   "quote": "The mechanism pairs a frozen replay with a fixed-order gate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the mechanism pairs frozen replay with a fixed-order gate.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "replay",
+   "relation": "contrasts_with",
+   "target": "holdout",
+   "quote": "replay asks whether the measurement moved, and the holdout asks whether the construct holds",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets replay and holdout as asking different questions."
+  },
+  {
+   "source": "recalibration",
+   "relation": "contrasts_with",
+   "target": "replay",
+   "quote": "recalibration and replay are two different instruments",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly calls recalibration and replay two different instruments."
+  },
+  {
+   "source": "persona reweighting",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "persona reweighting lifting in-sample rho from 0.71 to 0.80",
+   "verifier": "supported",
+   "verifier_reason": "Quote says persona reweighting lifts in-sample rho."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "anchors",
+   "relation": "measured_by",
+   "target": "raw agreement",
+   "quote": "a judge reaching 93% raw agreement on 200 anchors",
+   "verifier": "co_mention",
+   "verifier_reason": "Raw agreement is reported for a judge on anchors, not for anchors."
+  },
+  {
+   "source": "anchors",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "a judge reaching 93% raw agreement on 200 anchors (20 human FAILs) still caught only 60% of real failures, with kappa 0.59 and fail precision 67%",
+   "verifier": "co_mention",
+   "verifier_reason": "Kappa is reported for the judge, not for the anchors."
+  },
+  {
+   "source": "anchors",
+   "relation": "measured_by",
+   "target": "fail precision",
+   "quote": "a judge reaching 93% raw agreement on 200 anchors (20 human FAILs) still caught only 60% of real failures, with kappa 0.59 and fail precision 67%",
+   "verifier": "co_mention",
+   "verifier_reason": "Fail precision is reported for the judge, not for the anchors."
+  },
+  {
+   "source": "leave-one-stratum-out",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "only for it to fall to rho=0.68 under leave-one-stratum-out",
+   "verifier": "co_mention",
+   "verifier_reason": "Rho falls under leave-one-stratum-out; no measured_by relation asserted."
+  }
+ ]
+}
