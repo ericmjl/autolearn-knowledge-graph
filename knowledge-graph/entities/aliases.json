@@ -36456,6 +36456,84 @@
    "type": "Person",
    "aliases": [],
    "status": "auto"
+  },
+  "skypilot": {
+   "name": "SkyPilot",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "circumventing-restrictions": {
+   "name": "Circumventing restrictions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "competent-problem-solving": {
+   "name": "competent problem-solving",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instruction-quality": {
+   "name": "instruction quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-agent-governance": {
+   "name": "Production agent governance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absolute-counts": {
+   "name": "absolute counts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "1-anomaly-rate": {
+   "name": "1% anomaly rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absolute-count-reporting": {
+   "name": "absolute-count reporting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-family-monitor": {
+   "name": "GPT-family monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rule-based-checks": {
+   "name": "rule-based checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "circumvention": {
+   "name": "circumvention",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheming": {
+   "name": "scheming",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "circumvention-rates": {
+   "name": "circumvention rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -53161,6 +53239,26 @@
    "string": 0.667,
    "cosine": 0.861,
    "note": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "competent problem-solving",
+   "b": "honest problem solving",
+   "b_id": "honest-problem-solving",
+   "string": 0.809,
+   "cosine": 0.771,
+   "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "absolute-count reporting",
+   "b": "absolute counts",
+   "b_id": "absolute-counts",
+   "string": 0.737,
+   "cosine": 0.907,
+   "note": "production-misalignment-is-a-count-not-a-rate",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

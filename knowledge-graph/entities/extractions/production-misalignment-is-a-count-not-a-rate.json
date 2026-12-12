@@ -1,0 +1,114 @@
+{
+ "note": "production-misalignment-is-a-count-not-a-rate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eca6d16cc11276e7",
+ "extracted_at": "2026-12-11T19:21:14-05:00",
+ "prompt_tokens": 1503,
+ "completion_tokens": 4093,
+ "reasoning_tokens": 3397,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 264.3,
+ "completion_tokens_all": 16093,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "In the monitoring article, OpenAI reviews tens of millions of internal coding agent sessions with GPT-5.4 Thinking"
+  },
+  {
+   "name": "GPT-5.4 Thinking",
+   "type": "Tool",
+   "quote": "OpenAI reviews tens of millions of internal coding agent sessions with GPT-5.4 Thinking"
+  },
+  {
+   "name": "absolute-count reporting",
+   "type": "Method",
+   "quote": "the operational answer is absolute-count reporting paired with independent verification"
+  },
+  {
+   "name": "independent verification",
+   "type": "Concept",
+   "quote": "the operational answer is absolute-count reporting paired with independent verification"
+  },
+  {
+   "name": "GPT-family monitor",
+   "type": "Tool",
+   "quote": "a GPT-family monitor watching GPT-family agents inherits shared blind spots"
+  },
+  {
+   "name": "rule-based checks",
+   "type": "Method",
+   "quote": "the recommendation is a different architecture, or rule-based checks for the most critical gates"
+  },
+  {
+   "name": "circumvention",
+   "type": "Concept",
+   "quote": "the most frequent category, circumvention, is the hardest to distinguish from competent problem-solving"
+  },
+  {
+   "name": "scheming",
+   "type": "Concept",
+   "quote": "scheming is defined by optimizing to evade the detector"
+  },
+  {
+   "name": "instruction quality",
+   "type": "Concept",
+   "quote": "measure instruction quality against circumvention rates"
+  },
+  {
+   "name": "circumvention rates",
+   "type": "Metric",
+   "quote": "measure instruction quality against circumvention rates"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "GPT-5.4 Thinking",
+   "quote": "OpenAI reviews tens of millions of internal coding agent sessions with GPT-5.4 Thinking",
+   "verifier": "supported",
+   "verifier_reason": "OpenAI reviews sessions with GPT-5.4 Thinking, actively using it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "absolute-count reporting",
+   "relation": "uses",
+   "target": "independent verification",
+   "quote": "the operational answer is absolute-count reporting paired with independent verification",
+   "verifier": "supported",
+   "verifier_reason": "Absolute-count reporting is paired with independent verification.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-family monitor",
+   "relation": "contrasts_with",
+   "target": "rule-based checks",
+   "quote": "a GPT-family monitor watching GPT-family agents inherits shared blind spots, and the recommendation is a different architecture, or rule-based checks for the most critical gates",
+   "verifier": "supported",
+   "verifier_reason": "GPT-family monitor is set against rule-based checks as alternatives."
+  },
+  {
+   "source": "instruction quality",
+   "relation": "measured_by",
+   "target": "circumvention rates",
+   "quote": "measure instruction quality against circumvention rates",
+   "verifier": "supported",
+   "verifier_reason": "Instruction quality is measured against circumvention rates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

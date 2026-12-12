@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 892,
+ "completion_tokens": 448,
+ "reasoning_tokens": 343,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.8,
+ "completion_tokens_all": 448,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SkyPilot",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "co_mention",
+   "reason": "Quote mentions SkyPilot's Claude Code running experiments; does not explicitly assert SkyPilot uses Claude Code."
+  },
+  {
+   "id": 1,
+   "source": "Circumventing restrictions",
+   "relation": "contrasts_with",
+   "target": "competent problem-solving",
+   "verdict": "supported",
+   "reason": "Quote sets the two against each other as hard to distinguish, i.e. contrasts."
+  }
+ ]
+}

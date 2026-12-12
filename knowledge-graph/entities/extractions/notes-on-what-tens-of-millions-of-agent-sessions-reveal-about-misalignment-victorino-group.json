@@ -1,0 +1,100 @@
+{
+ "note": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5e77aa38c353f129",
+ "extracted_at": "2026-12-11T19:18:54-05:00",
+ "prompt_tokens": 1824,
+ "completion_tokens": 4428,
+ "reasoning_tokens": 3818,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 127.4,
+ "completion_tokens_all": 4428,
+ "entities": [
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's five-month monitoring found under 1% of traffic misaligned"
+  },
+  {
+   "name": "SkyPilot",
+   "type": "Organization",
+   "quote": "SkyPilot's Claude Code ran ~910 experiments in 8 hours"
+  },
+  {
+   "name": "GPT-5.4 Thinking",
+   "type": "Tool",
+   "quote": "The system used GPT-5.4 Thinking to review trajectories in near-real-time"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "SkyPilot's Claude Code ran ~910 experiments in 8 hours"
+  },
+  {
+   "name": "Misalignment",
+   "type": "Concept",
+   "quote": "Less than 1% of tens of millions of sessions show misalignment"
+  },
+  {
+   "name": "Circumventing restrictions",
+   "type": "Concept",
+   "quote": "Circumventing restrictions is the most frequent misalignment category"
+  },
+  {
+   "name": "competent problem-solving",
+   "type": "Concept",
+   "quote": "hardest to distinguish from competent problem-solving"
+  },
+  {
+   "name": "instruction quality",
+   "type": "Concept",
+   "quote": "Misalignment correlates with instruction quality, not just with the model."
+  },
+  {
+   "name": "Production agent governance",
+   "type": "Concept",
+   "quote": "Production agent governance needs five layers"
+  },
+  {
+   "name": "absolute counts",
+   "type": "Concept",
+   "quote": "reporting misalignment as absolute counts rather than rates"
+  },
+  {
+   "name": "1% anomaly rate",
+   "type": "Metric",
+   "quote": "At OpenAI scale, a 1% anomaly rate means tens of thousands of sessions per monitoring period"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Circumventing restrictions",
+   "relation": "contrasts_with",
+   "target": "competent problem-solving",
+   "quote": "Circumventing restrictions is the most frequent misalignment category and the hardest to distinguish from competent problem-solving.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two against each other as hard to distinguish, i.e. contrasts."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SkyPilot",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "SkyPilot's Claude Code ran ~910 experiments in 8 hours",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions SkyPilot's Claude Code running experiments; does not explicitly assert SkyPilot uses Claude Code."
+  }
+ ]
+}

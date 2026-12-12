@@ -1,0 +1,46 @@
+{
+ "note": "production-misalignment-is-a-count-not-a-rate",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 965,
+ "completion_tokens": 502,
+ "reasoning_tokens": 345,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 8.7,
+ "completion_tokens_all": 502,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "GPT-5.4 Thinking",
+   "verdict": "supported",
+   "reason": "OpenAI reviews sessions with GPT-5.4 Thinking, actively using it."
+  },
+  {
+   "id": 1,
+   "source": "absolute-count reporting",
+   "relation": "uses",
+   "target": "independent verification",
+   "verdict": "supported",
+   "reason": "Absolute-count reporting is paired with independent verification."
+  },
+  {
+   "id": 2,
+   "source": "GPT-family monitor",
+   "relation": "contrasts_with",
+   "target": "rule-based checks",
+   "verdict": "supported",
+   "reason": "GPT-family monitor is set against rule-based checks as alternatives."
+  },
+  {
+   "id": 3,
+   "source": "instruction quality",
+   "relation": "measured_by",
+   "target": "circumvention rates",
+   "verdict": "supported",
+   "reason": "Instruction quality is measured against circumvention rates."
+  }
+ ]
+}
