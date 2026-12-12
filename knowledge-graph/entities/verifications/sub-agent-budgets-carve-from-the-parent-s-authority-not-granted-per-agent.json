@@ -1,0 +1,54 @@
+{
+ "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1011,
+ "completion_tokens": 788,
+ "reasoning_tokens": 582,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.9,
+ "completion_tokens_all": 788,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "delegation tree",
+   "relation": "uses",
+   "target": "scoped tokens",
+   "verdict": "supported",
+   "reason": "Quote says mechanism is a delegation tree with scoped tokens."
+  },
+  {
+   "id": 1,
+   "source": "rate limits",
+   "relation": "measured_by",
+   "target": "requests per minute",
+   "verdict": "supported",
+   "reason": "Quote states rate limits count in req/min, not dollars."
+  },
+  {
+   "id": 2,
+   "source": "delegation edge",
+   "relation": "contrasts_with",
+   "target": "API key",
+   "verdict": "supported",
+   "reason": "\"rather than the API key\" sets delegation edge against API key."
+  },
+  {
+   "id": 3,
+   "source": "delegation edge",
+   "relation": "uses",
+   "target": "parent token",
+   "verdict": "supported",
+   "reason": "Quote places ceiling at delegation edge and mints parent token there."
+  },
+  {
+   "id": 4,
+   "source": "runtime budget caps",
+   "relation": "contrasts_with",
+   "target": "self-prediction",
+   "verdict": "supported",
+   "reason": "\"runtime budget caps, not self-prediction\" contrasts the two."
+  }
+ ]
+}

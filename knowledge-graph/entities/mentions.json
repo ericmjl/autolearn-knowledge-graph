@@ -9636,7 +9636,7 @@
   "type": "Concept",
   "quote": "Content-level overlap, not substring matching, certifies a rewritten benchmark prompt.",
   "id": "content-level-overlap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9654,7 +9654,7 @@
   "type": "Method",
   "quote": "layers 13-gram overlap as a first-pass filter (C above 0.8 for n >= 13)",
   "id": "13-gram-overlap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9663,7 +9663,7 @@
   "type": "Method",
   "quote": "MinHash with LSH at a 0.5 Jaccard threshold to screen trillion-token corpora in hours",
   "id": "minhash-with-lsh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9672,7 +9672,7 @@
   "type": "Method",
   "quote": "sentence-embedding cosine similarity above 0.9 for paraphrases",
   "id": "sentence-embedding-cosine-similarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9681,7 +9681,7 @@
   "type": "Method",
   "quote": "AST canonicalization (parse, strip comments, rename variables, hash the normalized tree) for code",
   "id": "ast-canonicalization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9690,7 +9690,7 @@
   "type": "Method",
   "quote": "differential perplexity against an uncontaminated reference model when training data stays private",
   "id": "differential-perplexity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9699,7 +9699,7 @@
   "type": "Method",
   "quote": "an order-insensitive Jaccard word-set check reaches 100% on exact, reorder and synonym pairs",
   "id": "order-insensitive-jaccard-word-set-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9708,7 +9708,7 @@
   "type": "Concept",
   "quote": "the compositional-contamination case where the components are benign in isolation yet jointly preserve the task",
   "id": "compositional-contamination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9717,7 +9717,7 @@
   "type": "Metric",
   "quote": "MinHash with LSH at a 0.5 Jaccard threshold",
   "id": "jaccard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9726,7 +9726,7 @@
   "type": "Metric",
   "quote": "compare public-split accuracy against private-split accuracy",
   "id": "public-split-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -9735,7 +9735,7 @@
   "type": "Metric",
   "quote": "compare public-split accuracy against private-split accuracy",
   "id": "private-split-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "context-binding-closes-replay-not-the-evidence-gap",
@@ -25353,6 +25353,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "hierarchical budgets",
+  "type": "Concept",
+  "quote": "Hierarchical budgets carve each helper's budget out of its parent's.",
+  "id": "hierarchical-budgets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "gateway-level enforcement",
+  "type": "Method",
+  "quote": "Gateway-level enforcement blocks costly calls before they execute.",
+  "id": "gateway-level-enforcement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "Enforcement lives at a gateway (HTTP/MCP layer), cross-framework, before the call goes through",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "LangChain",
+  "type": "Tool",
+  "quote": "Framework tracking, like LangChain callbacks or CrewAI usage tracking",
+  "id": "langchain",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "CrewAI",
+  "type": "Tool",
+  "quote": "Framework tracking, like LangChain callbacks or CrewAI usage tracking",
+  "id": "crewai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "application-level cost tracking",
+  "type": "Concept",
+  "quote": "Application-level cost tracking is per-framework and happens after the call.",
+  "id": "application-level-cost-tracking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "provider API-key spend caps",
+  "type": "Concept",
+  "quote": "the three existing controls, provider API-key spend caps per agent",
+  "id": "provider-api-key-spend-caps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "rate limiting",
+  "type": "Method",
+  "quote": "Rate limiting does not understand delegation trees.",
+  "id": "rate-limiting",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "token revocation",
+  "type": "Concept",
+  "quote": "Token revocation cascades to the whole tree.",
+  "id": "token-revocation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "delegation scope",
+  "type": "Concept",
+  "quote": "Delegation scope can only narrow, never widen.",
+  "id": "delegation-scope",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "requests per minute",
+  "type": "Metric",
+  "quote": "requests per minute is not dollars per minute",
+  "id": "requests-per-minute",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+  "kind": "source-note",
+  "surface": "dollars per minute",
+  "type": "Metric",
+  "quote": "requests per minute is not dollars per minute",
+  "id": "dollars-per-minute",
+  "how": "new"
+ },
+ {
   "note": "notes-on-agent-that-matters-an-attribution-framework-for-multi-agent-llms",
   "kind": "source-note",
   "surface": "Agent That Matters",
@@ -29526,7 +29634,7 @@
   "type": "Method",
   "quote": "n-gram overlap's C(B,T) ratio as a first-pass filter",
   "id": "n-gram-overlap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29535,7 +29643,7 @@
   "type": "Metric",
   "quote": "The contamination signal C(B,T) = |N_B n-grams intersecting N_T n-grams| / |N_B|",
   "id": "c",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29544,7 +29652,7 @@
   "type": "Method",
   "quote": "MinHash and LSH scale near-duplicate detection to trillion-token corpora.",
   "id": "minhash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29553,7 +29661,7 @@
   "type": "Method",
   "quote": "MinHash with LSH for near-duplicate screening at trillion-token scale",
   "id": "lsh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29562,7 +29670,7 @@
   "type": "Metric",
   "quote": "whose probability of matching equals the Jaccard similarity of the underlying sets",
   "id": "jaccard-similarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29571,7 +29679,7 @@
   "type": "Method",
   "quote": "sentence embedding similarity for paraphrases",
   "id": "sentence-embedding-similarity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29589,7 +29697,7 @@
   "type": "Concept",
   "quote": "Parse code to Abstract Syntax Trees",
   "id": "abstract-syntax-trees",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29607,7 +29715,7 @@
   "type": "Metric",
   "quote": "Delta(x) = PPL_reference(x) - PPL_suspect(x)",
   "id": "delta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29616,7 +29724,7 @@
   "type": "Method",
   "quote": "Statistical holdout-split gaps give population-level evidence.",
   "id": "statistical-holdout-split-gaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmark-contamination-in-llms-detection",
@@ -29625,7 +29733,7 @@
   "type": "Metric",
   "quote": "gives contamination signal acc_public - acc_private",
   "id": "acc_public---acc_private",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
@@ -82095,6 +82203,114 @@
   "type": "Concept",
   "quote": "the reference-free judge caught only 5 of 13",
   "id": "reference-free-judge",
+  "how": "alias"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "delegation tree",
+  "type": "Concept",
+  "quote": "The mechanism is a delegation tree with scoped tokens.",
+  "id": "delegation-tree",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "scoped tokens",
+  "type": "Concept",
+  "quote": "The mechanism is a delegation tree with scoped tokens.",
+  "id": "scoped-tokens",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "HTTP/MCP layer",
+  "type": "Tool",
+  "quote": "Enforcement at the gateway, the HTTP/MCP layer, works cross-framework and blocks costly calls before they execute.",
+  "id": "http-mcp-layer",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "provider-level per-agent keys",
+  "type": "Concept",
+  "quote": "Provider-level per-agent keys do not share a ceiling and make key management combinatorial.",
+  "id": "provider-level-per-agent-keys",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "framework trackers",
+  "type": "Concept",
+  "quote": "Framework trackers observe spend after the call and cover only agents built with that framework.",
+  "id": "framework-trackers",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "rate limits",
+  "type": "Concept",
+  "quote": "Rate limits count 100 req/min per agent and 800 req/min across the tree, and requests per minute is not dollars per minute.",
+  "id": "rate-limits",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "requests per minute",
+  "type": "Metric",
+  "quote": "Rate limits count 100 req/min per agent and 800 req/min across the tree, and requests per minute is not dollars per minute.",
+  "id": "requests-per-minute",
+  "how": "alias"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "delegation edge",
+  "type": "Concept",
+  "quote": "Put the ceiling at the delegation edge rather than the API key or the framework: mint one parent token with a total budget",
+  "id": "delegation-edge",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "API key",
+  "type": "Concept",
+  "quote": "Put the ceiling at the delegation edge rather than the API key or the framework: mint one parent token with a total budget",
+  "id": "api-key",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "parent token",
+  "type": "Concept",
+  "quote": "Put the ceiling at the delegation edge rather than the API key or the framework: mint one parent token with a total budget",
+  "id": "parent-token",
+  "how": "new"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "runtime budget caps",
+  "type": "Concept",
+  "quote": "(see: runtime budget caps, not self-prediction)",
+  "id": "runtime-budget-caps",
+  "how": "alias"
+ },
+ {
+  "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+  "kind": "evergreen",
+  "surface": "self-prediction",
+  "type": "Concept",
+  "quote": "(see: runtime budget caps, not self-prediction)",
+  "id": "self-prediction",
   "how": "alias"
  },
  {

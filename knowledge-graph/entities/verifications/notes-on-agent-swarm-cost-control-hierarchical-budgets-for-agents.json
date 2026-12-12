@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 985,
+ "completion_tokens": 743,
+ "reasoning_tokens": 589,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.2,
+ "completion_tokens_all": 743,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gateway-level enforcement",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "supported",
+   "reason": "Quote places enforcement at the HTTP/MCP layer."
+  },
+  {
+   "id": 1,
+   "source": "LangChain",
+   "relation": "part_of",
+   "target": "application-level cost tracking",
+   "verdict": "co_mention",
+   "reason": "LangChain callbacks are only an example of framework tracking."
+  },
+  {
+   "id": 2,
+   "source": "CrewAI",
+   "relation": "part_of",
+   "target": "application-level cost tracking",
+   "verdict": "co_mention",
+   "reason": "CrewAI usage tracking is only an example of framework tracking."
+  },
+  {
+   "id": 3,
+   "source": "requests per minute",
+   "relation": "contrasts_with",
+   "target": "dollars per minute",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts the two metrics."
+  }
+ ]
+}

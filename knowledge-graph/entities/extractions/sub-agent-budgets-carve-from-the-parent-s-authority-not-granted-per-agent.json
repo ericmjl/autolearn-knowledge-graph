@@ -1,0 +1,132 @@
+{
+ "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c0deda84b8ad186d",
+ "extracted_at": "2026-12-11T23:19:59-05:00",
+ "prompt_tokens": 1432,
+ "completion_tokens": 4591,
+ "reasoning_tokens": 3665,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.3,
+ "completion_tokens_all": 4591,
+ "entities": [
+  {
+   "name": "delegation tree",
+   "type": "Concept",
+   "quote": "The mechanism is a delegation tree with scoped tokens."
+  },
+  {
+   "name": "scoped tokens",
+   "type": "Concept",
+   "quote": "The mechanism is a delegation tree with scoped tokens."
+  },
+  {
+   "name": "HTTP/MCP layer",
+   "type": "Tool",
+   "quote": "Enforcement at the gateway, the HTTP/MCP layer, works cross-framework and blocks costly calls before they execute."
+  },
+  {
+   "name": "provider-level per-agent keys",
+   "type": "Concept",
+   "quote": "Provider-level per-agent keys do not share a ceiling and make key management combinatorial."
+  },
+  {
+   "name": "framework trackers",
+   "type": "Concept",
+   "quote": "Framework trackers observe spend after the call and cover only agents built with that framework."
+  },
+  {
+   "name": "rate limits",
+   "type": "Concept",
+   "quote": "Rate limits count 100 req/min per agent and 800 req/min across the tree, and requests per minute is not dollars per minute."
+  },
+  {
+   "name": "requests per minute",
+   "type": "Metric",
+   "quote": "Rate limits count 100 req/min per agent and 800 req/min across the tree, and requests per minute is not dollars per minute."
+  },
+  {
+   "name": "delegation edge",
+   "type": "Concept",
+   "quote": "Put the ceiling at the delegation edge rather than the API key or the framework: mint one parent token with a total budget"
+  },
+  {
+   "name": "API key",
+   "type": "Concept",
+   "quote": "Put the ceiling at the delegation edge rather than the API key or the framework: mint one parent token with a total budget"
+  },
+  {
+   "name": "parent token",
+   "type": "Concept",
+   "quote": "Put the ceiling at the delegation edge rather than the API key or the framework: mint one parent token with a total budget"
+  },
+  {
+   "name": "runtime budget caps",
+   "type": "Concept",
+   "quote": "(see: runtime budget caps, not self-prediction)"
+  },
+  {
+   "name": "self-prediction",
+   "type": "Concept",
+   "quote": "(see: runtime budget caps, not self-prediction)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "delegation tree",
+   "relation": "uses",
+   "target": "scoped tokens",
+   "quote": "The mechanism is a delegation tree with scoped tokens.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says mechanism is a delegation tree with scoped tokens.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "rate limits",
+   "relation": "measured_by",
+   "target": "requests per minute",
+   "quote": "Rate limits count 100 req/min per agent and 800 req/min across the tree, and requests per minute is not dollars per minute.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states rate limits count in req/min, not dollars."
+  },
+  {
+   "source": "delegation edge",
+   "relation": "contrasts_with",
+   "target": "API key",
+   "quote": "Put the ceiling at the delegation edge rather than the API key or the framework: mint one parent token with a total budget",
+   "verifier": "supported",
+   "verifier_reason": "\"rather than the API key\" sets delegation edge against API key."
+  },
+  {
+   "source": "delegation edge",
+   "relation": "uses",
+   "target": "parent token",
+   "quote": "Put the ceiling at the delegation edge rather than the API key or the framework: mint one parent token with a total budget",
+   "verifier": "supported",
+   "verifier_reason": "Quote places ceiling at delegation edge and mints parent token there.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "runtime budget caps",
+   "relation": "contrasts_with",
+   "target": "self-prediction",
+   "quote": "(see: runtime budget caps, not self-prediction)",
+   "verifier": "supported",
+   "verifier_reason": "\"runtime budget caps, not self-prediction\" contrasts the two."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

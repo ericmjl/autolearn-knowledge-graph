@@ -36783,6 +36783,114 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "hierarchical-budgets": {
+   "name": "hierarchical budgets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gateway-level-enforcement": {
+   "name": "gateway-level enforcement",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "application-level-cost-tracking": {
+   "name": "application-level cost tracking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-api-key-spend-caps": {
+   "name": "provider API-key spend caps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rate-limiting": {
+   "name": "rate limiting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-revocation": {
+   "name": "token revocation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation-scope": {
+   "name": "delegation scope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "requests-per-minute": {
+   "name": "requests per minute",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dollars-per-minute": {
+   "name": "dollars per minute",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation-tree": {
+   "name": "delegation tree",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scoped-tokens": {
+   "name": "scoped tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "http-mcp-layer": {
+   "name": "HTTP/MCP layer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-level-per-agent-keys": {
+   "name": "provider-level per-agent keys",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "framework-trackers": {
+   "name": "framework trackers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rate-limits": {
+   "name": "rate limits",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delegation-edge": {
+   "name": "delegation edge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "api-key": {
+   "name": "API key",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parent-token": {
+   "name": "parent token",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -53628,6 +53736,76 @@
    "string": 0.833,
    "cosine": 0.847,
    "note": "notes-on-benchmark-contamination-in-llms-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hierarchical budgets",
+   "b": "hierarchical teams",
+   "b_id": "hierarchical-teams",
+   "string": 0.778,
+   "cosine": 0.796,
+   "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "delegation scope",
+   "b": "Delegation token",
+   "b_id": "delegation-token",
+   "string": 0.812,
+   "cosine": 0.804,
+   "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "delegation tree",
+   "b": "Delegation token",
+   "b_id": "delegation-token",
+   "string": 0.839,
+   "cosine": 0.82,
+   "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "scoped tokens",
+   "b": "scoped transfer tokens",
+   "b_id": "scoped-transfer-tokens",
+   "string": 0.727,
+   "cosine": 0.883,
+   "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rate limits",
+   "b": "rate limiting",
+   "b_id": "rate-limiting",
+   "string": 0.87,
+   "cosine": 0.902,
+   "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "delegation edge",
+   "b": "delegation tree",
+   "b_id": "delegation-tree",
+   "string": 0.867,
+   "cosine": 0.843,
+   "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "parent token",
+   "b": "prefix tokens",
+   "b_id": "prefix-tokens",
+   "string": 0.75,
+   "cosine": 0.749,
+   "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

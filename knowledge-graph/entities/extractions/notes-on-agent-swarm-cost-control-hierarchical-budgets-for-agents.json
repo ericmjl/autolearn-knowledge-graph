@@ -1,0 +1,123 @@
+{
+ "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "641718611ab9cfce",
+ "extracted_at": "2026-12-11T23:23:09-05:00",
+ "prompt_tokens": 1653,
+ "completion_tokens": 5252,
+ "reasoning_tokens": 4465,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 315.9,
+ "completion_tokens_all": 17252,
+ "entities": [
+  {
+   "name": "hierarchical budgets",
+   "type": "Concept",
+   "quote": "Hierarchical budgets carve each helper's budget out of its parent's."
+  },
+  {
+   "name": "gateway-level enforcement",
+   "type": "Method",
+   "quote": "Gateway-level enforcement blocks costly calls before they execute."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "Enforcement lives at a gateway (HTTP/MCP layer), cross-framework, before the call goes through"
+  },
+  {
+   "name": "LangChain",
+   "type": "Tool",
+   "quote": "Framework tracking, like LangChain callbacks or CrewAI usage tracking"
+  },
+  {
+   "name": "CrewAI",
+   "type": "Tool",
+   "quote": "Framework tracking, like LangChain callbacks or CrewAI usage tracking"
+  },
+  {
+   "name": "application-level cost tracking",
+   "type": "Concept",
+   "quote": "Application-level cost tracking is per-framework and happens after the call."
+  },
+  {
+   "name": "provider API-key spend caps",
+   "type": "Concept",
+   "quote": "the three existing controls, provider API-key spend caps per agent"
+  },
+  {
+   "name": "rate limiting",
+   "type": "Method",
+   "quote": "Rate limiting does not understand delegation trees."
+  },
+  {
+   "name": "token revocation",
+   "type": "Concept",
+   "quote": "Token revocation cascades to the whole tree."
+  },
+  {
+   "name": "delegation scope",
+   "type": "Concept",
+   "quote": "Delegation scope can only narrow, never widen."
+  },
+  {
+   "name": "requests per minute",
+   "type": "Metric",
+   "quote": "requests per minute is not dollars per minute"
+  },
+  {
+   "name": "dollars per minute",
+   "type": "Metric",
+   "quote": "requests per minute is not dollars per minute"
+  }
+ ],
+ "relations": [
+  {
+   "source": "gateway-level enforcement",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "Gateway-level enforcement blocks costly calls before they execute. Because enforcement happens at the gateway (HTTP/MCP layer)",
+   "verifier": "supported",
+   "verifier_reason": "Quote places enforcement at the HTTP/MCP layer.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "requests per minute",
+   "relation": "contrasts_with",
+   "target": "dollars per minute",
+   "quote": "requests per minute is not dollars per minute",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts the two metrics."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LangChain",
+   "relation": "part_of",
+   "target": "application-level cost tracking",
+   "quote": "Application-level cost tracking is per-framework and happens after the call. Framework tracking, like LangChain callbacks or CrewAI usage tracking",
+   "verifier": "co_mention",
+   "verifier_reason": "LangChain callbacks are only an example of framework tracking."
+  },
+  {
+   "source": "CrewAI",
+   "relation": "part_of",
+   "target": "application-level cost tracking",
+   "quote": "Application-level cost tracking is per-framework and happens after the call. Framework tracking, like LangChain callbacks or CrewAI usage tracking",
+   "verifier": "co_mention",
+   "verifier_reason": "CrewAI usage tracking is only an example of framework tracking."
+  }
+ ]
+}
