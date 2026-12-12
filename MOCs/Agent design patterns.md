@@ -61,6 +61,7 @@
 - [[notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery|SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery]]
 - [[notes-on-multi-agent-llm-systems-drift-into-misaligned-communication-over-long-horizons-groundy|Multi-Agent LLM Systems Drift Into Misaligned Communication Over Long Horizons · Groundy]]
 - [[notes-on-how-to-build-multi-agent-systems-with-claude-code|How to Build Multi-Agent Systems with Claude Code]]
+- [[notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group|What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group]]
 
 ## Notes
 

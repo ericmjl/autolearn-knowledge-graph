@@ -128,6 +128,7 @@
 - [[notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports|Same model, same tasks, 4.4× the cost: the harness nobody reports]]
 - [[notes-on-how-to-build-fast-efficient-monitors-for-ai-models-using-probes|How to build fast, efficient monitors for AI models using probes]]
 - [[notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly|Drift Detection — Covariate Drift Cost a Fraud Model Dearly]]
+- [[notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group|What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group]]
 
 ## Notes
 
@@ -248,6 +249,7 @@
 - [[agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings|Agent benchmark scores need the harness, cost per solved task, and trial endings]]
 - [[probes-read-the-reasoning-boundary-to-fire-before-the-tool-call|Probes read the reasoning boundary to fire before the tool call]]
 - [[severity-tiered-alerts-and-multi-window-confirmation-stop-drift-alarm-fatigue|Severity-tiered alerts and multi-window confirmation stop drift alarm fatigue]]
+- [[production-misalignment-is-a-count-not-a-rate|Production misalignment is a count, not a rate]]
 
 ## Open questions
 

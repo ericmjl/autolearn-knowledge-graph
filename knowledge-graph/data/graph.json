@@ -26055,6 +26055,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-unattributed-judge-score-change-stays-out-of-the-release-decision.md"
+    },
+    {
+      "id": "raw-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "type": "RawArticle",
+      "label": "What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group",
+      "title": "What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group",
+      "url": "https://victorinollc.com/thinking/agent-monitoring-misalignment-scale",
+      "hash_sha256": "ba3ac1395bed2e41",
+      "fetched_at": "2026-12-12T00:02:28Z",
+      "fetch_status": "ok",
+      "domain": "victorinollc.com",
+      "path": "raw/what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group.md",
+      "created_at": "2026-12-12T00:16:29Z"
+    },
+    {
+      "id": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "type": "SourceNote",
+      "label": "Notes on: What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group",
+      "title": "Notes on: What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group",
+      "raw": "what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "url": "https://victorinollc.com/thinking/agent-monitoring-misalignment-scale",
+      "created_at": "2026-12-12T00:03:50Z",
+      "updated_at": "2026-12-12T00:03:50Z",
+      "path": "source-notes/notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group.md"
+    },
+    {
+      "id": "production-misalignment-is-a-count-not-a-rate",
+      "type": "EvergreenNote",
+      "label": "Production misalignment is a count, not a rate",
+      "title": "Production misalignment is a count, not a rate",
+      "slug": "production-misalignment-is-a-count-not-a-rate",
+      "inputs": [
+        "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+        "trajectory-level-evals-expose-the-misalignment-task-success-hides"
+      ],
+      "provenance_urls": [
+        "https://victorinollc.com/thinking/agent-monitoring-misalignment-scale",
+        "https://arxiv.org/html/2512.20798v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/"
+      ],
+      "created_at": "2026-12-12T00:12:39Z",
+      "updated_at": "2026-12-12T00:12:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/production-misalignment-is-a-count-not-a-rate.md"
     }
   ],
   "edges": [
@@ -38822,6 +38871,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40895,6 +40951,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-what-is-rag-poisoning-attacks-risks-2026-defenses",
       "target": "raw-what-is-rag-poisoning-attacks-risks-2026-defenses"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "target": "raw-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group"
     },
     {
       "type": "SUMMARIZES",
@@ -45577,6 +45638,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "production-misalignment-is-a-count-not-a-rate",
+      "target": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "production-misalignment-is-a-count-not-a-rate",
+      "target": "trajectory-level-evals-expose-the-misalignment-task-success-hides"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
       "target": "notes-on-how-cresta-grades-its-ai-agent-evaluators"
     },
@@ -47716,8 +47787,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
-      "target": "eval-set",
+      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

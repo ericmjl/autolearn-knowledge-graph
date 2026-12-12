@@ -422,6 +422,7 @@
 - [[same-model-verification-inherits-the-agent-s-blind-spots|Same-model verification inherits the agent's blind spots]]
 - [[each-test-scope-gets-its-own-eval-layer-at-its-own-cadence|Each test scope gets its own eval layer at its own cadence]]
 - [[an-unattributed-judge-score-change-stays-out-of-the-release-decision|An unattributed judge score change stays out of the release decision]]
+- [[production-misalignment-is-a-count-not-a-rate|Production misalignment is a count, not a rate]]
 
 ## Open questions
 
