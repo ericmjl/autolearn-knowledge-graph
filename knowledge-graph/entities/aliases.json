@@ -6669,7 +6669,9 @@
   "ms-marco": {
    "name": "MS-MARCO",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "MS MARCO"
+   ],
    "status": "auto"
   },
   "nq": {
@@ -37530,6 +37532,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "bits-over-random": {
+   "name": "Bits-over-Random",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "success-k": {
+   "name": "Success@K",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "20-newsgroups": {
+   "name": "20 Newsgroups",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simlm": {
+   "name": "SimLM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jira": {
+   "name": "Jira",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "two-stage-retrieval": {
+   "name": "two-stage retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dynamic-tool-loading": {
+   "name": "dynamic tool loading",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clustering-by-function-domain": {
+   "name": "clustering by function domain",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-problem": {
+   "name": "coverage problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lambda": {
+   "name": "lambda",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "collapse-zone": {
+   "name": "collapse zone",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "durable-rule": {
+   "name": "durable rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selectivity-ceiling": {
+   "name": "selectivity ceiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smallest-viable-pool": {
+   "name": "Smallest viable pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selection-surface": {
+   "name": "selection surface",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -54875,6 +54967,46 @@
    "string": 0.757,
    "cosine": 0.829,
    "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Success@K",
+   "b": "success",
+   "b_id": "success",
+   "string": 0.875,
+   "cosine": 0.869,
+   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SimLM",
+   "b": "SLM",
+   "b_id": "slm",
+   "string": 0.75,
+   "cosine": 0.709,
+   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "two-stage retrieval",
+   "b": "two-stage test",
+   "b_id": "two-stage-test",
+   "string": 0.727,
+   "cosine": 0.867,
+   "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "selection surface",
+   "b": "execution traces",
+   "b_id": "execution-traces",
+   "string": 0.75,
+   "cosine": 0.613,
+   "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

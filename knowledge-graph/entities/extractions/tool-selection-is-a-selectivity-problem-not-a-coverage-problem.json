@@ -1,0 +1,131 @@
+{
+ "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a24c02ada5482057",
+ "extracted_at": "2026-12-12T09:19:21-05:00",
+ "prompt_tokens": 1382,
+ "completion_tokens": 4019,
+ "reasoning_tokens": 3106,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 142.5,
+ "completion_tokens_all": 4019,
+ "entities": [
+  {
+   "name": "Tool selection",
+   "type": "Concept",
+   "quote": "Tool selection is a selectivity problem, not a coverage problem."
+  },
+  {
+   "name": "coverage problem",
+   "type": "Concept",
+   "quote": "Tool selection is a selectivity problem, not a coverage problem."
+  },
+  {
+   "name": "lambda",
+   "type": "Concept",
+   "quote": "The mechanism is a ratio, lambda: the number of items on display times the average number of relevant items per task, divided by the pool size."
+  },
+  {
+   "name": "collapse zone",
+   "type": "Concept",
+   "quote": "lambda of 3 to 5 marks the collapse zone, where random selection already wins and even a perfect selector approaches 0 bits of selectivity."
+  },
+  {
+   "name": "20 Newsgroups",
+   "type": "Dataset",
+   "quote": "raising K from 10 to 100 lifted Success@K on 20 Newsgroups to 100% while accuracy fell from 66% to 50% and token cost rose 10x."
+  },
+  {
+   "name": "Success@K",
+   "type": "Metric",
+   "quote": "raising K from 10 to 100 lifted Success@K on 20 Newsgroups to 100% while accuracy fell from 66% to 50% and token cost rose 10x."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "while accuracy fell from 66% to 50%"
+  },
+  {
+   "name": "token cost",
+   "type": "Metric",
+   "quote": "and token cost rose 10x"
+  },
+  {
+   "name": "durable rule",
+   "type": "Concept",
+   "quote": "The durable rule: match the candidate pool to the selectivity ceiling, not to the catalog size."
+  },
+  {
+   "name": "selectivity ceiling",
+   "type": "Concept",
+   "quote": "The durable rule: match the candidate pool to the selectivity ceiling, not to the catalog size."
+  },
+  {
+   "name": "Smallest viable pool",
+   "type": "Concept",
+   "quote": "Smallest viable pool: filter before visibility, not just after the choice."
+  },
+  {
+   "name": "selection surface",
+   "type": "Concept",
+   "quote": "Names and descriptions are the selection surface, and once every tool rests on that surface the visible pool stops identifying the right tool."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Tool selection",
+   "relation": "contrasts_with",
+   "target": "coverage problem",
+   "quote": "Tool selection is a selectivity problem, not a coverage problem.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts tool selection with coverage problem."
+  },
+  {
+   "source": "Success@K",
+   "relation": "evaluated_on",
+   "target": "20 Newsgroups",
+   "quote": "raising K from 10 to 100 lifted Success@K on 20 Newsgroups to 100%",
+   "verifier": "supported",
+   "verifier_reason": "Success@K is reported on 20 Newsgroups."
+  },
+  {
+   "source": "Success@K",
+   "relation": "contrasts_with",
+   "target": "accuracy",
+   "quote": "lifted Success@K on 20 Newsgroups to 100% while accuracy fell from 66% to 50%",
+   "verifier": "supported",
+   "verifier_reason": "Success@K rises while accuracy falls, setting them against each other."
+  },
+  {
+   "source": "collapse zone",
+   "relation": "depends_on",
+   "target": "lambda",
+   "quote": "lambda of 3 to 5 marks the collapse zone",
+   "verifier": "supported",
+   "verifier_reason": "Lambda range marks the collapse zone."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "durable rule",
+    "relation": "depends_on",
+    "target": "selectivity ceiling",
+    "quote": "match the candidate pool to the selectivity ceiling"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

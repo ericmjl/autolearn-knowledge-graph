@@ -57048,7 +57048,7 @@
   "type": "Method",
   "quote": "QDAP, a framework from ITMO University that replaces the fixed BM25-versus-dense mixing weight in hybrid retrieval with a per-query Alpha predicted from the query embedding itself.",
   "id": "qdap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -57057,7 +57057,7 @@
   "type": "Organization",
   "quote": "QDAP, a framework from ITMO University that replaces the fixed BM25-versus-dense mixing weight in hybrid retrieval with a per-query Alpha predicted from the query embedding itself.",
   "id": "itmo-university",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -57075,7 +57075,7 @@
   "type": "Method",
   "quote": "Short natural-language questions benefit from dense semantic retrieval",
   "id": "dense-semantic-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -57084,7 +57084,7 @@
   "type": "Concept",
   "quote": "predicts the right Alpha dynamically",
   "id": "alpha",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -57093,7 +57093,7 @@
   "type": "Method",
   "quote": "Min-max normalization preserves score-distribution shape that RRF discards",
   "id": "min-max-normalization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -57111,7 +57111,7 @@
   "type": "Method",
   "quote": "QDAP-S runs a small prediction head on the existing query embedding with no extra encoding step",
   "id": "qdap",
-  "how": "auto-merge string=1.00 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -57120,7 +57120,7 @@
   "type": "Method",
   "quote": "QDAP-L runs a second encoder in parallel for a richer representation before predicting",
   "id": "qdap-l",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -57129,7 +57129,7 @@
   "type": "Method",
   "quote": "dense-retriever training should be aimed at the failures of BM25 via antagonist negative sampling",
   "id": "antagonist-negative-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-query-adaptive-hybrid-search",
@@ -57138,7 +57138,7 @@
   "type": "Concept",
   "quote": "using the dense-model query embedding that retrieval already produces",
   "id": "query-embedding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-question-decomposition-for-retrieval-augmented-generation",
@@ -63240,6 +63240,114 @@
   "type": "Concept",
   "quote": "agentic coding has shifted from a 70%-completion tool to an 80%-plus one",
   "id": "70--completion-tool",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "Bits-over-Random",
+  "type": "Metric",
+  "quote": "Bits-over-Random measures retrieval selectivity against a random-chance baseline instead of raw hit rates.",
+  "id": "bits-over-random",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "Success@K",
+  "type": "Metric",
+  "quote": "Near-perfect Success@K can hide random-level performance.",
+  "id": "success-k",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "20 Newsgroups",
+  "type": "Dataset",
+  "quote": "On 20 Newsgroups, raising K from 10 to 100 lifted Success@K to 100% while a modern instruction-tuned LLM's accuracy dropped from 66% to 50% and token cost rose 10x.",
+  "id": "20-newsgroups",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "MS MARCO",
+  "type": "Dataset",
+  "quote": "On MS MARCO with 41 systems, recall@1000 ranges from 85.7% (BM25) to 98.7% (SimLM), yet all 41 systems cluster within 0.2 bits of the theoretical BoR ceiling at K=1000.",
+  "id": "ms-marco",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "recall@1000 ranges from 85.7% (BM25) to 98.7% (SimLM)",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "SimLM",
+  "type": "Tool",
+  "quote": "recall@1000 ranges from 85.7% (BM25) to 98.7% (SimLM)",
+  "id": "simlm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "In Anthropic's 58-tool example with 3 to 5 relevant tools, showing all 58 tools puts lambda near 4 and caps a perfect selector at roughly 0.02 bits of selectivity over random",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "Jira",
+  "type": "Tool",
+  "quote": "100K+ with integrations like Jira",
+  "id": "jira",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "two-stage retrieval",
+  "type": "Method",
+  "quote": "calls for aggressive filtering: two-stage retrieval, dynamic tool loading, and clustering by function domain",
+  "id": "two-stage-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "dynamic tool loading",
+  "type": "Method",
+  "quote": "calls for aggressive filtering: two-stage retrieval, dynamic tool loading, and clustering by function domain",
+  "id": "dynamic-tool-loading",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "clustering by function domain",
+  "type": "Method",
+  "quote": "calls for aggressive filtering: two-stage retrieval, dynamic tool loading, and clustering by function domain",
+  "id": "clustering-by-function-domain",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+  "kind": "source-note",
+  "surface": "RAG",
+  "type": "Method",
+  "quote": "agentic systems struggle with tool selection far more than RAG systems struggle with document retrieval",
+  "id": "rag",
   "how": "alias"
  },
  {
@@ -85236,7 +85344,7 @@
   "type": "Concept",
   "quote": "Hybrid weighting should live in the query embedding, not in a fixed alpha or a judge call.",
   "id": "fixed-alpha",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
@@ -85290,7 +85398,7 @@
   "type": "Concept",
   "quote": "A distribution output captures that several nearby weights often fit a single query.",
   "id": "distribution-output",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
@@ -85326,7 +85434,7 @@
   "type": "Concept",
   "quote": "one fixed average already mis-weights different queries",
   "id": "fixed-average",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
@@ -86335,6 +86443,114 @@
   "quote": "The same shape appears in Anthropic's Tool Search Tool, where the common failure mode is wrong tool selection before parameters",
   "id": "wrong-tool-selection",
   "how": "alias"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "Tool selection",
+  "type": "Concept",
+  "quote": "Tool selection is a selectivity problem, not a coverage problem.",
+  "id": "tool-selection",
+  "how": "alias"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "coverage problem",
+  "type": "Concept",
+  "quote": "Tool selection is a selectivity problem, not a coverage problem.",
+  "id": "coverage-problem",
+  "how": "new"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "lambda",
+  "type": "Concept",
+  "quote": "The mechanism is a ratio, lambda: the number of items on display times the average number of relevant items per task, divided by the pool size.",
+  "id": "lambda",
+  "how": "new"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "collapse zone",
+  "type": "Concept",
+  "quote": "lambda of 3 to 5 marks the collapse zone, where random selection already wins and even a perfect selector approaches 0 bits of selectivity.",
+  "id": "collapse-zone",
+  "how": "new"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "20 Newsgroups",
+  "type": "Dataset",
+  "quote": "raising K from 10 to 100 lifted Success@K on 20 Newsgroups to 100% while accuracy fell from 66% to 50% and token cost rose 10x.",
+  "id": "20-newsgroups",
+  "how": "alias"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "Success@K",
+  "type": "Metric",
+  "quote": "raising K from 10 to 100 lifted Success@K on 20 Newsgroups to 100% while accuracy fell from 66% to 50% and token cost rose 10x.",
+  "id": "success-k",
+  "how": "alias"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "while accuracy fell from 66% to 50%",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "token cost",
+  "type": "Metric",
+  "quote": "and token cost rose 10x",
+  "id": "token-cost",
+  "how": "alias"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "durable rule",
+  "type": "Concept",
+  "quote": "The durable rule: match the candidate pool to the selectivity ceiling, not to the catalog size.",
+  "id": "durable-rule",
+  "how": "new"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "selectivity ceiling",
+  "type": "Concept",
+  "quote": "The durable rule: match the candidate pool to the selectivity ceiling, not to the catalog size.",
+  "id": "selectivity-ceiling",
+  "how": "new"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "Smallest viable pool",
+  "type": "Concept",
+  "quote": "Smallest viable pool: filter before visibility, not just after the choice.",
+  "id": "smallest-viable-pool",
+  "how": "new"
+ },
+ {
+  "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+  "kind": "evergreen",
+  "surface": "selection surface",
+  "type": "Concept",
+  "quote": "Names and descriptions are the selection surface, and once every tool rests on that surface the visible pool stops identifying the right tool.",
+  "id": "selection-surface",
+  "how": "new"
  },
  {
   "note": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",

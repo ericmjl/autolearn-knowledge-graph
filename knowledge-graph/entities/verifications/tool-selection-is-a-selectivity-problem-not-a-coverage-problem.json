@@ -1,0 +1,46 @@
+{
+ "note": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 960,
+ "completion_tokens": 587,
+ "reasoning_tokens": 436,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.4,
+ "completion_tokens_all": 587,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Tool selection",
+   "relation": "contrasts_with",
+   "target": "coverage problem",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts tool selection with coverage problem."
+  },
+  {
+   "id": 1,
+   "source": "Success@K",
+   "relation": "evaluated_on",
+   "target": "20 Newsgroups",
+   "verdict": "supported",
+   "reason": "Success@K is reported on 20 Newsgroups."
+  },
+  {
+   "id": 2,
+   "source": "Success@K",
+   "relation": "contrasts_with",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Success@K rises while accuracy falls, setting them against each other."
+  },
+  {
+   "id": 3,
+   "source": "collapse zone",
+   "relation": "depends_on",
+   "target": "lambda",
+   "verdict": "supported",
+   "reason": "Lambda range marks the collapse zone."
+  }
+ ]
+}

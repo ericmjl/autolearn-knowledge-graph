@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 963,
+ "completion_tokens": 354,
+ "reasoning_tokens": 215,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.3,
+ "completion_tokens_all": 354,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "BM25",
+   "relation": "evaluated_on",
+   "target": "MS MARCO",
+   "verdict": "supported",
+   "reason": "BM25 is scored with recall@1000 on MS MARCO."
+  },
+  {
+   "id": 1,
+   "source": "SimLM",
+   "relation": "evaluated_on",
+   "target": "MS MARCO",
+   "verdict": "supported",
+   "reason": "SimLM is scored with recall@1000 on MS MARCO."
+  },
+  {
+   "id": 2,
+   "source": "SimLM",
+   "relation": "improves_on",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "SimLM's 98.7% exceeds BM25's 85.7% recall@1000."
+  }
+ ]
+}
