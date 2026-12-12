@@ -9972,6 +9972,96 @@
   "how": "alias"
  },
  {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "contamination check",
+  "type": "Concept",
+  "quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate.",
+  "id": "contamination-check",
+  "how": "new"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "cleanliness certificate",
+  "type": "Concept",
+  "quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate.",
+  "id": "cleanliness-certificate",
+  "how": "new"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "untested-routes statement",
+  "type": "Concept",
+  "quote": "reports an untested-routes statement so a reader knows where the residual risk sits",
+  "id": "untested-routes-statement",
+  "how": "new"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "contamination-checks protocol",
+  "type": "Method",
+  "quote": "The method in the contamination-checks protocol starts from the conclusion at risk.",
+  "id": "contamination-checks-protocol",
+  "how": "new"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "direct overlap checks",
+  "type": "Method",
+  "quote": "runs direct overlap checks against every corpus actually accessible",
+  "id": "direct-overlap-checks",
+  "how": "new"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "paraphrase-audit",
+  "type": "Method",
+  "quote": "The sampled audit-side result from the paraphrase-audit evergreen carries the same structure.",
+  "id": "paraphrase-audit",
+  "how": "alias"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "matched-form audit",
+  "type": "Method",
+  "quote": "Its matched-form audit reports an interval for the public-form advantage rather than a verdict",
+  "id": "matched-form-audit",
+  "how": "new"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "Dipankar Sarkar",
+  "type": "Person",
+  "quote": "Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+  "id": "dipankar-sarkar",
+  "how": "new"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "whether the ranking, gap or pass rate a decision depends on survives removal of flagged items",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+  "kind": "evergreen",
+  "surface": "robustness interval",
+  "type": "Concept",
+  "quote": "Use a contamination check as a robustness interval on a named conclusion",
+  "id": "robustness-interval",
+  "how": "new"
+ },
+ {
   "note": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model",
   "kind": "evergreen",
   "surface": "Contamination",
@@ -30669,6 +30759,114 @@
   "type": "Metric",
   "quote": "gives contamination signal acc_public - acc_private",
   "id": "acc_public---acc_private",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "Benchmark Leakage and Contamination Checks",
+  "type": "Paper",
+  "quote": "Notes on: Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+  "id": "benchmark-leakage-and-contamination-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "Dipankar Sarkar",
+  "type": "Person",
+  "quote": "Notes on: Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+  "id": "dipankar-sarkar",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "contamination audit",
+  "type": "Concept",
+  "quote": "A contamination audit asks a narrower question than whether a benchmark is clean",
+  "id": "contamination-audit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "direct overlap checks",
+  "type": "Method",
+  "quote": "runs direct overlap checks against accessible corpora",
+  "id": "direct-overlap-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "indirect probes",
+  "type": "Method",
+  "quote": "uses indirect probes where data cannot be inspected",
+  "id": "indirect-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "sensitivity analysis",
+  "type": "Method",
+  "quote": "Sensitivity analysis recomputes the conclusion on subsets, not just on the full set.",
+  "id": "sensitivity-analysis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "n-gram overlap",
+  "type": "Method",
+  "quote": "Exact and n-gram overlap finds verbatim reuse but depends heavily on normalisation and the choice of n",
+  "id": "n-gram-overlap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "embedding near-duplicate search",
+  "type": "Method",
+  "quote": "embedding near-duplicate search trades false matches against misses",
+  "id": "embedding-near-duplicate-search",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "canary strings",
+  "type": "Concept",
+  "quote": "Canary strings, time splits relative to stated cutoffs, and perturbation sensitivity on meaning-preserving rewrites",
+  "id": "canary-strings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "perturbation sensitivity",
+  "type": "Concept",
+  "quote": "perturbation sensitivity on meaning-preserving rewrites with re-drawn values",
+  "id": "perturbation-sensitivity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "detectable overlap",
+  "type": "Concept",
+  "quote": "The verdict is phrased as robust or not robust to detectable overlap, never as clean",
+  "id": "detectable-overlap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+  "kind": "source-note",
+  "surface": "untested-routes statement",
+  "type": "Concept",
+  "quote": "The deliverable includes an untested-routes statement so a reader knows where the residual risk sits",
+  "id": "untested-routes-statement",
   "how": "alias"
  },
  {
@@ -80124,7 +80322,7 @@
   "type": "Method",
   "quote": "Risk-graded retention reverses the split, keeping full payloads for the traces that matter and structured summaries for the rest.",
   "id": "risk-graded-retention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
@@ -80142,7 +80340,7 @@
   "type": "Concept",
   "quote": "The mechanism runs in four loops, and the governance loop is what enforces the split.",
   "id": "governance-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
@@ -80151,7 +80349,7 @@
   "type": "Concept",
   "quote": "unify the trace schema first, instrument the critical paths before any payload",
   "id": "trace-schema",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
@@ -80169,7 +80367,7 @@
   "type": "Concept",
   "quote": "collect four streams instead of one (traces, metrics, logs, evaluations)",
   "id": "four-streams",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
@@ -80178,7 +80376,7 @@
   "type": "Concept",
   "quote": "extract it as a regression sample, and run offline evaluation before the next prompt",
   "id": "regression-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
@@ -80196,7 +80394,7 @@
   "type": "Concept",
   "quote": "The sampling rules are the sharpest part.",
   "id": "sampling-rules",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
@@ -80205,7 +80403,7 @@
   "type": "Paper",
   "quote": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
   "id": "agent-observability-in-practice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
@@ -80214,7 +80412,7 @@
   "type": "Organization",
   "quote": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
   "id": "llm-pioneer-hub",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
@@ -80223,7 +80421,7 @@
   "type": "Concept",
   "quote": "the two joined on the same run turn debugging into a quality system",
   "id": "quality-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",

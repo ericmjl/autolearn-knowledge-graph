@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "af5bde4d3007afd7",
+ "extracted_at": "2026-12-12T14:18:03-05:00",
+ "prompt_tokens": 1702,
+ "completion_tokens": 3944,
+ "reasoning_tokens": 3146,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 124.5,
+ "completion_tokens_all": 3944,
+ "entities": [
+  {
+   "name": "Benchmark Leakage and Contamination Checks",
+   "type": "Paper",
+   "quote": "Notes on: Benchmark Leakage and Contamination Checks | Dipankar Sarkar"
+  },
+  {
+   "name": "Dipankar Sarkar",
+   "type": "Person",
+   "quote": "Notes on: Benchmark Leakage and Contamination Checks | Dipankar Sarkar"
+  },
+  {
+   "name": "contamination audit",
+   "type": "Concept",
+   "quote": "A contamination audit asks a narrower question than whether a benchmark is clean"
+  },
+  {
+   "name": "direct overlap checks",
+   "type": "Method",
+   "quote": "runs direct overlap checks against accessible corpora"
+  },
+  {
+   "name": "indirect probes",
+   "type": "Method",
+   "quote": "uses indirect probes where data cannot be inspected"
+  },
+  {
+   "name": "sensitivity analysis",
+   "type": "Method",
+   "quote": "Sensitivity analysis recomputes the conclusion on subsets, not just on the full set."
+  },
+  {
+   "name": "n-gram overlap",
+   "type": "Method",
+   "quote": "Exact and n-gram overlap finds verbatim reuse but depends heavily on normalisation and the choice of n"
+  },
+  {
+   "name": "embedding near-duplicate search",
+   "type": "Method",
+   "quote": "embedding near-duplicate search trades false matches against misses"
+  },
+  {
+   "name": "canary strings",
+   "type": "Concept",
+   "quote": "Canary strings, time splits relative to stated cutoffs, and perturbation sensitivity on meaning-preserving rewrites"
+  },
+  {
+   "name": "perturbation sensitivity",
+   "type": "Concept",
+   "quote": "perturbation sensitivity on meaning-preserving rewrites with re-drawn values"
+  },
+  {
+   "name": "detectable overlap",
+   "type": "Concept",
+   "quote": "The verdict is phrased as robust or not robust to detectable overlap, never as clean"
+  },
+  {
+   "name": "untested-routes statement",
+   "type": "Concept",
+   "quote": "The deliverable includes an untested-routes statement so a reader knows where the residual risk sits"
+  }
+ ],
+ "relations": [
+  {
+   "source": "canary strings",
+   "relation": "part_of",
+   "target": "indirect probes",
+   "quote": "Indirect probes cover routes that cannot be inspected. Canary strings, time splits relative to stated cutoffs, and perturbation sensitivity",
+   "verifier": "supported",
+   "verifier_reason": "Canary strings listed as examples of indirect probes."
+  },
+  {
+   "source": "perturbation sensitivity",
+   "relation": "part_of",
+   "target": "indirect probes",
+   "quote": "Indirect probes cover routes that cannot be inspected. Canary strings, time splits relative to stated cutoffs, and perturbation sensitivity",
+   "verifier": "supported",
+   "verifier_reason": "Perturbation sensitivity listed as an indirect probe."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Benchmark Leakage and Contamination Checks",
+   "relation": "proposed_by",
+   "target": "Dipankar Sarkar",
+   "quote": "Notes on: Benchmark Leakage and Contamination Checks | Dipankar Sarkar",
+   "verifier": "co_mention",
+   "verifier_reason": "Title/author line only; does not assert Dipankar Sarkar proposed the checks."
+  }
+ ]
+}

@@ -37080,7 +37080,9 @@
   "paraphrase-audit": {
    "name": "paraphrase audit",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "paraphrase-audit"
+   ],
    "status": "auto"
   },
   "five-model-audit": {
@@ -37909,6 +37911,90 @@
   },
   "quality-system": {
    "name": "Quality system",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contamination-check": {
+   "name": "contamination check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cleanliness-certificate": {
+   "name": "cleanliness certificate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "untested-routes-statement": {
+   "name": "untested-routes statement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contamination-checks-protocol": {
+   "name": "contamination-checks protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-overlap-checks": {
+   "name": "direct overlap checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "matched-form-audit": {
+   "name": "matched-form audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dipankar-sarkar": {
+   "name": "Dipankar Sarkar",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "robustness-interval": {
+   "name": "robustness interval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchmark-leakage-and-contamination-checks": {
+   "name": "Benchmark Leakage and Contamination Checks",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contamination-audit": {
+   "name": "contamination audit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "indirect-probes": {
+   "name": "indirect probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-strings": {
+   "name": "canary strings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "perturbation-sensitivity": {
+   "name": "perturbation sensitivity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detectable-overlap": {
+   "name": "detectable overlap",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -55467,6 +55553,46 @@
    "string": 0.778,
    "cosine": 0.79,
    "note": "risk-graded-retention-keeps-agent-traces-useful-at-production-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "contamination check",
+   "b": "Contamination",
+   "b_id": "contamination",
+   "string": 0.812,
+   "cosine": 0.904,
+   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "contamination-checks protocol",
+   "b": "contamination check",
+   "b_id": "contamination-check",
+   "string": 0.792,
+   "cosine": 0.889,
+   "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "contamination audit",
+   "b": "Contamination",
+   "b_id": "contamination",
+   "string": 0.812,
+   "cosine": 0.877,
+   "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "canary strings",
+   "b": "canary scoring",
+   "b_id": "canary-scoring",
+   "string": 0.889,
+   "cosine": 0.773,
+   "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,125 @@
+{
+ "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "da392fbe18107658",
+ "extracted_at": "2026-12-12T14:18:36-05:00",
+ "prompt_tokens": 1628,
+ "completion_tokens": 5283,
+ "reasoning_tokens": 4416,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.1,
+ "completion_tokens_all": 5283,
+ "entities": [
+  {
+   "name": "contamination check",
+   "type": "Concept",
+   "quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate."
+  },
+  {
+   "name": "cleanliness certificate",
+   "type": "Concept",
+   "quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate."
+  },
+  {
+   "name": "untested-routes statement",
+   "type": "Concept",
+   "quote": "reports an untested-routes statement so a reader knows where the residual risk sits"
+  },
+  {
+   "name": "contamination-checks protocol",
+   "type": "Method",
+   "quote": "The method in the contamination-checks protocol starts from the conclusion at risk."
+  },
+  {
+   "name": "direct overlap checks",
+   "type": "Method",
+   "quote": "runs direct overlap checks against every corpus actually accessible"
+  },
+  {
+   "name": "paraphrase-audit",
+   "type": "Method",
+   "quote": "The sampled audit-side result from the paraphrase-audit evergreen carries the same structure."
+  },
+  {
+   "name": "matched-form audit",
+   "type": "Method",
+   "quote": "Its matched-form audit reports an interval for the public-form advantage rather than a verdict"
+  },
+  {
+   "name": "Dipankar Sarkar",
+   "type": "Person",
+   "quote": "Benchmark Leakage and Contamination Checks | Dipankar Sarkar"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "whether the ranking, gap or pass rate a decision depends on survives removal of flagged items"
+  },
+  {
+   "name": "robustness interval",
+   "type": "Concept",
+   "quote": "Use a contamination check as a robustness interval on a named conclusion"
+  }
+ ],
+ "relations": [
+  {
+   "source": "contamination check",
+   "relation": "contrasts_with",
+   "target": "cleanliness certificate",
+   "quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts contamination check with cleanliness certificate."
+  },
+  {
+   "source": "contamination-checks protocol",
+   "relation": "uses",
+   "target": "direct overlap checks",
+   "quote": "The method in the contamination-checks protocol starts from the conclusion at risk. It writes down each plausible leakage route, its signature and the check that could detect it, runs direct overlap checks against every corpus actually accessible",
+   "verifier": "supported",
+   "verifier_reason": "Protocol runs direct overlap checks against accessible corpora.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "paraphrase-audit",
+   "relation": "uses",
+   "target": "matched-form audit",
+   "quote": "The sampled audit-side result from the paraphrase-audit evergreen carries the same structure. Its matched-form audit reports an interval for the public-form advantage rather than a verdict",
+   "verifier": "supported",
+   "verifier_reason": "Paraphrase-audit has a matched-form audit reporting an interval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "contamination check",
+   "relation": "uses",
+   "target": "robustness interval",
+   "quote": "Use a contamination check as a robustness interval on a named conclusion",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says use contamination check as a robustness interval.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "contamination check",
+   "relation": "uses",
+   "target": "untested-routes statement",
+   "quote": "Use a contamination check as a robustness interval on a named conclusion, never as a cleanliness certificate. Run the same re-scoring the protocol describes on flagged-removed and lower-risk subsets, attach the untested-routes statement and the audit radius",
+   "verifier": "co_mention",
+   "verifier_reason": "Both mentioned, but untested-routes statement is attached to re-scoring, not clearly used by contamination check."
+  }
+ ]
+}

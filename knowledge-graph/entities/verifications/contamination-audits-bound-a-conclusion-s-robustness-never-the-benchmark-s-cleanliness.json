@@ -1,0 +1,54 @@
+{
+ "note": "contamination-audits-bound-a-conclusion-s-robustness-never-the-benchmark-s-cleanliness",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1076,
+ "completion_tokens": 784,
+ "reasoning_tokens": 580,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.4,
+ "completion_tokens_all": 784,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "contamination check",
+   "relation": "contrasts_with",
+   "target": "cleanliness certificate",
+   "verdict": "supported",
+   "reason": "Quote contrasts contamination check with cleanliness certificate."
+  },
+  {
+   "id": 1,
+   "source": "contamination check",
+   "relation": "uses",
+   "target": "untested-routes statement",
+   "verdict": "co_mention",
+   "reason": "Both mentioned, but untested-routes statement is attached to re-scoring, not clearly used by contamination check."
+  },
+  {
+   "id": 2,
+   "source": "contamination-checks protocol",
+   "relation": "uses",
+   "target": "direct overlap checks",
+   "verdict": "supported",
+   "reason": "Protocol runs direct overlap checks against accessible corpora."
+  },
+  {
+   "id": 3,
+   "source": "paraphrase-audit",
+   "relation": "uses",
+   "target": "matched-form audit",
+   "verdict": "supported",
+   "reason": "Paraphrase-audit has a matched-form audit reporting an interval."
+  },
+  {
+   "id": 4,
+   "source": "contamination check",
+   "relation": "uses",
+   "target": "robustness interval",
+   "verdict": "supported",
+   "reason": "Quote explicitly says use contamination check as a robustness interval."
+  }
+ ]
+}

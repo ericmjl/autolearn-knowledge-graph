@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 962,
+ "completion_tokens": 646,
+ "reasoning_tokens": 519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.9,
+ "completion_tokens_all": 646,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Benchmark Leakage and Contamination Checks",
+   "relation": "proposed_by",
+   "target": "Dipankar Sarkar",
+   "verdict": "co_mention",
+   "reason": "Title/author line only; does not assert Dipankar Sarkar proposed the checks."
+  },
+  {
+   "id": 1,
+   "source": "canary strings",
+   "relation": "part_of",
+   "target": "indirect probes",
+   "verdict": "supported",
+   "reason": "Canary strings listed as examples of indirect probes."
+  },
+  {
+   "id": 2,
+   "source": "perturbation sensitivity",
+   "relation": "part_of",
+   "target": "indirect probes",
+   "verdict": "supported",
+   "reason": "Perturbation sensitivity listed as an indirect probe."
+  }
+ ]
+}
