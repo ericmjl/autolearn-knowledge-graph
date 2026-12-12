@@ -1,0 +1,62 @@
+{
+ "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1159,
+ "completion_tokens": 1340,
+ "reasoning_tokens": 1105,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.1,
+ "completion_tokens_all": 1340,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "five-model audit",
+   "relation": "evaluated_on",
+   "target": "GSM8K",
+   "verdict": "supported",
+   "reason": "Quote explicitly audits on 200 GSM8K items."
+  },
+  {
+   "id": 1,
+   "source": "five-model audit",
+   "relation": "evaluated_on",
+   "target": "ARC-Challenge",
+   "verdict": "supported",
+   "reason": "Quote explicitly audits on 200 ARC-Challenge items."
+  },
+  {
+   "id": 2,
+   "source": "positive controls",
+   "relation": "measured_by",
+   "target": "pooled transferred share",
+   "verdict": "supported",
+   "reason": "Quote reports positive controls via a pooled transferred share of 76%."
+  },
+  {
+   "id": 3,
+   "source": "paraphrase audit",
+   "relation": "uses",
+   "target": "sensitivity radius",
+   "verdict": "supported",
+   "reason": "Quote says to measure the audit with a sensitivity radius."
+  },
+  {
+   "id": 4,
+   "source": "paraphrase audit",
+   "relation": "measured_by",
+   "target": "surface-form advantage",
+   "verdict": "supported",
+   "reason": "Quote says to measure the audit as an interval on surface-form advantage."
+  },
+  {
+   "id": 5,
+   "source": "distribution-free bound",
+   "relation": "part_of",
+   "target": "dual intervals",
+   "verdict": "supported",
+   "reason": "Quote identifies dual intervals as conservative bound plus Wald estimate."
+  }
+ ]
+}

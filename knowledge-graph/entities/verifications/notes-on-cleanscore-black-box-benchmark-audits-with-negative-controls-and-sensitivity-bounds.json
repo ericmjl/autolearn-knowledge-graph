@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 921,
+ "completion_tokens": 500,
+ "reasoning_tokens": 367,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.3,
+ "completion_tokens_all": 500,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ordinary form gap",
+   "relation": "part_of",
+   "target": "public-form advantage",
+   "verdict": "supported",
+   "reason": "Quote says public-form advantage splits into tau and ordinary form gap b."
+  },
+  {
+   "id": 1,
+   "source": "never-public control bank",
+   "relation": "uses",
+   "target": "transport radius",
+   "verdict": "co_mention",
+   "reason": "Both appear together as bounding mismatch, but no active use is asserted."
+  },
+  {
+   "id": 2,
+   "source": "registered claim rule",
+   "relation": "contrasts_with",
+   "target": "primary interval",
+   "verdict": "supported",
+   "reason": "Quote compares registered claim rule against primary interval (far less)."
+  }
+ ]
+}

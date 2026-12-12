@@ -1854,6 +1854,114 @@
   "how": "alias"
  },
  {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "paraphrase audit",
+  "type": "Method",
+  "quote": "A paraphrase audit misses most of what a leak gains a model",
+  "id": "paraphrase-audit",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "five-model audit",
+  "type": "Method",
+  "quote": "The registered five-model audit on 200 GSM8K and 200 ARC-Challenge items found no exposure-consistent advantage",
+  "id": "five-model-audit",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "The registered five-model audit on 200 GSM8K and 200 ARC-Challenge items found no exposure-consistent advantage",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "ARC-Challenge",
+  "type": "Dataset",
+  "quote": "The registered five-model audit on 200 GSM8K and 200 ARC-Challenge items found no exposure-consistent advantage",
+  "id": "arc-challenge",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "positive controls",
+  "type": "Concept",
+  "quote": "The positive controls expose what that null leaves out: four models from four families, each fine-tuned on the public wording of 100 audited items under four seeds, gained 25 points on the leaked wording and 19 points on paraphrases the model never saw, a pooled transferred share of 76% with a 95% interval of 50% to 113%.",
+  "id": "positive-controls",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "pooled transferred share",
+  "type": "Metric",
+  "quote": "gained 25 points on the leaked wording and 19 points on paraphrases the model never saw, a pooled transferred share of 76% with a 95% interval of 50% to 113%",
+  "id": "pooled-transferred-share",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "transport radius rho",
+  "type": "Concept",
+  "quote": "a sensitivity interval over a transport radius rho separates the exposure-related component from ordinary form mismatch",
+  "id": "transport-radius-rho",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "understating rho collapses coverage, from 0.445 with a radius of zero to 0.9997 when the radius matches the true 0.05 mismatch",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "dual intervals",
+  "type": "Method",
+  "quote": "Dual intervals (a conservative bound and a finite-population Wald estimate) carry the sampling noise, with the distribution-free bound primary when fewer than 200 parents are audited.",
+  "id": "dual-intervals",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "distribution-free bound",
+  "type": "Method",
+  "quote": "Dual intervals (a conservative bound and a finite-population Wald estimate) carry the sampling noise, with the distribution-free bound primary when fewer than 200 parents are audited.",
+  "id": "distribution-free-bound",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "surface-form advantage",
+  "type": "Metric",
+  "quote": "Measure a paraphrase audit as an interval on surface-form advantage with a sensitivity radius, not as a verdict",
+  "id": "surface-form-advantage",
+  "how": "new"
+ },
+ {
+  "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+  "kind": "evergreen",
+  "surface": "sensitivity radius",
+  "type": "Concept",
+  "quote": "Measure a paraphrase audit as an interval on surface-form advantage with a sensitivity radius, not as a verdict",
+  "id": "sensitivity-radius",
+  "how": "new"
+ },
+ {
   "note": "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
   "kind": "evergreen",
   "surface": "Golden set",
@@ -8196,7 +8304,7 @@
   "type": "Tool",
   "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk.",
   "id": "mimo-code",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
@@ -8205,7 +8313,7 @@
   "type": "Method",
   "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk.",
   "id": "writer-subagent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
@@ -8214,7 +8322,7 @@
   "type": "Concept",
   "quote": "The state-side answer comes from the MiMo Code source: the runtime dispatches an independent writer subagent at roughly 20%, 45%, and 70% of the budget, which reads the conversation so far and writes an 11-field structured checkpoint to disk.",
   "id": "11-field-structured-checkpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
@@ -8223,7 +8331,7 @@
   "type": "Method",
   "quote": "Early extraction preserves the task state; it does not fix the per-turn reflex that pulls attention toward the model's own past outputs.",
   "id": "early-extraction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
@@ -8232,7 +8340,7 @@
   "type": "Concept",
   "quote": "Clip-context breaks the diagonal-attention habit that makes a long trace mimic itself",
   "id": "diagonal-attention-habit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
@@ -8241,7 +8349,7 @@
   "type": "Method",
   "quote": "The operational evidence is a double-blind A/B over 1,213 pairs in real developer projects, in which MiMo Code's margin widens past 65% once tasks exceed 200 execution steps",
   "id": "double-blind-a-b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
@@ -8259,7 +8367,7 @@
   "type": "Concept",
   "quote": "Early extraction preserves the task state; it does not fix the per-turn reflex that pulls attention toward the model's own past outputs.",
   "id": "task-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -33246,6 +33354,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "CleanScore",
+  "type": "Method",
+  "quote": "CleanScore is a black-box audit of a public benchmark that needs only a correct-or-incorrect answer per form, not training data or weights.",
+  "id": "cleanscore",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "public-form advantage",
+  "type": "Metric",
+  "quote": "The public-form advantage Delta splits into exposure-related part tau and ordinary form gap b",
+  "id": "public-form-advantage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "ordinary form gap",
+  "type": "Concept",
+  "quote": "The public-form advantage Delta splits into exposure-related part tau and ordinary form gap b",
+  "id": "ordinary-form-gap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "never-public control bank",
+  "type": "Concept",
+  "quote": "A never-public control bank plus a transport radius bounds ordinary form mismatch.",
+  "id": "never-public-control-bank",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "transport radius",
+  "type": "Concept",
+  "quote": "A never-public control bank plus a transport radius bounds ordinary form mismatch.",
+  "id": "transport-radius",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "paraphrase audit",
+  "type": "Method",
+  "quote": "Registered positive controls show a paraphrase audit is blind to most of a leak.",
+  "id": "paraphrase-audit",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "positive controls",
+  "type": "Concept",
+  "quote": "Registered positive controls show a paraphrase audit is blind to most of a leak.",
+  "id": "positive-controls",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "registered claim rule",
+  "type": "Method",
+  "quote": "The registered claim rule flags far less than the primary interval.",
+  "id": "registered-claim-rule",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "primary interval",
+  "type": "Metric",
+  "quote": "The registered claim rule flags far less than the primary interval.",
+  "id": "primary-interval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "GSM8K scored from generated text and ARC from option log probabilities",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+  "kind": "source-note",
+  "surface": "ARC-Challenge",
+  "type": "Dataset",
+  "quote": "A registered five-model audit of GSM8K and ARC-Challenge finds no exposure-consistent advantage.",
+  "id": "arc-challenge",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
   "kind": "source-note",
   "surface": "production monitoring",
@@ -51288,7 +51495,7 @@
   "type": "Method",
   "quote": "Max Mode parallel sampling buys 10 to 20% on SWE-Bench Pro at 4 to 5 times the token cost.",
   "id": "max-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
@@ -51306,7 +51513,7 @@
   "type": "Metric",
   "quote": "MiMo Code's win rate rises above 65% once tasks pass 200 steps.",
   "id": "win-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
@@ -51315,7 +51522,7 @@
   "type": "Method",
   "quote": "it combines parallel sampling and a serial completion verifier for single-turn reliability",
   "id": "serial-completion-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
@@ -51324,7 +51531,7 @@
   "type": "Method",
   "quote": "Dream runs every 7 days to merge and deduplicate memory and verify path validity",
   "id": "dream",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
@@ -51333,7 +51540,7 @@
   "type": "Method",
   "quote": "Distill runs every 30 days to extract recurring work patterns into reusable skills",
   "id": "distill",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak",

@@ -37067,6 +37067,108 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "paraphrase-audit": {
+   "name": "paraphrase audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-model-audit": {
+   "name": "five-model audit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arc-challenge": {
+   "name": "ARC-Challenge",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "positive-controls": {
+   "name": "positive controls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-transferred-share": {
+   "name": "pooled transferred share",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transport-radius-rho": {
+   "name": "transport radius rho",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-intervals": {
+   "name": "dual intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distribution-free-bound": {
+   "name": "distribution-free bound",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "surface-form-advantage": {
+   "name": "surface-form advantage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sensitivity-radius": {
+   "name": "sensitivity radius",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cleanscore": {
+   "name": "CleanScore",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "public-form-advantage": {
+   "name": "public-form advantage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ordinary-form-gap": {
+   "name": "ordinary form gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "never-public-control-bank": {
+   "name": "never-public control bank",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transport-radius": {
+   "name": "transport radius",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "registered-claim-rule": {
+   "name": "registered claim rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "primary-interval": {
+   "name": "primary interval",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -54092,6 +54194,56 @@
    "string": 0.833,
    "cosine": 0.637,
    "note": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ARC-Challenge",
+   "b": "cyber challenges",
+   "b_id": "cyber-challenges",
+   "string": 0.786,
+   "cosine": 0.737,
+   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "positive controls",
+   "b": "position-swapped controls",
+   "b_id": "position-swapped-controls",
+   "string": 0.75,
+   "cosine": 0.693,
+   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sensitivity radius",
+   "b": "sensitivity analysis",
+   "b_id": "sensitivity-analysis",
+   "string": 0.778,
+   "cosine": 0.768,
+   "note": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "public-form advantage",
+   "b": "surface-form advantage",
+   "b_id": "surface-form-advantage",
+   "string": 0.791,
+   "cosine": 0.815,
+   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "transport radius",
+   "b": "transport radius rho",
+   "b_id": "transport-radius-rho",
+   "string": 0.857,
+   "cosine": 0.862,
+   "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

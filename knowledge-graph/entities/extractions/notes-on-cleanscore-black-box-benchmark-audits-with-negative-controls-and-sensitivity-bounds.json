@@ -1,0 +1,108 @@
+{
+ "note": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "634cafac49a99f10",
+ "extracted_at": "2026-12-12T03:21:10-05:00",
+ "prompt_tokens": 1991,
+ "completion_tokens": 4596,
+ "reasoning_tokens": 3885,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 249.1,
+ "completion_tokens_all": 4596,
+ "entities": [
+  {
+   "name": "CleanScore",
+   "type": "Method",
+   "quote": "CleanScore is a black-box audit of a public benchmark that needs only a correct-or-incorrect answer per form, not training data or weights."
+  },
+  {
+   "name": "public-form advantage",
+   "type": "Metric",
+   "quote": "The public-form advantage Delta splits into exposure-related part tau and ordinary form gap b"
+  },
+  {
+   "name": "ordinary form gap",
+   "type": "Concept",
+   "quote": "The public-form advantage Delta splits into exposure-related part tau and ordinary form gap b"
+  },
+  {
+   "name": "never-public control bank",
+   "type": "Concept",
+   "quote": "A never-public control bank plus a transport radius bounds ordinary form mismatch."
+  },
+  {
+   "name": "transport radius",
+   "type": "Concept",
+   "quote": "A never-public control bank plus a transport radius bounds ordinary form mismatch."
+  },
+  {
+   "name": "paraphrase audit",
+   "type": "Method",
+   "quote": "Registered positive controls show a paraphrase audit is blind to most of a leak."
+  },
+  {
+   "name": "positive controls",
+   "type": "Concept",
+   "quote": "Registered positive controls show a paraphrase audit is blind to most of a leak."
+  },
+  {
+   "name": "registered claim rule",
+   "type": "Method",
+   "quote": "The registered claim rule flags far less than the primary interval."
+  },
+  {
+   "name": "primary interval",
+   "type": "Metric",
+   "quote": "The registered claim rule flags far less than the primary interval."
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "GSM8K scored from generated text and ARC from option log probabilities"
+  },
+  {
+   "name": "ARC-Challenge",
+   "type": "Dataset",
+   "quote": "A registered five-model audit of GSM8K and ARC-Challenge finds no exposure-consistent advantage."
+  }
+ ],
+ "relations": [
+  {
+   "source": "ordinary form gap",
+   "relation": "part_of",
+   "target": "public-form advantage",
+   "quote": "The public-form advantage Delta splits into exposure-related part tau and ordinary form gap b",
+   "verifier": "supported",
+   "verifier_reason": "Quote says public-form advantage splits into tau and ordinary form gap b."
+  },
+  {
+   "source": "registered claim rule",
+   "relation": "contrasts_with",
+   "target": "primary interval",
+   "quote": "The registered claim rule flags far less than the primary interval.",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares registered claim rule against primary interval (far less)."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "never-public control bank",
+   "relation": "uses",
+   "target": "transport radius",
+   "quote": "A never-public control bank plus a transport radius bounds ordinary form mismatch.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear together as bounding mismatch, but no active use is asserted."
+  }
+ ]
+}
