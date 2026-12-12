@@ -26506,6 +26506,78 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/clip-context-clears-the-habit-early-extraction-preserves-the-state.md"
+    },
+    {
+      "id": "public-benchmark",
+      "type": "Concept",
+      "label": "Public Benchmark",
+      "created_at": "2026-12-12T08:16:25.812040Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+        "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+        "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
+        "notes-on-a-token-is-not-a-unit-of-work",
+        "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+        "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+        "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+        "re-calibrating-a-judge-starts-with-labeled-data-not-criteria"
+      ]
+    },
+    {
+      "id": "raw-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+      "type": "RawArticle",
+      "label": "CleanScore: Black-Box Benchmark Audits with Negative Controls and Sensitivity Bounds",
+      "title": "CleanScore: Black-Box Benchmark Audits with Negative Controls and Sensitivity Bounds",
+      "url": "https://arxiv.org/html/2609.22183",
+      "hash_sha256": "52fa7514d3a407ec",
+      "fetched_at": "2026-12-12T08:02:52Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds.md",
+      "created_at": "2026-12-12T08:16:25Z"
+    },
+    {
+      "id": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+      "type": "SourceNote",
+      "label": "Notes on: CleanScore: Black-Box Benchmark Audits with Negative Controls and Sensitivity Bounds",
+      "title": "Notes on: CleanScore: Black-Box Benchmark Audits with Negative Controls and Sensitivity Bounds",
+      "raw": "cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+      "url": "https://arxiv.org/html/2609.22183",
+      "created_at": "2026-12-12T08:04:53Z",
+      "updated_at": "2026-12-12T08:04:53Z",
+      "path": "source-notes/notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds.md"
+    },
+    {
+      "id": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+      "type": "EvergreenNote",
+      "label": "A paraphrase audit misses most of what a leak gains a model",
+      "title": "A paraphrase audit misses most of what a leak gains a model",
+      "slug": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+      "inputs": [
+        "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+        "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.22183",
+        "https://arxiv.org/abs/2607.20911",
+        "https://arxiv.org/html/2606.12344v2",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-12T08:12:26Z",
+      "updated_at": "2026-12-12T08:12:26Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model.md"
     }
   ],
   "edges": [
@@ -39441,6 +39513,125 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "append-only-delegation-records-make-the-full-agent-chain-auditable",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-reports-are-auditable-only-against-the-transcript",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -39924,6 +40115,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks",
       "target": "raw-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+      "target": "raw-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds"
     },
     {
       "type": "SUMMARIZES",
@@ -42125,6 +42321,16 @@
       "target": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
       "why": "A builds on B\u2019s stratified-validation rule by adding the capture/attribution-only condition and the requirement that generalization numbers remain unverified until the capture and slice coverage are read.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+      "target": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model",
+      "target": "contamination-can-come-from-the-prompt-itself-not-only-from-the-harness-around-the-model"
     },
     {
       "type": "SYNTHESIZES",
@@ -48455,120 +48661,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "main-agent",
+      "source": "notes-on-a-token-is-not-a-unit-of-work",
+      "target": "public-benchmark",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
-      "target": "main-agent",
+      "source": "notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds",
+      "target": "public-benchmark",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
-      "target": "model-capability",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "public-benchmark",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
-      "target": "main-agent",
+      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+      "target": "public-benchmark",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
-      "target": "token-cost",
+      "source": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+      "target": "public-benchmark",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
-      "target": "coding-agents",
+      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+      "target": "public-benchmark",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
-      "target": "context-window",
+      "source": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
+      "target": "public-benchmark",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-model-routing-as-an-eval-problem-mercor-enterprise",
-      "target": "main-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a",
-      "target": "main-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "append-only-delegation-records-make-the-full-agent-chain-auditable",
-      "target": "main-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report",
-      "target": "main-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
-      "target": "model-capability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
-      "target": "main-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
-      "target": "context-length",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "clip-context-clears-the-habit-early-extraction-preserves-the-state",
-      "target": "context-management",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "subagent-reports-are-auditable-only-against-the-transcript",
-      "target": "main-agent",
+      "source": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",
+      "target": "public-benchmark",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

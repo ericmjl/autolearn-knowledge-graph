@@ -206,6 +206,7 @@
 - [[notes-on-benchmark-contamination-in-llms-detection|Benchmark Contamination in LLMs: Detection]]
 - [[notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off|Agent eval set, model swap, trust: the two-number trust card before you read the bake-off]]
 - [[notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i|LLM-as-Judge Reliability: The Cohen's Kappa Every Production Eval Needs — Genαi]]
+- [[notes-on-cleanscore-black-box-benchmark-audits-with-negative-controls-and-sensitivity-bounds|CleanScore: Black-Box Benchmark Audits with Negative Controls and Sensitivity Bounds]]
 
 ## Notes
 
@@ -433,6 +434,7 @@
 - [[content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt|Content-level overlap, not substring matching, certifies a rewritten benchmark prompt]]
 - [[a-signed-trust-card-gates-every-model-swap-before-the-bake-off|A signed trust card gates every model swap before the bake-off]]
 - [[judge-reliability-not-raw-agreement-sets-the-release-bar|Judge reliability, not raw agreement, sets the release bar]]
+- [[a-paraphrase-audit-misses-most-of-what-a-leak-gains-a-model|A paraphrase audit misses most of what a leak gains a model]]
 
 ## Open questions
 
