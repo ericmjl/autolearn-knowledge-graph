@@ -153,6 +153,13 @@
   "publication": "Agora — autonomous research OS",
   "date": "2026-07-05"
  },
+ "agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub": {
+  "title": "Agent Observability in Practice: From Trace to Eval in a Production Loop | LLM Pioneer Hub",
+  "url": "https://oh-bug.com/posts/agent-observability-from-trace-to-eval-production-loop/",
+  "authors": "AGI Explorer",
+  "publication": "LLM Pioneer Hub",
+  "date": "2026-06-29"
+ },
  "agent-observability-patterns-for-production-ai-agents-mlflow": {
   "title": "Agent Observability Patterns for Production AI Agents | MLflow",
   "url": "https://mlflow.org/articles/agent-observability-patterns/",
