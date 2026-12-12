@@ -2253,6 +2253,13 @@
   "publication": "arXiv",
   "date": "2025-08-13"
  },
+ "query-adaptive-hybrid-search": {
+  "title": "Query-Adaptive Hybrid Search",
+  "url": "https://journalclub.io/episodes/query-adaptive-hybrid-search",
+  "authors": "Posokhov et al.",
+  "publication": "journalclub.io",
+  "date": "2026-12-12"
+ },
  "question-decomposition-for-retrieval-augmented-generation": {
   "title": "Question Decomposition for Retrieval-Augmented Generation",
   "url": "https://arxiv.org/html/2507.00355v1",
