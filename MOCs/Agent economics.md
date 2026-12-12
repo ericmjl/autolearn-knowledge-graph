@@ -23,6 +23,7 @@
 - [[notes-on-ai-agent-api-cost-horror-story-2026-how-runaway-agents-burn-token-budgets|AI Agent API Cost Horror Story 2026: How Runaway Agents Burn Token Budgets]]
 - [[notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan|Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co]]
 - [[notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents|Agent Swarm Cost Control: Hierarchical Budgets for Agents]]
+- [[notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved|Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved]]
 
 ## Notes
 
@@ -50,6 +51,7 @@
 - [[a-shared-ledger-and-early-warning-signals-stop-fan-out-spend-before-the-cap-fires|A shared ledger and early warning signals stop fan-out spend before the cap fires]]
 - [[sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent|Sub-agent budgets carve from the parent's authority, not granted per agent]]
 - [[per-step-spend-signatures-turn-silent-failures-into-visible-anomalies|Per-step spend signatures turn silent failures into visible anomalies]]
+- [[compaction-earns-its-keep-when-drift-and-recovery-are-priced-in|Compaction earns its keep when drift and recovery are priced in]]
 
 ## Open questions
 

@@ -27030,6 +27030,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/randomized-slowdowns-failed-to-replicate-observational-gains-took-over.md"
+    },
+    {
+      "id": "raw-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "type": "RawArticle",
+      "label": "Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved",
+      "title": "Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved",
+      "url": "https://ai-cost-estimator.com/blog/agent-context-compaction-summary-drift-cost-guide",
+      "hash_sha256": "0d032eaaba92211f",
+      "fetched_at": "2026-12-12T17:04:17Z",
+      "fetch_status": "ok",
+      "domain": "ai-cost-estimator.com",
+      "path": "raw/agent-context-compaction-cost-measure-summary-drift-before-tokens-saved.md",
+      "created_at": "2026-12-12T17:18:06Z"
+    },
+    {
+      "id": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved",
+      "title": "Notes on: Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved",
+      "raw": "agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "url": "https://ai-cost-estimator.com/blog/agent-context-compaction-summary-drift-cost-guide",
+      "created_at": "2026-12-12T17:05:23Z",
+      "updated_at": "2026-12-12T17:05:23Z",
+      "path": "source-notes/notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved.md"
+    },
+    {
+      "id": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
+      "type": "EvergreenNote",
+      "label": "Compaction earns its keep when drift and recovery are priced in",
+      "title": "Compaction earns its keep when drift and recovery are priced in",
+      "slug": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
+      "inputs": [
+        "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+        "three-surface-instruments-detect-compaction-induced-agent-drift"
+      ],
+      "provenance_urls": [
+        "https://ai-cost-estimator.com/blog/agent-context-compaction-summary-drift-cost-guide",
+        "https://github.com/agent-morrow/compression-monitor",
+        "https://langwatch.ai/research/finding-the-optimal-context-window",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-12T17:14:13Z",
+      "updated_at": "2026-12-12T17:14:13Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/compaction-earns-its-keep-when-drift-and-recovery-are-priced-in.md"
     }
   ],
   "edges": [
@@ -40469,6 +40519,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40527,6 +40598,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-assisted-data-science-with-marimo-notebooks",
       "target": "raw-agent-assisted-data-science-with-marimo-notebooks"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "raw-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved"
     },
     {
       "type": "SUMMARIZES",
@@ -44413,6 +44489,16 @@
       "target": "compaction-summaries-recycle-instructions-into-trusted-state",
       "why": "Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
+      "target": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
+      "target": "three-surface-instruments-detect-compaction-induced-agent-drift"
     },
     {
       "type": "SYNTHESIZES",
@@ -49633,22 +49719,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
-      "target": "claude-code",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "context-compaction",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
-      "target": "coding-agents",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
-      "target": "claude-code",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "agent-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
