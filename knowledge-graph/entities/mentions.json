@@ -38580,7 +38580,7 @@
   "type": "Concept",
   "quote": "Seasonal drift is expected and predictable; concept drift is the dangerous kind.",
   "id": "seasonal-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
@@ -38616,7 +38616,7 @@
   "type": "Tool",
   "quote": "A traffic-distribution dashboard complements the quality dashboard.",
   "id": "traffic-distribution-dashboard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-evaling-decision-models-for-risk-and-harm-classification-evals-braintrust",
@@ -57040,6 +57040,105 @@
   "quote": "Overclaiming contradicts the agent's own transcript",
   "id": "overclaiming",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "QDAP",
+  "type": "Method",
+  "quote": "QDAP, a framework from ITMO University that replaces the fixed BM25-versus-dense mixing weight in hybrid retrieval with a per-query Alpha predicted from the query embedding itself.",
+  "id": "qdap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "ITMO University",
+  "type": "Organization",
+  "quote": "QDAP, a framework from ITMO University that replaces the fixed BM25-versus-dense mixing weight in hybrid retrieval with a per-query Alpha predicted from the query embedding itself.",
+  "id": "itmo-university",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "queries packed with precise technical jargon favor BM25",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "dense semantic retrieval",
+  "type": "Method",
+  "quote": "Short natural-language questions benefit from dense semantic retrieval",
+  "id": "dense-semantic-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "Alpha",
+  "type": "Concept",
+  "quote": "predicts the right Alpha dynamically",
+  "id": "alpha",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "min-max normalization",
+  "type": "Method",
+  "quote": "Min-max normalization preserves score-distribution shape that RRF discards",
+  "id": "min-max-normalization",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "RRF",
+  "type": "Method",
+  "quote": "Min-max normalization preserves score-distribution shape that RRF discards",
+  "id": "rrf",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "QDAP-S",
+  "type": "Method",
+  "quote": "QDAP-S runs a small prediction head on the existing query embedding with no extra encoding step",
+  "id": "qdap",
+  "how": "auto-merge string=1.00 cos=0.94"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "QDAP-L",
+  "type": "Method",
+  "quote": "QDAP-L runs a second encoder in parallel for a richer representation before predicting",
+  "id": "qdap-l",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "antagonist negative sampling",
+  "type": "Method",
+  "quote": "dense-retriever training should be aimed at the failures of BM25 via antagonist negative sampling",
+  "id": "antagonist-negative-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-query-adaptive-hybrid-search",
+  "kind": "source-note",
+  "surface": "query embedding",
+  "type": "Concept",
+  "quote": "using the dense-model query embedding that retrieval already produces",
+  "id": "query-embedding",
+  "how": "new"
  },
  {
   "note": "notes-on-question-decomposition-for-retrieval-augmented-generation",
@@ -76290,7 +76389,7 @@
   "type": "Method",
   "quote": "PSI trips and a weekly shadow eval keep a stale gate honest",
   "id": "weekly-shadow-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
@@ -76317,7 +76416,7 @@
   "type": "Concept",
   "quote": "PSI trips and a weekly shadow eval keep a stale gate honest",
   "id": "stale-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
@@ -76326,7 +76425,7 @@
   "type": "Concept",
   "quote": "not a fixed calendar",
   "id": "fixed-calendar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
@@ -85120,6 +85219,114 @@
   "quote": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
   "id": "context-rot",
   "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "query embedding",
+  "type": "Concept",
+  "quote": "the dense model already computes the query embedding for retrieval, so the weight can come straight from that vector.",
+  "id": "query-embedding",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "fixed alpha",
+  "type": "Concept",
+  "quote": "Hybrid weighting should live in the query embedding, not in a fixed alpha or a judge call.",
+  "id": "fixed-alpha",
+  "how": "new"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "QDAP",
+  "type": "Method",
+  "quote": "In the QDAP source note, a small head reads that embedding (QDAP-S) or a second encoder runs beside it (QDAP-L)",
+  "id": "qdap",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "QDAP-S",
+  "type": "Method",
+  "quote": "a small head reads that embedding (QDAP-S)",
+  "id": "qdap",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "QDAP-L",
+  "type": "Method",
+  "quote": "a second encoder runs beside it (QDAP-L)",
+  "id": "qdap-l",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "min-max normalization",
+  "type": "Method",
+  "quote": "Min-max normalization keeps BM25's unbounded scores comparable to cosine's bounded ones",
+  "id": "min-max-normalization",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "reciprocal rank fusion",
+  "type": "Method",
+  "quote": "while reciprocal rank fusion discards the distributional information about how confident each system felt",
+  "id": "reciprocal-rank-fusion",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "distribution output",
+  "type": "Concept",
+  "quote": "A distribution output captures that several nearby weights often fit a single query.",
+  "id": "distribution-output",
+  "how": "new"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "antagonist negative sampling",
+  "type": "Method",
+  "quote": "Antagonist negative sampling filters training to pairs where BM25 struggles",
+  "id": "antagonist-negative-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "the repair was an LLM judge call with a 0.5 fallback",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "BM25",
+  "type": "Method",
+  "quote": "Min-max normalization keeps BM25's unbounded scores comparable to cosine's bounded ones",
+  "id": "bm25",
+  "how": "alias"
+ },
+ {
+  "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+  "kind": "evergreen",
+  "surface": "fixed average",
+  "type": "Concept",
+  "quote": "one fixed average already mis-weights different queries",
+  "id": "fixed-average",
+  "how": "new"
  },
  {
   "note": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",

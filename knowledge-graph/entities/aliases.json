@@ -37462,6 +37462,74 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "qdap": {
+   "name": "QDAP",
+   "type": "Method",
+   "aliases": [
+    "QDAP-S"
+   ],
+   "status": "auto"
+  },
+  "itmo-university": {
+   "name": "ITMO University",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dense-semantic-retrieval": {
+   "name": "dense semantic retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alpha": {
+   "name": "Alpha",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "min-max-normalization": {
+   "name": "min-max normalization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qdap-l": {
+   "name": "QDAP-L",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "antagonist-negative-sampling": {
+   "name": "antagonist negative sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "query-embedding": {
+   "name": "query embedding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-alpha": {
+   "name": "fixed alpha",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distribution-output": {
+   "name": "distribution output",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-average": {
+   "name": "fixed average",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -54767,6 +54835,46 @@
    "string": 0.762,
    "cosine": 0.545,
    "note": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dense semantic retrieval",
+   "b": "dense retrieval",
+   "b_id": "dense-retrieval",
+   "string": 0.769,
+   "cosine": 0.921,
+   "note": "notes-on-query-adaptive-hybrid-search",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "QDAP-L",
+   "b": "QDAP",
+   "b_id": "qdap",
+   "string": 0.909,
+   "cosine": 0.918,
+   "note": "notes-on-query-adaptive-hybrid-search",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "query embedding",
+   "b": "clustered embeddings",
+   "b_id": "clustered-embeddings",
+   "string": 0.765,
+   "cosine": 0.844,
+   "note": "notes-on-query-adaptive-hybrid-search",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "distribution output",
+   "b": "Distribution match",
+   "b_id": "distribution-match",
+   "string": 0.757,
+   "cosine": 0.829,
+   "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,157 @@
+{
+ "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6103ad2398008ad8",
+ "extracted_at": "2026-12-12T08:23:18-05:00",
+ "prompt_tokens": 1404,
+ "completion_tokens": 4973,
+ "reasoning_tokens": 3871,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 132.9,
+ "completion_tokens_all": 4973,
+ "entities": [
+  {
+   "name": "query embedding",
+   "type": "Concept",
+   "quote": "the dense model already computes the query embedding for retrieval, so the weight can come straight from that vector."
+  },
+  {
+   "name": "fixed alpha",
+   "type": "Concept",
+   "quote": "Hybrid weighting should live in the query embedding, not in a fixed alpha or a judge call."
+  },
+  {
+   "name": "QDAP",
+   "type": "Method",
+   "quote": "In the QDAP source note, a small head reads that embedding (QDAP-S) or a second encoder runs beside it (QDAP-L)"
+  },
+  {
+   "name": "QDAP-S",
+   "type": "Method",
+   "quote": "a small head reads that embedding (QDAP-S)"
+  },
+  {
+   "name": "QDAP-L",
+   "type": "Method",
+   "quote": "a second encoder runs beside it (QDAP-L)"
+  },
+  {
+   "name": "min-max normalization",
+   "type": "Method",
+   "quote": "Min-max normalization keeps BM25's unbounded scores comparable to cosine's bounded ones"
+  },
+  {
+   "name": "reciprocal rank fusion",
+   "type": "Method",
+   "quote": "while reciprocal rank fusion discards the distributional information about how confident each system felt"
+  },
+  {
+   "name": "distribution output",
+   "type": "Concept",
+   "quote": "A distribution output captures that several nearby weights often fit a single query."
+  },
+  {
+   "name": "antagonist negative sampling",
+   "type": "Method",
+   "quote": "Antagonist negative sampling filters training to pairs where BM25 struggles"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "the repair was an LLM judge call with a 0.5 fallback"
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "Min-max normalization keeps BM25's unbounded scores comparable to cosine's bounded ones"
+  },
+  {
+   "name": "fixed average",
+   "type": "Concept",
+   "quote": "one fixed average already mis-weights different queries"
+  }
+ ],
+ "relations": [
+  {
+   "source": "QDAP-S",
+   "relation": "part_of",
+   "target": "QDAP",
+   "quote": "In the QDAP source note, a small head reads that embedding (QDAP-S)",
+   "verifier": "supported",
+   "verifier_reason": "QDAP-S is described as the small head within the QDAP note."
+  },
+  {
+   "source": "QDAP-L",
+   "relation": "part_of",
+   "target": "QDAP",
+   "quote": "In the QDAP source note, a small head reads that embedding (QDAP-S) or a second encoder runs beside it (QDAP-L)",
+   "verifier": "supported",
+   "verifier_reason": "QDAP-L is described as the second encoder beside QDAP-S within QDAP."
+  },
+  {
+   "source": "min-max normalization",
+   "relation": "uses",
+   "target": "BM25",
+   "quote": "Min-max normalization keeps BM25's unbounded scores comparable to cosine's bounded ones",
+   "verifier": "supported",
+   "verifier_reason": "Min-max normalization is applied to BM25's scores to make them comparable.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "reciprocal rank fusion",
+   "relation": "contrasts_with",
+   "target": "distribution output",
+   "quote": "while reciprocal rank fusion discards the distributional information about how confident each system felt. A distribution output captures that several nearby weights often fit a single query.",
+   "verifier": "supported",
+   "verifier_reason": "Reciprocal rank fusion is set against distribution output as alternatives."
+  },
+  {
+   "source": "antagonist negative sampling",
+   "relation": "uses",
+   "target": "BM25",
+   "quote": "Antagonist negative sampling filters training to pairs where BM25 struggles",
+   "verifier": "supported",
+   "verifier_reason": "Training pairs are filtered using where BM25 struggles.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "QDAP",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "quote": "the repair was an LLM judge call with a 0.5 fallback; the QDAP mechanism removes the judge from the path",
+   "verifier": "supported",
+   "verifier_reason": "QDAP removes the LLM judge from the path, contrasting them."
+  },
+  {
+   "source": "fixed alpha",
+   "relation": "contrasts_with",
+   "target": "query embedding",
+   "quote": "Hybrid weighting should live in the query embedding, not in a fixed alpha or a judge call.",
+   "verifier": "supported",
+   "verifier_reason": "Query embedding is set against fixed alpha as alternatives."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "QDAP",
+   "relation": "improves_on",
+   "target": "fixed average",
+   "quote": "one fixed average already mis-weights different queries, and the repair was an LLM judge call with a 0.5 fallback; the QDAP mechanism removes the judge from the path",
+   "verifier": "co_mention",
+   "verifier_reason": "Fixed average is criticized, but QDAP is not explicitly said to improve on it."
+  }
+ ]
+}

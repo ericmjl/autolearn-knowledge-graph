@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-query-adaptive-hybrid-search",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2742c20e67544acb",
+ "extracted_at": "2026-12-12T08:22:57-05:00",
+ "prompt_tokens": 1487,
+ "completion_tokens": 3782,
+ "reasoning_tokens": 2789,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 111.8,
+ "completion_tokens_all": 3782,
+ "entities": [
+  {
+   "name": "QDAP",
+   "type": "Method",
+   "quote": "QDAP, a framework from ITMO University that replaces the fixed BM25-versus-dense mixing weight in hybrid retrieval with a per-query Alpha predicted from the query embedding itself."
+  },
+  {
+   "name": "ITMO University",
+   "type": "Organization",
+   "quote": "QDAP, a framework from ITMO University that replaces the fixed BM25-versus-dense mixing weight in hybrid retrieval with a per-query Alpha predicted from the query embedding itself."
+  },
+  {
+   "name": "BM25",
+   "type": "Method",
+   "quote": "queries packed with precise technical jargon favor BM25"
+  },
+  {
+   "name": "dense semantic retrieval",
+   "type": "Method",
+   "quote": "Short natural-language questions benefit from dense semantic retrieval"
+  },
+  {
+   "name": "Alpha",
+   "type": "Concept",
+   "quote": "predicts the right Alpha dynamically"
+  },
+  {
+   "name": "min-max normalization",
+   "type": "Method",
+   "quote": "Min-max normalization preserves score-distribution shape that RRF discards"
+  },
+  {
+   "name": "RRF",
+   "type": "Method",
+   "quote": "Min-max normalization preserves score-distribution shape that RRF discards"
+  },
+  {
+   "name": "QDAP-S",
+   "type": "Method",
+   "quote": "QDAP-S runs a small prediction head on the existing query embedding with no extra encoding step"
+  },
+  {
+   "name": "QDAP-L",
+   "type": "Method",
+   "quote": "QDAP-L runs a second encoder in parallel for a richer representation before predicting"
+  },
+  {
+   "name": "antagonist negative sampling",
+   "type": "Method",
+   "quote": "dense-retriever training should be aimed at the failures of BM25 via antagonist negative sampling"
+  },
+  {
+   "name": "query embedding",
+   "type": "Concept",
+   "quote": "using the dense-model query embedding that retrieval already produces"
+  }
+ ],
+ "relations": [
+  {
+   "source": "QDAP",
+   "relation": "proposed_by",
+   "target": "ITMO University",
+   "quote": "QDAP, a framework from ITMO University that replaces the fixed BM25-versus-dense mixing weight in hybrid retrieval with a per-query Alpha predicted from the query embedding itself.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says QDAP is a framework from ITMO University."
+  },
+  {
+   "source": "QDAP",
+   "relation": "uses",
+   "target": "query embedding",
+   "quote": "QDAP predicts the blending weight per query. The Query-Driven Alpha Prediction module reads the query up front and predicts the right Alpha dynamically, using the dense-model query embedding that retrieval already produces.",
+   "verifier": "supported",
+   "verifier_reason": "QDAP predicts Alpha using the dense-model query embedding.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dense semantic retrieval",
+   "relation": "contrasts_with",
+   "target": "BM25",
+   "quote": "Short natural-language questions benefit from dense semantic retrieval, while queries packed with precise technical jargon favor BM25",
+   "verifier": "supported",
+   "verifier_reason": "Dense retrieval and BM25 are set against each other for different queries."
+  },
+  {
+   "source": "min-max normalization",
+   "relation": "contrasts_with",
+   "target": "RRF",
+   "quote": "Min-max normalization preserves score-distribution shape that RRF discards",
+   "verifier": "supported",
+   "verifier_reason": "Min-max preserves shape that RRF discards; set against each other."
+  },
+  {
+   "source": "QDAP-S",
+   "relation": "contrasts_with",
+   "target": "QDAP-L",
+   "quote": "QDAP-S and QDAP-L trade speed against precision",
+   "verifier": "supported",
+   "verifier_reason": "QDAP-S and QDAP-L trade speed against precision."
+  },
+  {
+   "source": "QDAP-S",
+   "relation": "uses",
+   "target": "query embedding",
+   "quote": "QDAP-S runs a small prediction head on the existing query embedding with no extra encoding step",
+   "verifier": "supported",
+   "verifier_reason": "QDAP-S runs a prediction head on the existing query embedding.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "antagonist negative sampling",
+   "relation": "depends_on",
+   "target": "BM25",
+   "quote": "dense-retriever training should be aimed at the failures of BM25 via antagonist negative sampling",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions BM25 failures and antagonist negative sampling but does not assert dependence."
+  }
+ ]
+}

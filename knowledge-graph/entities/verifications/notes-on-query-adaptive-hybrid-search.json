@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-query-adaptive-hybrid-search",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1122,
+ "completion_tokens": 999,
+ "reasoning_tokens": 715,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.4,
+ "completion_tokens_all": 999,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "QDAP",
+   "relation": "proposed_by",
+   "target": "ITMO University",
+   "verdict": "supported",
+   "reason": "Quote says QDAP is a framework from ITMO University."
+  },
+  {
+   "id": 1,
+   "source": "QDAP",
+   "relation": "uses",
+   "target": "query embedding",
+   "verdict": "supported",
+   "reason": "QDAP predicts Alpha using the dense-model query embedding."
+  },
+  {
+   "id": 2,
+   "source": "dense semantic retrieval",
+   "relation": "contrasts_with",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "Dense retrieval and BM25 are set against each other for different queries."
+  },
+  {
+   "id": 3,
+   "source": "min-max normalization",
+   "relation": "contrasts_with",
+   "target": "RRF",
+   "verdict": "supported",
+   "reason": "Min-max preserves shape that RRF discards; set against each other."
+  },
+  {
+   "id": 4,
+   "source": "QDAP-S",
+   "relation": "contrasts_with",
+   "target": "QDAP-L",
+   "verdict": "supported",
+   "reason": "QDAP-S and QDAP-L trade speed against precision."
+  },
+  {
+   "id": 5,
+   "source": "QDAP-S",
+   "relation": "uses",
+   "target": "query embedding",
+   "verdict": "supported",
+   "reason": "QDAP-S runs a prediction head on the existing query embedding."
+  },
+  {
+   "id": 6,
+   "source": "antagonist negative sampling",
+   "relation": "depends_on",
+   "target": "BM25",
+   "verdict": "co_mention",
+   "reason": "Quote mentions BM25 failures and antagonist negative sampling but does not assert dependence."
+  }
+ ]
+}

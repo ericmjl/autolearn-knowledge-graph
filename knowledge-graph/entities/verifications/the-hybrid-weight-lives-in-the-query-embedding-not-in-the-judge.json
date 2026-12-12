@@ -1,0 +1,78 @@
+{
+ "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1170,
+ "completion_tokens": 1360,
+ "reasoning_tokens": 1031,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.9,
+ "completion_tokens_all": 1360,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "QDAP-S",
+   "relation": "part_of",
+   "target": "QDAP",
+   "verdict": "supported",
+   "reason": "QDAP-S is described as the small head within the QDAP note."
+  },
+  {
+   "id": 1,
+   "source": "QDAP-L",
+   "relation": "part_of",
+   "target": "QDAP",
+   "verdict": "supported",
+   "reason": "QDAP-L is described as the second encoder beside QDAP-S within QDAP."
+  },
+  {
+   "id": 2,
+   "source": "min-max normalization",
+   "relation": "uses",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "Min-max normalization is applied to BM25's scores to make them comparable."
+  },
+  {
+   "id": 3,
+   "source": "reciprocal rank fusion",
+   "relation": "contrasts_with",
+   "target": "distribution output",
+   "verdict": "supported",
+   "reason": "Reciprocal rank fusion is set against distribution output as alternatives."
+  },
+  {
+   "id": 4,
+   "source": "antagonist negative sampling",
+   "relation": "uses",
+   "target": "BM25",
+   "verdict": "supported",
+   "reason": "Training pairs are filtered using where BM25 struggles."
+  },
+  {
+   "id": 5,
+   "source": "QDAP",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "QDAP removes the LLM judge from the path, contrasting them."
+  },
+  {
+   "id": 6,
+   "source": "fixed alpha",
+   "relation": "contrasts_with",
+   "target": "query embedding",
+   "verdict": "supported",
+   "reason": "Query embedding is set against fixed alpha as alternatives."
+  },
+  {
+   "id": 7,
+   "source": "QDAP",
+   "relation": "improves_on",
+   "target": "fixed average",
+   "verdict": "co_mention",
+   "reason": "Fixed average is criticized, but QDAP is not explicitly said to improve on it."
+  }
+ ]
+}
