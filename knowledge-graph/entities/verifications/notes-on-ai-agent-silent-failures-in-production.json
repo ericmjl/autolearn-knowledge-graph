@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-ai-agent-silent-failures-in-production",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 955,
+ "completion_tokens": 726,
+ "reasoning_tokens": 584,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.5,
+ "completion_tokens_all": 726,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "observability",
+   "relation": "contrasts_with",
+   "target": "silent failures",
+   "verdict": "supported",
+   "reason": "Quote sets observability against silent failures, saying it does not catch them."
+  },
+  {
+   "id": 1,
+   "source": "hierarchical ledgers",
+   "relation": "uses",
+   "target": "handoff IDs",
+   "verdict": "co_mention",
+   "reason": "Handoff IDs are used by application-side monitoring, not explicitly by hierarchical ledgers."
+  },
+  {
+   "id": 2,
+   "source": "shadow mode",
+   "relation": "uses",
+   "target": "checkpoints",
+   "verdict": "co_mention",
+   "reason": "Shadow mode and checkpoints are mentioned together, but shadow mode is not said to use checkpoints."
+  }
+ ]
+}

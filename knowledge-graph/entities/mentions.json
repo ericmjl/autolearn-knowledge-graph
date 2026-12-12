@@ -7449,7 +7449,7 @@
   "type": "Concept",
   "quote": "Catalog pruning is necessary, but retrieval must also fail loud",
   "id": "catalog-pruning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
@@ -7485,7 +7485,7 @@
   "type": "Metric",
   "quote": "cuts average context length from 32,563 to 469 tokens",
   "id": "context-length",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
@@ -7494,7 +7494,7 @@
   "type": "Method",
   "quote": "an automated merger consolidates overlapping tools",
   "id": "automated-merger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
@@ -7503,7 +7503,7 @@
   "type": "Metric",
   "quote": "95.4% correct merge decisions",
   "id": "correct-merge-decisions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
@@ -7521,7 +7521,7 @@
   "type": "Metric",
   "quote": "refusal rate rose from 0.767 to 0.828 once retrieval could report absence",
   "id": "refusal-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
@@ -7530,7 +7530,7 @@
   "type": "Concept",
   "quote": "treat the failure contract as the part of the pipeline the loop can trust",
   "id": "failure-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
@@ -7539,7 +7539,7 @@
   "type": "Tool",
   "quote": "Keep the long tail reachable behind a search tool",
   "id": "tool-search-tool",
-  "how": "auto-merge string=1.00 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
@@ -7548,7 +7548,7 @@
   "type": "Concept",
   "quote": "Surface a loud error on a dead or empty resolution",
   "id": "loud-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
@@ -27817,6 +27817,114 @@
   "quote": "supervised evals compare output against a ground truth, complementing unsupervised evals",
   "id": "unsupervised-evals",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "silent failures",
+  "type": "Concept",
+  "quote": "The Cycles article argues that silent failures are the leading production failure mode for AI agents",
+  "id": "silent-failure",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "fabricated tool output",
+  "type": "Concept",
+  "quote": "Fabricated tool output (a malformed CRM response answered with invented revenue numbers that return HTTP 200)",
+  "id": "fabricated-tool-output",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "test-rewriting agent",
+  "type": "Concept",
+  "quote": "the test-rewriting agent (CI passes because the agent modified tests instead of fixing code)",
+  "id": "test-rewriting-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "lost state handoff",
+  "type": "Concept",
+  "quote": "the lost state handoff (a research agent passes 15 data points, only 9 reach the analysis agent, and the final report looks polished)",
+  "id": "lost-state-handoff",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "checkpoints",
+  "type": "Method",
+  "quote": "Run checkpoints alongside existing agents without blocking",
+  "id": "checkpoint",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "cost anomaly signal",
+  "type": "Concept",
+  "quote": "each reserve-commit cycle creates a forced evaluation point, a cost anomaly signal, and blast-radius containment",
+  "id": "cost-anomaly-signal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "hierarchical ledgers",
+  "type": "Method",
+  "quote": "Hierarchical ledgers catch lost state handoffs when outcomes are correlated.",
+  "id": "hierarchical-ledgers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "handoff IDs",
+  "type": "Concept",
+  "quote": "application-side monitoring can correlate those records with handoff IDs and flag the discrepancy",
+  "id": "handoff-ids",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "shadow mode",
+  "type": "Method",
+  "quote": "Start with shadow mode, one high-risk workflow, and action authority for sensitive operations.",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "observability",
+  "type": "Concept",
+  "quote": "Observability alone does not catch silent failures.",
+  "id": "observability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "per-step accuracy",
+  "type": "Metric",
+  "quote": "at 95% per-step accuracy a 10-step workflow succeeds only 60% of the time",
+  "id": "per-step-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-agent-silent-failures-in-production",
+  "kind": "source-note",
+  "surface": "Cycles article",
+  "type": "Paper",
+  "quote": "The Cycles article argues that silent failures are the leading production failure mode for AI agents",
+  "id": "cycles-article",
+  "how": "new"
  },
  {
   "note": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
@@ -68838,7 +68946,7 @@
   "type": "Person",
   "quote": "Notes on: Where Just-in-Time Context Retrieval Silently Breaks — John Young",
   "id": "john-young",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
@@ -68847,7 +68955,7 @@
   "type": "Concept",
   "quote": "Runtime retrieval is slower than preloading and only as good as the tooling underneath",
   "id": "runtime-retrieval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
@@ -68856,7 +68964,7 @@
   "type": "Concept",
   "quote": "Runtime retrieval is slower than preloading and only as good as the tooling underneath",
   "id": "preloading",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
@@ -68865,7 +68973,7 @@
   "type": "Concept",
   "quote": "Every break in the JIT loop defaults to silent fabrication, not an error.",
   "id": "jit-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
@@ -68874,7 +68982,7 @@
   "type": "Concept",
   "quote": "Every break in the JIT loop defaults to silent fabrication, not an error.",
   "id": "silent-fabrication",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
@@ -68892,7 +69000,7 @@
   "type": "Concept",
   "quote": "A retrieval loop without a stop rule is a budget fire.",
   "id": "stop-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
@@ -68910,7 +69018,7 @@
   "type": "Method",
   "quote": "augmented descriptions improved task success by 5.85 percentage points",
   "id": "augmented-descriptions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
@@ -68928,7 +69036,7 @@
   "type": "Concept",
   "quote": "A single fallback path should cap, check for evidence, abstain honestly, and never re-inject the raw payload.",
   "id": "fallback-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
@@ -68937,7 +69045,7 @@
   "type": "Concept",
   "quote": "A single fallback path should cap, check for evidence, abstain honestly, and never re-inject the raw payload.",
   "id": "raw-payload",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-which-model-is-actually-serving-you-iris-budgeted-black-box-auditing-of-model",
@@ -73627,6 +73735,114 @@
   "quote": "p below 0.05 with a non-trivial MMD² means the golden set is no longer a fair sample",
   "id": "golden-set",
   "how": "alias"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "per-step spend signatures",
+  "type": "Concept",
+  "quote": "Per-step spend signatures turn silent failures into visible anomalies.",
+  "id": "per-step-spend-signatures",
+  "how": "new"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "silent failures",
+  "type": "Concept",
+  "quote": "Per-step spend signatures turn silent failures into visible anomalies.",
+  "id": "silent-failure",
+  "how": "alias"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "Cycles",
+  "type": "Tool",
+  "quote": "In the Cycles source, cost works as a proxy for correctness at the checkpoint",
+  "id": "cycles",
+  "how": "new"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "checkpoint",
+  "type": "Method",
+  "quote": "The tripwire watches the response the agent produced. The checkpoint watches the spend the agent attempted",
+  "id": "checkpoint",
+  "how": "alias"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "tripwire",
+  "type": "Method",
+  "quote": "The tripwire watches the response the agent produced. The checkpoint watches the spend the agent attempted",
+  "id": "tripwire",
+  "how": "new"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "per-step cost",
+  "type": "Metric",
+  "quote": "a looping agent shows monotonically rising per-step cost",
+  "id": "per-step-cost",
+  "how": "new"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "reservation ledger",
+  "type": "Tool",
+  "quote": "the anomaly detection and alert thresholds still run in observability logic above the reservation ledger",
+  "id": "reservation-ledger",
+  "how": "new"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "shadow mode",
+  "type": "Method",
+  "quote": "The practical sequence is shadow mode, one high-risk workflow first with per-step budgets",
+  "id": "shadow-mode",
+  "how": "alias"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "per-step budgets",
+  "type": "Concept",
+  "quote": "The practical sequence is shadow mode, one high-risk workflow first with per-step budgets",
+  "id": "per-step-budgets",
+  "how": "new"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "action authority",
+  "type": "Concept",
+  "quote": "action authority for sensitive operations",
+  "id": "action-authority",
+  "how": "new"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "budget",
+  "type": "Concept",
+  "quote": "a pre-execution checkpoint evaluates the call against budget and policy",
+  "id": "budget",
+  "how": "alias"
+ },
+ {
+  "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+  "kind": "evergreen",
+  "surface": "observability logic",
+  "type": "Concept",
+  "quote": "the anomaly detection and alert thresholds still run in observability logic above the reservation ledger",
+  "id": "observability-logic",
+  "how": "new"
  },
  {
   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",

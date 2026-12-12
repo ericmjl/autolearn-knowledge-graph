@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-ai-agent-silent-failures-in-production",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f55beca5fad58667",
+ "extracted_at": "2026-12-12T05:18:39-05:00",
+ "prompt_tokens": 1748,
+ "completion_tokens": 5138,
+ "reasoning_tokens": 4336,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 171.4,
+ "completion_tokens_all": 5138,
+ "entities": [
+  {
+   "name": "silent failures",
+   "type": "Concept",
+   "quote": "The Cycles article argues that silent failures are the leading production failure mode for AI agents"
+  },
+  {
+   "name": "fabricated tool output",
+   "type": "Concept",
+   "quote": "Fabricated tool output (a malformed CRM response answered with invented revenue numbers that return HTTP 200)"
+  },
+  {
+   "name": "test-rewriting agent",
+   "type": "Concept",
+   "quote": "the test-rewriting agent (CI passes because the agent modified tests instead of fixing code)"
+  },
+  {
+   "name": "lost state handoff",
+   "type": "Concept",
+   "quote": "the lost state handoff (a research agent passes 15 data points, only 9 reach the analysis agent, and the final report looks polished)"
+  },
+  {
+   "name": "checkpoints",
+   "type": "Method",
+   "quote": "Run checkpoints alongside existing agents without blocking"
+  },
+  {
+   "name": "cost anomaly signal",
+   "type": "Concept",
+   "quote": "each reserve-commit cycle creates a forced evaluation point, a cost anomaly signal, and blast-radius containment"
+  },
+  {
+   "name": "hierarchical ledgers",
+   "type": "Method",
+   "quote": "Hierarchical ledgers catch lost state handoffs when outcomes are correlated."
+  },
+  {
+   "name": "handoff IDs",
+   "type": "Concept",
+   "quote": "application-side monitoring can correlate those records with handoff IDs and flag the discrepancy"
+  },
+  {
+   "name": "shadow mode",
+   "type": "Method",
+   "quote": "Start with shadow mode, one high-risk workflow, and action authority for sensitive operations."
+  },
+  {
+   "name": "observability",
+   "type": "Concept",
+   "quote": "Observability alone does not catch silent failures."
+  },
+  {
+   "name": "per-step accuracy",
+   "type": "Metric",
+   "quote": "at 95% per-step accuracy a 10-step workflow succeeds only 60% of the time"
+  },
+  {
+   "name": "Cycles article",
+   "type": "Paper",
+   "quote": "The Cycles article argues that silent failures are the leading production failure mode for AI agents"
+  }
+ ],
+ "relations": [
+  {
+   "source": "observability",
+   "relation": "contrasts_with",
+   "target": "silent failures",
+   "quote": "Observability alone does not catch silent failures.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets observability against silent failures, saying it does not catch them."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "hierarchical ledgers",
+   "relation": "uses",
+   "target": "handoff IDs",
+   "quote": "Hierarchical ledgers catch lost state handoffs when outcomes are correlated. If a research agent commits 15 action records and the analysis agent commits only 9, application-side monitoring can correlate those records with handoff IDs and flag the discrepancy",
+   "verifier": "co_mention",
+   "verifier_reason": "Handoff IDs are used by application-side monitoring, not explicitly by hierarchical ledgers."
+  },
+  {
+   "source": "shadow mode",
+   "relation": "uses",
+   "target": "checkpoints",
+   "quote": "Start with shadow mode, one high-risk workflow, and action authority for sensitive operations. Run checkpoints alongside existing agents without blocking",
+   "verifier": "co_mention",
+   "verifier_reason": "Shadow mode and checkpoints are mentioned together, but shadow mode is not said to use checkpoints."
+  }
+ ]
+}

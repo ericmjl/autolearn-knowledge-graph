@@ -1,0 +1,38 @@
+{
+ "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 911,
+ "completion_tokens": 590,
+ "reasoning_tokens": 460,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.9,
+ "completion_tokens_all": 590,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cycles",
+   "relation": "uses",
+   "target": "checkpoint",
+   "verdict": "co_mention",
+   "reason": "Quote locates checkpoint in Cycles source but does not say Cycles uses it."
+  },
+  {
+   "id": 1,
+   "source": "tripwire",
+   "relation": "contrasts_with",
+   "target": "checkpoint",
+   "verdict": "supported",
+   "reason": "Quote sets tripwire and checkpoint against each other with distinct watches."
+  },
+  {
+   "id": 2,
+   "source": "checkpoint",
+   "relation": "uses",
+   "target": "budget",
+   "verdict": "supported",
+   "reason": "Checkpoint evaluates the call against budget, actively using budget as criterion."
+  }
+ ]
+}

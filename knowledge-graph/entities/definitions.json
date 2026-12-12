@@ -4773,20 +4773,21 @@
    "verifier_reason": "Passage says allowManagedHooksOnly ensures only platform-team-placed hooks reach the agent."
   },
   "alpacaeval": {
-   "evidence_quote": "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens.",
-   "generated_at": "2026-12-05T17:29:52-05:00",
-   "input_hash": "2d7ec8b697dd1241",
+   "evidence_quote": "raw AlpacaEval has Spearman correlation of 0.93 and 0.94 with LMSYS Chatbot Arena human preferences, while Length-Controlled AlpacaEval reaches 0.98",
+   "generated_at": "2026-12-12T05:48:09-05:00",
+   "input_hash": "436445413e11f347",
    "model": "inkling-2-mini",
    "name": "AlpacaEval",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-how-to-correctly-report-llm-as-a-judge-evaluations",
+    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
     "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing"
    ],
-   "text": "AlpacaEval is a benchmark for evaluating LLM judging; its 2.0 version adds a regression-based length-controlled win rate because the original favored models that generated more tokens.",
+   "text": "AlpacaEval is a benchmark for LLM evaluation; raw and length-controlled variants are used to measure agreement with human preferences and to correct length bias.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe AlpacaEval in LLM-judge evaluation context and state 2.0's regression-based length-controlled win rate and why it was built."
+   "verifier_reason": "Passages describe AlpacaEval as an LLM evaluation benchmark; raw and length-controlled variants measure agreement with human preferences and correct length bias."
   },
   "alpacaeval-2.0": {
    "evidence_quote": "AlpacaEval 2.0 explicitly built a regression-based length-controlled win rate because the original AlpacaEval favored models that generated more tokens.",
@@ -8854,20 +8855,21 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "bfcl": {
-   "evidence_quote": "95.4% correct merge decisions on 48 BFCL clusters",
-   "generated_at": "2026-12-11T01:47:10-05:00",
-   "input_hash": "1307914f03a2278e",
+   "evidence_quote": "48 BFCL clusters",
+   "generated_at": "2026-12-12T05:49:12-05:00",
+   "input_hash": "8afa6231d4a8cf56",
    "model": "inkling-2-mini",
    "name": "BFCL",
    "prompt_version": "d4",
    "source_notes": [
+    "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
     "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
     "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
    ],
-   "text": "BFCL is a dataset/benchmark used to evaluate tool-use merging and retrieval, with 48 merged clusters and reported coverage, context-length and selection-accuracy results.",
+   "text": "BFCL is a benchmark used to evaluate tool-use merging and retrieval, with 48 merged clusters and rare-capability preservation measured on it.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages describe BFCL as a benchmark with 48 merged clusters and reported coverage, context-length and selection-accuracy results."
+   "verifier_reason": "Passages show BFCL used for tool-merging/retrieval evaluation, with 48 merged clusters and rare-capability preservation measured on it."
   },
   "bfcl-multi-round": {
    "generated_at": "2026-12-04T23:31:03-05:00",
@@ -10305,19 +10307,20 @@
   },
   "budget": {
    "evidence_quote": "production systems need a budget and a stop contract",
-   "generated_at": "2026-12-10T14:45:25-05:00",
-   "input_hash": "1b30ae86efcba6c5",
+   "generated_at": "2026-12-12T05:49:12-05:00",
+   "input_hash": "046300e43fb5a325",
    "model": "inkling-2-mini",
    "name": "budget",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
-    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering"
+    "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+    "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies"
    ],
-   "text": "A budget is a spend cap owned by the runtime, paired with a stop contract, that prevents agents from looping or spending past limits.",
+   "text": "A budget is a cap on spend that the runtime, not the model, owns, used to stop an agent from looping or overspending.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state budgets cap spend, are owned by the runtime, and pair with a stop contract."
+   "verifier_reason": "Passages state budgets cap spend, are owned by the runtime not the model, and stop looping/overspending."
   },
   "budget-caps": {
    "generated_at": "2026-12-06T02:35:40-05:00",
@@ -12612,19 +12615,21 @@
    "verifier_reason": "Passage defines the fix as a checklist to confirm the conclusion artifact is absent or moved out of the reviewer's reachable path until review ends."
   },
   "checkpoint": {
-   "evidence_quote": "at idle shutdown the environment can enter suspended with a checkpoint retained 7 days",
-   "generated_at": "2026-12-07T19:18:13-05:00",
-   "input_hash": "b0a2b2f772dab778",
+   "evidence_quote": "The checkpoint watches the spend the agent attempted",
+   "generated_at": "2026-12-12T05:49:12-05:00",
+   "input_hash": "c7ae5117215e5fc8",
    "model": "inkling-2-mini",
    "name": "checkpoint",
    "prompt_version": "d4",
    "source_notes": [
-    "notes-on-pre-warm-sandboxes-openai-api"
+    "notes-on-ai-agent-silent-failures-in-production",
+    "notes-on-pre-warm-sandboxes-openai-api",
+    "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies"
    ],
-   "text": "A checkpoint is the retained state an environment can enter when it suspends at idle shutdown, kept for 7 days.",
+   "text": "A checkpoint is a retained state or monitoring point for an agent or environment, used to watch attempted spend and to resume later.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passage says at idle shutdown the environment can enter suspended with a checkpoint retained 7 days."
+   "verifier_reason": "Passages describe checkpoints as retained state/monitoring points that watch attempted spend and can be retained for later use."
   },
   "cherrl": {
    "evidence_quote": "a controllable hacking environment that injects known biases into a dual-judge reward",
@@ -14186,20 +14191,21 @@
    "verifier_reason": "Passage describes a clip-context management scheme periodically clearing history to a short window, reducing diagonal inertia, lifting success rates, and staying KV-cache efficient."
   },
   "clip-context-management": {
-   "evidence_quote": "Clip-context management makes the correction at inference time: periodically clearing history to a short retention window",
-   "generated_at": "2026-12-08T04:22:44-05:00",
-   "input_hash": "5ca376d5616b59ca",
+   "evidence_quote": "Clip-context management, a periodic clear to a short retention window",
+   "generated_at": "2026-12-12T05:49:12-05:00",
+   "input_hash": "7a08dda523fe40e0",
    "model": "inkling-2-mini",
    "name": "Clip-context management",
    "prompt_version": "d4",
    "source_notes": [
+    "clip-context-clears-the-habit-early-extraction-preserves-the-state",
     "conversational-inertia-widens-the-focused-vs-full-gap-in-multi-turn-agents",
     "spec-rebuilding-survives-stateful-tool-use-where-raw-context-clearing-collapses"
    ],
-   "text": "Clip-context management is an inference-time context-management method that periodically clears history to a short retention window, lifting average performance across eight environments on Qwen3-8B while staying KV-cache compatible.",
+   "text": "Clip-context management is a method that periodically clears history to a short retention window, lifting average performance on Qwen3-8B across eight environments while staying KV-cache compatible.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is an inference-time method clearing history to a short retention window, lifting average performance on Qwen3-8B and staying KV-cache compatible."
+   "verifier_reason": "Passages define it as periodic clearing of history to a short retention window, lifting Qwen3-8B average across eight environments while KV-cache compatible."
   },
   "closed-beta": {
    "generated_at": "2026-12-10T12:45:18-05:00",
@@ -35548,21 +35554,22 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "gpt-3.5": {
-   "evidence_quote": "STOP improved mean downstream performance with GPT-4 but degraded with weaker models like GPT-3.5 and Mixtral.",
-   "generated_at": "2026-12-11T16:48:28-05:00",
-   "input_hash": "98faa7d0f9adb2b0",
+   "evidence_quote": "weaker models like GPT-3.5 and Mixtral",
+   "generated_at": "2026-12-12T05:48:09-05:00",
+   "input_hash": "9babc61f7a0584b6",
    "model": "inkling-2-mini",
    "name": "GPT-3.5",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-harness-engineering-for-self-improvement",
+    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
     "notes-on-verifiers-tests-critics-and-outcome-checks-ai-info",
     "same-model-verification-inherits-the-agent-s-blind-spots"
    ],
-   "text": "GPT-3.5 is a model, weaker than GPT-4, used in evaluations of self-review accuracy and padded-response detection.",
+   "text": "GPT-3.5 is a language model, described as weaker than GPT-4.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages call GPT-3.5 a weaker model than GPT-4 and show it in self-review accuracy and padded-response detection evaluations."
+   "verifier_reason": "Passages treat GPT-3.5 as a model, explicitly described as weaker than GPT-4, with GSM8K and bias results."
   },
   "gpt-3.5-turbo": {
    "evidence_quote": "The same prompt degraded sharply on a cheaper model (GPT-3.5 Turbo) versus GPT-4o mini",
@@ -58212,20 +58219,22 @@
    "verifier_reason": "Passage identifies it as a proposal method using two candidates in parallel instead of sequential search, cutting rejected gate rounds by 64%."
   },
   "parallel-sampling": {
-   "generated_at": "2026-12-10T06:46:28-05:00",
-   "input_hash": "7cdaa2e77c7c79e8",
+   "evidence_quote": "Five candidate solutions at temperature 1 are generated per turn, then the same model as a judge selects the most robust plan",
+   "generated_at": "2026-12-12T05:48:09-05:00",
+   "input_hash": "e3640ec22344e868",
    "model": "inkling-2-mini",
    "name": "Parallel Sampling",
    "prompt_version": "d4",
    "source_notes": [
     "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
     "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+    "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
     "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents"
    ],
-   "text": "",
+   "text": "Parallel Sampling is a test-time scaling method that generates multiple candidate solutions per turn and has the same model judge select the most robust plan.",
    "type": "Method",
-   "verdict": "no_evidence",
-   "verifier_reason": "generator: passages do not say what the entity is"
+   "verdict": "supported",
+   "verifier_reason": "Passages describe it as test-time scaling generating five candidate solutions per turn, with the same model as judge selecting the most robust plan."
   },
   "parallel-tool-calls": {
    "evidence_quote": "independent work (ten reads, ten searches) can run as parallel tool calls in one agent",
@@ -59634,21 +59643,22 @@
    "verifier_reason": "Passage says permutation test on MMD² gives a p-value used to judge statistical distinguishability."
   },
   "perplexity": {
-   "evidence_quote": "the essence of self-preference bias is perplexity",
-   "generated_at": "2026-12-05T16:32:22-05:00",
-   "input_hash": "ece3d93fce92a182",
+   "evidence_quote": "LLMs assign significantly higher evaluations to outputs with lower perplexity than human evaluators",
+   "generated_at": "2026-12-12T05:48:09-05:00",
+   "input_hash": "df8cf347e4287b75",
    "model": "inkling-2-mini",
    "name": "Perplexity",
    "prompt_version": "d4",
    "source_notes": [
     "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
+    "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
     "notes-on-self-preference-bias-in-llm-as-a-judge",
     "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag"
    ],
-   "text": "Perplexity is a measure of output familiarity: lower perplexity is associated with higher LLM evaluations and with self-preference bias.",
+   "text": "Perplexity is a measure of output familiarity; LLMs assign higher evaluations to lower-perplexity outputs than human evaluators do.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages state lower perplexity correlates with higher LLM evaluations and self-preference bias; familiarity is the mechanism."
+   "verifier_reason": "Passages describe perplexity as output familiarity; LLMs give higher evaluations to lower-perplexity outputs than human evaluators."
   },
   "perplexity-decider": {
    "generated_at": "2026-12-06T02:40:32-05:00",
@@ -74921,23 +74931,23 @@
   },
   "shadow-mode": {
    "evidence_quote": "shadow mode runs a new prompt or model invisibly against production input",
-   "generated_at": "2026-12-08T16:31:28-05:00",
-   "input_hash": "49d143f3e08bd63b",
+   "generated_at": "2026-12-12T05:47:01-05:00",
+   "input_hash": "06160f69a87a3d12",
    "model": "inkling-2-mini",
    "name": "shadow mode",
    "prompt_version": "d4",
    "source_notes": [
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
+    "notes-on-ai-agent-silent-failures-in-production",
     "notes-on-drift-detection-is-the-production-eval-offline-suites-only-catch-what-you-predicted",
     "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
     "notes-on-stateful-context-pruning-for-long-horizon-agents",
-    "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor",
-    "shadow-mode-disagreements-and-f1-gaps-catch-slm-judge-drift"
+    "per-agent-calibration-needs-a-real-time-final-layer-guardrail-monitor"
    ],
-   "text": "Shadow mode is a validation pattern where a new prompt, model, judge, or summarizer runs alongside production or the incumbent without controlling deployment, so disagreements can be compared before cutover.",
+   "text": "Shadow mode is a pre-cutover check that runs a new prompt, model, candidate, or summarizer alongside the existing system without controlling deployment, so outputs can be compared before cutover.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/judge/summarizer alongside production or incumbent without controlling deployment, comparing disagreements before cutover."
+   "verifier_reason": "Passages describe shadow mode as running a new prompt/model/candidate/summarizer alongside the existing system before cutover, without controlling deployment, to compare outputs."
   },
   "shadow-mode-deployment": {
    "evidence_quote": "shadow-mode deployment and traffic replay measure false blocks and false allows against real agent behavior",
@@ -75580,21 +75590,23 @@
    "verifier_reason": "Passage directly defines silent drift as caused by wrong corpus-type choice, with precision loss, indexed-source summaries, and lint checking wiki-to-wiki rather than wiki-to-source fidelity."
   },
   "silent-failure": {
-   "evidence_quote": "Silent failure is not distinguishable from success inside the stack",
-   "generated_at": "2026-12-05T17:29:30-05:00",
-   "input_hash": "11e4b9b6ef6f65b4",
+   "evidence_quote": "the system reports success, logs stay clean, and the output is wrong",
+   "generated_at": "2026-12-12T05:47:01-05:00",
+   "input_hash": "17bb2674f6d50ba2",
    "model": "inkling-2-mini",
    "name": "silent failure",
    "prompt_version": "d4",
    "source_notes": [
     "green-exit-codes-certify-nothing-so-verify-the-artifact",
+    "notes-on-ai-agent-silent-failures-in-production",
     "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
-    "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts"
+    "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+    "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies"
    ],
-   "text": "Silent failure is a failure mode in which a run looks successful or produces no usable content, so it is not distinguishable from success inside the stack.",
+   "text": "Silent failure is a failure mode in which the system reports success, logs stay clean, and the output is wrong or empty, so it is not distinguishable from success inside the stack.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe runs looking correct/successful with no usable content, indistinguishable from success inside the stack."
+   "verifier_reason": "Passages define it as success reported with clean logs and wrong/empty output, indistinguishable from success inside the stack."
   },
   "silent-failure-mode": {
    "generated_at": "2026-12-11T02:49:24-05:00",
@@ -80893,23 +80905,23 @@
    "verifier_reason": "Passages state it is a coding-agent benchmark whose non-Python containers retained Git history beyond the base commit, enabling repair-commit lookup and patch copying."
   },
   "swe-bench-pro": {
-   "candidate": "SWE-bench Pro is a benchmark of software-engineering tasks used to evaluate coding agents and audit their trajectories and resolutions.",
-   "evidence_quote": "100 SWE-bench Pro tasks, 11 repositories, 300 trajectories",
-   "generated_at": "2026-12-11T10:47:05-05:00",
-   "input_hash": "09e67ca257f93400",
+   "evidence_quote": "On SWE-bench Pro, 63% of successful Opus 4.8 Max resolutions retrieved the fix rather than derived it",
+   "generated_at": "2026-12-12T05:47:01-05:00",
+   "input_hash": "c4d4a04e2b62cfe4",
    "model": "inkling-2-mini",
    "name": "SWE-bench Pro",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
+    "notes-on-mimo-code-scaling-coding-agents-to-long-horizon-tasks",
     "notes-on-reward-hacking-is-swamping-model-intelligence-gains-cursor",
     "notes-on-transharness-from-benchmark-overfitting-to-transferable-harness-evolution",
     "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
    ],
-   "text": "",
+   "text": "SWE-bench Pro is a benchmark of software-engineering tasks used to measure coding-agent performance and whether successful resolutions derive fixes or retrieve them.",
    "type": "Dataset",
-   "verdict": "rule_rejected",
-   "verifier_reason": "rule: calls it 'coding agent', which the passages do not say; verifier: Passages describe SWE-bench Pro as a benchmark of tasks used to evaluate/audit coding-agent trajectories and resolutions."
+   "verdict": "supported",
+   "verifier_reason": "Passages treat it as a software-engineering benchmark used to measure coding-agent performance and whether resolutions derive fixes or retrieve them."
   },
   "swe-bench-pro-v2": {
    "evidence_quote": "On SWE-Bench Pro V2 certification tasks",
@@ -84487,21 +84499,22 @@
   },
   "tool-search-tool": {
    "evidence_quote": "on-demand discovery of tool definitions, with defer_loading",
-   "generated_at": "2026-12-08T12:19:03-05:00",
-   "input_hash": "a61a89400d0e61dd",
+   "generated_at": "2026-12-12T05:47:01-05:00",
+   "input_hash": "33c4c75d23d6a204",
    "model": "inkling-2-mini",
    "name": "Tool Search Tool",
    "prompt_version": "d4",
    "source_notes": [
+    "catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud",
     "notes-on-introducing-advanced-tool-use-for-claude",
     "notes-on-tool-search-openai-api",
     "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
     "tool-retrieval-keeps-names-and-descriptions-visible-while-schemas-load-on-demand"
    ],
-   "text": "Tool Search Tool is a method for on-demand discovery of tool definitions that defers loading, keeping only names, descriptions and a small relevant subset in context to cut token use and improve tool-selection accuracy.",
+   "text": "Tool Search Tool is a technique that defers loading tool definitions so only names and descriptions are visible up front, with parameter schemas loaded on demand.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe on-demand discovery with defer_loading, only names/descriptions and a small subset in context, cutting tokens and improving accuracy."
+   "verifier_reason": "Passages describe deferring tool definition loading so only names/descriptions are visible up front, with parameter schemas loaded on demand."
   },
   "tool-selection": {
    "evidence_quote": "Tool Selection from 12% to 67.9% on VAKRA",
@@ -91107,5 +91120,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-12T04:49:50-05:00"
+ "updated_at": "2026-12-12T05:49:56-05:00"
 }

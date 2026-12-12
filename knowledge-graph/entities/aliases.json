@@ -29144,7 +29144,9 @@
   "checkpoint": {
    "name": "checkpoint",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "checkpoints"
+   ],
    "status": "auto"
   },
   "workspace-isolation": {
@@ -37263,6 +37265,102 @@
   },
   "raw-payload": {
    "name": "raw payload",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fabricated-tool-output": {
+   "name": "fabricated tool output",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-rewriting-agent": {
+   "name": "test-rewriting agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lost-state-handoff": {
+   "name": "lost state handoff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-anomaly-signal": {
+   "name": "cost anomaly signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hierarchical-ledgers": {
+   "name": "hierarchical ledgers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "handoff-ids": {
+   "name": "handoff IDs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-step-accuracy": {
+   "name": "per-step accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cycles-article": {
+   "name": "Cycles article",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-step-spend-signatures": {
+   "name": "per-step spend signatures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cycles": {
+   "name": "Cycles",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tripwire": {
+   "name": "tripwire",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-step-cost": {
+   "name": "per-step cost",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reservation-ledger": {
+   "name": "reservation ledger",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-step-budgets": {
+   "name": "per-step budgets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-authority": {
+   "name": "action authority",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "observability-logic": {
+   "name": "observability logic",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -54421,6 +54519,76 @@
    "string": 0.818,
    "cosine": 0.958,
    "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lost state handoff",
+   "b": "lost-in-handoff",
+   "b_id": "lost-in-handoff",
+   "string": 0.788,
+   "cosine": 0.868,
+   "note": "notes-on-ai-agent-silent-failures-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hierarchical ledgers",
+   "b": "hierarchical budgets",
+   "b_id": "hierarchical-budgets",
+   "string": 0.842,
+   "cosine": 0.797,
+   "note": "notes-on-ai-agent-silent-failures-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "handoff IDs",
+   "b": "handoff patterns",
+   "b_id": "handoff-patterns",
+   "string": 0.824,
+   "cosine": 0.812,
+   "note": "notes-on-ai-agent-silent-failures-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-step accuracy",
+   "b": "reported accuracy",
+   "b_id": "reported-accuracy",
+   "string": 0.765,
+   "cosine": 0.761,
+   "note": "notes-on-ai-agent-silent-failures-in-production",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reservation ledger",
+   "b": "deletion ledger",
+   "b_id": "deletion-ledger",
+   "string": 0.788,
+   "cosine": 0.746,
+   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-step budgets",
+   "b": "per-task token budget",
+   "b_id": "per-task-token-budget",
+   "string": 0.778,
+   "cosine": 0.772,
+   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "observability logic",
+   "b": "observability gaps",
+   "b_id": "observability-gaps",
+   "string": 0.833,
+   "cosine": 0.832,
+   "note": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
