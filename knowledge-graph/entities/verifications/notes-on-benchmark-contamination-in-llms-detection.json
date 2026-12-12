@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-benchmark-contamination-in-llms-detection",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1092,
+ "completion_tokens": 1133,
+ "reasoning_tokens": 880,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.1,
+ "completion_tokens_all": 1133,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "n-gram overlap",
+   "relation": "measured_by",
+   "target": "C(B,T)",
+   "verdict": "co_mention",
+   "reason": "C(B,T) ratio is mentioned as a filter, not as a measurement basis."
+  },
+  {
+   "id": 1,
+   "source": "MinHash",
+   "relation": "uses",
+   "target": "LSH",
+   "verdict": "supported",
+   "reason": "Quote explicitly pairs MinHash with LSH for screening."
+  },
+  {
+   "id": 2,
+   "source": "MinHash",
+   "relation": "measured_by",
+   "target": "Jaccard similarity",
+   "verdict": "co_mention",
+   "reason": "Jaccard similarity is described as matching probability, not a benchmark."
+  },
+  {
+   "id": 3,
+   "source": "AST canonicalization",
+   "relation": "uses",
+   "target": "Abstract Syntax Trees",
+   "verdict": "supported",
+   "reason": "Quote says to parse code to Abstract Syntax Trees for AST canonicalization."
+  },
+  {
+   "id": 4,
+   "source": "differential perplexity",
+   "relation": "measured_by",
+   "target": "Delta(x)",
+   "verdict": "co_mention",
+   "reason": "Delta(x) is defined as a statistic, not a measurement target."
+  },
+  {
+   "id": 5,
+   "source": "Statistical holdout-split gaps",
+   "relation": "measured_by",
+   "target": "acc_public - acc_private",
+   "verdict": "co_mention",
+   "reason": "acc_public - acc_private is a contamination signal, not a benchmark."
+  }
+ ]
+}

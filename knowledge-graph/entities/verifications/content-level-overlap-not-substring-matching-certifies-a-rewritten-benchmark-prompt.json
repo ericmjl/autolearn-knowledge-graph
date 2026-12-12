@@ -1,0 +1,54 @@
+{
+ "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1066,
+ "completion_tokens": 818,
+ "reasoning_tokens": 608,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 28.8,
+ "completion_tokens_all": 818,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Content-level overlap",
+   "relation": "contrasts_with",
+   "target": "Substring matching",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts content-level overlap with substring matching."
+  },
+  {
+   "id": 1,
+   "source": "Substring matching",
+   "relation": "contrasts_with",
+   "target": "Order-insensitive Jaccard word-set check",
+   "verdict": "supported",
+   "reason": "Quote contrasts substring matching with order-insensitive Jaccard check."
+  },
+  {
+   "id": 2,
+   "source": "MinHash with LSH",
+   "relation": "uses",
+   "target": "Jaccard",
+   "verdict": "supported",
+   "reason": "Quote states MinHash with LSH uses a 0.5 Jaccard threshold."
+  },
+  {
+   "id": 3,
+   "source": "Order-insensitive Jaccard word-set check",
+   "relation": "measured_by",
+   "target": "Jaccard",
+   "verdict": "co_mention",
+   "reason": "Jaccard names the check; quote reports 100% on pairs, not measurement by Jaccard."
+  },
+  {
+   "id": 4,
+   "source": "public-split accuracy",
+   "relation": "contrasts_with",
+   "target": "private-split accuracy",
+   "verdict": "supported",
+   "reason": "Quote explicitly compares public-split against private-split accuracy."
+  }
+ ]
+}

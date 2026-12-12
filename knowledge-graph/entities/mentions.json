@@ -9630,6 +9630,114 @@
   "how": "alias"
  },
  {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Content-level overlap",
+  "type": "Concept",
+  "quote": "Content-level overlap, not substring matching, certifies a rewritten benchmark prompt.",
+  "id": "content-level-overlap",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Substring matching",
+  "type": "Method",
+  "quote": "substring matching alone catches every exact copy yet drops to 25-38.3% on synonym substitutions",
+  "id": "substring-matching",
+  "how": "alias"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "13-gram overlap",
+  "type": "Method",
+  "quote": "layers 13-gram overlap as a first-pass filter (C above 0.8 for n >= 13)",
+  "id": "13-gram-overlap",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "MinHash with LSH",
+  "type": "Method",
+  "quote": "MinHash with LSH at a 0.5 Jaccard threshold to screen trillion-token corpora in hours",
+  "id": "minhash-with-lsh",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "sentence-embedding cosine similarity",
+  "type": "Method",
+  "quote": "sentence-embedding cosine similarity above 0.9 for paraphrases",
+  "id": "sentence-embedding-cosine-similarity",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "AST canonicalization",
+  "type": "Method",
+  "quote": "AST canonicalization (parse, strip comments, rename variables, hash the normalized tree) for code",
+  "id": "ast-canonicalization",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "differential perplexity",
+  "type": "Method",
+  "quote": "differential perplexity against an uncontaminated reference model when training data stays private",
+  "id": "differential-perplexity",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Order-insensitive Jaccard word-set check",
+  "type": "Method",
+  "quote": "an order-insensitive Jaccard word-set check reaches 100% on exact, reorder and synonym pairs",
+  "id": "order-insensitive-jaccard-word-set-check",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "compositional-contamination",
+  "type": "Concept",
+  "quote": "the compositional-contamination case where the components are benign in isolation yet jointly preserve the task",
+  "id": "compositional-contamination",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "Jaccard",
+  "type": "Metric",
+  "quote": "MinHash with LSH at a 0.5 Jaccard threshold",
+  "id": "jaccard",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "public-split accuracy",
+  "type": "Metric",
+  "quote": "compare public-split accuracy against private-split accuracy",
+  "id": "public-split-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+  "kind": "evergreen",
+  "surface": "private-split accuracy",
+  "type": "Metric",
+  "quote": "compare public-split accuracy against private-split accuracy",
+  "id": "private-split-accuracy",
+  "how": "new"
+ },
+ {
   "note": "context-binding-closes-replay-not-the-evidence-gap",
   "kind": "evergreen",
   "surface": "Context binding",
@@ -29412,6 +29520,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "n-gram overlap",
+  "type": "Method",
+  "quote": "n-gram overlap's C(B,T) ratio as a first-pass filter",
+  "id": "n-gram-overlap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "C(B,T)",
+  "type": "Metric",
+  "quote": "The contamination signal C(B,T) = |N_B n-grams intersecting N_T n-grams| / |N_B|",
+  "id": "c",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "MinHash",
+  "type": "Method",
+  "quote": "MinHash and LSH scale near-duplicate detection to trillion-token corpora.",
+  "id": "minhash",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "LSH",
+  "type": "Method",
+  "quote": "MinHash with LSH for near-duplicate screening at trillion-token scale",
+  "id": "lsh",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "Jaccard similarity",
+  "type": "Metric",
+  "quote": "whose probability of matching equals the Jaccard similarity of the underlying sets",
+  "id": "jaccard-similarity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "sentence embedding similarity",
+  "type": "Method",
+  "quote": "sentence embedding similarity for paraphrases",
+  "id": "sentence-embedding-similarity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "AST canonicalization",
+  "type": "Method",
+  "quote": "Code contamination needs AST canonicalization.",
+  "id": "ast-canonicalization",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "Abstract Syntax Trees",
+  "type": "Concept",
+  "quote": "Parse code to Abstract Syntax Trees",
+  "id": "abstract-syntax-trees",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "differential perplexity",
+  "type": "Method",
+  "quote": "Differential perplexity isolates contamination without training data access.",
+  "id": "differential-perplexity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "Delta(x)",
+  "type": "Metric",
+  "quote": "Delta(x) = PPL_reference(x) - PPL_suspect(x)",
+  "id": "delta",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "Statistical holdout-split gaps",
+  "type": "Method",
+  "quote": "Statistical holdout-split gaps give population-level evidence.",
+  "id": "statistical-holdout-split-gaps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmark-contamination-in-llms-detection",
+  "kind": "source-note",
+  "surface": "acc_public - acc_private",
+  "type": "Metric",
+  "quote": "gives contamination signal acc_public - acc_private",
+  "id": "acc_public---acc_private",
+  "how": "new"
+ },
+ {
   "note": "notes-on-benchmarking-llms-and-llm-based-agents-in-practical-vulnerability-detection-for-code",
   "kind": "source-note",
   "surface": "JitVul",
@@ -44313,7 +44529,7 @@
   "type": "Concept",
   "quote": "The MLflow guide presents eval-driven development",
   "id": "eval-driven-development",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
@@ -44331,7 +44547,7 @@
   "type": "Concept",
   "quote": "Golden datasets decay and need continuous refresh.",
   "id": "continuous-refresh",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
@@ -44349,7 +44565,7 @@
   "type": "Concept",
   "quote": "Re-calibrate LLM judges against fresh human annotations every four to six weeks",
   "id": "human-annotations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
@@ -44367,7 +44583,7 @@
   "type": "Method",
   "quote": "DAG-based step-level evaluation achieves 22 percentage points higher failure detection recall",
   "id": "dag-based-step-level-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
@@ -44376,7 +44592,7 @@
   "type": "Method",
   "quote": "than flat end-to-end evaluation",
   "id": "flat-end-to-end-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-integrating-evaluation-into-ai-workflows-2026-guide-mlflow",
@@ -44385,7 +44601,7 @@
   "type": "Concept",
   "quote": "CI/CD regression gating",
   "id": "ci-cd-regression-gating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-intent-drift-noise-why-session-level-intent-drift-falls-apart-in-production-manifold",
@@ -78180,7 +78396,7 @@
   "type": "Method",
   "quote": "Scheduled re-calibration keeps the error-rate channel honest",
   "id": "scheduled-re-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
@@ -78189,7 +78405,7 @@
   "type": "Concept",
   "quote": "keeps the error-rate channel honest",
   "id": "error-rate-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
@@ -78198,7 +78414,7 @@
   "type": "Concept",
   "quote": "it does not touch the authorship channel",
   "id": "authorship-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
@@ -78207,7 +78423,7 @@
   "type": "Concept",
   "quote": "while the authorship cue survives the correction",
   "id": "authorship-cue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
@@ -78225,7 +78441,7 @@
   "type": "Paper",
   "quote": "According to the 2026 MLflow guide",
   "id": "mlflow-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",

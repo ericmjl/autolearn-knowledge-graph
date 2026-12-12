@@ -1,0 +1,130 @@
+{
+ "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "53fed8d5e21d752c",
+ "extracted_at": "2026-12-11T22:20:06-05:00",
+ "prompt_tokens": 1539,
+ "completion_tokens": 3670,
+ "reasoning_tokens": 2707,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 107.1,
+ "completion_tokens_all": 3670,
+ "entities": [
+  {
+   "name": "Content-level overlap",
+   "type": "Concept",
+   "quote": "Content-level overlap, not substring matching, certifies a rewritten benchmark prompt."
+  },
+  {
+   "name": "Substring matching",
+   "type": "Method",
+   "quote": "substring matching alone catches every exact copy yet drops to 25-38.3% on synonym substitutions"
+  },
+  {
+   "name": "13-gram overlap",
+   "type": "Method",
+   "quote": "layers 13-gram overlap as a first-pass filter (C above 0.8 for n >= 13)"
+  },
+  {
+   "name": "MinHash with LSH",
+   "type": "Method",
+   "quote": "MinHash with LSH at a 0.5 Jaccard threshold to screen trillion-token corpora in hours"
+  },
+  {
+   "name": "sentence-embedding cosine similarity",
+   "type": "Method",
+   "quote": "sentence-embedding cosine similarity above 0.9 for paraphrases"
+  },
+  {
+   "name": "AST canonicalization",
+   "type": "Method",
+   "quote": "AST canonicalization (parse, strip comments, rename variables, hash the normalized tree) for code"
+  },
+  {
+   "name": "differential perplexity",
+   "type": "Method",
+   "quote": "differential perplexity against an uncontaminated reference model when training data stays private"
+  },
+  {
+   "name": "Order-insensitive Jaccard word-set check",
+   "type": "Method",
+   "quote": "an order-insensitive Jaccard word-set check reaches 100% on exact, reorder and synonym pairs"
+  },
+  {
+   "name": "compositional-contamination",
+   "type": "Concept",
+   "quote": "the compositional-contamination case where the components are benign in isolation yet jointly preserve the task"
+  },
+  {
+   "name": "Jaccard",
+   "type": "Metric",
+   "quote": "MinHash with LSH at a 0.5 Jaccard threshold"
+  },
+  {
+   "name": "public-split accuracy",
+   "type": "Metric",
+   "quote": "compare public-split accuracy against private-split accuracy"
+  },
+  {
+   "name": "private-split accuracy",
+   "type": "Metric",
+   "quote": "compare public-split accuracy against private-split accuracy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Content-level overlap",
+   "relation": "contrasts_with",
+   "target": "Substring matching",
+   "quote": "Content-level overlap, not substring matching, certifies a rewritten benchmark prompt.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts content-level overlap with substring matching."
+  },
+  {
+   "source": "Substring matching",
+   "relation": "contrasts_with",
+   "target": "Order-insensitive Jaccard word-set check",
+   "quote": "substring matching alone catches every exact copy yet drops to 25-38.3% on synonym substitutions and 0% on reorders and heavy reorder-plus-synonym variants, while an order-insensitive Jaccard word-set check reaches 100% on exact, reorder and synonym pairs",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts substring matching with order-insensitive Jaccard check."
+  },
+  {
+   "source": "public-split accuracy",
+   "relation": "contrasts_with",
+   "target": "private-split accuracy",
+   "quote": "compare public-split accuracy against private-split accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly compares public-split against private-split accuracy."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MinHash with LSH",
+   "relation": "uses",
+   "target": "Jaccard",
+   "quote": "MinHash with LSH at a 0.5 Jaccard threshold to screen trillion-token corpora in hours",
+   "verifier": "supported",
+   "verifier_reason": "Quote states MinHash with LSH uses a 0.5 Jaccard threshold.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Order-insensitive Jaccard word-set check",
+   "relation": "measured_by",
+   "target": "Jaccard",
+   "quote": "an order-insensitive Jaccard word-set check reaches 100% on exact, reorder and synonym pairs",
+   "verifier": "co_mention",
+   "verifier_reason": "Jaccard names the check; quote reports 100% on pairs, not measurement by Jaccard."
+  }
+ ]
+}

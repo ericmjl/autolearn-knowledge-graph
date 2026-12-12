@@ -1,0 +1,141 @@
+{
+ "note": "notes-on-benchmark-contamination-in-llms-detection",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8780f4fc220b5641",
+ "extracted_at": "2026-12-11T22:26:20-05:00",
+ "prompt_tokens": 1859,
+ "completion_tokens": 8982,
+ "reasoning_tokens": 8017,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 478.1,
+ "completion_tokens_all": 20982,
+ "entities": [
+  {
+   "name": "n-gram overlap",
+   "type": "Method",
+   "quote": "n-gram overlap's C(B,T) ratio as a first-pass filter"
+  },
+  {
+   "name": "C(B,T)",
+   "type": "Metric",
+   "quote": "The contamination signal C(B,T) = |N_B n-grams intersecting N_T n-grams| / |N_B|"
+  },
+  {
+   "name": "MinHash",
+   "type": "Method",
+   "quote": "MinHash and LSH scale near-duplicate detection to trillion-token corpora."
+  },
+  {
+   "name": "LSH",
+   "type": "Method",
+   "quote": "MinHash with LSH for near-duplicate screening at trillion-token scale"
+  },
+  {
+   "name": "Jaccard similarity",
+   "type": "Metric",
+   "quote": "whose probability of matching equals the Jaccard similarity of the underlying sets"
+  },
+  {
+   "name": "sentence embedding similarity",
+   "type": "Method",
+   "quote": "sentence embedding similarity for paraphrases"
+  },
+  {
+   "name": "AST canonicalization",
+   "type": "Method",
+   "quote": "Code contamination needs AST canonicalization."
+  },
+  {
+   "name": "Abstract Syntax Trees",
+   "type": "Concept",
+   "quote": "Parse code to Abstract Syntax Trees"
+  },
+  {
+   "name": "differential perplexity",
+   "type": "Method",
+   "quote": "Differential perplexity isolates contamination without training data access."
+  },
+  {
+   "name": "Delta(x)",
+   "type": "Metric",
+   "quote": "Delta(x) = PPL_reference(x) - PPL_suspect(x)"
+  },
+  {
+   "name": "Statistical holdout-split gaps",
+   "type": "Method",
+   "quote": "Statistical holdout-split gaps give population-level evidence."
+  },
+  {
+   "name": "acc_public - acc_private",
+   "type": "Metric",
+   "quote": "gives contamination signal acc_public - acc_private"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MinHash",
+   "relation": "uses",
+   "target": "LSH",
+   "quote": "MinHash with LSH for near-duplicate screening at trillion-token scale",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly pairs MinHash with LSH for screening.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "AST canonicalization",
+   "relation": "uses",
+   "target": "Abstract Syntax Trees",
+   "quote": "Code contamination needs AST canonicalization. Parse code to Abstract Syntax Trees",
+   "verifier": "supported",
+   "verifier_reason": "Quote says to parse code to Abstract Syntax Trees for AST canonicalization.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "n-gram overlap",
+   "relation": "measured_by",
+   "target": "C(B,T)",
+   "quote": "n-gram overlap's C(B,T) ratio as a first-pass filter",
+   "verifier": "co_mention",
+   "verifier_reason": "C(B,T) ratio is mentioned as a filter, not as a measurement basis."
+  },
+  {
+   "source": "MinHash",
+   "relation": "measured_by",
+   "target": "Jaccard similarity",
+   "quote": "MinHash and LSH scale near-duplicate detection to trillion-token corpora. k independent hash functions produce signature vectors whose probability of matching equals the Jaccard similarity of the underlying sets",
+   "verifier": "co_mention",
+   "verifier_reason": "Jaccard similarity is described as matching probability, not a benchmark."
+  },
+  {
+   "source": "differential perplexity",
+   "relation": "measured_by",
+   "target": "Delta(x)",
+   "quote": "Differential perplexity isolates contamination without training data access. Delta(x) = PPL_reference(x) - PPL_suspect(x)",
+   "verifier": "co_mention",
+   "verifier_reason": "Delta(x) is defined as a statistic, not a measurement target."
+  },
+  {
+   "source": "Statistical holdout-split gaps",
+   "relation": "measured_by",
+   "target": "acc_public - acc_private",
+   "quote": "Statistical holdout-split gaps give population-level evidence. Comparing accuracy on a public test split against a held-out private split gives contamination signal acc_public - acc_private",
+   "verifier": "co_mention",
+   "verifier_reason": "acc_public - acc_private is a contamination signal, not a benchmark."
+  }
+ ]
+}

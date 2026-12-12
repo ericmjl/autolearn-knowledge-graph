@@ -36657,6 +36657,132 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "content-level-overlap": {
+   "name": "Content-level overlap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "13-gram-overlap": {
+   "name": "13-gram overlap",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minhash-with-lsh": {
+   "name": "MinHash with LSH",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentence-embedding-cosine-similarity": {
+   "name": "sentence-embedding cosine similarity",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ast-canonicalization": {
+   "name": "AST canonicalization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "differential-perplexity": {
+   "name": "differential perplexity",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "order-insensitive-jaccard-word-set-check": {
+   "name": "Order-insensitive Jaccard word-set check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compositional-contamination": {
+   "name": "compositional-contamination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jaccard": {
+   "name": "Jaccard",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "public-split-accuracy": {
+   "name": "public-split accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "private-split-accuracy": {
+   "name": "private-split accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "n-gram-overlap": {
+   "name": "n-gram overlap",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "c": {
+   "name": "C(B,T)",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minhash": {
+   "name": "MinHash",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lsh": {
+   "name": "LSH",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jaccard-similarity": {
+   "name": "Jaccard similarity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentence-embedding-similarity": {
+   "name": "sentence embedding similarity",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abstract-syntax-trees": {
+   "name": "Abstract Syntax Trees",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "delta": {
+   "name": "Delta(x)",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "statistical-holdout-split-gaps": {
+   "name": "Statistical holdout-split gaps",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "acc_public---acc_private": {
+   "name": "acc_public - acc_private",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -53432,6 +53558,76 @@
    "string": 0.812,
    "cosine": 0.834,
    "note": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "differential perplexity",
+   "b": "differential tests",
+   "b_id": "differential-tests",
+   "string": 0.75,
+   "cosine": 0.779,
+   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Order-insensitive Jaccard word-set check",
+   "b": "Jaccard word-set check",
+   "b_id": "jaccard-word-set-check",
+   "string": 0.71,
+   "cosine": 0.868,
+   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "private-split accuracy",
+   "b": "public-split accuracy",
+   "b_id": "public-split-accuracy",
+   "string": 0.791,
+   "cosine": 0.904,
+   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "n-gram overlap",
+   "b": "13-gram overlap",
+   "b_id": "13-gram-overlap",
+   "string": 0.897,
+   "cosine": 0.827,
+   "note": "notes-on-benchmark-contamination-in-llms-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LSH",
+   "b": "Flash",
+   "b_id": "flash",
+   "string": 0.75,
+   "cosine": 0.636,
+   "note": "notes-on-benchmark-contamination-in-llms-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sentence embedding similarity",
+   "b": "sentence-embedding cosine similarity",
+   "b_id": "sentence-embedding-cosine-similarity",
+   "string": 0.892,
+   "cosine": 0.901,
+   "note": "notes-on-benchmark-contamination-in-llms-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Delta(x)",
+   "b": "Delta_BS",
+   "b_id": "delta_bs",
+   "string": 0.833,
+   "cosine": 0.847,
+   "note": "notes-on-benchmark-contamination-in-llms-detection",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
