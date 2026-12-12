@@ -57,6 +57,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-verification-without-sufficiency-per-chunk-filtering-fails-on-multi-hop-rag-and|Verification Without Sufficiency: Per-Chunk Filtering Fails on Multi-Hop RAG, and Decomposition Repairs It]]
 - [[notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval|Per-Query Gating of LLM Rerankers for Multi-Hop Retrieval]]
 - [[notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young|Where Just-in-Time Context Retrieval Silently Breaks — John Young]]
+- [[notes-on-query-adaptive-hybrid-search|Query-Adaptive Hybrid Search]]
 
 ## Notes
 
@@ -104,6 +105,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[per-query-gating-spends-the-reranker-only-where-it-earns-coverage|Per-query gating spends the reranker only where it earns coverage]]
 - [[content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt|Content-level overlap, not substring matching, certifies a rewritten benchmark prompt]]
 - [[catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud|Catalog pruning is necessary, but retrieval must also fail loud]]
+- [[the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge|The hybrid weight lives in the query embedding, not in the judge]]
 
 ## See also
 

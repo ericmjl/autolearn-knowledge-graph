@@ -26812,6 +26812,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest.md"
+    },
+    {
+      "id": "raw-query-adaptive-hybrid-search",
+      "type": "RawArticle",
+      "label": "Query-Adaptive Hybrid Search",
+      "title": "Query-Adaptive Hybrid Search",
+      "url": "https://journalclub.io/episodes/query-adaptive-hybrid-search",
+      "hash_sha256": "e85db72d6a403aa7",
+      "fetched_at": "2026-12-12T13:02:52Z",
+      "fetch_status": "ok",
+      "domain": "journalclub.io",
+      "path": "raw/query-adaptive-hybrid-search.md",
+      "created_at": "2026-12-12T13:20:29Z"
+    },
+    {
+      "id": "notes-on-query-adaptive-hybrid-search",
+      "type": "SourceNote",
+      "label": "Notes on: Query-Adaptive Hybrid Search",
+      "title": "Notes on: Query-Adaptive Hybrid Search",
+      "raw": "query-adaptive-hybrid-search",
+      "url": "https://journalclub.io/episodes/query-adaptive-hybrid-search",
+      "created_at": "2026-12-12T13:03:27Z",
+      "updated_at": "2026-12-12T13:03:27Z",
+      "path": "source-notes/notes-on-query-adaptive-hybrid-search.md"
+    },
+    {
+      "id": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+      "type": "EvergreenNote",
+      "label": "The hybrid weight lives in the query embedding, not in the judge",
+      "title": "The hybrid weight lives in the query embedding, not in the judge",
+      "slug": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+      "inputs": [
+        "notes-on-query-adaptive-hybrid-search",
+        "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",
+        "dynamic-per-query-alpha-beats-fixed-hybrid-weighting"
+      ],
+      "provenance_urls": [
+        "https://journalclub.io/episodes/query-adaptive-hybrid-search",
+        "https://www.infoq.com/articles/vector-search-hybrid-retrieval-rag/",
+        "https://atlan.com/know/llm-wiki-vs-rag-knowledge-base/",
+        "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2503.23013",
+        "https://arxiv.org/html/2603.18034v1",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-12T13:16:39Z",
+      "updated_at": "2026-12-12T13:16:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge.md"
     }
   ],
   "edges": [
@@ -40111,6 +40163,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -41719,6 +41785,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
       "target": "raw-quantifying-overclaiming-propensity-in-frontier-llm-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-query-adaptive-hybrid-search",
+      "target": "raw-query-adaptive-hybrid-search"
     },
     {
       "type": "SUMMARIZES",
@@ -48570,6 +48641,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+      "target": "notes-on-query-adaptive-hybrid-search"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+      "target": "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+      "target": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
       "target": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a"
     },
@@ -49205,15 +49291,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
-      "target": "eval-set",
+      "source": "notes-on-query-adaptive-hybrid-search",
+      "target": "hybrid-search",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
-      "target": "eval-set",
+      "source": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
+      "target": "per-query-retrieval",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
