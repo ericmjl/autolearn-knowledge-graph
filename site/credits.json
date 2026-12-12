@@ -1658,6 +1658,13 @@
   "publication": "Tianpan_Co",
   "date": "2026-04-23"
  },
+ "llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i": {
+  "title": "LLM-as-Judge Reliability: The Cohen's Kappa Every Production Eval Needs — Genαi",
+  "url": "https://genalphai.com/llm-as-judge-reliability-the-cohens-kappa-every-production-eval-needs/",
+  "authors": "Srijan",
+  "publication": "Genαi",
+  "date": "2026-06-28"
+ },
  "llm-confidence-scoring-and-abstention-a-practical-guide": {
   "title": "LLM Confidence Scoring and Abstention: A Practical Guide",
   "url": "https://sincllm.com/blog/llm-confidence-scoring-abstention",
