@@ -706,6 +706,13 @@
   "publication": "arXiv",
   "date": "2026-10-01"
  },
+ "classifier-context-rot-monitor-performance-degrades-with-context-length": {
+  "title": "Classifier Context Rot: Monitor Performance Degrades with Context Length",
+  "url": "https://theweatherreport.ai/posts/classifier-context-rot/",
+  "authors": "Ilya Kabanov",
+  "publication": "The Weather Report",
+  "date": "2026-05-20"
+ },
  "claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks": {
   "title": "Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks",
   "url": "https://arxiv.org/html/2606.12344v2",
