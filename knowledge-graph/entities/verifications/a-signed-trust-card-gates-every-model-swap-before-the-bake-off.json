@@ -1,0 +1,86 @@
+{
+ "note": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1238,
+ "completion_tokens": 1383,
+ "reasoning_tokens": 1026,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.9,
+ "completion_tokens_all": 1383,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trust card",
+   "relation": "measured_by",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote names kappa as an instrument used to re-gate the trust card."
+  },
+  {
+   "id": 1,
+   "source": "trust card",
+   "relation": "measured_by",
+   "target": "rho",
+   "verdict": "supported",
+   "reason": "Quote names rho as an instrument used on trailing 14 days."
+  },
+  {
+   "id": 2,
+   "source": "trust card",
+   "relation": "uses",
+   "target": "snapshot pins",
+   "verdict": "supported",
+   "reason": "Quote lists snapshot pins among the trust card's instrument set."
+  },
+  {
+   "id": 3,
+   "source": "trust card",
+   "relation": "contrasts_with",
+   "target": "frozen calibration slice",
+   "verdict": "supported",
+   "reason": "Frozen calibration slice is contrasted with trust card re-gating."
+  },
+  {
+   "id": 4,
+   "source": "trust card",
+   "relation": "contrasts_with",
+   "target": "drift card",
+   "verdict": "supported",
+   "reason": "Drift card and trust card are explicitly set against each other."
+  },
+  {
+   "id": 5,
+   "source": "kappa",
+   "relation": "uses",
+   "target": "gold set",
+   "verdict": "co_mention",
+   "reason": "Quote only places kappa on the gold set; no use relation asserted."
+  },
+  {
+   "id": 6,
+   "source": "drift card",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "verdict": "supported",
+   "reason": "Jensen-Shannon divergence is listed among drift card's three numbers."
+  },
+  {
+   "id": 7,
+   "source": "drift card",
+   "relation": "uses",
+   "target": "relabel flip rate",
+   "verdict": "supported",
+   "reason": "Relabel flip rate is listed among drift card's three numbers."
+  },
+  {
+   "id": 8,
+   "source": "drift card",
+   "relation": "uses",
+   "target": "kappa decay",
+   "verdict": "supported",
+   "reason": "Kappa decay is listed among drift card's three numbers."
+  }
+ ]
+}

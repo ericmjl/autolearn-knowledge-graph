@@ -1,0 +1,156 @@
+{
+ "note": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "80c989e6ba82fd2d",
+ "extracted_at": "2026-12-12T00:16:53-05:00",
+ "prompt_tokens": 1574,
+ "completion_tokens": 6653,
+ "reasoning_tokens": 5616,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 196.1,
+ "completion_tokens_all": 6653,
+ "entities": [
+  {
+   "name": "trust card",
+   "type": "Concept",
+   "quote": "The trust card re-gates at the swap moment with a different instrument set: kappa on the gold set, rho on the trailing 14 days, and snapshot pins."
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "kappa on the gold set"
+  },
+  {
+   "name": "rho",
+   "type": "Metric",
+   "quote": "rho on the trailing 14 days"
+  },
+  {
+   "name": "snapshot pins",
+   "type": "Concept",
+   "quote": "snapshot pins"
+  },
+  {
+   "name": "frozen calibration slice",
+   "type": "Concept",
+   "quote": "A frozen calibration slice cannot see either failure"
+  },
+  {
+   "name": "drift card",
+   "type": "Concept",
+   "quote": "The drift card says when to re-baseline; the trust card says whether the swap is allowed at all."
+  },
+  {
+   "name": "Jensen-Shannon divergence",
+   "type": "Metric",
+   "quote": "relabel flip rate, Jensen-Shannon divergence, and kappa decay"
+  },
+  {
+   "name": "gold set",
+   "type": "Concept",
+   "quote": "kappa on the gold set"
+  },
+  {
+   "name": "relabel flip rate",
+   "type": "Metric",
+   "quote": "relabel flip rate"
+  },
+  {
+   "name": "kappa decay",
+   "type": "Metric",
+   "quote": "kappa decay"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trust card",
+   "relation": "measured_by",
+   "target": "kappa",
+   "quote": "The trust card re-gates at the swap moment with a different instrument set: kappa on the gold set, rho on the trailing 14 days, and snapshot pins.",
+   "verifier": "supported",
+   "verifier_reason": "Quote names kappa as an instrument used to re-gate the trust card."
+  },
+  {
+   "source": "trust card",
+   "relation": "measured_by",
+   "target": "rho",
+   "quote": "The trust card re-gates at the swap moment with a different instrument set: kappa on the gold set, rho on the trailing 14 days, and snapshot pins.",
+   "verifier": "supported",
+   "verifier_reason": "Quote names rho as an instrument used on trailing 14 days."
+  },
+  {
+   "source": "trust card",
+   "relation": "uses",
+   "target": "snapshot pins",
+   "quote": "The trust card re-gates at the swap moment with a different instrument set: kappa on the gold set, rho on the trailing 14 days, and snapshot pins.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists snapshot pins among the trust card's instrument set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "trust card",
+   "relation": "contrasts_with",
+   "target": "frozen calibration slice",
+   "quote": "A frozen calibration slice cannot see either failure, because pinning keeps the numbers on the page while the instrument behind them drifts. The trust card re-gates the instrument",
+   "verifier": "supported",
+   "verifier_reason": "Frozen calibration slice is contrasted with trust card re-gating."
+  },
+  {
+   "source": "trust card",
+   "relation": "contrasts_with",
+   "target": "drift card",
+   "quote": "The drift card says when to re-baseline; the trust card says whether the swap is allowed at all.",
+   "verifier": "supported",
+   "verifier_reason": "Drift card and trust card are explicitly set against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "kappa",
+   "relation": "uses",
+   "target": "gold set",
+   "quote": "kappa on the gold set",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only places kappa on the gold set; no use relation asserted."
+  },
+  {
+   "source": "drift card",
+   "relation": "uses",
+   "target": "Jensen-Shannon divergence",
+   "quote": "The drift card re-baselines on a monthly calendar and three numbers: relabel flip rate, Jensen-Shannon divergence, and kappa decay.",
+   "verifier": "supported",
+   "verifier_reason": "Jensen-Shannon divergence is listed among drift card's three numbers.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "drift card",
+   "relation": "uses",
+   "target": "relabel flip rate",
+   "quote": "The drift card re-baselines on a monthly calendar and three numbers: relabel flip rate, Jensen-Shannon divergence, and kappa decay.",
+   "verifier": "supported",
+   "verifier_reason": "Relabel flip rate is listed among drift card's three numbers.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "drift card",
+   "relation": "uses",
+   "target": "kappa decay",
+   "quote": "The drift card re-baselines on a monthly calendar and three numbers: relabel flip rate, Jensen-Shannon divergence, and kappa decay.",
+   "verifier": "supported",
+   "verifier_reason": "Kappa decay is listed among drift card's three numbers.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

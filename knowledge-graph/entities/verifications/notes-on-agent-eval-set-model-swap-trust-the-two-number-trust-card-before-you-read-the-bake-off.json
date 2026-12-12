@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1459,
+ "completion_tokens": 2136,
+ "reasoning_tokens": 1773,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.0,
+ "completion_tokens_all": 2136,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trust card",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Trust card gates bake-off on Cohen's kappa agreement."
+  },
+  {
+   "id": 1,
+   "source": "trust card",
+   "relation": "uses",
+   "target": "Spearman rho",
+   "verdict": "supported",
+   "reason": "Trust card includes Spearman rho between eval scores and grades."
+  },
+  {
+   "id": 2,
+   "source": "trust card",
+   "relation": "uses",
+   "target": "gold set",
+   "verdict": "supported",
+   "reason": "Trust card gates on agreement over a 50-case gold set."
+  },
+  {
+   "id": 3,
+   "source": "trust card",
+   "relation": "uses",
+   "target": "gates",
+   "verdict": "co_mention",
+   "reason": "Trust card records gate results; does not use gates."
+  },
+  {
+   "id": 4,
+   "source": "gold set",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "co_mention",
+   "reason": "Cohen's kappa compares judge to gold set, not gold set itself."
+  },
+  {
+   "id": 5,
+   "source": "bake-off",
+   "relation": "depends_on",
+   "target": "gates",
+   "verdict": "supported",
+   "reason": "Three gates must pass before bake-off result is read."
+  },
+  {
+   "id": 6,
+   "source": "eval set",
+   "relation": "contrasts_with",
+   "target": "ground truth",
+   "verdict": "supported",
+   "reason": "Eval set is explicitly contrasted as not ground truth."
+  },
+  {
+   "id": 7,
+   "source": "pinning",
+   "relation": "uses",
+   "target": "gpt-4.1-2025-04-14",
+   "verdict": "supported",
+   "reason": "Pinning is to gpt-4.1-2025-04-14."
+  },
+  {
+   "id": 8,
+   "source": "gpt-4.1",
+   "relation": "contrasts_with",
+   "target": "gpt-4.1-2025-04-14",
+   "verdict": "supported",
+   "reason": "Alias gpt-4.1 is contrasted with pinned snapshot."
+  }
+ ]
+}

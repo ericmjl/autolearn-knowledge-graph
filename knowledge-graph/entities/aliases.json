@@ -36891,6 +36891,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "trust-card": {
+   "name": "trust card",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "snapshot-pins": {
+   "name": "snapshot pins",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "relabel-flip-rate": {
+   "name": "relabel flip rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bake-off": {
+   "name": "bake-off",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spearman-rho": {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ground-truth": {
+   "name": "ground truth",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-4.1-2025-04-14": {
+   "name": "gpt-4.1-2025-04-14",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -53806,6 +53848,46 @@
    "string": 0.75,
    "cosine": 0.749,
    "note": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "snapshot pins",
+   "b": "snapshot ID",
+   "b_id": "snapshot-id",
+   "string": 0.87,
+   "cosine": 0.8,
+   "note": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "relabel flip rate",
+   "b": "Label flip rate",
+   "b_id": "label-flip-rate",
+   "string": 0.938,
+   "cosine": 0.862,
+   "note": "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bake-off",
+   "b": "backoff",
+   "b_id": "backoff",
+   "string": 0.8,
+   "cosine": 0.681,
+   "note": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Spearman rho",
+   "b": "Spearman",
+   "b_id": "spearman",
+   "string": 0.8,
+   "cosine": 0.864,
+   "note": "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
