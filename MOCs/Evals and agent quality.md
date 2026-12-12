@@ -201,6 +201,7 @@
 - [[notes-on-verifiers-tests-critics-and-outcome-checks-ai-info|Verifiers, Tests, Critics, and Outcome Checks | AI.info]]
 - [[notes-on-the-llm-test-pyramid-testenigma|The LLM Test Pyramid | TestEnigma]]
 - [[notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression|LLM-as-a-Judge Drift: How to Tell It From a Real Regression]]
+- [[notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick|LLM-as-a-Judge Calibration for Code Evaluation | Datrick]]
 
 ## Notes
 
@@ -423,6 +424,7 @@
 - [[each-test-scope-gets-its-own-eval-layer-at-its-own-cadence|Each test scope gets its own eval layer at its own cadence]]
 - [[an-unattributed-judge-score-change-stays-out-of-the-release-decision|An unattributed judge score change stays out of the release decision]]
 - [[production-misalignment-is-a-count-not-a-rate|Production misalignment is a count, not a rate]]
+- [[judge-re-validation-runs-on-the-full-configuration-not-just-the-model|Judge re-validation runs on the full configuration, not just the model]]
 
 ## Open questions
 
