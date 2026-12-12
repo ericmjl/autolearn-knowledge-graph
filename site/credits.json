@@ -69,6 +69,13 @@
   "publication": "CounterProof",
   "date": "2026-09-14"
  },
+ "adversarial-verification-when-ai-reviewers-share-blind-spots-latere": {
+  "title": "Adversarial verification when AI reviewers share blind spots · Latere",
+  "url": "https://latere.ai/blog/adversarial-verification",
+  "authors": "Changkun Ou",
+  "publication": "Latere",
+  "date": "2026-05-03"
+ },
  "agent-assisted-data-science-with-marimo-notebooks": {
   "title": "Agent-assisted data science with marimo notebooks",
   "url": "https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/",
