@@ -1,0 +1,62 @@
+{
+ "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1118,
+ "completion_tokens": 1090,
+ "reasoning_tokens": 849,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.7,
+ "completion_tokens_all": 1090,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "randomized AI productivity slowdown",
+   "relation": "contrasts_with",
+   "target": "observational production gains",
+   "verdict": "supported",
+   "reason": "Quote sets randomized slowdown against observational gains."
+  },
+  {
+   "id": 1,
+   "source": "METR",
+   "relation": "contrasts_with",
+   "target": "MetaRoles",
+   "verdict": "supported",
+   "reason": "METR finding is contrasted with MetaRoles follow-up collapse."
+  },
+  {
+   "id": 2,
+   "source": "task-substitution problem",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "supported",
+   "reason": "Quote attributes the task-substitution problem to METR."
+  },
+  {
+   "id": 3,
+   "source": "Claude Code",
+   "relation": "measured_by",
+   "target": "pull requests per engineer per day",
+   "verdict": "supported",
+   "reason": "Claude Code adopters are measured by PRs per engineer per day."
+  },
+  {
+   "id": 4,
+   "source": "GitHub Copilot CLI",
+   "relation": "measured_by",
+   "target": "pull requests per engineer per day",
+   "verdict": "supported",
+   "reason": "GitHub Copilot CLI adopters are measured by PRs per engineer per day."
+  },
+  {
+   "id": 5,
+   "source": "junior-versus-experienced asymmetry",
+   "relation": "part_of",
+   "target": "RCT arm",
+   "verdict": "co_mention",
+   "reason": "Asymmetry survives in RCT arm, not asserted as component."
+  }
+ ]
+}

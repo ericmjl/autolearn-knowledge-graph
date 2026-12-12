@@ -24144,7 +24144,7 @@
   "type": "Person",
   "quote": "Latere's Changkun Ou argues that agreement among language-model reviewers is weak evidence of correctness, because the parties making it share architecture, providers, and data, so their errors correlate.",
   "id": "changkun-ou",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
@@ -24153,7 +24153,7 @@
   "type": "Organization",
   "quote": "Latere's Changkun Ou argues that agreement among language-model reviewers is weak evidence of correctness, because the parties making it share architecture, providers, and data, so their errors correlate.",
   "id": "latere",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
@@ -24162,7 +24162,7 @@
   "type": "Method",
   "quote": "His fix is a protocol of structured disagreement: a proposer defends the work, critics attack it with structured, evidence-bearing objections spread across attack surfaces, and unresolved objections go to a person, rather than being averaged into one score.",
   "id": "structured-disagreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
@@ -24180,7 +24180,7 @@
   "type": "Method",
   "quote": "while the one-objection-with-evidence rule leaves survival at 0.70, 0.34, and 0.17.",
   "id": "one-objection-with-evidence-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
@@ -24189,7 +24189,7 @@
   "type": "Concept",
   "quote": "Byzantine fault tolerance does not transfer either, since it guarantees consistency, not correctness, and its independence assumption collapses under correlated failure.",
   "id": "byzantine-fault-tolerance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
@@ -24198,7 +24198,7 @@
   "type": "Paper",
   "quote": "Kim et al. evaluated more than 350 models on two public leaderboards and a resume-screening task",
   "id": "kim-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
@@ -24207,7 +24207,7 @@
   "type": "Concept",
   "quote": "The engine keeps an append-only ledger of objections, each with fixed fields: id, anchor, claim, expected violation, and a fenced reproduction.",
   "id": "append-only-ledger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
@@ -24216,7 +24216,7 @@
   "type": "Metric",
   "quote": "unresolved objections ranked by a contention score (rounds survived plus a re-attack flag) go to a person, not to a pooled average.",
   "id": "contention-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
@@ -37366,6 +37366,114 @@
   "quote": "Tool-output attacks require protections that examine more than ordinary visible text",
   "id": "tool-output-attacks",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR's early-2025 trial found experienced developers worked 19% slower with AI.",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "Cursor Pro",
+  "type": "Tool",
+  "quote": "ran 246 real tasks with Cursor Pro using Claude 3.5 and 3.7 Sonnet",
+  "id": "cursor-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "Claude 3.5 and 3.7 Sonnet",
+  "type": "Tool",
+  "quote": "ran 246 real tasks with Cursor Pro using Claude 3.5 and 3.7 Sonnet",
+  "id": "claude-3.5-3.7-sonnet",
+  "how": "auto-merge string=0.91 cos=0.98"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "GitHub Copilot",
+  "type": "Tool",
+  "quote": "those given GitHub Copilot finished 55.8% faster",
+  "id": "github-copilot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Microsoft researchers followed adopters of Claude Code and GitHub Copilot CLI",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "Google",
+  "type": "Organization",
+  "quote": "Google's 2024 internal trial found about 21% time saved",
+  "id": "google",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "Carnegie Mellon",
+  "type": "Organization",
+  "quote": "A Carnegie Mellon study of open-source repositories found large front-loaded gains",
+  "id": "carnegie-mellon",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "a 52-engineer Anthropic trial found quiz scores 17% lower with AI assistance",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "2025 DORA survey",
+  "type": "Dataset",
+  "quote": "90% of technology professionals in the 2025 DORA survey use AI",
+  "id": "2025-dora-survey",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "cognitive complexity",
+  "type": "Metric",
+  "quote": "static-analysis warnings rose about 18% and cognitive complexity about 39%",
+  "id": "cognitive-complexity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "quiz scores",
+  "type": "Metric",
+  "quote": "a 52-engineer Anthropic trial found quiz scores 17% lower with AI assistance",
+  "id": "quiz-scores",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+  "kind": "source-note",
+  "surface": "time saved",
+  "type": "Metric",
+  "quote": "Google's 2024 internal trial found about 21% time saved",
+  "id": "time-saved",
+  "how": "new"
  },
  {
   "note": "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
@@ -72618,7 +72726,7 @@
   "type": "Concept",
   "quote": "One evidence-bearing objection beats majority voting for adversarial review",
   "id": "evidence-bearing-objection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72636,7 +72744,7 @@
   "type": "Method",
   "quote": "with p = 0.3, a subtle flaw survives majority voting with probability 0.70, 0.78, and 0.84 at 1, 3, and 5 reviewers, while the one-objection rule survives at 0.70, 0.34, and 0.17",
   "id": "one-objection-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72645,7 +72753,7 @@
   "type": "Metric",
   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
   "id": "false-objection-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72654,7 +72762,7 @@
   "type": "Concept",
   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
   "id": "reviewer-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72663,7 +72771,7 @@
   "type": "Method",
   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
   "id": "structured-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72672,7 +72780,7 @@
   "type": "Method",
   "quote": "The cost of the one-objection rule is the false-objection rate, which grows with reviewer count as 1 - (1-f)^k; structured evidence and proposer rounds are the mitigation, not the count of reviewers.",
   "id": "proposer-rounds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72690,7 +72798,7 @@
   "type": "Concept",
   "quote": "Unresolved objections are ranked by a contention score, rounds survived plus a re-attack flag, and go to a person, not to a pooled number.",
   "id": "unresolved-objections",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72699,7 +72807,7 @@
   "type": "Concept",
   "quote": "the synthesis is that a review without an aggregation rule still leaves the decision to the weakest leg, the cast vote.",
   "id": "aggregation-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72708,7 +72816,7 @@
   "type": "Concept",
   "quote": "the synthesis is that a review without an aggregation rule still leaves the decision to the weakest leg, the cast vote.",
   "id": "cast-vote",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
@@ -72717,7 +72825,7 @@
   "type": "Concept",
   "quote": "There, every objection carries an id, an anchor, a claim, an expected violation, and a fenced reproduction; it resolves only by concession or withdrawal, never by being outvoted.",
   "id": "fenced-reproduction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
@@ -77407,6 +77515,96 @@
   "quote": "one poisoned text per query can flip a targeted answer (CorruptRAG)",
   "id": "corruptrag",
   "how": "alias"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "randomized AI productivity slowdown",
+  "type": "Concept",
+  "quote": "The randomized AI productivity slowdown broke under re-testing, leaving observational production gains as the only uplift signal left standing.",
+  "id": "randomized-ai-productivity-slowdown",
+  "how": "new"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "observational production gains",
+  "type": "Concept",
+  "quote": "The randomized AI productivity slowdown broke under re-testing, leaving observational production gains as the only uplift signal left standing.",
+  "id": "observational-production-gains",
+  "how": "new"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR's early-2025 trial found experienced developers 19% slower with AI while expecting 24% faster",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "MetaRoles",
+  "type": "Concept",
+  "quote": "The MetaRoles trial review shows the follow-up collapsing",
+  "id": "metaroles",
+  "how": "new"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "GitHub Copilot CLI",
+  "type": "Tool",
+  "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control",
+  "id": "github-copilot-cli",
+  "how": "new"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "pull requests per engineer per day",
+  "type": "Metric",
+  "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control",
+  "id": "pull-requests-per-engineer-per-day",
+  "how": "new"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "task-substitution problem",
+  "type": "Concept",
+  "quote": "METR's task-substitution problem adds the measurement trap",
+  "id": "task-substitution-problem",
+  "how": "new"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "junior-versus-experienced asymmetry",
+  "type": "Concept",
+  "quote": "The junior-versus-experienced asymmetry in the sampled slowdown note survives in the RCT arm",
+  "id": "junior-versus-experienced-asymmetry",
+  "how": "new"
+ },
+ {
+  "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+  "kind": "evergreen",
+  "surface": "RCT arm",
+  "type": "Concept",
+  "quote": "The junior-versus-experienced asymmetry in the sampled slowdown note survives in the RCT arm",
+  "id": "rct-arm",
+  "how": "new"
  },
  {
   "note": "re-calibrating-a-judge-starts-with-labeled-data-not-criteria",

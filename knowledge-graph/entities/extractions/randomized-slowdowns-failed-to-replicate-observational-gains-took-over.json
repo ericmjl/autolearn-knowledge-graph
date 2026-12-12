@@ -1,0 +1,127 @@
+{
+ "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "72e8e46a7afea080",
+ "extracted_at": "2026-12-12T11:20:01-05:00",
+ "prompt_tokens": 1422,
+ "completion_tokens": 5488,
+ "reasoning_tokens": 4298,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 171.7,
+ "completion_tokens_all": 5488,
+ "entities": [
+  {
+   "name": "randomized AI productivity slowdown",
+   "type": "Concept",
+   "quote": "The randomized AI productivity slowdown broke under re-testing, leaving observational production gains as the only uplift signal left standing."
+  },
+  {
+   "name": "observational production gains",
+   "type": "Concept",
+   "quote": "The randomized AI productivity slowdown broke under re-testing, leaving observational production gains as the only uplift signal left standing."
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's early-2025 trial found experienced developers 19% slower with AI while expecting 24% faster"
+  },
+  {
+   "name": "MetaRoles",
+   "type": "Concept",
+   "quote": "The MetaRoles trial review shows the follow-up collapsing"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control"
+  },
+  {
+   "name": "GitHub Copilot CLI",
+   "type": "Tool",
+   "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control"
+  },
+  {
+   "name": "pull requests per engineer per day",
+   "type": "Metric",
+   "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control"
+  },
+  {
+   "name": "task-substitution problem",
+   "type": "Concept",
+   "quote": "METR's task-substitution problem adds the measurement trap"
+  },
+  {
+   "name": "junior-versus-experienced asymmetry",
+   "type": "Concept",
+   "quote": "The junior-versus-experienced asymmetry in the sampled slowdown note survives in the RCT arm"
+  },
+  {
+   "name": "RCT arm",
+   "type": "Concept",
+   "quote": "The junior-versus-experienced asymmetry in the sampled slowdown note survives in the RCT arm"
+  }
+ ],
+ "relations": [
+  {
+   "source": "randomized AI productivity slowdown",
+   "relation": "contrasts_with",
+   "target": "observational production gains",
+   "quote": "The randomized AI productivity slowdown broke under re-testing, leaving observational production gains as the only uplift signal left standing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets randomized slowdown against observational gains."
+  },
+  {
+   "source": "METR",
+   "relation": "contrasts_with",
+   "target": "MetaRoles",
+   "quote": "METR's early-2025 trial found experienced developers 19% slower with AI while expecting 24% faster, and that finding still anchors how the field reads evidence. The MetaRoles trial review shows the follow-up collapsing",
+   "verifier": "supported",
+   "verifier_reason": "METR finding is contrasted with MetaRoles follow-up collapse."
+  },
+  {
+   "source": "task-substitution problem",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "METR's task-substitution problem adds the measurement trap",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the task-substitution problem to METR."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "measured_by",
+   "target": "pull requests per engineer per day",
+   "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control",
+   "verifier": "supported",
+   "verifier_reason": "Claude Code adopters are measured by PRs per engineer per day."
+  },
+  {
+   "source": "GitHub Copilot CLI",
+   "relation": "measured_by",
+   "target": "pull requests per engineer per day",
+   "quote": "Microsoft researchers found adopters of Claude Code and GitHub Copilot CLI merged 24.0% more pull requests per engineer per day against a synthetic control",
+   "verifier": "supported",
+   "verifier_reason": "GitHub Copilot CLI adopters are measured by PRs per engineer per day."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "junior-versus-experienced asymmetry",
+   "relation": "part_of",
+   "target": "RCT arm",
+   "quote": "The junior-versus-experienced asymmetry in the sampled slowdown note survives in the RCT arm",
+   "verifier": "co_mention",
+   "verifier_reason": "Asymmetry survives in RCT arm, not asserted as component."
+  }
+ ]
+}

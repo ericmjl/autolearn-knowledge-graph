@@ -16956,7 +16956,9 @@
   "claude-3.5-3.7-sonnet": {
    "name": "Claude 3.5/3.7 Sonnet",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Claude 3.5 and 3.7 Sonnet"
+   ],
    "status": "auto"
   },
   "benchmarks": {
@@ -37730,6 +37732,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "carnegie-mellon": {
+   "name": "Carnegie Mellon",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "2025-dora-survey": {
+   "name": "2025 DORA survey",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cognitive-complexity": {
+   "name": "cognitive complexity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quiz-scores": {
+   "name": "quiz scores",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-saved": {
+   "name": "time saved",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "randomized-ai-productivity-slowdown": {
+   "name": "randomized AI productivity slowdown",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "observational-production-gains": {
+   "name": "observational production gains",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "metaroles": {
+   "name": "MetaRoles",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "github-copilot-cli": {
+   "name": "GitHub Copilot CLI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pull-requests-per-engineer-per-day": {
+   "name": "pull requests per engineer per day",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-substitution-problem": {
+   "name": "task-substitution problem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "junior-versus-experienced-asymmetry": {
+   "name": "junior-versus-experienced asymmetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rct-arm": {
+   "name": "RCT arm",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -55155,6 +55235,36 @@
    "string": 0.727,
    "cosine": 0.864,
    "note": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quiz scores",
+   "b": "quality score",
+   "b_id": "quality-score",
+   "string": 0.783,
+   "cosine": 0.785,
+   "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GitHub Copilot CLI",
+   "b": "GitHub Copilot",
+   "b_id": "github-copilot",
+   "string": 0.875,
+   "cosine": 0.936,
+   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task-substitution problem",
+   "b": "task substitution",
+   "b_id": "task-substitution",
+   "string": 0.81,
+   "cosine": 0.92,
+   "note": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

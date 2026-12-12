@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "093c362ab63a4f90",
+ "extracted_at": "2026-12-12T11:19:27-05:00",
+ "prompt_tokens": 1968,
+ "completion_tokens": 4737,
+ "reasoning_tokens": 3808,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 137.6,
+ "completion_tokens_all": 4737,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's early-2025 trial found experienced developers worked 19% slower with AI."
+  },
+  {
+   "name": "Cursor Pro",
+   "type": "Tool",
+   "quote": "ran 246 real tasks with Cursor Pro using Claude 3.5 and 3.7 Sonnet"
+  },
+  {
+   "name": "Claude 3.5 and 3.7 Sonnet",
+   "type": "Tool",
+   "quote": "ran 246 real tasks with Cursor Pro using Claude 3.5 and 3.7 Sonnet"
+  },
+  {
+   "name": "GitHub Copilot",
+   "type": "Tool",
+   "quote": "those given GitHub Copilot finished 55.8% faster"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Microsoft researchers followed adopters of Claude Code and GitHub Copilot CLI"
+  },
+  {
+   "name": "Google",
+   "type": "Organization",
+   "quote": "Google's 2024 internal trial found about 21% time saved"
+  },
+  {
+   "name": "Carnegie Mellon",
+   "type": "Organization",
+   "quote": "A Carnegie Mellon study of open-source repositories found large front-loaded gains"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "a 52-engineer Anthropic trial found quiz scores 17% lower with AI assistance"
+  },
+  {
+   "name": "2025 DORA survey",
+   "type": "Dataset",
+   "quote": "90% of technology professionals in the 2025 DORA survey use AI"
+  },
+  {
+   "name": "cognitive complexity",
+   "type": "Metric",
+   "quote": "static-analysis warnings rose about 18% and cognitive complexity about 39%"
+  },
+  {
+   "name": "quiz scores",
+   "type": "Metric",
+   "quote": "a 52-engineer Anthropic trial found quiz scores 17% lower with AI assistance"
+  },
+  {
+   "name": "time saved",
+   "type": "Metric",
+   "quote": "Google's 2024 internal trial found about 21% time saved"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cursor Pro",
+   "relation": "uses",
+   "target": "Claude 3.5 and 3.7 Sonnet",
+   "quote": "ran 246 real tasks with Cursor Pro using Claude 3.5 and 3.7 Sonnet",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says tasks were run with Cursor Pro using Claude 3.5 and 3.7 Sonnet.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Google",
+   "relation": "measured_by",
+   "target": "time saved",
+   "quote": "Google's 2024 internal trial found about 21% time saved",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Google's trial found about 21% time saved, a measured outcome."
+  },
+  {
+   "source": "Carnegie Mellon",
+   "relation": "measured_by",
+   "target": "cognitive complexity",
+   "quote": "A Carnegie Mellon study of open-source repositories found large front-loaded gains in commits and lines added only for agents-first adopters, while static-analysis warnings rose about 18% and cognitive complexity about 39% in both groups",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Carnegie Mellon study found cognitive complexity rose about 39%."
+  },
+  {
+   "source": "Anthropic",
+   "relation": "measured_by",
+   "target": "quiz scores",
+   "quote": "a 52-engineer Anthropic trial found quiz scores 17% lower with AI assistance",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Anthropic trial found quiz scores 17% lower with AI assistance."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "METR",
+   "relation": "uses",
+   "target": "Cursor Pro",
+   "quote": "METR's early-2025 trial found experienced developers worked 19% slower with AI.** 16 experienced open-source developers (average five years on their projects) ran 246 real tasks with Cursor Pro",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions METR trial and Cursor Pro, but developers used Cursor Pro, not METR."
+  }
+ ]
+}

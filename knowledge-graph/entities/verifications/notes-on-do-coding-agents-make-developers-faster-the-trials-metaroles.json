@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1058,
+ "completion_tokens": 1288,
+ "reasoning_tokens": 1061,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 51.1,
+ "completion_tokens_all": 1288,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "METR",
+   "relation": "uses",
+   "target": "Cursor Pro",
+   "verdict": "co_mention",
+   "reason": "Quote mentions METR trial and Cursor Pro, but developers used Cursor Pro, not METR."
+  },
+  {
+   "id": 1,
+   "source": "Cursor Pro",
+   "relation": "uses",
+   "target": "Claude 3.5 and 3.7 Sonnet",
+   "verdict": "supported",
+   "reason": "Quote explicitly says tasks were run with Cursor Pro using Claude 3.5 and 3.7 Sonnet."
+  },
+  {
+   "id": 2,
+   "source": "Google",
+   "relation": "measured_by",
+   "target": "time saved",
+   "verdict": "supported",
+   "reason": "Quote says Google's trial found about 21% time saved, a measured outcome."
+  },
+  {
+   "id": 3,
+   "source": "Carnegie Mellon",
+   "relation": "measured_by",
+   "target": "cognitive complexity",
+   "verdict": "supported",
+   "reason": "Quote says Carnegie Mellon study found cognitive complexity rose about 39%."
+  },
+  {
+   "id": 4,
+   "source": "Anthropic",
+   "relation": "measured_by",
+   "target": "quiz scores",
+   "verdict": "supported",
+   "reason": "Quote says Anthropic trial found quiz scores 17% lower with AI assistance."
+  }
+ ]
+}
