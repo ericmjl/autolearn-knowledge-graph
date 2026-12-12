@@ -181,6 +181,13 @@
   "publication": "Blaxel",
   "date": "2026-06-30"
  },
+ "agent-swarm-cost-control-hierarchical-budgets-for-agents": {
+  "title": "Agent Swarm Cost Control: Hierarchical Budgets for Agents",
+  "url": "https://satgate.io/blog/agent-swarms-cost-governance",
+  "authors": "",
+  "publication": "SatGate",
+  "date": "2026-03-05"
+ },
  "agent-that-matters-an-attribution-framework-for-multi-agent-llms": {
   "title": "Agent That Matters: An Attribution Framework for Multi-Agent LLMs",
   "url": "https://iclr.cc/virtual/2026/10016292",
