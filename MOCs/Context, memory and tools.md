@@ -54,6 +54,7 @@
 - [[notes-on-compaction-openai-api|Compaction | OpenAI API]]
 - [[notes-on-context-compaction-is-a-decision-not-a-threshold|Context Compaction Is a Decision, Not a Threshold]]
 - [[notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering|ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering]]
+- [[notes-on-ctxagent-self-controlled-context-management-of-llm-agents|CTXAgent Self-Controlled Context Management of LLM Agents]]
 
 ## Notes
 
@@ -98,6 +99,7 @@
 - [[compaction-re-derives-state-at-every-window-boundary|Compaction re-derives state at every window boundary]]
 - [[merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish|Merging overlapping tools and filtering to top-k beats description polish]]
 - [[clip-context-clears-the-habit-early-extraction-preserves-the-state|Clip-context clears the habit; early extraction preserves the state]]
+- [[on-a-long-window-compaction-moves-into-the-model|On a long window, compaction moves into the model]]
 
 ## Open questions
 

@@ -26711,6 +26711,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-step-spend-signatures-turn-silent-failures-into-visible-anomalies.md"
+    },
+    {
+      "id": "raw-ctxagent-self-controlled-context-management-of-llm-agents",
+      "type": "RawArticle",
+      "label": "CTXAgent Self-Controlled Context Management of LLM Agents",
+      "title": "CTXAgent Self-Controlled Context Management of LLM Agents",
+      "url": "https://arxiv.org/html/2610.34425",
+      "hash_sha256": "a7215e047e268a2e",
+      "fetched_at": "2026-12-12T11:05:19Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/ctxagent-self-controlled-context-management-of-llm-agents.md",
+      "created_at": "2026-12-12T11:22:53Z"
+    },
+    {
+      "id": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "type": "SourceNote",
+      "label": "Notes on: CTXAgent Self-Controlled Context Management of LLM Agents",
+      "title": "Notes on: CTXAgent Self-Controlled Context Management of LLM Agents",
+      "raw": "ctxagent-self-controlled-context-management-of-llm-agents",
+      "url": "https://arxiv.org/html/2610.34425",
+      "created_at": "2026-12-12T11:07:08Z",
+      "updated_at": "2026-12-12T11:07:08Z",
+      "path": "source-notes/notes-on-ctxagent-self-controlled-context-management-of-llm-agents.md"
+    },
+    {
+      "id": "on-a-long-window-compaction-moves-into-the-model",
+      "type": "EvergreenNote",
+      "label": "On a long window, compaction moves into the model",
+      "title": "On a long window, compaction moves into the model",
+      "slug": "on-a-long-window-compaction-moves-into-the-model",
+      "inputs": [
+        "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+        "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+        "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2610.34425",
+        "https://codex.danielvaughan.com/2026/07/17/swe-mem-adaptive-memory-management-coding-agents-codex-cli-compaction-learned-compression-grpo/",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-12T11:19:20Z",
+      "updated_at": "2026-12-12T11:19:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/on-a-long-window-compaction-moves-into-the-model.md"
     }
   ],
   "edges": [
@@ -39870,6 +39921,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-agent-silent-failures-in-production",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-summarizing-your-context-start-querying-it",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
+      "target": "token-counts",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
+      "target": "research-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -40458,6 +40593,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
       "target": "raw-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "raw-ctxagent-self-controlled-context-management-of-llm-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -46293,6 +46433,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
       "target": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
     },
@@ -48929,85 +49084,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
-      "target": "research-agent",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-silent-failures-in-production",
-      "target": "token-usage",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "context-management",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-silent-failures-in-production",
-      "target": "research-agent",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-agent-silent-failures-in-production",
-      "target": "tool-output",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "lower-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
-      "target": "research-agent",
+      "source": "notes-on-ctxagent-self-controlled-context-management-of-llm-agents",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-reward-hacking-detection-works-in-ari",
-      "target": "research-agent",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "output-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stop-summarizing-your-context-start-querying-it",
-      "target": "research-agent",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "lower-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "clearing-compaction-and-memory-divide-context-management-by-failure-mode",
-      "target": "research-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
-      "target": "research-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "per-step-spend-signatures-turn-silent-failures-into-visible-anomalies",
-      "target": "token-counts",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent",
-      "target": "research-agent",
+      "source": "on-a-long-window-compaction-moves-into-the-model",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

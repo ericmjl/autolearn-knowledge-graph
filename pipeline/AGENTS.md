@@ -193,3 +193,7 @@ cycle any more. Leave the file alone.
 
 - `kg.py search` already retries with backoff and falls back to engines known to work from this box. If it still prints `"results": []`, reword the query (shorter, fewer quoted terms) rather than repeating it. If every search in the run is empty, stop and say search is down: the guard records that as a skipped run, not a failed one.
 - Load the kg-kgindex-invocation skill before the first kgindex recall/dupcheck in an hourly-cycle run, not only after the --body-file failure
+
+## Workflow
+
+- When the user interrupts with 'Take action now', stop narrating and execute tool calls in the same turn
