@@ -27572,6 +27572,81 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/review-time-is-a-continuously-tracked-line-of-agent-cost.md"
+    },
+    {
+      "id": "test-time-scaling",
+      "type": "Concept",
+      "label": "Test-time Scaling",
+      "created_at": "2026-12-13T02:28:02.242769Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+        "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+        "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+        "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
+        "notes-on-latent-reasoning-the-trace-you-stop-getting",
+        "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+        "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
+        "notes-on-scaling-test-time-compute-for-llm-agents"
+      ]
+    },
+    {
+      "id": "raw-latent-reasoning-the-trace-you-stop-getting",
+      "type": "RawArticle",
+      "label": "Latent Reasoning & the Trace You Stop Getting",
+      "title": "Latent Reasoning & the Trace You Stop Getting",
+      "url": "https://menuagentic.com/deep-dives/reasoning-and-test-time-compute/latent-reasoning/",
+      "hash_sha256": "0e5787181289005c",
+      "fetched_at": "2026-12-13T02:09:31Z",
+      "fetch_status": "ok",
+      "domain": "menuagentic.com",
+      "path": "raw/latent-reasoning-the-trace-you-stop-getting.md",
+      "created_at": "2026-12-13T02:28:02Z"
+    },
+    {
+      "id": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "type": "SourceNote",
+      "label": "Notes on: Latent Reasoning & the Trace You Stop Getting",
+      "title": "Notes on: Latent Reasoning & the Trace You Stop Getting",
+      "raw": "latent-reasoning-the-trace-you-stop-getting",
+      "url": "https://menuagentic.com/deep-dives/reasoning-and-test-time-compute/latent-reasoning/",
+      "created_at": "2026-12-13T02:12:19Z",
+      "updated_at": "2026-12-13T02:12:19Z",
+      "path": "source-notes/notes-on-latent-reasoning-the-trace-you-stop-getting.md"
+    },
+    {
+      "id": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "type": "EvergreenNote",
+      "label": "Latent reasoning removes the readable trace; controls move to the action boundary",
+      "title": "Latent reasoning removes the readable trace; controls move to the action boundary",
+      "slug": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "inputs": [
+        "notes-on-latent-reasoning-the-trace-you-stop-getting",
+        "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call",
+        "multi-path-reasoning-extends-chain-of-thought-to-planning"
+      ],
+      "provenance_urls": [
+        "https://menuagentic.com/deep-dives/reasoning-and-test-time-compute/latent-reasoning/",
+        "https://www.goodfire.com/blog/probe-monitors-101",
+        "https://commandline.microsoft.com/misalignment-signals-in-kimi-k3-what-probes-flag-and-where-they-peak/",
+        "https://openai.com/index/how-we-detect-frontier-model-misalignment/",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors",
+        "https://arxiv.org/abs/2201.11903",
+        "https://arxiv.org/abs/2305.10601"
+      ],
+      "created_at": "2026-12-13T02:24:01Z",
+      "updated_at": "2026-12-13T02:24:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary.md"
     }
   ],
   "edges": [
@@ -42628,6 +42703,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "raw-latent-reasoning-the-trace-you-stop-getting"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
       "target": "raw-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents"
     },
@@ -47619,6 +47699,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "notes-on-latent-reasoning-the-trace-you-stop-getting"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "probes-read-the-reasoning-boundary-to-fire-before-the-tool-call"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "multi-path-reasoning-extends-chain-of-thought-to-planning"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "layered-evals-work-best-split-across-separate-calls",
       "target": "notes-on-your-ai-product-needs-evals-hamel-husain"
     },
@@ -50748,6 +50843,104 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-test-time-compute-for-llm-agents",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

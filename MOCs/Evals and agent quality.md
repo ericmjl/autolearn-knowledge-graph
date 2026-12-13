@@ -215,6 +215,7 @@
 - [[notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms|Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs]]
 - [[notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh|LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh]]
 - [[notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026|Measuring AI Agent ROI: 12 Metrics That Actually Matter in 2026]]
+- [[notes-on-latent-reasoning-the-trace-you-stop-getting|Latent Reasoning & the Trace You Stop Getting]]
 
 ## Notes
 

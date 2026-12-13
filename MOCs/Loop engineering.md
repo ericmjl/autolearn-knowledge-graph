@@ -257,6 +257,7 @@
 - [[per-step-spend-signatures-turn-silent-failures-into-visible-anomalies|Per-step spend signatures turn silent failures into visible anomalies]]
 - [[randomized-slowdowns-failed-to-replicate-observational-gains-took-over|Randomized slowdowns failed to replicate; observational gains took over]]
 - [[harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models|Harness choice leaves a failure fingerprint that replicates across models]]
+- [[latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary|Latent reasoning removes the readable trace; controls move to the action boundary]]
 
 ## Open questions
 
