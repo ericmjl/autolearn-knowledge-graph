@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0dc0ad7b165d80c1",
+ "extracted_at": "2026-12-13T04:21:58-05:00",
+ "prompt_tokens": 2002,
+ "completion_tokens": 5240,
+ "reasoning_tokens": 4240,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.2,
+ "completion_tokens_all": 5240,
+ "entities": [
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "MCP, introduced in November 2024, is an open protocol that lets systems provide context to AI models"
+  },
+  {
+   "name": "LSP",
+   "type": "Tool",
+   "quote": "MCP is an agent-centric version of LSP: client-server protocols with pluggable servers"
+  },
+  {
+   "name": "Yoko Li",
+   "type": "Person",
+   "quote": "Yoko Li at Andreessen Horowitz lays out where Model Context Protocol (MCP) stands"
+  },
+  {
+   "name": "Andreessen Horowitz",
+   "type": "Organization",
+   "quote": "Yoko Li at Andreessen Horowitz lays out where Model Context Protocol (MCP) stands"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Based on Anthropic's talk at the AI engineer conference last month"
+  },
+  {
+   "name": "Smithery",
+   "type": "Tool",
+   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools make it easier for developers to discover, share, and contribute new MCP servers"
+  },
+  {
+   "name": "OpenTools",
+   "type": "Tool",
+   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools make it easier for developers to discover, share, and contribute new MCP servers"
+  },
+  {
+   "name": "npm",
+   "type": "Tool",
+   "quote": "much like how npm transformed package management for JavaScript"
+  },
+  {
+   "name": "RapidAPI",
+   "type": "Tool",
+   "quote": "or how RapidAPI expanded API discovery"
+  },
+  {
+   "name": "MCP server registry and discovery protocol",
+   "type": "Concept",
+   "quote": "a MCP server registry and discovery protocol is coming"
+  },
+  {
+   "name": "gateway",
+   "type": "Concept",
+   "quote": "A gateway would serve as the centralized layer for authentication, authorization, traffic management, and tool selection"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "LSP",
+   "quote": "LSP is mostly reactive while MCP supports autonomous AI workflows",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets LSP and MCP against each other with \"while\"."
+  },
+  {
+   "source": "Yoko Li",
+   "relation": "part_of",
+   "target": "Andreessen Horowitz",
+   "quote": "Yoko Li at Andreessen Horowitz lays out where Model Context Protocol (MCP) stands",
+   "verifier": "supported",
+   "verifier_reason": "Quote asserts Yoko Li is at Andreessen Horowitz."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "OAuth 2.1",
+    "type": "Tool",
+    "quote": "today access relies on OAuth 2.1-based authorization flows"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MCP",
+    "relation": "depends_on",
+    "target": "OAuth 2.1",
+    "quote": "Even if a tool is authenticated, MCP lacks a built-in permissions model, so access control is at the session level, meaning a tool is either accessible or completely restricted; future authorization mechanisms could shape finer-grained controls, but today access relies on OAuth 2.1-based authorization flows"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Smithery",
+   "relation": "uses",
+   "target": "MCP",
+   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools make it easier for developers to discover, share, and contribute new MCP servers",
+   "verifier": "co_mention",
+   "verifier_reason": "Smithery is named as a marketplace for MCP servers, not as using MCP."
+  },
+  {
+   "source": "MCP server registry and discovery protocol",
+   "relation": "part_of",
+   "target": "MCP",
+   "quote": "a MCP server registry and discovery protocol is coming",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions an MCP server registry/protocol but does not assert it is part of MCP."
+  },
+  {
+   "source": "gateway",
+   "relation": "part_of",
+   "target": "MCP",
+   "quote": "As MCP adoption scales, a gateway could act as a centralized layer for authentication, authorization, traffic management, and tool selection",
+   "verifier": "co_mention",
+   "verifier_reason": "Gateway is described as a layer for MCP adoption, not as part of MCP."
+  }
+ ]
+}

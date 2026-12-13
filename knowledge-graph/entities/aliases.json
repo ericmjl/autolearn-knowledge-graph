@@ -39063,6 +39063,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "static-catalog-least-privilege-gateway": {
+   "name": "static-catalog least-privilege gateway",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "registry": {
+   "name": "registry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reactive-assistance": {
+   "name": "reactive assistance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mintlify-s-mcpt": {
+   "name": "Mintlify's mcpt",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smithery": {
+   "name": "Smithery",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opentools": {
+   "name": "OpenTools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "finer-grained-permissions": {
+   "name": "finer-grained permissions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lsp": {
+   "name": "LSP",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "yoko-li": {
+   "name": "Yoko Li",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "npm": {
+   "name": "npm",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rapidapi": {
+   "name": "RapidAPI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-server-registry-and-discovery-protocol": {
+   "name": "MCP server registry and discovery protocol",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -57248,6 +57320,26 @@
    "string": 0.759,
    "cosine": 0.834,
    "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "registry",
+   "b": "AI Registry",
+   "b_id": "ai-registry",
+   "string": 0.842,
+   "cosine": 0.836,
+   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reactive assistance",
+   "b": "AI assistance",
+   "b_id": "ai-assistance",
+   "string": 0.812,
+   "cosine": 0.768,
+   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

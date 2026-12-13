@@ -2844,6 +2844,114 @@
   "how": "alias"
  },
  {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "static-catalog least-privilege gateway",
+  "type": "Concept",
+  "quote": "A static-catalog least-privilege gateway waits on the registry that is coming",
+  "id": "static-catalog-least-privilege-gateway",
+  "how": "new"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "registry",
+  "type": "Tool",
+  "quote": "A static-catalog least-privilege gateway waits on the registry that is coming",
+  "id": "registry",
+  "how": "new"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "MCP, introduced in November 2024, is an LSP-style open protocol built for autonomous tool use rather than reactive assistance",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "reactive assistance",
+  "type": "Concept",
+  "quote": "MCP, introduced in November 2024, is an LSP-style open protocol built for autonomous tool use rather than reactive assistance",
+  "id": "reactive-assistance",
+  "how": "new"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "OPA",
+  "type": "Tool",
+  "quote": "schema validation, OPA policy as code, ephemeral runners in unique namespaces",
+  "id": "opa",
+  "how": "alias"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "OAuth 2.1",
+  "type": "Tool",
+  "quote": "authorization stops at a session-wide OAuth 2.1 grant once authenticated",
+  "id": "oauth-2.1",
+  "how": "alias"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "Mintlify's mcpt",
+  "type": "Tool",
+  "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging",
+  "id": "mintlify-s-mcpt",
+  "how": "new"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "Smithery",
+  "type": "Tool",
+  "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging",
+  "id": "smithery",
+  "how": "new"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "OpenTools",
+  "type": "Tool",
+  "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging",
+  "id": "opentools",
+  "how": "new"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "Andreessen Horowitz",
+  "type": "Organization",
+  "quote": "A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz",
+  "id": "andreessen-horowitz",
+  "how": "alias"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "finer-grained permissions",
+  "type": "Concept",
+  "quote": "move session-level auth toward finer-grained permissions once the protocol ships",
+  "id": "finer-grained-permissions",
+  "how": "new"
+ },
+ {
+  "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+  "kind": "evergreen",
+  "surface": "policy as code",
+  "type": "Concept",
+  "quote": "OPA policy as code",
+  "id": "policy-as-code",
+  "how": "alias"
+ },
+ {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
   "kind": "evergreen",
   "surface": "vendor refresh",
@@ -11985,7 +12093,7 @@
   "type": "Concept",
   "quote": "Debugging skill survives validation only through the observed process, not the fix.",
   "id": "debugging-skill",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
@@ -12012,7 +12120,7 @@
   "type": "Metric",
   "quote": "supervised fine-tuning lifts final-answer accuracy while information gain drops by about 39%",
   "id": "final-answer-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
@@ -12021,7 +12129,7 @@
   "type": "Metric",
   "quote": "supervised fine-tuning lifts final-answer accuracy while information gain drops by about 39%",
   "id": "information-gain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
@@ -12030,7 +12138,7 @@
   "type": "Method",
   "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
   "id": "agentic-evidence-collecting-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
@@ -12039,7 +12147,7 @@
   "type": "Method",
   "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
   "id": "surface-llm-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
@@ -12048,7 +12156,7 @@
   "type": "Metric",
   "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
   "id": "judge-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
@@ -12057,7 +12165,7 @@
   "type": "Concept",
   "quote": "That is exactly what a final-score quiz does to a degraded debugger: it reports competence the learner no longer has.",
   "id": "final-score-quiz",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
@@ -24201,6 +24309,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "MCP, introduced in November 2024, is an open protocol that lets systems provide context to AI models",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "LSP",
+  "type": "Tool",
+  "quote": "MCP is an agent-centric version of LSP: client-server protocols with pluggable servers",
+  "id": "lsp",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "Yoko Li",
+  "type": "Person",
+  "quote": "Yoko Li at Andreessen Horowitz lays out where Model Context Protocol (MCP) stands",
+  "id": "yoko-li",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "Andreessen Horowitz",
+  "type": "Organization",
+  "quote": "Yoko Li at Andreessen Horowitz lays out where Model Context Protocol (MCP) stands",
+  "id": "andreessen-horowitz",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Based on Anthropic's talk at the AI engineer conference last month",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "Smithery",
+  "type": "Tool",
+  "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools make it easier for developers to discover, share, and contribute new MCP servers",
+  "id": "smithery",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "OpenTools",
+  "type": "Tool",
+  "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools make it easier for developers to discover, share, and contribute new MCP servers",
+  "id": "opentools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "npm",
+  "type": "Tool",
+  "quote": "much like how npm transformed package management for JavaScript",
+  "id": "npm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "RapidAPI",
+  "type": "Tool",
+  "quote": "or how RapidAPI expanded API discovery",
+  "id": "rapidapi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "MCP server registry and discovery protocol",
+  "type": "Concept",
+  "quote": "a MCP server registry and discovery protocol is coming",
+  "id": "mcp-server-registry-and-discovery-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+  "kind": "source-note",
+  "surface": "gateway",
+  "type": "Concept",
+  "quote": "A gateway would serve as the centralized layer for authentication, authorization, traffic management, and tool selection",
+  "id": "gateway",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
   "kind": "source-note",
   "surface": "A green exit code is not evidence that the work happened",
@@ -34386,7 +34593,7 @@
   "type": "Concept",
   "quote": "the standard metric and the learner's own confidence have both been compromised",
   "id": "standard-metric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
@@ -34422,7 +34629,7 @@
   "type": "Method",
   "quote": "agentic judges that collect evidence cut judge error a hundredfold",
   "id": "agentic-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
@@ -34440,7 +34647,7 @@
   "type": "Concept",
   "quote": "High-engagement patterns with active comprehension steps scored 65-86%",
   "id": "high-engagement-patterns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
@@ -34449,7 +34656,7 @@
   "type": "Concept",
   "quote": "low-engagement patterns scored 24-39%",
   "id": "low-engagement-patterns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
@@ -34458,7 +34665,7 @@
   "type": "Concept",
   "quote": "attribution ambiguity, fluency illusion, cognitive outsourcing, and pipeline opacity multiply",
   "id": "fluency-illusion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
@@ -34467,7 +34674,7 @@
   "type": "Concept",
   "quote": "attribution ambiguity, fluency illusion, cognitive outsourcing, and pipeline opacity multiply",
   "id": "cognitive-outsourcing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",

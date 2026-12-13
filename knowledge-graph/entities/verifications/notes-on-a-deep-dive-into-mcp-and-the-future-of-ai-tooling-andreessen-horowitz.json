@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1013,
+ "completion_tokens": 1171,
+ "reasoning_tokens": 944,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.6,
+ "completion_tokens_all": 1171,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "LSP",
+   "verdict": "supported",
+   "reason": "Quote sets LSP and MCP against each other with \"while\"."
+  },
+  {
+   "id": 1,
+   "source": "Smithery",
+   "relation": "uses",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "Smithery is named as a marketplace for MCP servers, not as using MCP."
+  },
+  {
+   "id": 2,
+   "source": "MCP server registry and discovery protocol",
+   "relation": "part_of",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "Quote mentions an MCP server registry/protocol but does not assert it is part of MCP."
+  },
+  {
+   "id": 3,
+   "source": "Yoko Li",
+   "relation": "part_of",
+   "target": "Andreessen Horowitz",
+   "verdict": "supported",
+   "reason": "Quote asserts Yoko Li is at Andreessen Horowitz."
+  },
+  {
+   "id": 4,
+   "source": "gateway",
+   "relation": "part_of",
+   "target": "MCP",
+   "verdict": "co_mention",
+   "reason": "Gateway is described as a layer for MCP adoption, not as part of MCP."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 898,
+ "completion_tokens": 248,
+ "reasoning_tokens": 145,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.5,
+ "completion_tokens_all": 248,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "static-catalog least-privilege gateway",
+   "relation": "depends_on",
+   "target": "registry",
+   "verdict": "supported",
+   "reason": "Quote says gateway \"waits on the registry\", i.e. depends on it."
+  },
+  {
+   "id": 1,
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "reactive assistance",
+   "verdict": "supported",
+   "reason": "Quote contrasts MCP (autonomous tool use) \"rather than reactive assistance\"."
+  }
+ ]
+}

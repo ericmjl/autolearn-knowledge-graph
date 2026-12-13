@@ -1,0 +1,115 @@
+{
+ "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bb7564e4bbf72f5c",
+ "extracted_at": "2026-12-13T04:21:46-05:00",
+ "prompt_tokens": 1495,
+ "completion_tokens": 4892,
+ "reasoning_tokens": 4072,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.6,
+ "completion_tokens_all": 4892,
+ "entities": [
+  {
+   "name": "static-catalog least-privilege gateway",
+   "type": "Concept",
+   "quote": "A static-catalog least-privilege gateway waits on the registry that is coming"
+  },
+  {
+   "name": "registry",
+   "type": "Tool",
+   "quote": "A static-catalog least-privilege gateway waits on the registry that is coming"
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "MCP, introduced in November 2024, is an LSP-style open protocol built for autonomous tool use rather than reactive assistance"
+  },
+  {
+   "name": "reactive assistance",
+   "type": "Concept",
+   "quote": "MCP, introduced in November 2024, is an LSP-style open protocol built for autonomous tool use rather than reactive assistance"
+  },
+  {
+   "name": "OPA",
+   "type": "Tool",
+   "quote": "schema validation, OPA policy as code, ephemeral runners in unique namespaces"
+  },
+  {
+   "name": "OAuth 2.1",
+   "type": "Tool",
+   "quote": "authorization stops at a session-wide OAuth 2.1 grant once authenticated"
+  },
+  {
+   "name": "Mintlify's mcpt",
+   "type": "Tool",
+   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging"
+  },
+  {
+   "name": "Smithery",
+   "type": "Tool",
+   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging"
+  },
+  {
+   "name": "OpenTools",
+   "type": "Tool",
+   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging"
+  },
+  {
+   "name": "Andreessen Horowitz",
+   "type": "Organization",
+   "quote": "A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz"
+  },
+  {
+   "name": "finer-grained permissions",
+   "type": "Concept",
+   "quote": "move session-level auth toward finer-grained permissions once the protocol ships"
+  },
+  {
+   "name": "policy as code",
+   "type": "Concept",
+   "quote": "OPA policy as code"
+  }
+ ],
+ "relations": [
+  {
+   "source": "static-catalog least-privilege gateway",
+   "relation": "depends_on",
+   "target": "registry",
+   "quote": "A static-catalog least-privilege gateway waits on the registry that is coming",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gateway \"waits on the registry\", i.e. depends on it."
+  },
+  {
+   "source": "MCP",
+   "relation": "contrasts_with",
+   "target": "reactive assistance",
+   "quote": "MCP, introduced in November 2024, is an LSP-style open protocol built for autonomous tool use rather than reactive assistance",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts MCP (autonomous tool use) \"rather than reactive assistance\"."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "OPA",
+    "relation": "part_of",
+    "target": "static-catalog least-privilege gateway",
+    "quote": "the enforcement side of the bargain lives in the gateway, not in the agent: schema validation, OPA policy as code, ephemeral runners in unique namespaces, and a structured denial instead of silent failure."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}
