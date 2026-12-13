@@ -1994,6 +1994,13 @@
   "publication": "alignment.anthropic.com",
   "date": "2026-03-23"
  },
+ "measuring-beyond-accuracy-saturation": {
+  "title": "Measuring Beyond Accuracy Saturation",
+  "url": "https://www.howardism.dev/articles/measuring-beyond-accuracy-saturation",
+  "authors": "Howard Tai",
+  "publication": "Howardism",
+  "date": "2026-07-16"
+ },
  "measuring-retrieval-quality-without-vanity-metrics": {
   "title": "Measuring Retrieval Quality Without Vanity Metrics",
   "url": "https://berktugberke.com/blogs/measuring-retrieval-quality-without-vanity-metrics",
