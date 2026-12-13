@@ -28594,6 +28594,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest.md"
+    },
+    {
+      "id": "raw-agent-observability-splunk-492f2a",
+      "type": "RawArticle",
+      "label": "Agent Observability | Splunk",
+      "title": "Agent Observability | Splunk",
+      "url": "https://galileo.ai/blog/evaluating-ai-agentic-systems",
+      "hash_sha256": "492f2aa298525690",
+      "fetched_at": "2026-12-13T21:02:09Z",
+      "fetch_status": "ok",
+      "domain": "galileo.ai",
+      "path": "raw/agent-observability-splunk-492f2a.md",
+      "created_at": "2026-12-13T21:16:02Z"
+    },
+    {
+      "id": "notes-on-agent-observability-splunk-492f2a",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Observability | Splunk",
+      "title": "Notes on: Agent Observability | Splunk",
+      "raw": "agent-observability-splunk-492f2a",
+      "url": "https://galileo.ai/blog/evaluating-ai-agentic-systems",
+      "created_at": "2026-12-13T21:03:33Z",
+      "updated_at": "2026-12-13T21:03:33Z",
+      "path": "source-notes/notes-on-agent-observability-splunk-492f2a.md"
+    },
+    {
+      "id": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "type": "EvergreenNote",
+      "label": "Cohort evals flip from change-triggered review to continuous coverage",
+      "title": "Cohort evals flip from change-triggered review to continuous coverage",
+      "slug": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "inputs": [
+        "notes-on-agent-observability-splunk-492f2a",
+        "test-scopes-mirror-eval-layers"
+      ],
+      "provenance_urls": [
+        "https://galileo.ai/blog/evaluating-ai-agentic-systems",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-13T21:12:11Z",
+      "updated_at": "2026-12-13T21:12:11Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cohort-evals-flip-from-change-triggered-review-to-continuous-coverage.md"
     }
   ],
   "edges": [
@@ -43132,6 +43179,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -43265,6 +43333,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
       "target": "raw-agent-observability-patterns-for-production-ai-agents-mlflow"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "raw-agent-observability-splunk-492f2a"
     },
     {
       "type": "SUMMARIZES",
@@ -47291,6 +47364,16 @@
       "target": "compaction-summaries-recycle-instructions-into-trusted-state",
       "why": "Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "target": "notes-on-agent-observability-splunk-492f2a"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "target": "test-scopes-mirror-eval-layers"
     },
     {
       "type": "SYNTHESIZES",
@@ -52736,22 +52819,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
-      "target": "tool-use",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "agent-behavior",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
       "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

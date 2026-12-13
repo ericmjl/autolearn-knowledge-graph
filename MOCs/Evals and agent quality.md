@@ -227,6 +227,7 @@
 - [[notes-on-milestone-based-agent-evaluation-snorkel-research|Milestone-Based Agent Evaluation | Snorkel Research]]
 - [[notes-on-optimizing-customer-support-agents-for-cost-and-quality|Optimizing Customer Support Agents for Cost and Quality]]
 - [[notes-on-ai-engineering-evals-regression-gates-in-ci|AI Engineering Evals: Regression Gates in CI]]
+- [[notes-on-agent-observability-splunk-492f2a|Agent Observability | Splunk]]
 
 ## Notes
 
@@ -475,6 +476,7 @@
 - [[milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals|Milestone credit must supplement binary task-success for long-horizon evals]]
 - [[joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes|Joint cost-accuracy wins come from a measured sprint of small changes]]
 - [[weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest|Weekly intake, monthly promotion, quarterly re-balance keep eval sets honest]]
+- [[cohort-evals-flip-from-change-triggered-review-to-continuous-coverage|Cohort evals flip from change-triggered review to continuous coverage]]
 
 ## Open questions
 
