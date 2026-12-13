@@ -28282,6 +28282,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict.md"
+    },
+    {
+      "id": "stability-index",
+      "type": "Concept",
+      "label": "Stability Index",
+      "created_at": "2026-12-13T15:19:44.263936Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+        "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+        "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+        "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+        "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+        "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+        "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+        "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest"
+      ]
+    },
+    {
+      "id": "raw-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "type": "RawArticle",
+      "label": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+      "title": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+      "url": "https://tianpan.co/blog/2026/04/19/eval-set-decay-benchmark-drift",
+      "hash_sha256": "eafdbab3a65494e4",
+      "fetched_at": "2026-12-13T15:03:54Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it.md",
+      "created_at": "2026-12-13T15:19:44Z"
+    },
+    {
+      "id": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "type": "SourceNote",
+      "label": "Notes on: Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+      "title": "Notes on: Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+      "raw": "eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "url": "https://tianpan.co/blog/2026/04/19/eval-set-decay-benchmark-drift",
+      "created_at": "2026-12-13T15:05:10Z",
+      "updated_at": "2026-12-13T15:05:10Z",
+      "path": "source-notes/notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it.md"
+    },
+    {
+      "id": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+      "type": "EvergreenNote",
+      "label": "A golden set detached from live traffic becomes a green lie",
+      "title": "A golden set detached from live traffic becomes a green lie",
+      "slug": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+      "inputs": [
+        "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+        "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026/04/19/eval-set-decay-benchmark-drift",
+        "https://openrouter.ai/blog/tutorials/building-a-golden-eval-dataset-from-production-traffic/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-13T15:16:19Z",
+      "updated_at": "2026-12-13T15:16:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-golden-set-detached-from-live-traffic-becomes-a-green-lie.md"
     }
   ],
   "edges": [
@@ -42589,6 +42654,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -43382,6 +43461,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability",
       "target": "raw-eval-overfitting-in-ai-agents-how-the-fix-and-retest-trap-kills-reliability"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "raw-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it"
     },
     {
       "type": "SUMMARIZES",
@@ -45228,6 +45312,16 @@
       "type": "SYNTHESIZES",
       "source": "a-frozen-human-anchor-e-process-separates-judge-drift-from-system-drift",
       "target": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+      "target": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+      "target": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases"
     },
     {
       "type": "SYNTHESIZES",
@@ -52093,15 +52187,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
-      "target": "coding-agents",
+      "source": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+      "target": "stability-index",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
-      "target": "tool-results",
+      "source": "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "target": "stability-index",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

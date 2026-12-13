@@ -223,6 +223,7 @@
 - [[notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges|Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges]]
 - [[notes-on-measuring-beyond-accuracy-saturation|Measuring Beyond Accuracy Saturation]]
 - [[notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation|Agent-as-a-Judge: A practical guide to agentic evaluation]]
+- [[notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it|Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co]]
 
 ## Notes
 
@@ -467,6 +468,7 @@
 - [[judge-scores-fail-through-two-channels-authorship-labels-and-output-style|Judge scores fail through two channels: authorship labels and output style]]
 - [[a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes|A saturated benchmark stays live when re-instrumented along non-accuracy axes]]
 - [[an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict|An agentic judge earns trust through held-out reviewed records, not its own verdict]]
+- [[a-golden-set-detached-from-live-traffic-becomes-a-green-lie|A golden set detached from live traffic becomes a green lie]]
 
 ## Open questions
 
