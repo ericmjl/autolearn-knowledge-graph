@@ -108,6 +108,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[catalog-pruning-is-necessary-but-retrieval-must-also-fail-loud|Catalog pruning is necessary, but retrieval must also fail loud]]
 - [[the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge|The hybrid weight lives in the query embedding, not in the judge]]
 - [[tool-selection-is-a-selectivity-problem-not-a-coverage-problem|Tool selection is a selectivity problem, not a coverage problem]]
+- [[role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy|Role-anchored debate over a shared evidence pool recovers omitted context under noisy retrieval]]
 
 ## See also
 

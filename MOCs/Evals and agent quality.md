@@ -217,6 +217,7 @@
 - [[notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026|Measuring AI Agent ROI: 12 Metrics That Actually Matter in 2026]]
 - [[notes-on-latent-reasoning-the-trace-you-stop-getting|Latent Reasoning & the Trace You Stop Getting]]
 - [[notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic|Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog]]
+- [[notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection|Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection]]
 
 ## Notes
 

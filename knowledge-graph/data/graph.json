@@ -27712,6 +27712,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/calibrated-simulator-drift-keeps-pass-rate-movement-attributable.md"
+    },
+    {
+      "id": "raw-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "type": "RawArticle",
+      "label": "Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection",
+      "title": "Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection",
+      "url": "https://arxiv.org/html/2604.19005",
+      "hash_sha256": "6e26b0a14c98432a",
+      "fetched_at": "2026-12-13T04:04:00Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection.md",
+      "created_at": "2026-12-13T04:19:07Z"
+    },
+    {
+      "id": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "type": "SourceNote",
+      "label": "Notes on: Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection",
+      "title": "Notes on: Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection",
+      "raw": "debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "url": "https://arxiv.org/html/2604.19005",
+      "created_at": "2026-12-13T04:04:55Z",
+      "updated_at": "2026-12-13T04:04:55Z",
+      "path": "source-notes/notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection.md"
+    },
+    {
+      "id": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+      "type": "EvergreenNote",
+      "label": "Role-anchored debate over a shared evidence pool recovers omitted context under noisy retrieval",
+      "title": "Role-anchored debate over a shared evidence pool recovers omitted context under noisy retrieval",
+      "slug": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+      "inputs": [
+        "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+        "multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.19005",
+        "https://arxiv.org/html/2611.04289v1",
+        "https://www.alphaxiv.org/abs/2504.13079",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-13T04:15:16Z",
+      "updated_at": "2026-12-13T04:15:16Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy.md"
     }
   ],
   "edges": [
@@ -41690,6 +41738,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-verification",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-aced-the-task-will-it-do-it-again",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -42328,6 +42453,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub",
       "target": "raw-dataset-freshness-monitoring-in-the-federal-regulatory-data-hub"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "target": "raw-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection"
     },
     {
       "type": "SUMMARIZES",
@@ -49391,6 +49521,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+      "target": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+      "target": "multi-agent-debate-amplifies-latent-hazards-unless-arbitration-anchors-on-evidence-first"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "rollout-model-diversity-beats-deeper-search-in-one-tree",
       "target": "notes-on-scaling-test-time-compute-for-llm-agents"
     },
@@ -51024,78 +51164,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
-      "target": "agents-fail",
+      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "target": "token-usage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
-      "target": "inference-cost",
+      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "target": "agent-reasoning",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
-      "target": "your-agent",
+      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agentic-verification",
-      "target": "your-agent",
+      "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+      "target": "token-usage",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-aced-the-task-will-it-do-it-again",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
-      "target": "costs-roughly",
+      "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
