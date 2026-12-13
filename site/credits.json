@@ -216,6 +216,13 @@
   "publication": "Blaxel",
   "date": "2026-06-30"
  },
+ "agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic": {
+  "title": "Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog",
+  "url": "https://opennash.com/blog/agent-simulation-testing-put-a-simulated-user-in-front-of/",
+  "authors": "OpenNash",
+  "publication": "OpenNash",
+  "date": "2026-08-29"
+ },
  "agent-swarm-cost-control-hierarchical-budgets-for-agents": {
   "title": "Agent Swarm Cost Control: Hierarchical Budgets for Agents",
   "url": "https://satgate.io/blog/agent-swarms-cost-governance",
