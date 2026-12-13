@@ -65,6 +65,7 @@
 - [[notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent|The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation]]
 - [[notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic|Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog]]
 - [[notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems|PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems]]
+- [[notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams|Specialize Roles, Mix Deployments: Pushing the Cost–Accuracy Frontier of LLM Agent Teams]]
 
 ## Notes
 
@@ -107,6 +108,7 @@
 - [[repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide|Repeated scenario passes expose intermittent trajectory failures that single checks hide]]
 - [[sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent|Sub-agent budgets carve from the parent's authority, not granted per agent]]
 - [[long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript|Long context blinds the classifier, so production measurement must chunk the transcript]]
+- [[role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier|Role assignment beats model choice in setting the cost-accuracy frontier]]
 
 ## Open questions
 

@@ -28397,6 +28397,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals.md"
+    },
+    {
+      "id": "raw-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "type": "RawArticle",
+      "label": "Specialize Roles, Mix Deployments: Pushing the Cost\u2013Accuracy Frontier of LLM Agent Teams",
+      "title": "Specialize Roles, Mix Deployments: Pushing the Cost\u2013Accuracy Frontier of LLM Agent Teams",
+      "url": "https://arxiv.org/html/2606.20629",
+      "hash_sha256": "5221b9d189c7b583",
+      "fetched_at": "2026-12-13T17:02:01Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams.md",
+      "created_at": "2026-12-13T17:13:08Z"
+    },
+    {
+      "id": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "type": "SourceNote",
+      "label": "Notes on: Specialize Roles, Mix Deployments: Pushing the Cost\u2013Accuracy Frontier of LLM Agent Teams",
+      "title": "Notes on: Specialize Roles, Mix Deployments: Pushing the Cost\u2013Accuracy Frontier of LLM Agent Teams",
+      "raw": "specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "url": "https://arxiv.org/html/2606.20629",
+      "created_at": "2026-12-13T17:02:47Z",
+      "updated_at": "2026-12-13T17:02:47Z",
+      "path": "source-notes/notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams.md"
+    },
+    {
+      "id": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "type": "EvergreenNote",
+      "label": "Role assignment beats model choice in setting the cost-accuracy frontier",
+      "title": "Role assignment beats model choice in setting the cost-accuracy frontier",
+      "slug": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "inputs": [
+        "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+        "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.20629",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://calltothink.com/blog/agent-benchmarks-ignore-cost/"
+      ],
+      "created_at": "2026-12-13T17:09:39Z",
+      "updated_at": "2026-12-13T17:09:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier.md"
     }
   ],
   "edges": [
@@ -42795,6 +42842,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44738,6 +44799,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-software-agent-wikipedia",
       "target": "raw-software-agent-wikipedia"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "raw-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams"
     },
     {
       "type": "SUMMARIZES",
@@ -50691,6 +50757,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "target": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "target": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "rollout-model-diversity-beats-deeper-search-in-one-tree",
       "target": "notes-on-scaling-test-time-compute-for-llm-agents"
     },
@@ -52334,15 +52410,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research",
-      "target": "agent-evaluation",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "lower-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research",
-      "target": "long-horizon-agents",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

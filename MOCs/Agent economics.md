@@ -54,6 +54,7 @@
 - [[compaction-earns-its-keep-when-drift-and-recovery-are-priced-in|Compaction earns its keep when drift and recovery are priced in]]
 - [[latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary|Latent reasoning removes the readable trace; controls move to the action boundary]]
 - [[compaction-pays-twice-inference-plus-cache-collapse|Compaction pays twice: inference plus cache collapse]]
+- [[role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier|Role assignment beats model choice in setting the cost-accuracy frontier]]
 
 ## Open questions
 
