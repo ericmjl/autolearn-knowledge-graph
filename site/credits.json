@@ -1910,6 +1910,13 @@
   "publication": "arXiv",
   "date": "2026-06-22"
  },
+ "long-horizon-task-reliability": {
+  "title": "Long-Horizon Task Reliability",
+  "url": "https://jatinbansal.com/ai-engineering/long-horizon-reliability/",
+  "authors": "Jatin Bansal",
+  "publication": "Jatin Bansal",
+  "date": "2026-05-19"
+ },
  "managing-context-compaction": {
   "title": "Managing Context & Compaction",
   "url": "https://docs.docker.com/ai/docker-agent/guides/compaction",
