@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1480,
+ "completion_tokens": 1104,
+ "reasoning_tokens": 697,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.1,
+ "completion_tokens_all": 1104,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Politician agent",
+   "relation": "part_of",
+   "target": "RADAR",
+   "verdict": "supported",
+   "reason": "Politician agent is introduced as a component of RADAR."
+  },
+  {
+   "id": 1,
+   "source": "Scientist agent",
+   "relation": "part_of",
+   "target": "RADAR",
+   "verdict": "supported",
+   "reason": "Scientist agent is introduced as a component of RADAR."
+  },
+  {
+   "id": 2,
+   "source": "Judge",
+   "relation": "part_of",
+   "target": "RADAR",
+   "verdict": "supported",
+   "reason": "Neutral Judge moderates RADAR's debate."
+  },
+  {
+   "id": 3,
+   "source": "RADAR",
+   "relation": "evaluated_on",
+   "target": "PolitiFact-Hidden",
+   "verdict": "supported",
+   "reason": "RADAR is reported across PolitiFact-Hidden."
+  },
+  {
+   "id": 4,
+   "source": "RADAR",
+   "relation": "evaluated_on",
+   "target": "AVeriTeC",
+   "verdict": "supported",
+   "reason": "RADAR is reported across AVeriTeC."
+  },
+  {
+   "id": 5,
+   "source": "RADAR",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "verdict": "supported",
+   "reason": "RADAR reaches 63.3 macro-F1."
+  },
+  {
+   "id": 6,
+   "source": "RADAR",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "RADAR reaches 77.7 accuracy."
+  },
+  {
+   "id": 7,
+   "source": "RADAR",
+   "relation": "improves_on",
+   "target": "FIRE",
+   "verdict": "supported",
+   "reason": "RADAR beats FIRE on all four classes."
+  },
+  {
+   "id": 8,
+   "source": "RADAR",
+   "relation": "improves_on",
+   "target": "D2D",
+   "verdict": "supported",
+   "reason": "RADAR beats D2D on all four classes."
+  },
+  {
+   "id": 9,
+   "source": "LLaMA3-8B-Instruct",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "LLaMA3-8B-Instruct is reported with accuracy values."
+  },
+  {
+   "id": 10,
+   "source": "LLaMA3-8B-Instruct",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "verdict": "supported",
+   "reason": "LLaMA3-8B-Instruct is reported with macro-F1 values."
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bec88bdf43979f52",
+ "extracted_at": "2026-12-12T23:22:23-05:00",
+ "prompt_tokens": 1979,
+ "completion_tokens": 5187,
+ "reasoning_tokens": 3653,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.2,
+ "completion_tokens_all": 5187,
+ "entities": [
+  {
+   "name": "RADAR",
+   "type": "Method",
+   "quote": "The authors introduce RADAR, a role-anchored multi-agent debate framework for omission-aware fact verification under realistic, noisy retrieval."
+  },
+  {
+   "name": "Politician agent",
+   "type": "Concept",
+   "quote": "A Politician agent frames the claim through public-interest and policy-communication considerations"
+  },
+  {
+   "name": "Scientist agent",
+   "type": "Concept",
+   "quote": "while a Scientist agent probes for missing, weak, or selectively presented context"
+  },
+  {
+   "name": "Judge",
+   "type": "Concept",
+   "quote": "moderated by a neutral Judge"
+  },
+  {
+   "name": "PolitiFact-Hidden",
+   "type": "Dataset",
+   "quote": "Across PolitiFact-Hidden and AVeriTeC, RADAR beats single-agent and multi-agent baselines"
+  },
+  {
+   "name": "AVeriTeC",
+   "type": "Dataset",
+   "quote": "Across PolitiFact-Hidden and AVeriTeC, RADAR beats single-agent and multi-agent baselines"
+  },
+  {
+   "name": "LLaMA3-8B-Instruct",
+   "type": "Tool",
+   "quote": "On LLaMA3-8B-Instruct this cut average token usage by about 15%"
+  },
+  {
+   "name": "macro-F1",
+   "type": "Metric",
+   "quote": "expertise-based pairing beats position-based pairing under noisy retrieval (62.3 vs 56.4 macro-F1)."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Under retrieved evidence RADAR multi-agent reaches 77.7 accuracy and 63.3 macro-F1"
+  },
+  {
+   "name": "FIRE",
+   "type": "Method",
+   "quote": "beating FIRE and D2D on all four classes"
+  },
+  {
+   "name": "D2D",
+   "type": "Method",
+   "quote": "beating FIRE and D2D on all four classes"
+  },
+  {
+   "name": "GPT-4o-mini",
+   "type": "Tool",
+   "quote": "GPT-4o-mini, LLaMA3-8B-Instruct, and Qwen2.5-7B-Instruct all show stable gains"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Politician agent",
+   "relation": "part_of",
+   "target": "RADAR",
+   "quote": "The authors introduce RADAR, a role-anchored multi-agent debate framework for omission-aware fact verification under realistic, noisy retrieval. A Politician agent and a Scientist agent debate adversarially over a shared retrieved evidence pool",
+   "verifier": "supported",
+   "verifier_reason": "Politician agent is introduced as a component of RADAR."
+  },
+  {
+   "source": "Scientist agent",
+   "relation": "part_of",
+   "target": "RADAR",
+   "quote": "The authors introduce RADAR, a role-anchored multi-agent debate framework for omission-aware fact verification under realistic, noisy retrieval. A Politician agent and a Scientist agent debate adversarially over a shared retrieved evidence pool",
+   "verifier": "supported",
+   "verifier_reason": "Scientist agent is introduced as a component of RADAR."
+  },
+  {
+   "source": "Judge",
+   "relation": "part_of",
+   "target": "RADAR",
+   "quote": "The authors introduce RADAR, a role-anchored multi-agent debate framework for omission-aware fact verification under realistic, noisy retrieval. A Politician agent and a Scientist agent debate adversarially over a shared retrieved evidence pool, moderated by a neutral Judge",
+   "verifier": "supported",
+   "verifier_reason": "Neutral Judge moderates RADAR's debate."
+  },
+  {
+   "source": "RADAR",
+   "relation": "evaluated_on",
+   "target": "PolitiFact-Hidden",
+   "quote": "Across PolitiFact-Hidden and AVeriTeC, RADAR beats single-agent and multi-agent baselines",
+   "verifier": "supported",
+   "verifier_reason": "RADAR is reported across PolitiFact-Hidden."
+  },
+  {
+   "source": "RADAR",
+   "relation": "evaluated_on",
+   "target": "AVeriTeC",
+   "quote": "Across PolitiFact-Hidden and AVeriTeC, RADAR beats single-agent and multi-agent baselines",
+   "verifier": "supported",
+   "verifier_reason": "RADAR is reported across AVeriTeC."
+  },
+  {
+   "source": "RADAR",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "quote": "Under retrieved evidence RADAR multi-agent reaches 77.7 accuracy and 63.3 macro-F1",
+   "verifier": "supported",
+   "verifier_reason": "RADAR reaches 63.3 macro-F1."
+  },
+  {
+   "source": "RADAR",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Under retrieved evidence RADAR multi-agent reaches 77.7 accuracy and 63.3 macro-F1",
+   "verifier": "supported",
+   "verifier_reason": "RADAR reaches 77.7 accuracy."
+  },
+  {
+   "source": "RADAR",
+   "relation": "improves_on",
+   "target": "FIRE",
+   "quote": "on AVeriTeC with only the output label set adapted, RADAR multi-agent reaches 77.8 accuracy and 57.7 macro-F1, beating FIRE and D2D on all four classes.",
+   "verifier": "supported",
+   "verifier_reason": "RADAR beats FIRE on all four classes."
+  },
+  {
+   "source": "RADAR",
+   "relation": "improves_on",
+   "target": "D2D",
+   "quote": "on AVeriTeC with only the output label set adapted, RADAR multi-agent reaches 77.8 accuracy and 57.7 macro-F1, beating FIRE and D2D on all four classes.",
+   "verifier": "supported",
+   "verifier_reason": "RADAR beats D2D on all four classes."
+  },
+  {
+   "source": "LLaMA3-8B-Instruct",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "On LLaMA3-8B-Instruct this cut average token usage by about 15% while roughly matching the fixed three-round variant (77.3 vs 77.2 accuracy, 63.2 vs 62.3 macro-F1).",
+   "verifier": "supported",
+   "verifier_reason": "LLaMA3-8B-Instruct is reported with accuracy values."
+  },
+  {
+   "source": "LLaMA3-8B-Instruct",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "quote": "On LLaMA3-8B-Instruct this cut average token usage by about 15% while roughly matching the fixed three-round variant (77.3 vs 77.2 accuracy, 63.2 vs 62.3 macro-F1).",
+   "verifier": "supported",
+   "verifier_reason": "LLaMA3-8B-Instruct is reported with macro-F1 values."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

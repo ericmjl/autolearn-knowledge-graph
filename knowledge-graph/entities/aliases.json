@@ -38602,6 +38602,108 @@
    "type": "Person",
    "aliases": [],
    "status": "auto"
+  },
+  "radar": {
+   "name": "RADAR",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "politician-agent": {
+   "name": "Politician agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scientist-agent": {
+   "name": "Scientist agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "politifact-hidden": {
+   "name": "PolitiFact-Hidden",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "averitec": {
+   "name": "AVeriTeC",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llama3-8b-instruct": {
+   "name": "LLaMA3-8B-Instruct",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fire": {
+   "name": "FIRE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "d2d": {
+   "name": "D2D",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role-anchored-debate": {
+   "name": "role-anchored debate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-evidence-pool": {
+   "name": "shared evidence pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pro-con-split": {
+   "name": "pro-con split",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "radar-paper": {
+   "name": "RADAR paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-threshold-stop-gate": {
+   "name": "dual-threshold stop gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expertise-pairing": {
+   "name": "expertise pairing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-pairing": {
+   "name": "position pairing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "top-3-retrieval": {
+   "name": "Top-3 retrieval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gold-evidence-recall": {
+   "name": "gold-evidence recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -56587,6 +56689,26 @@
    "string": 0.759,
    "cosine": 0.921,
    "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLaMA3-8B-Instruct",
+   "b": "Llama3.3-70B-Instruct",
+   "b_id": "llama3.3-70b-instruct",
+   "string": 0.872,
+   "cosine": 0.927,
+   "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Top-3 retrieval",
+   "b": "Tool Retrieval",
+   "b_id": "tool-retrieval",
+   "string": 0.828,
+   "cosine": 0.75,
+   "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

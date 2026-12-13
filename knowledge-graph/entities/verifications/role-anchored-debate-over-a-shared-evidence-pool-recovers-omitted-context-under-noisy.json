@@ -1,0 +1,110 @@
+{
+ "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1511,
+ "completion_tokens": 3194,
+ "reasoning_tokens": 2724,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 87.9,
+ "completion_tokens_all": 3194,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "shared evidence pool",
+   "relation": "part_of",
+   "target": "role-anchored debate",
+   "verdict": "co_mention",
+   "reason": "Pool is mentioned as the debate's setting, not a component."
+  },
+  {
+   "id": 1,
+   "source": "role-anchored debate",
+   "relation": "improves_on",
+   "target": "pro-con split",
+   "verdict": "supported",
+   "reason": "Quote contrasts recovery of omitted context vs pro-con limitation."
+  },
+  {
+   "id": 2,
+   "source": "RADAR paper",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "verdict": "co_mention",
+   "reason": "Macro-F1 is reported for the multi-agent version, not the paper itself."
+  },
+  {
+   "id": 3,
+   "source": "RADAR paper",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is reported for the multi-agent version, not the paper itself."
+  },
+  {
+   "id": 4,
+   "source": "dual-threshold stop gate",
+   "relation": "evaluated_on",
+   "target": "LLaMA3-8B-Instruct",
+   "verdict": "supported",
+   "reason": "Quote says the gate cuts token usage on LLaMA3-8B-Instruct."
+  },
+  {
+   "id": 5,
+   "source": "expertise pairing",
+   "relation": "improves_on",
+   "target": "position pairing",
+   "verdict": "supported",
+   "reason": "Quote says expertise pairing beats position pairing."
+  },
+  {
+   "id": 6,
+   "source": "expertise pairing",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "verdict": "supported",
+   "reason": "Quote scores expertise pairing with macro-F1."
+  },
+  {
+   "id": 7,
+   "source": "Top-3 retrieval",
+   "relation": "measured_by",
+   "target": "gold-evidence recall",
+   "verdict": "co_mention",
+   "reason": "Gold-evidence recall is a condition, not the scoring metric."
+  },
+  {
+   "id": 8,
+   "source": "Top-3 retrieval",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "verdict": "supported",
+   "reason": "Quote says Top-3 retrieval yields 54.0 macro-F1."
+  },
+  {
+   "id": 9,
+   "source": "role-anchored debate",
+   "relation": "uses",
+   "target": "shared evidence pool",
+   "verdict": "supported",
+   "reason": "Debate is explicitly over the shared evidence pool."
+  },
+  {
+   "id": 10,
+   "source": "role-anchored debate",
+   "relation": "contrasts_with",
+   "target": "pro-con split",
+   "verdict": "supported",
+   "reason": "Quote sets role-anchored debate against pro-con split."
+  },
+  {
+   "id": 11,
+   "source": "expertise pairing",
+   "relation": "contrasts_with",
+   "target": "position pairing",
+   "verdict": "supported",
+   "reason": "Quote sets expertise pairing against position pairing."
+  }
+ ]
+}

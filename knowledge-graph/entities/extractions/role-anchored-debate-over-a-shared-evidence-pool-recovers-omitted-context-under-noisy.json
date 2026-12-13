@@ -1,0 +1,187 @@
+{
+ "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "32b086418da1c5a2",
+ "extracted_at": "2026-12-12T23:23:12-05:00",
+ "prompt_tokens": 1720,
+ "completion_tokens": 6651,
+ "reasoning_tokens": 4969,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 207.2,
+ "completion_tokens_all": 6651,
+ "entities": [
+  {
+   "name": "role-anchored debate",
+   "type": "Concept",
+   "quote": "Role-anchored debate over a shared evidence pool is what recovers omitted context when retrieval is noisy."
+  },
+  {
+   "name": "shared evidence pool",
+   "type": "Concept",
+   "quote": "Role-anchored debate over a shared evidence pool is what recovers omitted context when retrieval is noisy."
+  },
+  {
+   "name": "pro-con split",
+   "type": "Concept",
+   "quote": "A pro-con split forces agents to argue for or against a position, and it cannot ask what is missing."
+  },
+  {
+   "name": "RADAR paper",
+   "type": "Paper",
+   "quote": "In the RADAR paper, both debaters reason over the same pool, so their conclusions diverge because of how they reason, not because of what they saw."
+  },
+  {
+   "name": "macro-F1",
+   "type": "Metric",
+   "quote": "Under retrieved evidence the multi-agent version reaches 77.7 accuracy and 63.3 macro-F1"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Under retrieved evidence the multi-agent version reaches 77.7 accuracy and 63.3 macro-F1"
+  },
+  {
+   "name": "dual-threshold stop gate",
+   "type": "Method",
+   "quote": "The dual-threshold stop gates the round count on stop margin and verdict confidence rather than on elapsed rounds, cutting average token usage by about 15% on LLaMA3-8B-Instruct without losing accuracy."
+  },
+  {
+   "name": "LLaMA3-8B-Instruct",
+   "type": "Tool",
+   "quote": "cutting average token usage by about 15% on LLaMA3-8B-Instruct without losing accuracy"
+  },
+  {
+   "name": "expertise pairing",
+   "type": "Method",
+   "quote": "Expertise pairing beats position pairing under noisy retrieval (62.3 vs 56.4 macro-F1)"
+  },
+  {
+   "name": "position pairing",
+   "type": "Method",
+   "quote": "Expertise pairing beats position pairing under noisy retrieval (62.3 vs 56.4 macro-F1)"
+  },
+  {
+   "name": "Top-3 retrieval",
+   "type": "Method",
+   "quote": "Top-3 retrieval at 11.5% gold-evidence recall yields 54.0 macro-F1 and 47.2 half-true F1"
+  },
+  {
+   "name": "gold-evidence recall",
+   "type": "Metric",
+   "quote": "Top-3 retrieval at 11.5% gold-evidence recall yields 54.0 macro-F1 and 47.2 half-true F1"
+  }
+ ],
+ "relations": [
+  {
+   "source": "role-anchored debate",
+   "relation": "improves_on",
+   "target": "pro-con split",
+   "quote": "Role-anchored debate over a shared evidence pool is what recovers omitted context when retrieval is noisy. A pro-con split forces agents to argue for or against a position, and it cannot ask what is missing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts recovery of omitted context vs pro-con limitation."
+  },
+  {
+   "source": "dual-threshold stop gate",
+   "relation": "evaluated_on",
+   "target": "LLaMA3-8B-Instruct",
+   "quote": "The dual-threshold stop gates the round count on stop margin and verdict confidence rather than on elapsed rounds, cutting average token usage by about 15% on LLaMA3-8B-Instruct without losing accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the gate cuts token usage on LLaMA3-8B-Instruct."
+  },
+  {
+   "source": "expertise pairing",
+   "relation": "improves_on",
+   "target": "position pairing",
+   "quote": "Expertise pairing beats position pairing under noisy retrieval (62.3 vs 56.4 macro-F1)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says expertise pairing beats position pairing."
+  },
+  {
+   "source": "expertise pairing",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "quote": "Expertise pairing beats position pairing under noisy retrieval (62.3 vs 56.4 macro-F1)",
+   "verifier": "supported",
+   "verifier_reason": "Quote scores expertise pairing with macro-F1."
+  },
+  {
+   "source": "Top-3 retrieval",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "quote": "Top-3 retrieval at 11.5% gold-evidence recall yields 54.0 macro-F1 and 47.2 half-true F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Top-3 retrieval yields 54.0 macro-F1."
+  },
+  {
+   "source": "role-anchored debate",
+   "relation": "uses",
+   "target": "shared evidence pool",
+   "quote": "Role-anchored debate over a shared evidence pool is what recovers omitted context when retrieval is noisy.",
+   "verifier": "supported",
+   "verifier_reason": "Debate is explicitly over the shared evidence pool.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "role-anchored debate",
+   "relation": "contrasts_with",
+   "target": "pro-con split",
+   "quote": "Role-anchored debate over a shared evidence pool is what recovers omitted context when retrieval is noisy. A pro-con split forces agents to argue for or against a position, and it cannot ask what is missing.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets role-anchored debate against pro-con split."
+  },
+  {
+   "source": "expertise pairing",
+   "relation": "contrasts_with",
+   "target": "position pairing",
+   "quote": "Expertise pairing beats position pairing under noisy retrieval (62.3 vs 56.4 macro-F1)",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets expertise pairing against position pairing."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "shared evidence pool",
+   "relation": "part_of",
+   "target": "role-anchored debate",
+   "quote": "Role-anchored debate over a shared evidence pool is what recovers omitted context when retrieval is noisy.",
+   "verifier": "co_mention",
+   "verifier_reason": "Pool is mentioned as the debate's setting, not a component."
+  },
+  {
+   "source": "RADAR paper",
+   "relation": "measured_by",
+   "target": "macro-F1",
+   "quote": "In the RADAR paper, both debaters reason over the same pool, so their conclusions diverge because of how they reason, not because of what they saw. Under retrieved evidence the multi-agent version reaches 77.7 accuracy and 63.3 macro-F1",
+   "verifier": "co_mention",
+   "verifier_reason": "Macro-F1 is reported for the multi-agent version, not the paper itself."
+  },
+  {
+   "source": "RADAR paper",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "In the RADAR paper, both debaters reason over the same pool, so their conclusions diverge because of how they reason, not because of what they saw. Under retrieved evidence the multi-agent version reaches 77.7 accuracy and 63.3 macro-F1",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is reported for the multi-agent version, not the paper itself."
+  },
+  {
+   "source": "Top-3 retrieval",
+   "relation": "measured_by",
+   "target": "gold-evidence recall",
+   "quote": "Top-3 retrieval at 11.5% gold-evidence recall yields 54.0 macro-F1 and 47.2 half-true F1",
+   "verifier": "co_mention",
+   "verifier_reason": "Gold-evidence recall is a condition, not the scoring metric."
+  }
+ ]
+}

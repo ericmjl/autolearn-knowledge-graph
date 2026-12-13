@@ -7332,7 +7332,7 @@
   "type": "Concept",
   "quote": "The mechanism is simulator drift.",
   "id": "simulator-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
@@ -7350,7 +7350,7 @@
   "type": "Organization",
   "quote": "In the OpenNash simulation source, the same metric survives only if the fixture is pinned",
   "id": "opennash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
@@ -7377,7 +7377,7 @@
   "type": "Concept",
   "quote": "a drop that tracks no agent commit is instrumentation failure, not a regression",
   "id": "instrumentation-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
@@ -7386,7 +7386,7 @@
   "type": "Concept",
   "quote": "a drop that tracks no agent commit is instrumentation failure, not a regression",
   "id": "regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
@@ -26826,7 +26826,7 @@
   "type": "Concept",
   "quote": "Multi-turn agents fail on trajectory, not on single responses.",
   "id": "single-responses",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
@@ -26835,7 +26835,7 @@
   "type": "Method",
   "quote": "A user simulator is an LLM (or scripted state machine for narrow cases) that plays the other side of the conversation according to a defined policy",
   "id": "user-simulator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
@@ -26853,7 +26853,7 @@
   "type": "Concept",
   "quote": "Grading asserts on final state, then layers judges.",
   "id": "final-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
@@ -26898,7 +26898,7 @@
   "type": "Person",
   "quote": "Hamel Husain and Shreya Shankar's methodology reads real transcripts",
   "id": "shreya-shankar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
@@ -36825,6 +36825,114 @@
   "type": "Paper",
   "quote": "Notes on: DAT: Dynamic Alpha Tuning for Hybrid Retrieval in Retrieval-Augmented Generation",
   "id": "dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "RADAR",
+  "type": "Method",
+  "quote": "The authors introduce RADAR, a role-anchored multi-agent debate framework for omission-aware fact verification under realistic, noisy retrieval.",
+  "id": "radar",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "Politician agent",
+  "type": "Concept",
+  "quote": "A Politician agent frames the claim through public-interest and policy-communication considerations",
+  "id": "politician-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "Scientist agent",
+  "type": "Concept",
+  "quote": "while a Scientist agent probes for missing, weak, or selectively presented context",
+  "id": "scientist-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "Judge",
+  "type": "Concept",
+  "quote": "moderated by a neutral Judge",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "PolitiFact-Hidden",
+  "type": "Dataset",
+  "quote": "Across PolitiFact-Hidden and AVeriTeC, RADAR beats single-agent and multi-agent baselines",
+  "id": "politifact-hidden",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "AVeriTeC",
+  "type": "Dataset",
+  "quote": "Across PolitiFact-Hidden and AVeriTeC, RADAR beats single-agent and multi-agent baselines",
+  "id": "averitec",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "LLaMA3-8B-Instruct",
+  "type": "Tool",
+  "quote": "On LLaMA3-8B-Instruct this cut average token usage by about 15%",
+  "id": "llama3-8b-instruct",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "macro-F1",
+  "type": "Metric",
+  "quote": "expertise-based pairing beats position-based pairing under noisy retrieval (62.3 vs 56.4 macro-F1).",
+  "id": "macro-f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Under retrieved evidence RADAR multi-agent reaches 77.7 accuracy and 63.3 macro-F1",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "FIRE",
+  "type": "Method",
+  "quote": "beating FIRE and D2D on all four classes",
+  "id": "fire",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "D2D",
+  "type": "Method",
+  "quote": "beating FIRE and D2D on all four classes",
+  "id": "d2d",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+  "kind": "source-note",
+  "surface": "GPT-4o-mini",
+  "type": "Tool",
+  "quote": "GPT-4o-mini, LLaMA3-8B-Instruct, and Qwen2.5-7B-Instruct all show stable gains",
+  "id": "gpt-4o-mini",
   "how": "alias"
  },
  {
@@ -82087,6 +82195,114 @@
   "quote": "the two joined on the same run turn debugging into a quality system",
   "id": "quality-system",
   "how": "alias"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "role-anchored debate",
+  "type": "Concept",
+  "quote": "Role-anchored debate over a shared evidence pool is what recovers omitted context when retrieval is noisy.",
+  "id": "role-anchored-debate",
+  "how": "new"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "shared evidence pool",
+  "type": "Concept",
+  "quote": "Role-anchored debate over a shared evidence pool is what recovers omitted context when retrieval is noisy.",
+  "id": "shared-evidence-pool",
+  "how": "new"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "pro-con split",
+  "type": "Concept",
+  "quote": "A pro-con split forces agents to argue for or against a position, and it cannot ask what is missing.",
+  "id": "pro-con-split",
+  "how": "new"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "RADAR paper",
+  "type": "Paper",
+  "quote": "In the RADAR paper, both debaters reason over the same pool, so their conclusions diverge because of how they reason, not because of what they saw.",
+  "id": "radar-paper",
+  "how": "new"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "macro-F1",
+  "type": "Metric",
+  "quote": "Under retrieved evidence the multi-agent version reaches 77.7 accuracy and 63.3 macro-F1",
+  "id": "macro-f1",
+  "how": "alias"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Under retrieved evidence the multi-agent version reaches 77.7 accuracy and 63.3 macro-F1",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "dual-threshold stop gate",
+  "type": "Method",
+  "quote": "The dual-threshold stop gates the round count on stop margin and verdict confidence rather than on elapsed rounds, cutting average token usage by about 15% on LLaMA3-8B-Instruct without losing accuracy.",
+  "id": "dual-threshold-stop-gate",
+  "how": "new"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "LLaMA3-8B-Instruct",
+  "type": "Tool",
+  "quote": "cutting average token usage by about 15% on LLaMA3-8B-Instruct without losing accuracy",
+  "id": "llama3-8b-instruct",
+  "how": "alias"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "expertise pairing",
+  "type": "Method",
+  "quote": "Expertise pairing beats position pairing under noisy retrieval (62.3 vs 56.4 macro-F1)",
+  "id": "expertise-pairing",
+  "how": "new"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "position pairing",
+  "type": "Method",
+  "quote": "Expertise pairing beats position pairing under noisy retrieval (62.3 vs 56.4 macro-F1)",
+  "id": "position-pairing",
+  "how": "new"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "Top-3 retrieval",
+  "type": "Method",
+  "quote": "Top-3 retrieval at 11.5% gold-evidence recall yields 54.0 macro-F1 and 47.2 half-true F1",
+  "id": "top-3-retrieval",
+  "how": "new"
+ },
+ {
+  "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+  "kind": "evergreen",
+  "surface": "gold-evidence recall",
+  "type": "Metric",
+  "quote": "Top-3 retrieval at 11.5% gold-evidence recall yields 54.0 macro-F1 and 47.2 half-true F1",
+  "id": "gold-evidence-recall",
+  "how": "new"
  },
  {
   "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",
