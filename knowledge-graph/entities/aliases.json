@@ -39195,6 +39195,78 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "averaged-baseline-gate": {
+   "name": "averaged baseline gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flaky-judge": {
+   "name": "flaky judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-vote-majority": {
+   "name": "five-vote majority",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "32-tricky-cases": {
+   "name": "32 tricky cases",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-evaluation-quality-gates-in-ci-cd-a-practical-guide": {
+   "name": "LLM Evaluation Quality Gates in CI/CD: A Practical Guide",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "average": {
+   "name": "Average",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "noisy-sample": {
+   "name": "noisy sample",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-comparison": {
+   "name": "baseline comparison",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "absolute-floor": {
+   "name": "absolute floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "required-status-check": {
+   "name": "required status check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "branch-protection": {
+   "name": "branch protection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "content-hash": {
+   "name": "content hash",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -57450,6 +57522,46 @@
    "string": 0.75,
    "cosine": 0.68,
    "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "flaky judge",
+   "b": "flaky judge scores",
+   "b_id": "flaky-judge-scores",
+   "string": 0.786,
+   "cosine": 0.882,
+   "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "five-vote majority",
+   "b": "5-vote majority",
+   "b_id": "5-vote-majority",
+   "string": 0.848,
+   "cosine": 0.959,
+   "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Average",
+   "b": "naive RAG",
+   "b_id": "naive-rag",
+   "string": 0.75,
+   "cosine": 0.549,
+   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "baseline comparison",
+   "b": "baseline decision",
+   "b_id": "baseline-decision",
+   "string": 0.778,
+   "cosine": 0.821,
+   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

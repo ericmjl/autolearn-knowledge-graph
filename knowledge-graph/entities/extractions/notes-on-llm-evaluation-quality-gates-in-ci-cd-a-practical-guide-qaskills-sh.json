@@ -1,0 +1,109 @@
+{
+ "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "aa94caf4cd8fe95c",
+ "extracted_at": "2026-12-13T06:22:16-05:00",
+ "prompt_tokens": 1756,
+ "completion_tokens": 4628,
+ "reasoning_tokens": 3964,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 110.4,
+ "completion_tokens_all": 4628,
+ "entities": [
+  {
+   "name": "LLM Evaluation Quality Gates in CI/CD: A Practical Guide",
+   "type": "Paper",
+   "quote": "Notes on: LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh"
+  },
+  {
+   "name": "QASkills.sh",
+   "type": "Organization",
+   "quote": "Notes on: LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh"
+  },
+  {
+   "name": "Average",
+   "type": "Method",
+   "quote": "Average three or more runs and gate on the mean."
+  },
+  {
+   "name": "mean",
+   "type": "Metric",
+   "quote": "Average three or more runs and gate on the mean."
+  },
+  {
+   "name": "standard deviation",
+   "type": "Metric",
+   "quote": "with a standard deviation of 0.04"
+  },
+  {
+   "name": "noisy sample",
+   "type": "Concept",
+   "quote": "A single run's LLM eval score is a noisy sample, not a fact."
+  },
+  {
+   "name": "baseline comparison",
+   "type": "Concept",
+   "quote": "Gate on a baseline comparison, not an absolute floor."
+  },
+  {
+   "name": "absolute floor",
+   "type": "Concept",
+   "quote": "Gate on a baseline comparison, not an absolute floor."
+  },
+  {
+   "name": "required status check",
+   "type": "Concept",
+   "quote": "Mark the eval job as a required status check."
+  },
+  {
+   "name": "branch protection",
+   "type": "Concept",
+   "quote": "Without a required status check in branch protection, a red job is only a warning and anyone can merge past it."
+  },
+  {
+   "name": "content hash",
+   "type": "Concept",
+   "quote": "cache judgments by content hash"
+  }
+ ],
+ "relations": [
+  {
+   "source": "baseline comparison",
+   "relation": "contrasts_with",
+   "target": "absolute floor",
+   "quote": "Gate on a baseline comparison, not an absolute floor.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts baseline comparison with absolute floor via \"not\"."
+  },
+  {
+   "source": "required status check",
+   "relation": "part_of",
+   "target": "branch protection",
+   "quote": "Without a required status check in branch protection, a red job is only a warning and anyone can merge past it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places required status check in branch protection, indicating component relation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Average",
+   "relation": "uses",
+   "target": "mean",
+   "quote": "Average three or more runs and gate on the mean.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions averaging runs and gating on the mean, but does not assert Average uses mean.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

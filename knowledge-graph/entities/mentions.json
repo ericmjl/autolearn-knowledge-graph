@@ -5337,6 +5337,105 @@
   "how": "alias"
  },
  {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "averaged baseline gate",
+  "type": "Concept",
+  "quote": "An averaged baseline gate keeps a flaky judge from flaking CI",
+  "id": "averaged-baseline-gate",
+  "how": "new"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "flaky judge",
+  "type": "Concept",
+  "quote": "An averaged baseline gate keeps a flaky judge from flaking CI",
+  "id": "flaky-judge",
+  "how": "new"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "self-agreement",
+  "type": "Metric",
+  "quote": "Self-agreement stays the primary gate: a five-vote majority lifts self-agreement from 92% to 99%",
+  "id": "self-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "five-vote majority",
+  "type": "Method",
+  "quote": "Self-agreement stays the primary gate: a five-vote majority lifts self-agreement from 92% to 99%",
+  "id": "five-vote-majority",
+  "how": "new"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "adaptive re-asking",
+  "type": "Method",
+  "quote": "adaptive re-asking reaches the same numbers with 177 fewer calls",
+  "id": "adaptive-re-asking",
+  "how": "alias"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "gpt-5.4-mini",
+  "type": "Tool",
+  "quote": "a 0.5 pass mark under gpt-5.4-mini lands in a 0.41 to 0.50 band on 32 tricky cases",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "gpt-5.4-nano",
+  "type": "Tool",
+  "quote": "while gpt-5.4-nano trips red 100% of the time and gpt-5.5 red 0%",
+  "id": "gpt-5-nano",
+  "how": "alias"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "gpt-5.5",
+  "type": "Tool",
+  "quote": "while gpt-5.4-nano trips red 100% of the time and gpt-5.5 red 0%",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "sentinel",
+  "type": "Tool",
+  "quote": "A sentinel re-checks a frozen, human-labeled anchor set on a schedule",
+  "id": "sentinel",
+  "how": "alias"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "anchor set",
+  "type": "Dataset",
+  "quote": "A sentinel re-checks a frozen, human-labeled anchor set on a schedule",
+  "id": "anchor-set",
+  "how": "alias"
+ },
+ {
+  "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+  "kind": "evergreen",
+  "surface": "32 tricky cases",
+  "type": "Dataset",
+  "quote": "a 0.5 pass mark under gpt-5.4-mini lands in a 0.41 to 0.50 band on 32 tricky cases",
+  "id": "32-tricky-cases",
+  "how": "new"
+ },
+ {
   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
   "kind": "evergreen",
   "surface": "allowlist",
@@ -9222,7 +9321,7 @@
   "type": "Concept",
   "quote": "The mechanism is prefix-cache reuse across turns.",
   "id": "prefix-cache-reuse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-pays-twice-inference-plus-cache-collapse",
@@ -9240,7 +9339,7 @@
   "type": "Metric",
   "quote": "c, the compression factor Tin(rk)/Tin(rk+1), differ across models",
   "id": "compression-factor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-pays-twice-inference-plus-cache-collapse",
@@ -9285,7 +9384,7 @@
   "type": "Method",
   "quote": "Compact at milestones (after a feature, before a context switch) rather than letting the automatic trigger fire mid-flow",
   "id": "compact-at-milestones",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-pays-twice-inference-plus-cache-collapse",
@@ -9294,7 +9393,7 @@
   "type": "Concept",
   "quote": "Compact at milestones (after a feature, before a context switch) rather than letting the automatic trigger fire mid-flow",
   "id": "automatic-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -27861,7 +27960,7 @@
   "type": "Paper",
   "quote": "Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy",
   "id": "agentic-coding-in-the-wild",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
@@ -27897,7 +27996,7 @@
   "type": "Concept",
   "quote": "the prefix cache is excellent within a turn and collapses across turn boundaries",
   "id": "prefix-cache",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
@@ -27915,7 +28014,7 @@
   "type": "Concept",
   "quote": "Tool failures multiply compute.",
   "id": "tool-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
@@ -27924,7 +28023,7 @@
   "type": "Concept",
   "quote": "Model switches are a cache nuke.",
   "id": "model-switches",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
@@ -27933,7 +28032,7 @@
   "type": "Tool",
   "quote": "run_command and run_build carry about 73% success rates.",
   "id": "run_command",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
@@ -27942,7 +28041,7 @@
   "type": "Tool",
   "quote": "run_command and run_build carry about 73% success rates.",
   "id": "run_build",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
@@ -52135,6 +52234,105 @@
   "quote": "thread-level outcomes that show whether complete conversations achieved their goals",
   "id": "thread-level-outcomes",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "LLM Evaluation Quality Gates in CI/CD: A Practical Guide",
+  "type": "Paper",
+  "quote": "Notes on: LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
+  "id": "llm-evaluation-quality-gates-in-ci-cd-a-practical-guide",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "QASkills.sh",
+  "type": "Organization",
+  "quote": "Notes on: LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
+  "id": "qaskills.sh",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Average",
+  "type": "Method",
+  "quote": "Average three or more runs and gate on the mean.",
+  "id": "average",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "mean",
+  "type": "Metric",
+  "quote": "Average three or more runs and gate on the mean.",
+  "id": "mean",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "standard deviation",
+  "type": "Metric",
+  "quote": "with a standard deviation of 0.04",
+  "id": "standard-deviation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "noisy sample",
+  "type": "Concept",
+  "quote": "A single run's LLM eval score is a noisy sample, not a fact.",
+  "id": "noisy-sample",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "baseline comparison",
+  "type": "Concept",
+  "quote": "Gate on a baseline comparison, not an absolute floor.",
+  "id": "baseline-comparison",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "absolute floor",
+  "type": "Concept",
+  "quote": "Gate on a baseline comparison, not an absolute floor.",
+  "id": "absolute-floor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "required status check",
+  "type": "Concept",
+  "quote": "Mark the eval job as a required status check.",
+  "id": "required-status-check",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "branch protection",
+  "type": "Concept",
+  "quote": "Without a required status check in branch protection, a red job is only a warning and anyone can merge past it.",
+  "id": "branch-protection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+  "kind": "source-note",
+  "surface": "content hash",
+  "type": "Concept",
+  "quote": "cache judgments by content hash",
+  "id": "content-hash",
+  "how": "new"
  },
  {
   "note": "notes-on-llm-judge-bias-and-reliability-learnixo",

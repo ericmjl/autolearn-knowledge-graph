@@ -1,0 +1,62 @@
+{
+ "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1092,
+ "completion_tokens": 1557,
+ "reasoning_tokens": 1316,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.9,
+ "completion_tokens_all": 1557,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "averaged baseline gate",
+   "relation": "improves_on",
+   "target": "flaky judge",
+   "verdict": "co_mention",
+   "reason": "Gate mitigates flaky judge; no outperformance asserted."
+  },
+  {
+   "id": 1,
+   "source": "five-vote majority",
+   "relation": "improves_on",
+   "target": "self-agreement",
+   "verdict": "supported",
+   "reason": "Quote says five-vote majority lifts self-agreement."
+  },
+  {
+   "id": 2,
+   "source": "adaptive re-asking",
+   "relation": "improves_on",
+   "target": "five-vote majority",
+   "verdict": "supported",
+   "reason": "Adaptive re-asking matches five-vote majority with fewer calls."
+  },
+  {
+   "id": 3,
+   "source": "gpt-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "32 tricky cases",
+   "verdict": "supported",
+   "reason": "gpt-5.4-mini result reported on 32 tricky cases."
+  },
+  {
+   "id": 4,
+   "source": "gpt-5.4-nano",
+   "relation": "contrasts_with",
+   "target": "gpt-5.5",
+   "verdict": "supported",
+   "reason": "gpt-5.4-nano and gpt-5.5 are set against each other."
+  },
+  {
+   "id": 5,
+   "source": "sentinel",
+   "relation": "uses",
+   "target": "anchor set",
+   "verdict": "supported",
+   "reason": "Sentinel re-checks the anchor set."
+  }
+ ]
+}

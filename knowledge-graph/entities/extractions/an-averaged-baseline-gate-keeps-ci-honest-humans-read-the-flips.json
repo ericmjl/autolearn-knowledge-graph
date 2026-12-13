@@ -1,0 +1,134 @@
+{
+ "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7e0862438969db53",
+ "extracted_at": "2026-12-13T06:22:28-05:00",
+ "prompt_tokens": 1646,
+ "completion_tokens": 6019,
+ "reasoning_tokens": 5006,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.0,
+ "completion_tokens_all": 6019,
+ "entities": [
+  {
+   "name": "averaged baseline gate",
+   "type": "Concept",
+   "quote": "An averaged baseline gate keeps a flaky judge from flaking CI"
+  },
+  {
+   "name": "flaky judge",
+   "type": "Concept",
+   "quote": "An averaged baseline gate keeps a flaky judge from flaking CI"
+  },
+  {
+   "name": "self-agreement",
+   "type": "Metric",
+   "quote": "Self-agreement stays the primary gate: a five-vote majority lifts self-agreement from 92% to 99%"
+  },
+  {
+   "name": "five-vote majority",
+   "type": "Method",
+   "quote": "Self-agreement stays the primary gate: a five-vote majority lifts self-agreement from 92% to 99%"
+  },
+  {
+   "name": "adaptive re-asking",
+   "type": "Method",
+   "quote": "adaptive re-asking reaches the same numbers with 177 fewer calls"
+  },
+  {
+   "name": "gpt-5.4-mini",
+   "type": "Tool",
+   "quote": "a 0.5 pass mark under gpt-5.4-mini lands in a 0.41 to 0.50 band on 32 tricky cases"
+  },
+  {
+   "name": "gpt-5.4-nano",
+   "type": "Tool",
+   "quote": "while gpt-5.4-nano trips red 100% of the time and gpt-5.5 red 0%"
+  },
+  {
+   "name": "gpt-5.5",
+   "type": "Tool",
+   "quote": "while gpt-5.4-nano trips red 100% of the time and gpt-5.5 red 0%"
+  },
+  {
+   "name": "sentinel",
+   "type": "Tool",
+   "quote": "A sentinel re-checks a frozen, human-labeled anchor set on a schedule"
+  },
+  {
+   "name": "anchor set",
+   "type": "Dataset",
+   "quote": "A sentinel re-checks a frozen, human-labeled anchor set on a schedule"
+  },
+  {
+   "name": "32 tricky cases",
+   "type": "Dataset",
+   "quote": "a 0.5 pass mark under gpt-5.4-mini lands in a 0.41 to 0.50 band on 32 tricky cases"
+  }
+ ],
+ "relations": [
+  {
+   "source": "five-vote majority",
+   "relation": "improves_on",
+   "target": "self-agreement",
+   "quote": "a five-vote majority lifts self-agreement from 92% to 99%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says five-vote majority lifts self-agreement."
+  },
+  {
+   "source": "adaptive re-asking",
+   "relation": "improves_on",
+   "target": "five-vote majority",
+   "quote": "a five-vote majority lifts self-agreement from 92% to 99%, and adaptive re-asking reaches the same numbers with 177 fewer calls",
+   "verifier": "supported",
+   "verifier_reason": "Adaptive re-asking matches five-vote majority with fewer calls."
+  },
+  {
+   "source": "gpt-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "32 tricky cases",
+   "quote": "a 0.5 pass mark under gpt-5.4-mini lands in a 0.41 to 0.50 band on 32 tricky cases",
+   "verifier": "supported",
+   "verifier_reason": "gpt-5.4-mini result reported on 32 tricky cases."
+  },
+  {
+   "source": "gpt-5.4-nano",
+   "relation": "contrasts_with",
+   "target": "gpt-5.5",
+   "quote": "while gpt-5.4-nano trips red 100% of the time and gpt-5.5 red 0%",
+   "verifier": "supported",
+   "verifier_reason": "gpt-5.4-nano and gpt-5.5 are set against each other."
+  },
+  {
+   "source": "sentinel",
+   "relation": "uses",
+   "target": "anchor set",
+   "quote": "A sentinel re-checks a frozen, human-labeled anchor set on a schedule",
+   "verifier": "supported",
+   "verifier_reason": "Sentinel re-checks the anchor set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "averaged baseline gate",
+   "relation": "improves_on",
+   "target": "flaky judge",
+   "quote": "An averaged baseline gate keeps a flaky judge from flaking CI",
+   "verifier": "co_mention",
+   "verifier_reason": "Gate mitigates flaky judge; no outperformance asserted."
+  }
+ ]
+}

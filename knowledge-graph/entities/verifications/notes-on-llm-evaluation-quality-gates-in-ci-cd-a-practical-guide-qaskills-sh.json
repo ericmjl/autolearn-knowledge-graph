@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 911,
+ "completion_tokens": 667,
+ "reasoning_tokens": 528,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 667,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Average",
+   "relation": "uses",
+   "target": "mean",
+   "verdict": "co_mention",
+   "reason": "Quote mentions averaging runs and gating on the mean, but does not assert Average uses mean."
+  },
+  {
+   "id": 1,
+   "source": "baseline comparison",
+   "relation": "contrasts_with",
+   "target": "absolute floor",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts baseline comparison with absolute floor via \"not\"."
+  },
+  {
+   "id": 2,
+   "source": "required status check",
+   "relation": "part_of",
+   "target": "branch protection",
+   "verdict": "supported",
+   "reason": "Quote places required status check in branch protection, indicating component relation."
+  }
+ ]
+}
