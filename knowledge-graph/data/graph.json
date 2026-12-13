@@ -28641,6 +28641,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cohort-evals-flip-from-change-triggered-review-to-continuous-coverage.md"
+    },
+    {
+      "id": "raw-detecting-quality-regressions",
+      "type": "RawArticle",
+      "label": "Detecting Quality Regressions",
+      "title": "Detecting Quality Regressions",
+      "url": "https://menuagentic.com/operations/evaluation-and-observability/quality-regression-detection/",
+      "hash_sha256": "515e3797cce2f442",
+      "fetched_at": "2026-12-13T22:02:24Z",
+      "fetch_status": "ok",
+      "domain": "menuagentic.com",
+      "path": "raw/detecting-quality-regressions.md",
+      "created_at": "2026-12-13T22:19:15Z"
+    },
+    {
+      "id": "notes-on-detecting-quality-regressions",
+      "type": "SourceNote",
+      "label": "Notes on: Detecting Quality Regressions",
+      "title": "Notes on: Detecting Quality Regressions",
+      "raw": "detecting-quality-regressions",
+      "url": "https://menuagentic.com/operations/evaluation-and-observability/quality-regression-detection/",
+      "created_at": "2026-12-13T22:03:58Z",
+      "updated_at": "2026-12-13T22:03:58Z",
+      "path": "source-notes/notes-on-detecting-quality-regressions.md"
+    },
+    {
+      "id": "the-shape-of-the-run-detects-regressions-before-any-judge-can",
+      "type": "EvergreenNote",
+      "label": "The shape of the run detects regressions before any judge can",
+      "title": "The shape of the run detects regressions before any judge can",
+      "slug": "the-shape-of-the-run-detects-regressions-before-any-judge-can",
+      "inputs": [
+        "notes-on-detecting-quality-regressions",
+        "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+      ],
+      "provenance_urls": [
+        "https://menuagentic.com/operations/evaluation-and-observability/quality-regression-detection/",
+        "https://qaskills.sh/blog/llm-eval-judge-model-drift-detection",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-13T22:15:28Z",
+      "updated_at": "2026-12-13T22:15:28Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/the-shape-of-the-run-detects-regressions-before-any-judge-can.md"
     }
   ],
   "edges": [
@@ -43200,6 +43258,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "agentic-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -43928,6 +44063,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests",
       "target": "raw-detecting-proxy-gaming-in-rl-and-llm-alignment-via-evaluator-stress-tests"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-detecting-quality-regressions",
+      "target": "raw-detecting-quality-regressions"
     },
     {
       "type": "SUMMARIZES",
@@ -52164,6 +52304,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "the-shape-of-the-run-detects-regressions-before-any-judge-can",
+      "target": "notes-on-detecting-quality-regressions"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "the-shape-of-the-run-detects-regressions-before-any-judge-can",
+      "target": "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "the-supervisor-pattern-buys-a-legible-interface-not-an-omniscient-record",
       "target": "notes-on-multi-agent-coordination-patterns-five-approaches-and-when-to-use-them-9e8c3a"
     },
@@ -52819,78 +52969,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "guardrails",
+      "source": "notes-on-detecting-quality-regressions",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "tool-calls",
+      "source": "notes-on-detecting-quality-regressions",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "agent-behavior",
+      "source": "the-shape-of-the-run-detects-regressions-before-any-judge-can",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "evaluation-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "agentic-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "agents-need",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "agent-observability",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
-      "target": "token-cost",
+      "source": "the-shape-of-the-run-detects-regressions-before-any-judge-can",
+      "target": "context-length",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
