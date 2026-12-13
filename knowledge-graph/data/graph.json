@@ -28444,6 +28444,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier.md"
+    },
+    {
+      "id": "raw-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "type": "RawArticle",
+      "label": "WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation",
+      "title": "WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation",
+      "url": "https://arxiv.org/html/2510.19205",
+      "hash_sha256": "cb75554cfa36519a",
+      "fetched_at": "2026-12-13T18:02:26Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation.md",
+      "created_at": "2026-12-13T18:17:36Z"
+    },
+    {
+      "id": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "type": "SourceNote",
+      "label": "Notes on: WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation",
+      "title": "Notes on: WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation",
+      "raw": "webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "url": "https://arxiv.org/html/2510.19205",
+      "created_at": "2026-12-13T18:03:36Z",
+      "updated_at": "2026-12-13T18:03:36Z",
+      "path": "source-notes/notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation.md"
+    },
+    {
+      "id": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "type": "EvergreenNote",
+      "label": "Graph-structured trajectory evaluation exposes what binary success hides",
+      "title": "Graph-structured trajectory evaluation exposes what binary success hides",
+      "slug": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "inputs": [
+        "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+        "production-trajectory-evaluation-stacks-deterministic-and-llm-judges"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2510.19205",
+        "https://cresta.com/blog/how-cresta-grades-its-agents-evaluators-in-an-llm-world",
+        "https://arxiv.org/html/2512.20798v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-13T18:14:03Z",
+      "updated_at": "2026-12-13T18:14:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/graph-structured-trajectory-evaluation-exposes-what-binary-success-hides.md"
     }
   ],
   "edges": [
@@ -42856,6 +42905,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "lower-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -45114,6 +45198,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-warm-sandbox-pool-openhands-docs",
       "target": "raw-warm-sandbox-pool-openhands-docs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "target": "raw-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation"
     },
     {
       "type": "SUMMARIZES",
@@ -48408,6 +48497,16 @@
       "target": "capability-evals-climb-regression-suites-hold-the-line",
       "why": "A builds on B\u2019s capability-to-regression lifecycle and adds a sharper graduation condition (discrimination/separation, not mean pass rate) plus operational layers.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges"
     },
     {
       "type": "SYNTHESIZES",
@@ -52410,36 +52509,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
-      "target": "lower-cost",
+      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "target": "agent-trajectories",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
-      "target": "routing",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "agent-runs",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
-      "target": "input-tokens",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "agent-behavior",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
-      "target": "input-tokens",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

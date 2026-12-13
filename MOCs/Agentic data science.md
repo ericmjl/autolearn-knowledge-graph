@@ -16,11 +16,13 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length|Classifier Context Rot: Monitor Performance Degrades with Context Length]]
 - [[notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection|Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection]]
 - [[notes-on-hallucination-detection-nli-self-consistency|Hallucination Detection: NLI, Self-Consistency]]
+- [[notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation|WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation]]
 
 ## Notes
 
 - [[final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument|Final task scores miss compaction harm; constraint preservation is the instrument]]
 - [[stored-reasoning-traces-are-secret-bearing-artifacts|Stored reasoning traces are secret-bearing artifacts]]
+- [[graph-structured-trajectory-evaluation-exposes-what-binary-success-hides|Graph-structured trajectory evaluation exposes what binary success hides]]
 
 ## Open questions
 

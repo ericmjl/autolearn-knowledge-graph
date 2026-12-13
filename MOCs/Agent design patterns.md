@@ -66,6 +66,7 @@
 - [[notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic|Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog]]
 - [[notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems|PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems]]
 - [[notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams|Specialize Roles, Mix Deployments: Pushing the Cost–Accuracy Frontier of LLM Agent Teams]]
+- [[notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation|WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation]]
 
 ## Notes
 
@@ -109,6 +110,7 @@
 - [[sub-agent-budgets-carve-from-the-parent-s-authority-not-granted-per-agent|Sub-agent budgets carve from the parent's authority, not granted per agent]]
 - [[long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript|Long context blinds the classifier, so production measurement must chunk the transcript]]
 - [[role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier|Role assignment beats model choice in setting the cost-accuracy frontier]]
+- [[graph-structured-trajectory-evaluation-exposes-what-binary-success-hides|Graph-structured trajectory evaluation exposes what binary success hides]]
 
 ## Open questions
 
