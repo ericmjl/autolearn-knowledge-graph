@@ -1,0 +1,112 @@
+{
+ "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7ec432e79d16e071",
+ "extracted_at": "2026-12-13T05:19:20-05:00",
+ "prompt_tokens": 1888,
+ "completion_tokens": 4006,
+ "reasoning_tokens": 3270,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 89.4,
+ "completion_tokens_all": 4006,
+ "entities": [
+  {
+   "name": "Agentic Coding in the Wild",
+   "type": "Paper",
+   "quote": "Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy"
+  },
+  {
+   "name": "GitHub Copilot",
+   "type": "Tool",
+   "quote": "drawn from a full week of GitHub Copilot telemetry in June 2026"
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy"
+  },
+  {
+   "name": "agentic loop",
+   "type": "Concept",
+   "quote": "It shows how the agentic loop behaves on the serving side"
+  },
+  {
+   "name": "prefix cache",
+   "type": "Concept",
+   "quote": "the prefix cache is excellent within a turn and collapses across turn boundaries"
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "Compaction is a hidden 22% tax that also destroys cache hits."
+  },
+  {
+   "name": "tool failures",
+   "type": "Concept",
+   "quote": "Tool failures multiply compute."
+  },
+  {
+   "name": "model switches",
+   "type": "Concept",
+   "quote": "Model switches are a cache nuke."
+  },
+  {
+   "name": "run_command",
+   "type": "Tool",
+   "quote": "run_command and run_build carry about 73% success rates."
+  },
+  {
+   "name": "run_build",
+   "type": "Tool",
+   "quote": "run_command and run_build carry about 73% success rates."
+  },
+  {
+   "name": "cache hit rate",
+   "type": "Metric",
+   "quote": "Within a turn, prefix cache hit rates are 45% on the first call"
+  },
+  {
+   "name": "success rate",
+   "type": "Metric",
+   "quote": "run_command and run_build carry about 73% success rates."
+  }
+ ],
+ "relations": [
+  {
+   "source": "prefix cache",
+   "relation": "measured_by",
+   "target": "cache hit rate",
+   "quote": "Within a turn, prefix cache hit rates are 45% on the first call, climb to 92-94% by the third call, and plateau there.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports prefix cache hit rates as the metric."
+  },
+  {
+   "source": "run_command",
+   "relation": "measured_by",
+   "target": "success rate",
+   "quote": "run_command and run_build carry about 73% success rates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states run_command carries about 73% success rate."
+  },
+  {
+   "source": "run_build",
+   "relation": "measured_by",
+   "target": "success rate",
+   "quote": "run_command and run_build carry about 73% success rates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states run_build carries about 73% success rate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

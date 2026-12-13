@@ -39135,6 +39135,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "prefix-cache-reuse": {
+   "name": "prefix-cache reuse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compression-factor": {
+   "name": "compression factor",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compact-at-milestones": {
+   "name": "compact at milestones",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automatic-trigger": {
+   "name": "automatic trigger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-coding-in-the-wild": {
+   "name": "Agentic Coding in the Wild",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefix-cache": {
+   "name": "prefix cache",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-failures": {
+   "name": "tool failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-switches": {
+   "name": "model switches",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run_command": {
+   "name": "run_command",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run_build": {
+   "name": "run_build",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -57340,6 +57400,56 @@
    "string": 0.812,
    "cosine": 0.768,
    "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compression factor",
+   "b": "compression ratio",
+   "b_id": "compression-ratio",
+   "string": 0.857,
+   "cosine": 0.822,
+   "note": "compaction-pays-twice-inference-plus-cache-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prefix cache",
+   "b": "prefix caching",
+   "b_id": "prefix-caching",
+   "string": 0.846,
+   "cosine": 0.9,
+   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool failures",
+   "b": "quiet tool failure",
+   "b_id": "quiet-tool-failure",
+   "string": 0.8,
+   "cosine": 0.811,
+   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model switches",
+   "b": "model size",
+   "b_id": "model-size",
+   "string": 0.783,
+   "cosine": 0.773,
+   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "run_build",
+   "b": "rebuild method",
+   "b_id": "rebuild-method",
+   "string": 0.75,
+   "cosine": 0.68,
+   "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

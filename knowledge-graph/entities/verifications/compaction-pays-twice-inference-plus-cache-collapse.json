@@ -1,0 +1,54 @@
+{
+ "note": "compaction-pays-twice-inference-plus-cache-collapse",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1203,
+ "completion_tokens": 595,
+ "reasoning_tokens": 389,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.9,
+ "completion_tokens_all": 595,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "compact at milestones",
+   "relation": "contrasts_with",
+   "target": "automatic trigger",
+   "verdict": "supported",
+   "reason": "Quote sets milestone compaction against automatic trigger firing mid-flow."
+  },
+  {
+   "id": 1,
+   "source": "GPT",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "verdict": "supported",
+   "reason": "Quote reports GPT's compression factor as 3.7x."
+  },
+  {
+   "id": 2,
+   "source": "Kimi",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "verdict": "supported",
+   "reason": "Quote reports Kimi's compression factor as 2.1x."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "verdict": "supported",
+   "reason": "Quote reports DeepSeek's compression factor as 1.8x."
+  },
+  {
+   "id": 4,
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "verdict": "supported",
+   "reason": "Quote reports Opus's median compression factor as 1.5x."
+  }
+ ]
+}

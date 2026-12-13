@@ -2850,7 +2850,7 @@
   "type": "Concept",
   "quote": "A static-catalog least-privilege gateway waits on the registry that is coming",
   "id": "static-catalog-least-privilege-gateway",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
@@ -2859,7 +2859,7 @@
   "type": "Tool",
   "quote": "A static-catalog least-privilege gateway waits on the registry that is coming",
   "id": "registry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
@@ -2877,7 +2877,7 @@
   "type": "Concept",
   "quote": "MCP, introduced in November 2024, is an LSP-style open protocol built for autonomous tool use rather than reactive assistance",
   "id": "reactive-assistance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
@@ -2904,7 +2904,7 @@
   "type": "Tool",
   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging",
   "id": "mintlify-s-mcpt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
@@ -2913,7 +2913,7 @@
   "type": "Tool",
   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging",
   "id": "smithery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
@@ -2922,7 +2922,7 @@
   "type": "Tool",
   "quote": "marketplaces like Mintlify's mcpt, Smithery, and OpenTools already emerging",
   "id": "opentools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
@@ -2940,7 +2940,7 @@
   "type": "Concept",
   "quote": "move session-level auth toward finer-grained permissions once the protocol ships",
   "id": "finer-grained-permissions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
@@ -9205,6 +9205,96 @@
   "quote": "in one Qwen3-4B benchmark it reported the lowest online latency",
   "id": "qwen3-4b",
   "how": "alias"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "Compaction pays twice: the summary inference itself, plus the cache invalidation it triggers.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "prefix-cache reuse",
+  "type": "Concept",
+  "quote": "The mechanism is prefix-cache reuse across turns.",
+  "id": "prefix-cache-reuse",
+  "how": "new"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "cache hit rate",
+  "type": "Metric",
+  "quote": "cuts post-compaction cache hit rates by a median of 66.1%",
+  "id": "cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "compression factor",
+  "type": "Metric",
+  "quote": "c, the compression factor Tin(rk)/Tin(rk+1), differ across models",
+  "id": "compression-factor",
+  "how": "new"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "GPT",
+  "type": "Tool",
+  "quote": "GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression",
+  "id": "gpt",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "Kimi",
+  "type": "Tool",
+  "quote": "GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression",
+  "id": "kimi",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "DeepSeek",
+  "type": "Tool",
+  "quote": "GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression",
+  "id": "deepseek",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "Opus",
+  "type": "Tool",
+  "quote": "GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression",
+  "id": "opus",
+  "how": "alias"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "compact at milestones",
+  "type": "Method",
+  "quote": "Compact at milestones (after a feature, before a context switch) rather than letting the automatic trigger fire mid-flow",
+  "id": "compact-at-milestones",
+  "how": "new"
+ },
+ {
+  "note": "compaction-pays-twice-inference-plus-cache-collapse",
+  "kind": "evergreen",
+  "surface": "automatic trigger",
+  "type": "Concept",
+  "quote": "Compact at milestones (after a feature, before a context switch) rather than letting the automatic trigger fire mid-flow",
+  "id": "automatic-trigger",
+  "how": "new"
  },
  {
   "note": "compaction-re-derives-state-at-every-window-boundary",
@@ -24324,7 +24414,7 @@
   "type": "Tool",
   "quote": "MCP is an agent-centric version of LSP: client-server protocols with pluggable servers",
   "id": "lsp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
@@ -24333,7 +24423,7 @@
   "type": "Person",
   "quote": "Yoko Li at Andreessen Horowitz lays out where Model Context Protocol (MCP) stands",
   "id": "yoko-li",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
@@ -24378,7 +24468,7 @@
   "type": "Tool",
   "quote": "much like how npm transformed package management for JavaScript",
   "id": "npm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
@@ -24387,7 +24477,7 @@
   "type": "Tool",
   "quote": "or how RapidAPI expanded API discovery",
   "id": "rapidapi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
@@ -24396,7 +24486,7 @@
   "type": "Concept",
   "quote": "a MCP server registry and discovery protocol is coming",
   "id": "mcp-server-registry-and-discovery-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
@@ -27762,6 +27852,114 @@
   "type": "Concept",
   "quote": "The risk concentrates in the lethal trifecta of sensitive data, untrusted content, and external communication.",
   "id": "external-communication",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "Agentic Coding in the Wild",
+  "type": "Paper",
+  "quote": "Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy",
+  "id": "agentic-coding-in-the-wild",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "GitHub Copilot",
+  "type": "Tool",
+  "quote": "drawn from a full week of GitHub Copilot telemetry in June 2026",
+  "id": "github-copilot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "Codex CLI",
+  "type": "Tool",
+  "quote": "What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy",
+  "id": "codex-cli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "agentic loop",
+  "type": "Concept",
+  "quote": "It shows how the agentic loop behaves on the serving side",
+  "id": "agentic-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "prefix cache",
+  "type": "Concept",
+  "quote": "the prefix cache is excellent within a turn and collapses across turn boundaries",
+  "id": "prefix-cache",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "Compaction is a hidden 22% tax that also destroys cache hits.",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "tool failures",
+  "type": "Concept",
+  "quote": "Tool failures multiply compute.",
+  "id": "tool-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "model switches",
+  "type": "Concept",
+  "quote": "Model switches are a cache nuke.",
+  "id": "model-switches",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "run_command",
+  "type": "Tool",
+  "quote": "run_command and run_build carry about 73% success rates.",
+  "id": "run_command",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "run_build",
+  "type": "Tool",
+  "quote": "run_command and run_build carry about 73% success rates.",
+  "id": "run_build",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "cache hit rate",
+  "type": "Metric",
+  "quote": "Within a turn, prefix cache hit rates are 45% on the first call",
+  "id": "cache-hit-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+  "kind": "source-note",
+  "surface": "success rate",
+  "type": "Metric",
+  "quote": "run_command and run_build carry about 73% success rates.",
+  "id": "success-rate",
   "how": "alias"
  },
  {

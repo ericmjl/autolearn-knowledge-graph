@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 935,
+ "completion_tokens": 429,
+ "reasoning_tokens": 309,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.9,
+ "completion_tokens_all": 429,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prefix cache",
+   "relation": "measured_by",
+   "target": "cache hit rate",
+   "verdict": "supported",
+   "reason": "Quote reports prefix cache hit rates as the metric."
+  },
+  {
+   "id": 1,
+   "source": "run_command",
+   "relation": "measured_by",
+   "target": "success rate",
+   "verdict": "supported",
+   "reason": "Quote states run_command carries about 73% success rate."
+  },
+  {
+   "id": 2,
+   "source": "run_build",
+   "relation": "measured_by",
+   "target": "success rate",
+   "verdict": "supported",
+   "reason": "Quote states run_build carries about 73% success rate."
+  }
+ ]
+}

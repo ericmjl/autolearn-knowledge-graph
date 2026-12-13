@@ -1,0 +1,129 @@
+{
+ "note": "compaction-pays-twice-inference-plus-cache-collapse",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4c80aa41ca84bd3c",
+ "extracted_at": "2026-12-13T05:19:36-05:00",
+ "prompt_tokens": 1589,
+ "completion_tokens": 5011,
+ "reasoning_tokens": 3900,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 105.1,
+ "completion_tokens_all": 5011,
+ "entities": [
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "Compaction pays twice: the summary inference itself, plus the cache invalidation it triggers."
+  },
+  {
+   "name": "prefix-cache reuse",
+   "type": "Concept",
+   "quote": "The mechanism is prefix-cache reuse across turns."
+  },
+  {
+   "name": "cache hit rate",
+   "type": "Metric",
+   "quote": "cuts post-compaction cache hit rates by a median of 66.1%"
+  },
+  {
+   "name": "compression factor",
+   "type": "Metric",
+   "quote": "c, the compression factor Tin(rk)/Tin(rk+1), differ across models"
+  },
+  {
+   "name": "GPT",
+   "type": "Tool",
+   "quote": "GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression"
+  },
+  {
+   "name": "Kimi",
+   "type": "Tool",
+   "quote": "GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression"
+  },
+  {
+   "name": "DeepSeek",
+   "type": "Tool",
+   "quote": "GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression"
+  },
+  {
+   "name": "compact at milestones",
+   "type": "Method",
+   "quote": "Compact at milestones (after a feature, before a context switch) rather than letting the automatic trigger fire mid-flow"
+  },
+  {
+   "name": "automatic trigger",
+   "type": "Concept",
+   "quote": "Compact at milestones (after a feature, before a context switch) rather than letting the automatic trigger fire mid-flow"
+  }
+ ],
+ "relations": [
+  {
+   "source": "compact at milestones",
+   "relation": "contrasts_with",
+   "target": "automatic trigger",
+   "quote": "Compact at milestones (after a feature, before a context switch) rather than letting the automatic trigger fire mid-flow",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets milestone compaction against automatic trigger firing mid-flow."
+  },
+  {
+   "source": "GPT",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "quote": "tau, the budget share in use at the first call, and c, the compression factor Tin(rk)/Tin(rk+1), differ across models (GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT's compression factor as 3.7x."
+  },
+  {
+   "source": "Kimi",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "quote": "tau, the budget share in use at the first call, and c, the compression factor Tin(rk)/Tin(rk+1), differ across models (GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Kimi's compression factor as 2.1x."
+  },
+  {
+   "source": "DeepSeek",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "quote": "tau, the budget share in use at the first call, and c, the compression factor Tin(rk)/Tin(rk+1), differ across models (GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DeepSeek's compression factor as 1.8x."
+  },
+  {
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "quote": "tau, the budget share in use at the first call, and c, the compression factor Tin(rk)/Tin(rk+1), differ across models (GPT 3.7x, Kimi 2.1x, DeepSeek 1.8x, Opus 1.5x median compression).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Opus's median compression factor as 1.5x."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "compaction",
+    "relation": "measured_by",
+    "target": "cache hit rate",
+    "quote": "cuts post-compaction cache hit rates by a median of 66.1%"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
