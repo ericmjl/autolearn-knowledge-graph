@@ -67,6 +67,7 @@
 - [[notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems|PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems]]
 - [[notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams|Specialize Roles, Mix Deployments: Pushing the Cost–Accuracy Frontier of LLM Agent Teams]]
 - [[notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation|WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation]]
+- [[notes-on-optimizing-customer-support-agents-for-cost-and-quality|Optimizing Customer Support Agents for Cost and Quality]]
 
 ## Notes
 
@@ -111,6 +112,7 @@
 - [[long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript|Long context blinds the classifier, so production measurement must chunk the transcript]]
 - [[role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier|Role assignment beats model choice in setting the cost-accuracy frontier]]
 - [[graph-structured-trajectory-evaluation-exposes-what-binary-success-hides|Graph-structured trajectory evaluation exposes what binary success hides]]
+- [[joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes|Joint cost-accuracy wins come from a measured sprint of small changes]]
 
 ## Open questions
 

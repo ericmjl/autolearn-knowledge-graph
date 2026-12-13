@@ -28493,6 +28493,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/graph-structured-trajectory-evaluation-exposes-what-binary-success-hides.md"
+    },
+    {
+      "id": "raw-optimizing-customer-support-agents-for-cost-and-quality",
+      "type": "RawArticle",
+      "label": "Optimizing Customer Support Agents for Cost and Quality",
+      "title": "Optimizing Customer Support Agents for Cost and Quality",
+      "url": "https://developers.openai.com/cookbook/examples/agent_optimization/optimizing_agents_for_cost_and_quality",
+      "hash_sha256": "1241b700c745f4ae",
+      "fetched_at": "2026-12-13T19:04:29Z",
+      "fetch_status": "ok",
+      "domain": "developers.openai.com",
+      "path": "raw/optimizing-customer-support-agents-for-cost-and-quality.md",
+      "created_at": "2026-12-13T19:21:05Z"
+    },
+    {
+      "id": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "type": "SourceNote",
+      "label": "Notes on: Optimizing Customer Support Agents for Cost and Quality",
+      "title": "Notes on: Optimizing Customer Support Agents for Cost and Quality",
+      "raw": "optimizing-customer-support-agents-for-cost-and-quality",
+      "url": "https://developers.openai.com/cookbook/examples/agent_optimization/optimizing_agents_for_cost_and_quality",
+      "created_at": "2026-12-13T19:06:09Z",
+      "updated_at": "2026-12-13T19:06:09Z",
+      "path": "source-notes/notes-on-optimizing-customer-support-agents-for-cost-and-quality.md"
+    },
+    {
+      "id": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "type": "EvergreenNote",
+      "label": "Joint cost-accuracy wins come from a measured sprint of small changes",
+      "title": "Joint cost-accuracy wins come from a measured sprint of small changes",
+      "slug": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "inputs": [
+        "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+        "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+        "cost-per-accepted-unit-not-per-token-is-the-number-to-manage"
+      ],
+      "provenance_urls": [
+        "https://developers.openai.com/cookbook/examples/agent_optimization/optimizing_agents_for_cost_and_quality",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://calltothink.com/blog/agent-benchmarks-ignore-cost/",
+        "https://www.paterhn.ai/impact-and-insights/a-token-is-not-a-unit-of-work",
+        "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap"
+      ],
+      "created_at": "2026-12-13T19:17:17Z",
+      "updated_at": "2026-12-13T19:17:17Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes.md"
     }
   ],
   "edges": [
@@ -42940,6 +42991,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44568,6 +44647,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-optimal-context-window-for-coding-agents-langwatch",
       "target": "raw-optimal-context-window-for-coding-agents-langwatch"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "raw-optimizing-customer-support-agents-for-cost-and-quality"
     },
     {
       "type": "SUMMARIZES",
@@ -49094,6 +49178,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "notes-on-optimizing-customer-support-agents-for-cost-and-quality"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "cost-per-accepted-unit-not-per-token-is-the-number-to-manage"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
       "target": "notes-on-your-llm-judge-has-a-length-bias-a-position-bias-and-a-format-bias-and-nobody-is-auditing"
     },
@@ -52509,29 +52608,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
-      "target": "agent-trajectories",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
-      "target": "agent-runs",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
-      "target": "agent-behavior",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "every-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
-      "target": "human-in-the-loop",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "joint-optimization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "agent-cannot",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
