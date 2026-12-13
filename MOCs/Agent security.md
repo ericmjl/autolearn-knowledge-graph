@@ -168,6 +168,7 @@
 - [[probes-read-the-reasoning-boundary-to-fire-before-the-tool-call|Probes read the reasoning boundary to fire before the tool call]]
 - [[construction-validity-does-not-guarantee-a-probe-fires-pre-action|Construction validity does not guarantee a probe fires pre-action]]
 - [[artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare|Artifact checks catch covert sabotage; prevention channels keep sabotage rare]]
+- [[a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming|A static-catalog least-privilege gateway waits on the registry that is coming]]
 
 ## Open questions
 

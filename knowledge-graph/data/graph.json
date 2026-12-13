@@ -27963,6 +27963,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/debugging-skill-survives-validation-only-through-observed-process-not-the-fix.md"
+    },
+    {
+      "id": "raw-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "type": "RawArticle",
+      "label": "A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz",
+      "title": "A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz",
+      "url": "https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/",
+      "hash_sha256": "75c9d602dee64233",
+      "fetched_at": "2026-12-13T09:05:09Z",
+      "fetch_status": "ok",
+      "domain": "a16z.com",
+      "path": "raw/a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz.md",
+      "created_at": "2026-12-13T09:19:40Z"
+    },
+    {
+      "id": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "type": "SourceNote",
+      "label": "Notes on: A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz",
+      "title": "Notes on: A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz",
+      "raw": "a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "url": "https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/",
+      "created_at": "2026-12-13T09:06:58Z",
+      "updated_at": "2026-12-13T09:06:58Z",
+      "path": "source-notes/notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz.md"
+    },
+    {
+      "id": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+      "type": "EvergreenNote",
+      "label": "A static-catalog least-privilege gateway waits on the registry that is coming",
+      "title": "A static-catalog least-privilege gateway waits on the registry that is coming",
+      "slug": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+      "inputs": [
+        "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+        "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path"
+      ],
+      "provenance_urls": [
+        "https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/",
+        "https://www.infoq.com/articles/building-ai-agent-gateway-mcp/",
+        "https://martinfowler.com/articles/agentic-ai-security.html",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-13T09:16:15Z",
+      "updated_at": "2026-12-13T09:16:15Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming.md"
     }
   ],
   "edges": [
@@ -42109,6 +42157,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+      "target": "skill-atrophy",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -42122,6 +42177,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
       "target": "raw-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "raw-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz"
     },
     {
       "type": "SUMMARIZES",
@@ -45077,6 +45137,16 @@
       "type": "SYNTHESIZES",
       "source": "a-standing-calibration-needs-a-weekly-transportability-audit",
       "target": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+      "target": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+      "target": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path"
     },
     {
       "type": "SYNTHESIZES",
@@ -51518,8 +51588,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
-      "target": "skill-atrophy",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "model-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "where-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
