@@ -1763,6 +1763,13 @@
   "publication": "The Testing Academy",
   "date": "2026-08-07"
  },
+ "llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh": {
+  "title": "LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
+  "url": "https://qaskills.sh/blog/llm-eval-rubric-design-interrater-agreement",
+  "authors": "Pramod Dutta, The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-08-08"
+ },
  "llm-evaluation-framework-trajectories-vs-outputs": {
   "title": "LLM Evaluation Framework: Trajectories vs. Outputs",
   "url": "https://www.langchain.com/articles/llm-evaluation-framework",
