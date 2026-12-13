@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-long-horizon-task-reliability",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1475,
+ "completion_tokens": 1051,
+ "reasoning_tokens": 694,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.2,
+ "completion_tokens_all": 1051,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Capability",
+   "relation": "contrasts_with",
+   "target": "Reliability",
+   "verdict": "supported",
+   "reason": "Quote sets capability and reliability against each other as distinct concepts."
+  },
+  {
+   "id": 1,
+   "source": "Capability",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "Quote defines capability via best-attempt pass@1, i.e. measured by pass@1."
+  },
+  {
+   "id": 2,
+   "source": "Context drift",
+   "relation": "part_of",
+   "target": "Four drift mechanisms",
+   "verdict": "supported",
+   "reason": "Quote lists context drift among four drift mechanisms."
+  },
+  {
+   "id": 3,
+   "source": "hallucination cascades",
+   "relation": "part_of",
+   "target": "Four drift mechanisms",
+   "verdict": "supported",
+   "reason": "Quote lists hallucination cascades among four drift mechanisms."
+  },
+  {
+   "id": 4,
+   "source": "goal drift",
+   "relation": "part_of",
+   "target": "Four drift mechanisms",
+   "verdict": "supported",
+   "reason": "Quote lists goal drift among four drift mechanisms."
+  },
+  {
+   "id": 5,
+   "source": "meltdown",
+   "relation": "part_of",
+   "target": "Four drift mechanisms",
+   "verdict": "supported",
+   "reason": "Quote lists meltdown among four drift mechanisms."
+  },
+  {
+   "id": 6,
+   "source": "meltdown",
+   "relation": "depends_on",
+   "target": "goal drift",
+   "verdict": "supported",
+   "reason": "Quote says goal drift sets up meltdown, implying meltdown depends on it."
+  },
+  {
+   "id": 7,
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "Temporal",
+   "verdict": "supported",
+   "reason": "Quote contrasts LangGraph checkpointing with Temporal/Restate durable execution."
+  },
+  {
+   "id": 8,
+   "source": "Claude Opus 4.5",
+   "relation": "evaluated_on",
+   "target": "METR Time Horizon 1.1",
+   "verdict": "supported",
+   "reason": "Quote places Claude Opus 4.5 at 320 minutes under METR Time Horizon 1.1."
+  }
+ ]
+}

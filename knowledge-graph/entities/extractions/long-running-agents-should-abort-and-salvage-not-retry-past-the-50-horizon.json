@@ -1,0 +1,127 @@
+{
+ "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "69418699dc18e518",
+ "extracted_at": "2026-12-13T02:15:18-05:00",
+ "prompt_tokens": 1575,
+ "completion_tokens": 4880,
+ "reasoning_tokens": 4071,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 104.9,
+ "completion_tokens_all": 4880,
+ "entities": [
+  {
+   "name": "drift regime",
+   "type": "Concept",
+   "quote": "once the drift regime is entered"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "pass@1 falls from 76.3% at short horizon to 52.1% at very-long"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "pass^k must be reported per bucket and per domain"
+  },
+  {
+   "name": "duration",
+   "type": "Metric",
+   "quote": "the run is measured on duration, not on a pass@1 number"
+  },
+  {
+   "name": "context drift",
+   "type": "Concept",
+   "quote": "context drift dilutes critical turns behind long histories"
+  },
+  {
+   "name": "hallucination cascades",
+   "type": "Concept",
+   "quote": "hallucination cascades turn a wrong fact into a corrupted premise"
+  },
+  {
+   "name": "goal drift",
+   "type": "Concept",
+   "quote": "goal drift re-reads the task as adjacent activities"
+  },
+  {
+   "name": "meltdown",
+   "type": "Concept",
+   "quote": "meltdown ends the coherent-but-wrong phase"
+  },
+  {
+   "name": "Temporal",
+   "type": "Tool",
+   "quote": "multi-side-effect nodes need a durable-execution engine such as Temporal beneath the agent loop"
+  },
+  {
+   "name": "abort-and-salvage",
+   "type": "Concept",
+   "quote": "abort-and-salvage the moment drift crosses threshold rather than retry the poisoned context"
+  },
+  {
+   "name": "checkpoint",
+   "type": "Concept",
+   "quote": "The response is a checkpoint plus an abort policy, not a bigger context window."
+  }
+ ],
+ "relations": [
+  {
+   "source": "meltdown",
+   "relation": "depends_on",
+   "target": "goal drift",
+   "quote": "goal drift sets up meltdown when the wrong action contradicts the world hard enough.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says goal drift sets up meltdown, implying meltdown depends on it."
+  },
+  {
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "duration",
+   "quote": "the run is measured on duration, not on a pass@1 number",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts duration with pass@1 as measurement basis."
+  },
+  {
+   "source": "abort-and-salvage",
+   "relation": "depends_on",
+   "target": "drift regime",
+   "quote": "Long-running agents should abort-and-salvage, not retry, once the drift regime is entered",
+   "verifier": "supported",
+   "verifier_reason": "Quote says abort-and-salvage is used once drift regime is entered."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "LangGraph",
+    "type": "Tool",
+    "quote": "LangGraph-style step checkpointing saves state between nodes but not inside them"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LangGraph",
+    "relation": "contrasts_with",
+    "target": "Temporal",
+    "quote": "LangGraph-style step checkpointing saves state between nodes but not inside them: a node doing 200 iterations that crashes at iteration 47 restarts at iteration 0, so multi-side-effect nodes need a durable-execution engine such as Temporal beneath the agent loop."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

@@ -22266,6 +22266,105 @@
   "how": "alias"
  },
  {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "drift regime",
+  "type": "Concept",
+  "quote": "once the drift regime is entered",
+  "id": "drift-regime",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "pass@1 falls from 76.3% at short horizon to 52.1% at very-long",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "pass^k must be reported per bucket and per domain",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "duration",
+  "type": "Metric",
+  "quote": "the run is measured on duration, not on a pass@1 number",
+  "id": "duration",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "context drift",
+  "type": "Concept",
+  "quote": "context drift dilutes critical turns behind long histories",
+  "id": "context-drift",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "hallucination cascades",
+  "type": "Concept",
+  "quote": "hallucination cascades turn a wrong fact into a corrupted premise",
+  "id": "hallucination-cascades",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "goal drift",
+  "type": "Concept",
+  "quote": "goal drift re-reads the task as adjacent activities",
+  "id": "goal-drift",
+  "how": "alias"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "meltdown",
+  "type": "Concept",
+  "quote": "meltdown ends the coherent-but-wrong phase",
+  "id": "meltdown",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "Temporal",
+  "type": "Tool",
+  "quote": "multi-side-effect nodes need a durable-execution engine such as Temporal beneath the agent loop",
+  "id": "temporal",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "abort-and-salvage",
+  "type": "Concept",
+  "quote": "abort-and-salvage the moment drift crosses threshold rather than retry the poisoned context",
+  "id": "abort-and-salvage",
+  "how": "new"
+ },
+ {
+  "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+  "kind": "evergreen",
+  "surface": "checkpoint",
+  "type": "Concept",
+  "quote": "The response is a checkpoint plus an abort policy, not a bigger context window.",
+  "id": "checkpoint",
+  "how": "alias"
+ },
+ {
   "note": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
   "kind": "evergreen",
   "surface": "re-represented tasks",
@@ -43143,7 +43242,7 @@
   "type": "Concept",
   "quote": "Notes on: Hallucination Detection: NLI, Self-Consistency",
   "id": "hallucination-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43152,7 +43251,7 @@
   "type": "Method",
   "quote": "Notes on: Hallucination Detection: NLI, Self-Consistency",
   "id": "nli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43170,7 +43269,7 @@
   "type": "Paper",
   "quote": "The Brenndoerfer source maps four families of hallucination detection",
   "id": "brenndoerfer-source",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43179,7 +43278,7 @@
   "type": "Method",
   "quote": "entailment-based scoring with SummaC-style sentence-max aggregation",
   "id": "entailment-based-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43188,7 +43287,7 @@
   "type": "Method",
   "quote": "knowledge base verification with FActScore-style retrieval hybrid",
   "id": "knowledge-base-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43197,7 +43296,7 @@
   "type": "Method",
   "quote": "self-consistency checks via SelfCheckGPT's independent sampling",
   "id": "self-consistency-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43206,7 +43305,7 @@
   "type": "Tool",
   "quote": "self-consistency checks via SelfCheckGPT's independent sampling",
   "id": "selfcheckgpt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43215,7 +43314,7 @@
   "type": "Concept",
   "quote": "learned detectors (FactCC, MiniCheck, TRUE) plus LLM-as-judge",
   "id": "learned-detectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43224,7 +43323,7 @@
   "type": "Tool",
   "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
   "id": "factcc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43233,7 +43332,7 @@
   "type": "Tool",
   "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
   "id": "minicheck",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43242,7 +43341,7 @@
   "type": "Tool",
   "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
   "id": "true",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43269,7 +43368,7 @@
   "type": "Method",
   "quote": "SummaC scores sentence-max then averages.",
   "id": "summac",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43278,7 +43377,7 @@
   "type": "Tool",
   "quote": "verified against structured databases like Wikidata",
   "id": "wikidata",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43287,7 +43386,7 @@
   "type": "Method",
   "quote": "FActScore instead retrieves Wikipedia passages and scores each atomic fact with NLI",
   "id": "factscore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43305,7 +43404,7 @@
   "type": "Tool",
   "quote": "FactCC trains a BERT classifier on synthetic perturbations",
   "id": "bert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43314,7 +43413,7 @@
   "type": "Metric",
   "quote": "(NLI, BERTScore, or n-gram overlap)",
   "id": "bertscore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43323,7 +43422,7 @@
   "type": "Concept",
   "quote": "Zero-reference detection is nearly impossible.",
   "id": "zero-reference-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43332,7 +43431,7 @@
   "type": "Concept",
   "quote": "automated detection is insufficient and human review remains necessary for high-stakes content",
   "id": "automated-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43350,7 +43449,7 @@
   "type": "Concept",
   "quote": "lightweight detection (n-gram consistency or a small NLI model)",
   "id": "lightweight-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43359,7 +43458,7 @@
   "type": "Method",
   "quote": "lightweight detection (n-gram consistency or a small NLI model)",
   "id": "n-gram-consistency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43368,7 +43467,7 @@
   "type": "Tool",
   "quote": "lightweight detection (n-gram consistency or a small NLI model)",
   "id": "small-nli-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43377,7 +43476,7 @@
   "type": "Concept",
   "quote": "expensive methods (FActScore, full KB verification)",
   "id": "expensive-methods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43386,7 +43485,7 @@
   "type": "Method",
   "quote": "expensive methods (FActScore, full KB verification)",
   "id": "full-kb-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-hallucination-detection-nli-self-consistency",
@@ -43395,7 +43494,7 @@
   "type": "Method",
   "quote": "detection becomes nearly impossible without full external verification",
   "id": "full-external-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-affects-cost-more-than-correctness",
@@ -52981,6 +53080,114 @@
   "quote": "Silent failure dominates.",
   "id": "silent-failure",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "Capability",
+  "type": "Concept",
+  "quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration.",
+  "id": "capability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "Reliability",
+  "type": "Metric",
+  "quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration.",
+  "id": "reliability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration.",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "Four drift mechanisms",
+  "type": "Concept",
+  "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+  "id": "four-drift-mechanisms",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "Context drift",
+  "type": "Concept",
+  "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+  "id": "context-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "hallucination cascades",
+  "type": "Concept",
+  "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+  "id": "hallucination-cascades",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "goal drift",
+  "type": "Concept",
+  "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+  "id": "goal-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "meltdown",
+  "type": "Concept",
+  "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+  "id": "meltdown",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "LangGraph",
+  "type": "Tool",
+  "quote": "Step-level (between-node) checkpointing in LangGraph saves graph state between nodes, but state inside a node is not saved: a node doing 200 iterations that crashes at iteration 47 re-runs from iteration 0. Durable-execution frameworks (Temporal, Restate) record every I/O operation into a durable event log and replay on crash, returning cached results, at the cost of more infrastructure and a constrained model (every side effect wrapped as an activity).",
+  "id": "langgraph",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "Temporal",
+  "type": "Tool",
+  "quote": "Step-level (between-node) checkpointing in LangGraph saves graph state between nodes, but state inside a node is not saved: a node doing 200 iterations that crashes at iteration 47 re-runs from iteration 0. Durable-execution frameworks (Temporal, Restate) record every I/O operation into a durable event log and replay on crash, returning cached results, at the cost of more infrastructure and a constrained model (every side effect wrapped as an activity).",
+  "id": "temporal",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.5",
+  "type": "Tool",
+  "quote": "As of METR Time Horizon 1.1 in January 2026, Claude Opus 4.5 sits at 320 minutes",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-long-horizon-task-reliability",
+  "kind": "source-note",
+  "surface": "METR Time Horizon 1.1",
+  "type": "Dataset",
+  "quote": "As of METR Time Horizon 1.1 in January 2026, Claude Opus 4.5 sits at 320 minutes",
+  "id": "metr-time-horizon-1.1",
+  "how": "new"
  },
  {
   "note": "notes-on-managing-context-compaction",
@@ -84129,7 +84336,7 @@
   "type": "Concept",
   "quote": "Self-consistency flags uncertainty-driven claims and stays blind to confidently encoded false beliefs",
   "id": "confidently-encoded-false-beliefs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
@@ -84138,7 +84345,7 @@
   "type": "Concept",
   "quote": "because its only reference is the model's own sampling variance",
   "id": "sampling-variance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
@@ -84192,7 +84399,7 @@
   "type": "Method",
   "quote": "token-level detection with NLI explanation beats sentence-level judging at production volume",
   "id": "sentence-level-judging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",

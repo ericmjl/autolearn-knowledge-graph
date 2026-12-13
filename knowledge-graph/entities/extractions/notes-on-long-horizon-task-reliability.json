@@ -1,0 +1,166 @@
+{
+ "note": "notes-on-long-horizon-task-reliability",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b24baa48730b89ed",
+ "extracted_at": "2026-12-13T02:19:30-05:00",
+ "prompt_tokens": 1803,
+ "completion_tokens": 9471,
+ "reasoning_tokens": 7528,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 354.0,
+ "completion_tokens_all": 21471,
+ "entities": [
+  {
+   "name": "Capability",
+   "type": "Concept",
+   "quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration."
+  },
+  {
+   "name": "Reliability",
+   "type": "Metric",
+   "quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration."
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration."
+  },
+  {
+   "name": "Four drift mechanisms",
+   "type": "Concept",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs."
+  },
+  {
+   "name": "Context drift",
+   "type": "Concept",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs."
+  },
+  {
+   "name": "hallucination cascades",
+   "type": "Concept",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs."
+  },
+  {
+   "name": "goal drift",
+   "type": "Concept",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs."
+  },
+  {
+   "name": "meltdown",
+   "type": "Concept",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs."
+  },
+  {
+   "name": "LangGraph",
+   "type": "Tool",
+   "quote": "Step-level (between-node) checkpointing in LangGraph saves graph state between nodes, but state inside a node is not saved: a node doing 200 iterations that crashes at iteration 47 re-runs from iteration 0. Durable-execution frameworks (Temporal, Restate) record every I/O operation into a durable event log and replay on crash, returning cached results, at the cost of more infrastructure and a constrained model (every side effect wrapped as an activity)."
+  },
+  {
+   "name": "Temporal",
+   "type": "Tool",
+   "quote": "Step-level (between-node) checkpointing in LangGraph saves graph state between nodes, but state inside a node is not saved: a node doing 200 iterations that crashes at iteration 47 re-runs from iteration 0. Durable-execution frameworks (Temporal, Restate) record every I/O operation into a durable event log and replay on crash, returning cached results, at the cost of more infrastructure and a constrained model (every side effect wrapped as an activity)."
+  },
+  {
+   "name": "Claude Opus 4.5",
+   "type": "Tool",
+   "quote": "As of METR Time Horizon 1.1 in January 2026, Claude Opus 4.5 sits at 320 minutes"
+  },
+  {
+   "name": "METR Time Horizon 1.1",
+   "type": "Dataset",
+   "quote": "As of METR Time Horizon 1.1 in January 2026, Claude Opus 4.5 sits at 320 minutes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Capability",
+   "relation": "contrasts_with",
+   "target": "Reliability",
+   "quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets capability and reliability against each other as distinct concepts."
+  },
+  {
+   "source": "Capability",
+   "relation": "measured_by",
+   "target": "pass@1",
+   "quote": "Capability is whether the model can do a task on its best attempt (pass@1); reliability is whether it can do the task consistently across attempts of varying duration.",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines capability via best-attempt pass@1, i.e. measured by pass@1."
+  },
+  {
+   "source": "Context drift",
+   "relation": "part_of",
+   "target": "Four drift mechanisms",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists context drift among four drift mechanisms."
+  },
+  {
+   "source": "hallucination cascades",
+   "relation": "part_of",
+   "target": "Four drift mechanisms",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists hallucination cascades among four drift mechanisms."
+  },
+  {
+   "source": "goal drift",
+   "relation": "part_of",
+   "target": "Four drift mechanisms",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists goal drift among four drift mechanisms."
+  },
+  {
+   "source": "meltdown",
+   "relation": "part_of",
+   "target": "Four drift mechanisms",
+   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists meltdown among four drift mechanisms."
+  },
+  {
+   "source": "meltdown",
+   "relation": "depends_on",
+   "target": "goal drift",
+   "quote": "goal drift sets up meltdown",
+   "verifier": "supported",
+   "verifier_reason": "Quote says goal drift sets up meltdown, implying meltdown depends on it."
+  },
+  {
+   "source": "LangGraph",
+   "relation": "contrasts_with",
+   "target": "Temporal",
+   "quote": "Step-level (between-node) checkpointing in LangGraph saves graph state between nodes, but state inside a node is not saved: a node doing 200 iterations that crashes at iteration 47 re-runs from iteration 0. Durable-execution frameworks (Temporal, Restate) record every I/O operation into a durable event log and replay on crash, returning cached results, at the cost of more infrastructure and a constrained model (every side effect wrapped as an activity).",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts LangGraph checkpointing with Temporal/Restate durable execution."
+  },
+  {
+   "source": "Claude Opus 4.5",
+   "relation": "evaluated_on",
+   "target": "METR Time Horizon 1.1",
+   "quote": "As of METR Time Horizon 1.1 in January 2026, Claude Opus 4.5 sits at 320 minutes",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Claude Opus 4.5 at 320 minutes under METR Time Horizon 1.1."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Reliability",
+   "from": "Concept",
+   "to": "Metric"
+  }
+ ],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

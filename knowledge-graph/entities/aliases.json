@@ -9160,7 +9160,8 @@
    "type": "Tool",
    "aliases": [
     "Claude-Opus-4.6",
-    "Claude Opus 4.6"
+    "Claude Opus 4.6",
+    "Claude Opus 4.5"
    ],
    "status": "auto"
   },
@@ -38930,6 +38931,60 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "drift-regime": {
+   "name": "drift regime",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "duration": {
+   "name": "duration",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-drift": {
+   "name": "context drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hallucination-cascades": {
+   "name": "hallucination cascades",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meltdown": {
+   "name": "meltdown",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "temporal": {
+   "name": "Temporal",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "abort-and-salvage": {
+   "name": "abort-and-salvage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-drift-mechanisms": {
+   "name": "Four drift mechanisms",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "metr-time-horizon-1.1": {
+   "name": "METR Time Horizon 1.1",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -57065,6 +57120,26 @@
    "string": 0.917,
    "cosine": 0.884,
    "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context drift",
+   "b": "Concept drift",
+   "b_id": "concept-drift",
+   "string": 0.846,
+   "cosine": 0.796,
+   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hallucination cascades",
+   "b": "hallucination",
+   "b_id": "hallucination",
+   "string": 0.765,
+   "cosine": 0.861,
+   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

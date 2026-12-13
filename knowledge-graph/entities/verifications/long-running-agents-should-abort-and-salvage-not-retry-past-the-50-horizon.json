@@ -1,0 +1,38 @@
+{
+ "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 925,
+ "completion_tokens": 492,
+ "reasoning_tokens": 363,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.1,
+ "completion_tokens_all": 492,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "meltdown",
+   "relation": "depends_on",
+   "target": "goal drift",
+   "verdict": "supported",
+   "reason": "Quote says goal drift sets up meltdown, implying meltdown depends on it."
+  },
+  {
+   "id": 1,
+   "source": "pass@1",
+   "relation": "contrasts_with",
+   "target": "duration",
+   "verdict": "supported",
+   "reason": "Quote contrasts duration with pass@1 as measurement basis."
+  },
+  {
+   "id": 2,
+   "source": "abort-and-salvage",
+   "relation": "depends_on",
+   "target": "drift regime",
+   "verdict": "supported",
+   "reason": "Quote says abort-and-salvage is used once drift regime is entered."
+  }
+ ]
+}
