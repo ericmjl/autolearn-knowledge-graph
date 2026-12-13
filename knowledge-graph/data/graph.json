@@ -28544,6 +28544,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes.md"
+    },
+    {
+      "id": "raw-ai-engineering-evals-regression-gates-in-ci",
+      "type": "RawArticle",
+      "label": "AI Engineering Evals: Regression Gates in CI",
+      "title": "AI Engineering Evals: Regression Gates in CI",
+      "url": "https://www.kunalganglani.com/blog/ai-engineering-evals-gates",
+      "hash_sha256": "23fc1e5cb00d8baa",
+      "fetched_at": "2026-12-13T20:02:02Z",
+      "fetch_status": "ok",
+      "domain": "www.kunalganglani.com",
+      "path": "raw/ai-engineering-evals-regression-gates-in-ci.md",
+      "created_at": "2026-12-13T20:13:23Z"
+    },
+    {
+      "id": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "type": "SourceNote",
+      "label": "Notes on: AI Engineering Evals: Regression Gates in CI",
+      "title": "Notes on: AI Engineering Evals: Regression Gates in CI",
+      "raw": "ai-engineering-evals-regression-gates-in-ci",
+      "url": "https://www.kunalganglani.com/blog/ai-engineering-evals-gates",
+      "created_at": "2026-12-13T20:02:44Z",
+      "updated_at": "2026-12-13T20:02:44Z",
+      "path": "source-notes/notes-on-ai-engineering-evals-regression-gates-in-ci.md"
+    },
+    {
+      "id": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+      "type": "EvergreenNote",
+      "label": "Weekly intake, monthly promotion, quarterly re-balance keep eval sets honest",
+      "title": "Weekly intake, monthly promotion, quarterly re-balance keep eval sets honest",
+      "slug": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+      "inputs": [
+        "notes-on-ai-engineering-evals-regression-gates-in-ci",
+        "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+      ],
+      "provenance_urls": [
+        "https://www.kunalganglani.com/blog/ai-engineering-evals-gates",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-13T20:10:14Z",
+      "updated_at": "2026-12-13T20:10:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest.md"
     }
   ],
   "edges": [
@@ -43019,6 +43069,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "joint-optimization",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -43287,6 +43400,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan",
       "target": "raw-ai-agents-that-matter-kapoor-stroebl-siegel-nadgir-narayanan"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "target": "raw-ai-engineering-evals-regression-gates-in-ci"
     },
     {
       "type": "SUMMARIZES",
@@ -52500,6 +52618,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+      "target": "notes-on-ai-engineering-evals-regression-gates-in-ci"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+      "target": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "well-crafted-tool-interfaces-rival-model-choice",
       "target": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org"
     },
@@ -52608,64 +52736,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
-      "target": "joint-optimization",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
       "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
-      "target": "agent-cannot",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

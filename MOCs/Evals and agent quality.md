@@ -226,6 +226,7 @@
 - [[notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it|Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co]]
 - [[notes-on-milestone-based-agent-evaluation-snorkel-research|Milestone-Based Agent Evaluation | Snorkel Research]]
 - [[notes-on-optimizing-customer-support-agents-for-cost-and-quality|Optimizing Customer Support Agents for Cost and Quality]]
+- [[notes-on-ai-engineering-evals-regression-gates-in-ci|AI Engineering Evals: Regression Gates in CI]]
 
 ## Notes
 
@@ -473,6 +474,7 @@
 - [[a-golden-set-detached-from-live-traffic-becomes-a-green-lie|A golden set detached from live traffic becomes a green lie]]
 - [[milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals|Milestone credit must supplement binary task-success for long-horizon evals]]
 - [[joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes|Joint cost-accuracy wins come from a measured sprint of small changes]]
+- [[weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest|Weekly intake, monthly promotion, quarterly re-balance keep eval sets honest]]
 
 ## Open questions
 

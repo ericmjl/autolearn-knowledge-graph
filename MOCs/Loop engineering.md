@@ -136,6 +136,7 @@
 - [[notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems|PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems]]
 - [[notes-on-long-horizon-task-reliability|Long-Horizon Task Reliability]]
 - [[notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex|Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy]]
+- [[notes-on-ai-engineering-evals-regression-gates-in-ci|AI Engineering Evals: Regression Gates in CI]]
 
 ## Notes
 
