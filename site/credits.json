@@ -1826,6 +1826,13 @@
   "publication": "LangChain",
   "date": "2026-04-08"
  },
+ "llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh": {
+  "title": "LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
+  "url": "https://qaskills.sh/blog/llm-evaluation-ci-cd-quality-gates",
+  "authors": "Pramod Dutta, The Testing Academy",
+  "publication": "The Testing Academy",
+  "date": "2026-07-07"
+ },
  "llm-judge-bias-and-reliability-learnixo": {
   "title": "LLM Judge Bias and Reliability | Learnixo",
   "url": "https://learnixo.io/blog/eval-judge-bias",
