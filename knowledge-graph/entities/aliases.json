@@ -13506,7 +13506,9 @@
   "human-corrections": {
    "name": "human corrections",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "human correction"
+   ],
    "status": "auto"
   },
   "traditional-ml-evaluations": {
@@ -38366,6 +38368,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "human-oversight": {
+   "name": "human oversight",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-motion-studies": {
+   "name": "time-motion studies",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "employee-estimates": {
+   "name": "employee estimates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "roi": {
+   "name": "ROI",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "technology": {
+   "name": "technology",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bcg": {
+   "name": "BCG",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deflection": {
+   "name": "deflection",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "review-time": {
+   "name": "Review time",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-line": {
+   "name": "cost line",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dashboard": {
+   "name": "dashboard",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "roi-loop": {
+   "name": "ROI loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "representative-tasks": {
+   "name": "representative tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -56151,6 +56225,76 @@
    "string": 0.8,
    "cosine": 0.74,
    "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human oversight",
+   "b": "agent oversight",
+   "b_id": "agent-oversight",
+   "string": 0.8,
+   "cosine": 0.791,
+   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deflection",
+   "b": "detection",
+   "b_id": "detection",
+   "string": 0.842,
+   "cosine": 0.71,
+   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Review time",
+   "b": "review",
+   "b_id": "review",
+   "string": 0.706,
+   "cosine": 0.885,
+   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost line",
+   "b": "cost ceilings",
+   "b_id": "cost-ceilings",
+   "string": 0.762,
+   "cosine": 0.716,
+   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dashboard",
+   "b": "drift dashboard",
+   "b_id": "drift-dashboard",
+   "string": 0.75,
+   "cosine": 0.804,
+   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ROI loop",
+   "b": "drift loop",
+   "b_id": "drift-loop",
+   "string": 0.778,
+   "cosine": 0.76,
+   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "representative tasks",
+   "b": "re-represented tasks",
+   "b_id": "re-represented-tasks",
+   "string": 0.789,
+   "cosine": 0.841,
+   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

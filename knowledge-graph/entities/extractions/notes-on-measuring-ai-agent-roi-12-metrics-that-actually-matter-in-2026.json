@@ -1,0 +1,120 @@
+{
+ "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9e1c9d8f077114c7",
+ "extracted_at": "2026-12-12T20:25:31-05:00",
+ "prompt_tokens": 1612,
+ "completion_tokens": 3844,
+ "reasoning_tokens": 3103,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 520.8,
+ "completion_tokens_all": 15844,
+ "entities": [
+  {
+   "name": "cost per successful task",
+   "type": "Concept",
+   "quote": "Cost per successful task must include human oversight, not just inference."
+  },
+  {
+   "name": "human oversight",
+   "type": "Concept",
+   "quote": "Cost per successful task must include human oversight, not just inference."
+  },
+  {
+   "name": "baselines",
+   "type": "Concept",
+   "quote": "Baselines must measure the same process with the same quality standards as post-deployment."
+  },
+  {
+   "name": "time-motion studies",
+   "type": "Method",
+   "quote": "Time savings should be measured by time-motion studies, not employee estimates."
+  },
+  {
+   "name": "employee estimates",
+   "type": "Concept",
+   "quote": "Time savings should be measured by time-motion studies, not employee estimates."
+  },
+  {
+   "name": "human correction",
+   "type": "Concept",
+   "quote": "Human correction must be factored into ROI."
+  },
+  {
+   "name": "ROI",
+   "type": "Concept",
+   "quote": "Human correction must be factored into ROI."
+  },
+  {
+   "name": "measurement discipline",
+   "type": "Concept",
+   "quote": "the gap between successful and struggling deployments is measurement discipline, not technology"
+  },
+  {
+   "name": "technology",
+   "type": "Concept",
+   "quote": "the gap between successful and struggling deployments is measurement discipline, not technology"
+  },
+  {
+   "name": "BCG",
+   "type": "Organization",
+   "quote": "BCG's 1,250-company distribution"
+  },
+  {
+   "name": "deflection",
+   "type": "Metric",
+   "quote": "immediate investigation when deflection drops from 85% to 75%"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Measuring accuracy reveals that 5-12% of agent outputs require human correction"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cost per successful task",
+   "relation": "depends_on",
+   "target": "human oversight",
+   "quote": "Cost per successful task must include human oversight, not just inference.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says cost per successful task must include human oversight."
+  },
+  {
+   "source": "time-motion studies",
+   "relation": "contrasts_with",
+   "target": "employee estimates",
+   "quote": "Time savings should be measured by time-motion studies, not employee estimates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts time-motion studies with employee estimates."
+  },
+  {
+   "source": "human correction",
+   "relation": "part_of",
+   "target": "ROI",
+   "quote": "Human correction must be factored into ROI.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says human correction must be factored into ROI."
+  },
+  {
+   "source": "measurement discipline",
+   "relation": "contrasts_with",
+   "target": "technology",
+   "quote": "the gap between successful and struggling deployments is measurement discipline, not technology",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts measurement discipline with technology."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

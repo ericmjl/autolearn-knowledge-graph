@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 944,
+ "completion_tokens": 473,
+ "reasoning_tokens": 322,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.7,
+ "completion_tokens_all": 473,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cost per successful task",
+   "relation": "depends_on",
+   "target": "human oversight",
+   "verdict": "supported",
+   "reason": "Quote says cost per successful task must include human oversight."
+  },
+  {
+   "id": 1,
+   "source": "time-motion studies",
+   "relation": "contrasts_with",
+   "target": "employee estimates",
+   "verdict": "supported",
+   "reason": "Quote contrasts time-motion studies with employee estimates."
+  },
+  {
+   "id": 2,
+   "source": "human correction",
+   "relation": "part_of",
+   "target": "ROI",
+   "verdict": "supported",
+   "reason": "Quote says human correction must be factored into ROI."
+  },
+  {
+   "id": 3,
+   "source": "measurement discipline",
+   "relation": "contrasts_with",
+   "target": "technology",
+   "verdict": "supported",
+   "reason": "Quote contrasts measurement discipline with technology."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1004,
+ "completion_tokens": 707,
+ "reasoning_tokens": 468,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.0,
+ "completion_tokens_all": 707,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Review time",
+   "relation": "part_of",
+   "target": "cost line",
+   "verdict": "supported",
+   "reason": "Quote says review time belongs inside the agent's cost line."
+  },
+  {
+   "id": 1,
+   "source": "Review time",
+   "relation": "uses",
+   "target": "dashboard",
+   "verdict": "co_mention",
+   "reason": "Review time sits on dashboard; location, not uses."
+  },
+  {
+   "id": 2,
+   "source": "Quarter Rule",
+   "relation": "part_of",
+   "target": "ROI loop",
+   "verdict": "supported",
+   "reason": "Quarter Rule is a flag inside the ROI loop."
+  },
+  {
+   "id": 3,
+   "source": "time-motion studies",
+   "relation": "contrasts_with",
+   "target": "employee estimates",
+   "verdict": "supported",
+   "reason": "Time savings come from time-motion studies rather than employee estimates."
+  },
+  {
+   "id": 4,
+   "source": "cost per successful task",
+   "relation": "part_of",
+   "target": "dashboard",
+   "verdict": "co_mention",
+   "reason": "Cost per successful task sits on dashboard; location, not part_of."
+  },
+  {
+   "id": 5,
+   "source": "baseline",
+   "relation": "depends_on",
+   "target": "representative tasks",
+   "verdict": "co_mention",
+   "reason": "Baselines run over representative tasks; no dependency asserted."
+  }
+ ]
+}

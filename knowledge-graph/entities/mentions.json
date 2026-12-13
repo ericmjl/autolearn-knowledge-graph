@@ -50172,7 +50172,7 @@
   "type": "Paper",
   "quote": "Notes on: LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
   "id": "llm-eval-rubric-design-interrater-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
@@ -50199,7 +50199,7 @@
   "type": "Metric",
   "quote": "Exact agreement and Cohen's kappa are computed per criterion",
   "id": "exact-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
@@ -50226,7 +50226,7 @@
   "type": "Concept",
   "quote": "run the release gate in CI with append-only ratings",
   "id": "append-only-ratings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
@@ -50271,7 +50271,7 @@
   "type": "Method",
   "quote": "calibrate raters on representative and borderline cases with independent scoring before discussion",
   "id": "independent-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -52494,6 +52494,114 @@
   "type": "Concept",
   "quote": "Context discipline runs as a workflow, not a one-time fix.",
   "id": "workflow-discipline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "cost per successful task",
+  "type": "Concept",
+  "quote": "Cost per successful task must include human oversight, not just inference.",
+  "id": "cost-per-successful-task",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "human oversight",
+  "type": "Concept",
+  "quote": "Cost per successful task must include human oversight, not just inference.",
+  "id": "human-oversight",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "baselines",
+  "type": "Concept",
+  "quote": "Baselines must measure the same process with the same quality standards as post-deployment.",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "time-motion studies",
+  "type": "Method",
+  "quote": "Time savings should be measured by time-motion studies, not employee estimates.",
+  "id": "time-motion-studies",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "employee estimates",
+  "type": "Concept",
+  "quote": "Time savings should be measured by time-motion studies, not employee estimates.",
+  "id": "employee-estimates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "human correction",
+  "type": "Concept",
+  "quote": "Human correction must be factored into ROI.",
+  "id": "human-corrections",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "ROI",
+  "type": "Concept",
+  "quote": "Human correction must be factored into ROI.",
+  "id": "roi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "measurement discipline",
+  "type": "Concept",
+  "quote": "the gap between successful and struggling deployments is measurement discipline, not technology",
+  "id": "measurement-discipline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "technology",
+  "type": "Concept",
+  "quote": "the gap between successful and struggling deployments is measurement discipline, not technology",
+  "id": "technology",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "BCG",
+  "type": "Organization",
+  "quote": "BCG's 1,250-company distribution",
+  "id": "bcg",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "deflection",
+  "type": "Metric",
+  "quote": "immediate investigation when deflection drops from 85% to 75%",
+  "id": "deflection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Measuring accuracy reveals that 5-12% of agent outputs require human correction",
+  "id": "accuracy",
   "how": "alias"
  },
  {
@@ -81189,6 +81297,96 @@
   "how": "alias"
  },
  {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "Review time",
+  "type": "Concept",
+  "quote": "Review time belongs inside the agent's cost line and on the dashboard",
+  "id": "review-time",
+  "how": "new"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "cost line",
+  "type": "Concept",
+  "quote": "Review time belongs inside the agent's cost line and on the dashboard",
+  "id": "cost-line",
+  "how": "new"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "dashboard",
+  "type": "Tool",
+  "quote": "Review time and cost per successful task sit on a daily or weekly dashboard",
+  "id": "dashboard",
+  "how": "new"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "Quarter Rule",
+  "type": "Concept",
+  "quote": "the Quarter Rule is a flag inside the ROI loop, not the loop itself",
+  "id": "quarter-rule",
+  "how": "alias"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "ROI loop",
+  "type": "Concept",
+  "quote": "the Quarter Rule is a flag inside the ROI loop, not the loop itself",
+  "id": "roi-loop",
+  "how": "new"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "time-motion studies",
+  "type": "Method",
+  "quote": "time savings come from time-motion studies rather than employee estimates",
+  "id": "time-motion-studies",
+  "how": "alias"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "employee estimates",
+  "type": "Concept",
+  "quote": "time savings come from time-motion studies rather than employee estimates",
+  "id": "employee-estimates",
+  "how": "alias"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "cost per successful task",
+  "type": "Metric",
+  "quote": "Review time and cost per successful task sit on a daily or weekly dashboard",
+  "id": "cost-per-successful-task",
+  "how": "alias"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "baseline",
+  "type": "Concept",
+  "quote": "baselines run at least four weeks over 10-15 representative tasks",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+  "kind": "evergreen",
+  "surface": "representative tasks",
+  "type": "Concept",
+  "quote": "baselines run at least four weeks over 10-15 representative tasks",
+  "id": "representative-tasks",
+  "how": "new"
+ },
+ {
   "note": "reward-hack-detection-benchmarks-change-the-number-you-trust",
   "kind": "evergreen",
   "surface": "TRACE",
@@ -81510,7 +81708,7 @@
   "type": "Method",
   "quote": "The mechanism that makes the gate a release instrument is calibration by measurement, not by meeting.",
   "id": "calibration-by-measurement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
@@ -81528,7 +81726,7 @@
   "type": "Method",
   "quote": "blinded holdout comparisons per criterion and slice",
   "id": "blinded-holdout-comparisons",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
@@ -81537,7 +81735,7 @@
   "type": "Method",
   "quote": "position-swap on a subset for pairwise evaluation",
   "id": "position-swap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
@@ -81573,7 +81771,7 @@
   "type": "Method",
   "quote": "fail-closed coverage checks per (case, criterion)",
   "id": "fail-closed-coverage-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
@@ -81582,7 +81780,7 @@
   "type": "Concept",
   "quote": "The workflow in the new source starts with a one-sentence decision contract that names what the score controls",
   "id": "decision-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",
