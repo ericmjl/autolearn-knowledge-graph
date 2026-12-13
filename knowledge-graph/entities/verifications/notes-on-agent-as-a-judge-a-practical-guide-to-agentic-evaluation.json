@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 929,
+ "completion_tokens": 262,
+ "reasoning_tokens": 142,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 5.9,
+ "completion_tokens_all": 262,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agent judge",
+   "relation": "contrasts_with",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote sets conventional LLM judge against agent judge as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "agent judge",
+   "relation": "improves_on",
+   "target": "LLM judge",
+   "verdict": "supported",
+   "reason": "Quote states agent judge outperformed compared LLM judges."
+  },
+  {
+   "id": 2,
+   "source": "coding agents",
+   "relation": "evaluated_on",
+   "target": "DevAI",
+   "verdict": "supported",
+   "reason": "Quote says coding agents were evaluated on DevAI benchmark."
+  }
+ ]
+}

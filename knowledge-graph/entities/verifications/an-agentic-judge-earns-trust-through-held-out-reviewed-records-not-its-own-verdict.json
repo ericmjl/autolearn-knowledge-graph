@@ -1,0 +1,54 @@
+{
+ "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1012,
+ "completion_tokens": 813,
+ "reasoning_tokens": 600,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.2,
+ "completion_tokens_all": 813,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "agentic judge",
+   "relation": "depends_on",
+   "target": "held-out reviewed records",
+   "verdict": "supported",
+   "reason": "Quote says the judge earns trust through held-out reviewed records."
+  },
+  {
+   "id": 1,
+   "source": "agentic evidence-collecting judges",
+   "relation": "improves_on",
+   "target": "surface LLM scoring",
+   "verdict": "supported",
+   "reason": "Quote says judges cut judge error a hundredfold over surface LLM scoring."
+  },
+  {
+   "id": 2,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "end-to-end failure recall",
+   "verdict": "supported",
+   "reason": "Quote states the judge shows 75% end-to-end failure recall."
+  },
+  {
+   "id": 3,
+   "source": "held-out reviewed examples",
+   "relation": "measured_by",
+   "target": "missed-failure recall",
+   "verdict": "co_mention",
+   "reason": "Quote mentions examples and missed-failure recall together, but does not say examples are measured by it."
+  },
+  {
+   "id": 4,
+   "source": "checkable sub-criteria",
+   "relation": "part_of",
+   "target": "debugging",
+   "verdict": "supported",
+   "reason": "Quote says debugging is decomposed into checkable sub-criteria."
+  }
+ ]
+}

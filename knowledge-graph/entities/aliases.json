@@ -39038,7 +39038,9 @@
   "agentic-judges": {
    "name": "agentic judges",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "agentic judge"
+   ],
    "status": "auto"
   },
   "high-engagement-patterns": {
@@ -39433,6 +39435,78 @@
   },
   "manual-ones": {
    "name": "manual ones",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-reviewed-records": {
+   "name": "held-out reviewed records",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-to-end-failure-recall": {
+   "name": "end-to-end failure recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-reviewed-examples": {
+   "name": "held-out reviewed examples",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "missed-failure-recall": {
+   "name": "missed-failure recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adversarial-copies": {
+   "name": "adversarial copies",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-error-resolution": {
+   "name": "independent error resolution",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "debugging": {
+   "name": "debugging",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "checkable-sub-criteria": {
+   "name": "checkable sub-criteria",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-judge": {
+   "name": "agent judge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coding-agents": {
+   "name": "coding agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "devai": {
+   "name": "DevAI",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-evaluation-baseline": {
+   "name": "human evaluation baseline",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -57801,6 +57875,56 @@
    "string": 0.8,
    "cosine": 0.696,
    "note": "notes-on-measuring-beyond-accuracy-saturation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out reviewed examples",
+   "b": "held-out reviewed records",
+   "b_id": "held-out-reviewed-records",
+   "string": 0.776,
+   "cosine": 0.889,
+   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adversarial copies",
+   "b": "adversarial review",
+   "b_id": "adversarial-review",
+   "string": 0.8,
+   "cosine": 0.809,
+   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "debugging",
+   "b": "Debugging skill",
+   "b_id": "debugging-skill",
+   "string": 0.75,
+   "cosine": 0.895,
+   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agent judge",
+   "b": "agentic judges",
+   "b_id": "agentic-judges",
+   "string": 0.917,
+   "cosine": 0.884,
+   "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "coding agents",
+   "b": "scoring pipeline",
+   "b_id": "scoring-pipeline",
+   "string": 0.769,
+   "cosine": 0.608,
+   "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

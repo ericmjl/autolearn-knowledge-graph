@@ -1,0 +1,144 @@
+{
+ "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3b93a2f83a6d560e",
+ "extracted_at": "2026-12-13T09:20:31-05:00",
+ "prompt_tokens": 1493,
+ "completion_tokens": 4002,
+ "reasoning_tokens": 2970,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 252.3,
+ "completion_tokens_all": 16002,
+ "entities": [
+  {
+   "name": "agentic judge",
+   "type": "Concept",
+   "quote": "An agentic judge earns trust through held-out reviewed records, not through the verdict it returns."
+  },
+  {
+   "name": "held-out reviewed records",
+   "type": "Concept",
+   "quote": "An agentic judge earns trust through held-out reviewed records, not through the verdict it returns."
+  },
+  {
+   "name": "agentic evidence-collecting judges",
+   "type": "Method",
+   "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring"
+  },
+  {
+   "name": "surface LLM scoring",
+   "type": "Method",
+   "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring"
+  },
+  {
+   "name": "judge error",
+   "type": "Metric",
+   "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring"
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall"
+  },
+  {
+   "name": "end-to-end failure recall",
+   "type": "Metric",
+   "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall"
+  },
+  {
+   "name": "held-out reviewed examples",
+   "type": "Concept",
+   "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies"
+  },
+  {
+   "name": "missed-failure recall",
+   "type": "Metric",
+   "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies"
+  },
+  {
+   "name": "adversarial copies",
+   "type": "Concept",
+   "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies"
+  },
+  {
+   "name": "reasoning trace",
+   "type": "Concept",
+   "quote": "instrument the reasoning trace, force independent error resolution under observation"
+  },
+  {
+   "name": "independent error resolution",
+   "type": "Method",
+   "quote": "instrument the reasoning trace, force independent error resolution under observation"
+  },
+  {
+   "name": "debugging",
+   "type": "Concept",
+   "quote": "decompose debugging into checkable sub-criteria"
+  },
+  {
+   "name": "checkable sub-criteria",
+   "type": "Concept",
+   "quote": "decompose debugging into checkable sub-criteria"
+  },
+  {
+   "name": "self-report",
+   "type": "Concept",
+   "quote": "A self-report passes as easily as a confident explanation, which is why the record has to be checked."
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic judge",
+   "relation": "depends_on",
+   "target": "held-out reviewed records",
+   "quote": "An agentic judge earns trust through held-out reviewed records, not through the verdict it returns.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the judge earns trust through held-out reviewed records."
+  },
+  {
+   "source": "agentic evidence-collecting judges",
+   "relation": "improves_on",
+   "target": "surface LLM scoring",
+   "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
+   "verifier": "supported",
+   "verifier_reason": "Quote says judges cut judge error a hundredfold over surface LLM scoring."
+  },
+  {
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "end-to-end failure recall",
+   "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the judge shows 75% end-to-end failure recall."
+  },
+  {
+   "source": "checkable sub-criteria",
+   "relation": "part_of",
+   "target": "debugging",
+   "quote": "decompose debugging into checkable sub-criteria",
+   "verifier": "supported",
+   "verifier_reason": "Quote says debugging is decomposed into checkable sub-criteria."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 15,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "held-out reviewed examples",
+   "relation": "measured_by",
+   "target": "missed-failure recall",
+   "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions examples and missed-failure recall together, but does not say examples are measured by it."
+  }
+ ]
+}

@@ -2445,7 +2445,7 @@
   "type": "Dataset",
   "quote": "the mechanism is measured on CORE-Bench Hard",
   "id": "core-bench-hard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
@@ -2490,7 +2490,7 @@
   "type": "Method",
   "quote": "direct fixes succeed 95.2% of the time against 67.8% for rewrites",
   "id": "direct-fixes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
@@ -2499,7 +2499,7 @@
   "type": "Method",
   "quote": "direct fixes succeed 95.2% of the time against 67.8% for rewrites",
   "id": "rewrites",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
@@ -2508,7 +2508,7 @@
   "type": "Concept",
   "quote": "the right move is to keep it and re-instrument it along non-accuracy axes rather than retire it for a harder successor",
   "id": "non-accuracy-axes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
@@ -2517,7 +2517,7 @@
   "type": "Concept",
   "quote": "the principled trigger for refresh is the loss of statistical separation",
   "id": "statistical-separation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
@@ -5415,6 +5415,141 @@
   "type": "Concept",
   "quote": "Anthropic also stopped running internal evaluations with live internet",
   "id": "live-internet",
+  "how": "alias"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "agentic judge",
+  "type": "Concept",
+  "quote": "An agentic judge earns trust through held-out reviewed records, not through the verdict it returns.",
+  "id": "agentic-judges",
+  "how": "alias"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "held-out reviewed records",
+  "type": "Concept",
+  "quote": "An agentic judge earns trust through held-out reviewed records, not through the verdict it returns.",
+  "id": "held-out-reviewed-records",
+  "how": "new"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "agentic evidence-collecting judges",
+  "type": "Method",
+  "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
+  "id": "agentic-evidence-collecting-judges",
+  "how": "alias"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "surface LLM scoring",
+  "type": "Method",
+  "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
+  "id": "surface-llm-scoring",
+  "how": "alias"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "judge error",
+  "type": "Metric",
+  "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
+  "id": "judge-error",
+  "how": "alias"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "end-to-end failure recall",
+  "type": "Metric",
+  "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall",
+  "id": "end-to-end-failure-recall",
+  "how": "new"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "held-out reviewed examples",
+  "type": "Concept",
+  "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
+  "id": "held-out-reviewed-examples",
+  "how": "new"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "missed-failure recall",
+  "type": "Metric",
+  "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
+  "id": "missed-failure-recall",
+  "how": "new"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "adversarial copies",
+  "type": "Concept",
+  "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
+  "id": "adversarial-copies",
+  "how": "new"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "reasoning trace",
+  "type": "Concept",
+  "quote": "instrument the reasoning trace, force independent error resolution under observation",
+  "id": "reasoning-trace",
+  "how": "alias"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "independent error resolution",
+  "type": "Method",
+  "quote": "instrument the reasoning trace, force independent error resolution under observation",
+  "id": "independent-error-resolution",
+  "how": "new"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "debugging",
+  "type": "Concept",
+  "quote": "decompose debugging into checkable sub-criteria",
+  "id": "debugging",
+  "how": "new"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "checkable sub-criteria",
+  "type": "Concept",
+  "quote": "decompose debugging into checkable sub-criteria",
+  "id": "checkable-sub-criteria",
+  "how": "new"
+ },
+ {
+  "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+  "kind": "evergreen",
+  "surface": "self-report",
+  "type": "Concept",
+  "quote": "A self-report passes as easily as a confident explanation, which is why the record has to be checked.",
+  "id": "self-reports",
   "how": "alias"
  },
  {
@@ -25684,6 +25819,60 @@
   "quote": "unresolved objections ranked by a contention score (rounds survived plus a re-attack flag) go to a person, not to a pooled average.",
   "id": "contention-score",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "agent judge",
+  "type": "Method",
+  "quote": "An LLM judge evaluates evidence that is handed to it up front; an agent judge decides what to inspect, calls tools to find the records, and returns a labeled verdict with an explanation.",
+  "id": "agent-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "A conventional LLM judge scores the context supplied to it; an agent judge can decide which available evidence to inspect and use tools to retrieve or examine it before deciding.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "coding agents",
+  "type": "Concept",
+  "quote": "Mingchen Zhuge and colleagues introduced the framework in October 2024 (ICML 2025) and evaluated coding agents on DevAI, a benchmark of 55 development tasks and 365 requirements",
+  "id": "coding-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "DevAI",
+  "type": "Dataset",
+  "quote": "evaluated coding agents on DevAI, a benchmark of 55 development tasks and 365 requirements",
+  "id": "devai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "end-to-end failure recall",
+  "type": "Metric",
+  "quote": "in one check, a judge that flags 15 of 20 false success claims has 75% end-to-end failure recall",
+  "id": "end-to-end-failure-recall",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+  "kind": "source-note",
+  "surface": "human evaluation baseline",
+  "type": "Concept",
+  "quote": "produced evaluations comparable to the human evaluation baseline",
+  "id": "human-evaluation-baseline",
+  "how": "new"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -54924,7 +55113,7 @@
   "type": "Concept",
   "quote": "Measuring Beyond Accuracy Saturation",
   "id": "accuracy-saturation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -54960,7 +55149,7 @@
   "type": "Concept",
   "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift",
   "id": "efficiency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -54969,7 +55158,7 @@
   "type": "Concept",
   "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift",
   "id": "model-vs-scaffold-contribution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -54978,7 +55167,7 @@
   "type": "Concept",
   "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift",
   "id": "human-agent-collaboration-uplift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -54996,7 +55185,7 @@
   "type": "Method",
   "quote": "Log analysis found 15 task-level errors and 20 exploitable shortcuts across the original tasks",
   "id": "log-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -55005,7 +55194,7 @@
   "type": "Method",
   "quote": "the field's default response is retire-and-replace: build a harder successor",
   "id": "retire-and-replace",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -55023,7 +55212,7 @@
   "type": "Tool",
   "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds",
   "id": "core-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -55041,7 +55230,7 @@
   "type": "Method",
   "quote": "Scaffolds that diagnose a root cause and patch succeed 95.2% of the time (n=269)",
   "id": "diagnose-a-root-cause-and-patch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -55050,7 +55239,7 @@
   "type": "Method",
   "quote": "versus 67.8% for those that rewrite from scratch (n=59)",
   "id": "rewrite-from-scratch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -55059,7 +55248,7 @@
   "type": "Concept",
   "quote": "collaborative sessions lasted 2.11× longer than manual ones",
   "id": "collaborative-sessions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-beyond-accuracy-saturation",
@@ -55068,7 +55257,7 @@
   "type": "Concept",
   "quote": "collaborative sessions lasted 2.11× longer than manual ones",
   "id": "manual-ones",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",

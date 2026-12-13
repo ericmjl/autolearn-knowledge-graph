@@ -1700,24 +1700,24 @@
    "verifier_reason": "Passage explicitly prescribes the same accounting-based rationing approach and lists the same practices."
   },
   "accuracy": {
-   "evidence_quote": "frontier-only cost $11.45 at 86% accuracy",
-   "generated_at": "2026-12-11T10:44:32-05:00",
-   "input_hash": "83c5f84d05e45fbd",
+   "evidence_quote": "accuracy barely moved on seven of ten",
+   "generated_at": "2026-12-13T09:48:33-05:00",
+   "input_hash": "9863de4e3fffbd58",
    "model": "inkling-2-mini",
    "name": "accuracy",
    "prompt_version": "d4",
    "source_notes": [
+    "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
     "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings",
     "agentic-evaluations-decay-through-a-lifecycle-refresh-and-keep-open-components",
     "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
     "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
-    "cost-per-accepted-unit-not-per-token-is-the-number-to-manage",
-    "costly-per-call-judges-should-escalate-only-miscalibrated-cases"
+    "cost-per-accepted-unit-not-per-token-is-the-number-to-manage"
    ],
-   "text": "Accuracy is a measure of correctness used to score models, judges, and configurations, reported in points or percentages.",
+   "text": "Accuracy is a score used to compare models, judges, and configurations on correctness.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly use accuracy as a correctness measure for models, judges, and configurations, reported in points or percentages."
+   "verifier_reason": "Passages repeatedly use accuracy as a score comparing models, judges, and configurations (e.g., same 97.4% accuracy, lifts accuracy 5-14 points, 86% accuracy)."
   },
   "accuracy-only-benchmark": {
    "evidence_quote": "a high score on a simple, accuracy-only benchmark is not evidence of dependable real-world behavior",
@@ -6904,24 +6904,24 @@
    "verifier_reason": "Passages describe OpenAI's August fix tying reasoning blocks to their originating model, stopping cross-model replay, bypassed by compaction smuggling."
   },
   "auroc": {
-   "evidence_quote": "entailment separates gold from distractor at 0.643, 0.523 and 0.560 AUC on HotpotQA",
-   "generated_at": "2026-12-11T12:47:48-05:00",
-   "input_hash": "11aa24a464b964c4",
+   "evidence_quote": "a discrimination AUROC of 0.51-0.64",
+   "generated_at": "2026-12-13T09:48:33-05:00",
+   "input_hash": "82d699bc37775d8b",
    "model": "inkling-2-mini",
    "name": "AUROC",
    "prompt_version": "d4",
    "source_notes": [
     "a-passing-sufficiency-gate-can-be-an-edit-detector",
     "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
+    "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
     "choose-verifiers-by-decoupled-evidence-not-aggregate-recall",
     "construction-validity-does-not-guarantee-a-probe-fires-pre-action",
-    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag",
-    "false-success-needs-a-witness-the-agent-cannot-author"
+    "decomposition-conditioned-verification-repairs-chunk-level-gating-in-multi-hop-rag"
    ],
-   "text": "AUROC (AUC) is a metric used to score how well a scorer separates classes, such as gold from distractor, insecure from base, or confidence from correctness.",
+   "text": "AUROC (AUC) is a discrimination metric used to score how well a signal separates classes.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly use AUC/AUROC as a score for separating classes (gold vs distractor, insecure vs base, confidence vs correctness)."
+   "verifier_reason": "Passages describe AUC/AUROC as a discrimination measure of how well a signal separates classes (gold vs distractor, insecure vs base, confidence discrimination)."
   },
   "auth-context-drift": {
    "evidence_quote": "the auth-context drift problem where a revoked or offboarded user's grant keeps letting the agent act",
@@ -29664,23 +29664,24 @@
    "verifier_reason": "Passage explicitly says the false-alarm rate is the honest version of the pass mark."
   },
   "false-negative-rates": {
-   "evidence_quote": "false-negative rates on open-ended real-world traffic remain unquantified without dedicated control evaluations and red-teaming",
-   "generated_at": "2026-12-07T17:31:19-05:00",
-   "input_hash": "75937f4e5d281140",
+   "evidence_quote": "the false-negative rate on those events is unbounded by construction",
+   "generated_at": "2026-12-13T09:48:33-05:00",
+   "input_hash": "f13f40e1baeb3c42",
    "model": "inkling-2-mini",
    "name": "false-negative rates",
    "prompt_version": "d4",
    "source_notes": [
+    "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
     "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
     "notes-on-how-we-monitor-internal-coding-agents-for-misalignment",
     "notes-on-probes-in-production",
     "three-surface-instruments-detect-compaction-induced-agent-drift",
     "threshold-tuning-survives-rare-failures-only-with-deliberate-oversampling"
    ],
-   "text": "False-negative rates are metrics for missed events or failures, used to judge monitors, probes, and tuned thresholds; they can be unbounded, unquantified, or invisible when rare cases are underrepresented.",
+   "text": "False-negative rates measure how often a monitor, judge, or detector misses a relevant event or failure.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages describe false-negative rates as measures for missed events/failures across monitors, probes, and threshold tuning, and note unbounded, unquantified, or invisible cases."
+   "verifier_reason": "Passages describe false-negative rates as how often monitors/judges/detectors miss relevant events or failures (harmful content, framing-level events, rare failures)."
   },
   "false-negatives": {
    "evidence_quote": "False negatives dominate grader gaps.",
@@ -91195,5 +91196,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-13T05:50:17-05:00"
+ "updated_at": "2026-12-13T09:49:25-05:00"
 }
