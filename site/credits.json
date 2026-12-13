@@ -3163,6 +3163,13 @@
   "publication": "OpenHands Docs",
   "date": "2026-11-17"
  },
+ "webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation": {
+  "title": "WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation",
+  "url": "https://arxiv.org/html/2510.19205",
+  "authors": "Yaoyao Qian † † thanks Corresponding author qian ya edu Affiliation Northeastern University",
+  "publication": "arXiv",
+  "date": "2025-04-16"
+ },
  "what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent": {
   "title": "What Building an Autonomous Culture Through Boundaries of Action Taught Me About AI Agent Evals",
   "url": "https://codewave.com/insights/ai-agent-evals-outcomes/",
