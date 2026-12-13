@@ -28134,6 +28134,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips.md"
+    },
+    {
+      "id": "raw-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+      "type": "RawArticle",
+      "label": "Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges",
+      "title": "Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges",
+      "url": "https://hersh-gupta.github.io/tldr-responsible-ai/Safety-and-Alignment/Know-Thy-Judge---On-the-Robustness-Meta-Evaluation-of-LLM-Safety-Judges",
+      "hash_sha256": "78c7101769d9a0cd",
+      "fetched_at": "2026-12-13T12:04:20Z",
+      "fetch_status": "ok",
+      "domain": "hersh-gupta.github.io",
+      "path": "raw/know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges.md",
+      "created_at": "2026-12-13T12:17:39Z"
+    },
+    {
+      "id": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+      "type": "SourceNote",
+      "label": "Notes on: Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges",
+      "title": "Notes on: Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges",
+      "raw": "know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+      "url": "https://hersh-gupta.github.io/tldr-responsible-ai/Safety-and-Alignment/Know-Thy-Judge---On-the-Robustness-Meta-Evaluation-of-LLM-Safety-Judges",
+      "created_at": "2026-12-13T12:05:34Z",
+      "updated_at": "2026-12-13T12:05:34Z",
+      "path": "source-notes/notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges.md"
+    },
+    {
+      "id": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+      "type": "EvergreenNote",
+      "label": "Judge scores fail through two channels: authorship labels and output style",
+      "title": "Judge scores fail through two channels: authorship labels and output style",
+      "slug": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+      "inputs": [
+        "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+        "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
+      ],
+      "provenance_urls": [
+        "https://hersh-gupta.github.io/tldr-responsible-ai/Safety-and-Alignment/Know-Thy-Judge---On-the-Robustness-Meta-Evaluation-of-LLM-Safety-Judges",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-13T12:14:09Z",
+      "updated_at": "2026-12-13T12:14:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-scores-fail-through-two-channels-authorship-labels-and-output-style.md"
     }
   ],
   "edges": [
@@ -43606,6 +43654,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+      "target": "raw-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
       "target": "raw-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
     },
@@ -48614,6 +48667,16 @@
       "type": "SYNTHESIZES",
       "source": "judge-reliability-not-raw-agreement-sets-the-release-bar",
       "target": "claim-level-judges-need-repeated-re-validation-not-one-time-calibration"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+      "target": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+      "target": "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
     },
     {
       "type": "SYNTHESIZES",

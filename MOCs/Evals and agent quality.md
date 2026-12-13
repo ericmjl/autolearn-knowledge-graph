@@ -220,6 +220,7 @@
 - [[notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection|Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection]]
 - [[notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question|Can debugging skills be validated if AI training degraded them first? · research question answered from AI papers]]
 - [[notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh|LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh]]
+- [[notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges|Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges]]
 
 ## Notes
 
@@ -461,6 +462,7 @@
 - [[self-consistency-flags-uncertainty-not-confident-false-beliefs|Self-consistency flags uncertainty, not confident false beliefs]]
 - [[debugging-skill-survives-validation-only-through-observed-process-not-the-fix|Debugging skill survives validation only through observed process, not the fix]]
 - [[an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips|An averaged baseline gate keeps CI honest; humans read the flips]]
+- [[judge-scores-fail-through-two-channels-authorship-labels-and-output-style|Judge scores fail through two channels: authorship labels and output style]]
 
 ## Open questions
 

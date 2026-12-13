@@ -85,6 +85,7 @@
 - [[notes-on-1-introduction-d39377|1 Introduction]]
 - [[notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study|Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study]]
 - [[notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length|Classifier Context Rot: Monitor Performance Degrades with Context Length]]
+- [[notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges|Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges]]
 
 ## Notes
 
