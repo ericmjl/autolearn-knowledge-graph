@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1495,
+ "completion_tokens": 1303,
+ "reasoning_tokens": 914,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.7,
+ "completion_tokens_all": 1303,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenAI cookbook",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote explicitly attributes the cookbook to OpenAI."
+  },
+  {
+   "id": 1,
+   "source": "OpenAI cookbook",
+   "relation": "uses",
+   "target": "optimization sprint",
+   "verdict": "co_mention",
+   "reason": "Cookbook demonstrates a sprint; it does not use it."
+  },
+  {
+   "id": 2,
+   "source": "model routing",
+   "relation": "part_of",
+   "target": "Cost optimization",
+   "verdict": "supported",
+   "reason": "Model routing is listed as one step in the cost-optimization sequence."
+  },
+  {
+   "id": 3,
+   "source": "gpt-5.4-nano",
+   "relation": "contrasts_with",
+   "target": "full model",
+   "verdict": "supported",
+   "reason": "Nano and full model are assigned contrasting use cases."
+  },
+  {
+   "id": 4,
+   "source": "gpt-5.4-mini",
+   "relation": "contrasts_with",
+   "target": "full model",
+   "verdict": "supported",
+   "reason": "Mini and full model are assigned contrasting use cases."
+  },
+  {
+   "id": 5,
+   "source": "gpt-5.4-nano",
+   "relation": "contrasts_with",
+   "target": "gpt-5.4-mini",
+   "verdict": "supported",
+   "reason": "Nano and mini are assigned contrasting use cases."
+  },
+  {
+   "id": 6,
+   "source": "holdout set",
+   "relation": "depends_on",
+   "target": "support quality bar",
+   "verdict": "co_mention",
+   "reason": "Holdout set and quality bar are mentioned together, but no dependency is asserted."
+  },
+  {
+   "id": 7,
+   "source": "GPT-5.6",
+   "relation": "uses",
+   "target": "prompt_cache_breakpoint",
+   "verdict": "supported",
+   "reason": "With GPT-5.6, the playbook is marked with prompt_cache_breakpoint."
+  },
+  {
+   "id": 8,
+   "source": "Blended cost per verified resolution",
+   "relation": "contrasts_with",
+   "target": "per-ticket cost",
+   "verdict": "supported",
+   "reason": "Blended cost replaces per-ticket cost, presenting alternatives."
+  },
+  {
+   "id": 9,
+   "source": "Batch",
+   "relation": "contrasts_with",
+   "target": "Flex tiers",
+   "verdict": "supported",
+   "reason": "Batch and Flex tiers are offered as alternative follow-up serving options."
+  }
+ ]
+}

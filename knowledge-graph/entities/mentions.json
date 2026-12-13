@@ -17331,7 +17331,7 @@
   "type": "Concept",
   "quote": "Graph-structured trajectory evaluation restores that structure for environments where the transcript is not a terminal log",
   "id": "graph-structured-trajectory-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
@@ -17340,7 +17340,7 @@
   "type": "Concept",
   "quote": "Binary success rates and single reference trajectories leave the structure of agent behavior invisible.",
   "id": "binary-success-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
@@ -17349,7 +17349,7 @@
   "type": "Paper",
   "quote": "In the WebGraphEval source, actions are canonicalized with an LLM, merged by a 0.9 normalized edit-distance threshold, and edges are classified as traps, critical paths, or bottlenecks.",
   "id": "webgrapheval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
@@ -17358,7 +17358,7 @@
   "type": "Concept",
   "quote": "by aggregating the population of trajectories into one weighted action graph",
   "id": "weighted-action-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
@@ -17367,7 +17367,7 @@
   "type": "Tool",
   "quote": "UI-TARS reaches 82.0% action necessity with a 38.7% success rate",
   "id": "ui-tars",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
@@ -17376,7 +17376,7 @@
   "type": "Tool",
   "quote": "IBM CUGA reaches 80.6% necessity with a 59.0% success rate",
   "id": "ibm-cuga",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
@@ -17385,7 +17385,7 @@
   "type": "Metric",
   "quote": "In the WebGraphEval source, necessity rises from 68% on first attempts to over 83% after ten attempts",
   "id": "necessity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
@@ -20743,6 +20743,114 @@
   "quote": "on ALFWorld and WebShop",
   "id": "alfworld",
   "how": "alias"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "joint cost-accuracy wins",
+  "type": "Concept",
+  "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
+  "id": "joint-cost-accuracy-wins",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "measured sprint of small changes",
+  "type": "Method",
+  "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
+  "id": "measured-sprint-of-small-changes",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "single model swap",
+  "type": "Concept",
+  "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
+  "id": "single-model-swap",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "blended cost per verified resolution",
+  "type": "Metric",
+  "quote": "The denominator of the cost line moves from per-ticket cost to blended cost per verified resolution",
+  "id": "blended-cost-per-verified-resolution",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "per-ticket cost",
+  "type": "Metric",
+  "quote": "The denominator of the cost line moves from per-ticket cost to blended cost per verified resolution",
+  "id": "per-ticket-cost",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "joint optimization",
+  "type": "Concept",
+  "quote": "joint optimization is not a rule about which model to pick, it is the discipline of gating each small change on quality and tracking what one verified resolution costs, and per-step tuning is its operational form.",
+  "id": "joint-optimization",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "per-step tuning",
+  "type": "Method",
+  "quote": "joint optimization is not a rule about which model to pick, it is the discipline of gating each small change on quality and tracking what one verified resolution costs, and per-step tuning is its operational form.",
+  "id": "per-step-tuning",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "routing",
+  "type": "Method",
+  "quote": "Routing simple work to nano-tier models, routine work to mini-tier, and high-risk cases to the full model",
+  "id": "routing",
+  "how": "alias"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "nano-tier models",
+  "type": "Tool",
+  "quote": "Routing simple work to nano-tier models, routine work to mini-tier, and high-risk cases to the full model",
+  "id": "nano-tier-models",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "quality bar",
+  "type": "Concept",
+  "quote": "Gate every round on a quality bar, keep a representative holdout, and track blended cost per verified resolution.",
+  "id": "quality-bar",
+  "how": "alias"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "representative holdout",
+  "type": "Concept",
+  "quote": "Gate every round on a quality bar, keep a representative holdout, and track blended cost per verified resolution.",
+  "id": "representative-holdout",
+  "how": "new"
+ },
+ {
+  "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+  "kind": "evergreen",
+  "surface": "per-attempt saving",
+  "type": "Metric",
+  "quote": "shows why this outranks the per-attempt saving",
+  "id": "per-attempt-saving",
+  "how": "new"
  },
  {
   "note": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
@@ -59373,6 +59481,231 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "Customer Support Agents",
+  "type": "Concept",
+  "quote": "Optimizing Customer Support Agents for Cost and Quality",
+  "id": "customer-support-system",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "Cost and Quality",
+  "type": "Concept",
+  "quote": "Optimizing Customer Support Agents for Cost and Quality",
+  "id": "cost-and-quality",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's cookbook on optimizing customer-support agents demonstrates a repeatable optimization sprint",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "OpenAI cookbook",
+  "type": "Paper",
+  "quote": "OpenAI's cookbook on optimizing customer-support agents demonstrates a repeatable optimization sprint",
+  "id": "openai-cookbook",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "optimization sprint",
+  "type": "Method",
+  "quote": "demonstrates a repeatable optimization sprint: measure a baseline on the same eval set",
+  "id": "optimization-sprint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "prompt caching",
+  "type": "Method",
+  "quote": "through prompt and tool controls, prompt caching, model routing, and a split workflow",
+  "id": "prompt-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "model routing",
+  "type": "Method",
+  "quote": "through prompt and tool controls, prompt caching, model routing, and a split workflow",
+  "id": "model-routing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "split workflow",
+  "type": "Method",
+  "quote": "through prompt and tool controls, prompt caching, model routing, and a split workflow",
+  "id": "split-workflow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "blended cost of verified resolutions",
+  "type": "Metric",
+  "quote": "with the blended cost of verified resolutions as the metric that decides whether savings are real",
+  "id": "blended-cost-per-verified-resolution",
+  "how": "auto-merge string=0.93 cos=0.95"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "Cost optimization",
+  "type": "Concept",
+  "quote": "Cost optimization works as a sequence of small changes, not a single model swap or prompt rewrite.",
+  "id": "cost-optimization",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "five mock tools",
+  "type": "Tool",
+  "quote": "The five mock tools stand in for an order system, customer records, a policy source, refund cases, and human support.",
+  "id": "five-mock-tools",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "gpt-5.4-nano",
+  "type": "Tool",
+  "quote": "gpt-5.4-nano (and GPT-5.6 Luna) for classification, extraction, and low-risk routing",
+  "id": "gpt-5-nano",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "gpt-5.4-mini",
+  "type": "Tool",
+  "quote": "gpt-5.4-mini (and GPT-5.6 Terra) for routine support and order workflows",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "full model",
+  "type": "Tool",
+  "quote": "the full model (and GPT-5.6 Sol) for complex or high-risk cases",
+  "id": "full-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "holdout set",
+  "type": "Dataset",
+  "quote": "keep a holdout set and gate each optimization on quality before comparing savings",
+  "id": "holdout-sets",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "labeled tickets",
+  "type": "Dataset",
+  "quote": "Each comparison uses the same labeled tickets, prompts, tools, structured-output schema, and quality criteria.",
+  "id": "labeled-tickets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "baseline",
+  "type": "Concept",
+  "quote": "The baseline is intentionally inefficient: one general agent on the strongest model, every tool exposed, oversized payloads, and internal QA, analytics tagging, and routing audits before the reply.",
+  "id": "baselines",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "support quality bar",
+  "type": "Metric",
+  "quote": "A config is only better if it lowers cost while preserving the support quality bar",
+  "id": "support-quality-bar",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "GPT-5.6",
+  "type": "Tool",
+  "quote": "With GPT-5.6, cache writes are billed at 1.25 times the normal input-token price",
+  "id": "gpt-5.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "prompt_cache_breakpoint",
+  "type": "Method",
+  "quote": "the shared playbook should be marked explicitly with a prompt_cache_breakpoint before order-specific details",
+  "id": "prompt_cache_breakpoint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "prompt_cache_key",
+  "type": "Method",
+  "quote": "the same prompt_cache_key, such as support_order_status_v1, keeps requests eligible",
+  "id": "prompt_cache_key",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "Batch",
+  "type": "Tool",
+  "quote": "move QA, tags, internal summaries, audits, and reporting to follow-up work served by Batch (24h window) or Flex tiers",
+  "id": "batch",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "Flex tiers",
+  "type": "Tool",
+  "quote": "move QA, tags, internal summaries, audits, and reporting to follow-up work served by Batch (24h window) or Flex tiers",
+  "id": "flex-tier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "Blended cost per verified resolution",
+  "type": "Metric",
+  "quote": "Blended cost per verified resolution replaces per-ticket cost",
+  "id": "blended-cost-per-verified-resolution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+  "kind": "source-note",
+  "surface": "per-ticket cost",
+  "type": "Metric",
+  "quote": "Blended cost per verified resolution replaces per-ticket cost",
+  "id": "per-ticket-cost",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-oversight-wikipedia",
   "kind": "source-note",
   "surface": "oversight",
@@ -72564,7 +72897,7 @@
   "type": "Method",
   "quote": "applies reward backpropagation and success-weighted edge classification",
   "id": "reward-backpropagation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
@@ -72573,7 +72906,7 @@
   "type": "Concept",
   "quote": "Necessity labels were generated by GPT-4o-2024-08-06",
   "id": "necessity-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
@@ -72582,7 +72915,7 @@
   "type": "Tool",
   "quote": "Necessity labels were generated by GPT-4o-2024-08-06",
   "id": "gpt-4o-2024-08-06",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
@@ -72618,7 +72951,7 @@
   "type": "Tool",
   "quote": "Jace.AI leading overall success at 64.78%",
   "id": "jace.ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",

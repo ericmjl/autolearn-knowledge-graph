@@ -1,0 +1,140 @@
+{
+ "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "090533f77b5a7e36",
+ "extracted_at": "2026-12-13T14:33:03-05:00",
+ "seconds": 674.5,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 5034,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "joint cost-accuracy wins",
+   "type": "Concept",
+   "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap."
+  },
+  {
+   "name": "measured sprint of small changes",
+   "type": "Method",
+   "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap."
+  },
+  {
+   "name": "single model swap",
+   "type": "Concept",
+   "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap."
+  },
+  {
+   "name": "blended cost per verified resolution",
+   "type": "Metric",
+   "quote": "The denominator of the cost line moves from per-ticket cost to blended cost per verified resolution"
+  },
+  {
+   "name": "per-ticket cost",
+   "type": "Metric",
+   "quote": "The denominator of the cost line moves from per-ticket cost to blended cost per verified resolution"
+  },
+  {
+   "name": "joint optimization",
+   "type": "Concept",
+   "quote": "joint optimization is not a rule about which model to pick, it is the discipline of gating each small change on quality and tracking what one verified resolution costs, and per-step tuning is its operational form."
+  },
+  {
+   "name": "per-step tuning",
+   "type": "Method",
+   "quote": "joint optimization is not a rule about which model to pick, it is the discipline of gating each small change on quality and tracking what one verified resolution costs, and per-step tuning is its operational form."
+  },
+  {
+   "name": "routing",
+   "type": "Method",
+   "quote": "Routing simple work to nano-tier models, routine work to mini-tier, and high-risk cases to the full model"
+  },
+  {
+   "name": "nano-tier models",
+   "type": "Tool",
+   "quote": "Routing simple work to nano-tier models, routine work to mini-tier, and high-risk cases to the full model"
+  },
+  {
+   "name": "quality bar",
+   "type": "Concept",
+   "quote": "Gate every round on a quality bar, keep a representative holdout, and track blended cost per verified resolution."
+  },
+  {
+   "name": "representative holdout",
+   "type": "Concept",
+   "quote": "Gate every round on a quality bar, keep a representative holdout, and track blended cost per verified resolution."
+  },
+  {
+   "name": "per-attempt saving",
+   "type": "Metric",
+   "quote": "shows why this outranks the per-attempt saving"
+  }
+ ],
+ "relations": [
+  {
+   "source": "joint cost-accuracy wins",
+   "relation": "depends_on",
+   "target": "measured sprint of small changes",
+   "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says wins come from the measured sprint, implying dependence."
+  },
+  {
+   "source": "measured sprint of small changes",
+   "relation": "contrasts_with",
+   "target": "single model swap",
+   "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts sprint of small changes with a single model swap."
+  },
+  {
+   "source": "per-step tuning",
+   "relation": "part_of",
+   "target": "joint optimization",
+   "quote": "joint optimization is not a rule about which model to pick, it is the discipline of gating each small change on quality and tracking what one verified resolution costs, and per-step tuning is its operational form.",
+   "verifier": "supported",
+   "verifier_reason": "Quote calls per-step tuning the operational form of joint optimization."
+  },
+  {
+   "source": "routing",
+   "relation": "uses",
+   "target": "nano-tier models",
+   "quote": "Routing simple work to nano-tier models, routine work to mini-tier, and high-risk cases to the full model",
+   "verifier": "supported",
+   "verifier_reason": "Quote says routing sends simple work to nano-tier models.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "measured sprint of small changes",
+    "relation": "uses",
+    "target": "joint optimization",
+    "quote": "the sprint turns both into an operating procedure: joint optimization is not a rule about which model to pick"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "blended cost per verified resolution",
+   "relation": "improves_on",
+   "target": "per-ticket cost",
+   "quote": "The denominator of the cost line moves from per-ticket cost to blended cost per verified resolution",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only says denominator moves from per-ticket to blended cost."
+  }
+ ]
+}

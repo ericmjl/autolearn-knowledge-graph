@@ -1469,7 +1469,9 @@
   "flex-tier": {
    "name": "flex tier",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Flex tiers"
+   ],
    "status": "auto"
   },
   "calibration-gate": {
@@ -8857,7 +8859,9 @@
   "customer-support-system": {
    "name": "customer-support system",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Customer Support Agents"
+   ],
    "status": "auto"
   },
   "end-to-end-latency": {
@@ -39851,6 +39855,140 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "joint-cost-accuracy-wins": {
+   "name": "joint cost-accuracy wins",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measured-sprint-of-small-changes": {
+   "name": "measured sprint of small changes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-model-swap": {
+   "name": "single model swap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blended-cost-per-verified-resolution": {
+   "name": "blended cost per verified resolution",
+   "type": "Metric",
+   "aliases": [
+    "blended cost of verified resolutions"
+   ],
+   "status": "auto"
+  },
+  "per-ticket-cost": {
+   "name": "per-ticket cost",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "joint-optimization": {
+   "name": "joint optimization",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-step-tuning": {
+   "name": "per-step tuning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nano-tier-models": {
+   "name": "nano-tier models",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "representative-holdout": {
+   "name": "representative holdout",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-attempt-saving": {
+   "name": "per-attempt saving",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-and-quality": {
+   "name": "Cost and Quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-cookbook": {
+   "name": "OpenAI cookbook",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "optimization-sprint": {
+   "name": "optimization sprint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "split-workflow": {
+   "name": "split workflow",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-optimization": {
+   "name": "Cost optimization",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-mock-tools": {
+   "name": "five mock tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-model": {
+   "name": "full model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "labeled-tickets": {
+   "name": "labeled tickets",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "support-quality-bar": {
+   "name": "support quality bar",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt_cache_breakpoint": {
+   "name": "prompt_cache_breakpoint",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt_cache_key": {
+   "name": "prompt_cache_key",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "batch": {
+   "name": "Batch",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -58426,6 +58564,66 @@
    "string": 0.629,
    "cosine": 0.925,
    "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "joint cost-accuracy wins",
+   "b": "joint cost-accuracy optimization",
+   "b_id": "joint-cost-accuracy-optimization",
+   "string": 0.8,
+   "cosine": 0.893,
+   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-ticket cost",
+   "b": "per-step cost",
+   "b_id": "per-step-cost",
+   "string": 0.786,
+   "cosine": 0.77,
+   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nano-tier models",
+   "b": "frontier models",
+   "b_id": "frontier-models",
+   "string": 0.759,
+   "cosine": 0.72,
+   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "representative holdout",
+   "b": "representative tasks",
+   "b_id": "representative-tasks",
+   "string": 0.78,
+   "cosine": 0.783,
+   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cost optimization",
+   "b": "joint optimization",
+   "b_id": "joint-optimization",
+   "string": 0.857,
+   "cosine": 0.817,
+   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "labeled tickets",
+   "b": "labeled slice set",
+   "b_id": "labeled-slice-set",
+   "string": 0.774,
+   "cosine": 0.743,
+   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

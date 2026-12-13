@@ -1,0 +1,54 @@
+{
+ "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1052,
+ "completion_tokens": 640,
+ "reasoning_tokens": 438,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.6,
+ "completion_tokens_all": 640,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "joint cost-accuracy wins",
+   "relation": "depends_on",
+   "target": "measured sprint of small changes",
+   "verdict": "supported",
+   "reason": "Quote says wins come from the measured sprint, implying dependence."
+  },
+  {
+   "id": 1,
+   "source": "measured sprint of small changes",
+   "relation": "contrasts_with",
+   "target": "single model swap",
+   "verdict": "supported",
+   "reason": "Quote contrasts sprint of small changes with a single model swap."
+  },
+  {
+   "id": 2,
+   "source": "blended cost per verified resolution",
+   "relation": "improves_on",
+   "target": "per-ticket cost",
+   "verdict": "co_mention",
+   "reason": "Quote only says denominator moves from per-ticket to blended cost."
+  },
+  {
+   "id": 3,
+   "source": "per-step tuning",
+   "relation": "part_of",
+   "target": "joint optimization",
+   "verdict": "supported",
+   "reason": "Quote calls per-step tuning the operational form of joint optimization."
+  },
+  {
+   "id": 4,
+   "source": "routing",
+   "relation": "uses",
+   "target": "nano-tier models",
+   "verdict": "supported",
+   "reason": "Quote says routing sends simple work to nano-tier models."
+  }
+ ]
+}

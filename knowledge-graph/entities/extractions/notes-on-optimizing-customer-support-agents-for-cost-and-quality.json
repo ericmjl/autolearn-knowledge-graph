@@ -1,0 +1,234 @@
+{
+ "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "46d9c8f8e6b937a5",
+ "extracted_at": "2026-12-13T14:39:30-05:00",
+ "seconds": 1059.1,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 22260,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Customer Support Agents",
+   "type": "Concept",
+   "quote": "Optimizing Customer Support Agents for Cost and Quality"
+  },
+  {
+   "name": "Cost and Quality",
+   "type": "Concept",
+   "quote": "Optimizing Customer Support Agents for Cost and Quality"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's cookbook on optimizing customer-support agents demonstrates a repeatable optimization sprint"
+  },
+  {
+   "name": "OpenAI cookbook",
+   "type": "Paper",
+   "quote": "OpenAI's cookbook on optimizing customer-support agents demonstrates a repeatable optimization sprint"
+  },
+  {
+   "name": "optimization sprint",
+   "type": "Method",
+   "quote": "demonstrates a repeatable optimization sprint: measure a baseline on the same eval set"
+  },
+  {
+   "name": "prompt caching",
+   "type": "Method",
+   "quote": "through prompt and tool controls, prompt caching, model routing, and a split workflow"
+  },
+  {
+   "name": "model routing",
+   "type": "Method",
+   "quote": "through prompt and tool controls, prompt caching, model routing, and a split workflow"
+  },
+  {
+   "name": "split workflow",
+   "type": "Method",
+   "quote": "through prompt and tool controls, prompt caching, model routing, and a split workflow"
+  },
+  {
+   "name": "blended cost of verified resolutions",
+   "type": "Metric",
+   "quote": "with the blended cost of verified resolutions as the metric that decides whether savings are real"
+  },
+  {
+   "name": "Cost optimization",
+   "type": "Concept",
+   "quote": "Cost optimization works as a sequence of small changes, not a single model swap or prompt rewrite."
+  },
+  {
+   "name": "five mock tools",
+   "type": "Tool",
+   "quote": "The five mock tools stand in for an order system, customer records, a policy source, refund cases, and human support."
+  },
+  {
+   "name": "gpt-5.4-nano",
+   "type": "Tool",
+   "quote": "gpt-5.4-nano (and GPT-5.6 Luna) for classification, extraction, and low-risk routing"
+  },
+  {
+   "name": "gpt-5.4-mini",
+   "type": "Tool",
+   "quote": "gpt-5.4-mini (and GPT-5.6 Terra) for routine support and order workflows"
+  },
+  {
+   "name": "full model",
+   "type": "Tool",
+   "quote": "the full model (and GPT-5.6 Sol) for complex or high-risk cases"
+  },
+  {
+   "name": "holdout set",
+   "type": "Dataset",
+   "quote": "keep a holdout set and gate each optimization on quality before comparing savings"
+  },
+  {
+   "name": "labeled tickets",
+   "type": "Dataset",
+   "quote": "Each comparison uses the same labeled tickets, prompts, tools, structured-output schema, and quality criteria."
+  },
+  {
+   "name": "baseline",
+   "type": "Concept",
+   "quote": "The baseline is intentionally inefficient: one general agent on the strongest model, every tool exposed, oversized payloads, and internal QA, analytics tagging, and routing audits before the reply."
+  },
+  {
+   "name": "support quality bar",
+   "type": "Metric",
+   "quote": "A config is only better if it lowers cost while preserving the support quality bar"
+  },
+  {
+   "name": "GPT-5.6",
+   "type": "Tool",
+   "quote": "With GPT-5.6, cache writes are billed at 1.25 times the normal input-token price"
+  },
+  {
+   "name": "prompt_cache_breakpoint",
+   "type": "Method",
+   "quote": "the shared playbook should be marked explicitly with a prompt_cache_breakpoint before order-specific details"
+  },
+  {
+   "name": "prompt_cache_key",
+   "type": "Method",
+   "quote": "the same prompt_cache_key, such as support_order_status_v1, keeps requests eligible"
+  },
+  {
+   "name": "Batch",
+   "type": "Tool",
+   "quote": "move QA, tags, internal summaries, audits, and reporting to follow-up work served by Batch (24h window) or Flex tiers"
+  },
+  {
+   "name": "Flex tiers",
+   "type": "Tool",
+   "quote": "move QA, tags, internal summaries, audits, and reporting to follow-up work served by Batch (24h window) or Flex tiers"
+  },
+  {
+   "name": "Blended cost per verified resolution",
+   "type": "Metric",
+   "quote": "Blended cost per verified resolution replaces per-ticket cost"
+  },
+  {
+   "name": "per-ticket cost",
+   "type": "Metric",
+   "quote": "Blended cost per verified resolution replaces per-ticket cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenAI cookbook",
+   "relation": "proposed_by",
+   "target": "OpenAI",
+   "quote": "OpenAI's cookbook on optimizing customer-support agents demonstrates a repeatable optimization sprint",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly attributes the cookbook to OpenAI."
+  },
+  {
+   "source": "model routing",
+   "relation": "part_of",
+   "target": "Cost optimization",
+   "quote": "The cookbook frames the work as a repeatable sprint: establish a baseline, then apply prompt and output controls, tool control, context hygiene, model routing, caching, cache-aware context, a workflow split, and a processing tier in that order. Cost optimization works as a sequence of small changes, not a single model swap or prompt rewrite.",
+   "verifier": "supported",
+   "verifier_reason": "Model routing is listed as one step in the cost-optimization sequence."
+  },
+  {
+   "source": "gpt-5.4-nano",
+   "relation": "contrasts_with",
+   "target": "full model",
+   "quote": "gpt-5.4-nano (and GPT-5.6 Luna) for classification, extraction, and low-risk routing, gpt-5.4-mini (and GPT-5.6 Terra) for routine support and order workflows, and the full model (and GPT-5.6 Sol) for complex or high-risk cases.",
+   "verifier": "supported",
+   "verifier_reason": "Nano and full model are assigned contrasting use cases."
+  },
+  {
+   "source": "gpt-5.4-mini",
+   "relation": "contrasts_with",
+   "target": "full model",
+   "quote": "gpt-5.4-nano (and GPT-5.6 Luna) for classification, extraction, and low-risk routing, gpt-5.4-mini (and GPT-5.6 Terra) for routine support and order workflows, and the full model (and GPT-5.6 Sol) for complex or high-risk cases.",
+   "verifier": "supported",
+   "verifier_reason": "Mini and full model are assigned contrasting use cases."
+  },
+  {
+   "source": "gpt-5.4-nano",
+   "relation": "contrasts_with",
+   "target": "gpt-5.4-mini",
+   "quote": "gpt-5.4-nano (and GPT-5.6 Luna) for classification, extraction, and low-risk routing, gpt-5.4-mini (and GPT-5.6 Terra) for routine support and order workflows, and the full model (and GPT-5.6 Sol) for complex or high-risk cases.",
+   "verifier": "supported",
+   "verifier_reason": "Nano and mini are assigned contrasting use cases."
+  },
+  {
+   "source": "GPT-5.6",
+   "relation": "uses",
+   "target": "prompt_cache_breakpoint",
+   "quote": "With GPT-5.6, cache writes are billed at 1.25 times the normal input-token price, the default cache breakpoint sits after the latest message, and the shared playbook should be marked explicitly with a prompt_cache_breakpoint before order-specific details",
+   "verifier": "supported",
+   "verifier_reason": "With GPT-5.6, the playbook is marked with prompt_cache_breakpoint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Blended cost per verified resolution",
+   "relation": "contrasts_with",
+   "target": "per-ticket cost",
+   "quote": "Blended cost per verified resolution replaces per-ticket cost",
+   "verifier": "supported",
+   "verifier_reason": "Blended cost replaces per-ticket cost, presenting alternatives."
+  },
+  {
+   "source": "Batch",
+   "relation": "contrasts_with",
+   "target": "Flex tiers",
+   "quote": "move QA, tags, internal summaries, audits, and reporting to follow-up work served by Batch (24h window) or Flex tiers",
+   "verifier": "supported",
+   "verifier_reason": "Batch and Flex tiers are offered as alternative follow-up serving options."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenAI cookbook",
+   "relation": "uses",
+   "target": "optimization sprint",
+   "quote": "OpenAI's cookbook on optimizing customer-support agents demonstrates a repeatable optimization sprint",
+   "verifier": "co_mention",
+   "verifier_reason": "Cookbook demonstrates a sprint; it does not use it."
+  },
+  {
+   "source": "holdout set",
+   "relation": "depends_on",
+   "target": "support quality bar",
+   "quote": "A config is only better if it lowers cost while preserving the support quality bar; keep a holdout set and gate each optimization on quality before comparing savings.",
+   "verifier": "co_mention",
+   "verifier_reason": "Holdout set and quality bar are mentioned together, but no dependency is asserted."
+  }
+ ]
+}
