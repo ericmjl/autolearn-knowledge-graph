@@ -1,0 +1,154 @@
+{
+ "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6c69a48f0cf7f359",
+ "extracted_at": "2026-12-13T11:23:22-05:00",
+ "prompt_tokens": 1824,
+ "completion_tokens": 5155,
+ "reasoning_tokens": 3891,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.4,
+ "completion_tokens_all": 5155,
+ "entities": [
+  {
+   "name": "Milestone-based evaluation",
+   "type": "Concept",
+   "quote": "Milestone-based evaluation preserves which states were reached"
+  },
+  {
+   "name": "binary task-success",
+   "type": "Concept",
+   "quote": "long-horizon agents make binary task-success a poor evaluation"
+  },
+  {
+   "name": "Agents' Last Exam",
+   "type": "Dataset",
+   "quote": "Agents' Last Exam gates outputs before scoring them."
+  },
+  {
+   "name": "weighted rubric",
+   "type": "Method",
+   "quote": "a weighted rubric assigns partial credit for completeness, correctness, and quality"
+  },
+  {
+   "name": "OSWorld 2.0",
+   "type": "Dataset",
+   "quote": "OSWorld 2.0 scores environment state across checkpoints, not a fixed path."
+  },
+  {
+   "name": "GiGPO",
+   "type": "Method",
+   "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons."
+  },
+  {
+   "name": "BEACON",
+   "type": "Method",
+   "quote": "BEACON prevents later failure from overwriting earlier completed work."
+  },
+  {
+   "name": "ADMIRE",
+   "type": "Method",
+   "quote": "ADMIRE learns milestones from successful trajectories and assigns asymmetric credit."
+  },
+  {
+   "name": "ALFWorld",
+   "type": "Dataset",
+   "quote": "On long ALFWorld tasks, BEACON reports 92.9% success versus 53.5% for GRPO"
+  },
+  {
+   "name": "WebShop",
+   "type": "Dataset",
+   "quote": "reporting gains of more than 12% over GRPO on ALFWorld and more than 9% on WebShop"
+  },
+  {
+   "name": "AndroidWorld",
+   "type": "Dataset",
+   "quote": "On AndroidWorld, ADMIRE improves success by more than 10 percentage points across base models."
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "reporting gains of more than 12% over GRPO on ALFWorld and more than 9% on WebShop"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Milestone-based evaluation",
+   "relation": "contrasts_with",
+   "target": "binary task-success",
+   "quote": "long-horizon agents make binary task-success a poor evaluation: late failure hides substantial successful work, so milestone-based evaluation must preserve which states were reached",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts milestone-based evaluation with binary task-success as poor."
+  },
+  {
+   "source": "Agents' Last Exam",
+   "relation": "uses",
+   "target": "weighted rubric",
+   "quote": "Agents' Last Exam gates outputs before scoring them. The benchmark covers more than 1,000 tasks across 55 subfields and 13 industry clusters; if required preconditions fail, the score is zero, and if the gate passes, a weighted rubric assigns partial credit for completeness, correctness, and quality.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says a weighted rubric assigns partial credit after the gate passes.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GiGPO",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "quote": "GiGPO combines trajectory-level and step-level credit while keeping the same rollout workload, reporting gains of more than 12% over GRPO on ALFWorld and more than 9% on WebShop.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports gains over GRPO on ALFWorld and WebShop."
+  },
+  {
+   "source": "GiGPO",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "GiGPO combines trajectory-level and step-level credit while keeping the same rollout workload, reporting gains of more than 12% over GRPO on ALFWorld and more than 9% on WebShop.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GiGPO gains on ALFWorld."
+  },
+  {
+   "source": "GiGPO",
+   "relation": "evaluated_on",
+   "target": "WebShop",
+   "quote": "GiGPO combines trajectory-level and step-level credit while keeping the same rollout workload, reporting gains of more than 12% over GRPO on ALFWorld and more than 9% on WebShop.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GiGPO gains on WebShop."
+  },
+  {
+   "source": "BEACON",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "quote": "On long ALFWorld tasks, BEACON reports 92.9% success versus 53.5% for GRPO and effective sample utilization rising from 23.7% to 82.0%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports BEACON success versus GRPO."
+  },
+  {
+   "source": "BEACON",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "quote": "On long ALFWorld tasks, BEACON reports 92.9% success versus 53.5% for GRPO and effective sample utilization rising from 23.7% to 82.0%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports BEACON results on long ALFWorld tasks."
+  },
+  {
+   "source": "ADMIRE",
+   "relation": "evaluated_on",
+   "target": "AndroidWorld",
+   "quote": "On AndroidWorld, ADMIRE improves success by more than 10 percentage points across base models.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ADMIRE success improvement on AndroidWorld."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

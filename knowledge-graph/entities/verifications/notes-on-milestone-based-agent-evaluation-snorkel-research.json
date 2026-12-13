@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1316,
+ "completion_tokens": 669,
+ "reasoning_tokens": 365,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.4,
+ "completion_tokens_all": 669,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Milestone-based evaluation",
+   "relation": "contrasts_with",
+   "target": "binary task-success",
+   "verdict": "supported",
+   "reason": "Quote contrasts milestone-based evaluation with binary task-success as poor."
+  },
+  {
+   "id": 1,
+   "source": "Agents' Last Exam",
+   "relation": "uses",
+   "target": "weighted rubric",
+   "verdict": "supported",
+   "reason": "Quote says a weighted rubric assigns partial credit after the gate passes."
+  },
+  {
+   "id": 2,
+   "source": "GiGPO",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote reports gains over GRPO on ALFWorld and WebShop."
+  },
+  {
+   "id": 3,
+   "source": "GiGPO",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote reports GiGPO gains on ALFWorld."
+  },
+  {
+   "id": 4,
+   "source": "GiGPO",
+   "relation": "evaluated_on",
+   "target": "WebShop",
+   "verdict": "supported",
+   "reason": "Quote reports GiGPO gains on WebShop."
+  },
+  {
+   "id": 5,
+   "source": "BEACON",
+   "relation": "improves_on",
+   "target": "GRPO",
+   "verdict": "supported",
+   "reason": "Quote reports BEACON success versus GRPO."
+  },
+  {
+   "id": 6,
+   "source": "BEACON",
+   "relation": "evaluated_on",
+   "target": "ALFWorld",
+   "verdict": "supported",
+   "reason": "Quote reports BEACON results on long ALFWorld tasks."
+  },
+  {
+   "id": 7,
+   "source": "ADMIRE",
+   "relation": "evaluated_on",
+   "target": "AndroidWorld",
+   "verdict": "supported",
+   "reason": "Quote reports ADMIRE success improvement on AndroidWorld."
+  }
+ ]
+}

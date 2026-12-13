@@ -39626,6 +39626,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "milestone-credit": {
+   "name": "milestone credit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-horizon-evals": {
+   "name": "long-horizon evals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-state-checks": {
+   "name": "end-state checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "milestone-traces": {
+   "name": "milestone traces",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gigpo": {
+   "name": "GiGPO",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "beacon": {
+   "name": "BEACON",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "admire": {
+   "name": "ADMIRE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "androidworld": {
+   "name": "AndroidWorld",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "snorkel": {
+   "name": "Snorkel",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "milestone-based-evaluation": {
+   "name": "Milestone-based evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-task-success": {
+   "name": "binary task-success",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-rubric": {
+   "name": "weighted rubric",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "osworld-2.0": {
+   "name": "OSWorld 2.0",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -58091,6 +58169,56 @@
    "string": 0.766,
    "cosine": 0.81,
    "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "long-horizon evals",
+   "b": "long-horizon agents",
+   "b_id": "long-horizon-agents",
+   "string": 0.828,
+   "cosine": 0.791,
+   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "end-state checks",
+   "b": "User-state check",
+   "b_id": "user-state-check",
+   "string": 0.839,
+   "cosine": 0.793,
+   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "milestone traces",
+   "b": "complete traces",
+   "b_id": "complete-traces",
+   "string": 0.759,
+   "cosine": 0.82,
+   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AndroidWorld",
+   "b": "AppWorld",
+   "b_id": "appworld",
+   "string": 0.6,
+   "cosine": 0.876,
+   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "binary task-success",
+   "b": "task success",
+   "b_id": "task-success",
+   "string": 0.774,
+   "cosine": 0.893,
+   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

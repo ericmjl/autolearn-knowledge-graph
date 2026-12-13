@@ -1014,7 +1014,7 @@
   "type": "Concept",
   "quote": "A golden set detached from live traffic becomes a green lie.",
   "id": "green-lie",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
@@ -1032,7 +1032,7 @@
   "type": "Concept",
   "quote": "Run the coverage heatmap and the PSI check weekly",
   "id": "coverage-heatmap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
@@ -1059,7 +1059,7 @@
   "type": "Concept",
   "quote": "The gate is a coverage statement: a pass rate bound to a frozen baseline, published with its coverage heatmap and eval version, says more than any per-case agreement number.",
   "id": "coverage-statement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
@@ -1068,7 +1068,7 @@
   "type": "Metric",
   "quote": "The gate is a coverage statement: a pass rate bound to a frozen baseline, published with its coverage heatmap and eval version, says more than any per-case agreement number.",
   "id": "per-case-agreement-number",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
@@ -1086,7 +1086,7 @@
   "type": "Paper",
   "quote": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
   "id": "eval-set-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
@@ -23643,6 +23643,114 @@
   "how": "alias"
  },
  {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "milestone credit",
+  "type": "Concept",
+  "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
+  "id": "milestone-credit",
+  "how": "new"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "long-horizon evals",
+  "type": "Concept",
+  "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
+  "id": "long-horizon-evals",
+  "how": "new"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "Pass^k is necessary but not sufficient alone, because end-state checks probe what actually landed",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "end-state checks",
+  "type": "Concept",
+  "quote": "Pass^k is necessary but not sufficient alone, because end-state checks probe what actually landed",
+  "id": "end-state-checks",
+  "how": "new"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "milestone traces",
+  "type": "Concept",
+  "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached",
+  "id": "milestone-traces",
+  "how": "new"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "GiGPO",
+  "type": "Method",
+  "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
+  "id": "gigpo",
+  "how": "new"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "BEACON",
+  "type": "Method",
+  "quote": "BEACON partitions long rollouts at verified milestone boundaries, reports 92.9% success against 53.5% for GRPO, and lifts effective sample utilization from 23.7% to 82.0%.",
+  "id": "beacon",
+  "how": "new"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "ADMIRE",
+  "type": "Method",
+  "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld.",
+  "id": "admire",
+  "how": "new"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
+  "id": "grpo",
+  "how": "alias"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "AndroidWorld",
+  "type": "Dataset",
+  "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld.",
+  "id": "androidworld",
+  "how": "new"
+ },
+ {
+  "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+  "kind": "evergreen",
+  "surface": "Snorkel",
+  "type": "Organization",
+  "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached",
+  "id": "snorkel",
+  "how": "new"
+ },
+ {
   "note": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
   "kind": "evergreen",
   "surface": "Model routing",
@@ -41208,7 +41316,7 @@
   "type": "Concept",
   "quote": "real traffic diverges from it in a directional, accelerating way",
   "id": "real-traffic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41217,7 +41325,7 @@
   "type": "Method",
   "quote": "treat eval maintenance as an ongoing engineering function",
   "id": "eval-maintenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41235,7 +41343,7 @@
   "type": "Method",
   "quote": "measure drift with coverage heatmaps and semantic-distance checks",
   "id": "semantic-distance-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41253,7 +41361,7 @@
   "type": "Concept",
   "quote": "Decay is directional and accelerating, producing three failure modes.",
   "id": "decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41280,7 +41388,7 @@
   "type": "Concept",
   "quote": "Quality drift is invisible to infrastructure monitoring.",
   "id": "infrastructure-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41289,7 +41397,7 @@
   "type": "Method",
   "quote": "Production-eval semantic distance is the early-warning signal.",
   "id": "production-eval-semantic-distance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41298,7 +41406,7 @@
   "type": "Method",
   "quote": "Statistical drift tests catch actionable drift.",
   "id": "statistical-drift-tests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41307,7 +41415,7 @@
   "type": "Method",
   "quote": "Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis; PSI above roughly 0.2 warrants investigation.",
   "id": "kolmogorov-smirnov",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41316,7 +41424,7 @@
   "type": "Metric",
   "quote": "Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis; PSI above roughly 0.2 warrants investigation.",
   "id": "population-stability-index",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41325,7 +41433,7 @@
   "type": "Metric",
   "quote": "Embed a sample of recent production queries and eval cases in the same space and measure centroid distance and overlap; a weekly check can automate this.",
   "id": "centroid-distance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41334,7 +41442,7 @@
   "type": "Metric",
   "quote": "A customer support bot with 99.2% uptime and healthy latency can see its hallucination detection score drop from 94% to 82% over a quarter with no alerts firing.",
   "id": "hallucination-detection-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41352,7 +41460,7 @@
   "type": "Dataset",
   "quote": "relying solely on LLM-as-judge on static cases",
   "id": "static-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41361,7 +41469,7 @@
   "type": "Metric",
   "quote": "trusting A/B test metrics as a proxy for eval coverage",
   "id": "b-test-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
@@ -41370,7 +41478,7 @@
   "type": "Concept",
   "quote": "trusting A/B test metrics as a proxy for eval coverage",
   "id": "eval-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
@@ -55905,6 +56013,114 @@
   "type": "Metric",
   "quote": "TerminalBench-2 evaluates LLM agents on 89 Dockerized tasks spanning code translation, distributed ML setup, systems programming, bioinformatics, and cryptanalysis, with binary pass/fail grading and 5 independent trials per task",
   "id": "binary-pass-fail-grading",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "Milestone-based evaluation",
+  "type": "Concept",
+  "quote": "Milestone-based evaluation preserves which states were reached",
+  "id": "milestone-based-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "binary task-success",
+  "type": "Concept",
+  "quote": "long-horizon agents make binary task-success a poor evaluation",
+  "id": "binary-task-success",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "Agents' Last Exam",
+  "type": "Dataset",
+  "quote": "Agents' Last Exam gates outputs before scoring them.",
+  "id": "agents-last-exam",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "weighted rubric",
+  "type": "Method",
+  "quote": "a weighted rubric assigns partial credit for completeness, correctness, and quality",
+  "id": "weighted-rubric",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "OSWorld 2.0",
+  "type": "Dataset",
+  "quote": "OSWorld 2.0 scores environment state across checkpoints, not a fixed path.",
+  "id": "osworld-2.0",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "GiGPO",
+  "type": "Method",
+  "quote": "GiGPO groups actions from repeated anchor states into step-level comparisons.",
+  "id": "gigpo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "BEACON",
+  "type": "Method",
+  "quote": "BEACON prevents later failure from overwriting earlier completed work.",
+  "id": "beacon",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "ADMIRE",
+  "type": "Method",
+  "quote": "ADMIRE learns milestones from successful trajectories and assigns asymmetric credit.",
+  "id": "admire",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "ALFWorld",
+  "type": "Dataset",
+  "quote": "On long ALFWorld tasks, BEACON reports 92.9% success versus 53.5% for GRPO",
+  "id": "alfworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "WebShop",
+  "type": "Dataset",
+  "quote": "reporting gains of more than 12% over GRPO on ALFWorld and more than 9% on WebShop",
+  "id": "webshop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "AndroidWorld",
+  "type": "Dataset",
+  "quote": "On AndroidWorld, ADMIRE improves success by more than 10 percentage points across base models.",
+  "id": "androidworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+  "kind": "source-note",
+  "surface": "GRPO",
+  "type": "Method",
+  "quote": "reporting gains of more than 12% over GRPO on ALFWorld and more than 9% on WebShop",
+  "id": "grpo",
   "how": "alias"
  },
  {
