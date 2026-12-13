@@ -258,6 +258,7 @@
 - [[randomized-slowdowns-failed-to-replicate-observational-gains-took-over|Randomized slowdowns failed to replicate; observational gains took over]]
 - [[harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models|Harness choice leaves a failure fingerprint that replicates across models]]
 - [[latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary|Latent reasoning removes the readable trace; controls move to the action boundary]]
+- [[calibrated-simulator-drift-keeps-pass-rate-movement-attributable|Calibrated simulator drift keeps pass-rate movement attributable]]
 
 ## Open questions
 

@@ -216,6 +216,7 @@
 - [[notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh|LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh]]
 - [[notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026|Measuring AI Agent ROI: 12 Metrics That Actually Matter in 2026]]
 - [[notes-on-latent-reasoning-the-trace-you-stop-getting|Latent Reasoning & the Trace You Stop Getting]]
+- [[notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic|Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog]]
 
 ## Notes
 
@@ -453,6 +454,7 @@
 - [[private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits|Private benchmarks pair sealed evaluation with sampled quality audits]]
 - [[rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible|Rubric design and per-criterion agreement make a judge gate defensible]]
 - [[review-time-is-a-continuously-tracked-line-of-agent-cost|Review time is a continuously tracked line of agent cost]]
+- [[calibrated-simulator-drift-keeps-pass-rate-movement-attributable|Calibrated simulator drift keeps pass-rate movement attributable]]
 
 ## Open questions
 

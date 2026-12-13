@@ -27647,6 +27647,71 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary.md"
+    },
+    {
+      "id": "your-agent",
+      "type": "Concept",
+      "label": "Your Agent",
+      "created_at": "2026-12-13T03:15:54.381257Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+        "notes-on-agentic-verification",
+        "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+        "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+        "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
+        "notes-on-your-agent-aced-the-task-will-it-do-it-again",
+        "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+        "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not"
+      ]
+    },
+    {
+      "id": "raw-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "type": "RawArticle",
+      "label": "Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog",
+      "title": "Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog",
+      "url": "https://opennash.com/blog/agent-simulation-testing-put-a-simulated-user-in-front-of/",
+      "hash_sha256": "c1009a8c500f0bb4",
+      "fetched_at": "2026-12-13T03:02:25Z",
+      "fetch_status": "ok",
+      "domain": "opennash.com",
+      "path": "raw/agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic.md",
+      "created_at": "2026-12-13T03:15:54Z"
+    },
+    {
+      "id": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog",
+      "title": "Notes on: Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog",
+      "raw": "agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "url": "https://opennash.com/blog/agent-simulation-testing-put-a-simulated-user-in-front-of/",
+      "created_at": "2026-12-13T03:03:30Z",
+      "updated_at": "2026-12-13T03:03:30Z",
+      "path": "source-notes/notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic.md"
+    },
+    {
+      "id": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+      "type": "EvergreenNote",
+      "label": "Calibrated simulator drift keeps pass-rate movement attributable",
+      "title": "Calibrated simulator drift keeps pass-rate movement attributable",
+      "slug": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+      "inputs": [
+        "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+        "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates"
+      ],
+      "provenance_urls": [
+        "https://opennash.com/blog/agent-simulation-testing-put-a-simulated-user-in-front-of/",
+        "https://agentswarms.fyi/blog/multi-agent-simulation-testing-agentic-workflows-sandbox",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-13T03:11:19Z",
+      "updated_at": "2026-12-13T03:11:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/calibrated-simulator-drift-keeps-pass-rate-movement-attributable.md"
     }
   ],
   "edges": [
@@ -41527,6 +41592,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-scaling-test-time-compute-for-llm-agents",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
+      "target": "test-time-scaling",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "reasoning-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -41680,6 +41843,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-sandbox-egress-control-outbound-allow-listing-blaxel",
       "target": "raw-agent-sandbox-egress-control-outbound-allow-listing-blaxel"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "target": "raw-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic"
     },
     {
       "type": "SUMMARIZES",
@@ -45275,6 +45443,16 @@
       "target": "judge-selection-needs-discriminability-and-low-self-preference-not-reputation",
       "why": "Note A builds on Note B's discriminability/self-preference screening and adds human-label calibration, re-calibration after upgrades, and a production gate.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+      "target": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+      "target": "simulation-turns-multi-agent-testing-from-unit-tests-to-measured-pass-rates"
     },
     {
       "type": "SYNTHESIZES",
@@ -50846,99 +51024,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
-      "target": "test-time-scaling",
+      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "target": "agents-fail",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
-      "target": "agent-loop",
+      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "target": "inference-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
-      "target": "test-time-scaling",
+      "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
-      "target": "reasoning-tokens",
+      "source": "notes-on-agentic-verification",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-latent-reasoning-the-trace-you-stop-getting",
-      "target": "chain-of-thought",
+      "source": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
-      "target": "test-time-scaling",
+      "source": "notes-on-the-blind-spot-problem-when-your-agent-reports-success-but-processes-nothing",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-rethinking-the-evaluation-of-harness-evolution-for-agents",
-      "target": "test-time-scaling",
+      "source": "notes-on-what-your-agent-sandbox-can-reach-by-default-workos",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-scaling-test-time-compute-for-llm-agents",
-      "target": "test-time-scaling",
+      "source": "notes-on-your-agent-aced-the-task-will-it-do-it-again",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-held-out-gain-counts-only-if-it-clears-a-matched-budget-baseline",
-      "target": "test-time-scaling",
+      "source": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
-      "target": "test-time-scaling",
+      "source": "notes-on-your-agent-said-it-finished-in-361-tasks-it-never-once-said-it-could-not",
+      "target": "your-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harness-evolution-pays-off-only-with-a-dense-held-out-oracle",
-      "target": "test-time-scaling",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
-      "target": "reasoning-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
-      "target": "chain-of-thought",
+      "source": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+      "target": "costs-roughly",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

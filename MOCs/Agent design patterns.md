@@ -63,6 +63,7 @@
 - [[notes-on-how-to-build-multi-agent-systems-with-claude-code|How to Build Multi-Agent Systems with Claude Code]]
 - [[notes-on-what-tens-of-millions-of-agent-sessions-reveal-about-misalignment-victorino-group|What Tens of Millions of Agent Sessions Reveal About Misalignment | Victorino Group]]
 - [[notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent|The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation]]
+- [[notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic|Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog]]
 
 ## Notes
 
