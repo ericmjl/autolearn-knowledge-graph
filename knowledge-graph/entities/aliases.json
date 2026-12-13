@@ -38768,6 +38768,168 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "hallucination-detection": {
+   "name": "Hallucination Detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nli": {
+   "name": "NLI",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "brenndoerfer-source": {
+   "name": "Brenndoerfer source",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "entailment-based-scoring": {
+   "name": "entailment-based scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "knowledge-base-verification": {
+   "name": "knowledge base verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-consistency-checks": {
+   "name": "self-consistency checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selfcheckgpt": {
+   "name": "SelfCheckGPT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "learned-detectors": {
+   "name": "learned detectors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "factcc": {
+   "name": "FactCC",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minicheck": {
+   "name": "MiniCheck",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "true": {
+   "name": "TRUE",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summac": {
+   "name": "SummaC",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wikidata": {
+   "name": "Wikidata",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "factscore": {
+   "name": "FActScore",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bert": {
+   "name": "BERT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bertscore": {
+   "name": "BERTScore",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-reference-detection": {
+   "name": "Zero-reference detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-detection": {
+   "name": "automated detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lightweight-detection": {
+   "name": "lightweight detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "n-gram-consistency": {
+   "name": "n-gram consistency",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "small-nli-model": {
+   "name": "small NLI model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expensive-methods": {
+   "name": "expensive methods",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-kb-verification": {
+   "name": "full KB verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-external-verification": {
+   "name": "full external verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidently-encoded-false-beliefs": {
+   "name": "confidently encoded false beliefs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-variance": {
+   "name": "sampling variance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentence-level-judging": {
+   "name": "sentence-level judging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -56803,6 +56965,106 @@
    "string": 0.75,
    "cosine": 0.751,
    "note": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Hallucination Detection",
+   "b": "hallucination",
+   "b_id": "hallucination",
+   "string": 0.722,
+   "cosine": 0.893,
+   "note": "notes-on-hallucination-detection-nli-self-consistency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "entailment-based scoring",
+   "b": "entailment scoring",
+   "b_id": "entailment-scoring",
+   "string": 0.857,
+   "cosine": 0.936,
+   "note": "notes-on-hallucination-detection-nli-self-consistency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-consistency checks",
+   "b": "self-consistency",
+   "b_id": "self-consistency",
+   "string": 0.842,
+   "cosine": 0.928,
+   "note": "notes-on-hallucination-detection-nli-self-consistency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Zero-reference detection",
+   "b": "zero-effect detection",
+   "b_id": "zero-effect-detection",
+   "string": 0.844,
+   "cosine": 0.853,
+   "note": "notes-on-hallucination-detection-nli-self-consistency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "automated detection",
+   "b": "automated verification",
+   "b_id": "automated-verification",
+   "string": 0.78,
+   "cosine": 0.85,
+   "note": "notes-on-hallucination-detection-nli-self-consistency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "small NLI model",
+   "b": "NLI model",
+   "b_id": "nli-model",
+   "string": 0.75,
+   "cosine": 0.896,
+   "note": "notes-on-hallucination-detection-nli-self-consistency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full KB verification",
+   "b": "verification",
+   "b_id": "verification",
+   "string": 0.75,
+   "cosine": 0.759,
+   "note": "notes-on-hallucination-detection-nli-self-consistency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full external verification",
+   "b": "external verification",
+   "b_id": "external-verification",
+   "string": 0.894,
+   "cosine": 0.937,
+   "note": "notes-on-hallucination-detection-nli-self-consistency",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sampling variance",
+   "b": "Sampling variation",
+   "b_id": "sampling-variation",
+   "string": 0.857,
+   "cosine": 0.884,
+   "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sentence-level judging",
+   "b": "sentence-level LLM judging",
+   "b_id": "sentence-level-llm-judging",
+   "string": 0.917,
+   "cosine": 0.884,
+   "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

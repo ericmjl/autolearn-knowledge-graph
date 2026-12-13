@@ -1,0 +1,70 @@
+{
+ "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1113,
+ "completion_tokens": 755,
+ "reasoning_tokens": 489,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.1,
+ "completion_tokens_all": 755,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-consistency",
+   "relation": "contrasts_with",
+   "target": "confidently encoded false beliefs",
+   "verdict": "supported",
+   "reason": "Quote contrasts flagging uncertainty-driven claims with blindness to false beliefs."
+  },
+  {
+   "id": 1,
+   "source": "Self-consistency",
+   "relation": "depends_on",
+   "target": "sampling variance",
+   "verdict": "supported",
+   "reason": "Quote says its only reference is the model's own sampling variance."
+  },
+  {
+   "id": 2,
+   "source": "FActScore",
+   "relation": "uses",
+   "target": "Wikipedia",
+   "verdict": "supported",
+   "reason": "Quote says facts are scored against retrieved Wikipedia passages."
+  },
+  {
+   "id": 3,
+   "source": "FActScore",
+   "relation": "uses",
+   "target": "NLI",
+   "verdict": "supported",
+   "reason": "Quote says scoring is done with an NLI model."
+  },
+  {
+   "id": 4,
+   "source": "token-level detection",
+   "relation": "improves_on",
+   "target": "sentence-level judging",
+   "verdict": "supported",
+   "reason": "Quote says token-level detection beats sentence-level judging."
+  },
+  {
+   "id": 5,
+   "source": "token-level detection",
+   "relation": "uses",
+   "target": "NLI",
+   "verdict": "supported",
+   "reason": "Quote says token-level detection uses NLI explanation."
+  },
+  {
+   "id": 6,
+   "source": "human review",
+   "relation": "contrasts_with",
+   "target": "automated detection",
+   "verdict": "supported",
+   "reason": "Quote sets human review against insufficient automated detection."
+  }
+ ]
+}

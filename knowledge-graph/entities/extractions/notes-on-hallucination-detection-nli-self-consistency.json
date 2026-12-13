@@ -1,0 +1,356 @@
+{
+ "note": "notes-on-hallucination-detection-nli-self-consistency",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "2f3576242e858187",
+ "extracted_at": "2026-12-13T01:31:36-05:00",
+ "seconds": 635.9,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11342,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Hallucination Detection",
+   "type": "Concept",
+   "quote": "Notes on: Hallucination Detection: NLI, Self-Consistency"
+  },
+  {
+   "name": "NLI",
+   "type": "Method",
+   "quote": "Notes on: Hallucination Detection: NLI, Self-Consistency"
+  },
+  {
+   "name": "Self-Consistency",
+   "type": "Method",
+   "quote": "Notes on: Hallucination Detection: NLI, Self-Consistency"
+  },
+  {
+   "name": "Brenndoerfer source",
+   "type": "Paper",
+   "quote": "The Brenndoerfer source maps four families of hallucination detection"
+  },
+  {
+   "name": "entailment-based scoring",
+   "type": "Method",
+   "quote": "entailment-based scoring with SummaC-style sentence-max aggregation"
+  },
+  {
+   "name": "knowledge base verification",
+   "type": "Method",
+   "quote": "knowledge base verification with FActScore-style retrieval hybrid"
+  },
+  {
+   "name": "self-consistency checks",
+   "type": "Method",
+   "quote": "self-consistency checks via SelfCheckGPT's independent sampling"
+  },
+  {
+   "name": "SelfCheckGPT",
+   "type": "Tool",
+   "quote": "self-consistency checks via SelfCheckGPT's independent sampling"
+  },
+  {
+   "name": "learned detectors",
+   "type": "Concept",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE) plus LLM-as-judge"
+  },
+  {
+   "name": "FactCC",
+   "type": "Tool",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE)"
+  },
+  {
+   "name": "MiniCheck",
+   "type": "Tool",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE)"
+  },
+  {
+   "name": "TRUE",
+   "type": "Tool",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE)"
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE) plus LLM-as-judge"
+  },
+  {
+   "name": "hallucination",
+   "type": "Concept",
+   "quote": "Entailment detection frames hallucination as NLI."
+  },
+  {
+   "name": "SummaC",
+   "type": "Method",
+   "quote": "SummaC scores sentence-max then averages."
+  },
+  {
+   "name": "Wikidata",
+   "type": "Tool",
+   "quote": "verified against structured databases like Wikidata"
+  },
+  {
+   "name": "FActScore",
+   "type": "Method",
+   "quote": "FActScore instead retrieves Wikipedia passages and scores each atomic fact with NLI"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "MiniCheck fine-tunes a small model competitive with GPT-4 at roughly two orders of magnitude lower inference cost"
+  },
+  {
+   "name": "BERT",
+   "type": "Tool",
+   "quote": "FactCC trains a BERT classifier on synthetic perturbations"
+  },
+  {
+   "name": "BERTScore",
+   "type": "Metric",
+   "quote": "(NLI, BERTScore, or n-gram overlap)"
+  },
+  {
+   "name": "Zero-reference detection",
+   "type": "Concept",
+   "quote": "Zero-reference detection is nearly impossible."
+  },
+  {
+   "name": "automated detection",
+   "type": "Concept",
+   "quote": "automated detection is insufficient and human review remains necessary for high-stakes content"
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "automated detection is insufficient and human review remains necessary for high-stakes content"
+  },
+  {
+   "name": "lightweight detection",
+   "type": "Concept",
+   "quote": "lightweight detection (n-gram consistency or a small NLI model)"
+  },
+  {
+   "name": "n-gram consistency",
+   "type": "Method",
+   "quote": "lightweight detection (n-gram consistency or a small NLI model)"
+  },
+  {
+   "name": "small NLI model",
+   "type": "Tool",
+   "quote": "lightweight detection (n-gram consistency or a small NLI model)"
+  },
+  {
+   "name": "expensive methods",
+   "type": "Concept",
+   "quote": "expensive methods (FActScore, full KB verification)"
+  },
+  {
+   "name": "full KB verification",
+   "type": "Method",
+   "quote": "expensive methods (FActScore, full KB verification)"
+  },
+  {
+   "name": "full external verification",
+   "type": "Method",
+   "quote": "detection becomes nearly impossible without full external verification"
+  }
+ ],
+ "relations": [
+  {
+   "source": "self-consistency checks",
+   "relation": "uses",
+   "target": "SelfCheckGPT",
+   "quote": "self-consistency checks via SelfCheckGPT's independent sampling",
+   "verifier": "supported",
+   "verifier_reason": "Quote says checks are done via SelfCheckGPT's independent sampling.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "FactCC",
+   "relation": "part_of",
+   "target": "learned detectors",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
+   "verifier": "supported",
+   "verifier_reason": "FactCC is listed inside learned detectors."
+  },
+  {
+   "source": "MiniCheck",
+   "relation": "part_of",
+   "target": "learned detectors",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
+   "verifier": "supported",
+   "verifier_reason": "MiniCheck is listed inside learned detectors."
+  },
+  {
+   "source": "TRUE",
+   "relation": "part_of",
+   "target": "learned detectors",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
+   "verifier": "supported",
+   "verifier_reason": "TRUE is listed inside learned detectors."
+  },
+  {
+   "source": "FActScore",
+   "relation": "uses",
+   "target": "NLI",
+   "quote": "FActScore instead retrieves Wikipedia passages and scores each atomic fact with NLI",
+   "verifier": "supported",
+   "verifier_reason": "FActScore scores atomic facts with NLI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "SelfCheckGPT",
+   "relation": "uses",
+   "target": "NLI",
+   "quote": "SelfCheckGPT samples n independent passages and scores how often each claim is contradicted across samples (NLI, BERTScore, or n-gram overlap)",
+   "verifier": "supported",
+   "verifier_reason": "NLI is listed among SelfCheckGPT scoring methods.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "FactCC",
+   "relation": "uses",
+   "target": "BERT",
+   "quote": "FactCC trains a BERT classifier on synthetic perturbations",
+   "verifier": "supported",
+   "verifier_reason": "FactCC trains a BERT classifier.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "FActScore",
+   "relation": "contrasts_with",
+   "target": "Wikidata",
+   "quote": "verified against structured databases like Wikidata; FActScore instead retrieves Wikipedia passages",
+   "verifier": "supported",
+   "verifier_reason": "FActScore is contrasted with Wikidata verification via 'instead'."
+  },
+  {
+   "source": "MiniCheck",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "quote": "MiniCheck fine-tunes a small model competitive with GPT-4 at roughly two orders of magnitude lower inference cost",
+   "verifier": "supported",
+   "verifier_reason": "MiniCheck is described as competitive with GPT-4."
+  },
+  {
+   "source": "automated detection",
+   "relation": "contrasts_with",
+   "target": "human review",
+   "quote": "automated detection is insufficient and human review remains necessary for high-stakes content",
+   "verifier": "supported",
+   "verifier_reason": "Automated detection is set against human review as insufficient vs necessary."
+  },
+  {
+   "source": "n-gram consistency",
+   "relation": "part_of",
+   "target": "lightweight detection",
+   "quote": "lightweight detection (n-gram consistency or a small NLI model)",
+   "verifier": "supported",
+   "verifier_reason": "n-gram consistency is listed inside lightweight detection."
+  },
+  {
+   "source": "small NLI model",
+   "relation": "part_of",
+   "target": "lightweight detection",
+   "quote": "lightweight detection (n-gram consistency or a small NLI model)",
+   "verifier": "supported",
+   "verifier_reason": "small NLI model is listed inside lightweight detection."
+  },
+  {
+   "source": "FActScore",
+   "relation": "part_of",
+   "target": "expensive methods",
+   "quote": "expensive methods (FActScore, full KB verification)",
+   "verifier": "supported",
+   "verifier_reason": "FActScore is listed inside expensive methods."
+  },
+  {
+   "source": "full KB verification",
+   "relation": "part_of",
+   "target": "expensive methods",
+   "quote": "expensive methods (FActScore, full KB verification)",
+   "verifier": "supported",
+   "verifier_reason": "full KB verification is listed inside expensive methods."
+  },
+  {
+   "source": "Zero-reference detection",
+   "relation": "depends_on",
+   "target": "full external verification",
+   "quote": "Zero-reference detection is nearly impossible. When no reference exists and the model generates novel content, detection becomes nearly impossible without full external verification",
+   "verifier": "supported",
+   "verifier_reason": "Detection is nearly impossible without full external verification."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "SummaC",
+    "type": "Tool",
+    "quote": "entailment-based scoring with SummaC-style sentence-max aggregation"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "FActScore",
+    "type": "Metric",
+    "quote": "knowledge base verification with FActScore-style retrieval hybrid"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "entailment-based scoring",
+    "relation": "uses",
+    "target": "SummaC",
+    "quote": "entailment-based scoring with SummaC-style sentence-max aggregation"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "knowledge base verification",
+    "relation": "uses",
+    "target": "FActScore",
+    "quote": "knowledge base verification with FActScore-style retrieval hybrid"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 37,
+  "relations": 19
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "learned detectors",
+   "quote": "learned detectors (FactCC, MiniCheck, TRUE) plus LLM-as-judge",
+   "verifier": "co_mention",
+   "verifier_reason": "LLM-as-judge is added separately, not inside learned detectors."
+  },
+  {
+   "source": "SelfCheckGPT",
+   "relation": "uses",
+   "target": "BERTScore",
+   "quote": "SelfCheckGPT samples n independent passages and scores how often each claim is contradicted across samples (NLI, BERTScore, or n-gram overlap)",
+   "verifier": "supported",
+   "verifier_reason": "BERTScore is listed among SelfCheckGPT scoring methods.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

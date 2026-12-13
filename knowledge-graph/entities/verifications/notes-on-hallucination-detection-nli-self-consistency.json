@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-hallucination-detection-nli-self-consistency",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1418,
+ "completion_tokens": 1949,
+ "reasoning_tokens": 1344,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.6,
+ "completion_tokens_all": 1949,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "self-consistency checks",
+   "relation": "uses",
+   "target": "SelfCheckGPT",
+   "verdict": "supported",
+   "reason": "Quote says checks are done via SelfCheckGPT's independent sampling."
+  },
+  {
+   "id": 1,
+   "source": "FactCC",
+   "relation": "part_of",
+   "target": "learned detectors",
+   "verdict": "supported",
+   "reason": "FactCC is listed inside learned detectors."
+  },
+  {
+   "id": 2,
+   "source": "MiniCheck",
+   "relation": "part_of",
+   "target": "learned detectors",
+   "verdict": "supported",
+   "reason": "MiniCheck is listed inside learned detectors."
+  },
+  {
+   "id": 3,
+   "source": "TRUE",
+   "relation": "part_of",
+   "target": "learned detectors",
+   "verdict": "supported",
+   "reason": "TRUE is listed inside learned detectors."
+  },
+  {
+   "id": 4,
+   "source": "LLM-as-judge",
+   "relation": "part_of",
+   "target": "learned detectors",
+   "verdict": "co_mention",
+   "reason": "LLM-as-judge is added separately, not inside learned detectors."
+  },
+  {
+   "id": 5,
+   "source": "FActScore",
+   "relation": "uses",
+   "target": "NLI",
+   "verdict": "supported",
+   "reason": "FActScore scores atomic facts with NLI."
+  },
+  {
+   "id": 6,
+   "source": "SelfCheckGPT",
+   "relation": "uses",
+   "target": "NLI",
+   "verdict": "supported",
+   "reason": "NLI is listed among SelfCheckGPT scoring methods."
+  },
+  {
+   "id": 7,
+   "source": "SelfCheckGPT",
+   "relation": "uses",
+   "target": "BERTScore",
+   "verdict": "supported",
+   "reason": "BERTScore is listed among SelfCheckGPT scoring methods."
+  },
+  {
+   "id": 8,
+   "source": "FactCC",
+   "relation": "uses",
+   "target": "BERT",
+   "verdict": "supported",
+   "reason": "FactCC trains a BERT classifier."
+  },
+  {
+   "id": 9,
+   "source": "FActScore",
+   "relation": "contrasts_with",
+   "target": "Wikidata",
+   "verdict": "supported",
+   "reason": "FActScore is contrasted with Wikidata verification via 'instead'."
+  },
+  {
+   "id": 10,
+   "source": "MiniCheck",
+   "relation": "contrasts_with",
+   "target": "GPT-4",
+   "verdict": "supported",
+   "reason": "MiniCheck is described as competitive with GPT-4."
+  },
+  {
+   "id": 11,
+   "source": "automated detection",
+   "relation": "contrasts_with",
+   "target": "human review",
+   "verdict": "supported",
+   "reason": "Automated detection is set against human review as insufficient vs necessary."
+  },
+  {
+   "id": 12,
+   "source": "n-gram consistency",
+   "relation": "part_of",
+   "target": "lightweight detection",
+   "verdict": "supported",
+   "reason": "n-gram consistency is listed inside lightweight detection."
+  },
+  {
+   "id": 13,
+   "source": "small NLI model",
+   "relation": "part_of",
+   "target": "lightweight detection",
+   "verdict": "supported",
+   "reason": "small NLI model is listed inside lightweight detection."
+  },
+  {
+   "id": 14,
+   "source": "FActScore",
+   "relation": "part_of",
+   "target": "expensive methods",
+   "verdict": "supported",
+   "reason": "FActScore is listed inside expensive methods."
+  },
+  {
+   "id": 15,
+   "source": "full KB verification",
+   "relation": "part_of",
+   "target": "expensive methods",
+   "verdict": "supported",
+   "reason": "full KB verification is listed inside expensive methods."
+  },
+  {
+   "id": 16,
+   "source": "Zero-reference detection",
+   "relation": "depends_on",
+   "target": "full external verification",
+   "verdict": "supported",
+   "reason": "Detection is nearly impossible without full external verification."
+  }
+ ]
+}

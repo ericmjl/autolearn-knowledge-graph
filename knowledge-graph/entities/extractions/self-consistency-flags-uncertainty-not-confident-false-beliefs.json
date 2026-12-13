@@ -1,0 +1,175 @@
+{
+ "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bb9b066bbcd64e78",
+ "extracted_at": "2026-12-13T01:22:56-05:00",
+ "prompt_tokens": 1425,
+ "completion_tokens": 5811,
+ "reasoning_tokens": 4622,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.6,
+ "completion_tokens_all": 5811,
+ "entities": [
+  {
+   "name": "Self-consistency",
+   "type": "Method",
+   "quote": "Self-consistency flags uncertainty-driven claims and stays blind to confidently encoded false beliefs"
+  },
+  {
+   "name": "confidently encoded false beliefs",
+   "type": "Concept",
+   "quote": "Self-consistency flags uncertainty-driven claims and stays blind to confidently encoded false beliefs"
+  },
+  {
+   "name": "sampling variance",
+   "type": "Concept",
+   "quote": "because its only reference is the model's own sampling variance"
+  },
+  {
+   "name": "NLI",
+   "type": "Method",
+   "quote": "in three ways (NLI, BERTScore, or n-gram overlap)"
+  },
+  {
+   "name": "BERTScore",
+   "type": "Metric",
+   "quote": "in three ways (NLI, BERTScore, or n-gram overlap)"
+  },
+  {
+   "name": "FActScore",
+   "type": "Metric",
+   "quote": "FActScore covers the same gap from the other side"
+  },
+  {
+   "name": "Wikipedia",
+   "type": "Dataset",
+   "quote": "scoring each against retrieved Wikipedia passages"
+  },
+  {
+   "name": "token-level detection",
+   "type": "Method",
+   "quote": "token-level detection with NLI explanation beats sentence-level judging at production volume"
+  },
+  {
+   "name": "sentence-level judging",
+   "type": "Method",
+   "quote": "token-level detection with NLI explanation beats sentence-level judging at production volume"
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "human review kept for high-stakes open-domain content"
+  },
+  {
+   "name": "automated detection",
+   "type": "Concept",
+   "quote": "since automated detection there is insufficient"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Self-consistency",
+   "relation": "contrasts_with",
+   "target": "confidently encoded false beliefs",
+   "quote": "Self-consistency flags uncertainty-driven claims and stays blind to confidently encoded false beliefs",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts flagging uncertainty-driven claims with blindness to false beliefs."
+  },
+  {
+   "source": "Self-consistency",
+   "relation": "depends_on",
+   "target": "sampling variance",
+   "quote": "Self-consistency flags uncertainty-driven claims and stays blind to confidently encoded false beliefs, because its only reference is the model's own sampling variance",
+   "verifier": "supported",
+   "verifier_reason": "Quote says its only reference is the model's own sampling variance."
+  },
+  {
+   "source": "FActScore",
+   "relation": "uses",
+   "target": "Wikipedia",
+   "quote": "FActScore covers the same gap from the other side, decomposing output into atomic facts and scoring each against retrieved Wikipedia passages with an NLI model",
+   "verifier": "supported",
+   "verifier_reason": "Quote says facts are scored against retrieved Wikipedia passages.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "FActScore",
+   "relation": "uses",
+   "target": "NLI",
+   "quote": "FActScore covers the same gap from the other side, decomposing output into atomic facts and scoring each against retrieved Wikipedia passages with an NLI model",
+   "verifier": "supported",
+   "verifier_reason": "Quote says scoring is done with an NLI model.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "token-level detection",
+   "relation": "improves_on",
+   "target": "sentence-level judging",
+   "quote": "token-level detection with NLI explanation beats sentence-level judging at production volume",
+   "verifier": "supported",
+   "verifier_reason": "Quote says token-level detection beats sentence-level judging."
+  },
+  {
+   "source": "token-level detection",
+   "relation": "uses",
+   "target": "NLI",
+   "quote": "token-level detection with NLI explanation beats sentence-level judging at production volume",
+   "verifier": "supported",
+   "verifier_reason": "Quote says token-level detection uses NLI explanation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "human review",
+   "relation": "contrasts_with",
+   "target": "automated detection",
+   "quote": "human review kept for high-stakes open-domain content, since automated detection there is insufficient",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets human review against insufficient automated detection."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "SelfCheckGPT",
+    "type": "Method",
+    "quote": "the only remaining signal comes from the Brenndoerfer source: SelfCheckGPT-style self-consistency"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "SelfCheckGPT",
+    "relation": "uses",
+    "target": "NLI",
+    "quote": "the only remaining signal comes from the Brenndoerfer source: SelfCheckGPT-style self-consistency. That approach samples k independent passages and scores how often a claim contradicts across them, in three ways (NLI, BERTScore, or n-gram overlap)"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "SelfCheckGPT",
+    "relation": "uses",
+    "target": "BERTScore",
+    "quote": "the only remaining signal comes from the Brenndoerfer source: SelfCheckGPT-style self-consistency. That approach samples k independent passages and scores how often a claim contradicts across them, in three ways (NLI, BERTScore, or n-gram overlap)"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

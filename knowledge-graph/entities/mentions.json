@@ -20409,7 +20409,7 @@
   "type": "Method",
   "quote": "In the PromptOps source, a Controller opens an optimization pass",
   "id": "promptops",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
@@ -20418,7 +20418,7 @@
   "type": "Method",
   "quote": "In the PromptOps source, a Controller opens an optimization pass",
   "id": "controller",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
@@ -20427,7 +20427,7 @@
   "type": "Method",
   "quote": "A High-Small sliding-window trigger cuts post-shift MAE below its periodic counterpart",
   "id": "high-small-sliding-window-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
@@ -20436,7 +20436,7 @@
   "type": "Metric",
   "quote": "cuts post-shift MAE below its periodic counterpart",
   "id": "mae",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
@@ -20454,7 +20454,7 @@
   "type": "Method",
   "quote": "0.47 vs 0.53 for Rubric Synthesis",
   "id": "rubric-synthesis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
@@ -20463,7 +20463,7 @@
   "type": "Dataset",
   "quote": "on the 500-turn FairBotBench streams",
   "id": "fairbotbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
@@ -20472,7 +20472,7 @@
   "type": "Concept",
   "quote": "A judge stays calibrated by a closed-loop control system, not by a calendar re-check.",
   "id": "closed-loop-control-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
@@ -43137,6 +43137,267 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "Hallucination Detection",
+  "type": "Concept",
+  "quote": "Notes on: Hallucination Detection: NLI, Self-Consistency",
+  "id": "hallucination-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "NLI",
+  "type": "Method",
+  "quote": "Notes on: Hallucination Detection: NLI, Self-Consistency",
+  "id": "nli",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "Self-Consistency",
+  "type": "Method",
+  "quote": "Notes on: Hallucination Detection: NLI, Self-Consistency",
+  "id": "self-consistency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "Brenndoerfer source",
+  "type": "Paper",
+  "quote": "The Brenndoerfer source maps four families of hallucination detection",
+  "id": "brenndoerfer-source",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "entailment-based scoring",
+  "type": "Method",
+  "quote": "entailment-based scoring with SummaC-style sentence-max aggregation",
+  "id": "entailment-based-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "knowledge base verification",
+  "type": "Method",
+  "quote": "knowledge base verification with FActScore-style retrieval hybrid",
+  "id": "knowledge-base-verification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "self-consistency checks",
+  "type": "Method",
+  "quote": "self-consistency checks via SelfCheckGPT's independent sampling",
+  "id": "self-consistency-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "SelfCheckGPT",
+  "type": "Tool",
+  "quote": "self-consistency checks via SelfCheckGPT's independent sampling",
+  "id": "selfcheckgpt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "learned detectors",
+  "type": "Concept",
+  "quote": "learned detectors (FactCC, MiniCheck, TRUE) plus LLM-as-judge",
+  "id": "learned-detectors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "FactCC",
+  "type": "Tool",
+  "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
+  "id": "factcc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "MiniCheck",
+  "type": "Tool",
+  "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
+  "id": "minicheck",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "TRUE",
+  "type": "Tool",
+  "quote": "learned detectors (FactCC, MiniCheck, TRUE)",
+  "id": "true",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "learned detectors (FactCC, MiniCheck, TRUE) plus LLM-as-judge",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "hallucination",
+  "type": "Concept",
+  "quote": "Entailment detection frames hallucination as NLI.",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "SummaC",
+  "type": "Method",
+  "quote": "SummaC scores sentence-max then averages.",
+  "id": "summac",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "Wikidata",
+  "type": "Tool",
+  "quote": "verified against structured databases like Wikidata",
+  "id": "wikidata",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "FActScore",
+  "type": "Method",
+  "quote": "FActScore instead retrieves Wikipedia passages and scores each atomic fact with NLI",
+  "id": "factscore",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "MiniCheck fine-tunes a small model competitive with GPT-4 at roughly two orders of magnitude lower inference cost",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "BERT",
+  "type": "Tool",
+  "quote": "FactCC trains a BERT classifier on synthetic perturbations",
+  "id": "bert",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "BERTScore",
+  "type": "Metric",
+  "quote": "(NLI, BERTScore, or n-gram overlap)",
+  "id": "bertscore",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "Zero-reference detection",
+  "type": "Concept",
+  "quote": "Zero-reference detection is nearly impossible.",
+  "id": "zero-reference-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "automated detection",
+  "type": "Concept",
+  "quote": "automated detection is insufficient and human review remains necessary for high-stakes content",
+  "id": "automated-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "human review",
+  "type": "Concept",
+  "quote": "automated detection is insufficient and human review remains necessary for high-stakes content",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "lightweight detection",
+  "type": "Concept",
+  "quote": "lightweight detection (n-gram consistency or a small NLI model)",
+  "id": "lightweight-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "n-gram consistency",
+  "type": "Method",
+  "quote": "lightweight detection (n-gram consistency or a small NLI model)",
+  "id": "n-gram-consistency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "small NLI model",
+  "type": "Tool",
+  "quote": "lightweight detection (n-gram consistency or a small NLI model)",
+  "id": "small-nli-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "expensive methods",
+  "type": "Concept",
+  "quote": "expensive methods (FActScore, full KB verification)",
+  "id": "expensive-methods",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "full KB verification",
+  "type": "Method",
+  "quote": "expensive methods (FActScore, full KB verification)",
+  "id": "full-kb-verification",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-hallucination-detection-nli-self-consistency",
+  "kind": "source-note",
+  "surface": "full external verification",
+  "type": "Method",
+  "quote": "detection becomes nearly impossible without full external verification",
+  "id": "full-external-verification",
+  "how": "new"
+ },
+ {
   "note": "notes-on-harness-affects-cost-more-than-correctness",
   "kind": "source-note",
   "surface": "SWE-bench Lite",
@@ -58884,7 +59145,7 @@
   "type": "Tool",
   "quote": "Across FairBotBench 500-turn streams using GPT-5.4-nano and a gemma-4-26B-A4B judge",
   "id": "gemma-4-26b-a4b-it",
-  "how": "auto-merge string=0.91 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
@@ -58902,7 +59163,7 @@
   "type": "Concept",
   "quote": "a Dispatcher selects the optimization procedure",
   "id": "dispatcher",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
@@ -58938,7 +59199,7 @@
   "type": "Concept",
   "quote": "improving on the periodic results (0.59 and 0.53)",
   "id": "periodic-results",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
@@ -58956,7 +59217,7 @@
   "type": "Concept",
   "quote": "Judge drift comes from stream changes, not a changed judge model.",
   "id": "stream-changes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
@@ -83850,6 +84111,105 @@
   "type": "Concept",
   "quote": "strip the authorship signal from the scoring prompt",
   "id": "scoring-prompt",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "Self-consistency",
+  "type": "Method",
+  "quote": "Self-consistency flags uncertainty-driven claims and stays blind to confidently encoded false beliefs",
+  "id": "self-consistency",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "confidently encoded false beliefs",
+  "type": "Concept",
+  "quote": "Self-consistency flags uncertainty-driven claims and stays blind to confidently encoded false beliefs",
+  "id": "confidently-encoded-false-beliefs",
+  "how": "new"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "sampling variance",
+  "type": "Concept",
+  "quote": "because its only reference is the model's own sampling variance",
+  "id": "sampling-variance",
+  "how": "new"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "NLI",
+  "type": "Method",
+  "quote": "in three ways (NLI, BERTScore, or n-gram overlap)",
+  "id": "nli",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "BERTScore",
+  "type": "Metric",
+  "quote": "in three ways (NLI, BERTScore, or n-gram overlap)",
+  "id": "bertscore",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "FActScore",
+  "type": "Metric",
+  "quote": "FActScore covers the same gap from the other side",
+  "id": "factscore",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "Wikipedia",
+  "type": "Dataset",
+  "quote": "scoring each against retrieved Wikipedia passages",
+  "id": "wikipedia",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "token-level detection",
+  "type": "Method",
+  "quote": "token-level detection with NLI explanation beats sentence-level judging at production volume",
+  "id": "token-level-detection",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "sentence-level judging",
+  "type": "Method",
+  "quote": "token-level detection with NLI explanation beats sentence-level judging at production volume",
+  "id": "sentence-level-judging",
+  "how": "new"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "human review",
+  "type": "Concept",
+  "quote": "human review kept for high-stakes open-domain content",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+  "kind": "evergreen",
+  "surface": "automated detection",
+  "type": "Concept",
+  "quote": "since automated detection there is insufficient",
+  "id": "automated-detection",
   "how": "alias"
  },
  {
