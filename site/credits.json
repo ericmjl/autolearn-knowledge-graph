@@ -1294,6 +1294,13 @@
   "publication": "RAM @ Meta AI",
   "date": "2024-11-28"
  },
+ "hallucination-detection-nli-self-consistency": {
+  "title": "Hallucination Detection: NLI, Self-Consistency",
+  "url": "https://mbrenndoerfer.com/writing/hallucination-detection",
+  "authors": "Michael Brenndoerfer",
+  "publication": "Michael Brenndoerfer",
+  "date": "2026-03-19"
+ },
  "harness-affects-cost-more-than-correctness": {
   "title": "Harness affects cost more than correctness",
   "url": "https://arena.ai/blog/coding-agents-harness-tax",
