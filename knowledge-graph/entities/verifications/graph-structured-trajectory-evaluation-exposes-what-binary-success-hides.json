@@ -1,0 +1,70 @@
+{
+ "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1120,
+ "completion_tokens": 650,
+ "reasoning_tokens": 404,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.8,
+ "completion_tokens_all": 650,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Graph-structured trajectory evaluation",
+   "relation": "contrasts_with",
+   "target": "binary success rates",
+   "verdict": "supported",
+   "reason": "Quote sets graph-structured evaluation against binary success rates."
+  },
+  {
+   "id": 1,
+   "source": "Graph-structured trajectory evaluation",
+   "relation": "uses",
+   "target": "weighted action graph",
+   "verdict": "supported",
+   "reason": "Quote says it aggregates trajectories into one weighted action graph."
+  },
+  {
+   "id": 2,
+   "source": "WebGraphEval",
+   "relation": "measured_by",
+   "target": "necessity",
+   "verdict": "supported",
+   "reason": "Quote reports necessity rising within WebGraphEval."
+  },
+  {
+   "id": 3,
+   "source": "UI-TARS",
+   "relation": "measured_by",
+   "target": "necessity",
+   "verdict": "supported",
+   "reason": "Quote reports UI-TARS action necessity."
+  },
+  {
+   "id": 4,
+   "source": "UI-TARS",
+   "relation": "measured_by",
+   "target": "success rate",
+   "verdict": "supported",
+   "reason": "Quote reports UI-TARS success rate."
+  },
+  {
+   "id": 5,
+   "source": "IBM CUGA",
+   "relation": "measured_by",
+   "target": "necessity",
+   "verdict": "supported",
+   "reason": "Quote reports IBM CUGA necessity."
+  },
+  {
+   "id": 6,
+   "source": "IBM CUGA",
+   "relation": "measured_by",
+   "target": "success rate",
+   "verdict": "supported",
+   "reason": "Quote reports IBM CUGA success rate."
+  }
+ ]
+}

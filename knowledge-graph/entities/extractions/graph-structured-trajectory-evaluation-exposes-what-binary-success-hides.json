@@ -1,0 +1,126 @@
+{
+ "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1b3a1ca8e516b8f9",
+ "extracted_at": "2026-12-13T13:24:25-05:00",
+ "prompt_tokens": 1489,
+ "completion_tokens": 3714,
+ "reasoning_tokens": 2818,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 377.8,
+ "completion_tokens_all": 15714,
+ "entities": [
+  {
+   "name": "Graph-structured trajectory evaluation",
+   "type": "Concept",
+   "quote": "Graph-structured trajectory evaluation restores that structure for environments where the transcript is not a terminal log"
+  },
+  {
+   "name": "binary success rates",
+   "type": "Concept",
+   "quote": "Binary success rates and single reference trajectories leave the structure of agent behavior invisible."
+  },
+  {
+   "name": "WebGraphEval",
+   "type": "Paper",
+   "quote": "In the WebGraphEval source, actions are canonicalized with an LLM, merged by a 0.9 normalized edit-distance threshold, and edges are classified as traps, critical paths, or bottlenecks."
+  },
+  {
+   "name": "weighted action graph",
+   "type": "Concept",
+   "quote": "by aggregating the population of trajectories into one weighted action graph"
+  },
+  {
+   "name": "UI-TARS",
+   "type": "Tool",
+   "quote": "UI-TARS reaches 82.0% action necessity with a 38.7% success rate"
+  },
+  {
+   "name": "IBM CUGA",
+   "type": "Tool",
+   "quote": "IBM CUGA reaches 80.6% necessity with a 59.0% success rate"
+  },
+  {
+   "name": "necessity",
+   "type": "Metric",
+   "quote": "In the WebGraphEval source, necessity rises from 68% on first attempts to over 83% after ten attempts"
+  },
+  {
+   "name": "success rate",
+   "type": "Metric",
+   "quote": "UI-TARS reaches 82.0% action necessity with a 38.7% success rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Graph-structured trajectory evaluation",
+   "relation": "contrasts_with",
+   "target": "binary success rates",
+   "quote": "Binary success rates and single reference trajectories leave the structure of agent behavior invisible. Graph-structured trajectory evaluation restores that structure",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets graph-structured evaluation against binary success rates."
+  },
+  {
+   "source": "Graph-structured trajectory evaluation",
+   "relation": "uses",
+   "target": "weighted action graph",
+   "quote": "Graph-structured trajectory evaluation restores that structure for environments where the transcript is not a terminal log, such as web and multi-agent runs, by aggregating the population of trajectories into one weighted action graph.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says it aggregates trajectories into one weighted action graph.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "WebGraphEval",
+   "relation": "measured_by",
+   "target": "necessity",
+   "quote": "In the WebGraphEval source, necessity rises from 68% on first attempts to over 83% after ten attempts",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports necessity rising within WebGraphEval."
+  },
+  {
+   "source": "UI-TARS",
+   "relation": "measured_by",
+   "target": "necessity",
+   "quote": "UI-TARS reaches 82.0% action necessity with a 38.7% success rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports UI-TARS action necessity."
+  },
+  {
+   "source": "UI-TARS",
+   "relation": "measured_by",
+   "target": "success rate",
+   "quote": "UI-TARS reaches 82.0% action necessity with a 38.7% success rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports UI-TARS success rate."
+  },
+  {
+   "source": "IBM CUGA",
+   "relation": "measured_by",
+   "target": "necessity",
+   "quote": "IBM CUGA reaches 80.6% necessity with a 59.0% success rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports IBM CUGA necessity."
+  },
+  {
+   "source": "IBM CUGA",
+   "relation": "measured_by",
+   "target": "success rate",
+   "quote": "IBM CUGA reaches 80.6% necessity with a 59.0% success rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports IBM CUGA success rate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -39785,6 +39785,72 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "graph-structured-trajectory-evaluation": {
+   "name": "Graph-structured trajectory evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "binary-success-rates": {
+   "name": "binary success rates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "webgrapheval": {
+   "name": "WebGraphEval",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-action-graph": {
+   "name": "weighted action graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ui-tars": {
+   "name": "UI-TARS",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ibm-cuga": {
+   "name": "IBM CUGA",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "necessity": {
+   "name": "necessity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reward-backpropagation": {
+   "name": "reward backpropagation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "necessity-labels": {
+   "name": "necessity labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-4o-2024-08-06": {
+   "name": "GPT-4o-2024-08-06",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jace.ai": {
+   "name": "Jace.AI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -58350,6 +58416,16 @@
    "string": 0.75,
    "cosine": 0.935,
    "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT-4o-2024-08-06",
+   "b": "gpt-4.1-2025-04-14",
+   "b_id": "gpt-4.1-2025-04-14",
+   "string": 0.629,
+   "cosine": 0.925,
+   "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

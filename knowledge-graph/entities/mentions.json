@@ -17325,6 +17325,78 @@
   "how": "alias"
  },
  {
+  "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "Graph-structured trajectory evaluation",
+  "type": "Concept",
+  "quote": "Graph-structured trajectory evaluation restores that structure for environments where the transcript is not a terminal log",
+  "id": "graph-structured-trajectory-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "binary success rates",
+  "type": "Concept",
+  "quote": "Binary success rates and single reference trajectories leave the structure of agent behavior invisible.",
+  "id": "binary-success-rates",
+  "how": "new"
+ },
+ {
+  "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "WebGraphEval",
+  "type": "Paper",
+  "quote": "In the WebGraphEval source, actions are canonicalized with an LLM, merged by a 0.9 normalized edit-distance threshold, and edges are classified as traps, critical paths, or bottlenecks.",
+  "id": "webgrapheval",
+  "how": "new"
+ },
+ {
+  "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "weighted action graph",
+  "type": "Concept",
+  "quote": "by aggregating the population of trajectories into one weighted action graph",
+  "id": "weighted-action-graph",
+  "how": "new"
+ },
+ {
+  "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "UI-TARS",
+  "type": "Tool",
+  "quote": "UI-TARS reaches 82.0% action necessity with a 38.7% success rate",
+  "id": "ui-tars",
+  "how": "new"
+ },
+ {
+  "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "IBM CUGA",
+  "type": "Tool",
+  "quote": "IBM CUGA reaches 80.6% necessity with a 59.0% success rate",
+  "id": "ibm-cuga",
+  "how": "new"
+ },
+ {
+  "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "necessity",
+  "type": "Metric",
+  "quote": "In the WebGraphEval source, necessity rises from 68% on first attempts to over 83% after ten attempts",
+  "id": "necessity",
+  "how": "new"
+ },
+ {
+  "note": "graph-structured-trajectory-evaluation-exposes-what-binary-success-hides",
+  "kind": "evergreen",
+  "surface": "success rate",
+  "type": "Metric",
+  "quote": "UI-TARS reaches 82.0% action necessity with a 38.7% success rate",
+  "id": "success-rate",
+  "how": "alias"
+ },
+ {
   "note": "green-exit-codes-certify-nothing-so-verify-the-artifact",
   "kind": "evergreen",
   "surface": "green exit code",
@@ -65868,7 +65940,7 @@
   "type": "Dataset",
   "quote": "A role-aware benchmark suite (AgentCARD) evaluates LLM agent teams across role assignment and deployment mode.",
   "id": "agentcard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65877,7 +65949,7 @@
   "type": "Concept",
   "quote": "Heterogeneous teams, where different models fill different roles, consistently occupy the cost-accuracy frontier",
   "id": "heterogeneous-teams",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65886,7 +65958,7 @@
   "type": "Concept",
   "quote": "beating cost-equivalent homogeneous teams by up to 44% accuracy",
   "id": "homogeneous-teams",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65895,7 +65967,7 @@
   "type": "Dataset",
   "quote": "SWEBench is the most polarized domain: GPT-5.4 planning with MiniMax-M2.7 executing gains +44",
   "id": "swebench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65904,7 +65976,7 @@
   "type": "Dataset",
   "quote": "MedAgentBench is planner-critical (phi_P = 29.0% vs phi_E = 3.0%)",
   "id": "medagentbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65913,7 +65985,7 @@
   "type": "Dataset",
   "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench",
   "id": "imo-answerbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65922,7 +65994,7 @@
   "type": "Dataset",
   "quote": "reaching 83.8% on MCP-Atlas",
   "id": "mcp-atlas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65940,7 +66012,7 @@
   "type": "Tool",
   "quote": "GPT-5.4 planning with MiniMax-M2.7 executing gains +44",
   "id": "minimax-m2.5",
-  "how": "auto-merge string=0.92 cos=0.92"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65958,7 +66030,7 @@
   "type": "Tool",
   "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench",
   "id": "qwen3.8-27b",
-  "how": "auto-merge string=0.91 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -65967,7 +66039,7 @@
   "type": "Method",
   "quote": "A Shapley-based role-criticality diagnostic cuts model search by an order of magnitude.",
   "id": "shapley-based-diagnostic",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity",
@@ -72474,6 +72546,87 @@
   "type": "Concept",
   "quote": "Warm pools suit setups in the 10-60 second range, where JIT startup feels too slow and custom images are too heavy.",
   "id": "jit-startup",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "WebGraphEval",
+  "type": "Method",
+  "quote": "WebGraphEval builds a unified weighted action graph from multiple web-agent trajectories",
+  "id": "webgrapheval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "reward backpropagation",
+  "type": "Method",
+  "quote": "applies reward backpropagation and success-weighted edge classification",
+  "id": "reward-backpropagation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "necessity labels",
+  "type": "Concept",
+  "quote": "Necessity labels were generated by GPT-4o-2024-08-06",
+  "id": "necessity-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "GPT-4o-2024-08-06",
+  "type": "Tool",
+  "quote": "Necessity labels were generated by GPT-4o-2024-08-06",
+  "id": "gpt-4o-2024-08-06",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "human agreement",
+  "type": "Metric",
+  "quote": "validated with 404/520 human agreement (78%)",
+  "id": "human-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "UI-TARS",
+  "type": "Tool",
+  "quote": "UI-TARS only achieves 38.7% success",
+  "id": "ui-tars",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "IBM CUGA",
+  "type": "Tool",
+  "quote": "IBM CUGA reaches 59.0% with 80.6% necessity",
+  "id": "ibm-cuga",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "Jace.AI",
+  "type": "Tool",
+  "quote": "Jace.AI leading overall success at 64.78%",
+  "id": "jace.ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation",
+  "kind": "source-note",
+  "surface": "success",
+  "type": "Metric",
+  "quote": "UI-TARS only achieves 38.7% success",
+  "id": "success",
   "how": "alias"
  },
  {
@@ -84993,7 +85146,7 @@
   "type": "Concept",
   "quote": "Role assignment, not model choice, is what sets the cost-accuracy frontier for an agent team.",
   "id": "role-assignment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
@@ -85047,7 +85200,7 @@
   "type": "Dataset",
   "quote": "executor-critical on FinanceBench (34.3%)",
   "id": "financebench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
@@ -85074,7 +85227,7 @@
   "type": "Concept",
   "quote": "The mechanism is role-asymmetric cost and domain-dependent bottlenecks.",
   "id": "role-asymmetric-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
@@ -85083,7 +85236,7 @@
   "type": "Concept",
   "quote": "The mechanism is role-asymmetric cost and domain-dependent bottlenecks.",
   "id": "domain-dependent-bottlenecks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
@@ -85092,7 +85245,7 @@
   "type": "Metric",
   "quote": "planner-critical on MedAgentBench (phi_P 29.0% versus phi_E 3.0%)",
   "id": "phi_p",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",
