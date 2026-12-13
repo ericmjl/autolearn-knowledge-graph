@@ -28234,6 +28234,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes.md"
+    },
+    {
+      "id": "raw-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+      "type": "RawArticle",
+      "label": "Agent-as-a-Judge: A practical guide to agentic evaluation",
+      "title": "Agent-as-a-Judge: A practical guide to agentic evaluation",
+      "url": "https://arize.com/guides/agent-as-a-judge/",
+      "hash_sha256": "3db66fb5f052a591",
+      "fetched_at": "2026-12-13T14:02:42Z",
+      "fetch_status": "ok",
+      "domain": "arize.com",
+      "path": "raw/agent-as-a-judge-a-practical-guide-to-agentic-evaluation.md",
+      "created_at": "2026-12-13T14:15:41Z"
+    },
+    {
+      "id": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: Agent-as-a-Judge: A practical guide to agentic evaluation",
+      "title": "Notes on: Agent-as-a-Judge: A practical guide to agentic evaluation",
+      "raw": "agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+      "url": "https://arize.com/guides/agent-as-a-judge/",
+      "created_at": "2026-12-13T14:03:56Z",
+      "updated_at": "2026-12-13T14:03:56Z",
+      "path": "source-notes/notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation.md"
+    },
+    {
+      "id": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+      "type": "EvergreenNote",
+      "label": "An agentic judge earns trust through held-out reviewed records, not its own verdict",
+      "title": "An agentic judge earns trust through held-out reviewed records, not its own verdict",
+      "slug": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+      "inputs": [
+        "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+        "debugging-skill-survives-validation-only-through-observed-process-not-the-fix"
+      ],
+      "provenance_urls": [
+        "https://arize.com/guides/agent-as-a-judge/",
+        "https://inquiringlines.com/inquiring-lines/can-debugging-skills-be-validated-if-ai-training-degraded-them-first/",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-13T14:12:09Z",
+      "updated_at": "2026-12-13T14:12:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict.md"
     }
   ],
   "edges": [
@@ -42520,6 +42568,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -42583,6 +42652,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-adversarial-verification-when-ai-reviewers-share-blind-spots-latere",
       "target": "raw-adversarial-verification-when-ai-reviewers-share-blind-spots-latere"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+      "target": "raw-agent-as-a-judge-a-practical-guide-to-agentic-evaluation"
     },
     {
       "type": "SUMMARIZES",
@@ -45974,6 +46048,16 @@
       "target": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets",
       "why": "Note A builds on Note B's sandbox/classifier lesson and adds a new condition and mechanism: ambiguous or impossible tasks invite persistence workarounds, so the eval spec must state scope up front.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+      "target": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+      "target": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix"
     },
     {
       "type": "SYNTHESIZES",
@@ -52009,22 +52093,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-measuring-beyond-accuracy-saturation",
-      "target": "token-usage",
+      "source": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+      "target": "coding-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-measuring-beyond-accuracy-saturation",
-      "target": "costs-roughly",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
-      "target": "costs-roughly",
+      "source": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+      "target": "tool-results",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
