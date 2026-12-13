@@ -1,0 +1,134 @@
+{
+ "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "710ed0d6018f4bae",
+ "extracted_at": "2026-12-12T19:16:22-05:00",
+ "prompt_tokens": 1475,
+ "completion_tokens": 5281,
+ "reasoning_tokens": 4460,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 154.4,
+ "completion_tokens_all": 5281,
+ "entities": [
+  {
+   "name": "judge gate",
+   "type": "Concept",
+   "quote": "A judge gate is only as defensible as the rubric underneath it"
+  },
+  {
+   "name": "rubric",
+   "type": "Concept",
+   "quote": "A judge gate is only as defensible as the rubric underneath it"
+  },
+  {
+   "name": "calibration by measurement",
+   "type": "Method",
+   "quote": "The mechanism that makes the gate a release instrument is calibration by measurement, not by meeting."
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "An LLM judge is another rater on the same bounded packet"
+  },
+  {
+   "name": "blinded holdout comparisons",
+   "type": "Method",
+   "quote": "blinded holdout comparisons per criterion and slice"
+  },
+  {
+   "name": "position-swap",
+   "type": "Method",
+   "quote": "position-swap on a subset for pairwise evaluation"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "then exact agreement, Cohen's kappa, confusion matrices and severity distance are computed per criterion"
+  },
+  {
+   "name": "exact agreement",
+   "type": "Metric",
+   "quote": "then exact agreement, Cohen's kappa, confusion matrices and severity distance are computed per criterion"
+  },
+  {
+   "name": "append-only ratings",
+   "type": "Method",
+   "quote": "Append-only ratings with case and rubric version"
+  },
+  {
+   "name": "fail-closed coverage checks",
+   "type": "Method",
+   "quote": "fail-closed coverage checks per (case, criterion)"
+  },
+  {
+   "name": "decision contract",
+   "type": "Concept",
+   "quote": "The workflow in the new source starts with a one-sentence decision contract that names what the score controls"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge gate",
+   "relation": "uses",
+   "target": "rubric",
+   "quote": "A judge gate is only as defensible as the rubric underneath it",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties judge gate's defensibility to the rubric underneath it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM judge",
+   "relation": "uses",
+   "target": "rubric",
+   "quote": "An LLM judge is another rater on the same bounded packet: same rubric version",
+   "verifier": "supported",
+   "verifier_reason": "Quote states LLM judge uses the same rubric version.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM judge",
+   "relation": "uses",
+   "target": "blinded holdout comparisons",
+   "quote": "An LLM judge is another rater on the same bounded packet: same rubric version, same output schema, evidence required, blinded holdout comparisons per criterion and slice",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists blinded holdout comparisons per criterion and slice.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM judge",
+   "relation": "uses",
+   "target": "position-swap",
+   "quote": "An LLM judge is another rater on the same bounded packet: same rubric version, same output schema, evidence required, blinded holdout comparisons per criterion and slice, position-swap on a subset",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists position-swap on a subset as part of the judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "judge gate",
+    "relation": "uses",
+    "target": "calibration by measurement",
+    "quote": "The mechanism that makes the gate a release instrument is calibration by measurement, not by meeting."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

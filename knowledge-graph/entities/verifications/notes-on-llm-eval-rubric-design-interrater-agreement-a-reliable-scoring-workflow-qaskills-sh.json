@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 929,
+ "completion_tokens": 557,
+ "reasoning_tokens": 410,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.4,
+ "completion_tokens_all": 557,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM Eval Rubric Design Interrater Agreement",
+   "relation": "proposed_by",
+   "target": "QASkills.sh",
+   "verdict": "co_mention",
+   "reason": "Quote only shows title and site; no assertion that QASkills.sh introduced the rubric."
+  },
+  {
+   "id": 1,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "CI",
+   "verdict": "supported",
+   "reason": "Quote says run the release gate in CI, i.e. it runs in CI."
+  },
+  {
+   "id": 2,
+   "source": "append-only ratings",
+   "relation": "part_of",
+   "target": "release gate",
+   "verdict": "co_mention",
+   "reason": "Ratings are mentioned as a companion to the gate, not as a component of it."
+  }
+ ]
+}

@@ -38312,6 +38312,60 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "llm-eval-rubric-design-interrater-agreement": {
+   "name": "LLM Eval Rubric Design Interrater Agreement",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-agreement": {
+   "name": "exact agreement",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "append-only-ratings": {
+   "name": "append-only ratings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independent-scoring": {
+   "name": "independent scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-by-measurement": {
+   "name": "calibration by measurement",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blinded-holdout-comparisons": {
+   "name": "blinded holdout comparisons",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-swap": {
+   "name": "position-swap",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fail-closed-coverage-checks": {
+   "name": "fail-closed coverage checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decision-contract": {
+   "name": "decision contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -56067,6 +56121,36 @@
    "string": 0.824,
    "cosine": 0.792,
    "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exact agreement",
+   "b": "exact-match agreement",
+   "b_id": "exact-match-agreement",
+   "string": 0.833,
+   "cosine": 0.901,
+   "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "independent scoring",
+   "b": "independent voting",
+   "b_id": "independent-voting",
+   "string": 0.865,
+   "cosine": 0.795,
+   "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position-swap",
+   "b": "Position bias",
+   "b_id": "position-bias",
+   "string": 0.8,
+   "cosine": 0.74,
+   "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "942767cc43e719f3",
+ "extracted_at": "2026-12-12T19:16:51-05:00",
+ "prompt_tokens": 1842,
+ "completion_tokens": 5531,
+ "reasoning_tokens": 4791,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 183.1,
+ "completion_tokens_all": 5531,
+ "entities": [
+  {
+   "name": "LLM Eval Rubric Design Interrater Agreement",
+   "type": "Paper",
+   "quote": "Notes on: LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh"
+  },
+  {
+   "name": "QASkills.sh",
+   "type": "Organization",
+   "quote": "Notes on: LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Exact agreement and Cohen's kappa are computed per criterion"
+  },
+  {
+   "name": "exact agreement",
+   "type": "Metric",
+   "quote": "Exact agreement and Cohen's kappa are computed per criterion"
+  },
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "run the release gate in CI with append-only ratings"
+  },
+  {
+   "name": "CI",
+   "type": "Tool",
+   "quote": "run the release gate in CI with append-only ratings"
+  },
+  {
+   "name": "append-only ratings",
+   "type": "Concept",
+   "quote": "run the release gate in CI with append-only ratings"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "Treat the LLM judge as another rater"
+  },
+  {
+   "name": "holdout set",
+   "type": "Concept",
+   "quote": "a fresh holdout set must be scored rather than reusing cases everyone remembers"
+  },
+  {
+   "name": "confusion matrix",
+   "type": "Concept",
+   "quote": "plus a confusion matrix, label prevalence, sample size, and severity distance"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "pairwise evaluations should swap A and B on a subset to detect position bias"
+  },
+  {
+   "name": "independent scoring",
+   "type": "Method",
+   "quote": "calibrate raters on representative and borderline cases with independent scoring before discussion"
+  }
+ ],
+ "relations": [
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "CI",
+   "quote": "run the release gate in CI with append-only ratings",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run the release gate in CI, i.e. it runs in CI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "LLM Eval Rubric Design Interrater Agreement",
+   "relation": "proposed_by",
+   "target": "QASkills.sh",
+   "quote": "Notes on: LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only shows title and site; no assertion that QASkills.sh introduced the rubric."
+  },
+  {
+   "source": "append-only ratings",
+   "relation": "part_of",
+   "target": "release gate",
+   "quote": "run the release gate in CI with append-only ratings",
+   "verifier": "co_mention",
+   "verifier_reason": "Ratings are mentioned as a companion to the gate, not as a component of it."
+  }
+ ]
+}

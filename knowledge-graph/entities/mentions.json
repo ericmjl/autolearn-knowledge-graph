@@ -50166,6 +50166,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "LLM Eval Rubric Design Interrater Agreement",
+  "type": "Paper",
+  "quote": "Notes on: LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
+  "id": "llm-eval-rubric-design-interrater-agreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "QASkills.sh",
+  "type": "Organization",
+  "quote": "Notes on: LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
+  "id": "qaskills.sh",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Exact agreement and Cohen's kappa are computed per criterion",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "exact agreement",
+  "type": "Metric",
+  "quote": "Exact agreement and Cohen's kappa are computed per criterion",
+  "id": "exact-agreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "release gate",
+  "type": "Concept",
+  "quote": "run the release gate in CI with append-only ratings",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "run the release gate in CI with append-only ratings",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "append-only ratings",
+  "type": "Concept",
+  "quote": "run the release gate in CI with append-only ratings",
+  "id": "append-only-ratings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "Treat the LLM judge as another rater",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "holdout set",
+  "type": "Concept",
+  "quote": "a fresh holdout set must be scored rather than reusing cases everyone remembers",
+  "id": "holdout-sets",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "confusion matrix",
+  "type": "Concept",
+  "quote": "plus a confusion matrix, label prevalence, sample size, and severity distance",
+  "id": "confusion-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "pairwise evaluations should swap A and B on a subset to detect position bias",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+  "kind": "source-note",
+  "surface": "independent scoring",
+  "type": "Method",
+  "quote": "calibrate raters on representative and borderline cases with independent scoring before discussion",
+  "id": "independent-scoring",
+  "how": "new"
+ },
+ {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
   "kind": "source-note",
   "surface": "LLM Evaluation Framework",
@@ -57435,7 +57543,7 @@
   "type": "Paper",
   "quote": "Notes on: Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
   "id": "private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57444,7 +57552,7 @@
   "type": "Concept",
   "quote": "The authors propose private benchmarking: keep the test dataset private from the model",
   "id": "private-benchmarking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57453,7 +57561,7 @@
   "type": "Dataset",
   "quote": "keep the test dataset private from the model",
   "id": "test-dataset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57462,7 +57570,7 @@
   "type": "Concept",
   "quote": "keeping either the model weights or the dataset private",
   "id": "model-weights",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57471,7 +57579,7 @@
   "type": "Concept",
   "quote": "audit the private benchmark remotely",
   "id": "private-benchmarking",
-  "how": "auto-merge string=0.92 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57489,7 +57597,7 @@
   "type": "Method",
   "quote": "Heuristic detectors (post-release checks, web availability, masked-answer completion, membership inference, meaning-preserving perturbations) are not foolproof and fail in multilingual settings.",
   "id": "heuristic-detectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57498,7 +57606,7 @@
   "type": "Method",
   "quote": "TEE confidential computing hides weights and architecture while keeping the benchmark private.",
   "id": "tee-confidential-computing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57507,7 +57615,7 @@
   "type": "Method",
   "quote": "Secure multi-party computation keeps everything private without trusting any party.",
   "id": "secure-multi-party-computation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57516,7 +57624,7 @@
   "type": "Tool",
   "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
   "id": "azure-confidential-computing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57525,7 +57633,7 @@
   "type": "Tool",
   "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
   "id": "google-confidential-computing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57534,7 +57642,7 @@
   "type": "Tool",
   "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
   "id": "aws-nitro",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57543,7 +57651,7 @@
   "type": "Tool",
   "quote": "EzPC computes the evaluation through an interactive cryptographic protocol",
   "id": "ezpc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57552,7 +57660,7 @@
   "type": "Tool",
   "quote": "unless the cryptography breaks (e.g., AES-128), no entity learns anything beyond the results.",
   "id": "aes-128",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57588,7 +57696,7 @@
   "type": "Method",
   "quote": "the same commitment binds the evaluation phase, with a zero-knowledge proof that the committed benchmark is the one evaluated",
   "id": "commitment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57597,7 +57705,7 @@
   "type": "Method",
   "quote": "the same commitment binds the evaluation phase, with a zero-knowledge proof that the committed benchmark is the one evaluated",
   "id": "zero-knowledge-proof",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
@@ -57606,7 +57714,7 @@
   "type": "Tool",
   "quote": "or simply the TEE receiving the commitment and opening.",
   "id": "tee",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via",
@@ -76335,7 +76443,7 @@
   "type": "Concept",
   "quote": "pairs a sealed evaluation path with a sampled quality audit",
   "id": "sealed-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
@@ -76344,7 +76452,7 @@
   "type": "Concept",
   "quote": "pairs a sealed evaluation path with a sampled quality audit",
   "id": "sampled-quality-audit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
@@ -76407,7 +76515,7 @@
   "type": "Concept",
   "quote": "This is the same shape as the transcript auditor in the sealed-harness note",
   "id": "transcript-audits",
-  "how": "auto-merge string=0.94 cos=0.92"
+  "how": "alias"
  },
  {
   "note": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
@@ -81376,6 +81484,105 @@
   "quote": "list-wise selection beats scoring and voting",
   "id": "voting",
   "how": "alias"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "judge gate",
+  "type": "Concept",
+  "quote": "A judge gate is only as defensible as the rubric underneath it",
+  "id": "judge-gate",
+  "how": "alias"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "rubric",
+  "type": "Concept",
+  "quote": "A judge gate is only as defensible as the rubric underneath it",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "calibration by measurement",
+  "type": "Method",
+  "quote": "The mechanism that makes the gate a release instrument is calibration by measurement, not by meeting.",
+  "id": "calibration-by-measurement",
+  "how": "new"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "An LLM judge is another rater on the same bounded packet",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "blinded holdout comparisons",
+  "type": "Method",
+  "quote": "blinded holdout comparisons per criterion and slice",
+  "id": "blinded-holdout-comparisons",
+  "how": "new"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "position-swap",
+  "type": "Method",
+  "quote": "position-swap on a subset for pairwise evaluation",
+  "id": "position-swap",
+  "how": "new"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "then exact agreement, Cohen's kappa, confusion matrices and severity distance are computed per criterion",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "exact agreement",
+  "type": "Metric",
+  "quote": "then exact agreement, Cohen's kappa, confusion matrices and severity distance are computed per criterion",
+  "id": "exact-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "append-only ratings",
+  "type": "Method",
+  "quote": "Append-only ratings with case and rubric version",
+  "id": "append-only-ratings",
+  "how": "alias"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "fail-closed coverage checks",
+  "type": "Method",
+  "quote": "fail-closed coverage checks per (case, criterion)",
+  "id": "fail-closed-coverage-checks",
+  "how": "new"
+ },
+ {
+  "note": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+  "kind": "evergreen",
+  "surface": "decision contract",
+  "type": "Concept",
+  "quote": "The workflow in the new source starts with a one-sentence decision contract that names what the score controls",
+  "id": "decision-contract",
+  "how": "new"
  },
  {
   "note": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",

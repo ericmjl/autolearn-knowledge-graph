@@ -1964,22 +1964,24 @@
    "verifier_reason": "Passages report it is the best white-box method with 44% success versus 59% IA and 53% next-best; mostly findings, not what it is."
   },
   "activation-probes": {
-   "evidence_quote": "Frontier labs including OpenAI, Anthropic, and Google DeepMind already use activation probes for monitoring",
-   "generated_at": "2026-12-05T18:23:54-05:00",
-   "input_hash": "549e217b68a5f0ac",
+   "evidence_quote": "DeepMind's activation probes are one promising alternative to LLM-based classifiers",
+   "generated_at": "2026-12-12T19:48:04-05:00",
+   "input_hash": "2ba4d76a78d81ce7",
    "model": "inkling-2-mini",
    "name": "activation probes",
    "prompt_version": "d4",
    "source_notes": [
+    "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+    "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
     "notes-on-models-know-when-they-re-reward-hacking-and-we-can-catch-them-at-scale-goodfire",
     "probe-first-alerts-often-arrive-too-late-to-interrupt-the-action",
     "probe-flags-trigger-pauses-and-escalations-in-production-not-just-logs",
     "probe-recall-collapses-under-sequence-length-drift-aggregation-architecture-is-the-fix"
    ],
-   "text": "Activation probes are monitoring techniques that score model activations or conversation prefixes to flag suspicious behavior; they can trigger pauses and escalations, though alerts may arrive late and recall can degrade under sequence-length shift.",
+   "text": "Activation probes are a monitoring technique that scores conversation prefixes to flag suspicious behavior; frontier labs use them for monitoring, and they are a promising alternative to LLM-based classifiers in the 1M-token regime.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe probes scoring activations/conversation prefixes for monitoring, triggering pauses/escalations, with late alerts and recall degradation under length shift."
+   "verifier_reason": "Passages state probes score conversation prefixes, flag suspicious behavior, are used by frontier labs for monitoring, and are a promising alternative to LLM-based classifiers at 1M tokens."
   },
   "active-context": {
    "evidence_quote": "the active context stays invariant at 6,000-8,500 tokens across a 16.6-fold range of windows",
@@ -3064,22 +3066,23 @@
   },
   "agent-observability": {
    "evidence_quote": "Agent observability is a lifecycle, not a dashboard.",
-   "generated_at": "2026-12-04T21:19:59-05:00",
-   "input_hash": "28af369e06693b1c",
+   "generated_at": "2026-12-12T19:48:04-05:00",
+   "input_hash": "bf75e1c5ff1e7d12",
    "model": "inkling-2-mini",
    "name": "Agent observability",
    "prompt_version": "d4",
    "source_notes": [
     "agent-observability-is-a-lifecycle-not-a-dashboard",
+    "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
     "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
     "notes-on-agent-observability-splunk",
     "notes-on-agent-observability-splunk-ca1da2",
     "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust"
    ],
-   "text": "Agent observability is the lifecycle of capturing and reconstructing an agent's behavior across a run, including decisions, tool calls, reasoning, state transitions, memory operations, traces and evaluations, rather than only watching system health.",
+   "text": "Agent observability is the practice of reconstructing an agent's execution path, capturing every step an AI agent takes, and turning traces into comparable metrics, regression samples and governance controls.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe it as a lifecycle/layer capturing and reconstructing agent behavior (decisions, tool calls, reasoning, state transitions, memory, traces, evaluations), beyond system health."
+   "verifier_reason": "Passages describe reconstructing execution paths/steps, capturing every agent action, and turning traces into comparable metrics, regression samples, and governance controls."
   },
   "agent-overclaiming": {
    "evidence_quote": "a final response that reports work the agent's own transcript shows it did not do",
@@ -9755,9 +9758,10 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "bm25": {
-   "evidence_quote": "qmd, Shopify CEO Tobi Lutke's hybrid BM25/vector search with LLM re-ranking",
-   "generated_at": "2026-12-11T08:45:36-05:00",
-   "input_hash": "fdb5cb9beaaebb08",
+   "candidate": "BM25 is a sparse keyword-based retrieval method, often blended with dense retrieval in hybrid search and used to rank documents or tools.",
+   "evidence_quote": "DAT is a novel hybrid retrieval framework that dynamically balances dense retrieval and BM25 for each query.",
+   "generated_at": "2026-12-12T19:48:04-05:00",
+   "input_hash": "8b1c3708ee27c685",
    "model": "inkling-2-mini",
    "name": "BM25",
    "prompt_version": "d4",
@@ -9767,12 +9771,12 @@
     "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
     "notes-on-llm-wiki-is-not-a-rag-replacement-it-s-a-synthesis-time-decision",
     "notes-on-managing-data-quality-for-llm-evals",
-    "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering"
+    "notes-on-query-adaptive-hybrid-search"
    ],
-   "text": "BM25 is a sparse retrieval method used as a baseline and in hybrid search with dense retrieval to rank documents or tools.",
+   "text": "",
    "type": "Method",
-   "verdict": "supported",
-   "verifier_reason": "Passages describe BM25 as a sparse retrieval method used as a baseline and in hybrid search with dense retrieval for ranking documents/tools."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support sparse retrieval blended with dense search for documents/tools, but never say BM25 is keyword-based."
   },
   "bm25-overlap": {
    "evidence_quote": "snapshot top-k document IDs per golden-set query and monitor BM25 overlap",
@@ -10956,23 +10960,23 @@
   },
   "calibration": {
    "evidence_quote": "calibration reruns whenever the rubric, the judge model, the harness, the mappings, or the agent behavior changes",
-   "generated_at": "2026-12-11T10:44:32-05:00",
-   "input_hash": "14b1d4dedd35d430",
+   "generated_at": "2026-12-12T19:48:04-05:00",
+   "input_hash": "7216b6d2f58b27a1",
    "model": "inkling-2-mini",
    "name": "calibration",
    "prompt_version": "d4",
    "source_notes": [
+    "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
     "costly-per-call-judges-should-escalate-only-miscalibrated-cases",
     "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
     "ground-truth-free-control-tasks-expose-judge-bias-that-blind-evaluation-hides",
     "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
-    "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-    "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog"
+    "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow"
    ],
-   "text": "Calibration is the process of checking a judge or evaluator against human labels and repeated judgments so it can be trusted, rerun when the rubric, judge model, harness, mappings, or agent behavior changes.",
+   "text": "Calibration is the process of checking judges and scores against human labels and current conditions, rerunning when the rubric, judge model, harness, mappings or agent behavior changes.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe calibration as checking judges against human labels and repeated judgments, rerun when rubric, model, harness, mappings, or behavior change."
+   "verifier_reason": "Passages say calibration checks judges/scores against human labels and current conditions, rerunning when rubric, judge model, harness, mappings, or agent behavior changes."
   },
   "calibration-cadence": {
    "evidence_quote": "the calibration cadence re-runs the judge against a human-labeled set on a fixed schedule",
@@ -12831,9 +12835,9 @@
    "verifier_reason": "Passage states chunking trades focus against context, with smaller chunks isolating relevant info but omitting context and larger chunks retaining context but risking irrelevant material and budget use."
   },
   "ci": {
-   "evidence_quote": "a single command in CI fails the build when pass rate drops below the bar",
-   "generated_at": "2026-12-11T08:45:36-05:00",
-   "input_hash": "835edc178ac7a821",
+   "evidence_quote": "CI rejects any model swap PR whose drift card is more than 35 days old.",
+   "generated_at": "2026-12-12T19:48:43-05:00",
+   "input_hash": "8ba90177e2569a3a",
    "model": "inkling-2-mini",
    "name": "CI",
    "prompt_version": "d4",
@@ -12842,13 +12846,13 @@
     "notes-on-agent-eval-gold-set-drift-three-numbers-that-catch-your-labeled-reference-set-rotting",
     "notes-on-building-a-golden-eval-dataset-from-production-traffic",
     "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
-    "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift",
-    "solvability-verification-gates-a-configured-eval-from-a-trusted-result"
+    "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+    "notes-on-part-2-evals-as-a-deployment-gate-and-how-to-know-when-they-drift"
    ],
-   "text": "CI is a build and change gate that runs checks and fails the build or rejects changes when those checks fail.",
+   "text": "CI is the continuous-integration gate that runs checks and fails builds or pull requests when eval, selection, or release criteria are not met.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe CI as a gate that runs checks and fails builds or rejects changes (PRs, selection, pass rate) when checks fail."
+   "verifier_reason": "Passages describe CI as a gate that rejects PRs/fails builds when eval, selection, or release criteria are not met."
   },
   "ci-cd": {
    "evidence_quote": "the dataset becomes a release gate in CI/CD",
@@ -15049,9 +15053,9 @@
    "verifier_reason": "Passages use Cohen's d to quantify score gaps and evaluation-signal strength, matching the definition."
   },
   "cohen-s-kappa": {
-   "evidence_quote": "chance-correct with Cohen's kappa",
-   "generated_at": "2026-12-12T00:42:32-05:00",
-   "input_hash": "60229d9f2e033994",
+   "evidence_quote": "if agreement with human labels is under 0.7 Cohen's kappa, the judge is broken",
+   "generated_at": "2026-12-12T19:48:43-05:00",
+   "input_hash": "0e7daa467d0f6508",
    "model": "inkling-2-mini",
    "name": "Cohen's kappa",
    "prompt_version": "d4",
@@ -15061,12 +15065,12 @@
     "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
     "judge-recalibration-runs-on-named-alarms-and-a-pinned-rollback",
     "monthly-calibration-cadence-with-a-quarterly-refreshed-gold-set-keeps-llm-judges-honest",
-    "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off"
+    "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing"
    ],
-   "text": "Cohen's kappa is a chance-corrected agreement metric used to measure agreement between a judge and gold labels.",
+   "text": "Cohen's kappa is a chance-corrected agreement metric used to measure judge-vs-human or judge-vs-gold agreement and flag uncalibrated judges.",
    "type": "Metric",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly describe Cohen's kappa as a chance-corrected agreement measure between a judge and gold labels/human-labeled answers."
+   "verifier_reason": "Passages describe Cohen's kappa as a chance-corrected agreement measure for judge-vs-human/gold agreement, flagging uncalibrated judges."
   },
   "cold-start": {
    "evidence_quote": "a cold start costs conversation start plus warm-up",
@@ -17227,8 +17231,8 @@
   },
   "contamination": {
    "evidence_quote": "Contamination means test questions or solutions enter training data",
-   "generated_at": "2026-12-11T08:45:36-05:00",
-   "input_hash": "7e7a8ef4902d1bf1",
+   "generated_at": "2026-12-12T19:48:43-05:00",
+   "input_hash": "5c12430e626fd0a5",
    "model": "inkling-2-mini",
    "name": "Contamination",
    "prompt_version": "d4",
@@ -17237,13 +17241,13 @@
     "graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate",
     "notes-on-how-to-build-and-maintain-an-agentic-evaluation",
     "notes-on-managing-data-quality-for-llm-evals",
-    "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
-    "notes-on-your-held-out-cases-get-spent-the-moment-the-agent-sees-them-blog-sygentai"
+    "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+    "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem"
    ],
-   "text": "Contamination is the leakage of test questions, solutions, or trial artifacts into training or later runs, making results look better than they are.",
+   "text": "Contamination is the leakage of test questions, solutions, or benchmark data into training or evaluation contexts, which can make results look like improvement when they are not.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define contamination as test questions/solutions/artifacts leaking into training or later runs, manufacturing gains that look like improvement."
+   "verifier_reason": "Passages define contamination as test questions/solutions/benchmark data leaking into training or evaluation contexts, mimicking improvement."
   },
   "contamination-resistance": {
    "evidence_quote": "contamination resistance rests on this construction together with dataset versioning rather than on secrecy",
@@ -27363,22 +27367,23 @@
   },
   "evals": {
    "evidence_quote": "it runs a real system on a fixed dataset, scores every result, and compares each run to the last accepted baseline",
-   "generated_at": "2026-12-10T06:42:30-05:00",
-   "input_hash": "859fe71573613580",
+   "generated_at": "2026-12-12T19:48:43-05:00",
+   "input_hash": "436c1de5255d515b",
    "model": "inkling-2-mini",
    "name": "evals",
    "prompt_version": "d4",
    "source_notes": [
+    "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
     "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
     "notes-on-judge-calibration-meta-evaluation",
     "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
     "specification-gaming-lives-in-the-criteria-not-the-algorithm",
     "wiki-linting-is-the-knowledge-base-analog-of-evals"
    ],
-   "text": "Evals are quality checks that run a real system on a fixed dataset, score every result, and compare each run to the last accepted baseline, catching silent regressions.",
+   "text": "Evals are checks that run a real system on a fixed dataset, score every result, and compare each run to the last accepted baseline to catch regressions and drift.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages define evals as running a real system on a fixed dataset, scoring results, comparing to the last accepted baseline, and catching silent regressions."
+   "verifier_reason": "Passage explicitly defines an eval as running a real system on a fixed dataset, scoring results, and comparing to the last accepted baseline."
   },
   "evals-tailored-to-users-tasks": {
    "evidence_quote": "evals tailored to users' tasks beat generic benchmarks",
@@ -30552,23 +30557,23 @@
   },
   "fine-tuning": {
    "evidence_quote": "Fine-tuning locks current facts into the model and cannot update without retraining",
-   "generated_at": "2026-12-10T04:47:34-05:00",
-   "input_hash": "82c75e22697d4d8f",
+   "generated_at": "2026-12-12T19:49:19-05:00",
+   "input_hash": "a889a52315e94762",
    "model": "inkling-2-mini",
    "name": "fine-tuning",
    "prompt_version": "d4",
    "source_notes": [
     "a-compiled-wiki-stays-current-by-recompiling-the-claims-whose-sources-changed",
+    "long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript",
+    "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
     "notes-on-large-language-model-wikipedia",
     "notes-on-llm-judges-vs-slm-judges-when-to-use-which-splunk",
-    "notes-on-rag-is-read-only-memory",
-    "notes-on-your-ai-product-needs-evals-hamel-husain",
-    "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
+    "notes-on-rag-is-read-only-memory"
    ],
-   "text": "Fine-tuning is a training technique that locks current facts into a model and cannot update without retraining; it can improve in-domain accuracy and is best for syntax, style, and rules, but fine-tuned judges generalize worse beyond their training tasks.",
+   "text": "Fine-tuning is a technique that adapts a model to a task or domain, improving accuracy in-domain, but it locks current facts into the model and cannot update without retraining.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages state it locks facts into the model, cannot update without retraining, improves in-domain accuracy, suits syntax/style/rules, and generalizes worse beyond training tasks."
+   "verifier_reason": "Passages state fine-tuning adapts models, improves in-domain accuracy 5-10%, and locks current facts into the model without update without retraining."
   },
   "fingerprint-signals": {
    "evidence_quote": "Run at least one distributional fingerprint signal alongside the kappa/PSI loop",
@@ -35715,9 +35720,10 @@
    "verifier_reason": "Passages describe it as a model used as an LLM judge (AlpacaEval) and in self-incrimination experiments, reducing undetected successful attacks from 33% to 14%."
   },
   "gpt-4o": {
+   "candidate": "GPT-4o is a model used as a baseline and judge in evaluations, including pairwise vulnerability discrimination, Code Contest, GSM8K, ToolScope and risk-seeking fine-tuning studies.",
    "evidence_quote": "above rStar-Math (95.20%) and GPT-4o (92.90%)",
-   "generated_at": "2026-12-11T10:44:32-05:00",
-   "input_hash": "adf5cfb1bec1b048",
+   "generated_at": "2026-12-12T19:49:19-05:00",
+   "input_hash": "2ff4806b1b0d543b",
    "model": "inkling-2-mini",
    "name": "GPT-4o",
    "prompt_version": "d4",
@@ -35727,12 +35733,12 @@
     "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
     "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
     "merging-overlapping-tools-and-filtering-to-top-k-beats-description-polish",
-    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls"
+    "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing"
    ],
-   "text": "GPT-4o is a model evaluated across benchmarks such as JitVul, Code Contest, GSM8K, ToolScope, and τ-bench, where it is compared with other models on accuracy and task success.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages present GPT-4o as a model evaluated on JitVul, Code Contest, GSM8K, ToolScope, and τ-bench, compared on accuracy and task success."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages show GPT-4o in benchmarks (vulnerability, Code Contest, GSM8K, ToolScope, risk-seeking fine-tuning) but never call it a judge; 'judge' is unsupported."
   },
   "gpt-4o-mini": {
    "evidence_quote": "GPT-4o outperforms GPT-4o-mini",
@@ -35877,23 +35883,24 @@
    "verifier_reason": "Passages place GPT-5.3 among five models in attack-success comparison, succumbing to about 47% of attacks."
   },
   "gpt-5.4": {
-   "evidence_quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
-   "generated_at": "2026-12-10T19:46:32-05:00",
-   "input_hash": "0c9de0d1dd69b933",
+   "evidence_quote": "Opus 4.6, GPT-5.4, and Gemini 3.1 Pro all break under long context.",
+   "generated_at": "2026-12-12T19:49:19-05:00",
+   "input_hash": "bc2c6a24fde67d35",
    "model": "inkling-2-mini",
    "name": "GPT-5.4",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agentic-misalignment-in-summer-2026",
     "notes-on-benchmarks-are-surprisingly-compaction-friendly",
+    "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
     "notes-on-detecting-safety-violations-across-many-agent-traces",
     "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
     "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments"
    ],
-   "text": "GPT-5.4 is a model evaluated on benchmarks such as PaperBench, Terminal-Bench 2.1, ITBench and agentic misalignment and detection settings.",
+   "text": "GPT-5.4 is a model used in agentic evaluations, including mislabeling audits, PaperBench, long-context monitoring, Terminal-Bench 2.1 and ITBench harness-evolution studies.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5.4 evaluated on PaperBench, Terminal-Bench 2.1, ITBench, agentic misalignment, and detection settings."
+   "verifier_reason": "Passages show GPT-5.4 in mislabeling audits, PaperBench, long-context monitoring, Terminal-Bench 2.1 and ITBench harness-evolution studies."
   },
   "gpt-5.4-thinking": {
    "evidence_quote": "A strong reasoning model (GPT-5.4 Thinking at maximum reasoning effort) reviews chains of thought, tool calls, and outputs",
@@ -43951,24 +43958,24 @@
    "verifier_reason": "Passage states the paper argues current agent benchmarks narrowly focus on accuracy, leaving agents complex/costly and causing mistaken conclusions about gains."
   },
   "kappa": {
-   "evidence_quote": "Substring heuristics scored kappa 0.049 against two human annotators' 0.835",
-   "generated_at": "2026-12-12T00:44:19-05:00",
-   "input_hash": "06e9b34b105bc514",
+   "evidence_quote": "any judge scoring under 0.7 Cohen's kappa treated as broken",
+   "generated_at": "2026-12-12T19:49:19-05:00",
+   "input_hash": "4cf8b7afc4f0964e",
    "model": "inkling-2-mini",
    "name": "kappa",
    "prompt_version": "d4",
    "source_notes": [
     "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
     "a-signed-trust-card-gates-every-model-swap-before-the-bake-off",
+    "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
     "an-unattributed-judge-score-change-stays-out-of-the-release-decision",
     "enriched-and-random-cuts-must-travel-together-in-a-judge-calibration-report",
-    "false-success-needs-a-witness-the-agent-cannot-author",
-    "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number"
+    "false-success-needs-a-witness-the-agent-cannot-author"
    ],
-   "text": "kappa is an agreement measure used to score judge and annotator agreement in calibration, drift and swap checks.",
+   "text": "kappa is a statistic used to measure agreement between judges or annotators, with low values treated as broken or unreliable.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages use kappa as an agreement measure across judges, annotators, calibration, drift and swap checks."
+   "verifier_reason": "Passages describe kappa as agreement between judges/annotators, with low values (e.g. under 0.7) treated as broken or unreliable."
   },
   "kappa-decay": {
    "evidence_quote": "kappa decay under 0.05 between the same pinned judge snapshot run 30 days apart",
@@ -91182,5 +91189,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-12T07:49:58-05:00"
+ "updated_at": "2026-12-12T19:50:08-05:00"
 }
