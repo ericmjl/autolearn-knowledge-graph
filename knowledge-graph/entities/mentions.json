@@ -9420,7 +9420,7 @@
   "type": "Concept",
   "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
   "id": "cohort-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
@@ -9438,7 +9438,7 @@
   "type": "Concept",
   "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
   "id": "change-triggered-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
@@ -9447,7 +9447,7 @@
   "type": "Concept",
   "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
   "id": "continuous-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
@@ -9456,7 +9456,7 @@
   "type": "Metric",
   "quote": "once per-call scoring cost drops low enough",
   "id": "per-call-scoring-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
@@ -9474,7 +9474,7 @@
   "type": "Concept",
   "quote": "the cohort scope measures behavior across a cohort rather than a single function or structure",
   "id": "cohort-scope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
@@ -27861,7 +27861,7 @@
   "type": "Concept",
   "quote": "quality and safety issues like hallucinations and PII leakage are caught before they reach customers",
   "id": "pii-leakage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-observability-splunk-492f2a",
@@ -27879,7 +27879,7 @@
   "type": "Metric",
   "quote": "it evaluates agent behavior against quality, safety, and security metrics",
   "id": "safety",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-observability-splunk-492f2a",
@@ -27888,7 +27888,7 @@
   "type": "Metric",
   "quote": "it evaluates agent behavior against quality, safety, and security metrics",
   "id": "security",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-observability-splunk-ca1da2",
@@ -40084,6 +40084,276 @@
   "quote": "combined EST + hardened judge achieves the best F1 (0.789), versus 0.734 for EST alone",
   "id": "f1",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Quality Regressions",
+  "type": "Concept",
+  "quote": "Notes on: Detecting Quality Regressions",
+  "id": "quality-regressions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "judged evaluation",
+  "type": "Method",
+  "quote": "judged evaluation cannot be the detector for production quality regressions",
+  "id": "judged-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "production quality regressions",
+  "type": "Concept",
+  "quote": "judged evaluation cannot be the detector for production quality regressions",
+  "id": "production-quality-regressions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "layered stack",
+  "type": "Method",
+  "quote": "The recommended detector is a layered stack",
+  "id": "layered-stack",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "band trajectories",
+  "type": "Method",
+  "quote": "layered stack: band trajectories",
+  "id": "band-trajectories",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "shape of the run",
+  "type": "Concept",
+  "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+  "id": "shape-of-the-run",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "step count",
+  "type": "Metric",
+  "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+  "id": "step-count",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "tool-error rate",
+  "type": "Metric",
+  "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+  "id": "tool-error-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "retry rate",
+  "type": "Metric",
+  "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+  "id": "retry-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "termination mix",
+  "type": "Metric",
+  "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+  "id": "termination-mix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "fixed canary suite",
+  "type": "Method",
+  "quote": "run a fixed canary suite on a schedule",
+  "id": "fixed-canary-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "rollback action",
+  "type": "Method",
+  "quote": "wire every alert to a rollback action",
+  "id": "rollback-action",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "offline eval set",
+  "type": "Dataset",
+  "quote": "closes confirmed regressions into the offline eval set",
+  "id": "offline-eval-set",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Invariants",
+  "type": "Concept",
+  "quote": "Invariants are the cheapest unambiguous quality signal.",
+  "id": "invariants",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Structured-output validation failures",
+  "type": "Concept",
+  "quote": "Structured-output validation failures (flat zero under constrained decoding)",
+  "id": "structured-output-validation-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Loop detection",
+  "type": "Concept",
+  "quote": "loop detection (the same tool with the same arguments three times in one run)",
+  "id": "loop-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Citation grounding",
+  "type": "Concept",
+  "quote": "citation grounding in the cited chunk",
+  "id": "citation-grounding",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Policy-gate hit rate",
+  "type": "Concept",
+  "quote": "policy-gate hit rate",
+  "id": "policy-gate-hit-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Tool-argument distribution drift",
+  "type": "Concept",
+  "quote": "a tool-argument distribution drift",
+  "id": "tool-argument-distribution-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Steps per run",
+  "type": "Concept",
+  "quote": "Steps per run (p50, p90, and the fraction hitting the step cap)",
+  "id": "steps-per-run",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Fraction hitting the step cap",
+  "type": "Concept",
+  "quote": "the fraction hitting the step cap",
+  "id": "fraction-hitting-the-step-cap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Judge model",
+  "type": "Concept",
+  "quote": "pin and version the judge model",
+  "id": "judge-models",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Human review",
+  "type": "Concept",
+  "quote": "keep a small standing human review of judged runs",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Pre-merge check",
+  "type": "Method",
+  "quote": "enforced in a pre-merge check that gates CI rather than monitoring",
+  "id": "pre-merge-check",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "Success",
+  "type": "Metric",
+  "quote": "Detecting a drop from 90% to 85% success at alpha 0.05 and power 0.80",
+  "id": "success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "canary suite",
+  "type": "Method",
+  "quote": "A canary suite on a schedule catches silent third-party changes.",
+  "id": "canary-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "an MCP tool-description change",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "step-cap rate",
+  "type": "Metric",
+  "quote": "Step-cap rate, per-tool error rate, and termination-reason mix",
+  "id": "step-cap-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "per-tool error rate",
+  "type": "Metric",
+  "quote": "Step-cap rate, per-tool error rate, and termination-reason mix",
+  "id": "per-tool-error-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-detecting-quality-regressions",
+  "kind": "source-note",
+  "surface": "termination-reason mix",
+  "type": "Metric",
+  "quote": "Step-cap rate, per-tool error rate, and termination-reason mix",
+  "id": "termination-reason-mix",
+  "how": "new"
  },
  {
   "note": "notes-on-detecting-safety-violations-across-many-agent-traces",

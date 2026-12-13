@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-detecting-quality-regressions",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1368,
+ "completion_tokens": 812,
+ "reasoning_tokens": 411,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.3,
+ "completion_tokens_all": 812,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "band trajectories",
+   "relation": "part_of",
+   "target": "layered stack",
+   "verdict": "supported",
+   "reason": "Quote lists band trajectories as the layered stack."
+  },
+  {
+   "id": 1,
+   "source": "step count",
+   "relation": "part_of",
+   "target": "shape of the run",
+   "verdict": "supported",
+   "reason": "Step count is listed inside the shape of the run."
+  },
+  {
+   "id": 2,
+   "source": "tool-error rate",
+   "relation": "part_of",
+   "target": "shape of the run",
+   "verdict": "supported",
+   "reason": "Tool-error rate is listed inside the shape of the run."
+  },
+  {
+   "id": 3,
+   "source": "retry rate",
+   "relation": "part_of",
+   "target": "shape of the run",
+   "verdict": "supported",
+   "reason": "Retry rate is listed inside the shape of the run."
+  },
+  {
+   "id": 4,
+   "source": "termination mix",
+   "relation": "part_of",
+   "target": "shape of the run",
+   "verdict": "supported",
+   "reason": "Termination mix is listed inside the shape of the run."
+  },
+  {
+   "id": 5,
+   "source": "Structured-output validation failures",
+   "relation": "part_of",
+   "target": "Invariants",
+   "verdict": "supported",
+   "reason": "Structured-output validation failures are listed as an invariant."
+  },
+  {
+   "id": 6,
+   "source": "Loop detection",
+   "relation": "part_of",
+   "target": "Invariants",
+   "verdict": "supported",
+   "reason": "Loop detection is listed as an invariant."
+  },
+  {
+   "id": 7,
+   "source": "Citation grounding",
+   "relation": "part_of",
+   "target": "Invariants",
+   "verdict": "supported",
+   "reason": "Citation grounding is listed as an invariant."
+  },
+  {
+   "id": 8,
+   "source": "Policy-gate hit rate",
+   "relation": "part_of",
+   "target": "Invariants",
+   "verdict": "supported",
+   "reason": "Policy-gate hit rate is listed as an invariant."
+  },
+  {
+   "id": 9,
+   "source": "Tool-argument distribution drift",
+   "relation": "part_of",
+   "target": "Invariants",
+   "verdict": "supported",
+   "reason": "Tool-argument distribution drift is listed as an invariant."
+  },
+  {
+   "id": 10,
+   "source": "Fraction hitting the step cap",
+   "relation": "part_of",
+   "target": "Steps per run",
+   "verdict": "supported",
+   "reason": "Fraction hitting the step cap is listed under Steps per run."
+  }
+ ]
+}

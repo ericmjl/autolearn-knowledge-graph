@@ -1,0 +1,264 @@
+{
+ "note": "notes-on-detecting-quality-regressions",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "3f0d3a4d68ce9258",
+ "extracted_at": "2026-12-13T17:36:59-05:00",
+ "seconds": 1021.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 15083,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Quality Regressions",
+   "type": "Concept",
+   "quote": "Notes on: Detecting Quality Regressions"
+  },
+  {
+   "name": "judged evaluation",
+   "type": "Method",
+   "quote": "judged evaluation cannot be the detector for production quality regressions"
+  },
+  {
+   "name": "production quality regressions",
+   "type": "Concept",
+   "quote": "judged evaluation cannot be the detector for production quality regressions"
+  },
+  {
+   "name": "layered stack",
+   "type": "Method",
+   "quote": "The recommended detector is a layered stack"
+  },
+  {
+   "name": "band trajectories",
+   "type": "Method",
+   "quote": "layered stack: band trajectories"
+  },
+  {
+   "name": "shape of the run",
+   "type": "Concept",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)"
+  },
+  {
+   "name": "step count",
+   "type": "Metric",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)"
+  },
+  {
+   "name": "tool-error rate",
+   "type": "Metric",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)"
+  },
+  {
+   "name": "retry rate",
+   "type": "Metric",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)"
+  },
+  {
+   "name": "termination mix",
+   "type": "Metric",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)"
+  },
+  {
+   "name": "fixed canary suite",
+   "type": "Method",
+   "quote": "run a fixed canary suite on a schedule"
+  },
+  {
+   "name": "rollback action",
+   "type": "Method",
+   "quote": "wire every alert to a rollback action"
+  },
+  {
+   "name": "offline eval set",
+   "type": "Dataset",
+   "quote": "closes confirmed regressions into the offline eval set"
+  },
+  {
+   "name": "Invariants",
+   "type": "Concept",
+   "quote": "Invariants are the cheapest unambiguous quality signal."
+  },
+  {
+   "name": "Structured-output validation failures",
+   "type": "Concept",
+   "quote": "Structured-output validation failures (flat zero under constrained decoding)"
+  },
+  {
+   "name": "Loop detection",
+   "type": "Concept",
+   "quote": "loop detection (the same tool with the same arguments three times in one run)"
+  },
+  {
+   "name": "Citation grounding",
+   "type": "Concept",
+   "quote": "citation grounding in the cited chunk"
+  },
+  {
+   "name": "Policy-gate hit rate",
+   "type": "Concept",
+   "quote": "policy-gate hit rate"
+  },
+  {
+   "name": "Tool-argument distribution drift",
+   "type": "Concept",
+   "quote": "a tool-argument distribution drift"
+  },
+  {
+   "name": "Steps per run",
+   "type": "Concept",
+   "quote": "Steps per run (p50, p90, and the fraction hitting the step cap)"
+  },
+  {
+   "name": "Fraction hitting the step cap",
+   "type": "Concept",
+   "quote": "the fraction hitting the step cap"
+  },
+  {
+   "name": "Judge model",
+   "type": "Concept",
+   "quote": "pin and version the judge model"
+  },
+  {
+   "name": "Human review",
+   "type": "Concept",
+   "quote": "keep a small standing human review of judged runs"
+  },
+  {
+   "name": "Pre-merge check",
+   "type": "Method",
+   "quote": "enforced in a pre-merge check that gates CI rather than monitoring"
+  },
+  {
+   "name": "Success",
+   "type": "Metric",
+   "quote": "Detecting a drop from 90% to 85% success at alpha 0.05 and power 0.80"
+  },
+  {
+   "name": "canary suite",
+   "type": "Method",
+   "quote": "A canary suite on a schedule catches silent third-party changes."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "an MCP tool-description change"
+  },
+  {
+   "name": "step-cap rate",
+   "type": "Metric",
+   "quote": "Step-cap rate, per-tool error rate, and termination-reason mix"
+  },
+  {
+   "name": "per-tool error rate",
+   "type": "Metric",
+   "quote": "Step-cap rate, per-tool error rate, and termination-reason mix"
+  },
+  {
+   "name": "termination-reason mix",
+   "type": "Metric",
+   "quote": "Step-cap rate, per-tool error rate, and termination-reason mix"
+  }
+ ],
+ "relations": [
+  {
+   "source": "band trajectories",
+   "relation": "part_of",
+   "target": "layered stack",
+   "quote": "layered stack: band trajectories",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists band trajectories as the layered stack."
+  },
+  {
+   "source": "step count",
+   "relation": "part_of",
+   "target": "shape of the run",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+   "verifier": "supported",
+   "verifier_reason": "Step count is listed inside the shape of the run."
+  },
+  {
+   "source": "tool-error rate",
+   "relation": "part_of",
+   "target": "shape of the run",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+   "verifier": "supported",
+   "verifier_reason": "Tool-error rate is listed inside the shape of the run."
+  },
+  {
+   "source": "retry rate",
+   "relation": "part_of",
+   "target": "shape of the run",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+   "verifier": "supported",
+   "verifier_reason": "Retry rate is listed inside the shape of the run."
+  },
+  {
+   "source": "termination mix",
+   "relation": "part_of",
+   "target": "shape of the run",
+   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
+   "verifier": "supported",
+   "verifier_reason": "Termination mix is listed inside the shape of the run."
+  },
+  {
+   "source": "Structured-output validation failures",
+   "relation": "part_of",
+   "target": "Invariants",
+   "quote": "Invariants are the cheapest unambiguous quality signal. Structured-output validation failures (flat zero under constrained decoding), loop detection",
+   "verifier": "supported",
+   "verifier_reason": "Structured-output validation failures are listed as an invariant."
+  },
+  {
+   "source": "Loop detection",
+   "relation": "part_of",
+   "target": "Invariants",
+   "quote": "Invariants are the cheapest unambiguous quality signal. Structured-output validation failures (flat zero under constrained decoding), loop detection",
+   "verifier": "supported",
+   "verifier_reason": "Loop detection is listed as an invariant."
+  },
+  {
+   "source": "Citation grounding",
+   "relation": "part_of",
+   "target": "Invariants",
+   "quote": "Invariants are the cheapest unambiguous quality signal. Structured-output validation failures (flat zero under constrained decoding), loop detection (the same tool with the same arguments three times in one run), citation grounding in the cited chunk",
+   "verifier": "supported",
+   "verifier_reason": "Citation grounding is listed as an invariant."
+  },
+  {
+   "source": "Policy-gate hit rate",
+   "relation": "part_of",
+   "target": "Invariants",
+   "quote": "Invariants are the cheapest unambiguous quality signal. Structured-output validation failures (flat zero under constrained decoding), loop detection (the same tool with the same arguments three times in one run), citation grounding in the cited chunk, policy-gate hit rate",
+   "verifier": "supported",
+   "verifier_reason": "Policy-gate hit rate is listed as an invariant."
+  },
+  {
+   "source": "Tool-argument distribution drift",
+   "relation": "part_of",
+   "target": "Invariants",
+   "quote": "Invariants are the cheapest unambiguous quality signal. Structured-output validation failures (flat zero under constrained decoding), loop detection (the same tool with the same arguments three times in one run), citation grounding in the cited chunk, policy-gate hit rate, and a tool-argument distribution drift",
+   "verifier": "supported",
+   "verifier_reason": "Tool-argument distribution drift is listed as an invariant."
+  },
+  {
+   "source": "Fraction hitting the step cap",
+   "relation": "part_of",
+   "target": "Steps per run",
+   "quote": "Steps per run (p50, p90, and the fraction hitting the step cap)",
+   "verifier": "supported",
+   "verifier_reason": "Fraction hitting the step cap is listed under Steps per run."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 31,
+  "relations": 11
+ },
+ "rejected_by_verifier": []
+}

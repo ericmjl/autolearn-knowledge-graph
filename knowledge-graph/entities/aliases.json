@@ -17919,7 +17919,9 @@
   "judge-models": {
    "name": "Judge models",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Judge model"
+   ],
    "status": "auto"
   },
   "human-alignment": {
@@ -40092,6 +40094,144 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "quality-regressions": {
+   "name": "Quality Regressions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judged-evaluation": {
+   "name": "judged evaluation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-quality-regressions": {
+   "name": "production quality regressions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "band-trajectories": {
+   "name": "band trajectories",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shape-of-the-run": {
+   "name": "shape of the run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-count": {
+   "name": "step count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retry-rate": {
+   "name": "retry rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "termination-mix": {
+   "name": "termination mix",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-canary-suite": {
+   "name": "fixed canary suite",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rollback-action": {
+   "name": "rollback action",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-eval-set": {
+   "name": "offline eval set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "invariants": {
+   "name": "Invariants",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-output-validation-failures": {
+   "name": "Structured-output validation failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "citation-grounding": {
+   "name": "Citation grounding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-gate-hit-rate": {
+   "name": "Policy-gate hit rate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-argument-distribution-drift": {
+   "name": "Tool-argument distribution drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "steps-per-run": {
+   "name": "Steps per run",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fraction-hitting-the-step-cap": {
+   "name": "Fraction hitting the step cap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-merge-check": {
+   "name": "Pre-merge check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-suite": {
+   "name": "canary suite",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-cap-rate": {
+   "name": "step-cap rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-tool-error-rate": {
+   "name": "per-tool error rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "termination-reason-mix": {
+   "name": "termination-reason mix",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -58797,6 +58937,146 @@
    "string": 0.75,
    "cosine": 0.724,
    "note": "notes-on-agent-observability-splunk-492f2a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Quality Regressions",
+   "b": "Full regression",
+   "b_id": "full-regression",
+   "string": 0.788,
+   "cosine": 0.777,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judged evaluation",
+   "b": "Judge validation",
+   "b_id": "judge-validation",
+   "string": 0.848,
+   "cosine": 0.829,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production quality regressions",
+   "b": "Quality Regressions",
+   "b_id": "quality-regressions",
+   "string": 0.766,
+   "cosine": 0.895,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "band trajectories",
+   "b": "human trajectories",
+   "b_id": "human-trajectories",
+   "string": 0.848,
+   "cosine": 0.811,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "step count",
+   "b": "token counts",
+   "b_id": "token-counts",
+   "string": 0.762,
+   "cosine": 0.749,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "retry rate",
+   "b": "Retry ratio",
+   "b_id": "retry-ratio",
+   "string": 0.857,
+   "cosine": 0.835,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rollback action",
+   "b": "rollback trigger",
+   "b_id": "rollback-trigger",
+   "string": 0.71,
+   "cosine": 0.863,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "offline eval set",
+   "b": "fixed eval set",
+   "b_id": "fixed-eval-set",
+   "string": 0.8,
+   "cosine": 0.806,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Invariants",
+   "b": "typed invariants",
+   "b_id": "typed-invariants",
+   "string": 0.75,
+   "cosine": 0.864,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Steps per run",
+   "b": "tokens per run",
+   "b_id": "tokens-per-run",
+   "string": 0.815,
+   "cosine": 0.737,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Pre-merge check",
+   "b": "pre-merge CI gate",
+   "b_id": "pre-merge-ci-gate",
+   "string": 0.75,
+   "cosine": 0.803,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "canary suite",
+   "b": "fixed canary suite",
+   "b_id": "fixed-canary-suite",
+   "string": 0.8,
+   "cosine": 0.878,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-tool error rate",
+   "b": "tool-error rate",
+   "b_id": "tool-error-rate",
+   "string": 0.882,
+   "cosine": 0.92,
+   "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "termination-reason mix",
+   "b": "termination mix",
+   "b_id": "termination-mix",
+   "string": 0.811,
+   "cosine": 0.882,
+   "note": "notes-on-detecting-quality-regressions",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
