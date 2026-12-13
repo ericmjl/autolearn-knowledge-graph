@@ -27867,6 +27867,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/self-consistency-flags-uncertainty-not-confident-false-beliefs.md"
+    },
+    {
+      "id": "raw-long-horizon-task-reliability",
+      "type": "RawArticle",
+      "label": "Long-Horizon Task Reliability",
+      "title": "Long-Horizon Task Reliability",
+      "url": "https://jatinbansal.com/ai-engineering/long-horizon-reliability/",
+      "hash_sha256": "1fb11f90fa6d45c1",
+      "fetched_at": "2026-12-13T07:01:57Z",
+      "fetch_status": "ok",
+      "domain": "jatinbansal.com",
+      "path": "raw/long-horizon-task-reliability.md",
+      "created_at": "2026-12-13T07:13:09Z"
+    },
+    {
+      "id": "notes-on-long-horizon-task-reliability",
+      "type": "SourceNote",
+      "label": "Notes on: Long-Horizon Task Reliability",
+      "title": "Notes on: Long-Horizon Task Reliability",
+      "raw": "long-horizon-task-reliability",
+      "url": "https://jatinbansal.com/ai-engineering/long-horizon-reliability/",
+      "created_at": "2026-12-13T07:02:39Z",
+      "updated_at": "2026-12-13T07:02:39Z",
+      "path": "source-notes/notes-on-long-horizon-task-reliability.md"
+    },
+    {
+      "id": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "type": "EvergreenNote",
+      "label": "Long-running agents should abort-and-salvage, not retry, past the 50% horizon",
+      "title": "Long-running agents should abort-and-salvage, not retry, past the 50% horizon",
+      "slug": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "inputs": [
+        "notes-on-long-horizon-task-reliability",
+        "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+      ],
+      "provenance_urls": [
+        "https://jatinbansal.com/ai-engineering/long-horizon-reliability/",
+        "https://arxiv.org/html/2603.29231v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-13T07:09:45Z",
+      "updated_at": "2026-12-13T07:09:45Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon.md"
     }
   ],
   "edges": [
@@ -41957,6 +42006,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-hallucination-detection-nli-self-consistency",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-hallucination-detection-nli-self-consistency",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -43320,6 +43390,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
       "target": "raw-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-long-horizon-task-reliability",
+      "target": "raw-long-horizon-task-reliability"
     },
     {
       "type": "SUMMARIZES",
@@ -48331,6 +48406,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "notes-on-long-horizon-task-reliability"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "loops-converge-only-on-re-represented-tasks-with-real-stop-conditions",
       "target": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz"
     },
@@ -51336,22 +51421,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-hallucination-detection-nli-self-consistency",
-      "target": "inference-cost",
+      "source": "notes-on-long-horizon-task-reliability",
+      "target": "langgraph",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-hallucination-detection-nli-self-consistency",
-      "target": "retrieved-context",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "self-consistency-flags-uncertainty-not-confident-false-beliefs",
-      "target": "costs-roughly",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "langgraph",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
