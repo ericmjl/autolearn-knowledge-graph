@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1737,
+ "completion_tokens": 2333,
+ "reasoning_tokens": 1723,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 51.0,
+ "completion_tokens_all": 2333,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Latent Reasoning",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Quote says latent reasoning replaces/trades the readable trace."
+  },
+  {
+   "id": 1,
+   "source": "pre-execution monitor",
+   "relation": "depends_on",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Pre-execution monitor is listed among controls depending on the trace."
+  },
+  {
+   "id": 2,
+   "source": "drift detection",
+   "relation": "depends_on",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Quote explicitly says drift detection depends on the trace."
+  },
+  {
+   "id": 3,
+   "source": "linear probe",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Trace and linear probe are set as alternatives/sensors."
+  },
+  {
+   "id": 4,
+   "source": "linear probe",
+   "relation": "depends_on",
+   "target": "white-box access",
+   "verdict": "supported",
+   "reason": "Linear probe needs white-box access."
+  },
+  {
+   "id": 5,
+   "source": "linear probe",
+   "relation": "depends_on",
+   "target": "reasoning logs",
+   "verdict": "supported",
+   "reason": "Linear probe needs labels harvested from reasoning logs."
+  },
+  {
+   "id": 6,
+   "source": "verifier",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Verifier is set to carry the weight the trace carried."
+  },
+  {
+   "id": 7,
+   "source": "Coconut",
+   "relation": "proposed_by",
+   "target": "Hao",
+   "verdict": "supported",
+   "reason": "Coconut is attributed to Hao et al."
+  },
+  {
+   "id": 8,
+   "source": "Huginn",
+   "relation": "proposed_by",
+   "target": "Geiping",
+   "verdict": "supported",
+   "reason": "Huginn is given by Geiping et al."
+  },
+  {
+   "id": 9,
+   "source": "Huginn",
+   "relation": "uses",
+   "target": "recurrent depth",
+   "verdict": "supported",
+   "reason": "Huginn is described as a core block unrolling arbitrarily."
+  },
+  {
+   "id": 10,
+   "source": "Latent Reasoning",
+   "relation": "contrasts_with",
+   "target": "discrete reasoning",
+   "verdict": "supported",
+   "reason": "Discrete reasoning and latent reasoning are contrasted."
+  },
+  {
+   "id": 11,
+   "source": "Latent Reasoning",
+   "relation": "part_of",
+   "target": "test-time scaling",
+   "verdict": "supported",
+   "reason": "Latent reasoning is described as a form of test-time scaling."
+  },
+  {
+   "id": 12,
+   "source": "continuous chain-of-thought",
+   "relation": "contrasts_with",
+   "target": "discrete CoT",
+   "verdict": "supported",
+   "reason": "Continuous CoT is contrasted with discrete CoT."
+  },
+  {
+   "id": 13,
+   "source": "chain of thought",
+   "relation": "improves_on",
+   "target": "actions and final outputs",
+   "verdict": "supported",
+   "reason": "CoT monitoring catches more misbehaviour than actions/outputs."
+  },
+  {
+   "id": 14,
+   "source": "linear probe",
+   "relation": "improves_on",
+   "target": "text classifier",
+   "verdict": "supported",
+   "reason": "Linear probe reads latent steps where text classifier fails."
+  },
+  {
+   "id": 15,
+   "source": "probes",
+   "relation": "depends_on",
+   "target": "white-box access",
+   "verdict": "supported",
+   "reason": "Probes need white-box access."
+  },
+  {
+   "id": 16,
+   "source": "probes",
+   "relation": "depends_on",
+   "target": "reasoning logs",
+   "verdict": "supported",
+   "reason": "Probes need labels living in reasoning logs."
+  }
+ ]
+}

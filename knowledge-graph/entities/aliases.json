@@ -38440,6 +38440,120 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "latent-reasoning": {
+   "name": "Latent reasoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "discrete-reasoning": {
+   "name": "Discrete reasoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-execution-monitor": {
+   "name": "pre-execution monitor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "white-box-access": {
+   "name": "white-box access",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-logs": {
+   "name": "reasoning logs",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-chain-of-thought": {
+   "name": "continuous chain-of-thought",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "discrete-cot": {
+   "name": "discrete CoT",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coconut": {
+   "name": "Coconut",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "huginn": {
+   "name": "Huginn",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hao": {
+   "name": "Hao",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "geiping": {
+   "name": "Geiping",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "directed-graph-reachability": {
+   "name": "directed-graph reachability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recurrent-depth": {
+   "name": "recurrent depth",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "actions-and-final-outputs": {
+   "name": "actions and final outputs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "text-classifier": {
+   "name": "text classifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arxiv-2507.11473": {
+   "name": "arXiv 2507.11473",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "arxiv-2604.23460": {
+   "name": "arXiv 2604.23460",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "post-hoc-rationalisations": {
+   "name": "post-hoc rationalisations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latent-reasoning-step": {
+   "name": "latent reasoning step",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -56295,6 +56409,96 @@
    "string": 0.789,
    "cosine": 0.841,
    "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Latent reasoning",
+   "b": "hidden reasoning",
+   "b_id": "hidden-reasoning",
+   "string": 0.75,
+   "cosine": 0.752,
+   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Discrete reasoning",
+   "b": "decrypted reasoning",
+   "b_id": "decrypted-reasoning",
+   "string": 0.811,
+   "cosine": 0.791,
+   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "continuous chain-of-thought",
+   "b": "ReAct/chain-of-thought",
+   "b_id": "react-chain-of-thought",
+   "string": 0.776,
+   "cosine": 0.858,
+   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recurrent depth",
+   "b": "current set",
+   "b_id": "current-set",
+   "string": 0.769,
+   "cosine": 0.62,
+   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "text classifier",
+   "b": "Output classifiers",
+   "b_id": "output-classifiers",
+   "string": 0.812,
+   "cosine": 0.834,
+   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "arXiv 2507.11473",
+   "b": "arXiv:2601.04170",
+   "b_id": "arxiv-2601.04170",
+   "string": 0.562,
+   "cosine": 0.935,
+   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "arXiv 2604.23460",
+   "b": "arXiv:2601.04170",
+   "b_id": "arxiv-2601.04170",
+   "string": 0.688,
+   "cosine": 0.959,
+   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "post-hoc rationalisations",
+   "b": "post-hoc realism ratings",
+   "b_id": "post-hoc-realism-ratings",
+   "string": 0.766,
+   "cosine": 0.772,
+   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "latent reasoning step",
+   "b": "Latent reasoning",
+   "b_id": "latent-reasoning",
+   "string": 0.865,
+   "cosine": 0.872,
+   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

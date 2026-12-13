@@ -21024,6 +21024,87 @@
   "how": "alias"
  },
  {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "Latent reasoning",
+  "type": "Concept",
+  "quote": "Latent reasoning deletes the explicit deliberation and keeps the compute",
+  "id": "latent-reasoning",
+  "how": "new"
+ },
+ {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "Discrete reasoning",
+  "type": "Concept",
+  "quote": "Discrete reasoning is priced twice",
+  "id": "discrete-reasoning",
+  "how": "new"
+ },
+ {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "chain-of-thought",
+  "type": "Method",
+  "quote": "ToT extends chain-of-thought when a task needs exploration",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "ToT",
+  "type": "Method",
+  "quote": "ToT extends chain-of-thought when a task needs exploration",
+  "id": "tot",
+  "how": "alias"
+ },
+ {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "with GPT-4 at 4% on Game of 24 against 74% for ToT",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "Game of 24",
+  "type": "Dataset",
+  "quote": "with GPT-4 at 4% on Game of 24 against 74% for ToT",
+  "id": "game-of-24",
+  "how": "alias"
+ },
+ {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "linear probe",
+  "type": "Method",
+  "quote": "Its replacement is a linear probe on the early latent steps",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "pre-execution monitor",
+  "type": "Concept",
+  "quote": "the pre-execution monitor that classifies the plan before a consequential tool call",
+  "id": "pre-execution-monitor",
+  "how": "new"
+ },
+ {
+  "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+  "kind": "evergreen",
+  "surface": "drift detection",
+  "type": "Concept",
+  "quote": "drift detection on the reasoning itself",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
   "note": "layered-evals-work-best-split-across-separate-calls",
   "kind": "evergreen",
   "surface": "layered stack",
@@ -48051,6 +48132,249 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "Latent Reasoning",
+  "type": "Concept",
+  "quote": "Notes on: Latent Reasoning & the Trace You Stop Getting",
+  "id": "latent-reasoning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "trace",
+  "type": "Concept",
+  "quote": "trading the readable trace for compute and speed",
+  "id": "trace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "linear probe",
+  "type": "Method",
+  "quote": "the replacement sensor (a linear probe on the early latent steps) is per-model",
+  "id": "linear-probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "pre-execution monitor",
+  "type": "Concept",
+  "quote": "from the pre-execution monitor to eval scoring, the triage transcript, the explanation of record, and drift detection on the reasoning, depends on that trace",
+  "id": "pre-execution-monitor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "drift detection",
+  "type": "Concept",
+  "quote": "drift detection on the reasoning",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "white-box access",
+  "type": "Concept",
+  "quote": "needs white-box access that a hosted vendor does not provide",
+  "id": "white-box-access",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "reasoning logs",
+  "type": "Dataset",
+  "quote": "needs labels harvested from reasoning logs",
+  "id": "reasoning-logs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "verifier",
+  "type": "Concept",
+  "quote": "make the verifier carry the weight the trace was carrying",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "discrete reasoning",
+  "type": "Concept",
+  "quote": "Discrete reasoning is priced twice.",
+  "id": "discrete-reasoning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "continuous chain-of-thought",
+  "type": "Method",
+  "quote": "A two-layer transformer with D steps of continuous chain-of-thought solves directed-graph reachability",
+  "id": "continuous-chain-of-thought",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "discrete CoT",
+  "type": "Concept",
+  "quote": "using discrete CoT is O(n2) decoding steps",
+  "id": "discrete-cot",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "Coconut",
+  "type": "Method",
+  "quote": "Coconut (Hao et al., arXiv 2412.06769) feeds the hidden state straight back in as the next input embedding",
+  "id": "coconut",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "Huginn",
+  "type": "Tool",
+  "quote": "Geiping et al. (arXiv 2502.05171) give a 3.5B-parameter Huginn",
+  "id": "huginn",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "Hao",
+  "type": "Person",
+  "quote": "Coconut (Hao et al., arXiv 2412.06769)",
+  "id": "hao",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "Geiping",
+  "type": "Person",
+  "quote": "Geiping et al. (arXiv 2502.05171)",
+  "id": "geiping",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "directed-graph reachability",
+  "type": "Concept",
+  "quote": "solves directed-graph reachability",
+  "id": "directed-graph-reachability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "test-time scaling",
+  "type": "Concept",
+  "quote": "most efficient form of test-time scaling",
+  "id": "test-time-scaling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "recurrent depth",
+  "type": "Method",
+  "quote": "Recurrent depth spends compute without parameters or traces",
+  "id": "recurrent-depth",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "chain of thought",
+  "type": "Concept",
+  "quote": "monitoring the chain of thought catches more misbehaviour than monitoring actions and final outputs alone",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "actions and final outputs",
+  "type": "Concept",
+  "quote": "monitoring the chain of thought catches more misbehaviour than monitoring actions and final outputs alone",
+  "id": "actions-and-final-outputs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "text classifier",
+  "type": "Method",
+  "quote": "unreadable by a text classifier",
+  "id": "text-classifier",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "probes",
+  "type": "Method",
+  "quote": "probes are per-model and per-layer",
+  "id": "probe",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "distribution shift",
+  "type": "Concept",
+  "quote": "degrade under distribution shift",
+  "id": "distribution-shift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "arXiv 2507.11473",
+  "type": "Paper",
+  "quote": "a cross-lab position paper on monitorability (arXiv 2507.11473)",
+  "id": "arxiv-2507.11473",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "arXiv 2604.23460",
+  "type": "Paper",
+  "quote": "early work (arXiv 2604.23460) reports",
+  "id": "arxiv-2604.23460",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "post-hoc rationalisations",
+  "type": "Concept",
+  "quote": "Models produce post-hoc rationalisations",
+  "id": "post-hoc-rationalisations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+  "kind": "source-note",
+  "surface": "latent reasoning step",
+  "type": "Concept",
+  "quote": "A latent reasoning step is unreadable by a text classifier",
+  "id": "latent-reasoning-step",
+  "how": "new"
+ },
+ {
   "note": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
   "kind": "source-note",
   "surface": "LEDGER",
@@ -52512,7 +52836,7 @@
   "type": "Concept",
   "quote": "Cost per successful task must include human oversight, not just inference.",
   "id": "human-oversight",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -52530,7 +52854,7 @@
   "type": "Method",
   "quote": "Time savings should be measured by time-motion studies, not employee estimates.",
   "id": "time-motion-studies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -52539,7 +52863,7 @@
   "type": "Concept",
   "quote": "Time savings should be measured by time-motion studies, not employee estimates.",
   "id": "employee-estimates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -52557,7 +52881,7 @@
   "type": "Concept",
   "quote": "Human correction must be factored into ROI.",
   "id": "roi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -52575,7 +52899,7 @@
   "type": "Concept",
   "quote": "the gap between successful and struggling deployments is measurement discipline, not technology",
   "id": "technology",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -52584,7 +52908,7 @@
   "type": "Organization",
   "quote": "BCG's 1,250-company distribution",
   "id": "bcg",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -52593,7 +52917,7 @@
   "type": "Metric",
   "quote": "immediate investigation when deflection drops from 85% to 75%",
   "id": "deflection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
@@ -81303,7 +81627,7 @@
   "type": "Concept",
   "quote": "Review time belongs inside the agent's cost line and on the dashboard",
   "id": "review-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
@@ -81312,7 +81636,7 @@
   "type": "Concept",
   "quote": "Review time belongs inside the agent's cost line and on the dashboard",
   "id": "cost-line",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
@@ -81321,7 +81645,7 @@
   "type": "Tool",
   "quote": "Review time and cost per successful task sit on a daily or weekly dashboard",
   "id": "dashboard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
@@ -81339,7 +81663,7 @@
   "type": "Concept",
   "quote": "the Quarter Rule is a flag inside the ROI loop, not the loop itself",
   "id": "roi-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "review-time-is-a-continuously-tracked-line-of-agent-cost",
@@ -81384,7 +81708,7 @@
   "type": "Concept",
   "quote": "baselines run at least four weeks over 10-15 representative tasks",
   "id": "representative-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reward-hack-detection-benchmarks-change-the-number-you-trust",

@@ -1,0 +1,310 @@
+{
+ "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "28c51ce6a2432cf1",
+ "extracted_at": "2026-12-12T21:41:03-05:00",
+ "seconds": 739.8,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 12491,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Latent Reasoning",
+   "type": "Concept",
+   "quote": "Notes on: Latent Reasoning & the Trace You Stop Getting"
+  },
+  {
+   "name": "trace",
+   "type": "Concept",
+   "quote": "trading the readable trace for compute and speed"
+  },
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "the replacement sensor (a linear probe on the early latent steps) is per-model"
+  },
+  {
+   "name": "pre-execution monitor",
+   "type": "Concept",
+   "quote": "from the pre-execution monitor to eval scoring, the triage transcript, the explanation of record, and drift detection on the reasoning, depends on that trace"
+  },
+  {
+   "name": "drift detection",
+   "type": "Concept",
+   "quote": "drift detection on the reasoning"
+  },
+  {
+   "name": "white-box access",
+   "type": "Concept",
+   "quote": "needs white-box access that a hosted vendor does not provide"
+  },
+  {
+   "name": "reasoning logs",
+   "type": "Dataset",
+   "quote": "needs labels harvested from reasoning logs"
+  },
+  {
+   "name": "verifier",
+   "type": "Concept",
+   "quote": "make the verifier carry the weight the trace was carrying"
+  },
+  {
+   "name": "discrete reasoning",
+   "type": "Concept",
+   "quote": "Discrete reasoning is priced twice."
+  },
+  {
+   "name": "continuous chain-of-thought",
+   "type": "Method",
+   "quote": "A two-layer transformer with D steps of continuous chain-of-thought solves directed-graph reachability"
+  },
+  {
+   "name": "discrete CoT",
+   "type": "Concept",
+   "quote": "using discrete CoT is O(n2) decoding steps"
+  },
+  {
+   "name": "Coconut",
+   "type": "Method",
+   "quote": "Coconut (Hao et al., arXiv 2412.06769) feeds the hidden state straight back in as the next input embedding"
+  },
+  {
+   "name": "Huginn",
+   "type": "Tool",
+   "quote": "Geiping et al. (arXiv 2502.05171) give a 3.5B-parameter Huginn"
+  },
+  {
+   "name": "Hao",
+   "type": "Person",
+   "quote": "Coconut (Hao et al., arXiv 2412.06769)"
+  },
+  {
+   "name": "Geiping",
+   "type": "Person",
+   "quote": "Geiping et al. (arXiv 2502.05171)"
+  },
+  {
+   "name": "directed-graph reachability",
+   "type": "Concept",
+   "quote": "solves directed-graph reachability"
+  },
+  {
+   "name": "test-time scaling",
+   "type": "Concept",
+   "quote": "most efficient form of test-time scaling"
+  },
+  {
+   "name": "recurrent depth",
+   "type": "Method",
+   "quote": "Recurrent depth spends compute without parameters or traces"
+  },
+  {
+   "name": "chain of thought",
+   "type": "Concept",
+   "quote": "monitoring the chain of thought catches more misbehaviour than monitoring actions and final outputs alone"
+  },
+  {
+   "name": "actions and final outputs",
+   "type": "Concept",
+   "quote": "monitoring the chain of thought catches more misbehaviour than monitoring actions and final outputs alone"
+  },
+  {
+   "name": "text classifier",
+   "type": "Method",
+   "quote": "unreadable by a text classifier"
+  },
+  {
+   "name": "probes",
+   "type": "Method",
+   "quote": "probes are per-model and per-layer"
+  },
+  {
+   "name": "distribution shift",
+   "type": "Concept",
+   "quote": "degrade under distribution shift"
+  },
+  {
+   "name": "arXiv 2507.11473",
+   "type": "Paper",
+   "quote": "a cross-lab position paper on monitorability (arXiv 2507.11473)"
+  },
+  {
+   "name": "arXiv 2604.23460",
+   "type": "Paper",
+   "quote": "early work (arXiv 2604.23460) reports"
+  },
+  {
+   "name": "post-hoc rationalisations",
+   "type": "Concept",
+   "quote": "Models produce post-hoc rationalisations"
+  },
+  {
+   "name": "latent reasoning step",
+   "type": "Concept",
+   "quote": "A latent reasoning step is unreadable by a text classifier"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Latent Reasoning",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "quote": "Latent reasoning replaces the model's explicit text of its thinking with hidden computation, trading the readable trace for compute and speed",
+   "verifier": "supported",
+   "verifier_reason": "Quote says latent reasoning replaces/trades the readable trace."
+  },
+  {
+   "source": "pre-execution monitor",
+   "relation": "depends_on",
+   "target": "trace",
+   "quote": "Every control that reads the plan, from the pre-execution monitor to eval scoring, the triage transcript, the explanation of record, and drift detection on the reasoning, depends on that trace",
+   "verifier": "supported",
+   "verifier_reason": "Pre-execution monitor is listed among controls depending on the trace."
+  },
+  {
+   "source": "drift detection",
+   "relation": "depends_on",
+   "target": "trace",
+   "quote": "drift detection on the reasoning, depends on that trace",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says drift detection depends on the trace."
+  },
+  {
+   "source": "linear probe",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "quote": "the trace is a noisy, high-recall, essentially free sensor, and the replacement sensor (a linear probe on the early latent steps) is per-model",
+   "verifier": "supported",
+   "verifier_reason": "Trace and linear probe are set as alternatives/sensors."
+  },
+  {
+   "source": "linear probe",
+   "relation": "depends_on",
+   "target": "white-box access",
+   "quote": "the replacement sensor (a linear probe on the early latent steps) is per-model, degrades under shift, needs labels harvested from reasoning logs, and needs white-box access that a hosted vendor does not provide",
+   "verifier": "supported",
+   "verifier_reason": "Linear probe needs white-box access."
+  },
+  {
+   "source": "linear probe",
+   "relation": "depends_on",
+   "target": "reasoning logs",
+   "quote": "the replacement sensor (a linear probe on the early latent steps) is per-model, degrades under shift, needs labels harvested from reasoning logs, and needs white-box access",
+   "verifier": "supported",
+   "verifier_reason": "Linear probe needs labels harvested from reasoning logs."
+  },
+  {
+   "source": "verifier",
+   "relation": "contrasts_with",
+   "target": "trace",
+   "quote": "make the verifier carry the weight the trace was carrying",
+   "verifier": "supported",
+   "verifier_reason": "Verifier is set to carry the weight the trace carried."
+  },
+  {
+   "source": "Coconut",
+   "relation": "proposed_by",
+   "target": "Hao",
+   "quote": "Coconut (Hao et al., arXiv 2412.06769) feeds the hidden state straight back in as the next input embedding",
+   "verifier": "supported",
+   "verifier_reason": "Coconut is attributed to Hao et al."
+  },
+  {
+   "source": "Huginn",
+   "relation": "proposed_by",
+   "target": "Geiping",
+   "quote": "Geiping et al. (arXiv 2502.05171) give a 3.5B-parameter Huginn",
+   "verifier": "supported",
+   "verifier_reason": "Huginn is given by Geiping et al."
+  },
+  {
+   "source": "Huginn",
+   "relation": "uses",
+   "target": "recurrent depth",
+   "quote": "Recurrent depth spends compute without parameters or traces. Geiping et al. (arXiv 2502.05171) give a 3.5B-parameter Huginn, trained on 800B tokens, a core block that unrolls an arbitrary number of times at inference",
+   "verifier": "supported",
+   "verifier_reason": "Huginn is described as a core block unrolling arbitrarily.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Latent Reasoning",
+   "relation": "contrasts_with",
+   "target": "discrete reasoning",
+   "quote": "Discrete reasoning is priced twice. You pay for the reasoning tokens as output and again as context on every subsequent turn of the agent loop, and serial decoding at a few dozen tokens per second is the single largest contributor to the latency of a reasoning-heavy turn; latent reasoning breaks the coupling between amount of deliberation and length of context.",
+   "verifier": "supported",
+   "verifier_reason": "Discrete reasoning and latent reasoning are contrasted."
+  },
+  {
+   "source": "Latent Reasoning",
+   "relation": "part_of",
+   "target": "test-time scaling",
+   "quote": "Latent reasoning deletes the accident that the model deliberates in words and words go in a log, in exchange for compute, and it is the most efficient form of test-time scaling anyone has demonstrated.",
+   "verifier": "supported",
+   "verifier_reason": "Latent reasoning is described as a form of test-time scaling."
+  },
+  {
+   "source": "continuous chain-of-thought",
+   "relation": "contrasts_with",
+   "target": "discrete CoT",
+   "quote": "A two-layer transformer with D steps of continuous chain-of-thought solves directed-graph reachability, where D is the graph's diameter, while the best known bound for constant-depth transformers using discrete CoT is O(n2) decoding steps over n vertices",
+   "verifier": "supported",
+   "verifier_reason": "Continuous CoT is contrasted with discrete CoT."
+  },
+  {
+   "source": "chain of thought",
+   "relation": "improves_on",
+   "target": "actions and final outputs",
+   "quote": "monitoring the chain of thought catches more misbehaviour than monitoring actions and final outputs alone",
+   "verifier": "supported",
+   "verifier_reason": "CoT monitoring catches more misbehaviour than actions/outputs."
+  },
+  {
+   "source": "linear probe",
+   "relation": "improves_on",
+   "target": "text classifier",
+   "quote": "A latent reasoning step is unreadable by a text classifier and perfectly readable by a linear probe",
+   "verifier": "supported",
+   "verifier_reason": "Linear probe reads latent steps where text classifier fails."
+  },
+  {
+   "source": "probes",
+   "relation": "depends_on",
+   "target": "white-box access",
+   "quote": "probes are per-model and per-layer, degrade under distribution shift, need labels that today live in the reasoning logs, and need white-box access that a hosted vendor does not provide",
+   "verifier": "supported",
+   "verifier_reason": "Probes need white-box access."
+  },
+  {
+   "source": "probes",
+   "relation": "depends_on",
+   "target": "reasoning logs",
+   "quote": "probes are per-model and per-layer, degrade under distribution shift, need labels that today live in the reasoning logs, and need white-box access that a hosted vendor does not provide",
+   "verifier": "supported",
+   "verifier_reason": "Probes need labels living in reasoning logs."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "continuous chain-of-thought",
+    "relation": "evaluated_on",
+    "target": "directed-graph reachability",
+    "quote": "A two-layer transformer with D steps of continuous chain-of-thought solves directed-graph reachability"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 18
+ },
+ "rejected_by_verifier": []
+}

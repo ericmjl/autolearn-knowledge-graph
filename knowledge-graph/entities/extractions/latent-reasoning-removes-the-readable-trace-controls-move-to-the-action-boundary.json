@@ -1,0 +1,113 @@
+{
+ "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bc4de588e51e7305",
+ "extracted_at": "2026-12-12T21:29:58-05:00",
+ "prompt_tokens": 1647,
+ "completion_tokens": 3044,
+ "reasoning_tokens": 2295,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.1,
+ "completion_tokens_all": 3044,
+ "entities": [
+  {
+   "name": "Latent reasoning",
+   "type": "Concept",
+   "quote": "Latent reasoning deletes the explicit deliberation and keeps the compute"
+  },
+  {
+   "name": "Discrete reasoning",
+   "type": "Concept",
+   "quote": "Discrete reasoning is priced twice"
+  },
+  {
+   "name": "chain-of-thought",
+   "type": "Method",
+   "quote": "ToT extends chain-of-thought when a task needs exploration"
+  },
+  {
+   "name": "ToT",
+   "type": "Method",
+   "quote": "ToT extends chain-of-thought when a task needs exploration"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "with GPT-4 at 4% on Game of 24 against 74% for ToT"
+  },
+  {
+   "name": "Game of 24",
+   "type": "Dataset",
+   "quote": "with GPT-4 at 4% on Game of 24 against 74% for ToT"
+  },
+  {
+   "name": "linear probe",
+   "type": "Method",
+   "quote": "Its replacement is a linear probe on the early latent steps"
+  },
+  {
+   "name": "pre-execution monitor",
+   "type": "Concept",
+   "quote": "the pre-execution monitor that classifies the plan before a consequential tool call"
+  },
+  {
+   "name": "drift detection",
+   "type": "Concept",
+   "quote": "drift detection on the reasoning itself"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Latent reasoning",
+   "relation": "contrasts_with",
+   "target": "Discrete reasoning",
+   "quote": "Discrete reasoning is priced twice: the reasoning tokens are billed as output, the same tokens are carried as context on every later turn of the agent loop, and serial decode at a few dozen tokens per second dominates the latency of a reasoning-heavy turn. Latent reasoning breaks that coupling",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets discrete reasoning against latent reasoning as alternatives."
+  },
+  {
+   "source": "ToT",
+   "relation": "improves_on",
+   "target": "chain-of-thought",
+   "quote": "ToT extends chain-of-thought when a task needs exploration",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ToT extends chain-of-thought."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "quote": "with GPT-4 at 4% on Game of 24 against 74% for ToT",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-4 score on Game of 24."
+  },
+  {
+   "source": "ToT",
+   "relation": "evaluated_on",
+   "target": "Game of 24",
+   "quote": "with GPT-4 at 4% on Game of 24 against 74% for ToT",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ToT score on Game of 24."
+  },
+  {
+   "source": "GPT-4",
+   "relation": "contrasts_with",
+   "target": "ToT",
+   "quote": "with GPT-4 at 4% on Game of 24 against 74% for ToT",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts GPT-4 and ToT with \"against\"."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
