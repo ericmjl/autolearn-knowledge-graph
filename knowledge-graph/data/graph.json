@@ -28182,6 +28182,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-scores-fail-through-two-channels-authorship-labels-and-output-style.md"
+    },
+    {
+      "id": "raw-measuring-beyond-accuracy-saturation",
+      "type": "RawArticle",
+      "label": "Measuring Beyond Accuracy Saturation",
+      "title": "Measuring Beyond Accuracy Saturation",
+      "url": "https://www.howardism.dev/articles/measuring-beyond-accuracy-saturation",
+      "hash_sha256": "797bd670868965fd",
+      "fetched_at": "2026-12-13T13:02:06Z",
+      "fetch_status": "ok",
+      "domain": "www.howardism.dev",
+      "path": "raw/measuring-beyond-accuracy-saturation.md",
+      "created_at": "2026-12-13T13:19:51Z"
+    },
+    {
+      "id": "notes-on-measuring-beyond-accuracy-saturation",
+      "type": "SourceNote",
+      "label": "Notes on: Measuring Beyond Accuracy Saturation",
+      "title": "Notes on: Measuring Beyond Accuracy Saturation",
+      "raw": "measuring-beyond-accuracy-saturation",
+      "url": "https://www.howardism.dev/articles/measuring-beyond-accuracy-saturation",
+      "created_at": "2026-12-13T13:04:09Z",
+      "updated_at": "2026-12-13T13:04:09Z",
+      "path": "source-notes/notes-on-measuring-beyond-accuracy-saturation.md"
+    },
+    {
+      "id": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+      "type": "EvergreenNote",
+      "label": "A saturated benchmark stays live when re-instrumented along non-accuracy axes",
+      "title": "A saturated benchmark stays live when re-instrumented along non-accuracy axes",
+      "slug": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+      "inputs": [
+        "notes-on-measuring-beyond-accuracy-saturation",
+        "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation",
+        "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
+      ],
+      "provenance_urls": [
+        "https://www.howardism.dev/articles/measuring-beyond-accuracy-saturation",
+        "https://arxiv.org/html/2602.16763v4",
+        "https://www.codexical.com/posts/2026-06-18-llm-production-drift-reference-dataset",
+        "https://agility-at-scale.com/ai/generative/continuous-evaluation-and-drift-monitoring/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-13T13:16:10Z",
+      "updated_at": "2026-12-13T13:16:10Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes.md"
     }
   ],
   "edges": [
@@ -43894,6 +43946,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "raw-measuring-beyond-accuracy-saturation"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-measuring-retrieval-quality-without-vanity-metrics",
       "target": "raw-measuring-retrieval-quality-without-vanity-metrics"
     },
@@ -45378,6 +45435,21 @@
       "target": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
       "why": "A builds on B\u2019s price-gap/verification-cost ledger and adds the audit-trail re-verification requirement.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+      "target": "notes-on-measuring-beyond-accuracy-saturation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+      "target": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+      "target": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative"
     },
     {
       "type": "SYNTHESIZES",
@@ -51934,6 +52006,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-measuring-beyond-accuracy-saturation",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
