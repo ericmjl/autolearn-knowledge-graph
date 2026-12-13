@@ -1,0 +1,54 @@
+{
+ "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1098,
+ "completion_tokens": 1037,
+ "reasoning_tokens": 806,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.3,
+ "completion_tokens_all": 1037,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-5.3-Codex",
+   "relation": "improves_on",
+   "target": "GPT-5.4",
+   "verdict": "supported",
+   "reason": "Same accuracy but ~60% lower cost implies GPT-5.3-Codex is better/more efficient."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.3-Codex",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote states GPT-5.3-Codex at 97.4% accuracy."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote implies GPT-5.4 also at the same 97.4% accuracy."
+  },
+  {
+   "id": 3,
+   "source": "CORE-Bench Hard",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "Mechanism is measured on CORE-Bench Hard; AUROC is a reported metric, not a measure of the benchmark."
+  },
+  {
+   "id": 4,
+   "source": "direct fixes",
+   "relation": "contrasts_with",
+   "target": "rewrites",
+   "verdict": "supported",
+   "reason": "Direct fixes are set against rewrites with contrasting success rates."
+  }
+ ]
+}

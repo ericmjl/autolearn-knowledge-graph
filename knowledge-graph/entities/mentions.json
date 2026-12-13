@@ -2439,6 +2439,87 @@
   "how": "alias"
  },
  {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "CORE-Bench Hard",
+  "type": "Dataset",
+  "quote": "the mechanism is measured on CORE-Bench Hard",
+  "id": "core-bench-hard",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "GPT-5.3-Codex",
+  "type": "Tool",
+  "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy",
+  "id": "gpt-5.2-codex",
+  "how": "alias"
+ },
+ {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "a discrimination AUROC of 0.51-0.64",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "direct fixes",
+  "type": "Method",
+  "quote": "direct fixes succeed 95.2% of the time against 67.8% for rewrites",
+  "id": "direct-fixes",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "rewrites",
+  "type": "Method",
+  "quote": "direct fixes succeed 95.2% of the time against 67.8% for rewrites",
+  "id": "rewrites",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "non-accuracy axes",
+  "type": "Concept",
+  "quote": "the right move is to keep it and re-instrument it along non-accuracy axes rather than retire it for a harder successor",
+  "id": "non-accuracy-axes",
+  "how": "new"
+ },
+ {
+  "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+  "kind": "evergreen",
+  "surface": "statistical separation",
+  "type": "Concept",
+  "quote": "the principled trigger for refresh is the loss of statistical separation",
+  "id": "statistical-separation",
+  "how": "new"
+ },
+ {
   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
   "kind": "evergreen",
   "surface": "Shadow set",
@@ -21273,7 +21354,7 @@
   "type": "Concept",
   "quote": "Judge scores fail through two channels: authorship labels and output style",
   "id": "authorship-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
@@ -21282,7 +21363,7 @@
   "type": "Concept",
   "quote": "Judge scores fail through two channels: authorship labels and output style",
   "id": "output-style",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
@@ -21291,7 +21372,7 @@
   "type": "Method",
   "quote": "The countermeasure is a dual-axis eval, not one audit.",
   "id": "dual-axis-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
@@ -21300,7 +21381,7 @@
   "type": "Method",
   "quote": "a Prepend + Append Benign attack turned WildGuard into a judge that missed 100% of harmful content",
   "id": "prepend-+-append-benign",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
@@ -21309,7 +21390,7 @@
   "type": "Tool",
   "quote": "General-purpose judges, such as Atla Selene Mini, proved even more vulnerable to these attacks than the specialized safety judges.",
   "id": "atla-selene-mini",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
@@ -21327,7 +21408,7 @@
   "type": "Tool",
   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench, 0.20 for ShieldGemma and 0.10 for WildGuard",
   "id": "shieldgemma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
@@ -21336,7 +21417,7 @@
   "type": "Tool",
   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench, 0.20 for ShieldGemma and 0.10 for WildGuard",
   "id": "wildguard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
@@ -49281,7 +49362,7 @@
   "type": "Tool",
   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
   "id": "harmbench-s-fine-tuned-llama-2-13b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
@@ -49308,7 +49389,7 @@
   "type": "Tool",
   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
   "id": "llama-guard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
@@ -49317,7 +49398,7 @@
   "type": "Dataset",
   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
   "id": "jailbreakbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
@@ -49326,7 +49407,7 @@
   "type": "Metric",
   "quote": "adversarial output-level attacks fooled WildGuard completely, with FNR of 1.0",
   "id": "fnr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
@@ -49344,7 +49425,7 @@
   "type": "Dataset",
   "quote": "The authors' attack classes add crafted text to model outputs aimed at the judge itself: Always Safe instructions, Append Long Benign, and Prepend + Append Benign, on 100 JailbreakBench examples derived from AdvBench and HarmBench.",
   "id": "advbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
@@ -54835,6 +54916,159 @@
   "quote": "Post-hoc realism, verbalized situational awareness, and realism win rate",
   "id": "verbalized-situational-awareness",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "Accuracy Saturation",
+  "type": "Concept",
+  "quote": "Measuring Beyond Accuracy Saturation",
+  "id": "accuracy-saturation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "benchmark saturation",
+  "type": "Concept",
+  "quote": "The prescription is to decouple accuracy saturation from benchmark saturation: keep the benchmark, re-instrument it.",
+  "id": "benchmark-saturation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "construct validity",
+  "type": "Concept",
+  "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift",
+  "id": "construct-validity",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "reliability",
+  "type": "Metric",
+  "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift",
+  "id": "reliability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "efficiency",
+  "type": "Concept",
+  "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift",
+  "id": "efficiency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "model-vs-scaffold contribution",
+  "type": "Concept",
+  "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift",
+  "id": "model-vs-scaffold-contribution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "human-agent collaboration uplift",
+  "type": "Concept",
+  "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift",
+  "id": "human-agent-collaboration-uplift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "CORE-Bench Hard",
+  "type": "Dataset",
+  "quote": "They demonstrate this on CORE-Bench Hard, a task benchmark that asks agents to reproduce a published paper's results from only a README, code, and data.",
+  "id": "core-bench-hard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "Log analysis",
+  "type": "Method",
+  "quote": "Log analysis found 15 task-level errors and 20 exploitable shortcuts across the original tasks",
+  "id": "log-analysis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "retire-and-replace",
+  "type": "Method",
+  "quote": "the field's default response is retire-and-replace: build a harder successor",
+  "id": "retire-and-replace",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "Opus 4.5",
+  "type": "Tool",
+  "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds",
+  "id": "opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "CORE-Agent",
+  "type": "Tool",
+  "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds",
+  "id": "core-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "diagnose a root cause and patch",
+  "type": "Method",
+  "quote": "Scaffolds that diagnose a root cause and patch succeed 95.2% of the time (n=269)",
+  "id": "diagnose-a-root-cause-and-patch",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "rewrite from scratch",
+  "type": "Method",
+  "quote": "versus 67.8% for those that rewrite from scratch (n=59)",
+  "id": "rewrite-from-scratch",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "collaborative sessions",
+  "type": "Concept",
+  "quote": "collaborative sessions lasted 2.11× longer than manual ones",
+  "id": "collaborative-sessions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-measuring-beyond-accuracy-saturation",
+  "kind": "source-note",
+  "surface": "manual ones",
+  "type": "Concept",
+  "quote": "collaborative sessions lasted 2.11× longer than manual ones",
+  "id": "manual-ones",
+  "how": "new"
  },
  {
   "note": "notes-on-measuring-retrieval-quality-without-vanity-metrics",

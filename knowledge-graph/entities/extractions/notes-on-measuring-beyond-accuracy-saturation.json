@@ -1,0 +1,171 @@
+{
+ "note": "notes-on-measuring-beyond-accuracy-saturation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "d0541aab3de971d8",
+ "extracted_at": "2026-12-13T08:38:55-05:00",
+ "seconds": 1103.9,
+ "chunks": 4,
+ "chunk_errors": [
+  {
+   "chunk": 2,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 32084,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Accuracy Saturation",
+   "type": "Concept",
+   "quote": "Measuring Beyond Accuracy Saturation"
+  },
+  {
+   "name": "benchmark saturation",
+   "type": "Concept",
+   "quote": "The prescription is to decouple accuracy saturation from benchmark saturation: keep the benchmark, re-instrument it."
+  },
+  {
+   "name": "construct validity",
+   "type": "Concept",
+   "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift"
+  },
+  {
+   "name": "reliability",
+   "type": "Metric",
+   "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift"
+  },
+  {
+   "name": "efficiency",
+   "type": "Concept",
+   "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift"
+  },
+  {
+   "name": "model-vs-scaffold contribution",
+   "type": "Concept",
+   "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift"
+  },
+  {
+   "name": "human-agent collaboration uplift",
+   "type": "Concept",
+   "quote": "six other measurable dimensions still can: construct validity, reliability, efficiency, model-vs-scaffold contribution, and human-agent collaboration uplift"
+  },
+  {
+   "name": "CORE-Bench Hard",
+   "type": "Dataset",
+   "quote": "They demonstrate this on CORE-Bench Hard, a task benchmark that asks agents to reproduce a published paper's results from only a README, code, and data."
+  },
+  {
+   "name": "Log analysis",
+   "type": "Method",
+   "quote": "Log analysis found 15 task-level errors and 20 exploitable shortcuts across the original tasks"
+  },
+  {
+   "name": "retire-and-replace",
+   "type": "Method",
+   "quote": "the field's default response is retire-and-replace: build a harder successor"
+  },
+  {
+   "name": "Opus 4.5",
+   "type": "Tool",
+   "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds"
+  },
+  {
+   "name": "CORE-Agent",
+   "type": "Tool",
+   "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds"
+  },
+  {
+   "name": "diagnose a root cause and patch",
+   "type": "Method",
+   "quote": "Scaffolds that diagnose a root cause and patch succeed 95.2% of the time (n=269)"
+  },
+  {
+   "name": "rewrite from scratch",
+   "type": "Method",
+   "quote": "versus 67.8% for those that rewrite from scratch (n=59)"
+  },
+  {
+   "name": "collaborative sessions",
+   "type": "Concept",
+   "quote": "collaborative sessions lasted 2.11× longer than manual ones"
+  },
+  {
+   "name": "manual ones",
+   "type": "Concept",
+   "quote": "collaborative sessions lasted 2.11× longer than manual ones"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Accuracy Saturation",
+   "relation": "contrasts_with",
+   "target": "benchmark saturation",
+   "quote": "The prescription is to decouple accuracy saturation from benchmark saturation: keep the benchmark, re-instrument it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly decouples accuracy saturation from benchmark saturation."
+  },
+  {
+   "source": "diagnose a root cause and patch",
+   "relation": "contrasts_with",
+   "target": "rewrite from scratch",
+   "quote": "Scaffolds that diagnose a root cause and patch succeed 95.2% of the time (n=269) versus 67.8% for those that rewrite from scratch (n=59)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts diagnose-and-patch scaffolds with rewrite-from-scratch scaffolds."
+  },
+  {
+   "source": "collaborative sessions",
+   "relation": "contrasts_with",
+   "target": "manual ones",
+   "quote": "collaborative sessions lasted 2.11× longer than manual ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares collaborative sessions against manual ones by duration."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "reliability",
+   "from": "Concept",
+   "to": "Metric"
+  }
+ ],
+ "raw_counts": {
+  "entities": 18,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Log analysis",
+   "relation": "evaluated_on",
+   "target": "CORE-Bench Hard",
+   "quote": "They demonstrate this on CORE-Bench Hard, a task benchmark that asks agents to reproduce a published paper's results from only a README, code, and data. Log analysis found 15 task-level errors and 20 exploitable shortcuts across the original tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "CORE-Bench Hard is mentioned as demonstration context; log analysis found errors across original tasks."
+  },
+  {
+   "source": "Opus 4.5",
+   "relation": "uses",
+   "target": "CORE-Agent",
+   "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says Opus 4.5 scores on CORE-Agent scaffolds, i.e. evaluated_on, not uses."
+  },
+  {
+   "source": "Opus 4.5",
+   "relation": "uses",
+   "target": "OpenCode",
+   "quote": "Opus 4.5 scores 82.1% on both CORE-Agent and OpenCode scaffolds",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says Opus 4.5 scores on OpenCode scaffolds, i.e. evaluated_on, not uses."
+  }
+ ]
+}

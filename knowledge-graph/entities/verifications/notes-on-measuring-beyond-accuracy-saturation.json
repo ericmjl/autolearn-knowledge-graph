@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-measuring-beyond-accuracy-saturation",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1111,
+ "completion_tokens": 830,
+ "reasoning_tokens": 555,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 830,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Accuracy Saturation",
+   "relation": "contrasts_with",
+   "target": "benchmark saturation",
+   "verdict": "supported",
+   "reason": "Quote explicitly decouples accuracy saturation from benchmark saturation."
+  },
+  {
+   "id": 1,
+   "source": "Log analysis",
+   "relation": "evaluated_on",
+   "target": "CORE-Bench Hard",
+   "verdict": "co_mention",
+   "reason": "CORE-Bench Hard is mentioned as demonstration context; log analysis found errors across original tasks."
+  },
+  {
+   "id": 2,
+   "source": "Opus 4.5",
+   "relation": "uses",
+   "target": "CORE-Agent",
+   "verdict": "wrong_type",
+   "reason": "Quote says Opus 4.5 scores on CORE-Agent scaffolds, i.e. evaluated_on, not uses."
+  },
+  {
+   "id": 3,
+   "source": "Opus 4.5",
+   "relation": "uses",
+   "target": "OpenCode",
+   "verdict": "wrong_type",
+   "reason": "Quote says Opus 4.5 scores on OpenCode scaffolds, i.e. evaluated_on, not uses."
+  },
+  {
+   "id": 4,
+   "source": "diagnose a root cause and patch",
+   "relation": "contrasts_with",
+   "target": "rewrite from scratch",
+   "verdict": "supported",
+   "reason": "Quote contrasts diagnose-and-patch scaffolds with rewrite-from-scratch scaffolds."
+  },
+  {
+   "id": 5,
+   "source": "collaborative sessions",
+   "relation": "contrasts_with",
+   "target": "manual ones",
+   "verdict": "supported",
+   "reason": "Quote compares collaborative sessions against manual ones by duration."
+  }
+ ]
+}

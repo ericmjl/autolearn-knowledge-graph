@@ -1,0 +1,144 @@
+{
+ "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d338276846d56864",
+ "extracted_at": "2026-12-13T08:26:18-05:00",
+ "prompt_tokens": 1572,
+ "completion_tokens": 3428,
+ "reasoning_tokens": 2358,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 356.2,
+ "completion_tokens_all": 15428,
+ "entities": [
+  {
+   "name": "CORE-Bench Hard",
+   "type": "Dataset",
+   "quote": "the mechanism is measured on CORE-Bench Hard"
+  },
+  {
+   "name": "GPT-5.3-Codex",
+   "type": "Tool",
+   "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "a discrimination AUROC of 0.51-0.64"
+  },
+  {
+   "name": "direct fixes",
+   "type": "Method",
+   "quote": "direct fixes succeed 95.2% of the time against 67.8% for rewrites"
+  },
+  {
+   "name": "rewrites",
+   "type": "Method",
+   "quote": "direct fixes succeed 95.2% of the time against 67.8% for rewrites"
+  },
+  {
+   "name": "non-accuracy axes",
+   "type": "Concept",
+   "quote": "the right move is to keep it and re-instrument it along non-accuracy axes rather than retire it for a harder successor"
+  },
+  {
+   "name": "statistical separation",
+   "type": "Concept",
+   "quote": "the principled trigger for refresh is the loss of statistical separation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-5.3-Codex",
+   "relation": "improves_on",
+   "target": "GPT-5.4",
+   "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Same accuracy but ~60% lower cost implies GPT-5.3-Codex is better/more efficient."
+  },
+  {
+   "source": "GPT-5.3-Codex",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-5.3-Codex at 97.4% accuracy."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "GPT-5.3-Codex (medium) costs roughly 60% less than GPT-5.4 at the same 97.4% accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote implies GPT-5.4 also at the same 97.4% accuracy."
+  },
+  {
+   "source": "direct fixes",
+   "relation": "contrasts_with",
+   "target": "rewrites",
+   "quote": "direct fixes succeed 95.2% of the time against 67.8% for rewrites",
+   "verifier": "supported",
+   "verifier_reason": "Direct fixes are set against rewrites with contrasting success rates."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "re-instrumentation",
+    "type": "Concept",
+    "quote": "the right move is to keep it and re-instrument it along non-accuracy axes rather than retire it for a harder successor"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "re-instrumentation",
+    "relation": "uses",
+    "target": "non-accuracy axes",
+    "quote": "the right move is to keep it and re-instrument it along non-accuracy axes rather than retire it for a harder successor"
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "re-instrumentation",
+    "relation": "depends_on",
+    "target": "statistical separation",
+    "quote": "the principled trigger for refresh is the loss of statistical separation. The instrument survives that trigger by being re-instrumented rather than replaced"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CORE-Bench Hard",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "quote": "the mechanism is measured on CORE-Bench Hard. Outcome consistency rises with accuracy (r≈+0.94), while the mean empirical pass rate is 93% against 32.1% self-reported confidence and a discrimination AUROC of 0.51-0.64",
+   "verifier": "co_mention",
+   "verifier_reason": "Mechanism is measured on CORE-Bench Hard; AUROC is a reported metric, not a measure of the benchmark."
+  }
+ ]
+}

@@ -39340,6 +39340,102 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "core-bench-hard": {
+   "name": "CORE-Bench Hard",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-fixes": {
+   "name": "direct fixes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rewrites": {
+   "name": "rewrites",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "non-accuracy-axes": {
+   "name": "non-accuracy axes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "statistical-separation": {
+   "name": "statistical separation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accuracy-saturation": {
+   "name": "Accuracy Saturation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "efficiency": {
+   "name": "efficiency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-vs-scaffold-contribution": {
+   "name": "model-vs-scaffold contribution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-agent-collaboration-uplift": {
+   "name": "human-agent collaboration uplift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "log-analysis": {
+   "name": "Log analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retire-and-replace": {
+   "name": "retire-and-replace",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "core-agent": {
+   "name": "CORE-Agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diagnose-a-root-cause-and-patch": {
+   "name": "diagnose a root cause and patch",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rewrite-from-scratch": {
+   "name": "rewrite from scratch",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "collaborative-sessions": {
+   "name": "collaborative sessions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manual-ones": {
+   "name": "manual ones",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -57655,6 +57751,56 @@
    "string": 0.778,
    "cosine": 0.705,
    "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CORE-Bench Hard",
+   "b": "CORE-Bench",
+   "b_id": "core-bench",
+   "string": 0.8,
+   "cosine": 0.9,
+   "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "statistical separation",
+   "b": "loss of statistical separation",
+   "b_id": "loss-of-statistical-separation",
+   "string": 0.846,
+   "cosine": 0.865,
+   "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "efficiency",
+   "b": "sufficiency",
+   "b_id": "sufficiency",
+   "string": 0.857,
+   "cosine": 0.773,
+   "note": "notes-on-measuring-beyond-accuracy-saturation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Log analysis",
+   "b": "error analysis",
+   "b_id": "error-analysis",
+   "string": 0.75,
+   "cosine": 0.798,
+   "note": "notes-on-measuring-beyond-accuracy-saturation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CORE-Agent",
+   "b": "CORTEX",
+   "b_id": "cortex",
+   "string": 0.8,
+   "cosine": 0.696,
+   "note": "notes-on-measuring-beyond-accuracy-saturation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
