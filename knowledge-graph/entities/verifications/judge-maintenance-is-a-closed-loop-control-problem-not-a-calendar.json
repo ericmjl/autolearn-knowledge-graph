@@ -1,0 +1,70 @@
+{
+ "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1131,
+ "completion_tokens": 1548,
+ "reasoning_tokens": 1250,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.3,
+ "completion_tokens_all": 1548,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PromptOps",
+   "relation": "uses",
+   "target": "Controller",
+   "verdict": "supported",
+   "reason": "PromptOps source explicitly contains a Controller opening an optimization pass."
+  },
+  {
+   "id": 1,
+   "source": "High-Small sliding-window trigger",
+   "relation": "measured_by",
+   "target": "MAE",
+   "verdict": "supported",
+   "reason": "Quote states the trigger cuts post-shift MAE, indicating MAE measurement."
+  },
+  {
+   "id": 2,
+   "source": "GEPA",
+   "relation": "evaluated_on",
+   "target": "FairBotBench",
+   "verdict": "supported",
+   "reason": "GEPA scores are reported on 500-turn FairBotBench streams."
+  },
+  {
+   "id": 3,
+   "source": "Rubric Synthesis",
+   "relation": "evaluated_on",
+   "target": "FairBotBench",
+   "verdict": "supported",
+   "reason": "Rubric Synthesis scores are reported on 500-turn FairBotBench streams."
+  },
+  {
+   "id": 4,
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "MAE",
+   "verdict": "co_mention",
+   "reason": "MAE and GEPA appear together, but GEPA values are FairBotBench scores, not MAE."
+  },
+  {
+   "id": 5,
+   "source": "Rubric(S)",
+   "relation": "evaluated_on",
+   "target": "GPT",
+   "verdict": "supported",
+   "reason": "Rubric(S) is stated to sit on the Pareto front under GPT."
+  },
+  {
+   "id": 6,
+   "source": "Rubric(S)",
+   "relation": "evaluated_on",
+   "target": "Gemma",
+   "verdict": "supported",
+   "reason": "Rubric(S) is stated to sit on the Pareto front under Gemma."
+  }
+ ]
+}

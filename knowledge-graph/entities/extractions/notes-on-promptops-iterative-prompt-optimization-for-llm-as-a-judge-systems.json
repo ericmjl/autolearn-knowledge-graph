@@ -1,0 +1,175 @@
+{
+ "note": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9f99205fe81bc539",
+ "extracted_at": "2026-12-13T00:31:11-05:00",
+ "prompt_tokens": 1684,
+ "completion_tokens": 6144,
+ "reasoning_tokens": 4792,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 153.0,
+ "completion_tokens_all": 6144,
+ "entities": [
+  {
+   "name": "PromptOps",
+   "type": "Method",
+   "quote": "PromptOps reframes LLM-as-a-Judge maintenance as a closed-loop control problem rather than a one-shot configuration task."
+  },
+  {
+   "name": "FairBotBench",
+   "type": "Dataset",
+   "quote": "Across FairBotBench 500-turn streams using GPT-5.4-nano and a gemma-4-26B-A4B judge"
+  },
+  {
+   "name": "GPT-5.4-nano",
+   "type": "Tool",
+   "quote": "Across FairBotBench 500-turn streams using GPT-5.4-nano and a gemma-4-26B-A4B judge"
+  },
+  {
+   "name": "gemma-4-26B-A4B",
+   "type": "Tool",
+   "quote": "Across FairBotBench 500-turn streams using GPT-5.4-nano and a gemma-4-26B-A4B judge"
+  },
+  {
+   "name": "Controller",
+   "type": "Concept",
+   "quote": "A Controller determines when optimization should be triggered"
+  },
+  {
+   "name": "Dispatcher",
+   "type": "Concept",
+   "quote": "a Dispatcher selects the optimization procedure"
+  },
+  {
+   "name": "GEPA",
+   "type": "Method",
+   "quote": "High-Small settings achieved the lowest overall MAE for both GEPA (0.49) and Rubric Synthesis (0.47)"
+  },
+  {
+   "name": "Rubric Synthesis",
+   "type": "Method",
+   "quote": "High-Small settings achieved the lowest overall MAE for both GEPA (0.49) and Rubric Synthesis (0.47)"
+  },
+  {
+   "name": "MAE",
+   "type": "Metric",
+   "quote": "High-Small settings achieved the lowest overall MAE for both GEPA (0.49) and Rubric Synthesis (0.47)"
+  },
+  {
+   "name": "periodic results",
+   "type": "Concept",
+   "quote": "improving on the periodic results (0.59 and 0.53)"
+  },
+  {
+   "name": "Judge drift",
+   "type": "Concept",
+   "quote": "Judge drift comes from stream changes, not a changed judge model."
+  },
+  {
+   "name": "stream changes",
+   "type": "Concept",
+   "quote": "Judge drift comes from stream changes, not a changed judge model."
+  }
+ ],
+ "relations": [
+  {
+   "source": "PromptOps",
+   "relation": "uses",
+   "target": "Controller",
+   "quote": "PromptOps splits judge maintenance into four operational decisions. A Controller determines when optimization should be triggered",
+   "verifier": "supported",
+   "verifier_reason": "PromptOps splits maintenance into decisions; a Controller determines triggering.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "PromptOps",
+   "relation": "uses",
+   "target": "Dispatcher",
+   "quote": "PromptOps splits judge maintenance into four operational decisions. A Controller determines when optimization should be triggered, a Dispatcher selects the optimization procedure",
+   "verifier": "supported",
+   "verifier_reason": "PromptOps splits maintenance; a Dispatcher selects the optimization procedure.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "FairBotBench",
+   "relation": "uses",
+   "target": "GPT-5.4-nano",
+   "quote": "Across FairBotBench 500-turn streams using GPT-5.4-nano and a gemma-4-26B-A4B judge",
+   "verifier": "supported",
+   "verifier_reason": "FairBotBench 500-turn streams use GPT-5.4-nano.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "MAE",
+   "quote": "High-Small settings achieved the lowest overall MAE for both GEPA (0.49) and Rubric Synthesis (0.47)",
+   "verifier": "supported",
+   "verifier_reason": "GEPA is reported with overall MAE 0.49."
+  },
+  {
+   "source": "Rubric Synthesis",
+   "relation": "measured_by",
+   "target": "MAE",
+   "quote": "High-Small settings achieved the lowest overall MAE for both GEPA (0.49) and Rubric Synthesis (0.47)",
+   "verifier": "supported",
+   "verifier_reason": "Rubric Synthesis is reported with overall MAE 0.47."
+  },
+  {
+   "source": "GEPA",
+   "relation": "improves_on",
+   "target": "periodic results",
+   "quote": "High-Small settings achieved the lowest overall MAE for both GEPA (0.49) and Rubric Synthesis (0.47), improving on the periodic results (0.59 and 0.53).",
+   "verifier": "supported",
+   "verifier_reason": "GEPA 0.49 improves on periodic 0.59."
+  },
+  {
+   "source": "Rubric Synthesis",
+   "relation": "improves_on",
+   "target": "periodic results",
+   "quote": "High-Small settings achieved the lowest overall MAE for both GEPA (0.49) and Rubric Synthesis (0.47), improving on the periodic results (0.59 and 0.53).",
+   "verifier": "supported",
+   "verifier_reason": "Rubric Synthesis 0.47 improves on periodic 0.53."
+  },
+  {
+   "source": "Judge drift",
+   "relation": "depends_on",
+   "target": "stream changes",
+   "quote": "Judge drift comes from stream changes, not a changed judge model.",
+   "verifier": "supported",
+   "verifier_reason": "Judge drift comes from stream changes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPT-5.4-nano",
+   "relation": "evaluated_on",
+   "target": "FairBotBench",
+   "quote": "Across FairBotBench 500-turn streams using GPT-5.4-nano and a gemma-4-26B-A4B judge",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-5.4-nano is used in FairBotBench streams, but no measurement is stated."
+  },
+  {
+   "source": "gemma-4-26B-A4B",
+   "relation": "evaluated_on",
+   "target": "FairBotBench",
+   "quote": "Across FairBotBench 500-turn streams using GPT-5.4-nano and a gemma-4-26B-A4B judge",
+   "verifier": "co_mention",
+   "verifier_reason": "gemma-4-26B-A4B is named as a judge, not as evaluated."
+  }
+ ]
+}

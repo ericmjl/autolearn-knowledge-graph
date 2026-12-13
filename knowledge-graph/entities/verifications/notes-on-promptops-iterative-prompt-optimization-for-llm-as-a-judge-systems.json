@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1312,
+ "completion_tokens": 1389,
+ "reasoning_tokens": 951,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.0,
+ "completion_tokens_all": 1389,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "PromptOps",
+   "relation": "uses",
+   "target": "Controller",
+   "verdict": "supported",
+   "reason": "PromptOps splits maintenance into decisions; a Controller determines triggering."
+  },
+  {
+   "id": 1,
+   "source": "PromptOps",
+   "relation": "uses",
+   "target": "Dispatcher",
+   "verdict": "supported",
+   "reason": "PromptOps splits maintenance; a Dispatcher selects the optimization procedure."
+  },
+  {
+   "id": 2,
+   "source": "FairBotBench",
+   "relation": "uses",
+   "target": "GPT-5.4-nano",
+   "verdict": "supported",
+   "reason": "FairBotBench 500-turn streams use GPT-5.4-nano."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.4-nano",
+   "relation": "evaluated_on",
+   "target": "FairBotBench",
+   "verdict": "co_mention",
+   "reason": "GPT-5.4-nano is used in FairBotBench streams, but no measurement is stated."
+  },
+  {
+   "id": 4,
+   "source": "gemma-4-26B-A4B",
+   "relation": "evaluated_on",
+   "target": "FairBotBench",
+   "verdict": "co_mention",
+   "reason": "gemma-4-26B-A4B is named as a judge, not as evaluated."
+  },
+  {
+   "id": 5,
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "MAE",
+   "verdict": "supported",
+   "reason": "GEPA is reported with overall MAE 0.49."
+  },
+  {
+   "id": 6,
+   "source": "Rubric Synthesis",
+   "relation": "measured_by",
+   "target": "MAE",
+   "verdict": "supported",
+   "reason": "Rubric Synthesis is reported with overall MAE 0.47."
+  },
+  {
+   "id": 7,
+   "source": "GEPA",
+   "relation": "improves_on",
+   "target": "periodic results",
+   "verdict": "supported",
+   "reason": "GEPA 0.49 improves on periodic 0.59."
+  },
+  {
+   "id": 8,
+   "source": "Rubric Synthesis",
+   "relation": "improves_on",
+   "target": "periodic results",
+   "verdict": "supported",
+   "reason": "Rubric Synthesis 0.47 improves on periodic 0.53."
+  },
+  {
+   "id": 9,
+   "source": "Judge drift",
+   "relation": "depends_on",
+   "target": "stream changes",
+   "verdict": "supported",
+   "reason": "Judge drift comes from stream changes."
+  }
+ ]
+}

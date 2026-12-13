@@ -1,0 +1,153 @@
+{
+ "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d6f16336aae37051",
+ "extracted_at": "2026-12-13T00:34:28-05:00",
+ "prompt_tokens": 1385,
+ "completion_tokens": 5304,
+ "reasoning_tokens": 4231,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 346.9,
+ "completion_tokens_all": 17304,
+ "entities": [
+  {
+   "name": "PromptOps",
+   "type": "Method",
+   "quote": "In the PromptOps source, a Controller opens an optimization pass"
+  },
+  {
+   "name": "Controller",
+   "type": "Method",
+   "quote": "In the PromptOps source, a Controller opens an optimization pass"
+  },
+  {
+   "name": "High-Small sliding-window trigger",
+   "type": "Method",
+   "quote": "A High-Small sliding-window trigger cuts post-shift MAE below its periodic counterpart"
+  },
+  {
+   "name": "MAE",
+   "type": "Metric",
+   "quote": "cuts post-shift MAE below its periodic counterpart"
+  },
+  {
+   "name": "GEPA",
+   "type": "Method",
+   "quote": "0.49 vs 0.59 for GEPA"
+  },
+  {
+   "name": "Rubric Synthesis",
+   "type": "Method",
+   "quote": "0.47 vs 0.53 for Rubric Synthesis"
+  },
+  {
+   "name": "FairBotBench",
+   "type": "Dataset",
+   "quote": "on the 500-turn FairBotBench streams"
+  },
+  {
+   "name": "closed-loop control system",
+   "type": "Concept",
+   "quote": "A judge stays calibrated by a closed-loop control system, not by a calendar re-check."
+  },
+  {
+   "name": "Rubric(S)",
+   "type": "Method",
+   "quote": "only Rubric(S) and Rubric(M) sit on the Pareto front"
+  },
+  {
+   "name": "GPT",
+   "type": "Tool",
+   "quote": "under both GPT and Gemma"
+  },
+  {
+   "name": "Gemma",
+   "type": "Tool",
+   "quote": "under both GPT and Gemma"
+  }
+ ],
+ "relations": [
+  {
+   "source": "PromptOps",
+   "relation": "uses",
+   "target": "Controller",
+   "quote": "In the PromptOps source, a Controller opens an optimization pass",
+   "verifier": "supported",
+   "verifier_reason": "PromptOps source explicitly contains a Controller opening an optimization pass.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "High-Small sliding-window trigger",
+   "relation": "measured_by",
+   "target": "MAE",
+   "quote": "A High-Small sliding-window trigger cuts post-shift MAE below its periodic counterpart",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the trigger cuts post-shift MAE, indicating MAE measurement."
+  },
+  {
+   "source": "GEPA",
+   "relation": "evaluated_on",
+   "target": "FairBotBench",
+   "quote": "0.49 vs 0.59 for GEPA, 0.47 vs 0.53 for Rubric Synthesis on the 500-turn FairBotBench streams",
+   "verifier": "supported",
+   "verifier_reason": "GEPA scores are reported on 500-turn FairBotBench streams."
+  },
+  {
+   "source": "Rubric Synthesis",
+   "relation": "evaluated_on",
+   "target": "FairBotBench",
+   "quote": "0.49 vs 0.59 for GEPA, 0.47 vs 0.53 for Rubric Synthesis on the 500-turn FairBotBench streams",
+   "verifier": "supported",
+   "verifier_reason": "Rubric Synthesis scores are reported on 500-turn FairBotBench streams."
+  },
+  {
+   "source": "Rubric(S)",
+   "relation": "evaluated_on",
+   "target": "GPT",
+   "quote": "only Rubric(S) and Rubric(M) sit on the Pareto front under both GPT and Gemma",
+   "verifier": "supported",
+   "verifier_reason": "Rubric(S) is stated to sit on the Pareto front under GPT."
+  },
+  {
+   "source": "Rubric(S)",
+   "relation": "evaluated_on",
+   "target": "Gemma",
+   "quote": "only Rubric(S) and Rubric(M) sit on the Pareto front under both GPT and Gemma",
+   "verifier": "supported",
+   "verifier_reason": "Rubric(S) is stated to sit on the Pareto front under Gemma."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Rubric Synthesis",
+    "relation": "measured_by",
+    "target": "MAE",
+    "quote": "A High-Small sliding-window trigger cuts post-shift MAE below its periodic counterpart (0.47 vs 0.53 for Rubric Synthesis"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GEPA",
+   "relation": "measured_by",
+   "target": "MAE",
+   "quote": "A High-Small sliding-window trigger cuts post-shift MAE below its periodic counterpart (0.49 vs 0.59 for GEPA",
+   "verifier": "co_mention",
+   "verifier_reason": "MAE and GEPA appear together, but GEPA values are FairBotBench scores, not MAE."
+  }
+ ]
+}

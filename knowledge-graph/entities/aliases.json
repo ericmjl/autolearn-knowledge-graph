@@ -11419,7 +11419,8 @@
    "type": "Concept",
    "aliases": [
     "rubric",
-    "Rubric"
+    "Rubric",
+    "Rubric(S)"
    ],
    "status": "auto"
   },
@@ -12037,7 +12038,9 @@
   "gemma-4-26b-a4b-it": {
    "name": "Gemma-4-26b-a4b-it",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "gemma-4-26B-A4B"
+   ],
    "status": "auto"
   },
   "webarena": {
@@ -19178,7 +19181,8 @@
    "name": "GPT-5 Nano",
    "type": "Tool",
    "aliases": [
-    "gpt-5.4-nano"
+    "gpt-5.4-nano",
+    "GPT-5.4-nano"
    ],
    "status": "auto"
   },
@@ -38704,6 +38708,66 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "promptops": {
+   "name": "PromptOps",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "controller": {
+   "name": "Controller",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-small-sliding-window-trigger": {
+   "name": "High-Small sliding-window trigger",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mae": {
+   "name": "MAE",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric-synthesis": {
+   "name": "Rubric Synthesis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fairbotbench": {
+   "name": "FairBotBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "closed-loop-control-system": {
+   "name": "closed-loop control system",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dispatcher": {
+   "name": "Dispatcher",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "periodic-results": {
+   "name": "periodic results",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stream-changes": {
+   "name": "stream changes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -56709,6 +56773,36 @@
    "string": 0.828,
    "cosine": 0.75,
    "note": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PromptOps",
+   "b": "prompt",
+   "b_id": "prompt",
+   "string": 0.857,
+   "cosine": 0.855,
+   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "closed-loop control system",
+   "b": "Closed loop",
+   "b_id": "closed-loop",
+   "string": 0.733,
+   "cosine": 0.87,
+   "note": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stream changes",
+   "b": "Core change",
+   "b_id": "core-change",
+   "string": 0.75,
+   "cosine": 0.751,
+   "note": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
