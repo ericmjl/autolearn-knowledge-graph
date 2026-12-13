@@ -28078,6 +28078,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compaction-pays-twice-inference-plus-cache-collapse.md"
+    },
+    {
+      "id": "raw-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+      "type": "RawArticle",
+      "label": "LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
+      "title": "LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
+      "url": "https://qaskills.sh/blog/llm-evaluation-ci-cd-quality-gates",
+      "hash_sha256": "40dacc2a8339fc16",
+      "fetched_at": "2026-12-13T11:03:05Z",
+      "fetch_status": "ok",
+      "domain": "qaskills.sh",
+      "path": "raw/llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh.md",
+      "created_at": "2026-12-13T11:20:03Z"
+    },
+    {
+      "id": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
+      "title": "Notes on: LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
+      "raw": "llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+      "url": "https://qaskills.sh/blog/llm-evaluation-ci-cd-quality-gates",
+      "created_at": "2026-12-13T11:03:49Z",
+      "updated_at": "2026-12-13T11:03:49Z",
+      "path": "source-notes/notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh.md"
+    },
+    {
+      "id": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+      "type": "EvergreenNote",
+      "label": "An averaged baseline gate keeps CI honest; humans read the flips",
+      "title": "An averaged baseline gate keeps CI honest; humans read the flips",
+      "slug": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+      "inputs": [
+        "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+        "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate"
+      ],
+      "provenance_urls": [
+        "https://qaskills.sh/blog/llm-evaluation-ci-cd-quality-gates",
+        "https://github.com/hemanth1999k/mistrial",
+        "https://tianpan.co/blog/2026/05/17/llm-judge-versioned-dependency-eval-history",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-13T11:16:23Z",
+      "updated_at": "2026-12-13T11:16:23Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips.md"
     }
   ],
   "edges": [
@@ -42287,6 +42343,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evaluation-readiness-checklist",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-agent-evals-from-traces",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-built-our-multi-agent-research-system",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-pays-twice-inference-plus-cache-collapse",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -43590,6 +43723,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
       "target": "raw-llm-evaluation-framework-trajectories-vs-outputs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+      "target": "raw-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh"
     },
     {
       "type": "SUMMARIZES",
@@ -45711,6 +45849,16 @@
       "target": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets",
       "why": "Note A builds on Note B's sandbox/classifier lesson and adds a new condition and mechanism: ambiguous or impossible tasks invite persistence workarounds, so the eval spec must state scope up front.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+      "target": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
+      "target": "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate"
     },
     {
       "type": "SYNTHESIZES",
@@ -51723,83 +51871,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-evaluation-readiness-checklist",
-      "target": "tool-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
-      "target": "tool-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
-      "target": "input-tokens",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
-      "target": "token-consumption",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-agent-evals-from-traces",
-      "target": "tool-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-we-built-our-multi-agent-research-system",
-      "target": "tool-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
-      "target": "tool-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
-      "target": "tool-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-pays-twice-inference-plus-cache-collapse",
-      "target": "token-consumption",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
-      "target": "tool-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
-      "target": "tool-failures",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
