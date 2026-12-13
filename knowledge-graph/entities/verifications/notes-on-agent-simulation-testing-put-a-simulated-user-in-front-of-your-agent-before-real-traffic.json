@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1028,
+ "completion_tokens": 1587,
+ "reasoning_tokens": 1411,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.4,
+ "completion_tokens_all": 1587,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "τ-bench",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "verdict": "co_mention",
+   "reason": "Quote only says τ-bench shows pass^k collapse; no measured_by assertion."
+  },
+  {
+   "id": 1,
+   "source": "trajectory",
+   "relation": "contrasts_with",
+   "target": "single responses",
+   "verdict": "supported",
+   "reason": "Quote sets trajectory against single responses (\"not on single responses\")."
+  },
+  {
+   "id": 2,
+   "source": "user simulator",
+   "relation": "uses",
+   "target": "LLM",
+   "verdict": "supported",
+   "reason": "Quote states a user simulator is an LLM."
+  },
+  {
+   "id": 3,
+   "source": "simulator drift",
+   "relation": "depends_on",
+   "target": "calibration set",
+   "verdict": "co_mention",
+   "reason": "Calibration set is a control for drift, not something drift depends on."
+  }
+ ]
+}

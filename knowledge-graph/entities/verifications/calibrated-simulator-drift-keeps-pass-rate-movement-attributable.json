@@ -1,0 +1,30 @@
+{
+ "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 901,
+ "completion_tokens": 411,
+ "reasoning_tokens": 308,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 411,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "τ-bench",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "verdict": "co_mention",
+   "reason": "Quote mentions τ-bench and its pass^k metric together; no measured_by relation asserted."
+  },
+  {
+   "id": 1,
+   "source": "instrumentation failure",
+   "relation": "contrasts_with",
+   "target": "regression",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts instrumentation failure with regression (\"not a regression\")."
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3eeef8c1f5d85a60",
+ "extracted_at": "2026-12-12T22:19:14-05:00",
+ "prompt_tokens": 1574,
+ "completion_tokens": 3174,
+ "reasoning_tokens": 2628,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.2,
+ "completion_tokens_all": 3174,
+ "entities": [
+  {
+   "name": "simulator drift",
+   "type": "Concept",
+   "quote": "The mechanism is simulator drift."
+  },
+  {
+   "name": "pass-rate",
+   "type": "Metric",
+   "quote": "The sampled simulation note makes pass-rate over many seeded runs the honest success metric for a swarm."
+  },
+  {
+   "name": "OpenNash",
+   "type": "Organization",
+   "quote": "In the OpenNash simulation source, the same metric survives only if the fixture is pinned"
+  },
+  {
+   "name": "τ-bench",
+   "type": "Dataset",
+   "quote": "The benchmark cited in the OpenNash source, τ-bench, grades final database state rather than a transcript"
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "its pass^k metric collapsed as k grew"
+  },
+  {
+   "name": "instrumentation failure",
+   "type": "Concept",
+   "quote": "a drop that tracks no agent commit is instrumentation failure, not a regression"
+  },
+  {
+   "name": "regression",
+   "type": "Concept",
+   "quote": "a drop that tracks no agent commit is instrumentation failure, not a regression"
+  },
+  {
+   "name": "coverage matrix",
+   "type": "Method",
+   "quote": "A coverage matrix pairs failure-mode clusters with behavior policies"
+  },
+  {
+   "name": "calibration set",
+   "type": "Concept",
+   "quote": "replay a calibration set of 20-30 recorded conversations with human-labeled outcomes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "instrumentation failure",
+   "relation": "contrasts_with",
+   "target": "regression",
+   "quote": "a drop that tracks no agent commit is instrumentation failure, not a regression",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts instrumentation failure with regression (\"not a regression\")."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "τ-bench",
+   "relation": "measured_by",
+   "target": "pass^k",
+   "quote": "The benchmark cited in the OpenNash source, τ-bench, grades final database state rather than a transcript, and its pass^k metric collapsed as k grew",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions τ-bench and its pass^k metric together; no measured_by relation asserted."
+  }
+ ]
+}

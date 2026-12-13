@@ -7326,6 +7326,87 @@
   "how": "alias"
  },
  {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "simulator drift",
+  "type": "Concept",
+  "quote": "The mechanism is simulator drift.",
+  "id": "simulator-drift",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "pass-rate",
+  "type": "Metric",
+  "quote": "The sampled simulation note makes pass-rate over many seeded runs the honest success metric for a swarm.",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "OpenNash",
+  "type": "Organization",
+  "quote": "In the OpenNash simulation source, the same metric survives only if the fixture is pinned",
+  "id": "opennash",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "τ-bench",
+  "type": "Dataset",
+  "quote": "The benchmark cited in the OpenNash source, τ-bench, grades final database state rather than a transcript",
+  "id": "τ-bench",
+  "how": "alias"
+ },
+ {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "its pass^k metric collapsed as k grew",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "instrumentation failure",
+  "type": "Concept",
+  "quote": "a drop that tracks no agent commit is instrumentation failure, not a regression",
+  "id": "instrumentation-failure",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "regression",
+  "type": "Concept",
+  "quote": "a drop that tracks no agent commit is instrumentation failure, not a regression",
+  "id": "regression",
+  "how": "new"
+ },
+ {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "coverage matrix",
+  "type": "Method",
+  "quote": "A coverage matrix pairs failure-mode clusters with behavior policies",
+  "id": "coverage-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+  "kind": "evergreen",
+  "surface": "calibration set",
+  "type": "Concept",
+  "quote": "replay a calibration set of 20-30 recorded conversations with human-labeled outcomes",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
   "note": "capability-dependent-judge-leniency-calls-for-calibrated-multi-judge-ensembles",
   "kind": "evergreen",
   "surface": "capability-dependent leniency",
@@ -21030,7 +21111,7 @@
   "type": "Concept",
   "quote": "Latent reasoning deletes the explicit deliberation and keeps the compute",
   "id": "latent-reasoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
@@ -21039,7 +21120,7 @@
   "type": "Concept",
   "quote": "Discrete reasoning is priced twice",
   "id": "discrete-reasoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
@@ -21093,7 +21174,7 @@
   "type": "Concept",
   "quote": "the pre-execution monitor that classifies the plan before a consequential tool call",
   "id": "pre-execution-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
@@ -26710,6 +26791,114 @@
   "quote": "Notes on: Agent Sandbox Egress Control & Outbound Allow-Listing | Blaxel",
   "id": "blaxel",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "τ-bench",
+  "type": "Dataset",
+  "quote": "τ-bench shows pass^k collapse.",
+  "id": "τ-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "τ-bench shows pass^k collapse.",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "trajectory",
+  "type": "Concept",
+  "quote": "Multi-turn agents fail on trajectory, not on single responses.",
+  "id": "trajectory",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "single responses",
+  "type": "Concept",
+  "quote": "Multi-turn agents fail on trajectory, not on single responses.",
+  "id": "single-responses",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "user simulator",
+  "type": "Method",
+  "quote": "A user simulator is an LLM (or scripted state machine for narrow cases) that plays the other side of the conversation according to a defined policy",
+  "id": "user-simulator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "LLM",
+  "type": "Tool",
+  "quote": "A user simulator is an LLM (or scripted state machine for narrow cases) that plays the other side of the conversation according to a defined policy",
+  "id": "llm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "final state",
+  "type": "Concept",
+  "quote": "Grading asserts on final state, then layers judges.",
+  "id": "final-state",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "simulator drift",
+  "type": "Concept",
+  "quote": "Simulator drift is a broken thermometer.",
+  "id": "simulator-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "calibration set",
+  "type": "Dataset",
+  "quote": "keeping a calibration set of 20-30 recorded real conversations with human-labeled outcomes",
+  "id": "calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "coverage matrix",
+  "type": "Concept",
+  "quote": "Coverage matrix of 10-20 scenarios, each run 5-10 times.",
+  "id": "coverage-matrix",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "Hamel Husain",
+  "type": "Person",
+  "quote": "Hamel Husain and Shreya Shankar's methodology reads real transcripts",
+  "id": "hamel-husain",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+  "kind": "source-note",
+  "surface": "Shreya Shankar",
+  "type": "Person",
+  "quote": "Hamel Husain and Shreya Shankar's methodology reads real transcripts",
+  "id": "shreya-shankar",
+  "how": "new"
  },
  {
   "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
@@ -48183,7 +48372,7 @@
   "type": "Concept",
   "quote": "needs white-box access that a hosted vendor does not provide",
   "id": "white-box-access",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48192,7 +48381,7 @@
   "type": "Dataset",
   "quote": "needs labels harvested from reasoning logs",
   "id": "reasoning-logs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48219,7 +48408,7 @@
   "type": "Method",
   "quote": "A two-layer transformer with D steps of continuous chain-of-thought solves directed-graph reachability",
   "id": "continuous-chain-of-thought",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48228,7 +48417,7 @@
   "type": "Concept",
   "quote": "using discrete CoT is O(n2) decoding steps",
   "id": "discrete-cot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48237,7 +48426,7 @@
   "type": "Method",
   "quote": "Coconut (Hao et al., arXiv 2412.06769) feeds the hidden state straight back in as the next input embedding",
   "id": "coconut",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48246,7 +48435,7 @@
   "type": "Tool",
   "quote": "Geiping et al. (arXiv 2502.05171) give a 3.5B-parameter Huginn",
   "id": "huginn",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48255,7 +48444,7 @@
   "type": "Person",
   "quote": "Coconut (Hao et al., arXiv 2412.06769)",
   "id": "hao",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48264,7 +48453,7 @@
   "type": "Person",
   "quote": "Geiping et al. (arXiv 2502.05171)",
   "id": "geiping",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48273,7 +48462,7 @@
   "type": "Concept",
   "quote": "solves directed-graph reachability",
   "id": "directed-graph-reachability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48291,7 +48480,7 @@
   "type": "Method",
   "quote": "Recurrent depth spends compute without parameters or traces",
   "id": "recurrent-depth",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48309,7 +48498,7 @@
   "type": "Concept",
   "quote": "monitoring the chain of thought catches more misbehaviour than monitoring actions and final outputs alone",
   "id": "actions-and-final-outputs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48318,7 +48507,7 @@
   "type": "Method",
   "quote": "unreadable by a text classifier",
   "id": "text-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48345,7 +48534,7 @@
   "type": "Paper",
   "quote": "a cross-lab position paper on monitorability (arXiv 2507.11473)",
   "id": "arxiv-2507.11473",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48354,7 +48543,7 @@
   "type": "Paper",
   "quote": "early work (arXiv 2604.23460) reports",
   "id": "arxiv-2604.23460",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48363,7 +48552,7 @@
   "type": "Concept",
   "quote": "Models produce post-hoc rationalisations",
   "id": "post-hoc-rationalisations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
@@ -48372,7 +48561,7 @@
   "type": "Concept",
   "quote": "A latent reasoning step is unreadable by a text classifier",
   "id": "latent-reasoning-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",

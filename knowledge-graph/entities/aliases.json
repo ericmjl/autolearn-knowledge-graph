@@ -38554,6 +38554,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "simulator-drift": {
+   "name": "simulator drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "opennash": {
+   "name": "OpenNash",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "instrumentation-failure": {
+   "name": "instrumentation failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression": {
+   "name": "regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-responses": {
+   "name": "single responses",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-simulator": {
+   "name": "user simulator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-state": {
+   "name": "final state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shreya-shankar": {
+   "name": "Shreya Shankar",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -56499,6 +56547,46 @@
    "string": 0.865,
    "cosine": 0.872,
    "note": "notes-on-latent-reasoning-the-trace-you-stop-getting",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "instrumentation failure",
+   "b": "instrumentation",
+   "b_id": "instrumentation",
+   "string": 0.789,
+   "cosine": 0.818,
+   "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regression",
+   "b": "regression set",
+   "b_id": "regression-set",
+   "string": 0.833,
+   "cosine": 0.871,
+   "note": "calibrated-simulator-drift-keeps-pass-rate-movement-attributable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "user simulator",
+   "b": "User-Simulated Evaluation",
+   "b_id": "user-simulated-evaluation",
+   "string": 0.667,
+   "cosine": 0.867,
+   "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "final state",
+   "b": "final system state",
+   "b_id": "final-system-state",
+   "string": 0.759,
+   "cosine": 0.921,
+   "note": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
