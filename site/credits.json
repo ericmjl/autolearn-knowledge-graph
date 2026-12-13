@@ -1021,6 +1021,13 @@
   "publication": "arXiv",
   "date": "2018-12-01"
  },
+ "detecting-quality-regressions": {
+  "title": "Detecting Quality Regressions",
+  "url": "https://menuagentic.com/operations/evaluation-and-observability/quality-regression-detection/",
+  "authors": "",
+  "publication": "Agentic AI Wiki",
+  "date": "2026-10-12"
+ },
  "detecting-safety-violations-across-many-agent-traces": {
   "title": "Detecting Safety Violations Across Many Agent Traces",
   "url": "https://arxiv.org/html/2604.11806v1",
