@@ -1,0 +1,54 @@
+{
+ "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1012,
+ "completion_tokens": 1106,
+ "reasoning_tokens": 917,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.5,
+ "completion_tokens_all": 1106,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Debugging skill",
+   "relation": "depends_on",
+   "target": "error-encounter loop",
+   "verdict": "supported",
+   "reason": "Quote says the error-encounter loop builds debugging skill."
+  },
+  {
+   "id": 1,
+   "source": "supervised fine-tuning",
+   "relation": "measured_by",
+   "target": "final-answer accuracy",
+   "verdict": "supported",
+   "reason": "Quote says supervised fine-tuning lifts final-answer accuracy."
+  },
+  {
+   "id": 2,
+   "source": "supervised fine-tuning",
+   "relation": "measured_by",
+   "target": "information gain",
+   "verdict": "supported",
+   "reason": "Quote says supervised fine-tuning drops information gain."
+  },
+  {
+   "id": 3,
+   "source": "agentic evidence-collecting judges",
+   "relation": "measured_by",
+   "target": "judge error",
+   "verdict": "supported",
+   "reason": "Quote says judges cut judge error a hundredfold."
+  },
+  {
+   "id": 4,
+   "source": "agentic evidence-collecting judges",
+   "relation": "contrasts_with",
+   "target": "surface LLM scoring",
+   "verdict": "supported",
+   "reason": "Quote contrasts agentic judges with surface LLM scoring."
+  }
+ ]
+}

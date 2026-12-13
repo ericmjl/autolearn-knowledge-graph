@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4a546c6b5735e57b",
+ "extracted_at": "2026-12-13T03:25:19-05:00",
+ "prompt_tokens": 1525,
+ "completion_tokens": 3498,
+ "reasoning_tokens": 2697,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 268.1,
+ "completion_tokens_all": 15498,
+ "entities": [
+  {
+   "name": "debugging skill",
+   "type": "Concept",
+   "quote": "debugging skill can be validated after AI assistance has eroded it"
+  },
+  {
+   "name": "AI assistance",
+   "type": "Concept",
+   "quote": "AI assistance delegates the error-encounter-and-resolving work that builds skill"
+  },
+  {
+   "name": "standard metric",
+   "type": "Concept",
+   "quote": "the standard metric and the learner's own confidence have both been compromised"
+  },
+  {
+   "name": "reasoning trace",
+   "type": "Concept",
+   "quote": "instrument the reasoning trace"
+  },
+  {
+   "name": "supervised fine-tuning",
+   "type": "Method",
+   "quote": "Supervised fine-tuning raises final-answer accuracy"
+  },
+  {
+   "name": "Information Gain",
+   "type": "Metric",
+   "quote": "cutting Information Gain by about 39%"
+  },
+  {
+   "name": "agentic judges",
+   "type": "Method",
+   "quote": "agentic judges that collect evidence cut judge error a hundredfold"
+  },
+  {
+   "name": "surface LLM scoring",
+   "type": "Method",
+   "quote": "surface LLM scoring"
+  },
+  {
+   "name": "high-engagement patterns",
+   "type": "Concept",
+   "quote": "High-engagement patterns with active comprehension steps scored 65-86%"
+  },
+  {
+   "name": "low-engagement patterns",
+   "type": "Concept",
+   "quote": "low-engagement patterns scored 24-39%"
+  },
+  {
+   "name": "fluency illusion",
+   "type": "Concept",
+   "quote": "attribution ambiguity, fluency illusion, cognitive outsourcing, and pipeline opacity multiply"
+  },
+  {
+   "name": "cognitive outsourcing",
+   "type": "Concept",
+   "quote": "attribution ambiguity, fluency illusion, cognitive outsourcing, and pipeline opacity multiply"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic judges",
+   "relation": "improves_on",
+   "target": "surface LLM scoring",
+   "quote": "agentic judges that collect evidence cut judge error a hundredfold over surface LLM scoring",
+   "verifier": "supported",
+   "verifier_reason": "Agentic judges cut judge error a hundredfold over surface LLM scoring."
+  },
+  {
+   "source": "high-engagement patterns",
+   "relation": "improves_on",
+   "target": "low-engagement patterns",
+   "quote": "High-engagement patterns with active comprehension steps scored 65-86%; low-engagement patterns scored 24-39%",
+   "verifier": "supported",
+   "verifier_reason": "High-engagement patterns scored 65-86% vs 24-39% for low-engagement."
+  },
+  {
+   "source": "standard metric",
+   "relation": "contrasts_with",
+   "target": "reasoning trace",
+   "quote": "The fix is to measure the process: instrument the reasoning trace, force independent error-resolution under observation, and decompose debugging into checkable sub-criteria, because the standard metric and the learner's own confidence have both been compromised by the thing being detected.",
+   "verifier": "supported",
+   "verifier_reason": "Standard metric is compromised; fix is to instrument the reasoning trace instead."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "supervised fine-tuning",
+   "relation": "measured_by",
+   "target": "Information Gain",
+   "quote": "Supervised fine-tuning raises final-answer accuracy while cutting Information Gain by about 39%",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says SFT cuts Information Gain; no measurement/evaluation relation asserted."
+  }
+ ]
+}

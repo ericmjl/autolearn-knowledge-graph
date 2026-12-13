@@ -38985,6 +38985,84 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "debugging-skill": {
+   "name": "Debugging skill",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-answer-accuracy": {
+   "name": "final-answer accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "information-gain": {
+   "name": "information gain",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-evidence-collecting-judges": {
+   "name": "agentic evidence-collecting judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "surface-llm-scoring": {
+   "name": "surface LLM scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-error": {
+   "name": "judge error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "final-score-quiz": {
+   "name": "final-score quiz",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standard-metric": {
+   "name": "standard metric",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-judges": {
+   "name": "agentic judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-engagement-patterns": {
+   "name": "high-engagement patterns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "low-engagement-patterns": {
+   "name": "low-engagement patterns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fluency-illusion": {
+   "name": "fluency illusion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cognitive-outsourcing": {
+   "name": "cognitive outsourcing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -57140,6 +57218,36 @@
    "string": 0.765,
    "cosine": 0.861,
    "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "standard metric",
+   "b": "standard MCTS",
+   "b_id": "standard-mcts",
+   "string": 0.815,
+   "cosine": 0.719,
+   "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agentic judges",
+   "b": "Semantic judges",
+   "b_id": "semantic-judges",
+   "string": 0.815,
+   "cosine": 0.776,
+   "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "low-engagement patterns",
+   "b": "high-engagement patterns",
+   "b_id": "high-engagement-patterns",
+   "string": 0.759,
+   "cosine": 0.834,
+   "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

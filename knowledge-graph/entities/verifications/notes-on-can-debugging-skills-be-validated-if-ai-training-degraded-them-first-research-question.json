@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1012,
+ "completion_tokens": 866,
+ "reasoning_tokens": 689,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.7,
+ "completion_tokens_all": 866,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "supervised fine-tuning",
+   "relation": "measured_by",
+   "target": "Information Gain",
+   "verdict": "co_mention",
+   "reason": "Quote says SFT cuts Information Gain; no measurement/evaluation relation asserted."
+  },
+  {
+   "id": 1,
+   "source": "agentic judges",
+   "relation": "improves_on",
+   "target": "surface LLM scoring",
+   "verdict": "supported",
+   "reason": "Agentic judges cut judge error a hundredfold over surface LLM scoring."
+  },
+  {
+   "id": 2,
+   "source": "high-engagement patterns",
+   "relation": "improves_on",
+   "target": "low-engagement patterns",
+   "verdict": "supported",
+   "reason": "High-engagement patterns scored 65-86% vs 24-39% for low-engagement."
+  },
+  {
+   "id": 3,
+   "source": "standard metric",
+   "relation": "contrasts_with",
+   "target": "reasoning trace",
+   "verdict": "supported",
+   "reason": "Standard metric is compromised; fix is to instrument the reasoning trace instead."
+  }
+ ]
+}

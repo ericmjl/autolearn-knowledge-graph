@@ -11979,6 +11979,96 @@
   "how": "alias"
  },
  {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "Debugging skill",
+  "type": "Concept",
+  "quote": "Debugging skill survives validation only through the observed process, not the fix.",
+  "id": "debugging-skill",
+  "how": "new"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "error-encounter loop",
+  "type": "Concept",
+  "quote": "AI assistance bypasses the error-encounter loop that builds debugging skill",
+  "id": "error-encounter-loop",
+  "how": "alias"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "supervised fine-tuning",
+  "type": "Method",
+  "quote": "supervised fine-tuning lifts final-answer accuracy while information gain drops by about 39%",
+  "id": "supervised-fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "final-answer accuracy",
+  "type": "Metric",
+  "quote": "supervised fine-tuning lifts final-answer accuracy while information gain drops by about 39%",
+  "id": "final-answer-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "information gain",
+  "type": "Metric",
+  "quote": "supervised fine-tuning lifts final-answer accuracy while information gain drops by about 39%",
+  "id": "information-gain",
+  "how": "new"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "agentic evidence-collecting judges",
+  "type": "Method",
+  "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
+  "id": "agentic-evidence-collecting-judges",
+  "how": "new"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "surface LLM scoring",
+  "type": "Method",
+  "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
+  "id": "surface-llm-scoring",
+  "how": "new"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "judge error",
+  "type": "Metric",
+  "quote": "agentic evidence-collecting judges cut judge error a hundredfold over surface LLM scoring",
+  "id": "judge-error",
+  "how": "new"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "final-score quiz",
+  "type": "Concept",
+  "quote": "That is exactly what a final-score quiz does to a degraded debugger: it reports competence the learner no longer has.",
+  "id": "final-score-quiz",
+  "how": "new"
+ },
+ {
+  "note": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+  "kind": "evergreen",
+  "surface": "AI assistance",
+  "type": "Concept",
+  "quote": "AI assistance bypasses the error-encounter loop that builds debugging skill",
+  "id": "ai-assistance",
+  "how": "alias"
+ },
+ {
   "note": "decay-is-per-page-type-and-access-resets-the-clock",
   "kind": "evergreen",
   "surface": "Retention decay",
@@ -22272,7 +22362,7 @@
   "type": "Concept",
   "quote": "once the drift regime is entered",
   "id": "drift-regime",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
@@ -22299,7 +22389,7 @@
   "type": "Metric",
   "quote": "the run is measured on duration, not on a pass@1 number",
   "id": "duration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
@@ -22308,7 +22398,7 @@
   "type": "Concept",
   "quote": "context drift dilutes critical turns behind long histories",
   "id": "context-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
@@ -22317,7 +22407,7 @@
   "type": "Concept",
   "quote": "hallucination cascades turn a wrong fact into a corrupted premise",
   "id": "hallucination-cascades",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
@@ -22335,7 +22425,7 @@
   "type": "Concept",
   "quote": "meltdown ends the coherent-but-wrong phase",
   "id": "meltdown",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
@@ -22344,7 +22434,7 @@
   "type": "Tool",
   "quote": "multi-side-effect nodes need a durable-execution engine such as Temporal beneath the agent loop",
   "id": "temporal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
@@ -22353,7 +22443,7 @@
   "type": "Concept",
   "quote": "abort-and-salvage the moment drift crosses threshold rather than retry the poisoned context",
   "id": "abort-and-salvage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
@@ -34270,6 +34360,114 @@
   "quote": "Dung-style formal argumentation restructures outputs as traversable attack/defense graphs",
   "id": "dung-style-formal-argumentation",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "debugging skill",
+  "type": "Concept",
+  "quote": "debugging skill can be validated after AI assistance has eroded it",
+  "id": "debugging-skill",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "AI assistance",
+  "type": "Concept",
+  "quote": "AI assistance delegates the error-encounter-and-resolving work that builds skill",
+  "id": "ai-assistance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "standard metric",
+  "type": "Concept",
+  "quote": "the standard metric and the learner's own confidence have both been compromised",
+  "id": "standard-metric",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "reasoning trace",
+  "type": "Concept",
+  "quote": "instrument the reasoning trace",
+  "id": "reasoning-trace",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "supervised fine-tuning",
+  "type": "Method",
+  "quote": "Supervised fine-tuning raises final-answer accuracy",
+  "id": "supervised-fine-tuning",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "Information Gain",
+  "type": "Metric",
+  "quote": "cutting Information Gain by about 39%",
+  "id": "information-gain",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "agentic judges",
+  "type": "Method",
+  "quote": "agentic judges that collect evidence cut judge error a hundredfold",
+  "id": "agentic-judges",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "surface LLM scoring",
+  "type": "Method",
+  "quote": "surface LLM scoring",
+  "id": "surface-llm-scoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "high-engagement patterns",
+  "type": "Concept",
+  "quote": "High-engagement patterns with active comprehension steps scored 65-86%",
+  "id": "high-engagement-patterns",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "low-engagement patterns",
+  "type": "Concept",
+  "quote": "low-engagement patterns scored 24-39%",
+  "id": "low-engagement-patterns",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "fluency illusion",
+  "type": "Concept",
+  "quote": "attribution ambiguity, fluency illusion, cognitive outsourcing, and pipeline opacity multiply",
+  "id": "fluency-illusion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+  "kind": "source-note",
+  "surface": "cognitive outsourcing",
+  "type": "Concept",
+  "quote": "attribution ambiguity, fluency illusion, cognitive outsourcing, and pipeline opacity multiply",
+  "id": "cognitive-outsourcing",
+  "how": "new"
  },
  {
   "note": "notes-on-can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble",
@@ -53115,7 +53313,7 @@
   "type": "Concept",
   "quote": "Four drift mechanisms compound. Context drift dilutes critical turns behind long histories; hallucination cascades turn a wrong fact into a corrupted premise; goal drift re-interprets the task as adjacent activities; meltdown is the pathological end state of incoherent looping, self-contradiction, and hallucinated tool outputs.",
   "id": "four-drift-mechanisms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-long-horizon-task-reliability",
@@ -53187,7 +53385,7 @@
   "type": "Dataset",
   "quote": "As of METR Time Horizon 1.1 in January 2026, Claude Opus 4.5 sits at 320 minutes",
   "id": "metr-time-horizon-1.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-context-compaction",
