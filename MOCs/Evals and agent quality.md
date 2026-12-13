@@ -456,6 +456,7 @@
 - [[rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible|Rubric design and per-criterion agreement make a judge gate defensible]]
 - [[review-time-is-a-continuously-tracked-line-of-agent-cost|Review time is a continuously tracked line of agent cost]]
 - [[calibrated-simulator-drift-keeps-pass-rate-movement-attributable|Calibrated simulator drift keeps pass-rate movement attributable]]
+- [[self-consistency-flags-uncertainty-not-confident-false-beliefs|Self-consistency flags uncertainty, not confident false beliefs]]
 
 ## Open questions
 

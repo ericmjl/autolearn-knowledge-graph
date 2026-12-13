@@ -59,6 +59,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young|Where Just-in-Time Context Retrieval Silently Breaks — John Young]]
 - [[notes-on-query-adaptive-hybrid-search|Query-Adaptive Hybrid Search]]
 - [[notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection|The 99% Success Paradox: When Near-Perfect Retrieval Equals Random Selection]]
+- [[notes-on-hallucination-detection-nli-self-consistency|Hallucination Detection: NLI, Self-Consistency]]
 
 ## Notes
 
