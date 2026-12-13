@@ -218,6 +218,7 @@
 - [[notes-on-latent-reasoning-the-trace-you-stop-getting|Latent Reasoning & the Trace You Stop Getting]]
 - [[notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic|Agent Simulation Testing: Put a Simulated User in Front of Your Agent Before Real Traffic Does | OpenNash Blog]]
 - [[notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection|Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection]]
+- [[notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question|Can debugging skills be validated if AI training degraded them first? · research question answered from AI papers]]
 
 ## Notes
 
@@ -457,6 +458,7 @@
 - [[review-time-is-a-continuously-tracked-line-of-agent-cost|Review time is a continuously tracked line of agent cost]]
 - [[calibrated-simulator-drift-keeps-pass-rate-movement-attributable|Calibrated simulator drift keeps pass-rate movement attributable]]
 - [[self-consistency-flags-uncertainty-not-confident-false-beliefs|Self-consistency flags uncertainty, not confident false beliefs]]
+- [[debugging-skill-survives-validation-only-through-observed-process-not-the-fix|Debugging skill survives validation only through observed process, not the fix]]
 
 ## Open questions
 

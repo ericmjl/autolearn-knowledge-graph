@@ -263,6 +263,7 @@
 - [[calibrated-simulator-drift-keeps-pass-rate-movement-attributable|Calibrated simulator drift keeps pass-rate movement attributable]]
 - [[judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar|Judge maintenance is a closed-loop control problem, not a calendar]]
 - [[long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon|Long-running agents should abort-and-salvage, not retry, past the 50% horizon]]
+- [[debugging-skill-survives-validation-only-through-observed-process-not-the-fix|Debugging skill survives validation only through observed process, not the fix]]
 
 ## Open questions
 

@@ -27916,6 +27916,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon.md"
+    },
+    {
+      "id": "raw-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+      "type": "RawArticle",
+      "label": "Can debugging skills be validated if AI training degraded them first? \u00b7 research question answered from AI papers",
+      "title": "Can debugging skills be validated if AI training degraded them first? \u00b7 research question answered from AI papers",
+      "url": "https://inquiringlines.com/inquiring-lines/can-debugging-skills-be-validated-if-ai-training-degraded-them-first/",
+      "hash_sha256": "d166337c57c3b5e3",
+      "fetched_at": "2026-12-13T08:04:33Z",
+      "fetch_status": "ok",
+      "domain": "inquiringlines.com",
+      "path": "raw/can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question.md",
+      "created_at": "2026-12-13T08:20:10Z"
+    },
+    {
+      "id": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+      "type": "SourceNote",
+      "label": "Notes on: Can debugging skills be validated if AI training degraded them first? \u00b7 research question answered from AI papers",
+      "title": "Notes on: Can debugging skills be validated if AI training degraded them first? \u00b7 research question answered from AI papers",
+      "raw": "can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+      "url": "https://inquiringlines.com/inquiring-lines/can-debugging-skills-be-validated-if-ai-training-degraded-them-first/",
+      "created_at": "2026-12-13T08:05:09Z",
+      "updated_at": "2026-12-13T08:05:09Z",
+      "path": "source-notes/notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question.md"
+    },
+    {
+      "id": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+      "type": "EvergreenNote",
+      "label": "Debugging skill survives validation only through observed process, not the fix",
+      "title": "Debugging skill survives validation only through observed process, not the fix",
+      "slug": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+      "inputs": [
+        "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+        "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it"
+      ],
+      "provenance_urls": [
+        "https://inquiringlines.com/inquiring-lines/can-debugging-skills-be-validated-if-ai-training-degraded-them-first/",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-13T08:16:28Z",
+      "updated_at": "2026-12-13T08:16:28Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/debugging-skill-survives-validation-only-through-observed-process-not-the-fix.md"
     }
   ],
   "edges": [
@@ -42027,6 +42074,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-long-horizon-task-reliability",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "agent-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
+      "target": "langgraph",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -42515,6 +42597,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research",
       "target": "raw-can-debate-style-multi-agent-systems-be-trusted-on-contested-factual-domains-research"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+      "target": "raw-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question"
     },
     {
       "type": "SUMMARIZES",
@@ -46601,6 +46688,16 @@
       "target": "multi-agent-debate-separates-ambiguity-from-misinformation-in-rag",
       "why": "A builds on B\u2019s claim that adjudication is a separate layer and adds a stronger prescription: unstructured debate manufactures false consensus, so contested domains need forced friction and a contestable output map rather than a verdict.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+      "target": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+      "target": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it"
     },
     {
       "type": "SYNTHESIZES",
@@ -51421,36 +51518,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-long-horizon-task-reliability",
-      "target": "langgraph",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
-      "target": "agent-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
-      "target": "context-window",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon",
-      "target": "langgraph",
+      "source": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+      "target": "skill-atrophy",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
