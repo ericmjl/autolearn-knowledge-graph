@@ -4517,7 +4517,9 @@
   "transcript-audits": {
    "name": "transcript audits",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Transcript auditor"
+   ],
    "status": "auto"
   },
   "incalmo": {
@@ -34498,7 +34500,9 @@
   "sampling-pipeline": {
    "name": "sampling pipeline",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "sampling"
+   ],
    "status": "auto"
   },
   "orchestration-framework-event-log": {
@@ -38200,6 +38204,112 @@
   "justice-or-prejudice": {
    "name": "Justice or Prejudice",
    "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms": {
+   "name": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "private-benchmarking": {
+   "name": "private benchmarking",
+   "type": "Concept",
+   "aliases": [
+    "private benchmark"
+   ],
+   "status": "auto"
+  },
+  "test-dataset": {
+   "name": "test dataset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-weights": {
+   "name": "model weights",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "heuristic-detectors": {
+   "name": "heuristic detectors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tee-confidential-computing": {
+   "name": "TEE confidential computing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "secure-multi-party-computation": {
+   "name": "secure multi-party computation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "azure-confidential-computing": {
+   "name": "Azure Confidential Computing",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "google-confidential-computing": {
+   "name": "Google Confidential Computing",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aws-nitro": {
+   "name": "AWS Nitro",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ezpc": {
+   "name": "EzPC",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aes-128": {
+   "name": "AES-128",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "commitment": {
+   "name": "commitment",
+   "type": "Method",
+   "aliases": [
+    "Commitments"
+   ],
+   "status": "auto"
+  },
+  "zero-knowledge-proof": {
+   "name": "zero-knowledge proof",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tee": {
+   "name": "TEE",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sealed-evaluation": {
+   "name": "Sealed evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampled-quality-audit": {
+   "name": "Sampled quality audit",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -55907,6 +56017,56 @@
    "string": 0.895,
    "cosine": 0.858,
    "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "test dataset",
+   "b": "living test dataset",
+   "b_id": "living-test-dataset",
+   "string": 0.774,
+   "cosine": 0.821,
+   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Azure Confidential Computing",
+   "b": "TEE confidential computing",
+   "b_id": "tee-confidential-computing",
+   "string": 0.889,
+   "cosine": 0.818,
+   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Google Confidential Computing",
+   "b": "TEE confidential computing",
+   "b_id": "tee-confidential-computing",
+   "string": 0.873,
+   "cosine": 0.808,
+   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "commitment",
+   "b": "five commitments",
+   "b_id": "five-commitments",
+   "string": 0.8,
+   "cosine": 0.798,
+   "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sealed evaluation",
+   "b": "paired evaluation",
+   "b_id": "paired-evaluation",
+   "string": 0.824,
+   "cosine": 0.792,
+   "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

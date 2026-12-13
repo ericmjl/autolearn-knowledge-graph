@@ -1,0 +1,54 @@
+{
+ "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 994,
+ "completion_tokens": 861,
+ "reasoning_tokens": 654,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.9,
+ "completion_tokens_all": 861,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Private benchmarking",
+   "relation": "uses",
+   "target": "Sealed evaluation",
+   "verdict": "supported",
+   "reason": "Quote says private benchmarking pairs with a sealed evaluation path."
+  },
+  {
+   "id": 1,
+   "source": "Private benchmarking",
+   "relation": "uses",
+   "target": "Sampled quality audit",
+   "verdict": "supported",
+   "reason": "Quote says private benchmarking pairs with a sampled quality audit."
+  },
+  {
+   "id": 2,
+   "source": "Secure multi-party computation",
+   "relation": "contrasts_with",
+   "target": "TEE confidential computing",
+   "verdict": "co_mention",
+   "reason": "Both are listed together, but no contrast is asserted."
+  },
+  {
+   "id": 3,
+   "source": "EzPC",
+   "relation": "part_of",
+   "target": "Secure multi-party computation",
+   "verdict": "co_mention",
+   "reason": "EzPC is given as an example of secure multi-party computation, not a component."
+  },
+  {
+   "id": 4,
+   "source": "Zero-knowledge proof",
+   "relation": "uses",
+   "target": "Commitments",
+   "verdict": "co_mention",
+   "reason": "Commitments and zero-knowledge proof are mentioned together, not as use."
+  }
+ ]
+}

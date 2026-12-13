@@ -1,0 +1,217 @@
+{
+ "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "baf71f10bb48a22e",
+ "extracted_at": "2026-12-12T18:31:50-05:00",
+ "seconds": 961.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11224,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+   "type": "Paper",
+   "quote": "Notes on: Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs"
+  },
+  {
+   "name": "private benchmarking",
+   "type": "Concept",
+   "quote": "The authors propose private benchmarking: keep the test dataset private from the model"
+  },
+  {
+   "name": "test dataset",
+   "type": "Dataset",
+   "quote": "keep the test dataset private from the model"
+  },
+  {
+   "name": "model weights",
+   "type": "Concept",
+   "quote": "keeping either the model weights or the dataset private"
+  },
+  {
+   "name": "private benchmark",
+   "type": "Concept",
+   "quote": "audit the private benchmark remotely"
+  },
+  {
+   "name": "contamination",
+   "type": "Concept",
+   "quote": "Contamination also leaks through evaluation access paths, not just pretraining."
+  },
+  {
+   "name": "heuristic detectors",
+   "type": "Method",
+   "quote": "Heuristic detectors (post-release checks, web availability, masked-answer completion, membership inference, meaning-preserving perturbations) are not foolproof and fail in multilingual settings."
+  },
+  {
+   "name": "TEE confidential computing",
+   "type": "Method",
+   "quote": "TEE confidential computing hides weights and architecture while keeping the benchmark private."
+  },
+  {
+   "name": "secure multi-party computation",
+   "type": "Method",
+   "quote": "Secure multi-party computation keeps everything private without trusting any party."
+  },
+  {
+   "name": "Azure Confidential Computing",
+   "type": "Tool",
+   "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro"
+  },
+  {
+   "name": "Google Confidential Computing",
+   "type": "Tool",
+   "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro"
+  },
+  {
+   "name": "AWS Nitro",
+   "type": "Tool",
+   "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro"
+  },
+  {
+   "name": "EzPC",
+   "type": "Tool",
+   "quote": "EzPC computes the evaluation through an interactive cryptographic protocol"
+  },
+  {
+   "name": "AES-128",
+   "type": "Tool",
+   "quote": "unless the cryptography breaks (e.g., AES-128), no entity learns anything beyond the results."
+  },
+  {
+   "name": "GPT-3.5",
+   "type": "Tool",
+   "quote": "leaked benchmark data to GPT-3.5 and GPT-4 through API access mechanisms"
+  },
+  {
+   "name": "GPT-4",
+   "type": "Tool",
+   "quote": "leaked benchmark data to GPT-3.5 and GPT-4 through API access mechanisms"
+  },
+  {
+   "name": "sampling",
+   "type": "Method",
+   "quote": "Auditing private benchmarks is possible by sampling."
+  },
+  {
+   "name": "commitment",
+   "type": "Method",
+   "quote": "the same commitment binds the evaluation phase, with a zero-knowledge proof that the committed benchmark is the one evaluated"
+  },
+  {
+   "name": "zero-knowledge proof",
+   "type": "Method",
+   "quote": "the same commitment binds the evaluation phase, with a zero-knowledge proof that the committed benchmark is the one evaluated"
+  },
+  {
+   "name": "TEE",
+   "type": "Tool",
+   "quote": "or simply the TEE receiving the commitment and opening."
+  }
+ ],
+ "relations": [
+  {
+   "source": "private benchmarking",
+   "relation": "uses",
+   "target": "test dataset",
+   "quote": "The authors propose private benchmarking: keep the test dataset private from the model",
+   "verifier": "supported",
+   "verifier_reason": "Quote defines private benchmarking as keeping the test dataset private.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TEE confidential computing",
+   "relation": "uses",
+   "target": "Azure Confidential Computing",
+   "quote": "TEE confidential computing hides weights and architecture while keeping the benchmark private. Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
+   "verifier": "supported",
+   "verifier_reason": "TEE confidential computing is hub-and-spoke with Azure Confidential Computing.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TEE confidential computing",
+   "relation": "uses",
+   "target": "Google Confidential Computing",
+   "quote": "TEE confidential computing hides weights and architecture while keeping the benchmark private. Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
+   "verifier": "supported",
+   "verifier_reason": "TEE confidential computing is hub-and-spoke with Google Confidential Computing.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "TEE confidential computing",
+   "relation": "uses",
+   "target": "AWS Nitro",
+   "quote": "TEE confidential computing hides weights and architecture while keeping the benchmark private. Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
+   "verifier": "supported",
+   "verifier_reason": "TEE confidential computing is hub-and-spoke with AWS Nitro.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "commitment",
+   "relation": "uses",
+   "target": "zero-knowledge proof",
+   "quote": "the same commitment binds the evaluation phase, with a zero-knowledge proof that the committed benchmark is the one evaluated",
+   "verifier": "supported",
+   "verifier_reason": "Commitment is paired with a zero-knowledge proof of the evaluated benchmark.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "zero-knowledge proof",
+   "relation": "contrasts_with",
+   "target": "TEE",
+   "quote": "with a zero-knowledge proof that the committed benchmark is the one evaluated, or simply the TEE receiving the commitment and opening.",
+   "verifier": "supported",
+   "verifier_reason": "Zero-knowledge proof and TEE are set as alternatives ('or simply the TEE')."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 22,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "private benchmarking",
+   "relation": "uses",
+   "target": "model weights",
+   "quote": "The authors propose private benchmarking: keep the test dataset private from the model by keeping either the model weights or the dataset private",
+   "verifier": "co_mention",
+   "verifier_reason": "Model weights are mentioned as an alternative to keep private, not used."
+  },
+  {
+   "source": "secure multi-party computation",
+   "relation": "uses",
+   "target": "EzPC",
+   "quote": "Secure multi-party computation keeps everything private without trusting any party. EzPC computes the evaluation through an interactive cryptographic protocol",
+   "verifier": "wrong_direction",
+   "verifier_reason": "EzPC computes evaluation via cryptographic protocol; not the reverse."
+  },
+  {
+   "source": "secure multi-party computation",
+   "relation": "depends_on",
+   "target": "AES-128",
+   "quote": "Secure multi-party computation keeps everything private without trusting any party. EzPC computes the evaluation through an interactive cryptographic protocol; unless the cryptography breaks (e.g., AES-128), no entity learns anything beyond the results.",
+   "verifier": "co_mention",
+   "verifier_reason": "AES-128 is only an example of cryptography whose break would matter."
+  },
+  {
+   "source": "private benchmark",
+   "relation": "uses",
+   "target": "sampling",
+   "quote": "Auditing private benchmarks is possible by sampling.",
+   "verifier": "co_mention",
+   "verifier_reason": "Sampling is used to audit private benchmarks, not by the benchmark itself."
+  }
+ ]
+}

@@ -2949,7 +2949,7 @@
   "type": "Method",
   "quote": "A weekly meta-evaluation gate, with held-out human labels, a named kappa threshold, and rotated different-family judges, keeps a calibrated judge honest over time.",
   "id": "weekly-meta-evaluation-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
@@ -2976,7 +2976,7 @@
   "type": "Concept",
   "quote": "with held-out human labels",
   "id": "held-out-human-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
@@ -2985,7 +2985,7 @@
   "type": "Concept",
   "quote": "rotated different-family judges",
   "id": "rotated-different-family-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
@@ -2994,7 +2994,7 @@
   "type": "Metric",
   "quote": "percent agreement hides the gap between the judge's notion of good and the outcome the business counts.",
   "id": "percent-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration",
@@ -3003,7 +3003,7 @@
   "type": "Concept",
   "quote": "Pairwise verdicts that flip with position are thrown out.",
   "id": "pairwise-verdicts-that-flip-with-position",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
@@ -24036,7 +24036,7 @@
   "type": "Paper",
   "quote": "# Notes on: A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.",
   "id": "review-of-100-public-ai-incident-postmortems",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
@@ -24072,7 +24072,7 @@
   "type": "Method",
   "quote": "quarterly judge rotation",
   "id": "quarterly-judge-rotation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
@@ -24099,7 +24099,7 @@
   "type": "Concept",
   "quote": "they read the payload, not the envelope",
   "id": "read-the-payload-not-the-envelope",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
@@ -24108,7 +24108,7 @@
   "type": "Paper",
   "quote": "Justice or Prejudice (arXiv:2410.02736) on verbosity bias",
   "id": "justice-or-prejudice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing",
@@ -57429,6 +57429,186 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+  "type": "Paper",
+  "quote": "Notes on: Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs",
+  "id": "private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "private benchmarking",
+  "type": "Concept",
+  "quote": "The authors propose private benchmarking: keep the test dataset private from the model",
+  "id": "private-benchmarking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "test dataset",
+  "type": "Dataset",
+  "quote": "keep the test dataset private from the model",
+  "id": "test-dataset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "model weights",
+  "type": "Concept",
+  "quote": "keeping either the model weights or the dataset private",
+  "id": "model-weights",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "private benchmark",
+  "type": "Concept",
+  "quote": "audit the private benchmark remotely",
+  "id": "private-benchmarking",
+  "how": "auto-merge string=0.92 cos=0.96"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "contamination",
+  "type": "Concept",
+  "quote": "Contamination also leaks through evaluation access paths, not just pretraining.",
+  "id": "contamination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "heuristic detectors",
+  "type": "Method",
+  "quote": "Heuristic detectors (post-release checks, web availability, masked-answer completion, membership inference, meaning-preserving perturbations) are not foolproof and fail in multilingual settings.",
+  "id": "heuristic-detectors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "TEE confidential computing",
+  "type": "Method",
+  "quote": "TEE confidential computing hides weights and architecture while keeping the benchmark private.",
+  "id": "tee-confidential-computing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "secure multi-party computation",
+  "type": "Method",
+  "quote": "Secure multi-party computation keeps everything private without trusting any party.",
+  "id": "secure-multi-party-computation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "Azure Confidential Computing",
+  "type": "Tool",
+  "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
+  "id": "azure-confidential-computing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "Google Confidential Computing",
+  "type": "Tool",
+  "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
+  "id": "google-confidential-computing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "AWS Nitro",
+  "type": "Tool",
+  "quote": "Hub and spoke with Azure Confidential Computing, Google Confidential Computing, or AWS Nitro",
+  "id": "aws-nitro",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "EzPC",
+  "type": "Tool",
+  "quote": "EzPC computes the evaluation through an interactive cryptographic protocol",
+  "id": "ezpc",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "AES-128",
+  "type": "Tool",
+  "quote": "unless the cryptography breaks (e.g., AES-128), no entity learns anything beyond the results.",
+  "id": "aes-128",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "GPT-3.5",
+  "type": "Tool",
+  "quote": "leaked benchmark data to GPT-3.5 and GPT-4 through API access mechanisms",
+  "id": "gpt-3.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "GPT-4",
+  "type": "Tool",
+  "quote": "leaked benchmark data to GPT-3.5 and GPT-4 through API access mechanisms",
+  "id": "gpt-4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "sampling",
+  "type": "Method",
+  "quote": "Auditing private benchmarks is possible by sampling.",
+  "id": "sampling-pipeline",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "commitment",
+  "type": "Method",
+  "quote": "the same commitment binds the evaluation phase, with a zero-knowledge proof that the committed benchmark is the one evaluated",
+  "id": "commitment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "zero-knowledge proof",
+  "type": "Method",
+  "quote": "the same commitment binds the evaluation phase, with a zero-knowledge proof that the committed benchmark is the one evaluated",
+  "id": "zero-knowledge-proof",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+  "kind": "source-note",
+  "surface": "TEE",
+  "type": "Tool",
+  "quote": "or simply the TEE receiving the commitment and opening.",
+  "id": "tee",
+  "how": "new"
+ },
+ {
   "note": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via",
   "kind": "source-note",
   "surface": "RET",
@@ -76138,6 +76318,96 @@
   "quote": "report chance-corrected agreement alongside prevalence and confusion details",
   "id": "chance-corrected-agreement",
   "how": "alias"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "Private benchmarking",
+  "type": "Concept",
+  "quote": "Private benchmarking pairs a sealed evaluation path with a sampled quality audit",
+  "id": "private-benchmarking",
+  "how": "alias"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "Sealed evaluation",
+  "type": "Concept",
+  "quote": "pairs a sealed evaluation path with a sampled quality audit",
+  "id": "sealed-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "Sampled quality audit",
+  "type": "Concept",
+  "quote": "pairs a sealed evaluation path with a sampled quality audit",
+  "id": "sampled-quality-audit",
+  "how": "new"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "an auditor samples kappa points, tests each one",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "TEE confidential computing",
+  "type": "Method",
+  "quote": "TEE confidential computing (Azure, Google, AWS Nitro)",
+  "id": "tee-confidential-computing",
+  "how": "alias"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "Secure multi-party computation",
+  "type": "Method",
+  "quote": "secure multi-party computation such as EzPC",
+  "id": "secure-multi-party-computation",
+  "how": "alias"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "EzPC",
+  "type": "Tool",
+  "quote": "secure multi-party computation such as EzPC",
+  "id": "ezpc",
+  "how": "alias"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "Zero-knowledge proof",
+  "type": "Method",
+  "quote": "commitments and a zero-knowledge proof bind the audited benchmark to the evaluated one",
+  "id": "zero-knowledge-proof",
+  "how": "alias"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "Commitments",
+  "type": "Concept",
+  "quote": "commitments and a zero-knowledge proof bind the audited benchmark to the evaluated one",
+  "id": "commitment",
+  "how": "alias"
+ },
+ {
+  "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+  "kind": "evergreen",
+  "surface": "Transcript auditor",
+  "type": "Concept",
+  "quote": "This is the same shape as the transcript auditor in the sealed-harness note",
+  "id": "transcript-audits",
+  "how": "auto-merge string=0.94 cos=0.92"
  },
  {
   "note": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",

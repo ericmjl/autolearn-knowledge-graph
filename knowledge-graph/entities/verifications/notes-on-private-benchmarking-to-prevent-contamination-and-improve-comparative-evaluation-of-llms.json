@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1280,
+ "completion_tokens": 2822,
+ "reasoning_tokens": 2407,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 77.1,
+ "completion_tokens_all": 2822,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "private benchmarking",
+   "relation": "uses",
+   "target": "test dataset",
+   "verdict": "supported",
+   "reason": "Quote defines private benchmarking as keeping the test dataset private."
+  },
+  {
+   "id": 1,
+   "source": "private benchmarking",
+   "relation": "uses",
+   "target": "model weights",
+   "verdict": "co_mention",
+   "reason": "Model weights are mentioned as an alternative to keep private, not used."
+  },
+  {
+   "id": 2,
+   "source": "TEE confidential computing",
+   "relation": "uses",
+   "target": "Azure Confidential Computing",
+   "verdict": "supported",
+   "reason": "TEE confidential computing is hub-and-spoke with Azure Confidential Computing."
+  },
+  {
+   "id": 3,
+   "source": "TEE confidential computing",
+   "relation": "uses",
+   "target": "Google Confidential Computing",
+   "verdict": "supported",
+   "reason": "TEE confidential computing is hub-and-spoke with Google Confidential Computing."
+  },
+  {
+   "id": 4,
+   "source": "TEE confidential computing",
+   "relation": "uses",
+   "target": "AWS Nitro",
+   "verdict": "supported",
+   "reason": "TEE confidential computing is hub-and-spoke with AWS Nitro."
+  },
+  {
+   "id": 5,
+   "source": "secure multi-party computation",
+   "relation": "uses",
+   "target": "EzPC",
+   "verdict": "wrong_direction",
+   "reason": "EzPC computes evaluation via cryptographic protocol; not the reverse."
+  },
+  {
+   "id": 6,
+   "source": "secure multi-party computation",
+   "relation": "depends_on",
+   "target": "AES-128",
+   "verdict": "co_mention",
+   "reason": "AES-128 is only an example of cryptography whose break would matter."
+  },
+  {
+   "id": 7,
+   "source": "private benchmark",
+   "relation": "uses",
+   "target": "sampling",
+   "verdict": "co_mention",
+   "reason": "Sampling is used to audit private benchmarks, not by the benchmark itself."
+  },
+  {
+   "id": 8,
+   "source": "commitment",
+   "relation": "uses",
+   "target": "zero-knowledge proof",
+   "verdict": "supported",
+   "reason": "Commitment is paired with a zero-knowledge proof of the evaluated benchmark."
+  },
+  {
+   "id": 9,
+   "source": "zero-knowledge proof",
+   "relation": "contrasts_with",
+   "target": "TEE",
+   "verdict": "supported",
+   "reason": "Zero-knowledge proof and TEE are set as alternatives ('or simply the TEE')."
+  }
+ ]
+}

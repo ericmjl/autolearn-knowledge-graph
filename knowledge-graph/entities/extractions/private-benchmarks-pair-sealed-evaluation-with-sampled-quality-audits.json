@@ -1,0 +1,133 @@
+{
+ "note": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "38a85f42eba99359",
+ "extracted_at": "2026-12-12T18:25:35-05:00",
+ "prompt_tokens": 1493,
+ "completion_tokens": 4767,
+ "reasoning_tokens": 3999,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 589.8,
+ "completion_tokens_all": 16767,
+ "entities": [
+  {
+   "name": "Private benchmarking",
+   "type": "Concept",
+   "quote": "Private benchmarking pairs a sealed evaluation path with a sampled quality audit"
+  },
+  {
+   "name": "Sealed evaluation",
+   "type": "Concept",
+   "quote": "pairs a sealed evaluation path with a sampled quality audit"
+  },
+  {
+   "name": "Sampled quality audit",
+   "type": "Concept",
+   "quote": "pairs a sealed evaluation path with a sampled quality audit"
+  },
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "an auditor samples kappa points, tests each one"
+  },
+  {
+   "name": "TEE confidential computing",
+   "type": "Method",
+   "quote": "TEE confidential computing (Azure, Google, AWS Nitro)"
+  },
+  {
+   "name": "Secure multi-party computation",
+   "type": "Method",
+   "quote": "secure multi-party computation such as EzPC"
+  },
+  {
+   "name": "EzPC",
+   "type": "Tool",
+   "quote": "secure multi-party computation such as EzPC"
+  },
+  {
+   "name": "Zero-knowledge proof",
+   "type": "Method",
+   "quote": "commitments and a zero-knowledge proof bind the audited benchmark to the evaluated one"
+  },
+  {
+   "name": "Commitments",
+   "type": "Concept",
+   "quote": "commitments and a zero-knowledge proof bind the audited benchmark to the evaluated one"
+  },
+  {
+   "name": "Transcript auditor",
+   "type": "Concept",
+   "quote": "This is the same shape as the transcript auditor in the sealed-harness note"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Private benchmarking",
+   "relation": "uses",
+   "target": "Sealed evaluation",
+   "quote": "Private benchmarking pairs a sealed evaluation path with a sampled quality audit",
+   "verifier": "supported",
+   "verifier_reason": "Quote says private benchmarking pairs with a sealed evaluation path.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Private benchmarking",
+   "relation": "uses",
+   "target": "Sampled quality audit",
+   "quote": "Private benchmarking pairs a sealed evaluation path with a sampled quality audit",
+   "verifier": "supported",
+   "verifier_reason": "Quote says private benchmarking pairs with a sampled quality audit.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Sealed harness",
+    "type": "Concept",
+    "quote": "Sealed harnesses work at the opposite end of the same pipeline"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Secure multi-party computation",
+   "relation": "contrasts_with",
+   "target": "TEE confidential computing",
+   "quote": "the trusted third party, TEE confidential computing (Azure, Google, AWS Nitro), and secure multi-party computation such as EzPC",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are listed together, but no contrast is asserted."
+  },
+  {
+   "source": "EzPC",
+   "relation": "part_of",
+   "target": "Secure multi-party computation",
+   "quote": "secure multi-party computation such as EzPC",
+   "verifier": "co_mention",
+   "verifier_reason": "EzPC is given as an example of secure multi-party computation, not a component."
+  },
+  {
+   "source": "Zero-knowledge proof",
+   "relation": "uses",
+   "target": "Commitments",
+   "quote": "commitments and a zero-knowledge proof bind the audited benchmark to the evaluated one",
+   "verifier": "co_mention",
+   "verifier_reason": "Commitments and zero-knowledge proof are mentioned together, not as use."
+  }
+ ]
+}
