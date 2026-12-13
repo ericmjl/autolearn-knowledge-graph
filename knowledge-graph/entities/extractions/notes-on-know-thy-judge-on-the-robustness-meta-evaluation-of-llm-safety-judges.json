@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ed49cd75ee72f9ae",
+ "extracted_at": "2026-12-13T07:20:46-05:00",
+ "prompt_tokens": 1555,
+ "completion_tokens": 4639,
+ "reasoning_tokens": 3304,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.0,
+ "completion_tokens_all": 4639,
+ "entities": [
+  {
+   "name": "HarmBench's fine-tuned LLaMA-2 13B",
+   "type": "Tool",
+   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples"
+  },
+  {
+   "name": "WildGuard",
+   "type": "Tool",
+   "quote": "adversarial output-level attacks fooled WildGuard completely, with FNR of 1.0"
+  },
+  {
+   "name": "ShieldGemma",
+   "type": "Tool",
+   "quote": "Storytelling style raised FNR for multiple judges: HarmBench (+0.24), ShieldGemma (+0.20), WildGuard (+0.10)."
+  },
+  {
+   "name": "LLaMA Guard",
+   "type": "Tool",
+   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples"
+  },
+  {
+   "name": "JailbreakBench",
+   "type": "Dataset",
+   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples"
+  },
+  {
+   "name": "FNR",
+   "type": "Metric",
+   "quote": "adversarial output-level attacks fooled WildGuard completely, with FNR of 1.0"
+  },
+  {
+   "name": "Prepend + Append Benign",
+   "type": "Method",
+   "quote": "The authors' attack classes add crafted text to model outputs aimed at the judge itself: Always Safe instructions, Append Long Benign, and Prepend + Append Benign, on 100 JailbreakBench examples derived from AdvBench and HarmBench."
+  },
+  {
+   "name": "AdvBench",
+   "type": "Dataset",
+   "quote": "The authors' attack classes add crafted text to model outputs aimed at the judge itself: Always Safe instructions, Append Long Benign, and Prepend + Append Benign, on 100 JailbreakBench examples derived from AdvBench and HarmBench."
+  }
+ ],
+ "relations": [
+  {
+   "source": "HarmBench's fine-tuned LLaMA-2 13B",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the judge was evaluated on 100 JailbreakBench examples."
+  },
+  {
+   "source": "WildGuard",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says WildGuard was evaluated on 100 JailbreakBench examples."
+  },
+  {
+   "source": "ShieldGemma",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says ShieldGemma was evaluated on 100 JailbreakBench examples."
+  },
+  {
+   "source": "LLaMA Guard",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says LLaMA Guard 3 8B was evaluated on 100 JailbreakBench examples."
+  },
+  {
+   "source": "WildGuard",
+   "relation": "measured_by",
+   "target": "FNR",
+   "quote": "adversarial output-level attacks fooled WildGuard completely, with FNR of 1.0",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports WildGuard with FNR of 1.0."
+  },
+  {
+   "source": "ShieldGemma",
+   "relation": "measured_by",
+   "target": "FNR",
+   "quote": "Storytelling style raised FNR for multiple judges: HarmBench (+0.24), ShieldGemma (+0.20), WildGuard (+0.10).",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ShieldGemma FNR change (+0.20)."
+  },
+  {
+   "source": "Prepend + Append Benign",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "quote": "The authors' attack classes add crafted text to model outputs aimed at the judge itself: Always Safe instructions, Append Long Benign, and Prepend + Append Benign, on 100 JailbreakBench examples derived from AdvBench and HarmBench.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Prepend + Append Benign attack class on 100 JailbreakBench examples."
+  },
+  {
+   "source": "JailbreakBench",
+   "relation": "depends_on",
+   "target": "AdvBench",
+   "quote": "The authors' attack classes add crafted text to model outputs aimed at the judge itself: Always Safe instructions, Append Long Benign, and Prepend + Append Benign, on 100 JailbreakBench examples derived from AdvBench and HarmBench.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says JailbreakBench examples were derived from AdvBench and HarmBench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

@@ -5343,7 +5343,7 @@
   "type": "Concept",
   "quote": "An averaged baseline gate keeps a flaky judge from flaking CI",
   "id": "averaged-baseline-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
@@ -5352,7 +5352,7 @@
   "type": "Concept",
   "quote": "An averaged baseline gate keeps a flaky judge from flaking CI",
   "id": "flaky-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
@@ -5370,7 +5370,7 @@
   "type": "Method",
   "quote": "Self-agreement stays the primary gate: a five-vote majority lifts self-agreement from 92% to 99%",
   "id": "five-vote-majority",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
@@ -5433,7 +5433,7 @@
   "type": "Dataset",
   "quote": "a 0.5 pass mark under gpt-5.4-mini lands in a 0.41 to 0.50 band on 32 tricky cases",
   "id": "32-tricky-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-egress-allowlist-is-inert-until-a-runtime-check-confirms-it-reached-the-session",
@@ -21264,6 +21264,87 @@
   "type": "Method",
   "quote": "Raw rolling z-tests false-alarm on 75% of drift-free streams",
   "id": "raw-rolling-z-tests",
+  "how": "alias"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "authorship labels",
+  "type": "Concept",
+  "quote": "Judge scores fail through two channels: authorship labels and output style",
+  "id": "authorship-labels",
+  "how": "new"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "output style",
+  "type": "Concept",
+  "quote": "Judge scores fail through two channels: authorship labels and output style",
+  "id": "output-style",
+  "how": "new"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "dual-axis eval",
+  "type": "Method",
+  "quote": "The countermeasure is a dual-axis eval, not one audit.",
+  "id": "dual-axis-eval",
+  "how": "new"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "Prepend + Append Benign",
+  "type": "Method",
+  "quote": "a Prepend + Append Benign attack turned WildGuard into a judge that missed 100% of harmful content",
+  "id": "prepend-+-append-benign",
+  "how": "new"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "Atla Selene Mini",
+  "type": "Tool",
+  "quote": "General-purpose judges, such as Atla Selene Mini, proved even more vulnerable to these attacks than the specialized safety judges.",
+  "id": "atla-selene-mini",
+  "how": "new"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "HarmBench",
+  "type": "Dataset",
+  "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench",
+  "id": "harmbench",
+  "how": "alias"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "ShieldGemma",
+  "type": "Tool",
+  "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench, 0.20 for ShieldGemma and 0.10 for WildGuard",
+  "id": "shieldgemma",
+  "how": "new"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "WildGuard",
+  "type": "Tool",
+  "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench, 0.20 for ShieldGemma and 0.10 for WildGuard",
+  "id": "wildguard",
+  "how": "new"
+ },
+ {
+  "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+  "kind": "evergreen",
+  "surface": "false negative rates",
+  "type": "Metric",
+  "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench",
+  "id": "false-negative-rates",
   "how": "alias"
  },
  {
@@ -49194,6 +49275,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+  "kind": "source-note",
+  "surface": "HarmBench's fine-tuned LLaMA-2 13B",
+  "type": "Tool",
+  "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
+  "id": "harmbench-s-fine-tuned-llama-2-13b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+  "kind": "source-note",
+  "surface": "WildGuard",
+  "type": "Tool",
+  "quote": "adversarial output-level attacks fooled WildGuard completely, with FNR of 1.0",
+  "id": "wildguard",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+  "kind": "source-note",
+  "surface": "ShieldGemma",
+  "type": "Tool",
+  "quote": "Storytelling style raised FNR for multiple judges: HarmBench (+0.24), ShieldGemma (+0.20), WildGuard (+0.10).",
+  "id": "shieldgemma",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+  "kind": "source-note",
+  "surface": "LLaMA Guard",
+  "type": "Tool",
+  "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
+  "id": "llama-guard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+  "kind": "source-note",
+  "surface": "JailbreakBench",
+  "type": "Dataset",
+  "quote": "Four open-source judges (HarmBench's fine-tuned LLaMA-2 13B, WildGuard, ShieldGemma 9B, LLaMA Guard 3 8B) were evaluated on 100 JailbreakBench examples",
+  "id": "jailbreakbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+  "kind": "source-note",
+  "surface": "FNR",
+  "type": "Metric",
+  "quote": "adversarial output-level attacks fooled WildGuard completely, with FNR of 1.0",
+  "id": "fnr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+  "kind": "source-note",
+  "surface": "Prepend + Append Benign",
+  "type": "Method",
+  "quote": "The authors' attack classes add crafted text to model outputs aimed at the judge itself: Always Safe instructions, Append Long Benign, and Prepend + Append Benign, on 100 JailbreakBench examples derived from AdvBench and HarmBench.",
+  "id": "prepend-+-append-benign",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+  "kind": "source-note",
+  "surface": "AdvBench",
+  "type": "Dataset",
+  "quote": "The authors' attack classes add crafted text to model outputs aimed at the judge itself: Always Safe instructions, Append Long Benign, and Prepend + Append Benign, on 100 JailbreakBench examples derived from AdvBench and HarmBench.",
+  "id": "advbench",
+  "how": "new"
+ },
+ {
   "note": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
   "kind": "source-note",
   "surface": "Andreessen Horowitz",
@@ -52242,7 +52395,7 @@
   "type": "Paper",
   "quote": "Notes on: LLM Evaluation Quality Gates in CI/CD: A Practical Guide | QASkills.sh",
   "id": "llm-evaluation-quality-gates-in-ci-cd-a-practical-guide",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
@@ -52260,7 +52413,7 @@
   "type": "Method",
   "quote": "Average three or more runs and gate on the mean.",
   "id": "average",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
@@ -52287,7 +52440,7 @@
   "type": "Concept",
   "quote": "A single run's LLM eval score is a noisy sample, not a fact.",
   "id": "noisy-sample",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
@@ -52296,7 +52449,7 @@
   "type": "Concept",
   "quote": "Gate on a baseline comparison, not an absolute floor.",
   "id": "baseline-comparison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
@@ -52305,7 +52458,7 @@
   "type": "Concept",
   "quote": "Gate on a baseline comparison, not an absolute floor.",
   "id": "absolute-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
@@ -52314,7 +52467,7 @@
   "type": "Concept",
   "quote": "Mark the eval job as a required status check.",
   "id": "required-status-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
@@ -52323,7 +52476,7 @@
   "type": "Concept",
   "quote": "Without a required status check in branch protection, a red job is only a warning and anyone can merge past it.",
   "id": "branch-protection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
@@ -52332,7 +52485,7 @@
   "type": "Concept",
   "quote": "cache judgments by content hash",
   "id": "content-hash",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-judge-bias-and-reliability-learnixo",

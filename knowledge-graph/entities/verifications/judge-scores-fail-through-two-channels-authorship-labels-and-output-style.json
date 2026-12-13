@@ -1,0 +1,46 @@
+{
+ "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1036,
+ "completion_tokens": 488,
+ "reasoning_tokens": 341,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.8,
+ "completion_tokens_all": 488,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HarmBench",
+   "relation": "measured_by",
+   "target": "false negative rates",
+   "verdict": "supported",
+   "reason": "Quote reports false negative rates for HarmBench."
+  },
+  {
+   "id": 1,
+   "source": "ShieldGemma",
+   "relation": "measured_by",
+   "target": "false negative rates",
+   "verdict": "supported",
+   "reason": "Quote reports false negative rates for ShieldGemma."
+  },
+  {
+   "id": 2,
+   "source": "WildGuard",
+   "relation": "measured_by",
+   "target": "false negative rates",
+   "verdict": "supported",
+   "reason": "Quote reports false negative rates for WildGuard."
+  },
+  {
+   "id": 3,
+   "source": "dual-axis eval",
+   "relation": "uses",
+   "target": "authorship labels",
+   "verdict": "supported",
+   "reason": "Quote says score the judge across authorship labels."
+  }
+ ]
+}

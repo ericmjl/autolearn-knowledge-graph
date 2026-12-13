@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1368,
+ "completion_tokens": 978,
+ "reasoning_tokens": 638,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.9,
+ "completion_tokens_all": 978,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "HarmBench's fine-tuned LLaMA-2 13B",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the judge was evaluated on 100 JailbreakBench examples."
+  },
+  {
+   "id": 1,
+   "source": "WildGuard",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "verdict": "supported",
+   "reason": "Quote explicitly says WildGuard was evaluated on 100 JailbreakBench examples."
+  },
+  {
+   "id": 2,
+   "source": "ShieldGemma",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "verdict": "supported",
+   "reason": "Quote explicitly says ShieldGemma was evaluated on 100 JailbreakBench examples."
+  },
+  {
+   "id": 3,
+   "source": "LLaMA Guard",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "verdict": "supported",
+   "reason": "Quote explicitly says LLaMA Guard 3 8B was evaluated on 100 JailbreakBench examples."
+  },
+  {
+   "id": 4,
+   "source": "WildGuard",
+   "relation": "measured_by",
+   "target": "FNR",
+   "verdict": "supported",
+   "reason": "Quote reports WildGuard with FNR of 1.0."
+  },
+  {
+   "id": 5,
+   "source": "ShieldGemma",
+   "relation": "measured_by",
+   "target": "FNR",
+   "verdict": "supported",
+   "reason": "Quote reports ShieldGemma FNR change (+0.20)."
+  },
+  {
+   "id": 6,
+   "source": "Prepend + Append Benign",
+   "relation": "evaluated_on",
+   "target": "JailbreakBench",
+   "verdict": "supported",
+   "reason": "Quote places Prepend + Append Benign attack class on 100 JailbreakBench examples."
+  },
+  {
+   "id": 7,
+   "source": "JailbreakBench",
+   "relation": "depends_on",
+   "target": "AdvBench",
+   "verdict": "supported",
+   "reason": "Quote says JailbreakBench examples were derived from AdvBench and HarmBench."
+  }
+ ]
+}

@@ -15548,7 +15548,8 @@
    "type": "Metric",
    "aliases": [
     "False-negative rate",
-    "false-negative rate"
+    "false-negative rate",
+    "false negative rates"
    ],
    "status": "auto"
   },
@@ -39267,6 +39268,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "authorship-labels": {
+   "name": "authorship labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-style": {
+   "name": "output style",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-axis-eval": {
+   "name": "dual-axis eval",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prepend-+-append-benign": {
+   "name": "Prepend + Append Benign",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "atla-selene-mini": {
+   "name": "Atla Selene Mini",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shieldgemma": {
+   "name": "ShieldGemma",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wildguard": {
+   "name": "WildGuard",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harmbench-s-fine-tuned-llama-2-13b": {
+   "name": "HarmBench's fine-tuned LLaMA-2 13B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llama-guard": {
+   "name": "LLaMA Guard",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jailbreakbench": {
+   "name": "JailbreakBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fnr": {
+   "name": "FNR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "advbench": {
+   "name": "AdvBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -57562,6 +57635,26 @@
    "string": 0.778,
    "cosine": 0.821,
    "note": "notes-on-llm-evaluation-quality-gates-in-ci-cd-a-practical-guide-qaskills-sh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "authorship labels",
+   "b": "authorship channel",
+   "b_id": "authorship-channel",
+   "string": 0.824,
+   "cosine": 0.789,
+   "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AdvBench",
+   "b": "AuditBench",
+   "b_id": "auditbench",
+   "string": 0.778,
+   "cosine": 0.705,
+   "note": "notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

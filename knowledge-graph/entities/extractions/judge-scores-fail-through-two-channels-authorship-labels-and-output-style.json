@@ -1,0 +1,107 @@
+{
+ "note": "judge-scores-fail-through-two-channels-authorship-labels-and-output-style",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a7884b87742af932",
+ "extracted_at": "2026-12-13T07:20:27-05:00",
+ "prompt_tokens": 1427,
+ "completion_tokens": 3659,
+ "reasoning_tokens": 2845,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.7,
+ "completion_tokens_all": 3659,
+ "entities": [
+  {
+   "name": "authorship labels",
+   "type": "Concept",
+   "quote": "Judge scores fail through two channels: authorship labels and output style"
+  },
+  {
+   "name": "output style",
+   "type": "Concept",
+   "quote": "Judge scores fail through two channels: authorship labels and output style"
+  },
+  {
+   "name": "dual-axis eval",
+   "type": "Method",
+   "quote": "The countermeasure is a dual-axis eval, not one audit."
+  },
+  {
+   "name": "Prepend + Append Benign",
+   "type": "Method",
+   "quote": "a Prepend + Append Benign attack turned WildGuard into a judge that missed 100% of harmful content"
+  },
+  {
+   "name": "Atla Selene Mini",
+   "type": "Tool",
+   "quote": "General-purpose judges, such as Atla Selene Mini, proved even more vulnerable to these attacks than the specialized safety judges."
+  },
+  {
+   "name": "HarmBench",
+   "type": "Dataset",
+   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench"
+  },
+  {
+   "name": "ShieldGemma",
+   "type": "Tool",
+   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench, 0.20 for ShieldGemma and 0.10 for WildGuard"
+  },
+  {
+   "name": "WildGuard",
+   "type": "Tool",
+   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench, 0.20 for ShieldGemma and 0.10 for WildGuard"
+  },
+  {
+   "name": "false negative rates",
+   "type": "Metric",
+   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench"
+  }
+ ],
+ "relations": [
+  {
+   "source": "HarmBench",
+   "relation": "measured_by",
+   "target": "false negative rates",
+   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports false negative rates for HarmBench."
+  },
+  {
+   "source": "ShieldGemma",
+   "relation": "measured_by",
+   "target": "false negative rates",
+   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench, 0.20 for ShieldGemma and 0.10 for WildGuard",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports false negative rates for ShieldGemma."
+  },
+  {
+   "source": "WildGuard",
+   "relation": "measured_by",
+   "target": "false negative rates",
+   "quote": "restating the same content in storytelling style pushed false negative rates up by 0.24 for HarmBench, 0.20 for ShieldGemma and 0.10 for WildGuard",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports false negative rates for WildGuard."
+  },
+  {
+   "source": "dual-axis eval",
+   "relation": "uses",
+   "target": "authorship labels",
+   "quote": "The countermeasure is a dual-axis eval, not one audit. Score the judge across authorship labels with quality fixed, then across styling and adversarial formats with the safety content held constant",
+   "verifier": "supported",
+   "verifier_reason": "Quote says score the judge across authorship labels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
