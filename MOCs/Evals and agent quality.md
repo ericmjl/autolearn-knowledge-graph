@@ -214,6 +214,7 @@
 - [[notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing|A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.]]
 - [[notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms|Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs]]
 - [[notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh|LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh]]
+- [[notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026|Measuring AI Agent ROI: 12 Metrics That Actually Matter in 2026]]
 
 ## Notes
 
@@ -450,6 +451,7 @@
 - [[a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration|A weekly meta-evaluation gate with rotated different-family judges keeps calibration honest]]
 - [[private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits|Private benchmarks pair sealed evaluation with sampled quality audits]]
 - [[rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible|Rubric design and per-criterion agreement make a judge gate defensible]]
+- [[review-time-is-a-continuously-tracked-line-of-agent-cost|Review time is a continuously tracked line of agent cost]]
 
 ## Open questions
 
