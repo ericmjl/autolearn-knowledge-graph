@@ -2281,6 +2281,13 @@
   "publication": "LangWatch",
   "date": "2026-08-02"
  },
+ "optimizing-customer-support-agents-for-cost-and-quality": {
+  "title": "Optimizing Customer Support Agents for Cost and Quality",
+  "url": "https://developers.openai.com/cookbook/examples/agent_optimization/optimizing_agents_for_cost_and_quality",
+  "authors": "",
+  "publication": "OpenAI Developers",
+  "date": "2026-09-14"
+ },
  "oversight-wikipedia": {
   "title": "Oversight - Wikipedia",
   "url": "https://en.wikipedia.org/wiki/Oversight",
