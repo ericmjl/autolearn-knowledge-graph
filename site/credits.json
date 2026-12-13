@@ -90,6 +90,13 @@
   "publication": "Latere",
   "date": "2026-05-03"
  },
+ "agent-as-a-judge-a-practical-guide-to-agentic-evaluation": {
+  "title": "Agent-as-a-Judge: A practical guide to agentic evaluation",
+  "url": "https://arize.com/guides/agent-as-a-judge/",
+  "authors": "",
+  "publication": "Arize AI",
+  "date": "2026-10-23"
+ },
  "agent-assisted-data-science-with-marimo-notebooks": {
   "title": "Agent-assisted data science with marimo notebooks",
   "url": "https://ericmjl.github.io/blog/2026/10/14/agent-assisted-data-science-with-marimo/",
