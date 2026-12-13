@@ -53,6 +53,7 @@
 - [[per-step-spend-signatures-turn-silent-failures-into-visible-anomalies|Per-step spend signatures turn silent failures into visible anomalies]]
 - [[compaction-earns-its-keep-when-drift-and-recovery-are-priced-in|Compaction earns its keep when drift and recovery are priced in]]
 - [[latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary|Latent reasoning removes the readable trace; controls move to the action boundary]]
+- [[compaction-pays-twice-inference-plus-cache-collapse|Compaction pays twice: inference plus cache collapse]]
 
 ## Open questions
 

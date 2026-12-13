@@ -28011,6 +28011,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming.md"
+    },
+    {
+      "id": "tool-failures",
+      "type": "Concept",
+      "label": "Tool Failures",
+      "created_at": "2026-12-13T10:17:28.436395Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+        "notes-on-agent-evaluation-readiness-checklist",
+        "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+        "notes-on-how-to-build-agent-evals-from-traces",
+        "notes-on-how-we-built-our-multi-agent-research-system",
+        "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+        "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+        "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop"
+      ]
+    },
+    {
+      "id": "raw-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "type": "RawArticle",
+      "label": "Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy",
+      "title": "Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy",
+      "url": "https://codex.danielvaughan.com/2026/08/07/agentic-coding-in-the-wild-github-copilot-production-traces-codex-cli-session-strategy/",
+      "hash_sha256": "e08f4d3565fb494a",
+      "fetched_at": "2026-12-13T10:02:23Z",
+      "fetch_status": "ok",
+      "domain": "codex.danielvaughan.com",
+      "path": "raw/agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex.md",
+      "created_at": "2026-12-13T10:17:28Z"
+    },
+    {
+      "id": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "type": "SourceNote",
+      "label": "Notes on: Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy",
+      "title": "Notes on: Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy",
+      "raw": "agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "url": "https://codex.danielvaughan.com/2026/08/07/agentic-coding-in-the-wild-github-copilot-production-traces-codex-cli-session-strategy/",
+      "created_at": "2026-12-13T10:03:18Z",
+      "updated_at": "2026-12-13T10:03:18Z",
+      "path": "source-notes/notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex.md"
+    },
+    {
+      "id": "compaction-pays-twice-inference-plus-cache-collapse",
+      "type": "EvergreenNote",
+      "label": "Compaction pays twice: inference plus cache collapse",
+      "title": "Compaction pays twice: inference plus cache collapse",
+      "slug": "compaction-pays-twice-inference-plus-cache-collapse",
+      "inputs": [
+        "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+        "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+      ],
+      "provenance_urls": [
+        "https://codex.danielvaughan.com/2026/08/07/agentic-coding-in-the-wild-github-copilot-production-traces-codex-cli-session-strategy/",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-13T10:13:57Z",
+      "updated_at": "2026-12-13T10:13:57Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/compaction-pays-twice-inference-plus-cache-collapse.md"
     }
   ],
   "edges": [
@@ -42164,6 +42231,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "model-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "where-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -42347,6 +42470,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agentic-ai-and-security",
       "target": "raw-agentic-ai-and-security"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "target": "raw-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex"
     },
     {
       "type": "SUMMARIZES",
@@ -46267,6 +46395,16 @@
       "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
       "why": "A builds on B\u2019s per-model timing claim and adds the serving-layer reuse/cache division of labor.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-pays-twice-inference-plus-cache-collapse",
+      "target": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compaction-pays-twice-inference-plus-cache-collapse",
+      "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
     },
     {
       "type": "SYNTHESIZES",
@@ -51588,57 +51726,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
-      "target": "model-context",
+      "source": "notes-on-agent-evaluation-readiness-checklist",
+      "target": "tool-failures",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
-      "target": "routing",
+      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "target": "tool-failures",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
-      "target": "mcp-server",
+      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
-      "target": "human-in-the-loop",
+      "source": "notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex",
+      "target": "token-consumption",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
-      "target": "where-agents",
+      "source": "notes-on-how-to-build-agent-evals-from-traces",
+      "target": "tool-failures",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
-      "target": "tool-selection",
+      "source": "notes-on-how-we-built-our-multi-agent-research-system",
+      "target": "tool-failures",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz",
-      "target": "tool-use",
+      "source": "notes-on-the-retry-storm-problem-in-agentic-systems-why-every-failed-tool-call-burns-your-token",
+      "target": "tool-failures",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
-      "target": "tool-use",
+      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-pays-twice-inference-plus-cache-collapse",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "tool-failures",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retry-budgets-not-just-max-attempt-counts-bound-an-oracle-backed-loop",
+      "target": "tool-failures",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
