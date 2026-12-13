@@ -213,6 +213,7 @@
 - [[notes-on-benchmark-leakage-and-contamination-checks-dipankar-sarkar|Benchmark Leakage and Contamination Checks | Dipankar Sarkar]]
 - [[notes-on-a-review-of-100-public-ai-incident-postmortems-here-are-the-6-mistakes-that-keep-showing|A Review of 100 Public AI Incident Postmortems. Here Are the 6 Mistakes That Keep Showing Up.]]
 - [[notes-on-private-benchmarking-to-prevent-contamination-and-improve-comparative-evaluation-of-llms|Private Benchmarking to Prevent Contamination and Improve Comparative Evaluation of LLMs]]
+- [[notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh|LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh]]
 
 ## Notes
 
@@ -448,6 +449,7 @@
 - [[long-context-blinds-the-classifier-so-production-measurement-must-chunk-the-transcript|Long context blinds the classifier, so production measurement must chunk the transcript]]
 - [[a-weekly-meta-evaluation-gate-with-rotated-different-family-judges-keeps-calibration|A weekly meta-evaluation gate with rotated different-family judges keeps calibration honest]]
 - [[private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits|Private benchmarks pair sealed evaluation with sampled quality audits]]
+- [[rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible|Rubric design and per-criterion agreement make a judge gate defensible]]
 
 ## Open questions
 

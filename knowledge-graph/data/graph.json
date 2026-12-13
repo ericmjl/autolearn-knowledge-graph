@@ -27470,6 +27470,60 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits.md"
+    },
+    {
+      "id": "raw-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+      "type": "RawArticle",
+      "label": "LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
+      "title": "LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
+      "url": "https://qaskills.sh/blog/llm-eval-rubric-design-interrater-agreement",
+      "hash_sha256": "c4488d76eb413e94",
+      "fetched_at": "2026-12-13T00:01:44Z",
+      "fetch_status": "ok",
+      "domain": "qaskills.sh",
+      "path": "raw/llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh.md",
+      "created_at": "2026-12-13T00:13:14Z"
+    },
+    {
+      "id": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
+      "title": "Notes on: LLM Eval Rubric Design Interrater Agreement: A Reliable Scoring Workflow | QASkills.sh",
+      "raw": "llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+      "url": "https://qaskills.sh/blog/llm-eval-rubric-design-interrater-agreement",
+      "created_at": "2026-12-13T00:02:23Z",
+      "updated_at": "2026-12-13T00:02:23Z",
+      "path": "source-notes/notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh.md"
+    },
+    {
+      "id": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+      "type": "EvergreenNote",
+      "label": "Rubric design and per-criterion agreement make a judge gate defensible",
+      "title": "Rubric design and per-criterion agreement make a judge gate defensible",
+      "slug": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+      "inputs": [
+        "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+        "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports"
+      ],
+      "provenance_urls": [
+        "https://qaskills.sh/blog/llm-eval-rubric-design-interrater-agreement",
+        "https://agentreliability.dev/k/calibrating-your-llm-judge",
+        "https://arxiv.org/abs/2609.02246",
+        "https://www.desplega.ai/blog/deep-dive-ai-agent-quality-gates",
+        "https://arxiv.org/html/2609.31937v1",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://sygentai.com/blog/2026-09-09-your-held-out-cases-get-spent-the-moment-the-agent-sees-them",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-13T00:09:44Z",
+      "updated_at": "2026-12-13T00:09:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible.md"
     }
   ],
   "edges": [
@@ -41336,6 +41390,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -42594,6 +42655,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
       "target": "raw-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+      "target": "raw-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh"
     },
     {
       "type": "SUMMARIZES",
@@ -48999,6 +49065,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+      "target": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "rubric-design-and-per-criterion-agreement-make-a-judge-gate-defensible",
+      "target": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "runtime-action-chain-correlation-catches-intent-drift-per-event-scoring-misses",
       "target": "notes-on-detecting-intent-drift-in-ai-agents-with-runtime-behavioral-data-armo"
     },
@@ -50605,8 +50681,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "private-benchmarks-pair-sealed-evaluation-with-sampled-quality-audits",
-      "target": "agent-cannot",
+      "source": "notes-on-llm-eval-rubric-design-interrater-agreement-a-reliable-scoring-workflow-qaskills-sh",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
