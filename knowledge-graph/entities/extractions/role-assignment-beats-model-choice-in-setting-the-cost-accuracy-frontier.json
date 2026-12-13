@@ -1,0 +1,105 @@
+{
+ "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "179c623962a67389",
+ "extracted_at": "2026-12-13T12:20:10-05:00",
+ "prompt_tokens": 1437,
+ "completion_tokens": 5633,
+ "reasoning_tokens": 4908,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 384.2,
+ "completion_tokens_all": 17633,
+ "entities": [
+  {
+   "name": "Role assignment",
+   "type": "Concept",
+   "quote": "Role assignment, not model choice, is what sets the cost-accuracy frontier for an agent team."
+  },
+  {
+   "name": "model choice",
+   "type": "Concept",
+   "quote": "Role assignment, not model choice, is what sets the cost-accuracy frontier for an agent team."
+  },
+  {
+   "name": "cost-accuracy frontier",
+   "type": "Concept",
+   "quote": "Role assignment, not model choice, is what sets the cost-accuracy frontier for an agent team."
+  },
+  {
+   "name": "SWEBench",
+   "type": "Dataset",
+   "quote": "the same model pair scores +44% in one direction and -36% in the reverse on SWEBench"
+  },
+  {
+   "name": "Shapley-based diagnostic",
+   "type": "Method",
+   "quote": "while the Shapley-based diagnostic identifies the bottleneck role per domain"
+  },
+  {
+   "name": "MedAgentBench",
+   "type": "Dataset",
+   "quote": "planner-critical on MedAgentBench (phi_P 29.0% versus phi_E 3.0%)"
+  },
+  {
+   "name": "FinanceBench",
+   "type": "Dataset",
+   "quote": "executor-critical on FinanceBench (34.3%)"
+  },
+  {
+   "name": "IMO-AnswerBench",
+   "type": "Dataset",
+   "quote": "IMO-AnswerBench (28.1%)"
+  },
+  {
+   "name": "MCP-Atlas",
+   "type": "Dataset",
+   "quote": "MCP-Atlas (12.6%)"
+  },
+  {
+   "name": "role-asymmetric cost",
+   "type": "Concept",
+   "quote": "The mechanism is role-asymmetric cost and domain-dependent bottlenecks."
+  },
+  {
+   "name": "domain-dependent bottlenecks",
+   "type": "Concept",
+   "quote": "The mechanism is role-asymmetric cost and domain-dependent bottlenecks."
+  },
+  {
+   "name": "phi_P",
+   "type": "Metric",
+   "quote": "planner-critical on MedAgentBench (phi_P 29.0% versus phi_E 3.0%)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Role assignment",
+   "relation": "contrasts_with",
+   "target": "model choice",
+   "quote": "Role assignment, not model choice, is what sets the cost-accuracy frontier for an agent team.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts role assignment with model choice."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MedAgentBench",
+   "relation": "measured_by",
+   "target": "phi_P",
+   "quote": "planner-critical on MedAgentBench (phi_P 29.0% versus phi_E 3.0%)",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions MedAgentBench and phi_P together but does not assert MedAgentBench is measured by phi_P."
+  }
+ ]
+}

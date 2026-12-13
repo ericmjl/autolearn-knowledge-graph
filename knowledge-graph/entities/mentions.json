@@ -23649,7 +23649,7 @@
   "type": "Concept",
   "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
   "id": "milestone-credit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -23658,7 +23658,7 @@
   "type": "Concept",
   "quote": "Long-horizon evals should carry milestone credit alongside pass^k and end-state checks, not replace either.",
   "id": "long-horizon-evals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -23676,7 +23676,7 @@
   "type": "Concept",
   "quote": "Pass^k is necessary but not sufficient alone, because end-state checks probe what actually landed",
   "id": "end-state-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -23685,7 +23685,7 @@
   "type": "Concept",
   "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached",
   "id": "milestone-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -23694,7 +23694,7 @@
   "type": "Method",
   "quote": "GiGPO groups actions from repeated anchor states into step-level comparison groups and reports over 12% gains over GRPO on ALFWorld while keeping the same rollout workload.",
   "id": "gigpo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -23703,7 +23703,7 @@
   "type": "Method",
   "quote": "BEACON partitions long rollouts at verified milestone boundaries, reports 92.9% success against 53.5% for GRPO, and lifts effective sample utilization from 23.7% to 82.0%.",
   "id": "beacon",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -23712,7 +23712,7 @@
   "type": "Method",
   "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld.",
   "id": "admire",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -23739,7 +23739,7 @@
   "type": "Dataset",
   "quote": "ADMIRE learns milestones from successful trajectories and gains over 10 points on AndroidWorld.",
   "id": "androidworld",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
@@ -23748,7 +23748,7 @@
   "type": "Organization",
   "quote": "In the Snorkel milestone source, late failure hides substantial successful work, and milestone traces preserve which states were reached",
   "id": "snorkel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
@@ -56022,7 +56022,7 @@
   "type": "Concept",
   "quote": "Milestone-based evaluation preserves which states were reached",
   "id": "milestone-based-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
@@ -56031,7 +56031,7 @@
   "type": "Concept",
   "quote": "long-horizon agents make binary task-success a poor evaluation",
   "id": "binary-task-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
@@ -56049,7 +56049,7 @@
   "type": "Method",
   "quote": "a weighted rubric assigns partial credit for completeness, correctness, and quality",
   "id": "weighted-rubric",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
@@ -56058,7 +56058,7 @@
   "type": "Dataset",
   "quote": "OSWorld 2.0 scores environment state across checkpoints, not a fixed path.",
   "id": "osworld-2.0",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
@@ -65860,6 +65860,114 @@
   "quote": "Agents carry organizational and cultural risks. They can raise work contentment and self-controlled work, but also trust affliction, skills erosion, privacy attrition, and social detachment.",
   "id": "organizational-and-cultural-risks",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "AgentCARD",
+  "type": "Dataset",
+  "quote": "A role-aware benchmark suite (AgentCARD) evaluates LLM agent teams across role assignment and deployment mode.",
+  "id": "agentcard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "Heterogeneous teams",
+  "type": "Concept",
+  "quote": "Heterogeneous teams, where different models fill different roles, consistently occupy the cost-accuracy frontier",
+  "id": "heterogeneous-teams",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "Homogeneous teams",
+  "type": "Concept",
+  "quote": "beating cost-equivalent homogeneous teams by up to 44% accuracy",
+  "id": "homogeneous-teams",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "SWEBench",
+  "type": "Dataset",
+  "quote": "SWEBench is the most polarized domain: GPT-5.4 planning with MiniMax-M2.7 executing gains +44",
+  "id": "swebench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "MedAgentBench",
+  "type": "Dataset",
+  "quote": "MedAgentBench is planner-critical (phi_P = 29.0% vs phi_E = 3.0%)",
+  "id": "medagentbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "IMO-AnswerBench",
+  "type": "Dataset",
+  "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench",
+  "id": "imo-answerbench",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "MCP-Atlas",
+  "type": "Dataset",
+  "quote": "reaching 83.8% on MCP-Atlas",
+  "id": "mcp-atlas",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "GPT-5.4",
+  "type": "Tool",
+  "quote": "GPT-5.4 planning with MiniMax-M2.7 executing gains +44",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "MiniMax-M2.7",
+  "type": "Tool",
+  "quote": "GPT-5.4 planning with MiniMax-M2.7 executing gains +44",
+  "id": "minimax-m2.5",
+  "how": "auto-merge string=0.92 cos=0.92"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "Claude-Opus-4.6",
+  "type": "Tool",
+  "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "Qwen3.5-27B",
+  "type": "Tool",
+  "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench",
+  "id": "qwen3.8-27b",
+  "how": "auto-merge string=0.91 cos=0.97"
+ },
+ {
+  "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+  "kind": "source-note",
+  "surface": "Shapley-based diagnostic",
+  "type": "Method",
+  "quote": "A Shapley-based role-criticality diagnostic cuts model search by an order of magnitude.",
+  "id": "shapley-based-diagnostic",
+  "how": "new"
  },
  {
   "note": "notes-on-specification-gaming-the-flip-side-of-ai-ingenuity",
@@ -84877,6 +84985,114 @@
   "quote": "Top-3 retrieval at 11.5% gold-evidence recall yields 54.0 macro-F1 and 47.2 half-true F1",
   "id": "gold-evidence-recall",
   "how": "alias"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "Role assignment",
+  "type": "Concept",
+  "quote": "Role assignment, not model choice, is what sets the cost-accuracy frontier for an agent team.",
+  "id": "role-assignment",
+  "how": "new"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "model choice",
+  "type": "Concept",
+  "quote": "Role assignment, not model choice, is what sets the cost-accuracy frontier for an agent team.",
+  "id": "model-choice",
+  "how": "alias"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "cost-accuracy frontier",
+  "type": "Concept",
+  "quote": "Role assignment, not model choice, is what sets the cost-accuracy frontier for an agent team.",
+  "id": "cost-accuracy-frontier",
+  "how": "alias"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "SWEBench",
+  "type": "Dataset",
+  "quote": "the same model pair scores +44% in one direction and -36% in the reverse on SWEBench",
+  "id": "swebench",
+  "how": "alias"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "Shapley-based diagnostic",
+  "type": "Method",
+  "quote": "while the Shapley-based diagnostic identifies the bottleneck role per domain",
+  "id": "shapley-based-diagnostic",
+  "how": "alias"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "MedAgentBench",
+  "type": "Dataset",
+  "quote": "planner-critical on MedAgentBench (phi_P 29.0% versus phi_E 3.0%)",
+  "id": "medagentbench",
+  "how": "alias"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "FinanceBench",
+  "type": "Dataset",
+  "quote": "executor-critical on FinanceBench (34.3%)",
+  "id": "financebench",
+  "how": "new"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "IMO-AnswerBench",
+  "type": "Dataset",
+  "quote": "IMO-AnswerBench (28.1%)",
+  "id": "imo-answerbench",
+  "how": "alias"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "MCP-Atlas",
+  "type": "Dataset",
+  "quote": "MCP-Atlas (12.6%)",
+  "id": "mcp-atlas",
+  "how": "alias"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "role-asymmetric cost",
+  "type": "Concept",
+  "quote": "The mechanism is role-asymmetric cost and domain-dependent bottlenecks.",
+  "id": "role-asymmetric-cost",
+  "how": "new"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "domain-dependent bottlenecks",
+  "type": "Concept",
+  "quote": "The mechanism is role-asymmetric cost and domain-dependent bottlenecks.",
+  "id": "domain-dependent-bottlenecks",
+  "how": "new"
+ },
+ {
+  "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+  "kind": "evergreen",
+  "surface": "phi_P",
+  "type": "Metric",
+  "quote": "planner-critical on MedAgentBench (phi_P 29.0% versus phi_E 3.0%)",
+  "id": "phi_p",
+  "how": "new"
  },
  {
   "note": "rollout-model-diversity-beats-deeper-search-in-one-tree",

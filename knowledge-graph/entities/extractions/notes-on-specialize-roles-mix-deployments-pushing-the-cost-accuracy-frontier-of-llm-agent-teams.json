@@ -1,0 +1,145 @@
+{
+ "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fb5cc73cbf2ac9b2",
+ "extracted_at": "2026-12-13T12:15:20-05:00",
+ "prompt_tokens": 1775,
+ "completion_tokens": 4128,
+ "reasoning_tokens": 2892,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 97.3,
+ "completion_tokens_all": 4128,
+ "entities": [
+  {
+   "name": "AgentCARD",
+   "type": "Dataset",
+   "quote": "A role-aware benchmark suite (AgentCARD) evaluates LLM agent teams across role assignment and deployment mode."
+  },
+  {
+   "name": "Heterogeneous teams",
+   "type": "Concept",
+   "quote": "Heterogeneous teams, where different models fill different roles, consistently occupy the cost-accuracy frontier"
+  },
+  {
+   "name": "Homogeneous teams",
+   "type": "Concept",
+   "quote": "beating cost-equivalent homogeneous teams by up to 44% accuracy"
+  },
+  {
+   "name": "SWEBench",
+   "type": "Dataset",
+   "quote": "SWEBench is the most polarized domain: GPT-5.4 planning with MiniMax-M2.7 executing gains +44"
+  },
+  {
+   "name": "MedAgentBench",
+   "type": "Dataset",
+   "quote": "MedAgentBench is planner-critical (phi_P = 29.0% vs phi_E = 3.0%)"
+  },
+  {
+   "name": "IMO-AnswerBench",
+   "type": "Dataset",
+   "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench"
+  },
+  {
+   "name": "MCP-Atlas",
+   "type": "Dataset",
+   "quote": "reaching 83.8% on MCP-Atlas"
+  },
+  {
+   "name": "GPT-5.4",
+   "type": "Tool",
+   "quote": "GPT-5.4 planning with MiniMax-M2.7 executing gains +44"
+  },
+  {
+   "name": "MiniMax-M2.7",
+   "type": "Tool",
+   "quote": "GPT-5.4 planning with MiniMax-M2.7 executing gains +44"
+  },
+  {
+   "name": "Claude-Opus-4.6",
+   "type": "Tool",
+   "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench"
+  },
+  {
+   "name": "Qwen3.5-27B",
+   "type": "Tool",
+   "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench"
+  },
+  {
+   "name": "Shapley-based diagnostic",
+   "type": "Method",
+   "quote": "A Shapley-based role-criticality diagnostic cuts model search by an order of magnitude."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Heterogeneous teams",
+   "relation": "improves_on",
+   "target": "Homogeneous teams",
+   "quote": "Heterogeneous teams, where different models fill different roles, consistently occupy the cost-accuracy frontier, beating cost-equivalent homogeneous teams by up to 44% accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says heterogeneous teams beat cost-equivalent homogeneous teams by up to 44% accuracy."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "SWEBench",
+   "quote": "SWEBench is the most polarized domain: GPT-5.4 planning with MiniMax-M2.7 executing gains +44 over budget-mixed homogeneous teams",
+   "verifier": "supported",
+   "verifier_reason": "SWEBench is named as the domain; GPT-5.4 planning with MiniMax-M2.7 executing gains +44."
+  },
+  {
+   "source": "Claude-Opus-4.6",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench at 12x lower cost than Claude self-play",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MiniMax-M2.7",
+   "relation": "evaluated_on",
+   "target": "SWEBench",
+   "quote": "SWEBench is the most polarized domain: GPT-5.4 planning with MiniMax-M2.7 executing gains +44 over budget-mixed homogeneous teams",
+   "verifier": "co_mention",
+   "verifier_reason": "MiniMax-M2.7 is only named as the executor component; the gain is attributed to the GPT-5.4 planning configuration."
+  },
+  {
+   "source": "Qwen3.5-27B",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "quote": "Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench at 12x lower cost than Claude self-play",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen3.5-27B is named as the execution component; the 80.6% result is for the Claude-Opus-4.6 configuration."
+  },
+  {
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "MCP-Atlas",
+   "quote": "the strongest team uses GLM-5.1 planner, GPT-5.4 verifier, and MiniMax-M2.7 executor, reaching 83.8% on MCP-Atlas",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-5.4 is a verifier component; the 83.8% MCP-Atlas result is attributed to the strongest team."
+  },
+  {
+   "source": "MiniMax-M2.7",
+   "relation": "evaluated_on",
+   "target": "MCP-Atlas",
+   "quote": "the strongest team uses GLM-5.1 planner, GPT-5.4 verifier, and MiniMax-M2.7 executor, reaching 83.8% on MCP-Atlas",
+   "verifier": "co_mention",
+   "verifier_reason": "MiniMax-M2.7 is an executor component; the 83.8% MCP-Atlas result is attributed to the strongest team."
+  }
+ ]
+}

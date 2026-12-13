@@ -1,0 +1,30 @@
+{
+ "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 902,
+ "completion_tokens": 596,
+ "reasoning_tokens": 499,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.0,
+ "completion_tokens_all": 596,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Role assignment",
+   "relation": "contrasts_with",
+   "target": "model choice",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts role assignment with model choice."
+  },
+  {
+   "id": 1,
+   "source": "MedAgentBench",
+   "relation": "measured_by",
+   "target": "phi_P",
+   "verdict": "co_mention",
+   "reason": "Quote mentions MedAgentBench and phi_P together but does not assert MedAgentBench is measured by phi_P."
+  }
+ ]
+}

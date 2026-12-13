@@ -1683,7 +1683,8 @@
    "name": "Qwen3.8-27B",
    "type": "Tool",
    "aliases": [
-    "Qwen3.6-27B"
+    "Qwen3.6-27B",
+    "Qwen3.5-27B"
    ],
    "status": "auto"
   },
@@ -38080,7 +38081,9 @@
   "minimax-m2.5": {
    "name": "MiniMax M2.5",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "MiniMax-M2.7"
+   ],
    "status": "auto"
   },
   "terminal-bench-pro": {
@@ -39702,6 +39705,84 @@
   "osworld-2.0": {
    "name": "OSWorld 2.0",
    "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentcard": {
+   "name": "AgentCARD",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "heterogeneous-teams": {
+   "name": "Heterogeneous teams",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "homogeneous-teams": {
+   "name": "Homogeneous teams",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swebench": {
+   "name": "SWEBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "medagentbench": {
+   "name": "MedAgentBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "imo-answerbench": {
+   "name": "IMO-AnswerBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcp-atlas": {
+   "name": "MCP-Atlas",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shapley-based-diagnostic": {
+   "name": "Shapley-based diagnostic",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role-assignment": {
+   "name": "Role assignment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "financebench": {
+   "name": "FinanceBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role-asymmetric-cost": {
+   "name": "role-asymmetric cost",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "domain-dependent-bottlenecks": {
+   "name": "domain-dependent bottlenecks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "phi_p": {
+   "name": "phi_P",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -58219,6 +58300,56 @@
    "string": 0.774,
    "cosine": 0.893,
    "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Homogeneous teams",
+   "b": "homogeneous roster",
+   "b_id": "homogeneous-roster",
+   "string": 0.824,
+   "cosine": 0.867,
+   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "SWEBench",
+   "b": "SWE-Bench Verified",
+   "b_id": "swe-bench-verified",
+   "string": 0.941,
+   "cosine": 0.66,
+   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MedAgentBench",
+   "b": "EdgeBench",
+   "b_id": "edgebench",
+   "string": 0.818,
+   "cosine": 0.759,
+   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Role assignment",
+   "b": "credit assignment",
+   "b_id": "credit-assignment",
+   "string": 0.812,
+   "cosine": 0.791,
+   "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "phi_P",
+   "b": "phi",
+   "b_id": "phi",
+   "string": 0.75,
+   "cosine": 0.935,
+   "note": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

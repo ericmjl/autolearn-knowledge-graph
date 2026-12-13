@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1249,
+ "completion_tokens": 3801,
+ "reasoning_tokens": 3409,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.9,
+ "completion_tokens_all": 3801,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Heterogeneous teams",
+   "relation": "improves_on",
+   "target": "Homogeneous teams",
+   "verdict": "supported",
+   "reason": "Quote explicitly says heterogeneous teams beat cost-equivalent homogeneous teams by up to 44% accuracy."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "SWEBench",
+   "verdict": "supported",
+   "reason": "SWEBench is named as the domain; GPT-5.4 planning with MiniMax-M2.7 executing gains +44."
+  },
+  {
+   "id": 2,
+   "source": "MiniMax-M2.7",
+   "relation": "evaluated_on",
+   "target": "SWEBench",
+   "verdict": "co_mention",
+   "reason": "MiniMax-M2.7 is only named as the executor component; the gain is attributed to the GPT-5.4 planning configuration."
+  },
+  {
+   "id": 3,
+   "source": "Claude-Opus-4.6",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "verdict": "supported",
+   "reason": "Quote states Claude-Opus-4.6 with Qwen3.5-27B execution reaches 80.6% on IMO-AnswerBench."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3.5-27B",
+   "relation": "evaluated_on",
+   "target": "IMO-AnswerBench",
+   "verdict": "co_mention",
+   "reason": "Qwen3.5-27B is named as the execution component; the 80.6% result is for the Claude-Opus-4.6 configuration."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.4",
+   "relation": "evaluated_on",
+   "target": "MCP-Atlas",
+   "verdict": "co_mention",
+   "reason": "GPT-5.4 is a verifier component; the 83.8% MCP-Atlas result is attributed to the strongest team."
+  },
+  {
+   "id": 6,
+   "source": "MiniMax-M2.7",
+   "relation": "evaluated_on",
+   "target": "MCP-Atlas",
+   "verdict": "co_mention",
+   "reason": "MiniMax-M2.7 is an executor component; the 83.8% MCP-Atlas result is attributed to the strongest team."
+  }
+ ]
+}
