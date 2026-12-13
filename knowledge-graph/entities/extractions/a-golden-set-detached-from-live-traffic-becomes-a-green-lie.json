@@ -1,0 +1,120 @@
+{
+ "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e6e23826abf1e927",
+ "extracted_at": "2026-12-13T10:21:47-05:00",
+ "prompt_tokens": 1452,
+ "completion_tokens": 4717,
+ "reasoning_tokens": 3847,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.0,
+ "completion_tokens_all": 4717,
+ "entities": [
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "A golden set detached from live traffic becomes a green lie."
+  },
+  {
+   "name": "eval set",
+   "type": "Concept",
+   "quote": "an eval set is a frozen snapshot of the user distribution at the moment it is built"
+  },
+  {
+   "name": "green lie",
+   "type": "Concept",
+   "quote": "A golden set detached from live traffic becomes a green lie."
+  },
+  {
+   "name": "binary rubrics",
+   "type": "Method",
+   "quote": "reviewed expected outputs under binary rubrics"
+  },
+  {
+   "name": "coverage heatmap",
+   "type": "Concept",
+   "quote": "Run the coverage heatmap and the PSI check weekly"
+  },
+  {
+   "name": "PSI",
+   "type": "Metric",
+   "quote": "Run the coverage heatmap and the PSI check weekly"
+  },
+  {
+   "name": "KS tests",
+   "type": "Method",
+   "quote": "PSI or KS tests on the same embeddings turn the measurement into an alert above roughly 0.2"
+  },
+  {
+   "name": "coverage statement",
+   "type": "Concept",
+   "quote": "The gate is a coverage statement: a pass rate bound to a frozen baseline, published with its coverage heatmap and eval version, says more than any per-case agreement number."
+  },
+  {
+   "name": "per-case agreement number",
+   "type": "Metric",
+   "quote": "The gate is a coverage statement: a pass rate bound to a frozen baseline, published with its coverage heatmap and eval version, says more than any per-case agreement number."
+  },
+  {
+   "name": "benchmark saturation",
+   "type": "Concept",
+   "quote": "misleading green metrics, invisible failure classes, and benchmark saturation"
+  },
+  {
+   "name": "Eval Set Decay",
+   "type": "Paper",
+   "quote": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co"
+  }
+ ],
+ "relations": [
+  {
+   "source": "coverage statement",
+   "relation": "improves_on",
+   "target": "per-case agreement number",
+   "quote": "The gate is a coverage statement: a pass rate bound to a frozen baseline, published with its coverage heatmap and eval version, says more than any per-case agreement number.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says coverage statement says more than any per-case agreement number."
+  },
+  {
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "KS tests",
+   "quote": "PSI or KS tests on the same embeddings turn the measurement into an alert above roughly 0.2",
+   "verifier": "supported",
+   "verifier_reason": "PSI or KS tests are presented as alternatives on the same embeddings."
+  },
+  {
+   "source": "binary rubrics",
+   "relation": "contrasts_with",
+   "target": "coverage statement",
+   "quote": "The synthesis is that binary rubrics hold a single case, not the population. The gate is a coverage statement",
+   "verifier": "supported",
+   "verifier_reason": "Binary rubrics hold a single case, contrasted with population-level coverage statement."
+  },
+  {
+   "source": "Eval Set Decay",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "quote": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+   "verifier": "supported",
+   "verifier_reason": "Title attributes Eval Set Decay to TianPan.co."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

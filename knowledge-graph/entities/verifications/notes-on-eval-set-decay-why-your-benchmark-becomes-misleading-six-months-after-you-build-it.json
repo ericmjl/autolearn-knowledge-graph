@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1320,
+ "completion_tokens": 1659,
+ "reasoning_tokens": 1292,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.2,
+ "completion_tokens_all": 1659,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "eval set",
+   "relation": "contrasts_with",
+   "target": "real traffic",
+   "verdict": "supported",
+   "reason": "Quote contrasts frozen eval set with diverging real traffic."
+  },
+  {
+   "id": 1,
+   "source": "eval maintenance",
+   "relation": "uses",
+   "target": "coverage heatmaps",
+   "verdict": "supported",
+   "reason": "Quote says measure drift with coverage heatmaps."
+  },
+  {
+   "id": 2,
+   "source": "eval maintenance",
+   "relation": "uses",
+   "target": "semantic-distance checks",
+   "verdict": "supported",
+   "reason": "Quote says measure drift with semantic-distance checks."
+  },
+  {
+   "id": 3,
+   "source": "benchmark saturation",
+   "relation": "part_of",
+   "target": "decay",
+   "verdict": "supported",
+   "reason": "Benchmark saturation is listed as a failure mode of decay."
+  },
+  {
+   "id": 4,
+   "source": "production-eval semantic distance",
+   "relation": "measured_by",
+   "target": "centroid distance",
+   "verdict": "supported",
+   "reason": "Quote measures production-eval semantic distance via centroid distance."
+  },
+  {
+   "id": 5,
+   "source": "statistical drift tests",
+   "relation": "uses",
+   "target": "Kolmogorov-Smirnov",
+   "verdict": "supported",
+   "reason": "Quote names Kolmogorov-Smirnov as a drift-test method."
+  },
+  {
+   "id": 6,
+   "source": "statistical drift tests",
+   "relation": "measured_by",
+   "target": "Population Stability Index",
+   "verdict": "wrong_type",
+   "reason": "PSI is a method used, not a measurement of the tests."
+  },
+  {
+   "id": 7,
+   "source": "quality drift",
+   "relation": "measured_by",
+   "target": "hallucination detection score",
+   "verdict": "supported",
+   "reason": "Hallucination detection score drop evidences quality drift."
+  },
+  {
+   "id": 8,
+   "source": "quality drift",
+   "relation": "contrasts_with",
+   "target": "infrastructure monitoring",
+   "verdict": "supported",
+   "reason": "Quote sets quality drift against infrastructure monitoring."
+  },
+  {
+   "id": 9,
+   "source": "LLM-as-judge",
+   "relation": "uses",
+   "target": "static cases",
+   "verdict": "supported",
+   "reason": "Quote says relying on LLM-as-judge on static cases."
+  }
+ ]
+}

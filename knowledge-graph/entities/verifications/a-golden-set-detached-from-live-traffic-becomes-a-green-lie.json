@@ -1,0 +1,46 @@
+{
+ "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1003,
+ "completion_tokens": 657,
+ "reasoning_tokens": 489,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.9,
+ "completion_tokens_all": 657,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "coverage statement",
+   "relation": "improves_on",
+   "target": "per-case agreement number",
+   "verdict": "supported",
+   "reason": "Quote says coverage statement says more than any per-case agreement number."
+  },
+  {
+   "id": 1,
+   "source": "PSI",
+   "relation": "contrasts_with",
+   "target": "KS tests",
+   "verdict": "supported",
+   "reason": "PSI or KS tests are presented as alternatives on the same embeddings."
+  },
+  {
+   "id": 2,
+   "source": "binary rubrics",
+   "relation": "contrasts_with",
+   "target": "coverage statement",
+   "verdict": "supported",
+   "reason": "Binary rubrics hold a single case, contrasted with population-level coverage statement."
+  },
+  {
+   "id": 3,
+   "source": "Eval Set Decay",
+   "relation": "proposed_by",
+   "target": "TianPan.co",
+   "verdict": "supported",
+   "reason": "Title attributes Eval Set Decay to TianPan.co."
+  }
+ ]
+}

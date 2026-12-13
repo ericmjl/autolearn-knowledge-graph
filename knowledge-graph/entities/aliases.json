@@ -39510,6 +39510,122 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "green-lie": {
+   "name": "green lie",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-heatmap": {
+   "name": "coverage heatmap",
+   "type": "Concept",
+   "aliases": [
+    "coverage heatmaps"
+   ],
+   "status": "auto"
+  },
+  "coverage-statement": {
+   "name": "coverage statement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-case-agreement-number": {
+   "name": "per-case agreement number",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-set-decay": {
+   "name": "Eval Set Decay",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "real-traffic": {
+   "name": "real traffic",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-maintenance": {
+   "name": "eval maintenance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-distance-checks": {
+   "name": "semantic-distance checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "decay": {
+   "name": "decay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "infrastructure-monitoring": {
+   "name": "infrastructure monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-eval-semantic-distance": {
+   "name": "production-eval semantic distance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "statistical-drift-tests": {
+   "name": "statistical drift tests",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kolmogorov-smirnov": {
+   "name": "Kolmogorov-Smirnov",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "population-stability-index": {
+   "name": "Population Stability Index",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "centroid-distance": {
+   "name": "centroid distance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hallucination-detection-score": {
+   "name": "hallucination detection score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-cases": {
+   "name": "static cases",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "b-test-metrics": {
+   "name": "A/B test metrics",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-coverage": {
+   "name": "eval coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -57925,6 +58041,56 @@
    "string": 0.769,
    "cosine": 0.608,
    "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "real traffic",
+   "b": "live traffic",
+   "b_id": "live-traffic",
+   "string": 0.75,
+   "cosine": 0.84,
+   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic-distance checks",
+   "b": "semantic checks",
+   "b_id": "semantic-checks",
+   "string": 0.757,
+   "cosine": 0.892,
+   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "statistical drift tests",
+   "b": "statistical distribution tests",
+   "b_id": "statistical-distribution-tests",
+   "string": 0.824,
+   "cosine": 0.825,
+   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Kolmogorov-Smirnov",
+   "b": "Kolmogorov-Smirnov test",
+   "b_id": "kolmogorov-smirnov-test",
+   "string": 0.878,
+   "cosine": 0.904,
+   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Population Stability Index",
+   "b": "Agent Stability Index",
+   "b_id": "agent-stability-index",
+   "string": 0.766,
+   "cosine": 0.81,
+   "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,225 @@
+{
+ "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "4cdc2f1a2d506db4",
+ "extracted_at": "2026-12-13T10:29:27-05:00",
+ "seconds": 553.9,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9349,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Eval Set Decay",
+   "type": "Concept",
+   "quote": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It"
+  },
+  {
+   "name": "TianPan.co",
+   "type": "Organization",
+   "quote": "Notes on: Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co"
+  },
+  {
+   "name": "eval set",
+   "type": "Concept",
+   "quote": "an eval set is a frozen snapshot of the user distribution at the moment it is built"
+  },
+  {
+   "name": "real traffic",
+   "type": "Concept",
+   "quote": "real traffic diverges from it in a directional, accelerating way"
+  },
+  {
+   "name": "eval maintenance",
+   "type": "Method",
+   "quote": "treat eval maintenance as an ongoing engineering function"
+  },
+  {
+   "name": "coverage heatmaps",
+   "type": "Method",
+   "quote": "measure drift with coverage heatmaps and semantic-distance checks"
+  },
+  {
+   "name": "semantic-distance checks",
+   "type": "Method",
+   "quote": "measure drift with coverage heatmaps and semantic-distance checks"
+  },
+  {
+   "name": "drift",
+   "type": "Concept",
+   "quote": "measure drift with coverage heatmaps and semantic-distance checks"
+  },
+  {
+   "name": "decay",
+   "type": "Concept",
+   "quote": "Decay is directional and accelerating, producing three failure modes."
+  },
+  {
+   "name": "benchmark saturation",
+   "type": "Concept",
+   "quote": "benchmark saturation without capability gain, including scores climbing toward 98-99% while real performance plateaus or falls."
+  },
+  {
+   "name": "quality drift",
+   "type": "Concept",
+   "quote": "Quality drift is invisible to infrastructure monitoring."
+  },
+  {
+   "name": "infrastructure monitoring",
+   "type": "Concept",
+   "quote": "Quality drift is invisible to infrastructure monitoring."
+  },
+  {
+   "name": "production-eval semantic distance",
+   "type": "Method",
+   "quote": "Production-eval semantic distance is the early-warning signal."
+  },
+  {
+   "name": "statistical drift tests",
+   "type": "Method",
+   "quote": "Statistical drift tests catch actionable drift."
+  },
+  {
+   "name": "Kolmogorov-Smirnov",
+   "type": "Method",
+   "quote": "Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis; PSI above roughly 0.2 warrants investigation."
+  },
+  {
+   "name": "Population Stability Index",
+   "type": "Metric",
+   "quote": "Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis; PSI above roughly 0.2 warrants investigation."
+  },
+  {
+   "name": "centroid distance",
+   "type": "Metric",
+   "quote": "Embed a sample of recent production queries and eval cases in the same space and measure centroid distance and overlap; a weekly check can automate this."
+  },
+  {
+   "name": "hallucination detection score",
+   "type": "Metric",
+   "quote": "A customer support bot with 99.2% uptime and healthy latency can see its hallucination detection score drop from 94% to 82% over a quarter with no alerts firing."
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "relying solely on LLM-as-judge on static cases"
+  },
+  {
+   "name": "static cases",
+   "type": "Dataset",
+   "quote": "relying solely on LLM-as-judge on static cases"
+  },
+  {
+   "name": "A/B test metrics",
+   "type": "Metric",
+   "quote": "trusting A/B test metrics as a proxy for eval coverage"
+  },
+  {
+   "name": "eval coverage",
+   "type": "Concept",
+   "quote": "trusting A/B test metrics as a proxy for eval coverage"
+  }
+ ],
+ "relations": [
+  {
+   "source": "eval set",
+   "relation": "contrasts_with",
+   "target": "real traffic",
+   "quote": "an eval set is a frozen snapshot of the user distribution at the moment it is built, and that real traffic diverges from it in a directional, accelerating way",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts frozen eval set with diverging real traffic."
+  },
+  {
+   "source": "eval maintenance",
+   "relation": "uses",
+   "target": "coverage heatmaps",
+   "quote": "treat eval maintenance as an ongoing engineering function: continuously sample live traffic, measure drift with coverage heatmaps and semantic-distance checks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says measure drift with coverage heatmaps.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "eval maintenance",
+   "relation": "uses",
+   "target": "semantic-distance checks",
+   "quote": "treat eval maintenance as an ongoing engineering function: continuously sample live traffic, measure drift with coverage heatmaps and semantic-distance checks",
+   "verifier": "supported",
+   "verifier_reason": "Quote says measure drift with semantic-distance checks.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "benchmark saturation",
+   "relation": "part_of",
+   "target": "decay",
+   "quote": "Decay is directional and accelerating, producing three failure modes. Misleading green metrics, invisible failure-class emergence, and benchmark saturation without capability gain, including scores climbing toward 98-99% while real performance plateaus or falls.",
+   "verifier": "supported",
+   "verifier_reason": "Benchmark saturation is listed as a failure mode of decay."
+  },
+  {
+   "source": "production-eval semantic distance",
+   "relation": "measured_by",
+   "target": "centroid distance",
+   "quote": "Production-eval semantic distance is the early-warning signal. Embed a sample of recent production queries and eval cases in the same space and measure centroid distance and overlap; a weekly check can automate this.",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures production-eval semantic distance via centroid distance."
+  },
+  {
+   "source": "statistical drift tests",
+   "relation": "uses",
+   "target": "Kolmogorov-Smirnov",
+   "quote": "Statistical drift tests catch actionable drift. Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis; PSI above roughly 0.2 warrants investigation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote names Kolmogorov-Smirnov as a drift-test method.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "quality drift",
+   "relation": "measured_by",
+   "target": "hallucination detection score",
+   "quote": "Quality drift is invisible to infrastructure monitoring. A customer support bot with 99.2% uptime and healthy latency can see its hallucination detection score drop from 94% to 82% over a quarter with no alerts firing.",
+   "verifier": "supported",
+   "verifier_reason": "Hallucination detection score drop evidences quality drift."
+  },
+  {
+   "source": "quality drift",
+   "relation": "contrasts_with",
+   "target": "infrastructure monitoring",
+   "quote": "Quality drift is invisible to infrastructure monitoring.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets quality drift against infrastructure monitoring."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "uses",
+   "target": "static cases",
+   "quote": "relying solely on LLM-as-judge on static cases",
+   "verifier": "supported",
+   "verifier_reason": "Quote says relying on LLM-as-judge on static cases.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "statistical drift tests",
+   "relation": "measured_by",
+   "target": "Population Stability Index",
+   "quote": "Statistical drift tests catch actionable drift. Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis; PSI above roughly 0.2 warrants investigation.",
+   "verifier": "wrong_type",
+   "verifier_reason": "PSI is a method used, not a measurement of the tests."
+  }
+ ]
+}

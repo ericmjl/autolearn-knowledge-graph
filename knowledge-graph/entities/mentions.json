@@ -990,6 +990,114 @@
   "how": "alias"
  },
  {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "A golden set detached from live traffic becomes a green lie.",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "eval set",
+  "type": "Concept",
+  "quote": "an eval set is a frozen snapshot of the user distribution at the moment it is built",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "green lie",
+  "type": "Concept",
+  "quote": "A golden set detached from live traffic becomes a green lie.",
+  "id": "green-lie",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "binary rubrics",
+  "type": "Method",
+  "quote": "reviewed expected outputs under binary rubrics",
+  "id": "binary-rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "coverage heatmap",
+  "type": "Concept",
+  "quote": "Run the coverage heatmap and the PSI check weekly",
+  "id": "coverage-heatmap",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "PSI",
+  "type": "Metric",
+  "quote": "Run the coverage heatmap and the PSI check weekly",
+  "id": "psi",
+  "how": "alias"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "KS tests",
+  "type": "Method",
+  "quote": "PSI or KS tests on the same embeddings turn the measurement into an alert above roughly 0.2",
+  "id": "ks-tests",
+  "how": "alias"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "coverage statement",
+  "type": "Concept",
+  "quote": "The gate is a coverage statement: a pass rate bound to a frozen baseline, published with its coverage heatmap and eval version, says more than any per-case agreement number.",
+  "id": "coverage-statement",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "per-case agreement number",
+  "type": "Metric",
+  "quote": "The gate is a coverage statement: a pass rate bound to a frozen baseline, published with its coverage heatmap and eval version, says more than any per-case agreement number.",
+  "id": "per-case-agreement-number",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "benchmark saturation",
+  "type": "Concept",
+  "quote": "misleading green metrics, invisible failure classes, and benchmark saturation",
+  "id": "benchmark-saturation",
+  "how": "alias"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "Eval Set Decay",
+  "type": "Paper",
+  "quote": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+  "id": "eval-set-decay",
+  "how": "new"
+ },
+ {
+  "note": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+  "kind": "evergreen",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
   "note": "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
   "kind": "evergreen",
   "surface": "Golden set",
@@ -5433,7 +5541,7 @@
   "type": "Concept",
   "quote": "An agentic judge earns trust through held-out reviewed records, not through the verdict it returns.",
   "id": "held-out-reviewed-records",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -5478,7 +5586,7 @@
   "type": "Metric",
   "quote": "a judge that flags 15 of 20 false success claims shows 75% end-to-end failure recall",
   "id": "end-to-end-failure-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -5487,7 +5595,7 @@
   "type": "Concept",
   "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
   "id": "held-out-reviewed-examples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -5496,7 +5604,7 @@
   "type": "Metric",
   "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
   "id": "missed-failure-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -5505,7 +5613,7 @@
   "type": "Concept",
   "quote": "validate on held-out reviewed examples with missed-failure recall and adversarial copies",
   "id": "adversarial-copies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -5523,7 +5631,7 @@
   "type": "Method",
   "quote": "instrument the reasoning trace, force independent error resolution under observation",
   "id": "independent-error-resolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -5532,7 +5640,7 @@
   "type": "Concept",
   "quote": "decompose debugging into checkable sub-criteria",
   "id": "debugging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -5541,7 +5649,7 @@
   "type": "Concept",
   "quote": "decompose debugging into checkable sub-criteria",
   "id": "checkable-sub-criteria",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -25827,7 +25935,7 @@
   "type": "Method",
   "quote": "An LLM judge evaluates evidence that is handed to it up front; an agent judge decides what to inspect, calls tools to find the records, and returns a labeled verdict with an explanation.",
   "id": "agent-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
@@ -25845,7 +25953,7 @@
   "type": "Concept",
   "quote": "Mingchen Zhuge and colleagues introduced the framework in October 2024 (ICML 2025) and evaluated coding agents on DevAI, a benchmark of 55 development tasks and 365 requirements",
   "id": "coding-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
@@ -25854,7 +25962,7 @@
   "type": "Dataset",
   "quote": "evaluated coding agents on DevAI, a benchmark of 55 development tasks and 365 requirements",
   "id": "devai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation",
@@ -25872,7 +25980,7 @@
   "type": "Concept",
   "quote": "produced evaluations comparable to the human evaluation baseline",
   "id": "human-evaluation-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved",
@@ -41065,6 +41173,204 @@
   "quote": "go back into the calibration set",
   "id": "calibration-set",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "Eval Set Decay",
+  "type": "Concept",
+  "quote": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It",
+  "id": "eval-set-decay",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "TianPan.co",
+  "type": "Organization",
+  "quote": "Notes on: Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+  "id": "tianpan.co",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "eval set",
+  "type": "Concept",
+  "quote": "an eval set is a frozen snapshot of the user distribution at the moment it is built",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "real traffic",
+  "type": "Concept",
+  "quote": "real traffic diverges from it in a directional, accelerating way",
+  "id": "real-traffic",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "eval maintenance",
+  "type": "Method",
+  "quote": "treat eval maintenance as an ongoing engineering function",
+  "id": "eval-maintenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "coverage heatmaps",
+  "type": "Method",
+  "quote": "measure drift with coverage heatmaps and semantic-distance checks",
+  "id": "coverage-heatmap",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "semantic-distance checks",
+  "type": "Method",
+  "quote": "measure drift with coverage heatmaps and semantic-distance checks",
+  "id": "semantic-distance-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "drift",
+  "type": "Concept",
+  "quote": "measure drift with coverage heatmaps and semantic-distance checks",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "decay",
+  "type": "Concept",
+  "quote": "Decay is directional and accelerating, producing three failure modes.",
+  "id": "decay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "benchmark saturation",
+  "type": "Concept",
+  "quote": "benchmark saturation without capability gain, including scores climbing toward 98-99% while real performance plateaus or falls.",
+  "id": "benchmark-saturation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "quality drift",
+  "type": "Concept",
+  "quote": "Quality drift is invisible to infrastructure monitoring.",
+  "id": "quality-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "infrastructure monitoring",
+  "type": "Concept",
+  "quote": "Quality drift is invisible to infrastructure monitoring.",
+  "id": "infrastructure-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "production-eval semantic distance",
+  "type": "Method",
+  "quote": "Production-eval semantic distance is the early-warning signal.",
+  "id": "production-eval-semantic-distance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "statistical drift tests",
+  "type": "Method",
+  "quote": "Statistical drift tests catch actionable drift.",
+  "id": "statistical-drift-tests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "Kolmogorov-Smirnov",
+  "type": "Method",
+  "quote": "Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis; PSI above roughly 0.2 warrants investigation.",
+  "id": "kolmogorov-smirnov",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "Population Stability Index",
+  "type": "Metric",
+  "quote": "Kolmogorov-Smirnov or Population Stability Index on embedded query distributions on a rolling basis; PSI above roughly 0.2 warrants investigation.",
+  "id": "population-stability-index",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "centroid distance",
+  "type": "Metric",
+  "quote": "Embed a sample of recent production queries and eval cases in the same space and measure centroid distance and overlap; a weekly check can automate this.",
+  "id": "centroid-distance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "hallucination detection score",
+  "type": "Metric",
+  "quote": "A customer support bot with 99.2% uptime and healthy latency can see its hallucination detection score drop from 94% to 82% over a quarter with no alerts firing.",
+  "id": "hallucination-detection-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "relying solely on LLM-as-judge on static cases",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "static cases",
+  "type": "Dataset",
+  "quote": "relying solely on LLM-as-judge on static cases",
+  "id": "static-cases",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "A/B test metrics",
+  "type": "Metric",
+  "quote": "trusting A/B test metrics as a proxy for eval coverage",
+  "id": "b-test-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+  "kind": "source-note",
+  "surface": "eval coverage",
+  "type": "Concept",
+  "quote": "trusting A/B test metrics as a proxy for eval coverage",
+  "id": "eval-coverage",
+  "how": "new"
  },
  {
   "note": "notes-on-eval-set-drift-how-to-know-when-your-golden-set-went-stale",
