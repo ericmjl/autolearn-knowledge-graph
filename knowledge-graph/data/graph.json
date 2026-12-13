@@ -28347,6 +28347,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-golden-set-detached-from-live-traffic-becomes-a-green-lie.md"
+    },
+    {
+      "id": "raw-milestone-based-agent-evaluation-snorkel-research",
+      "type": "RawArticle",
+      "label": "Milestone-Based Agent Evaluation | Snorkel Research",
+      "title": "Milestone-Based Agent Evaluation | Snorkel Research",
+      "url": "https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/",
+      "hash_sha256": "ee64b144c4c02b02",
+      "fetched_at": "2026-12-13T16:04:44Z",
+      "fetch_status": "ok",
+      "domain": "snorkel.ai",
+      "path": "raw/milestone-based-agent-evaluation-snorkel-research.md",
+      "created_at": "2026-12-13T16:21:15Z"
+    },
+    {
+      "id": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+      "type": "SourceNote",
+      "label": "Notes on: Milestone-Based Agent Evaluation | Snorkel Research",
+      "title": "Notes on: Milestone-Based Agent Evaluation | Snorkel Research",
+      "raw": "milestone-based-agent-evaluation-snorkel-research",
+      "url": "https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/",
+      "created_at": "2026-12-13T16:05:26Z",
+      "updated_at": "2026-12-13T16:05:26Z",
+      "path": "source-notes/notes-on-milestone-based-agent-evaluation-snorkel-research.md"
+    },
+    {
+      "id": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+      "type": "EvergreenNote",
+      "label": "Milestone credit must supplement binary task-success for long-horizon evals",
+      "title": "Milestone credit must supplement binary task-success for long-horizon evals",
+      "slug": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+      "inputs": [
+        "notes-on-milestone-based-agent-evaluation-snorkel-research",
+        "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket",
+        "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+      ],
+      "provenance_urls": [
+        "https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/",
+        "https://arxiv.org/html/2603.29231v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-13T16:17:31Z",
+      "updated_at": "2026-12-13T16:17:31Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals.md"
     }
   ],
   "edges": [
@@ -42668,6 +42718,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "eval-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
+      "target": "stability-index",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44126,6 +44253,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
       "target": "raw-meta-harness-end-to-end-optimization-of-model-harnesses"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+      "target": "raw-milestone-based-agent-evaluation-snorkel-research"
     },
     {
       "type": "SUMMARIZES",
@@ -49246,6 +49378,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+      "target": "notes-on-milestone-based-agent-evaluation-snorkel-research"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+      "target": "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+      "target": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "model-routing-pays-only-when-the-price-gap-covers-the-judge-tax",
       "target": "notes-on-how-many-of-your-agent-s-calls-actually-need-a-frontier-model"
     },
@@ -52187,78 +52334,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-drift-quantifying-behavioral-degradation-in-multi-agent-llm-systems-over-extended",
-      "target": "stability-index",
+      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+      "target": "agent-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
-      "target": "stability-index",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-closing-the-loop-production-drift-detection-for-llm-evals",
-      "target": "stability-index",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
-      "target": "stability-index",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
-      "target": "eval-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
-      "target": "stability-index",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-github-agent-morrow-compression-monitor-three-instrument-toolkit-for-detecting-silent",
-      "target": "stability-index",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-multi-agent-graphs-still-drift-so-stability-needs-instrumentation",
-      "target": "stability-index",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "psi-trips-and-a-weekly-shadow-eval-keep-a-stale-gate-honest",
-      "target": "stability-index",
+      "source": "notes-on-milestone-based-agent-evaluation-snorkel-research",
+      "target": "long-horizon-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

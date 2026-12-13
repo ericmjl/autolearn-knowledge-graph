@@ -224,6 +224,7 @@
 - [[notes-on-measuring-beyond-accuracy-saturation|Measuring Beyond Accuracy Saturation]]
 - [[notes-on-agent-as-a-judge-a-practical-guide-to-agentic-evaluation|Agent-as-a-Judge: A practical guide to agentic evaluation]]
 - [[notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it|Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co]]
+- [[notes-on-milestone-based-agent-evaluation-snorkel-research|Milestone-Based Agent Evaluation | Snorkel Research]]
 
 ## Notes
 
@@ -469,6 +470,7 @@
 - [[a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes|A saturated benchmark stays live when re-instrumented along non-accuracy axes]]
 - [[an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict|An agentic judge earns trust through held-out reviewed records, not its own verdict]]
 - [[a-golden-set-detached-from-live-traffic-becomes-a-green-lie|A golden set detached from live traffic becomes a green lie]]
+- [[milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals|Milestone credit must supplement binary task-success for long-horizon evals]]
 
 ## Open questions
 
