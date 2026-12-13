@@ -685,6 +685,13 @@
   "publication": "Inquiring Lines",
   "date": "2026-09-26"
  },
+ "can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question": {
+  "title": "Can debugging skills be validated if AI training degraded them first? · research question answered from AI papers",
+  "url": "https://inquiringlines.com/inquiring-lines/can-debugging-skills-be-validated-if-ai-training-degraded-them-first/",
+  "authors": "Adrian Chan",
+  "publication": "Inquiring Lines",
+  "date": "2026-09-26"
+ },
  "can-we-trust-llm-judges-a-study-of-capability-dependent-biases-and-multi-judge-ensemble": {
   "title": "Can We Trust LLM Judges: A Study of Capability-Dependent Biases and Multi-Judge Ensemble for Bias Calibration",
   "url": "https://arxiv.org/html/2609.12002v1",
