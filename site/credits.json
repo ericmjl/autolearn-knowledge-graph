@@ -895,6 +895,13 @@
   "publication": "MORVS",
   "date": "2025-04-17"
  },
+ "debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection": {
+  "title": "Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection",
+  "url": "https://arxiv.org/html/2604.19005",
+  "authors": "Yixuan Tang",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "debugging-flaky-llm-as-a-judge-scores-in-ci": {
   "title": "Debugging Flaky LLM-as-a-Judge Scores in CI",
   "url": "https://qabattle.com/blog/debugging-flaky-llm-judge-scores-ci",
