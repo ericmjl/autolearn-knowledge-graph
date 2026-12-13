@@ -1112,6 +1112,13 @@
   "publication": "Traversaal.ai",
   "date": "2026-08-17"
  },
+ "eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it": {
+  "title": "Eval Set Decay: Why Your Benchmark Becomes Misleading Six Months After You Build It - TianPan.co",
+  "url": "https://tianpan.co/blog/2026/04/19/eval-set-decay-benchmark-drift",
+  "authors": "Tian Pan",
+  "publication": "Tianpan_Co",
+  "date": "2026-04-19"
+ },
  "eval-set-drift-how-to-know-when-your-golden-set-went-stale": {
   "title": "Eval Set Drift: How to Know When Your Golden Set Went Stale",
   "url": "https://dev.to/gabrielanhaia/eval-set-drift-how-to-know-when-your-golden-set-went-stale-p8m",
