@@ -133,6 +133,7 @@
 - [[notes-on-ai-agent-silent-failures-in-production|AI Agent Silent Failures in Production]]
 - [[notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles|Do Coding Agents Make Developers Faster? The Trials | MetaRoles]]
 - [[notes-on-the-scaffold-effect-in-coding-agents-harness-choice-as-a-hidden-variable-in-coding-agent|The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation]]
+- [[notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems|PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems]]
 
 ## Notes
 
@@ -259,6 +260,7 @@
 - [[harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models|Harness choice leaves a failure fingerprint that replicates across models]]
 - [[latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary|Latent reasoning removes the readable trace; controls move to the action boundary]]
 - [[calibrated-simulator-drift-keeps-pass-rate-movement-attributable|Calibrated simulator drift keeps pass-rate movement attributable]]
+- [[judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar|Judge maintenance is a closed-loop control problem, not a calendar]]
 
 ## Open questions
 

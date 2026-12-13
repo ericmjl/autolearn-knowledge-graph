@@ -27760,6 +27760,65 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy.md"
+    },
+    {
+      "id": "raw-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+      "type": "RawArticle",
+      "label": "PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems",
+      "title": "PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems",
+      "url": "https://arxiv.org/html/2611.07123",
+      "hash_sha256": "a5c4f83dfde908b1",
+      "fetched_at": "2026-12-13T05:06:52Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems.md",
+      "created_at": "2026-12-13T05:28:13Z"
+    },
+    {
+      "id": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+      "type": "SourceNote",
+      "label": "Notes on: PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems",
+      "title": "Notes on: PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems",
+      "raw": "promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+      "url": "https://arxiv.org/html/2611.07123",
+      "created_at": "2026-12-13T05:13:16Z",
+      "updated_at": "2026-12-13T05:13:16Z",
+      "path": "source-notes/notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems.md"
+    },
+    {
+      "id": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+      "type": "EvergreenNote",
+      "label": "Judge maintenance is a closed-loop control problem, not a calendar",
+      "title": "Judge maintenance is a closed-loop control problem, not a calendar",
+      "slug": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+      "inputs": [
+        "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+        "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2611.07123",
+        "https://www.opentrain.ai/blog/llm-judge-reliability/",
+        "https://wandb.ai/site/articles/evaluating-llms-in-production/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://scorable.ai/post/analyzing-ai-model-behavior-in-production"
+      ],
+      "created_at": "2026-12-13T05:24:48Z",
+      "updated_at": "2026-12-13T05:24:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar.md"
     }
   ],
   "edges": [
@@ -41815,6 +41874,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "target": "agent-reasoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -43473,6 +43567,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-probes-in-production",
       "target": "raw-probes-in-production"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
+      "target": "raw-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems"
     },
     {
       "type": "SUMMARIZES",
@@ -47887,6 +47986,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+      "target": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-maintenance-is-a-closed-loop-control-problem-not-a-calendar",
+      "target": "judge-calibration-re-baselines-on-judge-change-task-mix-shift-or-slice-failure"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judge-re-validation-runs-on-change-events-not-on-a-calendar",
       "target": "notes-on-llm-as-a-judge-consistency-is-not-validity"
     },
@@ -51161,41 +51270,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
-      "target": "agent-reasoning",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
