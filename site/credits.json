@@ -377,6 +377,13 @@
   "publication": "arXiv",
   "date": "2024-07-01"
  },
+ "ai-engineering-evals-regression-gates-in-ci": {
+  "title": "AI Engineering Evals: Regression Gates in CI",
+  "url": "https://www.kunalganglani.com/blog/ai-engineering-evals-gates",
+  "authors": "Kunal Ganglani",
+  "publication": "Kunal Ganglani",
+  "date": "2026-08-10"
+ },
  "ai-evaluation-drift": {
   "title": "AI Evaluation Drift",
   "url": "https://www.systemdesigner.net/genai/ai-evaluation-drift",
