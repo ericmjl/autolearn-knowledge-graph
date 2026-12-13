@@ -909,6 +909,13 @@
   "publication": "ketankhairnar.com",
   "date": "2015-03-04"
  },
+ "counting-the-prompt-the-model-actually-saw": {
+  "title": "Counting the Prompt the Model Actually Saw",
+  "url": "https://timetobuildbob.com/blog/counting-the-prompt-the-model-actually-saw/",
+  "authors": "Bob",
+  "publication": "TimeToBuildBob",
+  "date": "2026-10-01"
+ },
  "cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings": {
   "title": "Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings",
   "url": "https://jianyuh.github.io/security/llm/2026/08/15/Cracking-The-Vault-Encrypted-Reasoning-Extraction.html",
