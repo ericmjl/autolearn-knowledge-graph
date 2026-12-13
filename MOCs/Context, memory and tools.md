@@ -56,6 +56,7 @@
 - [[notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering|ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering]]
 - [[notes-on-ctxagent-self-controlled-context-management-of-llm-agents|CTXAgent Self-Controlled Context Management of LLM Agents]]
 - [[notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz|A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz]]
+- [[notes-on-counting-the-prompt-the-model-actually-saw|Counting the Prompt the Model Actually Saw]]
 
 ## Notes
 
@@ -102,6 +103,7 @@
 - [[clip-context-clears-the-habit-early-extraction-preserves-the-state|Clip-context clears the habit; early extraction preserves the state]]
 - [[on-a-long-window-compaction-moves-into-the-model|On a long window, compaction moves into the model]]
 - [[a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming|A static-catalog least-privilege gateway waits on the registry that is coming]]
+- [[a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it|A compaction trigger needs its measurement anchored to the conversation that produced it]]
 
 ## Open questions
 
