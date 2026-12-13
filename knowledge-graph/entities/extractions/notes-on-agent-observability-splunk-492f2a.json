@@ -1,0 +1,196 @@
+{
+ "note": "notes-on-agent-observability-splunk-492f2a",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "cbfd92df696debca",
+ "extracted_at": "2026-12-13T16:31:04-05:00",
+ "seconds": 843.0,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8651,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Agent Observability",
+   "type": "Concept",
+   "quote": "Notes on: Agent Observability | Splunk"
+  },
+  {
+   "name": "Splunk",
+   "type": "Organization",
+   "quote": "Notes on: Agent Observability | Splunk"
+  },
+  {
+   "name": "Eval-G1",
+   "type": "Tool",
+   "quote": "Evaluation runs on purpose-built small language models called Eval-G1 instead of frontier models"
+  },
+  {
+   "name": "frontier models",
+   "type": "Concept",
+   "quote": "purpose-built small language models called Eval-G1 instead of frontier models"
+  },
+  {
+   "name": "Tracing",
+   "type": "Method",
+   "quote": "Tracing maps each agent workflow from request to response, with latency and errors shown next to quality and security signals"
+  },
+  {
+   "name": "General-purpose monitoring",
+   "type": "Concept",
+   "quote": "General-purpose monitoring does not see an agent's reasoning, tool calls, or output quality"
+  },
+  {
+   "name": "runtime guardrails",
+   "type": "Concept",
+   "quote": "turns the evaluations into runtime guardrails that block or steer risky actions"
+  },
+  {
+   "name": "Splunk Agent Observability",
+   "type": "Tool",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so agents are reliable in production"
+  },
+  {
+   "name": "evaluation",
+   "type": "Concept",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails"
+  },
+  {
+   "name": "observability",
+   "type": "Concept",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails"
+  },
+  {
+   "name": "tokenomics",
+   "type": "Concept",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails"
+  },
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "turns the evaluations you trust into runtime guardrails"
+  },
+  {
+   "name": "hallucinations",
+   "type": "Concept",
+   "quote": "quality and safety issues like hallucinations and PII leakage are caught before they reach customers"
+  },
+  {
+   "name": "PII leakage",
+   "type": "Concept",
+   "quote": "quality and safety issues like hallucinations and PII leakage are caught before they reach customers"
+  },
+  {
+   "name": "quality",
+   "type": "Metric",
+   "quote": "it evaluates agent behavior against quality, safety, and security metrics"
+  },
+  {
+   "name": "safety",
+   "type": "Metric",
+   "quote": "it evaluates agent behavior against quality, safety, and security metrics"
+  },
+  {
+   "name": "security",
+   "type": "Metric",
+   "quote": "it evaluates agent behavior against quality, safety, and security metrics"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "frontier models",
+   "quote": "purpose-built small language models called Eval-G1 instead of frontier models, which makes full-coverage scoring economically viable",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Eval-G1 \"instead of frontier models\" as alternatives."
+  },
+  {
+   "source": "evaluation",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "quote": "Evaluation and guardrails run on purpose-built small language models called Eval-G1 instead of frontier models",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evaluation runs on Eval-G1.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "guardrails",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "quote": "Evaluation and guardrails run on purpose-built small language models called Eval-G1 instead of frontier models",
+   "verifier": "supported",
+   "verifier_reason": "Quote says guardrails run on Eval-G1.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "evaluation",
+   "relation": "part_of",
+   "target": "Splunk Agent Observability",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists evaluation as brought together by Splunk Agent Observability."
+  },
+  {
+   "source": "observability",
+   "relation": "part_of",
+   "target": "Splunk Agent Observability",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists observability as brought together by Splunk Agent Observability."
+  },
+  {
+   "source": "tokenomics",
+   "relation": "part_of",
+   "target": "Splunk Agent Observability",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists tokenomics as brought together by Splunk Agent Observability."
+  },
+  {
+   "source": "guardrails",
+   "relation": "part_of",
+   "target": "Splunk Agent Observability",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists guardrails as brought together by Splunk Agent Observability."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 19,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Splunk Agent Observability",
+   "relation": "measured_by",
+   "target": "quality",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so agents are reliable in production: it evaluates agent behavior against quality, safety, and security metrics",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says Splunk Agent Observability evaluates behavior against quality, not that it is measured by quality."
+  },
+  {
+   "source": "Splunk Agent Observability",
+   "relation": "measured_by",
+   "target": "safety",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so agents are reliable in production: it evaluates agent behavior against quality, safety, and security metrics",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says Splunk Agent Observability evaluates behavior against safety, not that it is measured by safety."
+  },
+  {
+   "source": "Splunk Agent Observability",
+   "relation": "measured_by",
+   "target": "security",
+   "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so agents are reliable in production: it evaluates agent behavior against quality, safety, and security metrics",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says Splunk Agent Observability evaluates behavior against security, not that it is measured by security."
+  }
+ ]
+}

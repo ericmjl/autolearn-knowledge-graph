@@ -5145,7 +5145,8 @@
    "type": "Tool",
    "aliases": [
     "Frontier judges",
-    "frontier judges"
+    "frontier judges",
+    "frontier-judge"
    ],
    "status": "auto"
   },
@@ -37933,7 +37934,9 @@
   "quality-system": {
    "name": "Quality system",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "quality"
+   ],
    "status": "auto"
   },
   "contamination-check": {
@@ -40038,6 +40041,54 @@
   },
   "regression-deltas": {
    "name": "regression deltas",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cohort-evals": {
+   "name": "Cohort evals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "change-triggered-review": {
+   "name": "change-triggered review",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "continuous-coverage": {
+   "name": "continuous coverage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-call-scoring-cost": {
+   "name": "per-call scoring cost",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cohort-scope": {
+   "name": "cohort scope",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pii-leakage": {
+   "name": "PII leakage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "safety": {
+   "name": "safety",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "security": {
+   "name": "security",
    "type": "Metric",
    "aliases": [],
    "status": "auto"
@@ -58706,6 +58757,46 @@
    "string": 0.769,
    "cosine": 0.726,
    "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "continuous coverage",
+   "b": "continuous refresh",
+   "b_id": "continuous-refresh",
+   "string": 0.757,
+   "cosine": 0.789,
+   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-call scoring cost",
+   "b": "Cost per call",
+   "b_id": "cost-per-call",
+   "string": 0.75,
+   "cosine": 0.863,
+   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PII leakage",
+   "b": "Leakage",
+   "b_id": "leakage",
+   "string": 0.778,
+   "cosine": 0.793,
+   "note": "notes-on-agent-observability-splunk-492f2a",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "security",
+   "b": "severity",
+   "b_id": "severity",
+   "string": 0.75,
+   "cosine": 0.724,
+   "note": "notes-on-agent-observability-splunk-492f2a",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

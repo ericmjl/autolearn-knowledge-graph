@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-agent-observability-splunk-492f2a",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1259,
+ "completion_tokens": 1008,
+ "reasoning_tokens": 593,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.8,
+ "completion_tokens_all": 1008,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "frontier models",
+   "verdict": "supported",
+   "reason": "Quote sets Eval-G1 \"instead of frontier models\" as alternatives."
+  },
+  {
+   "id": 1,
+   "source": "evaluation",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "verdict": "supported",
+   "reason": "Quote says evaluation runs on Eval-G1."
+  },
+  {
+   "id": 2,
+   "source": "guardrails",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "verdict": "supported",
+   "reason": "Quote says guardrails run on Eval-G1."
+  },
+  {
+   "id": 3,
+   "source": "evaluation",
+   "relation": "part_of",
+   "target": "Splunk Agent Observability",
+   "verdict": "supported",
+   "reason": "Quote lists evaluation as brought together by Splunk Agent Observability."
+  },
+  {
+   "id": 4,
+   "source": "observability",
+   "relation": "part_of",
+   "target": "Splunk Agent Observability",
+   "verdict": "supported",
+   "reason": "Quote lists observability as brought together by Splunk Agent Observability."
+  },
+  {
+   "id": 5,
+   "source": "tokenomics",
+   "relation": "part_of",
+   "target": "Splunk Agent Observability",
+   "verdict": "supported",
+   "reason": "Quote lists tokenomics as brought together by Splunk Agent Observability."
+  },
+  {
+   "id": 6,
+   "source": "guardrails",
+   "relation": "part_of",
+   "target": "Splunk Agent Observability",
+   "verdict": "supported",
+   "reason": "Quote lists guardrails as brought together by Splunk Agent Observability."
+  },
+  {
+   "id": 7,
+   "source": "Splunk Agent Observability",
+   "relation": "measured_by",
+   "target": "quality",
+   "verdict": "wrong_type",
+   "reason": "Quote says Splunk Agent Observability evaluates behavior against quality, not that it is measured by quality."
+  },
+  {
+   "id": 8,
+   "source": "Splunk Agent Observability",
+   "relation": "measured_by",
+   "target": "safety",
+   "verdict": "wrong_type",
+   "reason": "Quote says Splunk Agent Observability evaluates behavior against safety, not that it is measured by safety."
+  },
+  {
+   "id": 9,
+   "source": "Splunk Agent Observability",
+   "relation": "measured_by",
+   "target": "security",
+   "verdict": "wrong_type",
+   "reason": "Quote says Splunk Agent Observability evaluates behavior against security, not that it is measured by security."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ebafa97cb0c49a09",
+ "extracted_at": "2026-12-13T16:19:31-05:00",
+ "prompt_tokens": 1379,
+ "completion_tokens": 3173,
+ "reasoning_tokens": 2415,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 156.0,
+ "completion_tokens_all": 3173,
+ "entities": [
+  {
+   "name": "Cohort evals",
+   "type": "Concept",
+   "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough."
+  },
+  {
+   "name": "Eval-G1",
+   "type": "Tool",
+   "quote": "the Eval-G1 class of small models scores 100% of production traffic at a fraction of frontier-judge cost"
+  },
+  {
+   "name": "change-triggered review",
+   "type": "Concept",
+   "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough."
+  },
+  {
+   "name": "continuous coverage",
+   "type": "Concept",
+   "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough."
+  },
+  {
+   "name": "per-call scoring cost",
+   "type": "Metric",
+   "quote": "once per-call scoring cost drops low enough"
+  },
+  {
+   "name": "runtime guardrails",
+   "type": "Concept",
+   "quote": "the resulting evaluations become runtime guardrails that block or steer risky actions instead of flagging them after the fact."
+  },
+  {
+   "name": "cohort scope",
+   "type": "Concept",
+   "quote": "the cohort scope measures behavior across a cohort rather than a single function or structure"
+  },
+  {
+   "name": "frontier-judge",
+   "type": "Tool",
+   "quote": "at a fraction of frontier-judge cost"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Cohort evals",
+   "relation": "contrasts_with",
+   "target": "change-triggered review",
+   "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts cohort evals flipping away from change-triggered review."
+  },
+  {
+   "source": "Cohort evals",
+   "relation": "depends_on",
+   "target": "per-call scoring cost",
+   "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
+   "verifier": "supported",
+   "verifier_reason": "Cohort evals flip only once per-call scoring cost drops low enough."
+  },
+  {
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "frontier-judge",
+   "quote": "the Eval-G1 class of small models scores 100% of production traffic at a fraction of frontier-judge cost",
+   "verifier": "supported",
+   "verifier_reason": "Eval-G1 scores 100% traffic at a fraction of frontier-judge cost."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "cohort scope",
+    "relation": "contrasts_with",
+    "target": "continuous coverage",
+    "quote": "the cohort scope measures behavior across a cohort rather than a single function or structure"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "cohort scope",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "quote": "the Eval-G1 class of small models scores 100% of production traffic at a fraction of frontier-judge cost, so the cohort scope runs on every interaction rather than a sample.",
+   "verifier": "co_mention",
+   "verifier_reason": "Eval-G1 scores traffic; cohort scope runs every interaction, but use is not explicit."
+  }
+ ]
+}

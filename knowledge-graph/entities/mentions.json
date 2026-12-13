@@ -9414,6 +9414,78 @@
   "how": "alias"
  },
  {
+  "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "Cohort evals",
+  "type": "Concept",
+  "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
+  "id": "cohort-evals",
+  "how": "new"
+ },
+ {
+  "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "Eval-G1",
+  "type": "Tool",
+  "quote": "the Eval-G1 class of small models scores 100% of production traffic at a fraction of frontier-judge cost",
+  "id": "eval-g1",
+  "how": "alias"
+ },
+ {
+  "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "change-triggered review",
+  "type": "Concept",
+  "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
+  "id": "change-triggered-review",
+  "how": "new"
+ },
+ {
+  "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "continuous coverage",
+  "type": "Concept",
+  "quote": "Cohort evals flip from change-triggered review to continuous coverage once per-call scoring cost drops low enough.",
+  "id": "continuous-coverage",
+  "how": "new"
+ },
+ {
+  "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "per-call scoring cost",
+  "type": "Metric",
+  "quote": "once per-call scoring cost drops low enough",
+  "id": "per-call-scoring-cost",
+  "how": "new"
+ },
+ {
+  "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "runtime guardrails",
+  "type": "Concept",
+  "quote": "the resulting evaluations become runtime guardrails that block or steer risky actions instead of flagging them after the fact.",
+  "id": "runtime-guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "cohort scope",
+  "type": "Concept",
+  "quote": "the cohort scope measures behavior across a cohort rather than a single function or structure",
+  "id": "cohort-scope",
+  "how": "new"
+ },
+ {
+  "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+  "kind": "evergreen",
+  "surface": "frontier-judge",
+  "type": "Tool",
+  "quote": "at a fraction of frontier-judge cost",
+  "id": "frontier-judge",
+  "how": "alias"
+ },
+ {
   "note": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
   "kind": "evergreen",
   "surface": "Agent Context Compaction Cost",
@@ -27666,6 +27738,159 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "Agent Observability",
+  "type": "Concept",
+  "quote": "Notes on: Agent Observability | Splunk",
+  "id": "agent-observability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "Splunk",
+  "type": "Organization",
+  "quote": "Notes on: Agent Observability | Splunk",
+  "id": "splunk",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "Eval-G1",
+  "type": "Tool",
+  "quote": "Evaluation runs on purpose-built small language models called Eval-G1 instead of frontier models",
+  "id": "eval-g1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "frontier models",
+  "type": "Concept",
+  "quote": "purpose-built small language models called Eval-G1 instead of frontier models",
+  "id": "frontier-models",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "Tracing",
+  "type": "Method",
+  "quote": "Tracing maps each agent workflow from request to response, with latency and errors shown next to quality and security signals",
+  "id": "tracing",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "General-purpose monitoring",
+  "type": "Concept",
+  "quote": "General-purpose monitoring does not see an agent's reasoning, tool calls, or output quality",
+  "id": "general-purpose-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "runtime guardrails",
+  "type": "Concept",
+  "quote": "turns the evaluations into runtime guardrails that block or steer risky actions",
+  "id": "runtime-guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "Splunk Agent Observability",
+  "type": "Tool",
+  "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails so agents are reliable in production",
+  "id": "splunk-agent-observability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "evaluation",
+  "type": "Concept",
+  "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails",
+  "id": "evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "observability",
+  "type": "Concept",
+  "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails",
+  "id": "observability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "tokenomics",
+  "type": "Concept",
+  "quote": "Splunk Agent Observability brings together evaluation, observability, tokenomics, and guardrails",
+  "id": "tokenomics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "guardrails",
+  "type": "Concept",
+  "quote": "turns the evaluations you trust into runtime guardrails",
+  "id": "guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "hallucinations",
+  "type": "Concept",
+  "quote": "quality and safety issues like hallucinations and PII leakage are caught before they reach customers",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "PII leakage",
+  "type": "Concept",
+  "quote": "quality and safety issues like hallucinations and PII leakage are caught before they reach customers",
+  "id": "pii-leakage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "quality",
+  "type": "Metric",
+  "quote": "it evaluates agent behavior against quality, safety, and security metrics",
+  "id": "quality-system",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "safety",
+  "type": "Metric",
+  "quote": "it evaluates agent behavior against quality, safety, and security metrics",
+  "id": "safety",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-492f2a",
+  "kind": "source-note",
+  "surface": "security",
+  "type": "Metric",
+  "quote": "it evaluates agent behavior against quality, safety, and security metrics",
+  "id": "security",
+  "how": "new"
+ },
+ {
   "note": "notes-on-agent-observability-splunk-ca1da2",
   "kind": "source-note",
   "surface": "Splunk",
@@ -30507,7 +30732,7 @@
   "type": "Method",
   "quote": "A PR gate must finish in under 10 minutes with 200-500 examples",
   "id": "pr-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
@@ -30525,7 +30750,7 @@
   "type": "Tool",
   "quote": "Have a kill switch that disables tool use",
   "id": "kill-switch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
@@ -30561,7 +30786,7 @@
   "type": "Method",
   "quote": "nightly suites run 2,000-10,000 with slice reports",
   "id": "nightly-suites",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ai-evaluation-drift",
@@ -94803,7 +95028,7 @@
   "type": "Method",
   "quote": "Wire the shadow-set governance loop into the same weekly-monthly-quarterly rhythm as the golden set",
   "id": "weekly-monthly-quarterly-rhythm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
@@ -94812,7 +95037,7 @@
   "type": "Concept",
   "quote": "Wire the shadow-set governance loop into the same weekly-monthly-quarterly rhythm as the golden set",
   "id": "shadow-set-governance-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
@@ -94839,7 +95064,7 @@
   "type": "Concept",
   "quote": "so the four signals route the weekly intake instead of the calendar alone",
   "id": "four-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
@@ -94848,7 +95073,7 @@
   "type": "Concept",
   "quote": "so the four signals route the weekly intake instead of the calendar alone",
   "id": "weekly-intake",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
@@ -94857,7 +95082,7 @@
   "type": "Metric",
   "quote": "The gold set stays stable for regression deltas",
   "id": "regression-deltas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",

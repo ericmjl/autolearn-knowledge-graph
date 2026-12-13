@@ -1,0 +1,46 @@
+{
+ "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1016,
+ "completion_tokens": 1139,
+ "reasoning_tokens": 958,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 63.3,
+ "completion_tokens_all": 1139,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Cohort evals",
+   "relation": "contrasts_with",
+   "target": "change-triggered review",
+   "verdict": "supported",
+   "reason": "Quote contrasts cohort evals flipping away from change-triggered review."
+  },
+  {
+   "id": 1,
+   "source": "Cohort evals",
+   "relation": "depends_on",
+   "target": "per-call scoring cost",
+   "verdict": "supported",
+   "reason": "Cohort evals flip only once per-call scoring cost drops low enough."
+  },
+  {
+   "id": 2,
+   "source": "cohort scope",
+   "relation": "uses",
+   "target": "Eval-G1",
+   "verdict": "co_mention",
+   "reason": "Eval-G1 scores traffic; cohort scope runs every interaction, but use is not explicit."
+  },
+  {
+   "id": 3,
+   "source": "Eval-G1",
+   "relation": "improves_on",
+   "target": "frontier-judge",
+   "verdict": "supported",
+   "reason": "Eval-G1 scores 100% traffic at a fraction of frontier-judge cost."
+  }
+ ]
+}
