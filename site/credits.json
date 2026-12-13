@@ -1644,6 +1644,13 @@
   "publication": "Wikipedia",
   "date": "2023-03-09"
  },
+ "latent-reasoning-the-trace-you-stop-getting": {
+  "title": "Latent Reasoning & the Trace You Stop Getting",
+  "url": "https://menuagentic.com/deep-dives/reasoning-and-test-time-compute/latent-reasoning/",
+  "authors": "",
+  "publication": "Agentic AI Wiki",
+  "date": "2026-07-28"
+ },
  "ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents": {
   "title": "LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents",
   "url": "https://arxiv.org/html/2608.18398",
