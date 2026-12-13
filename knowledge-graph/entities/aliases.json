@@ -1532,7 +1532,9 @@
   "shadow-eval": {
    "name": "shadow eval",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "shadow evals"
+   ],
    "status": "auto"
   },
   "trend-watchers": {
@@ -3887,7 +3889,8 @@
    "name": "RAG",
    "type": "Concept",
    "aliases": [
-    "RAG pipeline"
+    "RAG pipeline",
+    "RAG pipelines"
    ],
    "status": "auto"
   },
@@ -13881,7 +13884,8 @@
    "name": "eval set",
    "type": "Concept",
    "aliases": [
-    "Eval sets"
+    "Eval sets",
+    "eval sets"
    ],
    "status": "auto"
   },
@@ -39989,6 +39993,54 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "pr-gate": {
+   "name": "PR gate",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kill-switch": {
+   "name": "kill switch",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nightly-suites": {
+   "name": "nightly suites",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-monthly-quarterly-rhythm": {
+   "name": "weekly-monthly-quarterly rhythm",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-set-governance-loop": {
+   "name": "shadow-set governance loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-signals": {
+   "name": "four signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-intake": {
+   "name": "weekly intake",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-deltas": {
+   "name": "regression deltas",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -58624,6 +58676,36 @@
    "string": 0.774,
    "cosine": 0.743,
    "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PR gate",
+   "b": "hard gates",
+   "b_id": "hard-gates",
+   "string": 0.75,
+   "cosine": 0.703,
+   "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nightly suites",
+   "b": "nightly run",
+   "b_id": "nightly-run",
+   "string": 0.75,
+   "cosine": 0.787,
+   "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "weekly intake",
+   "b": "Weekly triage",
+   "b_id": "weekly-triage",
+   "string": 0.769,
+   "cosine": 0.726,
+   "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

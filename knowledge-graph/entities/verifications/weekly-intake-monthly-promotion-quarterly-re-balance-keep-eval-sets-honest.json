@@ -1,0 +1,62 @@
+{
+ "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1042,
+ "completion_tokens": 1534,
+ "reasoning_tokens": 1284,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.3,
+ "completion_tokens_all": 1534,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "eval sets",
+   "relation": "contrasts_with",
+   "target": "release gate",
+   "verdict": "supported",
+   "reason": "Quote sets eval sets against release gate: kept representative, not turned into one."
+  },
+  {
+   "id": 1,
+   "source": "shadow-set governance loop",
+   "relation": "uses",
+   "target": "weekly-monthly-quarterly rhythm",
+   "verdict": "supported",
+   "reason": "Quote says wire the loop into the same weekly-monthly-quarterly rhythm."
+  },
+  {
+   "id": 2,
+   "source": "gold set",
+   "relation": "contrasts_with",
+   "target": "shadow set",
+   "verdict": "supported",
+   "reason": "Quote contrasts stable gold set with evolving/rotting shadow set."
+  },
+  {
+   "id": 3,
+   "source": "four signals",
+   "relation": "uses",
+   "target": "weekly intake",
+   "verdict": "co_mention",
+   "reason": "Quote says signals route weekly intake; does not say they use it."
+  },
+  {
+   "id": 4,
+   "source": "gold set",
+   "relation": "uses",
+   "target": "regression deltas",
+   "verdict": "supported",
+   "reason": "Quote says gold set stays stable for regression deltas."
+  },
+  {
+   "id": 5,
+   "source": "eval sets",
+   "relation": "uses",
+   "target": "weekly intake",
+   "verdict": "wrong_type",
+   "reason": "Quote says weekly intake keeps eval sets representative, not that eval sets use it."
+  }
+ ]
+}

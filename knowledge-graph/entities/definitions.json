@@ -4634,9 +4634,9 @@
    "verifier_reason": "Passages say thresholds are tuned quarterly against alert-to-incident ratios, with at least 30% of alerts leading to investigation."
   },
   "alfworld": {
-   "evidence_quote": "In ALFWorld, all five models reach 100% training success yet HDA attributes 98% of the aggregate gain to overfitting",
-   "generated_at": "2026-12-10T21:47:55-05:00",
-   "input_hash": "d359b9955ad9d53b",
+   "evidence_quote": "On long ALFWorld tasks",
+   "generated_at": "2026-12-13T15:47:53-05:00",
+   "input_hash": "e820f4d49c7351a6",
    "model": "inkling-2-mini",
    "name": "ALFWorld",
    "prompt_version": "d4",
@@ -4644,13 +4644,14 @@
     "change-manifests-turn-harness-edits-into-verifiable-hypotheses",
     "harness-evolution-gains-decompose-into-shortcuts-compute-and-small-residual-transfer",
     "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
+    "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
     "notes-on-harness-delta-attribution-what-evolves-when-we-talk-about-harness-evolution",
-    "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023"
+    "notes-on-milestone-based-agent-evaluation-snorkel-research"
    ],
-   "text": "ALFWorld is a benchmark of interactive decision-making tasks used to evaluate language-model agents; all five models reach 100% training success there while 98% of the aggregate gain is attributed to overfitting.",
+   "text": "ALFWorld is a benchmark of interactive decision-making tasks, including long-horizon tasks, used to measure agent success and training gains.",
    "type": "Dataset",
    "verdict": "supported",
-   "verifier_reason": "Passages place ALFWorld in interactive decision-making evaluation of models, with 100% training success and 98% overfitting gain; findings are supported."
+   "verifier_reason": "Passages describe ALFWorld as interactive decision-making tasks, including long-horizon tasks, used to measure agent success and training gains."
   },
   "alignment-baselines": {
    "generated_at": "2026-12-05T14:37:44-05:00",
@@ -5167,24 +5168,24 @@
    "verifier_reason": "Passage says periodic anchor refresh re-establishes baseline when labels or true quality standard become stale, restoring judge-drift reading."
   },
   "anchor-set": {
-   "evidence_quote": "The anchor set freezes inputs, candidate outputs, context, and adjudicated labels",
-   "generated_at": "2026-12-12T02:48:30-05:00",
-   "input_hash": "801b577b10a36df3",
+   "evidence_quote": "a frozen anchor set of about fifty to a few hundred outputs",
+   "generated_at": "2026-12-13T15:47:53-05:00",
+   "input_hash": "50531c8a8828ca8f",
    "model": "inkling-2-mini",
    "name": "anchor set",
    "prompt_version": "d4",
    "source_notes": [
     "a-pass-mark-on-a-flaky-judge-hides-its-own-false-alarm-rate",
+    "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
     "anchor-set-calibration-and-trace-visibility-together-catch-judge-drift",
     "judge-reliability-not-raw-agreement-sets-the-release-bar",
     "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
-    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
-    "notes-on-who-drifted-the-system-or-the-judge-anytime-valid-attribution-in-llm-evaluation-pipelines"
+    "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh"
    ],
-   "text": "An anchor set is a frozen, human-labeled set of inputs, outputs, context and adjudicated labels used to re-score judges and detect drift.",
+   "text": "An anchor set is a frozen, human-labeled set of outputs or records that old and candidate judges are re-scored against to detect drift and set release gates.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe a frozen, human-labeled set of inputs, outputs, context and adjudicated labels re-scored to detect judge drift."
+   "verifier_reason": "Passages describe a frozen, human-labeled set of outputs/records re-scored by old and candidate judges to detect drift and set release gates."
   },
   "anchor-set-calibration": {
    "evidence_quote": "Paired with anchor-set calibration and trace visibility, detection splits into two layers",
@@ -8151,9 +8152,9 @@
    "verifier_reason": "Passage states baseline trust is earned by a scheduled re-baseline naming what drifted and why."
   },
   "baselines": {
-   "evidence_quote": "Baselines must measure the same process with the same quality standards as post-deployment.",
-   "generated_at": "2026-12-13T02:48:06-05:00",
-   "input_hash": "0fa48f1ac61e47b6",
+   "evidence_quote": "compares each run to the last accepted baseline",
+   "generated_at": "2026-12-13T15:47:53-05:00",
+   "input_hash": "a4f43ad787ab9780",
    "model": "inkling-2-mini",
    "name": "baselines",
    "prompt_version": "d4",
@@ -8161,14 +8162,14 @@
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
     "group-diversity-not-identity-probes-is-the-drift-signal",
     "notes-on-measuring-ai-agent-roi-12-metrics-that-actually-matter-in-2026",
+    "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
     "notes-on-sentinel-preneurialworks-research",
-    "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous",
-    "review-time-is-a-continuously-tracked-line-of-agent-cost"
+    "notes-on-what-we-learned-evaluating-an-llm-classifier-and-a-code-parser-against-their-previous"
    ],
-   "text": "Baselines are reference measurements or experiments that later runs are compared against, established over representative tasks and measured with the same standards as post-deployment.",
+   "text": "Baselines are reference measurements or runs that current results are compared against, used to catch slow leaks and keep comparisons valid.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define baselines as reference measurements/experiments compared against later runs, established over representative tasks with the same standards as post-deployment."
+   "verifier_reason": "Passages describe baselines as reference measurements/runs current results are compared against, catching slow leaks and keeping comparisons valid."
   },
   "bash-only-scaffold": {
    "evidence_quote": "a bash-only scaffold interacts roughly twice as often as one with a str_replace_editor",
@@ -24457,9 +24458,9 @@
    "verifier_reason": "Passage says credentials are sender-constrained and DPoP binds the token to a proof key held by the harness, preventing replay of a leaked token."
   },
   "drift": {
-   "evidence_quote": "Drift is defined as the progressive degradation of agent behavior, decision quality, and inter-agent coherence over extended interaction sequences.",
-   "generated_at": "2026-12-11T19:46:14-05:00",
-   "input_hash": "dcda2bf72d09e0d2",
+   "evidence_quote": "Agent drift is progressive degradation, not a code change.",
+   "generated_at": "2026-12-13T15:47:53-05:00",
+   "input_hash": "d218236be280132c",
    "model": "inkling-2-mini",
    "name": "drift",
    "prompt_version": "d4",
@@ -24468,13 +24469,13 @@
     "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
     "notes-on-agent-drift-why-multi-agent-ai-systems-degrade-over-time-odella-blog",
     "notes-on-analyzing-ai-model-behavior-in-production",
-    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
-    "notes-on-managing-data-quality-for-llm-evals"
+    "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
+    "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression"
    ],
-   "text": "Drift is the progressive degradation or shift in behavior, scores, or inputs over time, including input-distribution, concept, and feature drift, and judge drift.",
+   "text": "Drift is the progressive degradation of agent behavior and decision quality over time, and the shift in inputs, relationships, schemas, or judge behavior that makes stale evals misleading.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define drift as progressive degradation/shift over time across behavior, scores, inputs, and judge setup, including input-distribution, concept, feature, and judge drift."
+   "verifier_reason": "Passages define drift as progressive degradation of agent behavior/decision quality and shifts in inputs, relationships, schemas, or judge behavior making stale evals misleading."
   },
   "drift-alarm": {
    "evidence_quote": "treat the gap between the two as the drift alarm",
@@ -27302,24 +27303,24 @@
    "verifier_reason": "Passage describes the eval pyramid with fast deterministic tests at the bottom, online satisfaction at the top, and Layer 1 as exact-match/regex/schema unit tests per commit."
   },
   "eval-set": {
-   "evidence_quote": "An eval set is a frozen sample of a non-stationary distribution.",
-   "generated_at": "2026-12-12T07:45:44-05:00",
-   "input_hash": "114232512e6790e9",
+   "evidence_quote": "an eval set is a frozen snapshot of the user distribution at the moment it is built",
+   "generated_at": "2026-12-13T15:48:34-05:00",
+   "input_hash": "5b0dcc8901d88780",
    "model": "inkling-2-mini",
    "name": "eval set",
    "prompt_version": "d4",
    "source_notes": [
+    "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "classify-idempotency-and-error-class-before-a-retry-budget-can-bind",
     "notes-on-agent-eval-set-model-swap-trust-the-two-number-trust-card-before-you-read-the-bake-off",
+    "notes-on-eval-set-decay-why-your-benchmark-becomes-misleading-six-months-after-you-build-it",
     "notes-on-eval-sets-have-seasons-why-quality-drops-on-the-first-monday-of-tax-season-tianpan-co",
-    "notes-on-monitoring-judge-drift",
-    "notes-on-monitoring-rag-quality-in-production-rag-eval",
-    "notes-on-naive-retries-are-quietly-wrecking-your-production-agent"
+    "notes-on-monitoring-judge-drift"
    ],
-   "text": "An eval set is a frozen sample of a non-stationary distribution used to measure model and agent quality; it drifts as traffic shifts and is refreshed from logs and failure cases.",
+   "text": "An eval set is a frozen snapshot of the user distribution at build time, used to measure model behavior; as live traffic drifts, it becomes a stale, non-ground-truth benchmark.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as a frozen sample of a non-stationary distribution that drifts and is refreshed from logs and failure cases."
+   "verifier_reason": "Passages define it as a frozen snapshot of the user distribution at build time, used as a benchmark that drifts stale and is not ground truth."
   },
   "eval-set-overfitting": {
    "evidence_quote": "every cycle of looking at failing cases and tuning the prompt leaks signal into the eval set, so its score trends upward while production quality stays flat",
@@ -35194,24 +35195,24 @@
    "verifier_reason": "Passage says keep a pre-current-model golden set of hand-labelled examples, run it through new models/versions, track accuracy over time; drops indicate drift."
   },
   "golden-set": {
-   "evidence_quote": "Golden sets built from production traffic beat benchmarks built from imagined edge cases",
-   "generated_at": "2026-12-11T08:46:32-05:00",
-   "input_hash": "b7d56f4ce040b99c",
+   "evidence_quote": "the golden set, 100-500 human-adjudicated cases frozen at least six months",
+   "generated_at": "2026-12-13T15:48:34-05:00",
+   "input_hash": "8bf1a6d97835cf5a",
    "model": "inkling-2-mini",
    "name": "golden set",
    "prompt_version": "d4",
    "source_notes": [
     "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic",
     "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
+    "a-golden-set-detached-from-live-traffic-becomes-a-green-lie",
     "a-golden-set-versions-like-code-owned-cadence-reviewed-and-fallback-safe",
     "a-partitioned-golden-set-keeps-pass-rates-comparable-across-refreshes",
-    "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
-    "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases"
+    "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest"
    ],
-   "text": "A golden set is a curated, versioned set of real production inputs with reviewed expected outputs, used as a stable reference for calibration, release checks, and regression across refreshes.",
+   "text": "A golden set is a frozen reference set of cases used to calibrate judges, gate regressions, and keep pass rates comparable across refreshes; it ages as traffic drifts.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe golden sets as curated, versioned collections of real production inputs with reviewed expected outputs, used as stable reference for calibration, release checks, and regression."
+   "verifier_reason": "Passages describe a frozen reference set used for calibration, regression gating, and comparable pass rates across refreshes, aging as traffic drifts."
   },
   "golden-set-correlation": {
    "generated_at": "2026-12-05T08:37:07-05:00",
@@ -35784,39 +35785,43 @@
   },
   "gpt-5-mini": {
    "evidence_quote": "a GPT-5-mini harness ships no test-file rule at all",
-   "generated_at": "2026-12-09T08:35:44-05:00",
-   "input_hash": "d3f5d00031f4ddcb",
+   "generated_at": "2026-12-13T15:48:34-05:00",
+   "input_hash": "ef4d11a8360569da",
    "model": "inkling-2-mini",
    "name": "GPT-5-mini",
    "prompt_version": "d4",
    "source_notes": [
+    "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
     "non-regression-gating-lives-on-the-evolution-split-not-the-held-out-oracle",
     "notes-on-agentic-context-management-for-multi-turn-human-ai-conversations",
     "notes-on-auditing-and-repairing-llm-as-judge-failures-in-a-production-text-to-sql-pipeline",
     "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
     "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models"
    ],
-   "text": "GPT-5-mini is a model used as an LLM judge and harness in evaluation notes.",
+   "text": "GPT-5-mini is a model used as a judge and harness in evaluation and self-evolution experiments, where it appears as a flaky evaluator and a null region in language-model grids.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe GPT-5-mini as a harness and as an LLM judge in evaluation notes."
+   "verifier_reason": "Passages show it as a judge/harness in evaluation and self-evolution experiments, flaky and a null region in language-model grids."
   },
   "gpt-5-nano": {
-   "evidence_quote": "GPT-5 Nano trails at pooled AUROC 0.817 with a 0.353 false-positive rate",
-   "generated_at": "2026-12-09T08:35:44-05:00",
-   "input_hash": "846d35e27e01424f",
+   "evidence_quote": "gpt-5.4-nano (and GPT-5.6 Luna) for classification, extraction, and low-risk routing",
+   "generated_at": "2026-12-13T15:48:34-05:00",
+   "input_hash": "be5f9e1a1f6f06cb",
    "model": "inkling-2-mini",
    "name": "GPT-5 Nano",
    "prompt_version": "d4",
    "source_notes": [
+    "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
     "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
+    "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
+    "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
     "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection",
     "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors"
    ],
-   "text": "GPT-5 Nano is a model evaluated as an LLM judge and reward-hacking detector.",
+   "text": "GPT-5 Nano is a model used for classification, extraction, low-risk routing, judge evaluation, and reward-hacking detection, and is reported as a smaller model with lower reliability.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages evaluate GPT-5 Nano as an LLM judge and as a reward-hacking detector."
+   "verifier_reason": "Passages show it used for classification, extraction, low-risk routing, judge evaluation, and reward-hacking detection, with lower reliability."
   },
   "gpt-5.1-chat": {
    "evidence_quote": "An automated AI judger (GPT-5.1-Chat) reviews the full action-history and environment output for each run and assigns a 0-5 severity score",
@@ -35850,23 +35855,25 @@
    "verifier_reason": "Passages call GPT-5.2 a model evaluated in reward-hack detection and token-consumption prediction."
   },
   "gpt-5.2-codex": {
+   "candidate": "GPT-5.2-Codex is a model evaluated on agentic coding benchmarks such as Terminal-Bench 2.0, SWE-bench and PaperBench.",
    "evidence_quote": "On Terminal-Bench 2.0 the team took gpt-5.2-codex from 52.8 to 66.5 without touching the model",
-   "generated_at": "2026-12-09T10:42:59-05:00",
-   "input_hash": "e45be28e9ec73d3b",
+   "generated_at": "2026-12-13T15:49:12-05:00",
+   "input_hash": "a088d7562fb18506",
    "model": "inkling-2-mini",
    "name": "gpt-5.2-codex",
    "prompt_version": "d4",
    "source_notes": [
+    "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
     "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
     "final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument",
     "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
     "notes-on-benchmarks-are-surprisingly-compaction-friendly",
     "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook"
    ],
-   "text": "GPT-5.2-Codex is a Codex-family model used in coding and agent evaluations; notes report it improving from 52.8 to 66.5 on Terminal-Bench 2.0 without touching the model.",
+   "text": "",
    "type": "Tool",
-   "verdict": "supported",
-   "verifier_reason": "Passages report gpt-5.2-codex improving 52.8 to 66.5 on Terminal-Bench 2.0 without touching the model; Codex-family coding/agent context is present."
+   "verdict": "unsupported",
+   "verifier_reason": "Passages support Terminal-Bench 2.0 and PaperBench (via aliases), but not SWE-bench evaluation; GPT-5.5-Codex appears as judge, not as SWE-bench-evaluated model."
   },
   "gpt-5.3": {
    "evidence_quote": "Attack success ranges from 46.7% (GPT-5.3) to 93.3% (Llama 4) across five models",
@@ -35885,24 +35892,24 @@
    "verifier_reason": "Passages place GPT-5.3 among five models in attack-success comparison, succumbing to about 47% of attacks."
   },
   "gpt-5.4": {
-   "evidence_quote": "Opus 4.6, GPT-5.4, and Gemini 3.1 Pro all break under long context.",
-   "generated_at": "2026-12-12T19:49:19-05:00",
-   "input_hash": "bc2c6a24fde67d35",
+   "evidence_quote": "on Terminal-Bench 2.1 with GPT-5.4 and Claude Opus 4.6 the evolved harness does not consistently beat simple test-time scaling baselines",
+   "generated_at": "2026-12-13T15:49:12-05:00",
+   "input_hash": "14c3aa92c00bc74f",
    "model": "inkling-2-mini",
    "name": "GPT-5.4",
    "prompt_version": "d4",
    "source_notes": [
+    "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
     "notes-on-agentic-misalignment-in-summer-2026",
     "notes-on-benchmarks-are-surprisingly-compaction-friendly",
     "notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length",
     "notes-on-detecting-safety-violations-across-many-agent-traces",
-    "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents",
-    "notes-on-starharness-evolving-harnesses-with-stratified-search-for-enterprise-environments"
+    "notes-on-paper-page-rethinking-the-evaluation-of-harness-evolution-for-agents"
    ],
-   "text": "GPT-5.4 is a model used in agentic evaluations, including mislabeling audits, PaperBench, long-context monitoring, Terminal-Bench 2.1 and ITBench harness-evolution studies.",
+   "text": "GPT-5.4 is a model evaluated across agentic coding, safety and detection benchmarks, including Terminal-Bench 2.1, PaperBench and distributed misuse detection.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages show GPT-5.4 in mislabeling audits, PaperBench, long-context monitoring, Terminal-Bench 2.1 and ITBench harness-evolution studies."
+   "verifier_reason": "Passages show GPT-5.4 on Terminal-Bench 2.1, PaperBench, distributed misuse detection, and safety/misalignment evaluation."
   },
   "gpt-5.4-thinking": {
    "evidence_quote": "A strong reasoning model (GPT-5.4 Thinking at maximum reasoning effort) reviews chains of thought, tool calls, and outputs",
@@ -35923,24 +35930,24 @@
    "verifier_reason": "Passages describe it as a strong reasoning model reviewing trajectories, categorizing severity, escalating moderate cases."
   },
   "gpt-5.5": {
-   "evidence_quote": "Frontier models rarely manage context on their own without training. GPT-5.5 rarely invokes context management",
-   "generated_at": "2026-12-09T08:34:59-05:00",
-   "input_hash": "a5f7683631b294f8",
+   "evidence_quote": "Executing the DeepSeek-selected BIRD harness on the corresponding batch improves MiMo V2.5 from 32.0% to 56.0% and GPT-5.5 from 36.0% to 68.0%",
+   "generated_at": "2026-12-13T15:49:12-05:00",
+   "input_hash": "80388f6250aacbc5",
    "model": "inkling-2-mini",
    "name": "GPT-5.5",
    "prompt_version": "d4",
    "source_notes": [
+    "an-averaged-baseline-gate-keeps-ci-honest-humans-read-the-flips",
     "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
     "notes-on-1-introduction",
     "notes-on-acm-agentic-context-management-for-long-horizon-tasks",
     "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented",
-    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs",
-    "notes-on-harness-engineering-through-configuration-what-vakra-taught-cuga"
+    "notes-on-github-hemanth1999k-mistrial-is-your-llm-judge-flaky-re-run-any-evaluator-across-runs"
    ],
-   "text": "GPT-5.5 is a frontier model evaluated on benchmarks and judge reliability.",
+   "text": "GPT-5.5 is a model used as a judge and evaluated on benchmarks such as BIRD, SWE-bench, LiveCodeBench and claw-eval.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages present GPT-5.5 as a frontier model evaluated on benchmarks and judge reliability."
+   "verifier_reason": "Passages show GPT-5.5 as judge/auditor and evaluated on BIRD, SWE-bench, LiveCodeBench and claw-eval."
   },
   "gpt-5.6": {
    "evidence_quote": "GPT-5.6 models default to all_turns and render available reasoning from earlier turns",
@@ -36724,23 +36731,23 @@
   },
   "grpo": {
    "evidence_quote": "then Group Relative Policy Optimization (GRPO)",
-   "generated_at": "2026-12-05T22:16:58-05:00",
-   "input_hash": "1461e6dd2f55094f",
+   "generated_at": "2026-12-13T15:49:12-05:00",
+   "input_hash": "4e4f7ef4066574cf",
    "model": "inkling-2-mini",
    "name": "GRPO",
    "prompt_version": "d4",
    "source_notes": [
     "compaction-timing-depends-on-the-agent-s-task-phase-not-on-context-length-alone",
+    "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
     "notes-on-agentv-rl-scaling-reward-modeling-with-agentic-verifier",
     "notes-on-autocompact-learning-when-to-compact-context-in-long-horizon-coding-agents",
     "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
-    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
-    "notes-on-rh-detect-a-unified-benchmark-for-reward-hacking-detection"
+    "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable"
    ],
-   "text": "GRPO (Group Relative Policy Optimization) is a reinforcement-learning training method used to fine-tune models, applied with rewards such as binary pass/fail or one-minus-Brier.",
+   "text": "GRPO is a reinforcement-learning method used to train agents and verifiers, often with a binary pass/fail reward after supervised fine-tuning.",
    "type": "Method",
    "verdict": "supported",
-   "verifier_reason": "Passages describe GRPO as a training method used with binary pass/fail and one-minus-Brier rewards to fine-tune models."
+   "verifier_reason": "Passages describe GRPO as a training method (after SFT) using binary pass/fail reward, used for agents and verifiers."
   },
   "grpo-resampling": {
    "generated_at": "2026-12-06T00:32:20-05:00",
@@ -91196,5 +91203,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-13T09:49:25-05:00"
+ "updated_at": "2026-12-13T15:50:00-05:00"
 }

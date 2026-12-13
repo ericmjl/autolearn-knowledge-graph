@@ -20751,7 +20751,7 @@
   "type": "Concept",
   "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
   "id": "joint-cost-accuracy-wins",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20760,7 +20760,7 @@
   "type": "Method",
   "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
   "id": "measured-sprint-of-small-changes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20769,7 +20769,7 @@
   "type": "Concept",
   "quote": "Joint cost-accuracy wins come from a measured sprint of small changes, not a single model swap.",
   "id": "single-model-swap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20778,7 +20778,7 @@
   "type": "Metric",
   "quote": "The denominator of the cost line moves from per-ticket cost to blended cost per verified resolution",
   "id": "blended-cost-per-verified-resolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20787,7 +20787,7 @@
   "type": "Metric",
   "quote": "The denominator of the cost line moves from per-ticket cost to blended cost per verified resolution",
   "id": "per-ticket-cost",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20796,7 +20796,7 @@
   "type": "Concept",
   "quote": "joint optimization is not a rule about which model to pick, it is the discipline of gating each small change on quality and tracking what one verified resolution costs, and per-step tuning is its operational form.",
   "id": "joint-optimization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20805,7 +20805,7 @@
   "type": "Method",
   "quote": "joint optimization is not a rule about which model to pick, it is the discipline of gating each small change on quality and tracking what one verified resolution costs, and per-step tuning is its operational form.",
   "id": "per-step-tuning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20823,7 +20823,7 @@
   "type": "Tool",
   "quote": "Routing simple work to nano-tier models, routine work to mini-tier, and high-risk cases to the full model",
   "id": "nano-tier-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20841,7 +20841,7 @@
   "type": "Concept",
   "quote": "Gate every round on a quality bar, keep a representative holdout, and track blended cost per verified resolution.",
   "id": "representative-holdout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes",
@@ -20850,7 +20850,7 @@
   "type": "Metric",
   "quote": "shows why this outranks the per-attempt saving",
   "id": "per-attempt-saving",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-bias-audits-convert-a-biased-oracle-into-a-calibrated-instrument",
@@ -30472,6 +30472,96 @@
   "quote": "Current agent benchmarks and evaluation practices narrowly focus on accuracy without attention to other metrics.",
   "id": "accuracy",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "prompts, tool calls, and RAG pipelines are versioned APIs gated on a curated golden set",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "failure budget",
+  "type": "Concept",
+  "quote": "A failure budget is an agreed allowance for regressions on a slice",
+  "id": "failure-budget",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "shadow evals",
+  "type": "Method",
+  "quote": "Shadow evals tee a sample of live traffic to a parallel pipeline",
+  "id": "shadow-eval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "PR gate",
+  "type": "Method",
+  "quote": "A PR gate must finish in under 10 minutes with 200-500 examples",
+  "id": "pr-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "drift monitoring",
+  "type": "Concept",
+  "quote": "Drift monitoring is a simple governance loop, not a second product.",
+  "id": "drift-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "kill switch",
+  "type": "Tool",
+  "quote": "Have a kill switch that disables tool use",
+  "id": "kill-switch",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "task success",
+  "type": "Metric",
+  "quote": "at most 2% absolute drop in task success on a checkout-support slice of n=250",
+  "id": "task-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "RAG pipelines",
+  "type": "Method",
+  "quote": "prompts, tool calls, and RAG pipelines are versioned APIs gated on a curated golden set",
+  "id": "rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "live traffic",
+  "type": "Dataset",
+  "quote": "Shadow evals tee a sample of live traffic to a parallel pipeline",
+  "id": "live-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-engineering-evals-regression-gates-in-ci",
+  "kind": "source-note",
+  "surface": "nightly suites",
+  "type": "Method",
+  "quote": "nightly suites run 2,000-10,000 with slice reports",
+  "id": "nightly-suites",
+  "how": "new"
  },
  {
   "note": "notes-on-ai-evaluation-drift",
@@ -59496,7 +59586,7 @@
   "type": "Concept",
   "quote": "Optimizing Customer Support Agents for Cost and Quality",
   "id": "cost-and-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59514,7 +59604,7 @@
   "type": "Paper",
   "quote": "OpenAI's cookbook on optimizing customer-support agents demonstrates a repeatable optimization sprint",
   "id": "openai-cookbook",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59523,7 +59613,7 @@
   "type": "Method",
   "quote": "demonstrates a repeatable optimization sprint: measure a baseline on the same eval set",
   "id": "optimization-sprint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59550,7 +59640,7 @@
   "type": "Method",
   "quote": "through prompt and tool controls, prompt caching, model routing, and a split workflow",
   "id": "split-workflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59559,7 +59649,7 @@
   "type": "Metric",
   "quote": "with the blended cost of verified resolutions as the metric that decides whether savings are real",
   "id": "blended-cost-per-verified-resolution",
-  "how": "auto-merge string=0.93 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59568,7 +59658,7 @@
   "type": "Concept",
   "quote": "Cost optimization works as a sequence of small changes, not a single model swap or prompt rewrite.",
   "id": "cost-optimization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59577,7 +59667,7 @@
   "type": "Tool",
   "quote": "The five mock tools stand in for an order system, customer records, a policy source, refund cases, and human support.",
   "id": "five-mock-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59604,7 +59694,7 @@
   "type": "Tool",
   "quote": "the full model (and GPT-5.6 Sol) for complex or high-risk cases",
   "id": "full-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59622,7 +59712,7 @@
   "type": "Dataset",
   "quote": "Each comparison uses the same labeled tickets, prompts, tools, structured-output schema, and quality criteria.",
   "id": "labeled-tickets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59640,7 +59730,7 @@
   "type": "Metric",
   "quote": "A config is only better if it lowers cost while preserving the support quality bar",
   "id": "support-quality-bar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59658,7 +59748,7 @@
   "type": "Method",
   "quote": "the shared playbook should be marked explicitly with a prompt_cache_breakpoint before order-specific details",
   "id": "prompt_cache_breakpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59667,7 +59757,7 @@
   "type": "Method",
   "quote": "the same prompt_cache_key, such as support_order_status_v1, keeps requests eligible",
   "id": "prompt_cache_key",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -59676,7 +59766,7 @@
   "type": "Tool",
   "quote": "move QA, tags, internal summaries, audits, and reporting to follow-up work served by Batch (24h window) or Flex tiers",
   "id": "batch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-optimizing-customer-support-agents-for-cost-and-quality",
@@ -94686,6 +94776,96 @@
   "type": "Concept",
   "quote": "Warm pools buy fast startup with idle sandbox capacity",
   "id": "idle-sandbox-capacity",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "eval sets",
+  "type": "Concept",
+  "quote": "Weekly intake, monthly promotion, and quarterly re-balance keep eval sets representative without turning them into a release gate.",
+  "id": "eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "release gate",
+  "type": "Concept",
+  "quote": "Weekly intake, monthly promotion, and quarterly re-balance keep eval sets representative without turning them into a release gate.",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "weekly-monthly-quarterly rhythm",
+  "type": "Method",
+  "quote": "Wire the shadow-set governance loop into the same weekly-monthly-quarterly rhythm as the golden set",
+  "id": "weekly-monthly-quarterly-rhythm",
+  "how": "new"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "shadow-set governance loop",
+  "type": "Concept",
+  "quote": "Wire the shadow-set governance loop into the same weekly-monthly-quarterly rhythm as the golden set",
+  "id": "shadow-set-governance-loop",
+  "how": "new"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "gold set",
+  "type": "Concept",
+  "quote": "The gold set stays stable for regression deltas; the shadow set evolves with the traffic and rots on the cadence the team signs off on.",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "shadow set",
+  "type": "Concept",
+  "quote": "The gold set stays stable for regression deltas; the shadow set evolves with the traffic and rots on the cadence the team signs off on.",
+  "id": "shadow-set",
+  "how": "alias"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "four signals",
+  "type": "Concept",
+  "quote": "so the four signals route the weekly intake instead of the calendar alone",
+  "id": "four-signals",
+  "how": "new"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "weekly intake",
+  "type": "Concept",
+  "quote": "so the four signals route the weekly intake instead of the calendar alone",
+  "id": "weekly-intake",
+  "how": "new"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "regression deltas",
+  "type": "Metric",
+  "quote": "The gold set stays stable for regression deltas",
+  "id": "regression-deltas",
+  "how": "new"
+ },
+ {
+  "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "the length-or-language shift tell a team a slice stopped looking like production before the pass rate moves.",
+  "id": "pass-rate",
   "how": "alias"
  },
  {

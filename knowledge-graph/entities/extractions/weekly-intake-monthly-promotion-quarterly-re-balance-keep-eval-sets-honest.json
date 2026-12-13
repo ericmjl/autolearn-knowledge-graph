@@ -1,0 +1,130 @@
+{
+ "note": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "766d6e7ddd4d57bb",
+ "extracted_at": "2026-12-13T15:16:38-05:00",
+ "prompt_tokens": 1396,
+ "completion_tokens": 7167,
+ "reasoning_tokens": 6278,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 169.5,
+ "completion_tokens_all": 7167,
+ "entities": [
+  {
+   "name": "eval sets",
+   "type": "Concept",
+   "quote": "Weekly intake, monthly promotion, and quarterly re-balance keep eval sets representative without turning them into a release gate."
+  },
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "Weekly intake, monthly promotion, and quarterly re-balance keep eval sets representative without turning them into a release gate."
+  },
+  {
+   "name": "weekly-monthly-quarterly rhythm",
+   "type": "Method",
+   "quote": "Wire the shadow-set governance loop into the same weekly-monthly-quarterly rhythm as the golden set"
+  },
+  {
+   "name": "shadow-set governance loop",
+   "type": "Concept",
+   "quote": "Wire the shadow-set governance loop into the same weekly-monthly-quarterly rhythm as the golden set"
+  },
+  {
+   "name": "gold set",
+   "type": "Concept",
+   "quote": "The gold set stays stable for regression deltas; the shadow set evolves with the traffic and rots on the cadence the team signs off on."
+  },
+  {
+   "name": "shadow set",
+   "type": "Concept",
+   "quote": "The gold set stays stable for regression deltas; the shadow set evolves with the traffic and rots on the cadence the team signs off on."
+  },
+  {
+   "name": "four signals",
+   "type": "Concept",
+   "quote": "so the four signals route the weekly intake instead of the calendar alone"
+  },
+  {
+   "name": "weekly intake",
+   "type": "Concept",
+   "quote": "so the four signals route the weekly intake instead of the calendar alone"
+  },
+  {
+   "name": "regression deltas",
+   "type": "Metric",
+   "quote": "The gold set stays stable for regression deltas"
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "the length-or-language shift tell a team a slice stopped looking like production before the pass rate moves."
+  }
+ ],
+ "relations": [
+  {
+   "source": "eval sets",
+   "relation": "contrasts_with",
+   "target": "release gate",
+   "quote": "Weekly intake, monthly promotion, and quarterly re-balance keep eval sets representative without turning them into a release gate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets eval sets against release gate: kept representative, not turned into one."
+  },
+  {
+   "source": "shadow-set governance loop",
+   "relation": "uses",
+   "target": "weekly-monthly-quarterly rhythm",
+   "quote": "Wire the shadow-set governance loop into the same weekly-monthly-quarterly rhythm as the golden set",
+   "verifier": "supported",
+   "verifier_reason": "Quote says wire the loop into the same weekly-monthly-quarterly rhythm.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "gold set",
+   "relation": "contrasts_with",
+   "target": "shadow set",
+   "quote": "The gold set stays stable for regression deltas; the shadow set evolves with the traffic and rots on the cadence the team signs off on.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts stable gold set with evolving/rotting shadow set."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "four signals",
+   "relation": "uses",
+   "target": "weekly intake",
+   "quote": "so the four signals route the weekly intake instead of the calendar alone",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says signals route weekly intake; does not say they use it."
+  },
+  {
+   "source": "gold set",
+   "relation": "uses",
+   "target": "regression deltas",
+   "quote": "The gold set stays stable for regression deltas",
+   "verifier": "supported",
+   "verifier_reason": "Quote says gold set stays stable for regression deltas.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "eval sets",
+   "relation": "uses",
+   "target": "weekly intake",
+   "quote": "Weekly intake, monthly promotion, and quarterly re-balance keep eval sets representative",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says weekly intake keeps eval sets representative, not that eval sets use it."
+  }
+ ]
+}
