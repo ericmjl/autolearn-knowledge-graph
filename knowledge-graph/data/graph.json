@@ -28796,6 +28796,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/action-layer-monitoring-and-human-gates-close-the-trifecta-circuit.md"
+    },
+    {
+      "id": "raw-secure-retrieval-augmented-generation-against-poisoning-attacks",
+      "type": "RawArticle",
+      "label": "Secure Retrieval-Augmented Generation against Poisoning Attacks",
+      "title": "Secure Retrieval-Augmented Generation against Poisoning Attacks",
+      "url": "https://arxiv.org/html/2510.25025",
+      "hash_sha256": "78e1933b9b02665c",
+      "fetched_at": "2026-12-14T01:02:20Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/secure-retrieval-augmented-generation-against-poisoning-attacks.md",
+      "created_at": "2026-12-14T01:09:20Z"
+    },
+    {
+      "id": "notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks",
+      "type": "SourceNote",
+      "label": "Notes on: Secure Retrieval-Augmented Generation against Poisoning Attacks",
+      "title": "Notes on: Secure Retrieval-Augmented Generation against Poisoning Attacks",
+      "raw": "secure-retrieval-augmented-generation-against-poisoning-attacks",
+      "url": "https://arxiv.org/html/2510.25025",
+      "created_at": "2026-12-14T01:03:20Z",
+      "updated_at": "2026-12-14T01:03:20Z",
+      "path": "source-notes/notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks.md"
     }
   ],
   "edges": [
@@ -43488,6 +43512,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "code-execution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "lethal-trifecta",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -45371,6 +45458,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-scaling-test-time-compute-for-llm-agents",
       "target": "raw-scaling-test-time-compute-for-llm-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks",
+      "target": "raw-secure-retrieval-augmented-generation-against-poisoning-attacks"
     },
     {
       "type": "SUMMARIZES",
@@ -53152,64 +53244,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
-      "target": "code-execution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
-      "target": "agents-need",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
-      "target": "lethal-trifecta",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
-      "target": "agent-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
-      "target": "tool-calls",
+      "source": "notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks",
+      "target": "retrieval-augmented-generation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
