@@ -41746,6 +41746,84 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "micp": {
+   "name": "MiCP",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-shot-cp-methods": {
+   "name": "single-shot CP methods",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adaptive-rag": {
+   "name": "adaptive RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "triviaqa": {
+   "name": "TriviaQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "2wikimhqa": {
+   "name": "2WikiMHQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemma-2-9b-it": {
+   "name": "Gemma-2-9B-IT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-per-turn-conformal-calibration": {
+   "name": "naive per-turn conformal calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-preserving-budget": {
+   "name": "coverage-preserving budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bare-margin-guard": {
+   "name": "bare margin guard",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grid-search": {
+   "name": "grid search",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "can-t-answer": {
+   "name": "Can't Answer",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interleaving": {
+   "name": "interleaving",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-dumping": {
+   "name": "context dumping",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -61561,6 +61639,86 @@
    "string": 0.704,
    "cosine": 0.868,
    "note": "record-actions-at-dispatch-not-at-narration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MiCP",
+   "b": "MCP",
+   "b_id": "mcp",
+   "string": 0.857,
+   "cosine": 0.82,
+   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-shot CP methods",
+   "b": "single-shot",
+   "b_id": "single-shot",
+   "string": 0.88,
+   "cosine": 0.836,
+   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "adaptive RAG",
+   "b": "adaptive re-asking",
+   "b_id": "adaptive-re-asking",
+   "string": 0.8,
+   "cosine": 0.735,
+   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "2WikiMHQA",
+   "b": "2WikiMultiHopQA",
+   "b_id": "2wikimultihopqa",
+   "string": 0.75,
+   "cosine": 0.925,
+   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gemma-2-9B-IT",
+   "b": "Gemma-4-31B-it",
+   "b_id": "gemma-4-31b-it",
+   "string": 0.815,
+   "cosine": 0.87,
+   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "grid search",
+   "b": "hybrid search",
+   "b_id": "hybrid-search",
+   "string": 0.833,
+   "cosine": 0.776,
+   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "interleaving",
+   "b": "Adaptive interleaving",
+   "b_id": "adaptive-interleaving",
+   "string": 0.727,
+   "cosine": 0.9,
+   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context dumping",
+   "b": "Context binding",
+   "b_id": "context-binding",
+   "string": 0.8,
+   "cosine": 0.784,
+   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

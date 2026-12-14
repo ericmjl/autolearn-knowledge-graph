@@ -1,0 +1,178 @@
+{
+ "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9f4209bef12a2888",
+ "extracted_at": "2026-12-14T13:23:39-05:00",
+ "prompt_tokens": 1644,
+ "completion_tokens": 5614,
+ "reasoning_tokens": 3360,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 501.9,
+ "completion_tokens_all": 17614,
+ "entities": [
+  {
+   "name": "MiCP",
+   "type": "Method",
+   "quote": "MiCP, a conformal prediction framework for multi-turn LLM reasoning, allocates the overall error budget across turns instead of applying a single global threshold."
+  },
+  {
+   "name": "single-shot CP methods",
+   "type": "Method",
+   "quote": "It assigns distinct error budgets to different turns, enabling early stopping while maintaining an overall coverage guarantee, which single-shot CP methods cannot provide."
+  },
+  {
+   "name": "adaptive RAG",
+   "type": "Method",
+   "quote": "Every adaptive RAG and ReAct pipeline needs to decide when to stop"
+  },
+  {
+   "name": "ReAct",
+   "type": "Method",
+   "quote": "Every adaptive RAG and ReAct pipeline needs to decide when to stop"
+  },
+  {
+   "name": "NQ",
+   "type": "Dataset",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy."
+  },
+  {
+   "name": "TriviaQA",
+   "type": "Dataset",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy."
+  },
+  {
+   "name": "HotpotQA",
+   "type": "Dataset",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy."
+  },
+  {
+   "name": "MuSiQue",
+   "type": "Dataset",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy."
+  },
+  {
+   "name": "2WikiMHQA",
+   "type": "Dataset",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy."
+  },
+  {
+   "name": "Gemma-2-9B-IT",
+   "type": "Tool",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy."
+  },
+  {
+   "name": "GPT-4o-mini",
+   "type": "Tool",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy."
+  }
+ ],
+ "relations": [
+  {
+   "source": "MiCP",
+   "relation": "improves_on",
+   "target": "single-shot CP methods",
+   "quote": "MiCP is the first conformal prediction framework for multi-turn LLM reasoning with adaptive stopping. It assigns distinct error budgets to different turns, enabling early stopping while maintaining an overall coverage guarantee, which single-shot CP methods cannot provide.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MiCP provides a guarantee single-shot CP methods cannot."
+  },
+  {
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places MiCP on NQ among five QA benchmarks."
+  },
+  {
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "TriviaQA",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places MiCP on TriviaQA among five QA benchmarks."
+  },
+  {
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places MiCP on HotpotQA among five QA benchmarks."
+  },
+  {
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places MiCP on MuSiQue among five QA benchmarks."
+  },
+  {
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "2WikiMHQA",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places MiCP on 2WikiMHQA among five QA benchmarks."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "composite metric",
+    "type": "Metric",
+    "quote": "MiCP introduces a composite metric that jointly rewards coverage validity and answering efficiency."
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "composite metric",
+    "relation": "proposed_by",
+    "target": "MiCP",
+    "quote": "MiCP introduces a composite metric that jointly rewards coverage validity and answering efficiency."
+   },
+   "reason": "endpoint not an extracted entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "MiCP",
+    "relation": "evaluated_on",
+    "target": "adaptive RAG",
+    "quote": "MiCP achieves target coverage on adaptive RAG and ReAct benchmarks while reducing turns, cost, and prediction set size."
+   },
+   "reason": "evaluated_on target is Method"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Gemma-2-9B-IT",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+   "verifier": "co_mention",
+   "verifier_reason": "Gemma-2-9B-IT and NQ are mentioned together, but Gemma is not stated as evaluated on NQ."
+  },
+  {
+   "source": "GPT-4o-mini",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-4o-mini and NQ are mentioned together, but GPT-4o-mini is not stated as evaluated on NQ."
+  }
+ ]
+}

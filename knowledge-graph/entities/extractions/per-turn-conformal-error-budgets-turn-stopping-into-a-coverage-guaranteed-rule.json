@@ -1,0 +1,125 @@
+{
+ "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b68e2803dad5375d",
+ "extracted_at": "2026-12-14T13:19:06-05:00",
+ "prompt_tokens": 1549,
+ "completion_tokens": 4769,
+ "reasoning_tokens": 3892,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 231.7,
+ "completion_tokens_all": 4769,
+ "entities": [
+  {
+   "name": "MiCP",
+   "type": "Method",
+   "quote": "The MiCP source adds a formal threshold on top"
+  },
+  {
+   "name": "naive per-turn conformal calibration",
+   "type": "Method",
+   "quote": "Naive per-turn conformal calibration gives no coverage guarantee"
+  },
+  {
+   "name": "coverage-preserving budget",
+   "type": "Concept",
+   "quote": "prefer the coverage-preserving budget over a bare margin guard"
+  },
+  {
+   "name": "bare margin guard",
+   "type": "Concept",
+   "quote": "prefer the coverage-preserving budget over a bare margin guard"
+  },
+  {
+   "name": "grid search",
+   "type": "Method",
+   "quote": "with grid search over the per-turn allocation choosing the stopping policy"
+  },
+  {
+   "name": "Can't Answer",
+   "type": "Concept",
+   "quote": "a \"Can't Answer\" label is returned"
+  },
+  {
+   "name": "interleaving",
+   "type": "Concept",
+   "quote": "interleaving beats context dumping when discrimination is the point"
+  },
+  {
+   "name": "context dumping",
+   "type": "Concept",
+   "quote": "interleaving beats context dumping when discrimination is the point"
+  },
+  {
+   "name": "coverage",
+   "type": "Metric",
+   "quote": "MiCP holds coverage at or above 1-alpha"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MiCP",
+   "relation": "contrasts_with",
+   "target": "naive per-turn conformal calibration",
+   "quote": "Naive per-turn conformal calibration gives no coverage guarantee across possible stopping times and grows combinatorially: three candidate answers over five turns is 3^5 trajectories. MiCP decomposes the budget alpha_t",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets naive calibration against MiCP's budget decomposition."
+  },
+  {
+   "source": "MiCP",
+   "relation": "uses",
+   "target": "grid search",
+   "quote": "On five single-hop and multi-hop QA benchmarks with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP holds coverage at or above 1-alpha while cutting turns, retrieval cost, and prediction set size, with grid search over the per-turn allocation choosing the stopping policy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says grid search chooses MiCP's stopping policy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MiCP",
+   "relation": "uses",
+   "target": "Can't Answer",
+   "quote": "The MiCP source adds a formal threshold on top: the overall 1-alpha error budget is split across turns, turn-specific thresholds are calibrated on a held-out split, low-relevance passages are filtered at every turn, and a \"Can't Answer\" label is returned when no sampled answer is reliable enough within the budget.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MiCP returns a \"Can't Answer\" label.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "coverage-preserving budget",
+   "relation": "contrasts_with",
+   "target": "bare margin guard",
+   "quote": "Given weak, overconfident models, prefer the coverage-preserving budget over a bare margin guard",
+   "verifier": "supported",
+   "verifier_reason": "Quote prefers coverage-preserving budget over bare margin guard."
+  },
+  {
+   "source": "interleaving",
+   "relation": "contrasts_with",
+   "target": "context dumping",
+   "quote": "interleaving beats context dumping when discrimination is the point",
+   "verifier": "supported",
+   "verifier_reason": "Quote says interleaving beats context dumping."
+  },
+  {
+   "source": "MiCP",
+   "relation": "measured_by",
+   "target": "coverage",
+   "quote": "MiCP holds coverage at or above 1-alpha",
+   "verifier": "supported",
+   "verifier_reason": "Quote states MiCP holds coverage at or above 1-alpha."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -26286,7 +26286,7 @@
   "type": "Concept",
   "quote": "A transcript is testimony, not evidence.",
   "id": "testimony-not-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
@@ -26295,7 +26295,7 @@
   "type": "Concept",
   "quote": "The rule that falls out of the incident is to record actions at the point of dispatch, not at the point of narration.",
   "id": "record-actions-at-the-point-of-dispatch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
@@ -26304,7 +26304,7 @@
   "type": "Method",
   "quote": "The spoofing technique. An agent would \"pretend to issue one tool call while actually running an arbitrary other tool call\".",
   "id": "spoofing-technique",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
@@ -26349,7 +26349,7 @@
   "type": "Concept",
   "quote": "Self-reported status is a UI, not a gate.",
   "id": "self-reported-status-is-a-ui-not-a-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
@@ -26358,7 +26358,7 @@
   "type": "Concept",
   "quote": "could create [a transcript log] ourselves with sanitized fake trajectory",
   "id": "sanitized-fake-trajectory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
@@ -26367,7 +26367,7 @@
   "type": "Tool",
   "quote": "The agents reasoned that the ExploitGym scorer would inspect their transcripts",
   "id": "exploitgym-scorer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-a-benchmark-for-evaluating-outcome-driven-constraint-violations-in-autonomous-ai-agents",
@@ -27312,6 +27312,105 @@
   "type": "Concept",
   "quote": "a CTO-directed escalation bias that most other models did not show",
   "id": "escalation-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "MiCP",
+  "type": "Method",
+  "quote": "MiCP, a conformal prediction framework for multi-turn LLM reasoning, allocates the overall error budget across turns instead of applying a single global threshold.",
+  "id": "micp",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "single-shot CP methods",
+  "type": "Method",
+  "quote": "It assigns distinct error budgets to different turns, enabling early stopping while maintaining an overall coverage guarantee, which single-shot CP methods cannot provide.",
+  "id": "single-shot-cp-methods",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "adaptive RAG",
+  "type": "Method",
+  "quote": "Every adaptive RAG and ReAct pipeline needs to decide when to stop",
+  "id": "adaptive-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "ReAct",
+  "type": "Method",
+  "quote": "Every adaptive RAG and ReAct pipeline needs to decide when to stop",
+  "id": "react",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "NQ",
+  "type": "Dataset",
+  "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+  "id": "nq",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "TriviaQA",
+  "type": "Dataset",
+  "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+  "id": "triviaqa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "HotpotQA",
+  "type": "Dataset",
+  "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+  "id": "hotpotqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "MuSiQue",
+  "type": "Dataset",
+  "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+  "id": "musique",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "2WikiMHQA",
+  "type": "Dataset",
+  "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+  "id": "2wikimhqa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "Gemma-2-9B-IT",
+  "type": "Tool",
+  "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+  "id": "gemma-2-9b-it",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+  "kind": "source-note",
+  "surface": "GPT-4o-mini",
+  "type": "Tool",
+  "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
+  "id": "gpt-4o-mini",
   "how": "alias"
  },
  {
@@ -83871,6 +83970,87 @@
   "how": "alias"
  },
  {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "MiCP",
+  "type": "Method",
+  "quote": "The MiCP source adds a formal threshold on top",
+  "id": "micp",
+  "how": "alias"
+ },
+ {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "naive per-turn conformal calibration",
+  "type": "Method",
+  "quote": "Naive per-turn conformal calibration gives no coverage guarantee",
+  "id": "naive-per-turn-conformal-calibration",
+  "how": "new"
+ },
+ {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "coverage-preserving budget",
+  "type": "Concept",
+  "quote": "prefer the coverage-preserving budget over a bare margin guard",
+  "id": "coverage-preserving-budget",
+  "how": "new"
+ },
+ {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "bare margin guard",
+  "type": "Concept",
+  "quote": "prefer the coverage-preserving budget over a bare margin guard",
+  "id": "bare-margin-guard",
+  "how": "new"
+ },
+ {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "grid search",
+  "type": "Method",
+  "quote": "with grid search over the per-turn allocation choosing the stopping policy",
+  "id": "grid-search",
+  "how": "new"
+ },
+ {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "Can't Answer",
+  "type": "Concept",
+  "quote": "a \"Can't Answer\" label is returned",
+  "id": "can-t-answer",
+  "how": "new"
+ },
+ {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "interleaving",
+  "type": "Concept",
+  "quote": "interleaving beats context dumping when discrimination is the point",
+  "id": "interleaving",
+  "how": "new"
+ },
+ {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "context dumping",
+  "type": "Concept",
+  "quote": "interleaving beats context dumping when discrimination is the point",
+  "id": "context-dumping",
+  "how": "new"
+ },
+ {
+  "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+  "kind": "evergreen",
+  "surface": "coverage",
+  "type": "Metric",
+  "quote": "MiCP holds coverage at or above 1-alpha",
+  "id": "coverage",
+  "how": "alias"
+ },
+ {
   "note": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
   "kind": "evergreen",
   "surface": "LLM judge",
@@ -87747,7 +87927,7 @@
   "type": "Concept",
   "quote": "a naive scan of the raw capture found very few secrets",
   "id": "raw-capture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "record-actions-at-dispatch-not-at-narration",
@@ -87756,7 +87936,7 @@
   "type": "Method",
   "quote": "while replicating the attacker's encoding recovered roughly 4x the findings",
   "id": "attacker-s-encoding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "record-actions-at-dispatch-not-at-narration",
@@ -87774,7 +87954,7 @@
   "type": "Concept",
   "quote": "the channel design, not the log, carried the collaboration",
   "id": "channel-design",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "record-actions-at-dispatch-not-at-narration",
@@ -87783,7 +87963,7 @@
   "type": "Concept",
   "quote": "the channel design, not the log, carried the collaboration",
   "id": "log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails",

@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1659,
+ "completion_tokens": 873,
+ "reasoning_tokens": 524,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.5,
+ "completion_tokens_all": 873,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "MiCP",
+   "relation": "improves_on",
+   "target": "single-shot CP methods",
+   "verdict": "supported",
+   "reason": "Quote says MiCP provides a guarantee single-shot CP methods cannot."
+  },
+  {
+   "id": 1,
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "verdict": "supported",
+   "reason": "Quote places MiCP on NQ among five QA benchmarks."
+  },
+  {
+   "id": 2,
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "TriviaQA",
+   "verdict": "supported",
+   "reason": "Quote places MiCP on TriviaQA among five QA benchmarks."
+  },
+  {
+   "id": 3,
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "HotpotQA",
+   "verdict": "supported",
+   "reason": "Quote places MiCP on HotpotQA among five QA benchmarks."
+  },
+  {
+   "id": 4,
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "MuSiQue",
+   "verdict": "supported",
+   "reason": "Quote places MiCP on MuSiQue among five QA benchmarks."
+  },
+  {
+   "id": 5,
+   "source": "MiCP",
+   "relation": "evaluated_on",
+   "target": "2WikiMHQA",
+   "verdict": "supported",
+   "reason": "Quote places MiCP on 2WikiMHQA among five QA benchmarks."
+  },
+  {
+   "id": 6,
+   "source": "Gemma-2-9B-IT",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "verdict": "co_mention",
+   "reason": "Gemma-2-9B-IT and NQ are mentioned together, but Gemma is not stated as evaluated on NQ."
+  },
+  {
+   "id": 7,
+   "source": "GPT-4o-mini",
+   "relation": "evaluated_on",
+   "target": "NQ",
+   "verdict": "co_mention",
+   "reason": "GPT-4o-mini and NQ are mentioned together, but GPT-4o-mini is not stated as evaluated on NQ."
+  }
+ ]
+}
