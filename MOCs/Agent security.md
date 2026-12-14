@@ -86,6 +86,7 @@
 - [[notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study|Adapting Insider Risk mitigations for Agentic Misalignment: an empirical study]]
 - [[notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length|Classifier Context Rot: Monitor Performance Degrades with Context Length]]
 - [[notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges|Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges]]
+- [[notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for|Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For]]
 
 ## Notes
 
@@ -170,6 +171,7 @@
 - [[construction-validity-does-not-guarantee-a-probe-fires-pre-action|Construction validity does not guarantee a probe fires pre-action]]
 - [[artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare|Artifact checks catch covert sabotage; prevention channels keep sabotage rare]]
 - [[a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming|A static-catalog least-privilege gateway waits on the registry that is coming]]
+- [[action-layer-monitoring-and-human-gates-close-the-trifecta-circuit|Action-layer monitoring and human gates close the trifecta circuit]]
 
 ## Open questions
 

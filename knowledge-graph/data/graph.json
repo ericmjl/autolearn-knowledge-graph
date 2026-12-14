@@ -28750,6 +28750,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it.md"
+    },
+    {
+      "id": "raw-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "type": "RawArticle",
+      "label": "Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For",
+      "title": "Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For",
+      "url": "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
+      "hash_sha256": "0872b706ed12cca6",
+      "fetched_at": "2026-12-14T00:01:48Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for.md",
+      "created_at": "2026-12-14T00:15:16Z"
+    },
+    {
+      "id": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "type": "SourceNote",
+      "label": "Notes on: Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For",
+      "title": "Notes on: Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For",
+      "raw": "your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "url": "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
+      "created_at": "2026-12-14T00:02:37Z",
+      "updated_at": "2026-12-14T00:02:37Z",
+      "path": "source-notes/notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for.md"
+    },
+    {
+      "id": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "type": "EvergreenNote",
+      "label": "Action-layer monitoring and human gates close the trifecta circuit",
+      "title": "Action-layer monitoring and human gates close the trifecta circuit",
+      "slug": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "inputs": [
+        "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+        "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta"
+      ],
+      "provenance_urls": [
+        "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-14T00:11:46Z",
+      "updated_at": "2026-12-14T00:11:46Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/action-layer-monitoring-and-human-gates-close-the-trifecta-circuit.md"
     }
   ],
   "edges": [
@@ -43414,6 +43460,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-counting-the-prompt-the-model-actually-saw",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-counting-the-prompt-the-model-actually-saw",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-counting-the-prompt-the-model-actually-saw",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -45845,6 +45919,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "raw-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts",
       "target": "raw-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts"
     },
@@ -46610,6 +46689,16 @@
       "type": "SYNTHESIZES",
       "source": "abstention-drift-is-the-leading-canary-for-judge-reliability-at-scale",
       "target": "recalibrated-judges-hold-on-current-traffic-the-holdout-cannot-certify-hidden-failures"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta"
     },
     {
       "type": "SYNTHESIZES",
@@ -53063,29 +53152,64 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-counting-the-prompt-the-model-actually-saw",
-      "target": "tool-results",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "code-execution",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-counting-the-prompt-the-model-actually-saw",
-      "target": "context-compaction",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-counting-the-prompt-the-model-actually-saw",
-      "target": "input-tokens",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
-      "target": "token-budget",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "agents-need",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "lethal-trifecta",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "agent-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
