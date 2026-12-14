@@ -1539,6 +1539,13 @@
   "publication": "langfuse.com",
   "date": "2026-11-11"
  },
+ "how-to-measure-ai-agent-cost-per-workflow-first-deploy": {
+  "title": "How to measure AI agent cost per workflow | First Deploy",
+  "url": "https://firstdeploy.ai/ai-agent-cost-per-workflow/",
+  "authors": "Daniel Graham",
+  "publication": "AgentHive Inc",
+  "date": "2026-11-10"
+ },
  "how-to-regression-test-self-evolving-ai-agent-edits": {
   "title": "How to regression-test self-evolving AI agent edits",
   "url": "https://bonfiresystems.com/blog/regression-test-self-evolving-ai-agent-edits",
@@ -2637,6 +2644,13 @@
   "authors": "Wangchunshu Zhou",
   "publication": "arXiv",
   "date": "2026-08-24"
+ },
+ "secure-retrieval-augmented-generation-against-poisoning-attacks": {
+  "title": "Secure Retrieval-Augmented Generation against Poisoning Attacks",
+  "url": "https://arxiv.org/html/2510.25025",
+  "authors": "",
+  "publication": "arXiv",
+  "date": "2026-01-31"
  },
  "securing-ai-agents-lessons-from-real-world-deployment": {
   "title": "Securing AI Agents: Lessons From Real-World Deployment",
