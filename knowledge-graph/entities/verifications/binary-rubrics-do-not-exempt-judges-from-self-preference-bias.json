@@ -1,0 +1,22 @@
+{
+ "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 860,
+ "completion_tokens": 201,
+ "reasoning_tokens": 138,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.2,
+ "completion_tokens_all": 201,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "per-criterion binary verdicts",
+   "relation": "contrasts_with",
+   "target": "single holistic score",
+   "verdict": "supported",
+   "reason": "Quote sets per-criterion binary verdicts \"rather than\" a single holistic score, contrasting the two."
+  }
+ ]
+}

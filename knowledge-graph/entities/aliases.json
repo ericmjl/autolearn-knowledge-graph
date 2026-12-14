@@ -40666,6 +40666,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "label-driven-bias": {
+   "name": "label-driven bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-criterion-binary-verdicts": {
+   "name": "per-criterion binary verdicts",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-holistic-score": {
+   "name": "single holistic score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ensembling-multiple-judges": {
+   "name": "Ensembling multiple judges",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "negative-rubrics": {
+   "name": "Negative rubrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric-based-evaluation": {
+   "name": "Rubric-Based Evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ensembling": {
+   "name": "Ensembling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-preference-bias-in-rubric-based-evaluation-of-large-language-models": {
+   "name": "Self-Preference Bias in Rubric-Based Evaluation of Large Language Models",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -59791,6 +59839,36 @@
    "string": 0.85,
    "cosine": 0.868,
    "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-criterion binary verdicts",
+   "b": "binary verdicts",
+   "b_id": "binary-verdicts",
+   "string": 0.667,
+   "cosine": 0.879,
+   "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Rubric-Based Evaluation",
+   "b": "rubric-based grading",
+   "b_id": "rubric-based-grading",
+   "string": 0.744,
+   "cosine": 0.908,
+   "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Ensembling",
+   "b": "Ensembles",
+   "b_id": "ensembles",
+   "string": 0.778,
+   "cosine": 0.567,
+   "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

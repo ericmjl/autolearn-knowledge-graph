@@ -1,0 +1,81 @@
+{
+ "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7268ebac568aa100",
+ "extracted_at": "2026-12-14T00:18:59-05:00",
+ "prompt_tokens": 1392,
+ "completion_tokens": 5378,
+ "reasoning_tokens": 4870,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 229.9,
+ "completion_tokens_all": 5378,
+ "entities": [
+  {
+   "name": "self-preference bias",
+   "type": "Concept",
+   "quote": "Binary rubrics do not exempt judges from self-preference bias."
+  },
+  {
+   "name": "label-driven bias",
+   "type": "Concept",
+   "quote": "This is a per-criterion version of the label-driven bias in the label-driven bias note"
+  },
+  {
+   "name": "per-criterion binary verdicts",
+   "type": "Method",
+   "quote": "the bias runs through per-criterion binary verdicts rather than a single holistic score"
+  },
+  {
+   "name": "single holistic score",
+   "type": "Concept",
+   "quote": "the bias runs through per-criterion binary verdicts rather than a single holistic score"
+  },
+  {
+   "name": "Ensembling multiple judges",
+   "type": "Method",
+   "quote": "Ensembling multiple judges mitigates the bias in rubric settings just as in other settings"
+  },
+  {
+   "name": "IFEval",
+   "type": "Dataset",
+   "quote": "on IFEval and LiveCodeBench with programmatically verifiable criteria"
+  },
+  {
+   "name": "LiveCodeBench",
+   "type": "Dataset",
+   "quote": "on IFEval and LiveCodeBench with programmatically verifiable criteria"
+  },
+  {
+   "name": "HealthBench",
+   "type": "Dataset",
+   "quote": "on HealthBench, a medical chat benchmark with subjective rubrics"
+  },
+  {
+   "name": "Negative rubrics",
+   "type": "Concept",
+   "quote": "Negative rubrics and subjective topics like communication and emergency referrals are particularly susceptible"
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-criterion binary verdicts",
+   "relation": "contrasts_with",
+   "target": "single holistic score",
+   "quote": "the bias runs through per-criterion binary verdicts rather than a single holistic score",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets per-criterion binary verdicts \"rather than\" a single holistic score, contrasting the two."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 1
+ },
+ "rejected_by_verifier": []
+}

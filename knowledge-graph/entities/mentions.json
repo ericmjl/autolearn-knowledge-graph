@@ -7596,6 +7596,87 @@
   "how": "alias"
  },
  {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "self-preference bias",
+  "type": "Concept",
+  "quote": "Binary rubrics do not exempt judges from self-preference bias.",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "label-driven bias",
+  "type": "Concept",
+  "quote": "This is a per-criterion version of the label-driven bias in the label-driven bias note",
+  "id": "label-driven-bias",
+  "how": "new"
+ },
+ {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "per-criterion binary verdicts",
+  "type": "Method",
+  "quote": "the bias runs through per-criterion binary verdicts rather than a single holistic score",
+  "id": "per-criterion-binary-verdicts",
+  "how": "new"
+ },
+ {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "single holistic score",
+  "type": "Concept",
+  "quote": "the bias runs through per-criterion binary verdicts rather than a single holistic score",
+  "id": "single-holistic-score",
+  "how": "new"
+ },
+ {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "Ensembling multiple judges",
+  "type": "Method",
+  "quote": "Ensembling multiple judges mitigates the bias in rubric settings just as in other settings",
+  "id": "ensembling-multiple-judges",
+  "how": "new"
+ },
+ {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "IFEval",
+  "type": "Dataset",
+  "quote": "on IFEval and LiveCodeBench with programmatically verifiable criteria",
+  "id": "ifeval",
+  "how": "alias"
+ },
+ {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "LiveCodeBench",
+  "type": "Dataset",
+  "quote": "on IFEval and LiveCodeBench with programmatically verifiable criteria",
+  "id": "livecodebench",
+  "how": "alias"
+ },
+ {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "HealthBench",
+  "type": "Dataset",
+  "quote": "on HealthBench, a medical chat benchmark with subjective rubrics",
+  "id": "healthbench",
+  "how": "alias"
+ },
+ {
+  "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "Negative rubrics",
+  "type": "Concept",
+  "quote": "Negative rubrics and subjective topics like communication and emergency referrals are particularly susceptible",
+  "id": "negative-rubrics",
+  "how": "new"
+ },
+ {
   "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
   "kind": "evergreen",
   "surface": "Sufficiency gates",
@@ -41550,7 +41631,7 @@
   "type": "Method",
   "quote": "DRACO trains long-horizon tool-using agents in an outcome-blind regime",
   "id": "draco",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
@@ -41586,7 +41667,7 @@
   "type": "Metric",
   "quote": "AppWorld_TN TGC rises 69.4 to 85.3",
   "id": "tgc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
@@ -41595,7 +41676,7 @@
   "type": "Metric",
   "quote": "SGC 41.1 to 70.6 (+29.5)",
   "id": "sgc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
@@ -41622,7 +41703,7 @@
   "type": "Concept",
   "quote": "Dynamic rubrics resist saturation; static ones saturate",
   "id": "dynamic-rubrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
@@ -41631,7 +41712,7 @@
   "type": "Concept",
   "quote": "Static rubrics saturate in the mid-90s within about 25 steps",
   "id": "static-rubrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
@@ -41640,7 +41721,7 @@
   "type": "Concept",
   "quote": "DRACO trains long-horizon tool-using agents in an outcome-blind regime",
   "id": "outcome-blind-regime",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
@@ -41649,7 +41730,7 @@
   "type": "Method",
   "quote": "Self-judge cuts judge cost 5.1x without losing performance",
   "id": "self-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-covariate-drift-cost-a-fraud-model-dearly",
@@ -66807,6 +66888,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "kind": "source-note",
+  "surface": "Self-Preference Bias",
+  "type": "Concept",
+  "quote": "first study of self-preference bias (SPB) in rubric-based evaluation",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "kind": "source-note",
+  "surface": "Rubric-Based Evaluation",
+  "type": "Concept",
+  "quote": "rubric-based evaluation, where judges issue binary verdicts on individual criteria",
+  "id": "rubric-based-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "kind": "source-note",
+  "surface": "IFEval",
+  "type": "Dataset",
+  "quote": "Using IFEval and LiveCodeBench, benchmarks with programmatically verifiable rubrics",
+  "id": "ifeval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "kind": "source-note",
+  "surface": "LiveCodeBench",
+  "type": "Dataset",
+  "quote": "Using IFEval and LiveCodeBench, benchmarks with programmatically verifiable rubrics",
+  "id": "livecodebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "kind": "source-note",
+  "surface": "HealthBench",
+  "type": "Dataset",
+  "quote": "On HealthBench, a medical chat benchmark with subjective rubrics, SPB skews model scores by up to 10 points",
+  "id": "healthbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "kind": "source-note",
+  "surface": "Ensembling",
+  "type": "Method",
+  "quote": "Ensembling multiple judges helps mitigate SPB, but without fully eliminating it",
+  "id": "ensembling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "kind": "source-note",
+  "surface": "Negative rubrics",
+  "type": "Concept",
+  "quote": "Negative rubrics and subjective topics like communication and emergency referrals are particularly susceptible to SPB.",
+  "id": "negative-rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "kind": "source-note",
+  "surface": "Self-Preference Bias in Rubric-Based Evaluation of Large Language Models",
+  "type": "Paper",
+  "quote": "Notes on: Self-Preference Bias in Rubric-Based Evaluation of Large Language Models",
+  "id": "self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+  "how": "new"
+ },
+ {
   "note": "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems",
   "kind": "source-note",
   "surface": "Semantic Chameleon",
@@ -91383,7 +91536,7 @@
   "type": "Method",
   "quote": "Step credit then redistributes the trajectory advantage in closed form across the steps the judge implicates, with no learned attribution module.",
   "id": "step-credit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
@@ -91401,7 +91554,7 @@
   "type": "Dataset",
   "quote": "on fixed rubrics, adding step credit costs 3.7 TGC at p^3 on the harder AppWorld_TC split, while on per-trajectory rubrics it adds 1.4 TGC.",
   "id": "appworld_tc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
@@ -91455,7 +91608,7 @@
   "type": "Concept",
   "quote": "eval must report pass^k and milestone traces per duration bucket instead of a single terminal score.",
   "id": "single-terminal-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
@@ -91464,7 +91617,7 @@
   "type": "Concept",
   "quote": "a milestone path recorded next to the verdict",
   "id": "milestone-path",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
@@ -91473,7 +91626,7 @@
   "type": "Concept",
   "quote": "so a run is never allowed to block generation on a lone terminal score.",
   "id": "lone-terminal-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "stored-reasoning-traces-are-secret-bearing-artifacts",
