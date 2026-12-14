@@ -1,0 +1,86 @@
+{
+ "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1374,
+ "completion_tokens": 1265,
+ "reasoning_tokens": 920,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.0,
+ "completion_tokens_all": 1265,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DRACO",
+   "relation": "uses",
+   "target": "Step credit",
+   "verdict": "supported",
+   "reason": "DRACO source uses Step credit to redistribute trajectory advantage."
+  },
+  {
+   "id": 1,
+   "source": "Step credit",
+   "relation": "evaluated_on",
+   "target": "AppWorld_TC",
+   "verdict": "supported",
+   "reason": "Step credit is evaluated on the harder AppWorld_TC split."
+  },
+  {
+   "id": 2,
+   "source": "Step credit",
+   "relation": "measured_by",
+   "target": "TGC",
+   "verdict": "supported",
+   "reason": "Step credit is reported in TGC cost units."
+  },
+  {
+   "id": 3,
+   "source": "AppWorld_TC",
+   "relation": "measured_by",
+   "target": "TGC",
+   "verdict": "co_mention",
+   "reason": "TGC is tied to step credit, not to AppWorld_TC itself."
+  },
+  {
+   "id": 4,
+   "source": "pass@3",
+   "relation": "contrasts_with",
+   "target": "TGC",
+   "verdict": "supported",
+   "reason": "pass@3 is set against p^3 TGC gains."
+  },
+  {
+   "id": 5,
+   "source": "pass^k",
+   "relation": "contrasts_with",
+   "target": "single terminal score",
+   "verdict": "supported",
+   "reason": "pass^k is reported instead of a single terminal score."
+  },
+  {
+   "id": 6,
+   "source": "release gate",
+   "relation": "uses",
+   "target": "milestone path",
+   "verdict": "supported",
+   "reason": "Release gate records a milestone path next to the verdict."
+  },
+  {
+   "id": 7,
+   "source": "pass^k",
+   "relation": "depends_on",
+   "target": "duration bucket",
+   "verdict": "co_mention",
+   "reason": "pass^k is reported per duration bucket, not dependent on it."
+  },
+  {
+   "id": 8,
+   "source": "release gate",
+   "relation": "contrasts_with",
+   "target": "lone terminal score",
+   "verdict": "supported",
+   "reason": "Release gate avoids blocking on a lone terminal score."
+  }
+ ]
+}

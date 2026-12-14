@@ -1,0 +1,160 @@
+{
+ "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "36ce2e8427d42a25",
+ "extracted_at": "2026-12-13T23:19:35-05:00",
+ "prompt_tokens": 1394,
+ "completion_tokens": 5944,
+ "reasoning_tokens": 4485,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 263.4,
+ "completion_tokens_all": 5944,
+ "entities": [
+  {
+   "name": "Step credit",
+   "type": "Method",
+   "quote": "Step credit then redistributes the trajectory advantage in closed form across the steps the judge implicates, with no learned attribution module."
+  },
+  {
+   "name": "DRACO",
+   "type": "Method",
+   "quote": "In the DRACO source, a judge first proposes criteria from the task instruction, then extends them once per sampled rollout, merges the proposals into one group-wide set, and scores each trajectory against it once."
+  },
+  {
+   "name": "AppWorld_TC",
+   "type": "Dataset",
+   "quote": "on fixed rubrics, adding step credit costs 3.7 TGC at p^3 on the harder AppWorld_TC split, while on per-trajectory rubrics it adds 1.4 TGC."
+  },
+  {
+   "name": "TGC",
+   "type": "Metric",
+   "quote": "on fixed rubrics, adding step credit costs 3.7 TGC at p^3 on the harder AppWorld_TC split, while on per-trajectory rubrics it adds 1.4 TGC."
+  },
+  {
+   "name": "pass@3",
+   "type": "Metric",
+   "quote": "The gains concentrate in consistency, not discovery: p^3 TGC rises 25.2 points while pass@3 rises only 3.9."
+  },
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "Per the duration-decay note, pass^k must be reported per duration bucket, because failure accumulates super-linearly and a short-horizon number misleads a long-horizon deployment."
+  },
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "Build the release gate the same way the training loop builds credit: per-trajectory specificity, bucket-reported consistency, and a milestone path recorded next to the verdict, so a run is never allowed to block generation on a lone terminal score."
+  },
+  {
+   "name": "duration bucket",
+   "type": "Concept",
+   "quote": "pass^k must be reported per duration bucket, because failure accumulates super-linearly and a short-horizon number misleads a long-horizon deployment."
+  },
+  {
+   "name": "single terminal score",
+   "type": "Concept",
+   "quote": "eval must report pass^k and milestone traces per duration bucket instead of a single terminal score."
+  },
+  {
+   "name": "milestone path",
+   "type": "Concept",
+   "quote": "a milestone path recorded next to the verdict"
+  },
+  {
+   "name": "lone terminal score",
+   "type": "Concept",
+   "quote": "so a run is never allowed to block generation on a lone terminal score."
+  }
+ ],
+ "relations": [
+  {
+   "source": "DRACO",
+   "relation": "uses",
+   "target": "Step credit",
+   "quote": "In the DRACO source, a judge first proposes criteria from the task instruction, then extends them once per sampled rollout, merges the proposals into one group-wide set, and scores each trajectory against it once. Step credit then redistributes the trajectory advantage in closed form across the steps the judge implicates, with no learned attribution module.",
+   "verifier": "supported",
+   "verifier_reason": "DRACO source uses Step credit to redistribute trajectory advantage.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Step credit",
+   "relation": "evaluated_on",
+   "target": "AppWorld_TC",
+   "quote": "on fixed rubrics, adding step credit costs 3.7 TGC at p^3 on the harder AppWorld_TC split, while on per-trajectory rubrics it adds 1.4 TGC.",
+   "verifier": "supported",
+   "verifier_reason": "Step credit is evaluated on the harder AppWorld_TC split."
+  },
+  {
+   "source": "Step credit",
+   "relation": "measured_by",
+   "target": "TGC",
+   "quote": "on fixed rubrics, adding step credit costs 3.7 TGC at p^3 on the harder AppWorld_TC split, while on per-trajectory rubrics it adds 1.4 TGC.",
+   "verifier": "supported",
+   "verifier_reason": "Step credit is reported in TGC cost units."
+  },
+  {
+   "source": "pass@3",
+   "relation": "contrasts_with",
+   "target": "TGC",
+   "quote": "The gains concentrate in consistency, not discovery: p^3 TGC rises 25.2 points while pass@3 rises only 3.9.",
+   "verifier": "supported",
+   "verifier_reason": "pass@3 is set against p^3 TGC gains."
+  },
+  {
+   "source": "pass^k",
+   "relation": "contrasts_with",
+   "target": "single terminal score",
+   "quote": "eval must report pass^k and milestone traces per duration bucket instead of a single terminal score.",
+   "verifier": "supported",
+   "verifier_reason": "pass^k is reported instead of a single terminal score."
+  },
+  {
+   "source": "release gate",
+   "relation": "uses",
+   "target": "milestone path",
+   "quote": "Build the release gate the same way the training loop builds credit: per-trajectory specificity, bucket-reported consistency, and a milestone path recorded next to the verdict, so a run is never allowed to block generation on a lone terminal score.",
+   "verifier": "supported",
+   "verifier_reason": "Release gate records a milestone path next to the verdict.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "release gate",
+   "relation": "contrasts_with",
+   "target": "lone terminal score",
+   "quote": "Build the release gate the same way the training loop builds credit: per-trajectory specificity, bucket-reported consistency, and a milestone path recorded next to the verdict, so a run is never allowed to block generation on a lone terminal score.",
+   "verifier": "supported",
+   "verifier_reason": "Release gate avoids blocking on a lone terminal score."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AppWorld_TC",
+   "relation": "measured_by",
+   "target": "TGC",
+   "quote": "on fixed rubrics, adding step credit costs 3.7 TGC at p^3 on the harder AppWorld_TC split, while on per-trajectory rubrics it adds 1.4 TGC.",
+   "verifier": "co_mention",
+   "verifier_reason": "TGC is tied to step credit, not to AppWorld_TC itself."
+  },
+  {
+   "source": "pass^k",
+   "relation": "depends_on",
+   "target": "duration bucket",
+   "quote": "pass^k must be reported per duration bucket, because failure accumulates super-linearly and a short-horizon number misleads a long-horizon deployment.",
+   "verifier": "co_mention",
+   "verifier_reason": "pass^k is reported per duration bucket, not dependent on it."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1044,
+ "completion_tokens": 931,
+ "reasoning_tokens": 733,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.8,
+ "completion_tokens_all": 931,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DRACO",
+   "relation": "uses",
+   "target": "outcome-blind regime",
+   "verdict": "supported",
+   "reason": "Quote says DRACO trains agents in an outcome-blind regime."
+  },
+  {
+   "id": 1,
+   "source": "DRACO",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "verdict": "supported",
+   "reason": "Quote says DRACO gains points on AppWorld."
+  },
+  {
+   "id": 2,
+   "source": "DRACO",
+   "relation": "measured_by",
+   "target": "TGC",
+   "verdict": "supported",
+   "reason": "Quote reports DRACO's TGC gain on AppWorld."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3.6-27B",
+   "relation": "measured_by",
+   "target": "TGC",
+   "verdict": "supported",
+   "reason": "Quote reports TGC rising for Qwen3.6-27B."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3.6-27B",
+   "relation": "measured_by",
+   "target": "SGC",
+   "verdict": "supported",
+   "reason": "Quote reports SGC rising for Qwen3.6-27B."
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "97066cd9e3157ecd",
+ "extracted_at": "2026-12-13T23:22:49-05:00",
+ "prompt_tokens": 1845,
+ "completion_tokens": 4374,
+ "reasoning_tokens": 3395,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 454.6,
+ "completion_tokens_all": 16374,
+ "entities": [
+  {
+   "name": "DRACO",
+   "type": "Method",
+   "quote": "DRACO trains long-horizon tool-using agents in an outcome-blind regime"
+  },
+  {
+   "name": "AppWorld",
+   "type": "Dataset",
+   "quote": "DRACO gains 15.9 TGC points on AppWorld with zero verifier use"
+  },
+  {
+   "name": "tau-bench",
+   "type": "Dataset",
+   "quote": "out-of-domain tau-bench SR rises 15.8 to 20.4 with no training on that benchmark"
+  },
+  {
+   "name": "Qwen3.6-27B",
+   "type": "Tool",
+   "quote": "On Qwen3.6-27B, AppWorld_TN TGC rises 69.4 to 85.3"
+  },
+  {
+   "name": "TGC",
+   "type": "Metric",
+   "quote": "AppWorld_TN TGC rises 69.4 to 85.3"
+  },
+  {
+   "name": "SGC",
+   "type": "Metric",
+   "quote": "SGC 41.1 to 70.6 (+29.5)"
+  },
+  {
+   "name": "pass@3",
+   "type": "Metric",
+   "quote": "TGC p^3 improves by 25.2 points while pass@3 rises only 3.9"
+  },
+  {
+   "name": "GRPO",
+   "type": "Method",
+   "quote": "Total push is conserved exactly as baseline GRPO"
+  },
+  {
+   "name": "Dynamic rubrics",
+   "type": "Concept",
+   "quote": "Dynamic rubrics resist saturation; static ones saturate"
+  },
+  {
+   "name": "Static rubrics",
+   "type": "Concept",
+   "quote": "Static rubrics saturate in the mid-90s within about 25 steps"
+  },
+  {
+   "name": "outcome-blind regime",
+   "type": "Concept",
+   "quote": "DRACO trains long-horizon tool-using agents in an outcome-blind regime"
+  },
+  {
+   "name": "Self-judge",
+   "type": "Method",
+   "quote": "Self-judge cuts judge cost 5.1x without losing performance"
+  }
+ ],
+ "relations": [
+  {
+   "source": "DRACO",
+   "relation": "uses",
+   "target": "outcome-blind regime",
+   "quote": "DRACO trains long-horizon tool-using agents in an outcome-blind regime",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DRACO trains agents in an outcome-blind regime.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DRACO",
+   "relation": "evaluated_on",
+   "target": "AppWorld",
+   "quote": "DRACO gains 15.9 TGC points on AppWorld with zero verifier use",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DRACO gains points on AppWorld."
+  },
+  {
+   "source": "DRACO",
+   "relation": "measured_by",
+   "target": "TGC",
+   "quote": "DRACO gains 15.9 TGC points on AppWorld with zero verifier use",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DRACO's TGC gain on AppWorld."
+  },
+  {
+   "source": "Qwen3.6-27B",
+   "relation": "measured_by",
+   "target": "TGC",
+   "quote": "On Qwen3.6-27B, AppWorld_TN TGC rises 69.4 to 85.3",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports TGC rising for Qwen3.6-27B."
+  },
+  {
+   "source": "Qwen3.6-27B",
+   "relation": "measured_by",
+   "target": "SGC",
+   "quote": "On Qwen3.6-27B, AppWorld_TN TGC rises 69.4 to 85.3 (+15.9) and SGC 41.1 to 70.6 (+29.5)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports SGC rising for Qwen3.6-27B."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AppWorld",
+    "relation": "measured_by",
+    "target": "TGC",
+    "quote": "AppWorld_TN TGC rises 69.4 to 85.3"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

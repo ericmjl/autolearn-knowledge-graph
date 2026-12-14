@@ -40594,6 +40594,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "draco": {
+   "name": "DRACO",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tgc": {
+   "name": "TGC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sgc": {
+   "name": "SGC",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dynamic-rubrics": {
+   "name": "Dynamic rubrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-rubrics": {
+   "name": "Static rubrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-blind-regime": {
+   "name": "outcome-blind regime",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-judge": {
+   "name": "Self-judge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-credit": {
+   "name": "Step credit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "appworld_tc": {
+   "name": "AppWorld_TC",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-terminal-score": {
+   "name": "single terminal score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "milestone-path": {
+   "name": "milestone path",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lone-terminal-score": {
+   "name": "lone terminal score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -59669,6 +59741,56 @@
    "string": 0.81,
    "cosine": 0.762,
    "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Static rubrics",
+   "b": "holistic rubrics",
+   "b_id": "holistic-rubrics",
+   "string": 0.786,
+   "cosine": 0.79,
+   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Self-judge",
+   "b": "SLM judges",
+   "b_id": "slm-judges",
+   "string": 0.842,
+   "cosine": 0.7,
+   "note": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AppWorld_TC",
+   "b": "AppWorld",
+   "b_id": "appworld",
+   "string": 0.842,
+   "cosine": 0.882,
+   "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "milestone path",
+   "b": "milestone traces",
+   "b_id": "milestone-traces",
+   "string": 0.759,
+   "cosine": 0.842,
+   "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lone terminal score",
+   "b": "single terminal score",
+   "b_id": "single-terminal-score",
+   "string": 0.85,
+   "cosine": 0.868,
+   "note": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
