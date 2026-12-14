@@ -40444,6 +40444,78 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "cost-per-result": {
+   "name": "cost per result",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-invoices": {
+   "name": "provider invoices",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monitoring-at-the-task-level": {
+   "name": "monitoring at the task level",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tag-runs-by-workflow": {
+   "name": "tag runs by workflow",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "separate-keys": {
+   "name": "separate keys",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "estimate-from-run-counts-and-sizes": {
+   "name": "estimate from run counts and sizes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "run-counts-and-sizes": {
+   "name": "run counts and sizes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "workflow-ranking": {
+   "name": "workflow ranking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "first-deploy": {
+   "name": "First Deploy",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "how-to-measure-ai-agent-cost-per-workflow": {
+   "name": "How to measure AI agent cost per workflow",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tagged-spend-per-accepted-result": {
+   "name": "Tagged spend per accepted result",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ranking-step": {
+   "name": "ranking step",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -59429,6 +59501,46 @@
    "string": 0.828,
    "cosine": 0.775,
    "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost per result",
+   "b": "cost per run",
+   "b_id": "cost-per-run",
+   "string": 0.815,
+   "cosine": 0.797,
+   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "separate keys",
+   "b": "separate agents",
+   "b_id": "separate-agents",
+   "string": 0.8,
+   "cosine": 0.77,
+   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "run counts and sizes",
+   "b": "estimate from run counts and sizes",
+   "b_id": "estimate-from-run-counts-and-sizes",
+   "string": 0.731,
+   "cosine": 0.908,
+   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Tagged spend per accepted result",
+   "b": "cost per accepted result",
+   "b_id": "cost-per-accepted-result",
+   "string": 0.75,
+   "cosine": 0.791,
+   "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

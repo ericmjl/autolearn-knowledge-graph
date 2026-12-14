@@ -1,0 +1,30 @@
+{
+ "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 890,
+ "completion_tokens": 279,
+ "reasoning_tokens": 198,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.9,
+ "completion_tokens_all": 279,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "First Deploy",
+   "relation": "uses",
+   "target": "ranking step",
+   "verdict": "supported",
+   "reason": "Quote says First Deploy method adds a ranking step."
+  },
+  {
+   "id": 1,
+   "source": "ranking step",
+   "relation": "uses",
+   "target": "cost per result",
+   "verdict": "supported",
+   "reason": "Ranking step sorts workflows by cost per result."
+  }
+ ]
+}

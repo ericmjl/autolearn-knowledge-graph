@@ -1,0 +1,93 @@
+{
+ "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "71739d6ad9b2be34",
+ "extracted_at": "2026-12-13T21:15:32-05:00",
+ "prompt_tokens": 1403,
+ "completion_tokens": 3691,
+ "reasoning_tokens": 3069,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 133.2,
+ "completion_tokens_all": 3691,
+ "entities": [
+  {
+   "name": "Tagged spend per accepted result",
+   "type": "Metric",
+   "quote": "Tagged spend per accepted result, tracked monthly and after every prompt or model change, is the accounting that tells you whether an agent workflow earns its tokens."
+  },
+  {
+   "name": "First Deploy",
+   "type": "Organization",
+   "quote": "In the First Deploy source, the method adds a ranking step: sort workflows by total cost and by cost per result"
+  },
+  {
+   "name": "ranking step",
+   "type": "Method",
+   "quote": "the method adds a ranking step: sort workflows by total cost and by cost per result"
+  },
+  {
+   "name": "cost per result",
+   "type": "Metric",
+   "quote": "sort workflows by total cost and by cost per result"
+  },
+  {
+   "name": "cost per token",
+   "type": "Metric",
+   "quote": "treat cost per token as a weak proxy, since a cheap model needing three retries can cost more per result."
+  },
+  {
+   "name": "scope",
+   "type": "Concept",
+   "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control."
+  },
+  {
+   "name": "routing",
+   "type": "Concept",
+   "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control."
+  },
+  {
+   "name": "automated verification",
+   "type": "Method",
+   "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control."
+  },
+  {
+   "name": "token control",
+   "type": "Concept",
+   "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control."
+  }
+ ],
+ "relations": [
+  {
+   "source": "First Deploy",
+   "relation": "uses",
+   "target": "ranking step",
+   "quote": "In the First Deploy source, the method adds a ranking step: sort workflows by total cost and by cost per result",
+   "verifier": "supported",
+   "verifier_reason": "Quote says First Deploy method adds a ranking step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ranking step",
+   "relation": "uses",
+   "target": "cost per result",
+   "quote": "the method adds a ranking step: sort workflows by total cost and by cost per result",
+   "verifier": "supported",
+   "verifier_reason": "Ranking step sorts workflows by cost per result.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 973,
+ "completion_tokens": 480,
+ "reasoning_tokens": 323,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.7,
+ "completion_tokens_all": 480,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cost per token",
+   "relation": "contrasts_with",
+   "target": "cost per result",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts cost per token as less useful than cost per result."
+  },
+  {
+   "id": 1,
+   "source": "provider invoices",
+   "relation": "contrasts_with",
+   "target": "monitoring at the task level",
+   "verdict": "supported",
+   "reason": "Quote contrasts provider invoices with task-level monitoring recommended instead."
+  },
+  {
+   "id": 2,
+   "source": "tag runs by workflow",
+   "relation": "uses",
+   "target": "separate keys",
+   "verdict": "supported",
+   "reason": "Quote says tag runs by workflow with separate keys."
+  },
+  {
+   "id": 3,
+   "source": "estimate from run counts and sizes",
+   "relation": "uses",
+   "target": "run counts and sizes",
+   "verdict": "supported",
+   "reason": "Quote says estimate from run counts and sizes."
+  }
+ ]
+}

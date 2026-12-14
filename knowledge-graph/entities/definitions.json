@@ -3065,9 +3065,9 @@
    "verifier_reason": "Passage directly states it plants corruption persisting between sessions across agent memory stores, extending attacks across time."
   },
   "agent-observability": {
-   "evidence_quote": "Agent observability is a lifecycle, not a dashboard.",
-   "generated_at": "2026-12-12T19:48:04-05:00",
-   "input_hash": "bf75e1c5ff1e7d12",
+   "evidence_quote": "Agent observability in production runs as four closed loops: trace reconstructs the execution chain, eval turns quality into comparable metrics, dataset solidifies failures into offline regression samples, and governance controls redaction, permissions, sampling, and retention.",
+   "generated_at": "2026-12-13T21:48:57-05:00",
+   "input_hash": "6a98ec616acd9af9",
    "model": "inkling-2-mini",
    "name": "Agent observability",
    "prompt_version": "d4",
@@ -3076,13 +3076,13 @@
     "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
     "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
     "notes-on-agent-observability-splunk",
-    "notes-on-agent-observability-splunk-ca1da2",
-    "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust"
+    "notes-on-agent-observability-splunk-492f2a",
+    "notes-on-agent-observability-splunk-ca1da2"
    ],
-   "text": "Agent observability is the practice of reconstructing an agent's execution path, capturing every step an AI agent takes, and turning traces into comparable metrics, regression samples and governance controls.",
+   "text": "Agent observability is the practice of reconstructing an agent's execution path and behavior, not just system health, through trace, eval, dataset and governance loops that reconstruct the chain, turn quality into metrics, solidify failures into regression samples, and control redaction, permissions, sampling and retention.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe reconstructing execution paths/steps, capturing every agent action, and turning traces into comparable metrics, regression samples, and governance controls."
+   "verifier_reason": "Passages describe it as reconstructing the execution path/behavior beyond system health, via trace, eval, dataset and governance loops."
   },
   "agent-overclaiming": {
    "evidence_quote": "a final response that reports work the agent's own transcript shows it did not do",
@@ -27208,23 +27208,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "eval-g1": {
-   "evidence_quote": "Eval-G1, a purpose-built small language model, scores and protects traffic",
-   "generated_at": "2026-12-05T23:24:07-05:00",
-   "input_hash": "574e48de4a68f252",
+   "evidence_quote": "Its Eval-G1 models are small tuned adapters predicting one token per verdict, built from a team's traces and expert labels in an afternoon",
+   "generated_at": "2026-12-13T21:48:57-05:00",
+   "input_hash": "79da05eef491e1a5",
    "model": "inkling-2-mini",
    "name": "Eval-G1",
    "prompt_version": "d4",
    "source_notes": [
+    "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
     "notes-on-agent-observability-splunk",
+    "notes-on-agent-observability-splunk-492f2a",
     "notes-on-agent-observability-splunk-ca1da2",
     "notes-on-introducing-the-evaluation-engine-build-high-accuracy-evaluators-and-guardrails-fitted-to",
-    "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction",
-    "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+    "purpose-built-small-evaluators-make-product-specific-evals-run-on-every-transaction"
    ],
-   "text": "Eval-G1 is a purpose-built small language model that scores and protects production traffic; its small tuned adapters predict one token per verdict.",
+   "text": "Eval-G1 is a purpose-built small language model, built from a team's traces and expert labels, that scores and protects production traffic at a fraction of frontier-judge cost, with small tuned adapters predicting one token per verdict.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages state it is a purpose-built small language model that scores and protects production traffic, with small tuned adapters predicting one token per verdict."
+   "verifier_reason": "Passages state it is a purpose-built small language model, built from traces and expert labels, small tuned adapters predicting one token per verdict, scoring/protecting traffic at fraction of frontier-judge cost."
   },
   "eval-gates": {
    "evidence_quote": "Eval gates belong at the onset seam where a trajectory first drifts, not at end of run.",
@@ -32669,24 +32670,24 @@
    "verifier_reason": "generator: passages do not say what the entity is"
   },
   "frontier-judge": {
-   "evidence_quote": "Frontier judges cannot locate the first mistake",
-   "generated_at": "2026-12-05T23:23:39-05:00",
-   "input_hash": "e0969eea599c2a6d",
+   "evidence_quote": "Frontier judges cannot locate the first mistake, with no model exceeding roughly a third exact match (7.2% to 26.8% on software engineering, 22.7% to 32.3% on computer use)",
+   "generated_at": "2026-12-13T21:48:57-05:00",
+   "input_hash": "e8fb73690a06e41e",
    "model": "inkling-2-mini",
    "name": "Frontier judge",
    "prompt_version": "d4",
    "source_notes": [
+    "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
     "first-mistake-localization-is-the-missing-signal-in-reliability-aware-evals",
     "notes-on-agent-observability-splunk",
     "notes-on-llm-as-judge-best-practices-in-2026-calibration-bias-and-cost",
     "notes-on-locating-hidden-failures-makes-long-horizon-agents-more-reliable",
-    "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria",
-    "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+    "purpose-built-slm-judges-beat-llm-judges-at-high-volume-and-stable-criteria"
    ],
-   "text": "Frontier judges are high-capability LLM judges used to score agent outputs; they are costly, biased toward over- or under-flagging, and cannot reliably locate the first mistake.",
+   "text": "A frontier judge is an LLM judge used to evaluate agent behavior; passages note they are costly and cannot locate the first mistake, pinpointing it on only 7.2% to 26.8% of software-engineering runs.",
    "type": "Tool",
    "verdict": "supported",
-   "verifier_reason": "Passages describe frontier judges as costly LLM judges that score outputs, are biased toward over/under-flagging, and cannot locate the first mistake."
+   "verifier_reason": "Passages describe frontier judges as LLM judges, costly, unable to locate the first mistake (7.2%-26.8% on software-engineering runs)."
   },
   "frontier-judge-cost": {
    "evidence_quote": "at a fraction of frontier-judge cost",
@@ -36830,24 +36831,24 @@
    "verifier_reason": "Passage describes guardrail models as separate models for safety classification, requiring extra inference latency and computational resources."
   },
   "guardrails": {
-   "evidence_quote": "evaluations are converted into runtime guardrails that block or steer risky actions",
-   "generated_at": "2026-12-05T20:26:02-05:00",
-   "input_hash": "ca050f67c4e4b361",
+   "evidence_quote": "evaluations are converted into runtime guardrails that block or steer risky actions instead of flagging problems after the fact",
+   "generated_at": "2026-12-13T21:48:57-05:00",
+   "input_hash": "ba070ad7acd39abc",
    "model": "inkling-2-mini",
    "name": "guardrails",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-agent-observability-splunk",
+    "notes-on-agent-observability-splunk-492f2a",
     "notes-on-agent-observability-splunk-ca1da2",
     "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
     "notes-on-the-lethal-trifecta-for-ai-agents-simon-willison",
-    "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication",
-    "redundant-multi-agent-systems-need-sandboxed-testing-and-guardrails"
+    "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication"
    ],
-   "text": "Guardrails are runtime checks that block or steer risky actions during execution, enforcing safety and quality in real time rather than flagging problems after the fact.",
+   "text": "Guardrails are runtime checks that must happen during execution, blocking or steering risky agent actions rather than flagging problems after the fact; passages note they are unreliable and not trustworthy on their own.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages describe guardrails as runtime checks that block or steer risky actions, enforced in real time rather than flagging after the fact."
+   "verifier_reason": "Passages describe guardrails as runtime checks during execution that block or steer risky actions, and note they are unreliable/not trustworthy on their own."
   },
   "guardrails-first-stack": {
    "evidence_quote": "Hugging Face's AI-based security stack correlated runtime analysis and SIEM signals into a coherent attack signal but failed to raise the alert's criticality",
@@ -37063,8 +37064,8 @@
   },
   "hallucination": {
    "evidence_quote": "Grounding reduces hallucination but cannot eliminate it or detect uncertainty.",
-   "generated_at": "2026-12-10T15:39:18-05:00",
-   "input_hash": "4863fde641174748",
+   "generated_at": "2026-12-13T21:49:32-05:00",
+   "input_hash": "e9d6bacefb909c24",
    "model": "inkling-2-mini",
    "name": "hallucination",
    "prompt_version": "d4",
@@ -37074,12 +37075,12 @@
     "grounding-improves-when-hallucination-is-scored-per-failure-mode",
     "grounding-reduces-hallucination-but-cannot-eliminate-it",
     "interleaved-reasoning-and-acting-ground-steps-in-external-sources",
-    "notes-on-deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context"
+    "notes-on-agent-observability-splunk-492f2a"
    ],
-   "text": "Hallucination is a failure mode in which a model produces unsupported or incorrect output; grounding and retrieval can reduce it but cannot eliminate it.",
+   "text": "Hallucination is a failure mode of model output that grounding and retrieval can reduce but not eliminate.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages treat hallucination as a failure mode that grounding/retrieval reduces but cannot eliminate; output gloss is consistent with context."
+   "verifier_reason": "Passages treat hallucination as a model failure/quality issue that grounding and retrieval reduce but cannot eliminate."
   },
   "hallurag": {
    "evidence_quote": "On RAGTruth and HalluRAG with Llama-3.1-8B, Qwen3-8B and Mistral-7B",
@@ -39945,24 +39946,24 @@
    "verifier_reason": "Passage identifies the 100-200 item human reference sample as the expensive part in calibration."
   },
   "human-review": {
-   "evidence_quote": "On taint, demote to human review instead of failing.",
-   "generated_at": "2026-12-13T02:49:39-05:00",
-   "input_hash": "b37940067c90c14c",
+   "evidence_quote": "High-risk changes, including deleting claims, rewriting canonical pages, changing decision records, and resolving contradictions, should get human review.",
+   "generated_at": "2026-12-13T21:49:32-05:00",
+   "input_hash": "6ac99f1e55400b13",
    "model": "inkling-2-mini",
    "name": "human review",
    "prompt_version": "d4",
    "source_notes": [
     "notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs",
     "notes-on-debugging-flaky-llm-as-a-judge-scores-in-ci",
+    "notes-on-detecting-quality-regressions",
     "notes-on-hallucination-detection-nli-self-consistency",
     "notes-on-llm-as-a-judge-drift-how-to-tell-it-from-a-real-regression",
-    "notes-on-llm-wiki-maintenance-drift-contradictions-and-review",
-    "self-consistency-flags-uncertainty-not-confident-false-beliefs"
+    "notes-on-llm-wiki-maintenance-drift-contradictions-and-review"
    ],
-   "text": "Human review is an escalation path that routes uncertain, high-risk, or high-stakes work to people instead of failing or auto-approving it.",
+   "text": "Human review is a checkpoint that routes uncertain, high-risk, or boundary cases to a person for judgment or approval.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages repeatedly describe routing uncertain, high-risk, or high-stakes work to human review instead of failing or auto-approving."
+   "verifier_reason": "Passages describe routing boundary, high-risk, tainted, or uncertain cases to a person for review/approval."
   },
   "human-review-gate": {
    "evidence_quote": "a staged rubric change behind a human review gate",
@@ -43142,8 +43143,8 @@
   },
   "judge": {
    "evidence_quote": "A judge is a versioned instrument, not a model name, so every part of its configuration is a re-validation trigger.",
-   "generated_at": "2026-12-11T21:46:13-05:00",
-   "input_hash": "dbf6f3936a281d7c",
+   "generated_at": "2026-12-13T21:49:32-05:00",
+   "input_hash": "d05e0043e8109bbd",
    "model": "inkling-2-mini",
    "name": "judge",
    "prompt_version": "d4",
@@ -43151,14 +43152,14 @@
     "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
     "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
     "a-written-signal-hierarchy-keeps-evals-honest-when-signals-disagree",
+    "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
     "judge-re-validation-runs-on-the-full-configuration-not-just-the-model",
-    "notes-on-1-introduction",
-    "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls"
+    "notes-on-1-introduction"
    ],
-   "text": "A judge is a versioned instrument, not a model name, that scores or selects outputs, traces, or candidates against a rubric and whose verdicts are checked against human labels.",
+   "text": "A judge is a versioned evaluation instrument that scores or selects candidates and runs in eval and gating workflows.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages state a judge is a versioned instrument, not a model name, that scores/selects against a rubric and whose verdicts are checked against human labels."
+   "verifier_reason": "Passages call the judge a versioned instrument that scores/selects candidates in eval and gating workflows."
   },
   "judge-based-scoring": {
    "evidence_quote": "judge-based scoring at merge",
@@ -45800,9 +45801,9 @@
    "verifier_reason": "rule: too short to be a definition (only gives a category); verifier: Passage treats leniency as a measurable quantity that voting cuts by points; definition only gives the metric category."
   },
   "lethal-trifecta": {
-   "evidence_quote": "mixing private-data access, untrusted content, and external communication creates the lethal trifecta",
-   "generated_at": "2026-12-05T21:29:07-05:00",
-   "input_hash": "b4f7f60abfcfdd6b",
+   "evidence_quote": "an agent is dangerous when it holds private data access, exposure to untrusted content, and external communication.",
+   "generated_at": "2026-12-13T21:49:32-05:00",
+   "input_hash": "2418739f1ac7de2f",
    "model": "inkling-2-mini",
    "name": "lethal trifecta",
    "prompt_version": "d4",
@@ -45810,14 +45811,14 @@
     "mcp-tool-mixing-expands-capability-but-risks-the-lethal-trifecta",
     "notes-on-agentic-ai-and-security",
     "notes-on-securing-the-model-context-protocol-mcp-risks-controls-and-governance",
+    "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
     "per-call-authorization-leaves-sequential-structuring-attacks-open",
-    "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication",
-    "safety-classifiers-fail-unattended-agents-need-a-real-sandbox"
+    "prompt-injection-defeats-prompt-defenses-separate-data-content-and-communication"
    ],
-   "text": "The lethal trifecta is the combination of private-data access, untrusted content, and external communication that lets an agent be manipulated into leaking private data.",
+   "text": "The lethal trifecta is a structural vulnerability where an agent combines private-data access, untrusted-content exposure, and external communication, enabling exfiltration.",
    "type": "Concept",
    "verdict": "supported",
-   "verifier_reason": "Passages define it as the combination of private-data access, untrusted content, and external communication enabling manipulation into leaking private data."
+   "verifier_reason": "Passages define it as private-data access plus untrusted-content exposure plus external communication enabling exfiltration."
   },
   "lethal-trifecta-for-ai-agents": {
    "generated_at": "2026-12-05T13:34:41-05:00",
@@ -91203,5 +91204,5 @@
   }
  },
  "prompt_version": "d4",
- "updated_at": "2026-12-13T15:50:00-05:00"
+ "updated_at": "2026-12-13T21:50:07-05:00"
 }

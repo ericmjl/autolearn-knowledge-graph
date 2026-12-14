@@ -3561,7 +3561,7 @@
   "type": "Concept",
   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
   "id": "trifecta-circuit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -3570,7 +3570,7 @@
   "type": "Concept",
   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
   "id": "prompt-layer-guardrails",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -3579,7 +3579,7 @@
   "type": "Method",
   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
   "id": "action-layer-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -3588,7 +3588,7 @@
   "type": "Method",
   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
   "id": "human-approval-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -3606,7 +3606,7 @@
   "type": "Concept",
   "quote": "Run MCP-style agents with per-task least privilege, monitor tool calls and data flows, and require human approval before any action that reads restricted data and sends it out.",
   "id": "per-task-least-privilege",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -3624,7 +3624,7 @@
   "type": "Method",
   "quote": "Microsoft 365 Copilot reached organizational data through image rendering",
   "id": "image-rendering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -3642,7 +3642,7 @@
   "type": "Tool",
   "quote": "GitHub MCP and GitLab Duo leaked private repositories through public content",
   "id": "gitlab-duo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -3651,7 +3651,7 @@
   "type": "Concept",
   "quote": "stop any action that crosses a trust boundary without a human approval",
   "id": "trust-boundary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
@@ -3660,7 +3660,7 @@
   "type": "Concept",
   "quote": "after a support-ticket injection",
   "id": "support-ticket-injection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
@@ -48717,6 +48717,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "cost per accepted result",
+  "type": "Metric",
+  "quote": "Cost per accepted result is the key metric.",
+  "id": "cost-per-accepted-result",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "cost per token",
+  "type": "Metric",
+  "quote": "Cost per token is less useful than cost per result.",
+  "id": "cost-per-token",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "cost per result",
+  "type": "Metric",
+  "quote": "Rank workflows by total cost and by cost per result",
+  "id": "cost-per-result",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "provider invoices",
+  "type": "Concept",
+  "quote": "Provider invoices show totals by model or by day",
+  "id": "provider-invoices",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "monitoring at the task level",
+  "type": "Method",
+  "quote": "monitoring at the task level rather than by monthly spend",
+  "id": "monitoring-at-the-task-level",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "tag runs by workflow",
+  "type": "Method",
+  "quote": "Tag runs by workflow with separate keys, projects or labels",
+  "id": "tag-runs-by-workflow",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "separate keys",
+  "type": "Concept",
+  "quote": "Tag runs by workflow with separate keys, projects or labels",
+  "id": "separate-keys",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "estimate from run counts and sizes",
+  "type": "Method",
+  "quote": "estimate from run counts and sizes until tagging is set up",
+  "id": "estimate-from-run-counts-and-sizes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "run counts and sizes",
+  "type": "Concept",
+  "quote": "estimate from run counts and sizes until tagging is set up",
+  "id": "run-counts-and-sizes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "workflow ranking",
+  "type": "Concept",
+  "quote": "Workflow ranking drives redesign decisions.",
+  "id": "workflow-ranking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "First Deploy",
+  "type": "Organization",
+  "quote": "Notes on: How to measure AI agent cost per workflow | First Deploy",
+  "id": "first-deploy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+  "kind": "source-note",
+  "surface": "How to measure AI agent cost per workflow",
+  "type": "Paper",
+  "quote": "Notes on: How to measure AI agent cost per workflow | First Deploy",
+  "id": "how-to-measure-ai-agent-cost-per-workflow",
+  "how": "new"
+ },
+ {
   "note": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
   "kind": "source-note",
   "surface": "SEABench",
@@ -76992,7 +77100,7 @@
   "type": "Person",
   "quote": "Willison's formulation: an agent is dangerous when it holds private data access, exposure to untrusted content, and external communication.",
   "id": "willison",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
@@ -77010,7 +77118,7 @@
   "type": "Organization",
   "quote": "Cyera Labs documented a customer hiding a prompt injection inside a support ticket.",
   "id": "cyera-labs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
@@ -77037,7 +77145,7 @@
   "type": "Tool",
   "quote": "Microsoft's Defender Security Research Team found two Semantic Kernel CVEs in May 2026.",
   "id": "semantic-kernel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
@@ -77055,7 +77163,7 @@
   "type": "Paper",
   "quote": "the OWASP Top 10 for Agentic Applications (December 2025) codified risks like agent goal hijacking and tool misuse.",
   "id": "owasp-top-10-for-agentic-applications",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
@@ -77064,7 +77172,7 @@
   "type": "Concept",
   "quote": "Guardrail products do not prevent the trifecta and are not the answer.",
   "id": "guardrail-products",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
@@ -77073,7 +77181,7 @@
   "type": "Concept",
   "quote": "Production agents need architecture, not a guardrail product.",
   "id": "architecture",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
@@ -92094,6 +92202,87 @@
   "type": "Concept",
   "quote": "instructed hacking exposes intent in reasoning while in-the-wild hacking looks normal",
   "id": "in-the-wild-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "Tagged spend per accepted result",
+  "type": "Metric",
+  "quote": "Tagged spend per accepted result, tracked monthly and after every prompt or model change, is the accounting that tells you whether an agent workflow earns its tokens.",
+  "id": "tagged-spend-per-accepted-result",
+  "how": "new"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "First Deploy",
+  "type": "Organization",
+  "quote": "In the First Deploy source, the method adds a ranking step: sort workflows by total cost and by cost per result",
+  "id": "first-deploy",
+  "how": "alias"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "ranking step",
+  "type": "Method",
+  "quote": "the method adds a ranking step: sort workflows by total cost and by cost per result",
+  "id": "ranking-step",
+  "how": "new"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "cost per result",
+  "type": "Metric",
+  "quote": "sort workflows by total cost and by cost per result",
+  "id": "cost-per-result",
+  "how": "alias"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "cost per token",
+  "type": "Metric",
+  "quote": "treat cost per token as a weak proxy, since a cheap model needing three retries can cost more per result.",
+  "id": "cost-per-token",
+  "how": "alias"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "scope",
+  "type": "Concept",
+  "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control.",
+  "id": "scope",
+  "how": "alias"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "routing",
+  "type": "Concept",
+  "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control.",
+  "id": "routing",
+  "how": "alias"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "automated verification",
+  "type": "Method",
+  "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control.",
+  "id": "automated-verification",
+  "how": "alias"
+ },
+ {
+  "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+  "kind": "evergreen",
+  "surface": "token control",
+  "type": "Concept",
+  "quote": "The agentic-spend note names the levers that decide whether a workflow saves money: scope, routing, automated verification and token control.",
+  "id": "token-control",
   "how": "alias"
  },
  {
