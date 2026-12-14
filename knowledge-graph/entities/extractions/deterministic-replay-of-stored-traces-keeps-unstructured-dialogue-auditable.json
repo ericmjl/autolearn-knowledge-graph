@@ -1,0 +1,86 @@
+{
+ "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ce987ea0e52f9b32",
+ "extracted_at": "2026-12-14T17:20:06-05:00",
+ "prompt_tokens": 1460,
+ "completion_tokens": 2514,
+ "reasoning_tokens": 1985,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 143.0,
+ "completion_tokens_all": 2514,
+ "entities": [
+  {
+   "name": "Deterministic replay",
+   "type": "Concept",
+   "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable"
+  },
+  {
+   "name": "Stored traces",
+   "type": "Concept",
+   "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable"
+  },
+  {
+   "name": "Unstructured dialogue",
+   "type": "Concept",
+   "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable"
+  },
+  {
+   "name": "Drift gate",
+   "type": "Concept",
+   "quote": "The same guide pairs the traces with a drift gate on per-feature output distributions (refusal rate, response length, tool-call type mix, schema-match mix, token frequencies), alarming at a z-score of 4"
+  },
+  {
+   "name": "z-score",
+   "type": "Metric",
+   "quote": "alarming at a z-score of 4"
+  },
+  {
+   "name": "Trace store",
+   "type": "Tool",
+   "quote": "Then reach for a query against the trace store before the chat transcript"
+  },
+  {
+   "name": "Opaque dialects",
+   "type": "Concept",
+   "quote": "over extended horizons, agents develop opaque dialects"
+  },
+  {
+   "name": "Trace spine",
+   "type": "Concept",
+   "quote": "Instrument the trace spine before a second agent arrives"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Deterministic replay",
+   "relation": "uses",
+   "target": "Stored traces",
+   "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable",
+   "verifier": "supported",
+   "verifier_reason": "Quote says deterministic replay is of stored traces, i.e. it uses them.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Drift gate",
+   "relation": "measured_by",
+   "target": "z-score",
+   "quote": "The same guide pairs the traces with a drift gate on per-feature output distributions (refusal rate, response length, tool-call type mix, schema-match mix, token frequencies), alarming at a z-score of 4",
+   "verifier": "supported",
+   "verifier_reason": "Drift gate alarms at a z-score of 4, so it is measured by z-score."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

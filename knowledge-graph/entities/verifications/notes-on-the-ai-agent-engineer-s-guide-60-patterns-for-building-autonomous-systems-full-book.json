@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1050,
+ "completion_tokens": 681,
+ "reasoning_tokens": 446,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.5,
+ "completion_tokens_all": 681,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "deterministic replay",
+   "relation": "part_of",
+   "target": "observability contract",
+   "verdict": "supported",
+   "reason": "Quote lists deterministic replay as a component of the observability contract."
+  },
+  {
+   "id": 1,
+   "source": "drift detection",
+   "relation": "part_of",
+   "target": "observability contract",
+   "verdict": "supported",
+   "reason": "Quote lists drift detection as a component of the observability contract."
+  },
+  {
+   "id": 2,
+   "source": "Replay",
+   "relation": "uses",
+   "target": "RecordedPolicy",
+   "verdict": "supported",
+   "reason": "Replay substitutes a RecordedPolicy, actively employing it."
+  },
+  {
+   "id": 3,
+   "source": "Replay",
+   "relation": "depends_on",
+   "target": "stored trace",
+   "verdict": "supported",
+   "reason": "Replay requires a stored trace to run."
+  },
+  {
+   "id": 4,
+   "source": "rationale",
+   "relation": "part_of",
+   "target": "structured outputs",
+   "verdict": "supported",
+   "reason": "Structured outputs include a rationale field."
+  },
+  {
+   "id": 5,
+   "source": "Replay",
+   "relation": "uses",
+   "target": "regression tests",
+   "verdict": "wrong_direction",
+   "reason": "Quote says Replay grounds regression tests, not that Replay uses them."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 916,
+ "completion_tokens": 576,
+ "reasoning_tokens": 474,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.2,
+ "completion_tokens_all": 576,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Deterministic replay",
+   "relation": "uses",
+   "target": "Stored traces",
+   "verdict": "supported",
+   "reason": "Quote says deterministic replay is of stored traces, i.e. it uses them."
+  },
+  {
+   "id": 1,
+   "source": "Drift gate",
+   "relation": "measured_by",
+   "target": "z-score",
+   "verdict": "supported",
+   "reason": "Drift gate alarms at a z-score of 4, so it is measured by z-score."
+  }
+ ]
+}

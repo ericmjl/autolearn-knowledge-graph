@@ -14022,6 +14022,78 @@
   "how": "alias"
  },
  {
+  "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+  "kind": "evergreen",
+  "surface": "Deterministic replay",
+  "type": "Concept",
+  "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable",
+  "id": "deterministic-replay",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+  "kind": "evergreen",
+  "surface": "Stored traces",
+  "type": "Concept",
+  "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable",
+  "id": "stored-traces",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+  "kind": "evergreen",
+  "surface": "Unstructured dialogue",
+  "type": "Concept",
+  "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable",
+  "id": "unstructured-dialogue",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+  "kind": "evergreen",
+  "surface": "Drift gate",
+  "type": "Concept",
+  "quote": "The same guide pairs the traces with a drift gate on per-feature output distributions (refusal rate, response length, tool-call type mix, schema-match mix, token frequencies), alarming at a z-score of 4",
+  "id": "drift-gate",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+  "kind": "evergreen",
+  "surface": "z-score",
+  "type": "Metric",
+  "quote": "alarming at a z-score of 4",
+  "id": "z-score",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+  "kind": "evergreen",
+  "surface": "Trace store",
+  "type": "Tool",
+  "quote": "Then reach for a query against the trace store before the chat transcript",
+  "id": "trace-store",
+  "how": "new"
+ },
+ {
+  "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+  "kind": "evergreen",
+  "surface": "Opaque dialects",
+  "type": "Concept",
+  "quote": "over extended horizons, agents develop opaque dialects",
+  "id": "opaque-dialects",
+  "how": "alias"
+ },
+ {
+  "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+  "kind": "evergreen",
+  "surface": "Trace spine",
+  "type": "Concept",
+  "quote": "Instrument the trace spine before a second agent arrives",
+  "id": "trace-spine",
+  "how": "new"
+ },
+ {
   "note": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
   "kind": "evergreen",
   "surface": "FoT",
@@ -52242,7 +52314,7 @@
   "type": "Paper",
   "quote": "Notes on: Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts",
   "id": "illusory-truth-or-salient-anomaly",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52251,7 +52323,7 @@
   "type": "Tool",
   "quote": "they rise for Swiss-AI Apertus-8B (45.5% to 66.0%)",
   "id": "swiss-ai-apertus-8b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52260,7 +52332,7 @@
   "type": "Tool",
   "quote": "and Cohere Aya-Expanse-8B (4.0% to 15.5%)",
   "id": "cohere-aya-expanse-8b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52269,7 +52341,7 @@
   "type": "Tool",
   "quote": "while they fall sharply for Mistral-Nemo-Instruct-2407 (80.0% to 47.5%)",
   "id": "mistral-nemo-instruct-2407",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52278,7 +52350,7 @@
   "type": "Tool",
   "quote": "and Gemma-3-12B-IT (25.0% to 9.5%)",
   "id": "gemma-3-12b-it",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52287,7 +52359,7 @@
   "type": "Dataset",
   "quote": "The study compares four instruction-tuned models on 200 BEIR SciFact claims",
   "id": "beir-scifact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52296,7 +52368,7 @@
   "type": "Metric",
   "quote": "Poison-detection rates move in opposite directions across models",
   "id": "poison-detection-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52305,7 +52377,7 @@
   "type": "Concept",
   "quote": "a minority condition with one poisoned passage among six non-target documents",
   "id": "minority-condition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52314,7 +52386,7 @@
   "type": "Concept",
   "quote": "a majority condition with that same poison plus five paraphrases and one non-target document",
   "id": "majority-condition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52323,7 +52395,7 @@
   "type": "Concept",
   "quote": "a minority condition with one poisoned passage among six non-target documents",
   "id": "poisoned-passage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52332,7 +52404,7 @@
   "type": "Tool",
   "quote": "Mistral-Nemo falls from 80.0% (160/200) to 47.5% (95/200)",
   "id": "mistral-nemo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52341,7 +52413,7 @@
   "type": "Concept",
   "quote": "Repeated poisoned passages move detection rates in opposite directions across models.",
   "id": "repeated-poisoned-passages",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52350,7 +52422,7 @@
   "type": "Concept",
   "quote": "Paraphrase multiplicity is not independent evidence.",
   "id": "paraphrase-multiplicity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52359,7 +52431,7 @@
   "type": "Method",
   "quote": "Two-sided exact McNemar tests on paired labels show imbalance in discordant outcomes for all four models",
   "id": "mcnemar-s-test",
-  "how": "auto-merge string=0.92 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52368,7 +52440,7 @@
   "type": "Method",
   "quote": "results remain significant after Holm correction across four model-level tests (p_Holm < .001)",
   "id": "holm-correction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52377,7 +52449,7 @@
   "type": "Method",
   "quote": "were generated by an LLM paraphrasing prompt that preserves the original (deliberately flawed) assertion",
   "id": "llm-paraphrasing-prompt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52386,7 +52458,7 @@
   "type": "Concept",
   "quote": "Fixed contexts are not a live RAG pipeline.",
   "id": "fixed-contexts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52395,7 +52467,7 @@
   "type": "Concept",
   "quote": "Fixed contexts are not a live RAG pipeline.",
   "id": "live-rag-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52404,7 +52476,7 @@
   "type": "Concept",
   "quote": "whether a model acts on the poisoned context",
   "id": "poisoned-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52413,7 +52485,7 @@
   "type": "Metric",
   "quote": "do not run a retriever or evaluate retrieval rank",
   "id": "retrieval-rank",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52422,7 +52494,7 @@
   "type": "Concept",
   "quote": "evaluate retrieval rank, source deduplication",
   "id": "source-deduplication",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52431,7 +52503,7 @@
   "type": "Concept",
   "quote": "source deduplication, end-to-end answer generation",
   "id": "end-to-end-answer-generation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
@@ -52440,7 +52512,7 @@
   "type": "Concept",
   "quote": "no document ordering was counterbalanced",
   "id": "document-ordering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
@@ -72945,6 +73017,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "deterministic-harness reference implementation",
+  "type": "Tool",
+  "quote": "organized around five canonical failure modes (looped reasoning, tool spoofing, context exhaustion, goal drift, silent success on the wrong task) and a deterministic-harness reference implementation",
+  "id": "deterministic-harness-reference-implementation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "observability contract",
+  "type": "Concept",
+  "quote": "Its deployment chapter states the observability contract: per-step tracing with structured data, queryable traces, deterministic replay of historical sessions, and drift detection on output distributions.",
+  "id": "observability-contract",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "deterministic replay",
+  "type": "Method",
+  "quote": "deterministic replay of historical sessions",
+  "id": "deterministic-replay",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "Replay",
+  "type": "Method",
+  "quote": "Replay reproduces a session deterministically.",
+  "id": "replay",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "RecordedPolicy",
+  "type": "Tool",
+  "quote": "Replay substitutes a RecordedPolicy and re-runs the harness",
+  "id": "recordedpolicy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "stored trace",
+  "type": "Concept",
+  "quote": "Given a stored trace, the harness runs against the recorded environment without calling the LLM or tools",
+  "id": "stored-traces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "drift detection",
+  "type": "Concept",
+  "quote": "deterministic replay of historical sessions, and drift detection on output distributions",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "prompt versioning",
+  "type": "Method",
+  "quote": "pairs cost-and-latency budgets enforced at the tool-call level with prompt versioning",
+  "id": "prompt-versioning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "structured outputs",
+  "type": "Method",
+  "quote": "Structured outputs include a rationale: str field per decision",
+  "id": "structured-outputs",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "rationale",
+  "type": "Concept",
+  "quote": "Structured outputs include a rationale: str field per decision",
+  "id": "rationale",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+  "kind": "source-note",
+  "surface": "regression tests",
+  "type": "Concept",
+  "quote": "Replay grounds incident debugging and regression tests.",
+  "id": "regression-tests",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-the-anatomy-of-an-ai-agent-architecting-reliable-quality-gates-for-non-deterministic",
   "kind": "source-note",
   "surface": "Inner loop",
@@ -89547,7 +89718,7 @@
   "type": "Tool",
   "quote": "Cohere Aya-Expanse-8B from 4.0% (8/200) to 15.5% (31/200)",
   "id": "aya-expanse-8b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
@@ -89574,7 +89745,7 @@
   "type": "Dataset",
   "quote": "across 200 SciFact claims",
   "id": "scifact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
@@ -89583,7 +89754,7 @@
   "type": "Concept",
   "quote": "Mistral-Nemo and Gemma read cross-document agreement as corroboration",
   "id": "cross-document-agreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
@@ -89592,7 +89763,7 @@
   "type": "Concept",
   "quote": "Apertus and Aya read the redundancy as a salient misinformation pattern",
   "id": "salient-misinformation-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
@@ -89601,7 +89772,7 @@
   "type": "Method",
   "quote": "Every paired change is statistically significant (McNemar, Holm-corrected, p < .001)",
   "id": "mcnemar",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
@@ -89637,7 +89808,7 @@
   "type": "Concept",
   "quote": "scoring asymmetry (six target documents can trigger a positive label versus one)",
   "id": "scoring-asymmetry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",

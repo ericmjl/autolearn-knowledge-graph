@@ -42172,6 +42172,68 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "deterministic-replay": {
+   "name": "Deterministic replay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stored-traces": {
+   "name": "Stored traces",
+   "type": "Concept",
+   "aliases": [
+    "stored trace"
+   ],
+   "status": "auto"
+  },
+  "z-score": {
+   "name": "z-score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-store": {
+   "name": "Trace store",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-spine": {
+   "name": "Trace spine",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deterministic-harness-reference-implementation": {
+   "name": "deterministic-harness reference implementation",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "observability-contract": {
+   "name": "observability contract",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recordedpolicy": {
+   "name": "RecordedPolicy",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-versioning": {
+   "name": "prompt versioning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rationale": {
+   "name": "rationale",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -62267,6 +62329,46 @@
    "string": 0.778,
    "cosine": 0.803,
    "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Deterministic replay",
+   "b": "deterministic layer",
+   "b_id": "deterministic-layer",
+   "string": 0.872,
+   "cosine": 0.79,
+   "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "z-score",
+   "b": "quiz scores",
+   "b_id": "quiz-scores",
+   "string": 0.824,
+   "cosine": 0.738,
+   "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "observability contract",
+   "b": "observability gaps",
+   "b_id": "observability-gaps",
+   "string": 0.769,
+   "cosine": 0.812,
+   "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt versioning",
+   "b": "prompt chaining",
+   "b_id": "prompt-chaining",
+   "string": 0.75,
+   "cosine": 0.826,
+   "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
