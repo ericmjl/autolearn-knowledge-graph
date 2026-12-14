@@ -28820,6 +28820,89 @@
       "created_at": "2026-12-14T01:03:20Z",
       "updated_at": "2026-12-14T01:03:20Z",
       "path": "source-notes/notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks.md"
+    },
+    {
+      "id": "total-cost",
+      "type": "Concept",
+      "label": "Total Cost",
+      "created_at": "2026-12-14T02:12:22.241845Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-a-token-is-not-a-unit-of-work",
+        "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+        "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+        "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+        "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+        "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+        "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+        "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows"
+      ]
+    },
+    {
+      "id": "agent-cost",
+      "type": "Concept",
+      "label": "Agent Cost",
+      "created_at": "2026-12-14T02:12:22.241845Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
+        "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+        "notes-on-agent-evals-in-ci-regression-gates-for-trajectories-and-tool-calls",
+        "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+        "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+        "repeated-scenario-passes-graduate-into-tiered-regression-gates",
+        "review-time-is-a-continuously-tracked-line-of-agent-cost",
+        "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling"
+      ]
+    },
+    {
+      "id": "raw-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+      "type": "RawArticle",
+      "label": "How to measure AI agent cost per workflow | First Deploy",
+      "title": "How to measure AI agent cost per workflow | First Deploy",
+      "url": "https://firstdeploy.ai/ai-agent-cost-per-workflow/",
+      "hash_sha256": "a68a7e897bdfd8d5",
+      "fetched_at": "2026-12-14T02:01:53Z",
+      "fetch_status": "ok",
+      "domain": "firstdeploy.ai",
+      "path": "raw/how-to-measure-ai-agent-cost-per-workflow-first-deploy.md",
+      "created_at": "2026-12-14T02:12:22Z"
+    },
+    {
+      "id": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+      "type": "SourceNote",
+      "label": "Notes on: How to measure AI agent cost per workflow | First Deploy",
+      "title": "Notes on: How to measure AI agent cost per workflow | First Deploy",
+      "raw": "how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+      "url": "https://firstdeploy.ai/ai-agent-cost-per-workflow/",
+      "created_at": "2026-12-14T02:02:13Z",
+      "updated_at": "2026-12-14T02:02:13Z",
+      "path": "source-notes/notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy.md"
+    },
+    {
+      "id": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+      "type": "EvergreenNote",
+      "label": "Tagged spend per accepted result, tracked monthly and after changes, ranks workflows",
+      "title": "Tagged spend per accepted result, tracked monthly and after changes, ranks workflows",
+      "slug": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+      "inputs": [
+        "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+        "agentic-spend-is-engineered-not-priced-by-the-token"
+      ],
+      "provenance_urls": [
+        "https://firstdeploy.ai/ai-agent-cost-per-workflow/",
+        "https://managed-code.com/blog-post/are-ai-agents-more-expensive-than-humans",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-14T02:08:53Z",
+      "updated_at": "2026-12-14T02:08:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows.md"
     }
   ],
   "edges": [
@@ -43575,6 +43658,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44673,6 +44763,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse",
       "target": "raw-how-to-evaluate-rag-faithfulness-with-llm-as-a-judge-langfuse"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+      "target": "raw-how-to-measure-ai-agent-cost-per-workflow-first-deploy"
     },
     {
       "type": "SUMMARIZES",
@@ -52481,6 +52576,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+      "target": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+      "target": "agentic-spend-is-engineered-not-priced-by-the-token"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "taint-and-a-capability-gate-are-the-handoff-control-for-untrusted-stages",
       "target": "notes-on-before-a-stray-instruction-in-a-fetched-page-drives-your-unattended-agent-tainting-inputs"
     },
@@ -53244,8 +53349,106 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks",
-      "target": "retrieval-augmented-generation",
+      "source": "notes-on-a-token-is-not-a-unit-of-work",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

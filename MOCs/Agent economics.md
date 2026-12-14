@@ -24,6 +24,7 @@
 - [[notes-on-your-oauth-tokens-expire-mid-task-the-silent-failure-mode-of-long-running-agents-tianpan|Your OAuth Tokens Expire Mid-Task: The Silent Failure Mode of Long-Running Agents - TianPan.co]]
 - [[notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents|Agent Swarm Cost Control: Hierarchical Budgets for Agents]]
 - [[notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved|Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved]]
+- [[notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy|How to measure AI agent cost per workflow | First Deploy]]
 
 ## Notes
 
@@ -55,6 +56,7 @@
 - [[latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary|Latent reasoning removes the readable trace; controls move to the action boundary]]
 - [[compaction-pays-twice-inference-plus-cache-collapse|Compaction pays twice: inference plus cache collapse]]
 - [[role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier|Role assignment beats model choice in setting the cost-accuracy frontier]]
+- [[tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows|Tagged spend per accepted result, tracked monthly and after changes, ranks workflows]]
 
 ## Open questions
 
