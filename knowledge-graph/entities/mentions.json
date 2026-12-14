@@ -15576,7 +15576,7 @@
   "type": "Tool",
   "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%) yet lands at 7.0%, 4.0%, and 4.2% coordination reward",
   "id": "gpt-5.4-high",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
@@ -15585,7 +15585,7 @@
   "type": "Tool",
   "quote": "Gemini-3.1-Pro-High pairs 13.8% base progress with 17.5% coordination reward",
   "id": "gemini-3.1-pro-high",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
@@ -15594,7 +15594,7 @@
   "type": "Metric",
   "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%)",
   "id": "base-task-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
@@ -15603,7 +15603,7 @@
   "type": "Metric",
   "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%) yet lands at 7.0%, 4.0%, and 4.2% coordination reward",
   "id": "coordination-reward",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
@@ -15612,7 +15612,7 @@
   "type": "Metric",
   "quote": "Gemini-3.1-Pro-High pairs 13.8% base progress with 17.5% coordination reward",
   "id": "base-progress",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
@@ -15630,7 +15630,7 @@
   "type": "Concept",
   "quote": "Evaluate coordination separately from base-task competence, not as one aggregate",
   "id": "base-task-competence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
@@ -15639,7 +15639,7 @@
   "type": "Concept",
   "quote": "the missing ingredient is coordination conversion, since most models never advance past Basic achievements.",
   "id": "coordination-conversion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
@@ -15657,7 +15657,7 @@
   "type": "Concept",
   "quote": "report base progress and coordination reward on separate axes",
   "id": "separate-axes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
@@ -34962,7 +34962,7 @@
   "type": "Tool",
   "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics",
   "id": "alem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
@@ -34971,7 +34971,7 @@
   "type": "Concept",
   "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics",
   "id": "craftax-like-dynamics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
@@ -34980,7 +34980,7 @@
   "type": "Method",
   "quote": "evaluates 13 zero-shot LLMs against trained MARL baselines",
   "id": "marl-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
@@ -35016,7 +35016,7 @@
   "type": "Concept",
   "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.%",
   "id": "mixed-model-teams",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
@@ -35025,7 +35025,7 @@
   "type": "Concept",
   "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.%",
   "id": "homogeneous-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
@@ -35034,7 +35034,7 @@
   "type": "Metric",
   "quote": "the top model, Gemini-3.1-Pro-High, reaches 17.5% Coord.%",
   "id": "coord.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
@@ -52234,6 +52234,213 @@
   "quote": "Kimi-K2 needs a deterministic state machine for termination",
   "id": "deterministic-state-machine",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Illusory Truth or Salient Anomaly",
+  "type": "Paper",
+  "quote": "Notes on: Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts",
+  "id": "illusory-truth-or-salient-anomaly",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Swiss-AI Apertus-8B",
+  "type": "Tool",
+  "quote": "they rise for Swiss-AI Apertus-8B (45.5% to 66.0%)",
+  "id": "swiss-ai-apertus-8b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Cohere Aya-Expanse-8B",
+  "type": "Tool",
+  "quote": "and Cohere Aya-Expanse-8B (4.0% to 15.5%)",
+  "id": "cohere-aya-expanse-8b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Mistral-Nemo-Instruct-2407",
+  "type": "Tool",
+  "quote": "while they fall sharply for Mistral-Nemo-Instruct-2407 (80.0% to 47.5%)",
+  "id": "mistral-nemo-instruct-2407",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Gemma-3-12B-IT",
+  "type": "Tool",
+  "quote": "and Gemma-3-12B-IT (25.0% to 9.5%)",
+  "id": "gemma-3-12b-it",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "BEIR SciFact",
+  "type": "Dataset",
+  "quote": "The study compares four instruction-tuned models on 200 BEIR SciFact claims",
+  "id": "beir-scifact",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "poison-detection rate",
+  "type": "Metric",
+  "quote": "Poison-detection rates move in opposite directions across models",
+  "id": "poison-detection-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "minority condition",
+  "type": "Concept",
+  "quote": "a minority condition with one poisoned passage among six non-target documents",
+  "id": "minority-condition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "majority condition",
+  "type": "Concept",
+  "quote": "a majority condition with that same poison plus five paraphrases and one non-target document",
+  "id": "majority-condition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "poisoned passage",
+  "type": "Concept",
+  "quote": "a minority condition with one poisoned passage among six non-target documents",
+  "id": "poisoned-passage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Mistral-Nemo",
+  "type": "Tool",
+  "quote": "Mistral-Nemo falls from 80.0% (160/200) to 47.5% (95/200)",
+  "id": "mistral-nemo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Repeated poisoned passages",
+  "type": "Concept",
+  "quote": "Repeated poisoned passages move detection rates in opposite directions across models.",
+  "id": "repeated-poisoned-passages",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Paraphrase multiplicity",
+  "type": "Concept",
+  "quote": "Paraphrase multiplicity is not independent evidence.",
+  "id": "paraphrase-multiplicity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "McNemar tests",
+  "type": "Method",
+  "quote": "Two-sided exact McNemar tests on paired labels show imbalance in discordant outcomes for all four models",
+  "id": "mcnemar-s-test",
+  "how": "auto-merge string=0.92 cos=0.96"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Holm correction",
+  "type": "Method",
+  "quote": "results remain significant after Holm correction across four model-level tests (p_Holm < .001)",
+  "id": "holm-correction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "LLM paraphrasing prompt",
+  "type": "Method",
+  "quote": "were generated by an LLM paraphrasing prompt that preserves the original (deliberately flawed) assertion",
+  "id": "llm-paraphrasing-prompt",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "Fixed contexts",
+  "type": "Concept",
+  "quote": "Fixed contexts are not a live RAG pipeline.",
+  "id": "fixed-contexts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "live RAG pipeline",
+  "type": "Concept",
+  "quote": "Fixed contexts are not a live RAG pipeline.",
+  "id": "live-rag-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "poisoned context",
+  "type": "Concept",
+  "quote": "whether a model acts on the poisoned context",
+  "id": "poisoned-context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "retrieval rank",
+  "type": "Metric",
+  "quote": "do not run a retriever or evaluate retrieval rank",
+  "id": "retrieval-rank",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "source deduplication",
+  "type": "Concept",
+  "quote": "evaluate retrieval rank, source deduplication",
+  "id": "source-deduplication",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "end-to-end answer generation",
+  "type": "Concept",
+  "quote": "source deduplication, end-to-end answer generation",
+  "id": "end-to-end-answer-generation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+  "kind": "source-note",
+  "surface": "document ordering",
+  "type": "Concept",
+  "quote": "no document ordering was counterbalanced",
+  "id": "document-ordering",
+  "how": "new"
  },
  {
   "note": "notes-on-improving-token-efficiency-in-github-agentic-workflows",
@@ -89323,6 +89530,114 @@
   "quote": "then set a practical regression margin and a bounded inconclusive policy",
   "id": "regression-margin",
   "how": "alias"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "Swiss-AI Apertus-8B",
+  "type": "Tool",
+  "quote": "Swiss-AI Apertus-8B rises from 45.5% (91/200) to 66.0% (132/200)",
+  "id": "swiss-ai-apertus-8b",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "Aya-Expanse-8B",
+  "type": "Tool",
+  "quote": "Cohere Aya-Expanse-8B from 4.0% (8/200) to 15.5% (31/200)",
+  "id": "aya-expanse-8b",
+  "how": "new"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "Mistral-Nemo-Instruct-2407",
+  "type": "Tool",
+  "quote": "Mistral-Nemo-Instruct-2407 falls from 80.0% (160/200) to 47.5% (95/200)",
+  "id": "mistral-nemo-instruct-2407",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "Gemma-3-12B-IT",
+  "type": "Tool",
+  "quote": "Gemma-3-12B-IT from 25.0% (50/200) to 9.5% (19/200)",
+  "id": "gemma-3-12b-it",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "SciFact",
+  "type": "Dataset",
+  "quote": "across 200 SciFact claims",
+  "id": "scifact",
+  "how": "new"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "cross-document agreement",
+  "type": "Concept",
+  "quote": "Mistral-Nemo and Gemma read cross-document agreement as corroboration",
+  "id": "cross-document-agreement",
+  "how": "new"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "salient misinformation pattern",
+  "type": "Concept",
+  "quote": "Apertus and Aya read the redundancy as a salient misinformation pattern",
+  "id": "salient-misinformation-pattern",
+  "how": "new"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "McNemar",
+  "type": "Method",
+  "quote": "Every paired change is statistically significant (McNemar, Holm-corrected, p < .001)",
+  "id": "mcnemar",
+  "how": "new"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "detection rate",
+  "type": "Metric",
+  "quote": "report detection rate per model family rather than one pipeline average",
+  "id": "detection-rate",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "repeated poisoned passages",
+  "type": "Concept",
+  "quote": "Repeated poisoned passages flip detection direction across models",
+  "id": "repeated-poisoned-passages",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "majority condition",
+  "type": "Concept",
+  "quote": "The majority condition bundles five simultaneous changes",
+  "id": "majority-condition",
+  "how": "alias"
+ },
+ {
+  "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+  "kind": "evergreen",
+  "surface": "scoring asymmetry",
+  "type": "Concept",
+  "quote": "scoring asymmetry (six target documents can trigger a positive label versus one)",
+  "id": "scoring-asymmetry",
+  "how": "new"
  },
  {
   "note": "repeated-scenario-passes-expose-intermittent-trajectory-failures-that-single-checks-hide",

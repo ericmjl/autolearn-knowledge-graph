@@ -11587,7 +11587,9 @@
   "mcnemar-s-test": {
    "name": "McNemar's test",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "McNemar tests"
+   ],
    "status": "auto"
   },
   "paired-judge-prompt-comparisons": {
@@ -42002,6 +42004,174 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "illusory-truth-or-salient-anomaly": {
+   "name": "Illusory Truth or Salient Anomaly",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swiss-ai-apertus-8b": {
+   "name": "Swiss-AI Apertus-8B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cohere-aya-expanse-8b": {
+   "name": "Cohere Aya-Expanse-8B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mistral-nemo-instruct-2407": {
+   "name": "Mistral-Nemo-Instruct-2407",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemma-3-12b-it": {
+   "name": "Gemma-3-12B-IT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "beir-scifact": {
+   "name": "BEIR SciFact",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "poison-detection-rate": {
+   "name": "poison-detection rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minority-condition": {
+   "name": "minority condition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "majority-condition": {
+   "name": "majority condition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "poisoned-passage": {
+   "name": "poisoned passage",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mistral-nemo": {
+   "name": "Mistral-Nemo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "repeated-poisoned-passages": {
+   "name": "Repeated poisoned passages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paraphrase-multiplicity": {
+   "name": "Paraphrase multiplicity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "holm-correction": {
+   "name": "Holm correction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-paraphrasing-prompt": {
+   "name": "LLM paraphrasing prompt",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-contexts": {
+   "name": "Fixed contexts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "live-rag-pipeline": {
+   "name": "live RAG pipeline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "poisoned-context": {
+   "name": "poisoned context",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-rank": {
+   "name": "retrieval rank",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-deduplication": {
+   "name": "source deduplication",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-to-end-answer-generation": {
+   "name": "end-to-end answer generation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "document-ordering": {
+   "name": "document ordering",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aya-expanse-8b": {
+   "name": "Aya-Expanse-8B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scifact": {
+   "name": "SciFact",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-document-agreement": {
+   "name": "cross-document agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "salient-misinformation-pattern": {
+   "name": "salient misinformation pattern",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mcnemar": {
+   "name": "McNemar",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scoring-asymmetry": {
+   "name": "scoring asymmetry",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -61987,6 +62157,116 @@
    "string": 0.846,
    "cosine": 0.797,
    "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gemma-3-12B-IT",
+   "b": "Gemma-4-31B-it",
+   "b_id": "gemma-4-31b-it",
+   "string": 0.857,
+   "cosine": 0.896,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "poison-detection rate",
+   "b": "detection rate",
+   "b_id": "detection-rate",
+   "string": 0.8,
+   "cosine": 0.876,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "majority condition",
+   "b": "minority condition",
+   "b_id": "minority-condition",
+   "string": 0.889,
+   "cosine": 0.892,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "poisoned passage",
+   "b": "cited passages",
+   "b_id": "cited-passages",
+   "string": 0.759,
+   "cosine": 0.734,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Mistral-Nemo",
+   "b": "Mistral",
+   "b_id": "mistral",
+   "string": 0.737,
+   "cosine": 0.865,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Repeated poisoned passages",
+   "b": "poisoned passage",
+   "b_id": "poisoned-passage",
+   "string": 0.78,
+   "cosine": 0.88,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Holm correction",
+   "b": "human corrections",
+   "b_id": "human-corrections",
+   "string": 0.839,
+   "cosine": 0.727,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "live RAG pipeline",
+   "b": "naive RAG",
+   "b_id": "naive-rag",
+   "string": 0.824,
+   "cosine": 0.672,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "poisoned context",
+   "b": "Fixed contexts",
+   "b_id": "fixed-contexts",
+   "string": 0.759,
+   "cosine": 0.705,
+   "note": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Aya-Expanse-8B",
+   "b": "Cohere Aya-Expanse-8B",
+   "b_id": "cohere-aya-expanse-8b",
+   "string": 0.8,
+   "cosine": 0.895,
+   "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "salient misinformation pattern",
+   "b": "misinformation",
+   "b_id": "misinformation",
+   "string": 0.778,
+   "cosine": 0.803,
+   "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

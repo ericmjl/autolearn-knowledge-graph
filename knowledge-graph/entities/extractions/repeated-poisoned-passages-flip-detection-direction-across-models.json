@@ -1,0 +1,112 @@
+{
+ "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b5292ecd8a53c509",
+ "extracted_at": "2026-12-14T16:27:49-05:00",
+ "prompt_tokens": 1606,
+ "completion_tokens": 6775,
+ "reasoning_tokens": 5856,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 487.4,
+ "completion_tokens_all": 18775,
+ "entities": [
+  {
+   "name": "Swiss-AI Apertus-8B",
+   "type": "Tool",
+   "quote": "Swiss-AI Apertus-8B rises from 45.5% (91/200) to 66.0% (132/200)"
+  },
+  {
+   "name": "Aya-Expanse-8B",
+   "type": "Tool",
+   "quote": "Cohere Aya-Expanse-8B from 4.0% (8/200) to 15.5% (31/200)"
+  },
+  {
+   "name": "Mistral-Nemo-Instruct-2407",
+   "type": "Tool",
+   "quote": "Mistral-Nemo-Instruct-2407 falls from 80.0% (160/200) to 47.5% (95/200)"
+  },
+  {
+   "name": "Gemma-3-12B-IT",
+   "type": "Tool",
+   "quote": "Gemma-3-12B-IT from 25.0% (50/200) to 9.5% (19/200)"
+  },
+  {
+   "name": "SciFact",
+   "type": "Dataset",
+   "quote": "across 200 SciFact claims"
+  },
+  {
+   "name": "cross-document agreement",
+   "type": "Concept",
+   "quote": "Mistral-Nemo and Gemma read cross-document agreement as corroboration"
+  },
+  {
+   "name": "salient misinformation pattern",
+   "type": "Concept",
+   "quote": "Apertus and Aya read the redundancy as a salient misinformation pattern"
+  },
+  {
+   "name": "McNemar",
+   "type": "Method",
+   "quote": "Every paired change is statistically significant (McNemar, Holm-corrected, p < .001)"
+  },
+  {
+   "name": "detection rate",
+   "type": "Metric",
+   "quote": "report detection rate per model family rather than one pipeline average"
+  },
+  {
+   "name": "repeated poisoned passages",
+   "type": "Concept",
+   "quote": "Repeated poisoned passages flip detection direction across models"
+  },
+  {
+   "name": "majority condition",
+   "type": "Concept",
+   "quote": "The majority condition bundles five simultaneous changes"
+  },
+  {
+   "name": "scoring asymmetry",
+   "type": "Concept",
+   "quote": "scoring asymmetry (six target documents can trigger a positive label versus one)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Swiss-AI Apertus-8B",
+   "relation": "evaluated_on",
+   "target": "SciFact",
+   "quote": "across 200 SciFact claims, Swiss-AI Apertus-8B rises from 45.5% (91/200) to 66.0% (132/200)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Apertus-8B accuracy across 200 SciFact claims."
+  },
+  {
+   "source": "Aya-Expanse-8B",
+   "relation": "evaluated_on",
+   "target": "SciFact",
+   "quote": "across 200 SciFact claims, Swiss-AI Apertus-8B rises from 45.5% (91/200) to 66.0% (132/200), Cohere Aya-Expanse-8B from 4.0% (8/200) to 15.5% (31/200)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Aya-Expanse-8B accuracy across 200 SciFact claims."
+  },
+  {
+   "source": "Gemma-3-12B-IT",
+   "relation": "contrasts_with",
+   "target": "Aya-Expanse-8B",
+   "quote": "Gemma-3-12B-IT labels the repeated context clean because all six documents are consistent, while Aya-Expanse-8B recognizes the same agreement and flags the shared assertion as misinformation.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Gemma-3-12B-IT and Aya-Expanse-8B against each other."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

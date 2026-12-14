@@ -1,0 +1,38 @@
+{
+ "note": "repeated-poisoned-passages-flip-detection-direction-across-models",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 1051,
+ "completion_tokens": 386,
+ "reasoning_tokens": 244,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.8,
+ "completion_tokens_all": 386,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Swiss-AI Apertus-8B",
+   "relation": "evaluated_on",
+   "target": "SciFact",
+   "verdict": "supported",
+   "reason": "Quote reports Apertus-8B accuracy across 200 SciFact claims."
+  },
+  {
+   "id": 1,
+   "source": "Aya-Expanse-8B",
+   "relation": "evaluated_on",
+   "target": "SciFact",
+   "verdict": "supported",
+   "reason": "Quote reports Aya-Expanse-8B accuracy across 200 SciFact claims."
+  },
+  {
+   "id": 2,
+   "source": "Gemma-3-12B-IT",
+   "relation": "contrasts_with",
+   "target": "Aya-Expanse-8B",
+   "verdict": "supported",
+   "reason": "Quote sets Gemma-3-12B-IT and Aya-Expanse-8B against each other."
+  }
+ ]
+}
