@@ -29778,6 +29778,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/provenance-attestation-proves-origin-not-that-the-build-is-safe.md"
+    },
+    {
+      "id": "raw-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+      "type": "RawArticle",
+      "label": "Benchmarking Open-Ended Multi-Agent Coordination in Language Agents",
+      "title": "Benchmarking Open-Ended Multi-Agent Coordination in Language Agents",
+      "url": "https://arxiv.org/html/2606.08340",
+      "hash_sha256": "8d43b66c51a45ff7",
+      "fetched_at": "2026-12-14T20:02:32Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/benchmarking-open-ended-multi-agent-coordination-in-language-agents.md",
+      "created_at": "2026-12-14T20:17:21Z"
+    },
+    {
+      "id": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Benchmarking Open-Ended Multi-Agent Coordination in Language Agents",
+      "title": "Notes on: Benchmarking Open-Ended Multi-Agent Coordination in Language Agents",
+      "raw": "benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+      "url": "https://arxiv.org/html/2606.08340",
+      "created_at": "2026-12-14T20:04:06Z",
+      "updated_at": "2026-12-14T20:04:06Z",
+      "path": "source-notes/notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents.md"
+    },
+    {
+      "id": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+      "type": "EvergreenNote",
+      "label": "Evaluate coordination separately from base-task competence, not as one aggregate",
+      "title": "Evaluate coordination separately from base-task competence, not as one aggregate",
+      "slug": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+      "inputs": [
+        "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+        "focused-agents-outperform-tool-heavy-monoliths"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.08340",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-14T20:10:48Z",
+      "updated_at": "2026-12-14T20:13:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate.md"
     }
   ],
   "edges": [
@@ -45283,6 +45329,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+      "target": "raw-benchmarking-open-ended-multi-agent-coordination-in-language-agents"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
       "target": "raw-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis"
     },
@@ -50166,6 +50217,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+      "target": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+      "target": "focused-agents-outperform-tool-heavy-monoliths"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
       "target": "notes-on-when-ai-benchmarks-plateau-a-systematic-study-of-benchmark-saturation"
     },
@@ -54823,6 +54884,20 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

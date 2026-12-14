@@ -71,6 +71,7 @@
 - [[notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy|How to measure AI agent cost per workflow | First Deploy]]
 - [[notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure|Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation]]
 - [[notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic|Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models]]
+- [[notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents|Benchmarking Open-Ended Multi-Agent Coordination in Language Agents]]
 
 ## Notes
 
@@ -118,6 +119,7 @@
 - [[joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes|Joint cost-accuracy wins come from a measured sprint of small changes]]
 - [[tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows|Tagged spend per accepted result, tracked monthly and after changes, ranks workflows]]
 - [[structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse|Structural coupling, not model quality, drives multi-agent diversity collapse]]
+- [[evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate|Evaluate coordination separately from base-task competence, not as one aggregate]]
 
 ## Open questions
 
