@@ -587,6 +587,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "benchmarking-open-ended-multi-agent-coordination-in-language-agents": {
+  "title": "Benchmarking Open-Ended Multi-Agent Coordination in Language Agents",
+  "url": "https://arxiv.org/html/2606.08340",
+  "authors": "",
+  "publication": "arXiv",
+  "date": "2026-04-25"
+ },
  "benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis": {
   "title": "Benchmarking Reward Hack Detection in Code Environments via Contrastive Analysis",
   "url": "https://www.patronus.ai/research/trace",
