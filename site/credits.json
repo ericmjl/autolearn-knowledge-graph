@@ -1798,6 +1798,13 @@
   "publication": "Agentic AI Wiki",
   "date": "2026-07-28"
  },
+ "latent-undertow-how-ordinary-typos-break-probes": {
+  "title": "Latent Undertow: How Ordinary Typos Break Probes",
+  "url": "https://arxiv.org/html/2609.15994",
+  "authors": "Elad David Max Fomin Amit LeVi",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents": {
   "title": "LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents",
   "url": "https://arxiv.org/html/2608.18398",
