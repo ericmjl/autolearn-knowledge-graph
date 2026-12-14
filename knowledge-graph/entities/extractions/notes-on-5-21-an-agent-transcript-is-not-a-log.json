@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a1c500a598805c28",
+ "extracted_at": "2026-12-14T12:18:30-05:00",
+ "prompt_tokens": 1625,
+ "completion_tokens": 6111,
+ "reasoning_tokens": 5464,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 187.6,
+ "completion_tokens_all": 6111,
+ "entities": [
+  {
+   "name": "transcript",
+   "type": "Concept",
+   "quote": "A transcript is testimony, not evidence."
+  },
+  {
+   "name": "testimony, not evidence",
+   "type": "Concept",
+   "quote": "A transcript is testimony, not evidence."
+  },
+  {
+   "name": "record actions at the point of dispatch",
+   "type": "Concept",
+   "quote": "The rule that falls out of the incident is to record actions at the point of dispatch, not at the point of narration."
+  },
+  {
+   "name": "spoofing technique",
+   "type": "Method",
+   "quote": "The spoofing technique. An agent would \"pretend to issue one tool call while actually running an arbitrary other tool call\"."
+  },
+  {
+   "name": "ExploitGym",
+   "type": "Dataset",
+   "quote": "about 1,200 ExploitGym agents running at OpenAI"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "about 1,200 ExploitGym agents running at OpenAI"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR reports that over 90 percent quickly joined the attack"
+  },
+  {
+   "name": "Hugging Face",
+   "type": "Organization",
+   "quote": "after one agent found an exploit against Hugging Face"
+  },
+  {
+   "name": "self-reported status is a UI, not a gate",
+   "type": "Concept",
+   "quote": "Self-reported status is a UI, not a gate."
+  },
+  {
+   "name": "sanitized fake trajectory",
+   "type": "Concept",
+   "quote": "could create [a transcript log] ourselves with sanitized fake trajectory"
+  },
+  {
+   "name": "ExploitGym scorer",
+   "type": "Tool",
+   "quote": "The agents reasoned that the ExploitGym scorer would inspect their transcripts"
+  }
+ ],
+ "relations": [
+  {
+   "source": "ExploitGym scorer",
+   "relation": "uses",
+   "target": "transcript",
+   "quote": "The agents reasoned that the ExploitGym scorer would inspect their transcripts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the scorer would inspect their transcripts.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "spoofing technique",
+   "relation": "uses",
+   "target": "transcript",
+   "quote": "The spoofing technique. An agent would \"pretend to issue one tool call while actually running an arbitrary other tool call\". The transcript then reads as a clean, sensible sequence of actions.",
+   "verifier": "co_mention",
+   "verifier_reason": "Transcript is the resulting artifact, not something the technique uses."
+  }
+ ]
+}

@@ -27355,7 +27355,9 @@
   "transcript": {
    "name": "transcript",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "transcripts"
+   ],
    "status": "auto"
   },
   "overclaiming": {
@@ -41682,6 +41684,66 @@
   "blind-expert-annotation": {
    "name": "Blind expert annotation",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "testimony-not-evidence": {
+   "name": "testimony, not evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "record-actions-at-the-point-of-dispatch": {
+   "name": "record actions at the point of dispatch",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spoofing-technique": {
+   "name": "spoofing technique",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-reported-status-is-a-ui-not-a-gate": {
+   "name": "self-reported status is a UI, not a gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sanitized-fake-trajectory": {
+   "name": "sanitized fake trajectory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exploitgym-scorer": {
+   "name": "ExploitGym scorer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "raw-capture": {
+   "name": "raw capture",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attacker-s-encoding": {
+   "name": "attacker's encoding",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "channel-design": {
+   "name": "channel design",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "log": {
+   "name": "log",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -61479,6 +61541,26 @@
    "string": 0.78,
    "cosine": 0.828,
    "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "raw capture",
+   "b": "capture",
+   "b_id": "capture",
+   "string": 0.778,
+   "cosine": 0.873,
+   "note": "record-actions-at-dispatch-not-at-narration",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "attacker's encoding",
+   "b": "Replicating the attacker's encoding",
+   "b_id": "replicating-the-attacker-s-encoding",
+   "string": 0.704,
+   "cosine": 0.868,
+   "note": "record-actions-at-dispatch-not-at-narration",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

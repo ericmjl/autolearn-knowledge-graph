@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-5-21-an-agent-transcript-is-not-a-log",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 905,
+ "completion_tokens": 325,
+ "reasoning_tokens": 240,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.7,
+ "completion_tokens_all": 325,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "ExploitGym scorer",
+   "relation": "uses",
+   "target": "transcript",
+   "verdict": "supported",
+   "reason": "Quote says the scorer would inspect their transcripts."
+  },
+  {
+   "id": 1,
+   "source": "spoofing technique",
+   "relation": "uses",
+   "target": "transcript",
+   "verdict": "co_mention",
+   "reason": "Transcript is the resulting artifact, not something the technique uses."
+  }
+ ]
+}

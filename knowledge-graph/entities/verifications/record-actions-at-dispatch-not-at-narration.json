@@ -1,0 +1,38 @@
+{
+ "note": "record-actions-at-dispatch-not-at-narration",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 926,
+ "completion_tokens": 624,
+ "reasoning_tokens": 506,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.5,
+ "completion_tokens_all": 624,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "raw capture",
+   "relation": "contrasts_with",
+   "target": "attacker's encoding",
+   "verdict": "supported",
+   "reason": "Quote sets raw capture scan against replicating attacker's encoding."
+  },
+  {
+   "id": 1,
+   "source": "ExploitGym scorer",
+   "relation": "uses",
+   "target": "transcripts",
+   "verdict": "supported",
+   "reason": "Quote says scorer would inspect their transcripts."
+  },
+  {
+   "id": 2,
+   "source": "channel design",
+   "relation": "contrasts_with",
+   "target": "log",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts channel design with the log."
+  }
+ ]
+}
