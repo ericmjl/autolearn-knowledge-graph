@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1161,
+ "completion_tokens": 1828,
+ "reasoning_tokens": 1496,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.2,
+ "completion_tokens_all": 1828,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "hierarchical detection framework",
+   "relation": "proposed_by",
+   "target": "Sushant Mehta",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Sushant Mehta proposes the framework."
+  },
+  {
+   "id": 1,
+   "source": "Token-level detection",
+   "relation": "uses",
+   "target": "Min-K% Prob",
+   "verdict": "supported",
+   "reason": "Quote states token-level detection uses Min-K% Prob."
+  },
+  {
+   "id": 2,
+   "source": "semantic-level detection",
+   "relation": "uses",
+   "target": "DBSCAN",
+   "verdict": "supported",
+   "reason": "Quote says semantic-level detection combines DBSCAN clustering."
+  },
+  {
+   "id": 3,
+   "source": "Semantic-level contamination",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Synthetic semantic-level contamination is reported with F1 0.165."
+  },
+  {
+   "id": 4,
+   "source": "Reasoning-pattern contamination",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Reasoning-pattern contamination is reported at F1 0.21-0.31."
+  },
+  {
+   "id": 5,
+   "source": "LLM Decontaminator",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports LLM Decontaminator F1 0.55."
+  },
+  {
+   "id": 6,
+   "source": "Chain-of-thought trace comparison",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports chain-of-thought trace comparison F1 0.65."
+  },
+  {
+   "id": 7,
+   "source": "Reasoning-pattern contamination",
+   "relation": "contrasts_with",
+   "target": "Chain-of-thought trace comparison",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts baselines on reasoning-pattern contamination with chain-of-thought comparison, not the two directly."
+  }
+ ]
+}

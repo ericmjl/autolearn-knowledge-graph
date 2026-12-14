@@ -1,0 +1,149 @@
+{
+ "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d948540526684d59",
+ "extracted_at": "2026-12-14T11:18:54-05:00",
+ "prompt_tokens": 1474,
+ "completion_tokens": 7223,
+ "reasoning_tokens": 6131,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 207.3,
+ "completion_tokens_all": 7223,
+ "entities": [
+  {
+   "name": "four-level framework",
+   "type": "Method",
+   "quote": "a four-level framework catches it"
+  },
+  {
+   "name": "Min-K% Prob",
+   "type": "Method",
+   "quote": "the author stacks Min-K% Prob at the token level"
+  },
+  {
+   "name": "DBSCAN",
+   "type": "Method",
+   "quote": "embedding similarity plus DBSCAN clustering and distributional anomaly detection"
+  },
+  {
+   "name": "performance-cliff detection",
+   "type": "Method",
+   "quote": "and performance-cliff detection on paraphrased variants"
+  },
+  {
+   "name": "semantic-level contamination",
+   "type": "Concept",
+   "quote": "On semantic-level contamination the F1 rises from 0.49 to 0.755"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "On semantic-level contamination the F1 rises from 0.49 to 0.755"
+  },
+  {
+   "name": "MMLU",
+   "type": "Dataset",
+   "quote": "on MMLU the model drops from 82% to 64% precision across paraphrased variants"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "with moderate 8% drops on GSM8K and HumanEval"
+  },
+  {
+   "name": "HumanEval",
+   "type": "Dataset",
+   "quote": "with moderate 8% drops on GSM8K and HumanEval"
+  },
+  {
+   "name": "precision",
+   "type": "Metric",
+   "quote": "on MMLU the model drops from 82% to 64% precision"
+  },
+  {
+   "name": "Fleiss kappa",
+   "type": "Metric",
+   "quote": "(Fleiss kappa 0.83 in the new source note)"
+  },
+  {
+   "name": "blind expert ground truth",
+   "type": "Concept",
+   "quote": "rely on blind expert ground truth (Fleiss kappa 0.83 in the new source note)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "four-level framework",
+   "relation": "uses",
+   "target": "Min-K% Prob",
+   "quote": "a four-level framework catches it. In the new source note, the author stacks Min-K% Prob at the token level",
+   "verifier": "supported",
+   "verifier_reason": "Framework stacks Min-K% Prob at token level.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "four-level framework",
+   "relation": "uses",
+   "target": "DBSCAN",
+   "quote": "a four-level framework catches it. In the new source note, the author stacks Min-K% Prob at the token level, embedding similarity plus DBSCAN clustering and distributional anomaly detection at the semantic level",
+   "verifier": "supported",
+   "verifier_reason": "Framework includes DBSCAN clustering at semantic level.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "semantic-level contamination",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "On semantic-level contamination the F1 rises from 0.49 to 0.755",
+   "verifier": "supported",
+   "verifier_reason": "F1 is reported for semantic-level contamination."
+  },
+  {
+   "source": "MMLU",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "on MMLU the model drops from 82% to 64% precision across paraphrased variants, with moderate 8% drops on GSM8K and HumanEval, and the framework flags all three.",
+   "verifier": "supported",
+   "verifier_reason": "MMLU is explicitly tied to precision drop."
+  },
+  {
+   "source": "blind expert ground truth",
+   "relation": "measured_by",
+   "target": "Fleiss kappa",
+   "quote": "rely on blind expert ground truth (Fleiss kappa 0.83 in the new source note)",
+   "verifier": "supported",
+   "verifier_reason": "Blind expert ground truth is annotated with Fleiss kappa."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GSM8K",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "on MMLU the model drops from 82% to 64% precision across paraphrased variants, with moderate 8% drops on GSM8K and HumanEval, and the framework flags all three.",
+   "verifier": "co_mention",
+   "verifier_reason": "GSM8K mentioned with 8% drop, metric not specified."
+  },
+  {
+   "source": "HumanEval",
+   "relation": "measured_by",
+   "target": "precision",
+   "quote": "on MMLU the model drops from 82% to 64% precision across paraphrased variants, with moderate 8% drops on GSM8K and HumanEval, and the framework flags all three.",
+   "verifier": "co_mention",
+   "verifier_reason": "HumanEval mentioned with 8% drop, metric not specified."
+  }
+ ]
+}

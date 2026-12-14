@@ -1,0 +1,70 @@
+{
+ "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1193,
+ "completion_tokens": 1020,
+ "reasoning_tokens": 755,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.2,
+ "completion_tokens_all": 1020,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "four-level framework",
+   "relation": "uses",
+   "target": "Min-K% Prob",
+   "verdict": "supported",
+   "reason": "Framework stacks Min-K% Prob at token level."
+  },
+  {
+   "id": 1,
+   "source": "four-level framework",
+   "relation": "uses",
+   "target": "DBSCAN",
+   "verdict": "supported",
+   "reason": "Framework includes DBSCAN clustering at semantic level."
+  },
+  {
+   "id": 2,
+   "source": "semantic-level contamination",
+   "relation": "measured_by",
+   "target": "F1",
+   "verdict": "supported",
+   "reason": "F1 is reported for semantic-level contamination."
+  },
+  {
+   "id": 3,
+   "source": "MMLU",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "supported",
+   "reason": "MMLU is explicitly tied to precision drop."
+  },
+  {
+   "id": 4,
+   "source": "GSM8K",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "co_mention",
+   "reason": "GSM8K mentioned with 8% drop, metric not specified."
+  },
+  {
+   "id": 5,
+   "source": "HumanEval",
+   "relation": "measured_by",
+   "target": "precision",
+   "verdict": "co_mention",
+   "reason": "HumanEval mentioned with 8% drop, metric not specified."
+  },
+  {
+   "id": 6,
+   "source": "blind expert ground truth",
+   "relation": "measured_by",
+   "target": "Fleiss kappa",
+   "verdict": "supported",
+   "reason": "Blind expert ground truth is annotated with Fleiss kappa."
+  }
+ ]
+}

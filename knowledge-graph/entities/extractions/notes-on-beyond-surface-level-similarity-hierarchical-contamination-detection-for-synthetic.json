@@ -1,0 +1,251 @@
+{
+ "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "7707211b76f56077",
+ "extracted_at": "2026-12-14T11:26:38-05:00",
+ "seconds": 665.3,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8503,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+   "type": "Paper",
+   "quote": "Notes on: Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models"
+  },
+  {
+   "name": "Sushant Mehta",
+   "type": "Person",
+   "quote": "The author (Sushant Mehta) proposes a four-level hierarchical detection framework"
+  },
+  {
+   "name": "hierarchical detection framework",
+   "type": "Method",
+   "quote": "proposes a four-level hierarchical detection framework for semantic-level contamination"
+  },
+  {
+   "name": "Min-K% Prob",
+   "type": "Method",
+   "quote": "Token-level detection uses Min-K% Prob"
+  },
+  {
+   "name": "DBSCAN",
+   "type": "Method",
+   "quote": "DBSCAN clustering near benchmark embeddings"
+  },
+  {
+   "name": "Token-level detection",
+   "type": "Concept",
+   "quote": "Token-level detection uses Min-K% Prob"
+  },
+  {
+   "name": "semantic-level detection",
+   "type": "Concept",
+   "quote": "semantic-level detection combines sentence-transformer embedding similarity, DBSCAN clustering"
+  },
+  {
+   "name": "MMLU",
+   "type": "Dataset",
+   "quote": "On MMLU, GSM8K and HumanEval"
+  },
+  {
+   "name": "GSM8K",
+   "type": "Dataset",
+   "quote": "On MMLU, GSM8K and HumanEval"
+  },
+  {
+   "name": "HumanEval",
+   "type": "Dataset",
+   "quote": "On MMLU, GSM8K and HumanEval"
+  },
+  {
+   "name": "F1",
+   "type": "Metric",
+   "quote": "the hierarchical framework reaches F1 0.755"
+  },
+  {
+   "name": "Semantic-level contamination",
+   "type": "Concept",
+   "quote": "Semantic-level contamination evades token-level detectors."
+  },
+  {
+   "name": "Reasoning-pattern contamination",
+   "type": "Concept",
+   "quote": "Reasoning-pattern contamination is nearly invisible to baselines."
+  },
+  {
+   "name": "Chain-of-thought trace comparison",
+   "type": "Method",
+   "quote": "chain-of-thought trace comparison reaches F1 0.65"
+  },
+  {
+   "name": "LLM Decontaminator",
+   "type": "Tool",
+   "quote": "0.55 for LLM Decontaminator"
+  },
+  {
+   "name": "Fleiss kappa",
+   "type": "Metric",
+   "quote": "Fleiss kappa 0.83"
+  },
+  {
+   "name": "Blind expert annotation",
+   "type": "Method",
+   "quote": "Ground truth uses blind expert annotation."
+  }
+ ],
+ "relations": [
+  {
+   "source": "hierarchical detection framework",
+   "relation": "proposed_by",
+   "target": "Sushant Mehta",
+   "quote": "The author (Sushant Mehta) proposes a four-level hierarchical detection framework",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Sushant Mehta proposes the framework."
+  },
+  {
+   "source": "Token-level detection",
+   "relation": "uses",
+   "target": "Min-K% Prob",
+   "quote": "Token-level detection uses Min-K% Prob",
+   "verifier": "supported",
+   "verifier_reason": "Quote states token-level detection uses Min-K% Prob.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "semantic-level detection",
+   "relation": "uses",
+   "target": "DBSCAN",
+   "quote": "semantic-level detection combines sentence-transformer embedding similarity, DBSCAN clustering near benchmark embeddings",
+   "verifier": "supported",
+   "verifier_reason": "Quote says semantic-level detection combines DBSCAN clustering.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Semantic-level contamination",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Semantic-level contamination evades token-level detectors.** Synthetic data that clusters conceptually near benchmarks without lexical overlap scores F1 0.165",
+   "verifier": "supported",
+   "verifier_reason": "Synthetic semantic-level contamination is reported with F1 0.165."
+  },
+  {
+   "source": "Reasoning-pattern contamination",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "Baselines detect reasoning-pattern contamination at only F1 0.21-0.31",
+   "verifier": "supported",
+   "verifier_reason": "Reasoning-pattern contamination is reported at F1 0.21-0.31."
+  },
+  {
+   "source": "LLM Decontaminator",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "scores F1 0.165 for n-gram overlap, 0.49 for embedding similarity and 0.55 for LLM Decontaminator",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports LLM Decontaminator F1 0.55."
+  },
+  {
+   "source": "Chain-of-thought trace comparison",
+   "relation": "measured_by",
+   "target": "F1",
+   "quote": "chain-of-thought trace comparison reaches F1 0.65",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports chain-of-thought trace comparison F1 0.65."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "hierarchical detection framework",
+    "relation": "evaluated_on",
+    "target": "MMLU",
+    "quote": "On MMLU, GSM8K and HumanEval, semantic-level contamination evades existing methods (F1 0.17-0.55), while the hierarchical framework reaches F1 0.755"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "hierarchical detection framework",
+    "relation": "evaluated_on",
+    "target": "GSM8K",
+    "quote": "On MMLU, GSM8K and HumanEval, semantic-level contamination evades existing methods (F1 0.17-0.55), while the hierarchical framework reaches F1 0.755"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "hierarchical detection framework",
+    "relation": "evaluated_on",
+    "target": "HumanEval",
+    "quote": "On MMLU, GSM8K and HumanEval, semantic-level contamination evades existing methods (F1 0.17-0.55), while the hierarchical framework reaches F1 0.755"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "hierarchical detection framework",
+    "relation": "measured_by",
+    "target": "F1",
+    "quote": "the hierarchical framework reaches F1 0.755"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "DBSCAN",
+    "relation": "part_of",
+    "target": "Hierarchical detection",
+    "quote": "Hierarchical detection recovers most semantic contamination.** Combining embedding similarity with DBSCAN clustering and distributional anomaly detection achieves F1 0.755"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Hierarchical detection",
+    "relation": "measured_by",
+    "target": "F1",
+    "quote": "Hierarchical detection recovers most semantic contamination.** Combining embedding similarity with DBSCAN clustering and distributional anomaly detection achieves F1 0.755"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Blind expert annotation",
+    "relation": "measured_by",
+    "target": "Fleiss kappa",
+    "quote": "Three ML researchers labeled scenarios independently with Fleiss kappa 0.83"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 23,
+  "relations": 15
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Reasoning-pattern contamination",
+   "relation": "contrasts_with",
+   "target": "Chain-of-thought trace comparison",
+   "quote": "Baselines detect reasoning-pattern contamination at only F1 0.21-0.31; chain-of-thought trace comparison reaches F1 0.65.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote contrasts baselines on reasoning-pattern contamination with chain-of-thought comparison, not the two directly."
+  }
+ ]
+}

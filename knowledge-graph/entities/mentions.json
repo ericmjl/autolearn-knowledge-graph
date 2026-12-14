@@ -20358,6 +20358,114 @@
   "how": "alias"
  },
  {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "four-level framework",
+  "type": "Method",
+  "quote": "a four-level framework catches it",
+  "id": "four-level-framework",
+  "how": "new"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "Min-K% Prob",
+  "type": "Method",
+  "quote": "the author stacks Min-K% Prob at the token level",
+  "id": "min-k-prob",
+  "how": "new"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "DBSCAN",
+  "type": "Method",
+  "quote": "embedding similarity plus DBSCAN clustering and distributional anomaly detection",
+  "id": "dbscan",
+  "how": "new"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "performance-cliff detection",
+  "type": "Method",
+  "quote": "and performance-cliff detection on paraphrased variants",
+  "id": "performance-cliff-detection",
+  "how": "new"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "semantic-level contamination",
+  "type": "Concept",
+  "quote": "On semantic-level contamination the F1 rises from 0.49 to 0.755",
+  "id": "semantic-level-contamination",
+  "how": "new"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "On semantic-level contamination the F1 rises from 0.49 to 0.755",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "MMLU",
+  "type": "Dataset",
+  "quote": "on MMLU the model drops from 82% to 64% precision across paraphrased variants",
+  "id": "mmlu",
+  "how": "alias"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "with moderate 8% drops on GSM8K and HumanEval",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "HumanEval",
+  "type": "Dataset",
+  "quote": "with moderate 8% drops on GSM8K and HumanEval",
+  "id": "humaneval",
+  "how": "alias"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "precision",
+  "type": "Metric",
+  "quote": "on MMLU the model drops from 82% to 64% precision",
+  "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "Fleiss kappa",
+  "type": "Metric",
+  "quote": "(Fleiss kappa 0.83 in the new source note)",
+  "id": "fleiss-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+  "kind": "evergreen",
+  "surface": "blind expert ground truth",
+  "type": "Concept",
+  "quote": "rely on blind expert ground truth (Fleiss kappa 0.83 in the new source note)",
+  "id": "blind-expert-ground-truth",
+  "how": "new"
+ },
+ {
   "note": "high-abstention-means-the-holdout-is-not-certifying-the-judge",
   "kind": "evergreen",
   "surface": "GAUGE",
@@ -35080,6 +35188,159 @@
   "quote": "the controlled search budget excludes final scorecard evaluation",
   "id": "final-scorecard-evaluation",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+  "type": "Paper",
+  "quote": "Notes on: Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+  "id": "beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic-training-data-in-foundation-models",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Sushant Mehta",
+  "type": "Person",
+  "quote": "The author (Sushant Mehta) proposes a four-level hierarchical detection framework",
+  "id": "sushant-mehta",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "hierarchical detection framework",
+  "type": "Method",
+  "quote": "proposes a four-level hierarchical detection framework for semantic-level contamination",
+  "id": "hierarchical-detection-framework",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Min-K% Prob",
+  "type": "Method",
+  "quote": "Token-level detection uses Min-K% Prob",
+  "id": "min-k-prob",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "DBSCAN",
+  "type": "Method",
+  "quote": "DBSCAN clustering near benchmark embeddings",
+  "id": "dbscan",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Token-level detection",
+  "type": "Concept",
+  "quote": "Token-level detection uses Min-K% Prob",
+  "id": "token-level-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "semantic-level detection",
+  "type": "Concept",
+  "quote": "semantic-level detection combines sentence-transformer embedding similarity, DBSCAN clustering",
+  "id": "semantic-level-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "MMLU",
+  "type": "Dataset",
+  "quote": "On MMLU, GSM8K and HumanEval",
+  "id": "mmlu",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "GSM8K",
+  "type": "Dataset",
+  "quote": "On MMLU, GSM8K and HumanEval",
+  "id": "gsm8k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "HumanEval",
+  "type": "Dataset",
+  "quote": "On MMLU, GSM8K and HumanEval",
+  "id": "humaneval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "F1",
+  "type": "Metric",
+  "quote": "the hierarchical framework reaches F1 0.755",
+  "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Semantic-level contamination",
+  "type": "Concept",
+  "quote": "Semantic-level contamination evades token-level detectors.",
+  "id": "semantic-level-contamination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Reasoning-pattern contamination",
+  "type": "Concept",
+  "quote": "Reasoning-pattern contamination is nearly invisible to baselines.",
+  "id": "reasoning-pattern-contamination",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Chain-of-thought trace comparison",
+  "type": "Method",
+  "quote": "chain-of-thought trace comparison reaches F1 0.65",
+  "id": "chain-of-thought-trace-comparison",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "LLM Decontaminator",
+  "type": "Tool",
+  "quote": "0.55 for LLM Decontaminator",
+  "id": "llm-decontaminator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Fleiss kappa",
+  "type": "Metric",
+  "quote": "Fleiss kappa 0.83",
+  "id": "fleiss-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+  "kind": "source-note",
+  "surface": "Blind expert annotation",
+  "type": "Method",
+  "quote": "Ground truth uses blind expert annotation.",
+  "id": "blind-expert-annotation",
+  "how": "new"
  },
  {
   "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
@@ -63681,7 +63942,7 @@
   "type": "Paper",
   "quote": "uses the unbiased pass@k estimator from the Codex paper",
   "id": "codex-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
@@ -63690,7 +63951,7 @@
   "type": "Method",
   "quote": "uses the unbiased pass@k estimator from the Codex paper",
   "id": "unbiased-pass-k-estimator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
@@ -81690,7 +81951,7 @@
   "type": "Method",
   "quote": "Draw n per case, count c correct, and compute pass@k as 1 - C(n-c,k)/C(n,k) from the unbiased estimator, then pass^k as (c/n)^k.",
   "id": "unbiased-estimator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
@@ -81699,7 +81960,7 @@
   "type": "Concept",
   "quote": "One shared pool of n samples per case estimates pass@k and pass^k without a fresh batch per k.",
   "id": "shared-pool",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
@@ -81708,7 +81969,7 @@
   "type": "Concept",
   "quote": "A reliability gate should run on the shared pool: n samples per case in a script, both metrics from the counts",
   "id": "reliability-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
@@ -81717,7 +81978,7 @@
   "type": "Paper",
   "quote": "pass@k and pass^k – AI Evals Tutorial | AI Evals Academy",
   "id": "ai-evals-tutorial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",

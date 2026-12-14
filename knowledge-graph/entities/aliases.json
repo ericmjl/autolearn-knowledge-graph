@@ -41600,6 +41600,90 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "four-level-framework": {
+   "name": "four-level framework",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "min-k-prob": {
+   "name": "Min-K% Prob",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dbscan": {
+   "name": "DBSCAN",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "performance-cliff-detection": {
+   "name": "performance-cliff detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-level-contamination": {
+   "name": "semantic-level contamination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-expert-ground-truth": {
+   "name": "blind expert ground truth",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic-training-data-in-foundation-models": {
+   "name": "Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sushant-mehta": {
+   "name": "Sushant Mehta",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hierarchical-detection-framework": {
+   "name": "hierarchical detection framework",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-level-detection": {
+   "name": "semantic-level detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reasoning-pattern-contamination": {
+   "name": "Reasoning-pattern contamination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chain-of-thought-trace-comparison": {
+   "name": "Chain-of-thought trace comparison",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-decontaminator": {
+   "name": "LLM Decontaminator",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blind-expert-annotation": {
+   "name": "Blind expert annotation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -61355,6 +61439,46 @@
    "string": 0.812,
    "cosine": 0.744,
    "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blind expert ground truth",
+   "b": "ground truth",
+   "b_id": "ground-truth",
+   "string": 0.649,
+   "cosine": 0.875,
+   "note": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "hierarchical detection framework",
+   "b": "hierarchical budgets",
+   "b_id": "hierarchical-budgets",
+   "string": 0.78,
+   "cosine": 0.742,
+   "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic-level detection",
+   "b": "token-level detection",
+   "b_id": "token-level-detection",
+   "string": 0.8,
+   "cosine": 0.827,
+   "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Chain-of-thought trace comparison",
+   "b": "Chain-of-thought prompting",
+   "b_id": "chain-of-thought-prompting",
+   "string": 0.78,
+   "cosine": 0.828,
+   "note": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
