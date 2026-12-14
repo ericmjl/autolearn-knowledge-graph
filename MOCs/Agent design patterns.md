@@ -69,6 +69,7 @@
 - [[notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation|WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation]]
 - [[notes-on-optimizing-customer-support-agents-for-cost-and-quality|Optimizing Customer Support Agents for Cost and Quality]]
 - [[notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy|How to measure AI agent cost per workflow | First Deploy]]
+- [[notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure|Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation]]
 
 ## Notes
 
@@ -115,6 +116,7 @@
 - [[graph-structured-trajectory-evaluation-exposes-what-binary-success-hides|Graph-structured trajectory evaluation exposes what binary success hides]]
 - [[joint-cost-accuracy-wins-come-from-a-measured-sprint-of-small-changes|Joint cost-accuracy wins come from a measured sprint of small changes]]
 - [[tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows|Tagged spend per accepted result, tracked monthly and after changes, ranks workflows]]
+- [[structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse|Structural coupling, not model quality, drives multi-agent diversity collapse]]
 
 ## Open questions
 

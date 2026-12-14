@@ -29222,6 +29222,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors.md"
+    },
+    {
+      "id": "raw-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+      "type": "RawArticle",
+      "label": "Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation",
+      "title": "Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation",
+      "url": "https://arxiv.org/abs/2604.18005v2?ref=mail.cyberneticforests.com",
+      "hash_sha256": "9992f8ded752d53e",
+      "fetched_at": "2026-12-14T09:03:03Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure.md",
+      "created_at": "2026-12-14T09:19:50Z"
+    },
+    {
+      "id": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+      "type": "SourceNote",
+      "label": "Notes on: Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation",
+      "title": "Notes on: Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation",
+      "raw": "diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+      "url": "https://arxiv.org/abs/2604.18005v2?ref=mail.cyberneticforests.com",
+      "created_at": "2026-12-14T09:04:39Z",
+      "updated_at": "2026-12-14T09:04:39Z",
+      "path": "source-notes/notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure.md"
+    },
+    {
+      "id": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+      "type": "EvergreenNote",
+      "label": "Structural coupling, not model quality, drives multi-agent diversity collapse",
+      "title": "Structural coupling, not model quality, drives multi-agent diversity collapse",
+      "slug": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+      "inputs": [
+        "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+        "group-diversity-not-identity-probes-is-the-drift-signal"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2604.18005v2?ref=mail.cyberneticforests.com",
+        "https://preneurial.works/research/sentinel.html",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-14T09:16:07Z",
+      "updated_at": "2026-12-14T09:16:07Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse.md"
     }
   ],
   "edges": [
@@ -44194,6 +44241,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+      "target": "exfiltration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44957,6 +45011,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-disrupting-a-coordinated-model-distillation-campaign",
       "target": "raw-disrupting-a-coordinated-model-distillation-campaign"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+      "target": "raw-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure"
     },
     {
       "type": "SUMMARIZES",
@@ -53058,6 +53117,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+      "target": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+      "target": "group-diversity-not-identity-probes-is-the-drift-signal"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal",
       "target": "notes-on-ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent"
     },
@@ -53973,8 +54042,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
-      "target": "exfiltration",
+      "source": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

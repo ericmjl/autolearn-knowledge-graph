@@ -23,6 +23,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[final-task-scores-miss-compaction-harm-constraint-preservation-is-the-instrument|Final task scores miss compaction harm; constraint preservation is the instrument]]
 - [[stored-reasoning-traces-are-secret-bearing-artifacts|Stored reasoning traces are secret-bearing artifacts]]
 - [[graph-structured-trajectory-evaluation-exposes-what-binary-success-hides|Graph-structured trajectory evaluation exposes what binary success hides]]
+- [[structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse|Structural coupling, not model quality, drives multi-agent diversity collapse]]
 
 ## Open questions
 
