@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-agent-observability-splunk-6c47c1",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1170,
+ "completion_tokens": 860,
+ "reasoning_tokens": 561,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.0,
+ "completion_tokens_all": 860,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "Agent Observability",
+   "verdict": "co_mention",
+   "reason": "Quote names Splunk's Agent Observability platform but does not say Splunk uses it."
+  },
+  {
+   "id": 1,
+   "source": "Agent Observability",
+   "relation": "part_of",
+   "target": "Splunk",
+   "verdict": "supported",
+   "reason": "\"Splunk's Agent Observability platform\" indicates it is part of Splunk."
+  },
+  {
+   "id": 2,
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "guardrails",
+   "verdict": "supported",
+   "reason": "Platform runs guardrails across production traffic."
+  },
+  {
+   "id": 3,
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "tokenomics",
+   "verdict": "supported",
+   "reason": "Platform runs tokenomics across production traffic."
+  },
+  {
+   "id": 4,
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "production traffic",
+   "verdict": "co_mention",
+   "reason": "Production traffic is the scope/medium, not a tool used."
+  },
+  {
+   "id": 5,
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "observability",
+   "verdict": "supported",
+   "reason": "Platform runs observability."
+  },
+  {
+   "id": 6,
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "evaluation",
+   "verdict": "supported",
+   "reason": "Platform runs evaluation."
+  },
+  {
+   "id": 7,
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "frontier judges",
+   "verdict": "supported",
+   "reason": "Eval-G1 is contrasted with frontier judges on cost."
+  }
+ ]
+}

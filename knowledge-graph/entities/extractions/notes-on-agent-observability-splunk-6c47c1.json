@@ -1,0 +1,161 @@
+{
+ "note": "notes-on-agent-observability-splunk-6c47c1",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "00adfd2a92fadc9e",
+ "extracted_at": "2026-12-14T06:25:34-05:00",
+ "prompt_tokens": 1472,
+ "completion_tokens": 5067,
+ "reasoning_tokens": 3879,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 391.6,
+ "completion_tokens_all": 17067,
+ "entities": [
+  {
+   "name": "Splunk",
+   "type": "Organization",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic."
+  },
+  {
+   "name": "Agent Observability",
+   "type": "Tool",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic."
+  },
+  {
+   "name": "Eval-G1",
+   "type": "Tool",
+   "quote": "Purpose-built small language models called Eval-G1 score and protect every interaction at a fraction of the cost of frontier judges"
+  },
+  {
+   "name": "frontier judges",
+   "type": "Tool",
+   "quote": "Purpose-built small language models called Eval-G1 score and protect every interaction at a fraction of the cost of frontier judges"
+  },
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic."
+  },
+  {
+   "name": "tokenomics",
+   "type": "Concept",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic."
+  },
+  {
+   "name": "production traffic",
+   "type": "Concept",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic."
+  },
+  {
+   "name": "observability",
+   "type": "Concept",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic."
+  },
+  {
+   "name": "evaluation",
+   "type": "Concept",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic."
+  },
+  {
+   "name": "root-cause analysis",
+   "type": "Concept",
+   "quote": "shortening root-cause analysis from days to minutes"
+  },
+  {
+   "name": "hallucinations",
+   "type": "Concept",
+   "quote": "quality and security signals like hallucinations, bias, prompt injection, and PII leakage"
+  },
+  {
+   "name": "PII leakage",
+   "type": "Concept",
+   "quote": "quality and security signals like hallucinations, bias, prompt injection, and PII leakage"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Agent Observability",
+   "relation": "part_of",
+   "target": "Splunk",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+   "verifier": "supported",
+   "verifier_reason": "\"Splunk's Agent Observability platform\" indicates it is part of Splunk."
+  },
+  {
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "guardrails",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+   "verifier": "supported",
+   "verifier_reason": "Platform runs guardrails across production traffic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "tokenomics",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+   "verifier": "supported",
+   "verifier_reason": "Platform runs tokenomics across production traffic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "observability",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+   "verifier": "supported",
+   "verifier_reason": "Platform runs observability.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "evaluation",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+   "verifier": "supported",
+   "verifier_reason": "Platform runs evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Eval-G1",
+   "relation": "contrasts_with",
+   "target": "frontier judges",
+   "quote": "Purpose-built small language models called Eval-G1 score and protect every interaction at a fraction of the cost of frontier judges",
+   "verifier": "supported",
+   "verifier_reason": "Eval-G1 is contrasted with frontier judges on cost."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "Agent Observability",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names Splunk's Agent Observability platform but does not say Splunk uses it."
+  },
+  {
+   "source": "Agent Observability",
+   "relation": "uses",
+   "target": "production traffic",
+   "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+   "verifier": "co_mention",
+   "verifier_reason": "Production traffic is the scope/medium, not a tool used."
+  }
+ ]
+}

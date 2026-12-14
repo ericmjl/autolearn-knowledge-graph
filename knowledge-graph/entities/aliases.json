@@ -41217,6 +41217,30 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "online-score-loop": {
+   "name": "online-score loop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-regression": {
+   "name": "judge regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "product-change": {
+   "name": "product change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "root-cause-analysis": {
+   "name": "root-cause analysis",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -60742,6 +60766,26 @@
    "string": 0.821,
    "cosine": 0.864,
    "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judge regression",
+   "b": "judge-model regressions",
+   "b_id": "judge-model-regressions",
+   "string": 0.842,
+   "cosine": 0.902,
+   "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "product change",
+   "b": "Product Manager",
+   "b_id": "product-manager",
+   "string": 0.828,
+   "cosine": 0.767,
+   "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

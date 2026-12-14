@@ -2598,7 +2598,7 @@
   "type": "Paper",
   "quote": "In the VeriHarness source, a claim-level analysis of ten-rollout Claude Opus 4.8 pools on APEX-Agents found that 34% of 917 consensus claims were judged incorrect",
   "id": "veriharness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -2607,7 +2607,7 @@
   "type": "Dataset",
   "quote": "In the VeriHarness source, a claim-level analysis of ten-rollout Claude Opus 4.8 pools on APEX-Agents found that 34% of 917 consensus claims were judged incorrect",
   "id": "apex-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -2616,7 +2616,7 @@
   "type": "Tool",
   "quote": "In the VeriHarness source, a claim-level analysis of ten-rollout Claude Opus 4.8 pools on APEX-Agents found that 34% of 917 consensus claims were judged incorrect",
   "id": "claude-opus-4-8",
-  "how": "auto-merge string=0.93 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -2634,7 +2634,7 @@
   "type": "Dataset",
   "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
   "id": "workspace-bench-lite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -2643,7 +2643,7 @@
   "type": "Method",
   "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
   "id": "llm-as-a-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -2661,7 +2661,7 @@
   "type": "Method",
   "quote": "With Gemini 3.5 Flash, the five-benchmark average is 51.6 for selection, 49.4 for an agentic verifier given the same workspace and evidence tools but not the protocol or skills, 49.5 for LLM-as-a-Verifier, and 47.2 for a single rollout.",
   "id": "agentic-verifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -2670,7 +2670,7 @@
   "type": "Method",
   "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
   "id": "single-rollout",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -2679,7 +2679,7 @@
   "type": "Method",
   "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
   "id": "revision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
@@ -2688,7 +2688,7 @@
   "type": "Metric",
   "quote": "With Gemini 3.5 Flash, the five-benchmark average is 51.6 for selection, 49.4 for an agentic verifier given the same workspace and evidence tools but not the protocol or skills, 49.5 for LLM-as-a-Verifier, and 47.2 for a single rollout.",
   "id": "five-benchmark-average",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
@@ -17361,6 +17361,105 @@
   "how": "alias"
  },
  {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "Full-fidelity tracing",
+  "type": "Concept",
+  "quote": "Full-fidelity tracing turns a red production score into its cause.",
+  "id": "full-fidelity-tracing",
+  "how": "alias"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "Splunk",
+  "type": "Tool",
+  "quote": "In the Splunk source, the workflow traced from request to response pinpoints where quality, performance, or behavior broke down",
+  "id": "splunk",
+  "how": "alias"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "Eval-G1",
+  "type": "Tool",
+  "quote": "purpose-built Eval-G1 small models score and protect 100% of traffic",
+  "id": "eval-g1",
+  "how": "alias"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "runtime guardrails",
+  "type": "Concept",
+  "quote": "turning trustworthy evaluations into runtime guardrails that block or steer risky actions",
+  "id": "runtime-guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "production evaluation",
+  "type": "Concept",
+  "quote": "Production evaluation is a loop built on traces.",
+  "id": "production-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "trace",
+  "type": "Concept",
+  "quote": "the trace is what delivers the confirmation and turns it into an in-flight response",
+  "id": "trace",
+  "how": "alias"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "online-score loop",
+  "type": "Concept",
+  "quote": "without waiting for the online-score loop to arrive",
+  "id": "online-score-loop",
+  "how": "new"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "judge regression",
+  "type": "Concept",
+  "quote": "A judge regression and a product change read differently in the trace",
+  "id": "judge-regression",
+  "how": "new"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "product change",
+  "type": "Concept",
+  "quote": "A judge regression and a product change read differently in the trace",
+  "id": "product-change",
+  "how": "new"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "token cost",
+  "type": "Metric",
+  "quote": "with token cost tracked by agent and workflow",
+  "id": "token-cost",
+  "how": "alias"
+ },
+ {
+  "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+  "kind": "evergreen",
+  "surface": "root-cause analysis",
+  "type": "Concept",
+  "quote": "root-cause analysis shortened from days to minutes",
+  "id": "root-cause-analysis",
+  "how": "new"
+ },
+ {
   "note": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
   "kind": "evergreen",
   "surface": "Future-commit leakage",
@@ -28581,6 +28680,114 @@
   "type": "Metric",
   "quote": "it evaluates agent behavior against quality, safety, and security metrics",
   "id": "security",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "Splunk",
+  "type": "Organization",
+  "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+  "id": "splunk",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "Agent Observability",
+  "type": "Tool",
+  "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+  "id": "agent-observability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "Eval-G1",
+  "type": "Tool",
+  "quote": "Purpose-built small language models called Eval-G1 score and protect every interaction at a fraction of the cost of frontier judges",
+  "id": "eval-g1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "frontier judges",
+  "type": "Tool",
+  "quote": "Purpose-built small language models called Eval-G1 score and protect every interaction at a fraction of the cost of frontier judges",
+  "id": "frontier-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "guardrails",
+  "type": "Concept",
+  "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+  "id": "guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "tokenomics",
+  "type": "Concept",
+  "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+  "id": "tokenomics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "production traffic",
+  "type": "Concept",
+  "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+  "id": "production-traffic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "observability",
+  "type": "Concept",
+  "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+  "id": "observability",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "evaluation",
+  "type": "Concept",
+  "quote": "Splunk's Agent Observability platform runs evaluation, observability, tokenomics, and guardrails across 100% of production traffic.",
+  "id": "evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "root-cause analysis",
+  "type": "Concept",
+  "quote": "shortening root-cause analysis from days to minutes",
+  "id": "root-cause-analysis",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "hallucinations",
+  "type": "Concept",
+  "quote": "quality and security signals like hallucinations, bias, prompt injection, and PII leakage",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-observability-splunk-6c47c1",
+  "kind": "source-note",
+  "surface": "PII leakage",
+  "type": "Concept",
+  "quote": "quality and security signals like hallucinations, bias, prompt injection, and PII leakage",
+  "id": "pii-leakage",
   "how": "alias"
  },
  {
@@ -75363,7 +75570,7 @@
   "type": "Paper",
   "quote": "Notes on: VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
   "id": "veriharness-scaling-agentic-verification-for-long-horizon-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
@@ -75453,7 +75660,7 @@
   "type": "Method",
   "quote": "evidence tools and reusable verification skills",
   "id": "reusable-verification-skills",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
@@ -75462,7 +75669,7 @@
   "type": "Method",
   "quote": "a disagreement resolver checks competing claims",
   "id": "disagreement-resolver",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
@@ -75471,7 +75678,7 @@
   "type": "Method",
   "quote": "a consensus challenger proposes how unanimous values",
   "id": "consensus-challenger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
@@ -75480,7 +75687,7 @@
   "type": "Metric",
   "quote": "VeriHarness selection scores 51.6",
   "id": "selection-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
@@ -75525,7 +75732,7 @@
   "type": "Concept",
   "quote": "a record of checks, findings and unresolved issues",
   "id": "checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
@@ -75543,7 +75750,7 @@
   "type": "Metric",
   "quote": "it does not provide a calibrated scalar score or a guarantee of correctness",
   "id": "calibrated-scalar-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-warm-sandbox-pool-openhands-docs",

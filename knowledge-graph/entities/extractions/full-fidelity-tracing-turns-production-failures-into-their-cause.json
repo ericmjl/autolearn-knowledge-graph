@@ -1,0 +1,155 @@
+{
+ "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b60878d485699d56",
+ "extracted_at": "2026-12-14T06:22:26-05:00",
+ "prompt_tokens": 1342,
+ "completion_tokens": 6468,
+ "reasoning_tokens": 5450,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 206.0,
+ "completion_tokens_all": 6468,
+ "entities": [
+  {
+   "name": "Full-fidelity tracing",
+   "type": "Concept",
+   "quote": "Full-fidelity tracing turns a red production score into its cause."
+  },
+  {
+   "name": "Splunk",
+   "type": "Tool",
+   "quote": "In the Splunk source, the workflow traced from request to response pinpoints where quality, performance, or behavior broke down"
+  },
+  {
+   "name": "Eval-G1",
+   "type": "Tool",
+   "quote": "purpose-built Eval-G1 small models score and protect 100% of traffic"
+  },
+  {
+   "name": "runtime guardrails",
+   "type": "Concept",
+   "quote": "turning trustworthy evaluations into runtime guardrails that block or steer risky actions"
+  },
+  {
+   "name": "production evaluation",
+   "type": "Concept",
+   "quote": "Production evaluation is a loop built on traces."
+  },
+  {
+   "name": "trace",
+   "type": "Concept",
+   "quote": "the trace is what delivers the confirmation and turns it into an in-flight response"
+  },
+  {
+   "name": "online-score loop",
+   "type": "Concept",
+   "quote": "without waiting for the online-score loop to arrive"
+  },
+  {
+   "name": "judge regression",
+   "type": "Concept",
+   "quote": "A judge regression and a product change read differently in the trace"
+  },
+  {
+   "name": "product change",
+   "type": "Concept",
+   "quote": "A judge regression and a product change read differently in the trace"
+  },
+  {
+   "name": "token cost",
+   "type": "Metric",
+   "quote": "with token cost tracked by agent and workflow"
+  },
+  {
+   "name": "root-cause analysis",
+   "type": "Concept",
+   "quote": "root-cause analysis shortened from days to minutes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production evaluation",
+   "relation": "uses",
+   "target": "trace",
+   "quote": "Production evaluation is a loop built on traces.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says production evaluation is built on traces.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "trace",
+   "quote": "in the Splunk source, the trace is what delivers the confirmation and turns it into an in-flight response",
+   "verifier": "supported",
+   "verifier_reason": "Quote says in the Splunk source the trace delivers the confirmation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "judge regression",
+   "relation": "contrasts_with",
+   "target": "product change",
+   "quote": "A judge regression and a product change read differently in the trace",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets judge regression and product change against each other."
+  },
+  {
+   "source": "trace",
+   "relation": "improves_on",
+   "target": "online-score loop",
+   "quote": "the trace is what separates the two without waiting for the online-score loop to arrive",
+   "verifier": "supported",
+   "verifier_reason": "Trace separates the two without waiting for the online-score loop."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Full-fidelity tracing",
+    "relation": "uses",
+    "target": "trace",
+    "quote": "Full-fidelity tracing turns a red production score into its cause. In the Splunk source, the workflow traced from request to response pinpoints where quality, performance, or behavior broke down"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Full-fidelity tracing",
+   "relation": "uses",
+   "target": "Splunk",
+   "quote": "Full-fidelity tracing turns a red production score into its cause. In the Splunk source, the workflow traced from request to response pinpoints where quality, performance, or behavior broke down",
+   "verifier": "co_mention",
+   "verifier_reason": "Splunk source and tracing are mentioned together, but no use relation is asserted."
+  },
+  {
+   "source": "Eval-G1",
+   "relation": "uses",
+   "target": "runtime guardrails",
+   "quote": "purpose-built Eval-G1 small models score and protect 100% of traffic at a fraction of frontier-judge cost, turning trustworthy evaluations into runtime guardrails",
+   "verifier": "co_mention",
+   "verifier_reason": "Eval-G1 turns evaluations into runtime guardrails; it does not say it uses them."
+  },
+  {
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "runtime guardrails",
+   "quote": "In the Splunk source, purpose-built Eval-G1 small models score and protect 100% of traffic at a fraction of frontier-judge cost, turning trustworthy evaluations into runtime guardrails",
+   "verifier": "co_mention",
+   "verifier_reason": "Splunk source mentions Eval-G1 and runtime guardrails, but no Splunk use is asserted."
+  }
+ ]
+}

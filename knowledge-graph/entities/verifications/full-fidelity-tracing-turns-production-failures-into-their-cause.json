@@ -1,0 +1,70 @@
+{
+ "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1113,
+ "completion_tokens": 1187,
+ "reasoning_tokens": 894,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 41.7,
+ "completion_tokens_all": 1187,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Full-fidelity tracing",
+   "relation": "uses",
+   "target": "Splunk",
+   "verdict": "co_mention",
+   "reason": "Splunk source and tracing are mentioned together, but no use relation is asserted."
+  },
+  {
+   "id": 1,
+   "source": "Eval-G1",
+   "relation": "uses",
+   "target": "runtime guardrails",
+   "verdict": "co_mention",
+   "reason": "Eval-G1 turns evaluations into runtime guardrails; it does not say it uses them."
+  },
+  {
+   "id": 2,
+   "source": "production evaluation",
+   "relation": "uses",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Quote explicitly says production evaluation is built on traces."
+  },
+  {
+   "id": 3,
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "trace",
+   "verdict": "supported",
+   "reason": "Quote says in the Splunk source the trace delivers the confirmation."
+  },
+  {
+   "id": 4,
+   "source": "judge regression",
+   "relation": "contrasts_with",
+   "target": "product change",
+   "verdict": "supported",
+   "reason": "Quote sets judge regression and product change against each other."
+  },
+  {
+   "id": 5,
+   "source": "trace",
+   "relation": "improves_on",
+   "target": "online-score loop",
+   "verdict": "supported",
+   "reason": "Trace separates the two without waiting for the online-score loop."
+  },
+  {
+   "id": 6,
+   "source": "Splunk",
+   "relation": "uses",
+   "target": "runtime guardrails",
+   "verdict": "co_mention",
+   "reason": "Splunk source mentions Eval-G1 and runtime guardrails, but no Splunk use is asserted."
+  }
+ ]
+}
