@@ -29522,6 +29522,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site.md"
+    },
+    {
+      "id": "raw-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+      "type": "RawArticle",
+      "label": "pass@k and pass^k \u2013 AI Evals Tutorial | AI Evals Academy",
+      "title": "pass@k and pass^k \u2013 AI Evals Tutorial | AI Evals Academy",
+      "url": "https://aievalsacademy.com/lessons/pass-at-k",
+      "hash_sha256": "fbb8f6b186ddc315",
+      "fetched_at": "2026-12-14T15:04:35Z",
+      "fetch_status": "ok",
+      "domain": "aievalsacademy.com",
+      "path": "raw/pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy.md",
+      "created_at": "2026-12-14T15:17:48Z"
+    },
+    {
+      "id": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+      "type": "SourceNote",
+      "label": "Notes on: pass@k and pass^k \u2013 AI Evals Tutorial | AI Evals Academy",
+      "title": "Notes on: pass@k and pass^k \u2013 AI Evals Tutorial | AI Evals Academy",
+      "raw": "pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+      "url": "https://aievalsacademy.com/lessons/pass-at-k",
+      "created_at": "2026-12-14T15:05:43Z",
+      "updated_at": "2026-12-14T15:05:43Z",
+      "path": "source-notes/notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy.md"
+    },
+    {
+      "id": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+      "type": "EvergreenNote",
+      "label": "One shared pool of samples per case estimates pass@k and pass^k",
+      "title": "One shared pool of samples per case estimates pass@k and pass^k",
+      "slug": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+      "inputs": [
+        "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+        "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run",
+        "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+      ],
+      "provenance_urls": [
+        "https://aievalsacademy.com/lessons/pass-at-k",
+        "https://pimento.cloud/en/blog/ai-agent-evaluation-before-production",
+        "https://arxiv.org/html/2607.14890v1",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://sierra.ai/blog/benchmarking-ai-agents"
+      ],
+      "created_at": "2026-12-14T15:14:22Z",
+      "updated_at": "2026-12-14T15:14:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k.md"
     }
   ],
   "edges": [
@@ -46326,6 +46379,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+      "target": "raw-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-path-dependence-under-adaptive-ai-delegation-oscholar",
       "target": "raw-path-dependence-under-adaptive-ai-delegation-oscholar"
     },
@@ -51635,6 +51693,21 @@
       "type": "SYNTHESIZES",
       "source": "one-evidence-bearing-objection-beats-majority-voting-for-adversarial-review",
       "target": "adversarial-independence-is-three-properties-not-one-frame"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+      "target": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+      "target": "release-gates-consume-statistical-consistency-and-calibrated-judgment-not-one-green-run"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+      "target": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
     },
     {
       "type": "SYNTHESIZES",
