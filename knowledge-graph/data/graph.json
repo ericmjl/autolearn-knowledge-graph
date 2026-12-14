@@ -29319,6 +29319,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-same-model-verifier-must-test-disagreement-and-consensus.md"
+    },
+    {
+      "id": "raw-agent-observability-splunk-6c47c1",
+      "type": "RawArticle",
+      "label": "Agent Observability | Splunk",
+      "title": "Agent Observability | Splunk",
+      "url": "https://galileo.ai/blog/calibrate-llm-judge-human-annotations",
+      "hash_sha256": "6c47c11119ae371f",
+      "fetched_at": "2026-12-14T11:01:53Z",
+      "fetch_status": "ok",
+      "domain": "galileo.ai",
+      "path": "raw/agent-observability-splunk-6c47c1.md",
+      "created_at": "2026-12-14T11:18:10Z"
+    },
+    {
+      "id": "notes-on-agent-observability-splunk-6c47c1",
+      "type": "SourceNote",
+      "label": "Notes on: Agent Observability | Splunk",
+      "title": "Notes on: Agent Observability | Splunk",
+      "raw": "agent-observability-splunk-6c47c1",
+      "url": "https://galileo.ai/blog/calibrate-llm-judge-human-annotations",
+      "created_at": "2026-12-14T11:03:11Z",
+      "updated_at": "2026-12-14T11:03:11Z",
+      "path": "source-notes/notes-on-agent-observability-splunk-6c47c1.md"
+    },
+    {
+      "id": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "type": "EvergreenNote",
+      "label": "Full-fidelity tracing turns production failures into their cause",
+      "title": "Full-fidelity tracing turns production failures into their cause",
+      "slug": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "inputs": [
+        "notes-on-agent-observability-splunk-6c47c1",
+        "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
+      ],
+      "provenance_urls": [
+        "https://galileo.ai/blog/calibrate-llm-judge-human-annotations",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/"
+      ],
+      "created_at": "2026-12-14T11:14:42Z",
+      "updated_at": "2026-12-14T11:14:42Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/full-fidelity-tracing-turns-production-failures-into-their-cause.md"
     }
   ],
   "edges": [
@@ -44305,6 +44355,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-same-model-verifier-must-test-disagreement-and-consensus",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44443,6 +44507,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-observability-splunk-492f2a",
       "target": "raw-agent-observability-splunk-492f2a"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-observability-splunk-6c47c1",
+      "target": "raw-agent-observability-splunk-6c47c1"
     },
     {
       "type": "SUMMARIZES",
@@ -49925,6 +49994,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "target": "notes-on-agent-observability-splunk-6c47c1"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "target": "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
       "target": "notes-on-claw-swe-bench-a-benchmark-for-evaluating-openclaw-style-agent-harnesses-on-coding-tasks"
     },
@@ -54119,15 +54198,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
-      "target": "fresh-context",
+      "source": "notes-on-agent-observability-splunk-6c47c1",
+      "target": "agent-behavior",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "a-same-model-verifier-must-test-disagreement-and-consensus",
-      "target": "fresh-context",
+      "source": "notes-on-agent-observability-splunk-6c47c1",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-6c47c1",
+      "target": "agent-observability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-6c47c1",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-6c47c1",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
