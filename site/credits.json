@@ -1084,6 +1084,13 @@
   "publication": "arXiv",
   "date": "2025-10-01"
  },
+ "draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training": {
+  "title": "DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
+  "url": "https://arxiv.org/html/2609.04094",
+  "authors": "Shubham Gandhi Affiliation Carnegie Mellon University",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "drift-detection-covariate-drift-cost-a-fraud-model-dearly": {
   "title": "Drift Detection — Covariate Drift Cost a Fraud Model Dearly",
   "url": "https://thecodeforge.io/ml-ai/model-monitoring-drift-detection/",
