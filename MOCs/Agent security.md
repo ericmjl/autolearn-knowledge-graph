@@ -91,6 +91,7 @@
 - [[notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs|Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change]]
 - [[notes-on-latent-undertow-how-ordinary-typos-break-probes|Latent Undertow: How Ordinary Typos Break Probes]]
 - [[notes-on-5-21-an-agent-transcript-is-not-a-log|§5.21 An Agent Transcript Is Not a Log]]
+- [[notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages|Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts]]
 
 ## Notes
 
@@ -179,6 +180,7 @@
 - [[live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors|Live control settings quantify the undetected-sabotage gap of trusted monitors]]
 - [[a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site|A threshold cannot recover a probe that reads the perturbation site]]
 - [[record-actions-at-dispatch-not-at-narration|Record actions at dispatch, not at narration]]
+- [[repeated-poisoned-passages-flip-detection-direction-across-models|Repeated poisoned passages flip detection direction across models]]
 
 ## Open questions
 

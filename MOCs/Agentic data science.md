@@ -26,6 +26,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[graph-structured-trajectory-evaluation-exposes-what-binary-success-hides|Graph-structured trajectory evaluation exposes what binary success hides]]
 - [[structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse|Structural coupling, not model quality, drives multi-agent diversity collapse]]
 - [[hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks|Hierarchical contamination detection catches semantic benchmark leakage that token checks miss]]
+- [[repeated-poisoned-passages-flip-detection-direction-across-models|Repeated poisoned passages flip detection direction across models]]
 
 ## Open questions
 

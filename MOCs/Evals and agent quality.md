@@ -238,6 +238,7 @@
 - [[notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs|Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change]]
 - [[notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy|pass@k and pass^k – AI Evals Tutorial | AI Evals Academy]]
 - [[notes-on-slsa-artifact-provenance-acceptance-matrix-2026|SLSA Artifact Provenance Acceptance Matrix (2026)]]
+- [[notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages|Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts]]
 
 ## Notes
 
