@@ -1784,6 +1784,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments": {
+  "title": "LinuxArena: A Control Setting for AI Agents in Live Production Software Environments",
+  "url": "https://arxiv.org/html/2604.15384v1",
+  "authors": "Anthropic",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents": {
   "title": "LlamaFirewall: An open source guardrail system for building secure AI agents",
   "url": "https://arxiv.org/abs/2505.03574",
