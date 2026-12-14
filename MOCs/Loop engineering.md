@@ -137,6 +137,7 @@
 - [[notes-on-long-horizon-task-reliability|Long-Horizon Task Reliability]]
 - [[notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex|Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy]]
 - [[notes-on-ai-engineering-evals-regression-gates-in-ci|AI Engineering Evals: Regression Gates in CI]]
+- [[notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training|DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training]]
 
 ## Notes
 
@@ -267,6 +268,7 @@
 - [[long-running-agents-should-abort-and-salvage-not-retry-past-the-50-horizon|Long-running agents should abort-and-salvage, not retry, past the 50% horizon]]
 - [[debugging-skill-survives-validation-only-through-observed-process-not-the-fix|Debugging skill survives validation only through observed process, not the fix]]
 - [[a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it|A compaction trigger needs its measurement anchored to the conversation that produced it]]
+- [[step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem|Step credit and per-bucket pass^k are the same specificity problem]]
 
 ## Open questions
 

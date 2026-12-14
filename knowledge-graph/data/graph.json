@@ -28958,6 +28958,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop.md"
+    },
+    {
+      "id": "raw-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+      "type": "RawArticle",
+      "label": "DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
+      "title": "DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
+      "url": "https://arxiv.org/html/2609.04094",
+      "hash_sha256": "8bfaf7e1803d54ea",
+      "fetched_at": "2026-12-14T04:02:21Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training.md",
+      "created_at": "2026-12-14T04:14:34Z"
+    },
+    {
+      "id": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+      "type": "SourceNote",
+      "label": "Notes on: DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
+      "title": "Notes on: DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training",
+      "raw": "draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+      "url": "https://arxiv.org/html/2609.04094",
+      "created_at": "2026-12-14T04:03:27Z",
+      "updated_at": "2026-12-14T04:03:27Z",
+      "path": "source-notes/notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training.md"
+    },
+    {
+      "id": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+      "type": "EvergreenNote",
+      "label": "Step credit and per-bucket pass^k are the same specificity problem",
+      "title": "Step credit and per-bucket pass^k are the same specificity problem",
+      "slug": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+      "inputs": [
+        "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+        "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals",
+        "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.04094",
+        "https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/",
+        "https://arxiv.org/html/2603.29231v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-14T04:11:09Z",
+      "updated_at": "2026-12-14T04:11:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem.md"
     }
   ],
   "edges": [
@@ -43825,6 +43876,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "tool-use",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44598,6 +44684,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge",
       "target": "raw-does-rag-know-when-retrieval-is-wrong-diagnosing-context-compliance-under-knowledge"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+      "target": "raw-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training"
     },
     {
       "type": "SUMMARIZES",
@@ -52582,6 +52673,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+      "target": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+      "target": "milestone-credit-must-supplement-binary-task-success-for-long-horizon-evals"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem",
+      "target": "reliability-decays-super-linearly-with-duration-so-pass-k-must-be-reported-per-bucket"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
       "target": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets"
     },
@@ -53524,36 +53630,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
-      "target": "tool-use",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
-      "target": "human-in-the-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
-      "target": "token-cost",
+      "source": "notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training",
+      "target": "long-horizon-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
