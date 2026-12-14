@@ -234,6 +234,7 @@
 - [[notes-on-high-agreement-wrong-decisions-cimo-labs|High Agreement, Wrong Decisions | CIMO Labs]]
 - [[notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks|VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks]]
 - [[notes-on-agent-observability-splunk-6c47c1|Agent Observability | Splunk]]
+- [[notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm|Can AI systems detect when they've genuinely reached agreement? · synthesis note from LLM research papers]]
 
 ## Notes
 
@@ -489,6 +490,7 @@
 - [[judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist|Judge validation needs fresh per-policy oracle labels, not a change-event checklist]]
 - [[a-same-model-verifier-must-test-disagreement-and-consensus|A same-model verifier must test disagreement and consensus]]
 - [[full-fidelity-tracing-turns-production-failures-into-their-cause|Full-fidelity tracing turns production failures into their cause]]
+- [[a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure|A judge agent gates convergence so silent agreement becomes a visible failure]]
 
 ## Open questions
 
