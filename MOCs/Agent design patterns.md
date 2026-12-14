@@ -73,6 +73,7 @@
 - [[notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic|Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models]]
 - [[notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents|Benchmarking Open-Ended Multi-Agent Coordination in Language Agents]]
 - [[notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book|The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]]]
+- [[notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent|Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations]]
 
 ## Notes
 

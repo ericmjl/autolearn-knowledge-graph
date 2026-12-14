@@ -276,6 +276,7 @@
 - [[a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site|A threshold cannot recover a probe that reads the perturbation site]]
 - [[per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule|Per-turn conformal error budgets turn stopping into a coverage-guaranteed rule]]
 - [[deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable|Deterministic replay of stored traces keeps unstructured dialogue auditable]]
+- [[topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones|Topology-weighted severity ranks hub-concentrated errors above peripheral ones]]
 
 ## Open questions
 

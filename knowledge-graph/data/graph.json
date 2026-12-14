@@ -29953,6 +29953,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable.md"
+    },
+    {
+      "id": "raw-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "type": "RawArticle",
+      "label": "Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations",
+      "title": "Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations",
+      "url": "https://arxiv.org/html/2608.00711",
+      "hash_sha256": "0958c2fb32372897",
+      "fetched_at": "2026-12-14T23:02:16Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent.md",
+      "created_at": "2026-12-14T23:17:57Z"
+    },
+    {
+      "id": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "type": "SourceNote",
+      "label": "Notes on: Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations",
+      "title": "Notes on: Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations",
+      "raw": "tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "url": "https://arxiv.org/html/2608.00711",
+      "created_at": "2026-12-14T23:03:49Z",
+      "updated_at": "2026-12-14T23:03:49Z",
+      "path": "source-notes/notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent.md"
+    },
+    {
+      "id": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+      "type": "EvergreenNote",
+      "label": "Topology-weighted severity ranks hub-concentrated errors above peripheral ones",
+      "title": "Topology-weighted severity ranks hub-concentrated errors above peripheral ones",
+      "slug": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+      "inputs": [
+        "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+        "token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.00711",
+        "https://arxiv.org/html/2606.31033v1",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-14T23:14:09Z",
+      "updated_at": "2026-12-14T23:14:09Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones.md"
     }
   ],
   "edges": [
@@ -45121,6 +45169,132 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-combatting-adversarial-distillation",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-detecting-and-preventing-distillation-attacks",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-summaries-recycle-instructions-into-trusted-state",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47414,6 +47588,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of",
       "target": "raw-towards-reliable-context-compression-for-long-horizon-agents-an-empirical-study-of"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "target": "raw-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
     },
     {
       "type": "SUMMARIZES",
@@ -54661,6 +54840,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+      "target": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+      "target": "token-level-reference-deltas-localize-misreads-sentence-level-judges-only-flag"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",
       "target": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents"
     },
@@ -55130,127 +55319,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
-      "target": "reasoning-trace",
+      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "target": "agent-trajectories",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-combatting-adversarial-distillation",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-detecting-and-preventing-distillation-attacks",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
-      "target": "tool-results",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compaction-summaries-recycle-instructions-into-trusted-state",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
-      "target": "reasoning-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
-      "target": "reasoning-trace",
+      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "target": "intermediate-reasoning-steps",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
