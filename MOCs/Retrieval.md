@@ -113,6 +113,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge|The hybrid weight lives in the query embedding, not in the judge]]
 - [[tool-selection-is-a-selectivity-problem-not-a-coverage-problem|Tool selection is a selectivity problem, not a coverage problem]]
 - [[role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy|Role-anchored debate over a shared evidence pool recovers omitted context under noisy retrieval]]
+- [[hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks|Hierarchical contamination detection catches semantic benchmark leakage that token checks miss]]
 
 ## See also
 

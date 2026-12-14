@@ -17,6 +17,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-debating-the-unspoken-role-anchored-multi-agent-reasoning-for-half-truth-detection|Debating the Unspoken: Role-Anchored Multi-Agent Reasoning for Half-Truth Detection]]
 - [[notes-on-hallucination-detection-nli-self-consistency|Hallucination Detection: NLI, Self-Consistency]]
 - [[notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation|WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation]]
+- [[notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic|Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models]]
 
 ## Notes
 
@@ -24,6 +25,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[stored-reasoning-traces-are-secret-bearing-artifacts|Stored reasoning traces are secret-bearing artifacts]]
 - [[graph-structured-trajectory-evaluation-exposes-what-binary-success-hides|Graph-structured trajectory evaluation exposes what binary success hides]]
 - [[structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse|Structural coupling, not model quality, drives multi-agent diversity collapse]]
+- [[hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks|Hierarchical contamination detection catches semantic benchmark leakage that token checks miss]]
 
 ## Open questions
 

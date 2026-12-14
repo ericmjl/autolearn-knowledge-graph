@@ -70,6 +70,7 @@
 - [[notes-on-optimizing-customer-support-agents-for-cost-and-quality|Optimizing Customer Support Agents for Cost and Quality]]
 - [[notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy|How to measure AI agent cost per workflow | First Deploy]]
 - [[notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure|Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation]]
+- [[notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic|Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models]]
 
 ## Notes
 

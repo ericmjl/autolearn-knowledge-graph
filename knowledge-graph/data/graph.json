@@ -29575,6 +29575,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k.md"
+    },
+    {
+      "id": "raw-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+      "type": "RawArticle",
+      "label": "Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+      "title": "Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+      "url": "https://arxiv.org/html/2511.17602",
+      "hash_sha256": "3122fb80076cb2df",
+      "fetched_at": "2026-12-14T16:01:31Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic.md",
+      "created_at": "2026-12-14T16:14:49Z"
+    },
+    {
+      "id": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+      "type": "SourceNote",
+      "label": "Notes on: Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+      "title": "Notes on: Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+      "raw": "beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+      "url": "https://arxiv.org/html/2511.17602",
+      "created_at": "2026-12-14T16:01:52Z",
+      "updated_at": "2026-12-14T16:01:52Z",
+      "path": "source-notes/notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic.md"
+    },
+    {
+      "id": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+      "type": "EvergreenNote",
+      "label": "Hierarchical contamination detection catches semantic benchmark leakage that token checks miss",
+      "title": "Hierarchical contamination detection catches semantic benchmark leakage that token checks miss",
+      "slug": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+      "inputs": [
+        "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+        "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases",
+        "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2511.17602",
+        "https://nexbytelab.com/ngram-dedup-paraphrase-benchmark-leak-detection/",
+        "https://arxiv.org/abs/2607.20911",
+        "https://arxiv.org/html/2606.12344v2",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-14T16:11:36Z",
+      "updated_at": "2026-12-14T16:11:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks.md"
     }
   ],
   "edges": [
@@ -45069,6 +45125,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+      "target": "raw-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
       "target": "raw-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering"
     },
@@ -50779,6 +50840,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+      "target": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+      "target": "notes-on-benchmark-contamination-detection-n-grams-miss-paraphrases"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+      "target": "surface-matching-cannot-certify-a-rewritten-benchmark-prompt"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "high-abstention-means-the-holdout-is-not-certifying-the-judge",
       "target": "notes-on-gauge-when-not-to-trust-llm-as-a-judge-in-user-simulated-evaluation-of-task-oriented"
     },
@@ -54529,6 +54605,20 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
