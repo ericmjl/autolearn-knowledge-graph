@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 891,
+ "completion_tokens": 429,
+ "reasoning_tokens": 330,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.9,
+ "completion_tokens_all": 429,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pass@k",
+   "relation": "uses",
+   "target": "unbiased pass@k estimator",
+   "verdict": "supported",
+   "reason": "Quote explicitly says it \"uses the unbiased pass@k estimator\"."
+  },
+  {
+   "id": 1,
+   "source": "Capability evals",
+   "relation": "uses",
+   "target": "pass@k",
+   "verdict": "co_mention",
+   "reason": "Capability evals report pass@k; reporting a metric is not using it."
+  }
+ ]
+}

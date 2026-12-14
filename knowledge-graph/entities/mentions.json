@@ -3399,7 +3399,7 @@
   "type": "Method",
   "quote": "a KV-cache forked probe suffix, about 30 generic tokens placed in a post-user system block, moves the readout past the decay and recovers 95% of the lost TPR",
   "id": "kv-cache-forked-probe-suffix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
@@ -3408,7 +3408,7 @@
   "type": "Method",
   "quote": "Multi-position aggregation is the architecture-level counterpart: attention- and max-selection aggregators hold both localized and distributed regimes, while uniform-mean aggregation drops 16.8pp under distributed corruption.",
   "id": "multi-position-aggregation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
@@ -3417,7 +3417,7 @@
   "type": "Method",
   "quote": "Threshold recalibration is a real fix, but only within a structural limit.",
   "id": "threshold-recalibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
@@ -3453,7 +3453,7 @@
   "type": "Method",
   "quote": "versus -3.7pp for augmentation training",
   "id": "augmentation-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
@@ -3462,7 +3462,7 @@
   "type": "Concept",
   "quote": "The loss is class-asymmetric, so malicious samples fall below the fixed threshold far more readily than benign ones.",
   "id": "class-asymmetric-loss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
@@ -3471,7 +3471,7 @@
   "type": "Method",
   "quote": "Under leave-one-dataset-out the signal worsens: AUC drops 0.998 to 0.81-0.92",
   "id": "leave-one-dataset-out",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
@@ -3489,7 +3489,7 @@
   "type": "Concept",
   "quote": "That discipline cannot close the perturbation gap in the Latent Undertow source.",
   "id": "perturbation-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
@@ -3498,7 +3498,7 @@
   "type": "Method",
   "quote": "while uniform-mean aggregation drops 16.8pp under distributed corruption",
   "id": "uniform-mean-aggregation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -53826,7 +53826,7 @@
   "type": "Paper",
   "quote": "Notes on: Latent Undertow: How Ordinary Typos Break Probes",
   "id": "latent-undertow-how-ordinary-typos-break-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53835,7 +53835,7 @@
   "type": "Concept",
   "quote": "ordinary, intent-preserving typing variation (typos, punctuation toggles, capitalization shifts)",
   "id": "intent-preserving-typing-variation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53844,7 +53844,7 @@
   "type": "Concept",
   "quote": "rotates the hidden-state activation at the user end-of-turn token",
   "id": "hidden-state-activation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53862,7 +53862,7 @@
   "type": "Metric",
   "quote": "94.6% intent preservation by LLM judge",
   "id": "intent-preservation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53871,7 +53871,7 @@
   "type": "Method",
   "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle",
   "id": "single-position-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53880,7 +53880,7 @@
   "type": "Concept",
   "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle",
   "id": "stacked-typing-bundle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53916,7 +53916,7 @@
   "type": "Method",
   "quote": "Multi-position aggregation cures the localized regime but not distributed corruption; attention- and max-selection aggregators hold up in both.",
   "id": "attention--and-max-selection-aggregators",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53925,7 +53925,7 @@
   "type": "Method",
   "quote": "A KV-cache fork (a ~30-token generic suffix appended after the user message) exploits the spatial decay to relocate the readout past the perturbation",
   "id": "kv-cache-fork",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53934,7 +53934,7 @@
   "type": "Concept",
   "quote": "A KV-cache fork (a ~30-token generic suffix appended after the user message) exploits the spatial decay to relocate the readout past the perturbation",
   "id": "spatial-decay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53961,7 +53961,7 @@
   "type": "Tool",
   "quote": "across Llama-3.1-8B, Qwen3-8B and Gemma-4-E4B",
   "id": "gemma-4-e4b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53988,7 +53988,7 @@
   "type": "Method",
   "quote": "against Linear's -6.9pp",
   "id": "linear",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -53997,7 +53997,7 @@
   "type": "Method",
   "quote": "Best mean per-fold AUC drops from 0.998 to 0.918 (Attention)",
   "id": "attention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -54015,7 +54015,7 @@
   "type": "Method",
   "quote": "while full-sequence MLP drops -16.8pp",
   "id": "full-sequence-mlp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -54024,7 +54024,7 @@
   "type": "Method",
   "quote": "Perturbation-augmented training recovers about 70% of the fragility.",
   "id": "perturbation-augmented-training",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
@@ -54033,7 +54033,7 @@
   "type": "Method",
   "quote": "A KV-cache fork suffix closes 95% of the gap.",
   "id": "kv-cache-fork-suffix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
@@ -63663,6 +63663,42 @@
   "type": "Concept",
   "quote": "auto re-baselining launders drift into the new normal",
   "id": "auto-re-baselining",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+  "kind": "source-note",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "pass@k is the probability that at least one of k attempts is correct",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+  "kind": "source-note",
+  "surface": "Codex paper",
+  "type": "Paper",
+  "quote": "uses the unbiased pass@k estimator from the Codex paper",
+  "id": "codex-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+  "kind": "source-note",
+  "surface": "unbiased pass@k estimator",
+  "type": "Method",
+  "quote": "uses the unbiased pass@k estimator from the Codex paper",
+  "id": "unbiased-pass-k-estimator",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+  "kind": "source-note",
+  "surface": "Capability evals",
+  "type": "Concept",
+  "quote": "Capability evals report pass@k for a few small k from a shared pool of n samples.",
+  "id": "capability-evals",
   "how": "alias"
  },
  {
@@ -81637,6 +81673,51 @@
   "quote": "There, every objection carries an id, an anchor, a claim, an expected violation, and a fenced reproduction; it resolves only by concession or withdrawal, never by being outvoted.",
   "id": "fenced-reproduction",
   "how": "alias"
+ },
+ {
+  "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+  "kind": "evergreen",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "compute pass@k as 1 - C(n-c,k)/C(n,k) from the unbiased estimator",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+  "kind": "evergreen",
+  "surface": "unbiased estimator",
+  "type": "Method",
+  "quote": "Draw n per case, count c correct, and compute pass@k as 1 - C(n-c,k)/C(n,k) from the unbiased estimator, then pass^k as (c/n)^k.",
+  "id": "unbiased-estimator",
+  "how": "new"
+ },
+ {
+  "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+  "kind": "evergreen",
+  "surface": "shared pool",
+  "type": "Concept",
+  "quote": "One shared pool of n samples per case estimates pass@k and pass^k without a fresh batch per k.",
+  "id": "shared-pool",
+  "how": "new"
+ },
+ {
+  "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+  "kind": "evergreen",
+  "surface": "reliability gate",
+  "type": "Concept",
+  "quote": "A reliability gate should run on the shared pool: n samples per case in a script, both metrics from the counts",
+  "id": "reliability-gate",
+  "how": "new"
+ },
+ {
+  "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+  "kind": "evergreen",
+  "surface": "AI Evals Tutorial",
+  "type": "Paper",
+  "quote": "pass@k and pass^k – AI Evals Tutorial | AI Evals Academy",
+  "id": "ai-evals-tutorial",
+  "how": "new"
  },
  {
   "note": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",

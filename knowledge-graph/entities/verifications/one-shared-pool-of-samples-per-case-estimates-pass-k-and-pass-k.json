@@ -1,0 +1,30 @@
+{
+ "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 888,
+ "completion_tokens": 254,
+ "reasoning_tokens": 166,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.0,
+ "completion_tokens_all": 254,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pass@k",
+   "relation": "uses",
+   "target": "unbiased estimator",
+   "verdict": "supported",
+   "reason": "Quote says pass@k is computed from the unbiased estimator."
+  },
+  {
+   "id": 1,
+   "source": "reliability gate",
+   "relation": "uses",
+   "target": "shared pool",
+   "verdict": "supported",
+   "reason": "Quote says the reliability gate should run on the shared pool."
+  }
+ ]
+}

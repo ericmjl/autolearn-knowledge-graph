@@ -41564,6 +41564,42 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "codex-paper": {
+   "name": "Codex paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unbiased-pass-k-estimator": {
+   "name": "unbiased pass@k estimator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unbiased-estimator": {
+   "name": "unbiased estimator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shared-pool": {
+   "name": "shared pool",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reliability-gate": {
+   "name": "reliability gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-evals-tutorial": {
+   "name": "AI Evals Tutorial",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -61289,6 +61325,36 @@
    "string": 0.833,
    "cosine": 0.924,
    "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "unbiased estimator",
+   "b": "unbiased pass@k estimator",
+   "b_id": "unbiased-pass-k-estimator",
+   "string": 0.837,
+   "cosine": 0.815,
+   "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shared pool",
+   "b": "shared evidence pool",
+   "b_id": "shared-evidence-pool",
+   "string": 0.71,
+   "cosine": 0.874,
+   "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reliability gate",
+   "b": "reliability tail",
+   "b_id": "reliability-tail",
+   "string": 0.812,
+   "cosine": 0.744,
+   "note": "one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
