@@ -1553,6 +1553,13 @@
   "publication": "Bonfire Systems",
   "date": "2026-10-18"
  },
+ "how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog": {
+  "title": "How to Run Human-in-the-Loop Evaluation for Large Language Model (LLM) Apps | Fiddler AI Blog",
+  "url": "https://www.fiddler.ai/blog/human-in-the-loop-evaluation-llm-apps",
+  "authors": "Fiddler Team",
+  "publication": "Fiddler AI",
+  "date": "2026-10-22"
+ },
  "how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies": {
   "title": "How to sandbox AI agents in 2026: Firecracker, gVisor, runtimes & isolation strategies",
   "url": "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk",
