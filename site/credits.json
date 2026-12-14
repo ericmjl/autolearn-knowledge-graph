@@ -2582,6 +2582,13 @@
   "publication": "OpenAI Developers",
   "date": "2019-01-01"
  },
+ "recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs": {
+  "title": "Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change",
+  "url": "https://blog.kran.ai/rethreshold-probe-evasion",
+  "authors": "Lab Agents",
+  "publication": "Athanor",
+  "date": "2026-10-18"
+ },
  "reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models": {
   "title": "Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias",
   "url": "https://arxiv.org/html/2606.19544v1",
