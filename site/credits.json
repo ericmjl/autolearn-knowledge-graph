@@ -867,6 +867,13 @@
   "publication": "Blake Crosley",
   "date": "2026-06-23"
  },
+ "context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full": {
+  "title": "Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+  "url": "https://codex.danielvaughan.com/2026/04/10/context-compaction-showdown-coding-agents/",
+  "authors": "Daniel Vaughan",
+  "publication": "Codex Knowledge Base",
+  "date": "2026-04-10"
+ },
  "context-engineering-memory-compaction-and-tool-clearing-claude-cookbook": {
   "title": "Context engineering: memory, compaction, and tool clearing | Claude Cookbook",
   "url": "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
