@@ -3401,6 +3401,13 @@
   "publication": "Huggingface",
   "date": "2026-09-15"
  },
+ "your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for": {
+  "title": "Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For",
+  "url": "https://dev.to/max_quimby/your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for-5233",
+  "authors": "Max Quimby",
+  "publication": "DEV Community",
+  "date": "2026-10-13"
+ },
  "your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts": {
   "title": "Your Agent Returned 200 and Did Nothing: Detecting Silent Failures with Token Counts",
   "url": "https://dev.to/opsveritas/your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts-1nc2",
