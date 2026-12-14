@@ -1422,6 +1422,114 @@
   "how": "alias"
  },
  {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "judge agent",
+  "type": "Concept",
+  "quote": "A judge agent that checks every proposed convergence turns silent agreement into a visible failure.",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "structured protocol",
+  "type": "Concept",
+  "quote": "the fix is a judge inside the structured protocol: moderator, participant 1, participant 2, then a judge agent",
+  "id": "structured-protocol",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "silent convergence",
+  "type": "Concept",
+  "quote": "rotating leader-follower roles, a dedicated agreement-detection agent, and devil's-advocate roles force dissent and cut silent convergence",
+  "id": "silent-convergence",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "premature convergence",
+  "type": "Concept",
+  "quote": "premature convergence at 61% of iterations is the dominant failure mode",
+  "id": "premature-convergence",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "false consensus",
+  "type": "Concept",
+  "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
+  "id": "false-consensus",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "evidence-based convergence",
+  "type": "Concept",
+  "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
+  "id": "evidence-based-convergence",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "accommodation-based convergence",
+  "type": "Concept",
+  "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
+  "id": "accommodation-based-convergence",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "devil's-advocate roles",
+  "type": "Method",
+  "quote": "rotating leader-follower roles, a dedicated agreement-detection agent, and devil's-advocate roles force dissent and cut silent convergence",
+  "id": "devil-s-advocate-roles",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "evaluator",
+  "type": "Concept",
+  "quote": "then a judge agent that assesses agreement or continue-debate, and an evaluator that scores debate quality on 10 dimensions only when agreement is reached",
+  "id": "evaluator",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "multi-agent debate",
+  "type": "Concept",
+  "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
+  "id": "multi-agent-debate",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "structural check",
+  "type": "Concept",
+  "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
+  "id": "structural-check",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+  "kind": "evergreen",
+  "surface": "zero-shot stance detection",
+  "type": "Method",
+  "quote": "Zero-shot stance detection and polarity detection (positive, negative, neutral) let even smaller open-source models run that check",
+  "id": "zero-shot-stance-detection",
+  "how": "new"
+ },
+ {
   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
   "kind": "evergreen",
   "surface": "judge gate",
@@ -17421,7 +17529,7 @@
   "type": "Concept",
   "quote": "without waiting for the online-score loop to arrive",
   "id": "online-score-loop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
@@ -17430,7 +17538,7 @@
   "type": "Concept",
   "quote": "A judge regression and a product change read differently in the trace",
   "id": "judge-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
@@ -17439,7 +17547,7 @@
   "type": "Concept",
   "quote": "A judge regression and a product change read differently in the trace",
   "id": "product-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
@@ -17457,7 +17565,7 @@
   "type": "Concept",
   "quote": "root-cause analysis shortened from days to minutes",
   "id": "root-cause-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "future-commit-leakage-hides-reference-fixes-inside-coding-agent-benchmarks",
@@ -36619,6 +36727,177 @@
   "quote": "Naive sampling breaks over time",
   "id": "naive-sampling",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "agreement",
+  "type": "Concept",
+  "quote": "Can AI systems detect when they've genuinely reached agreement?",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "LLM",
+  "type": "Tool",
+  "quote": "synthesis note from LLM research papers",
+  "id": "llm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "Adrian Chan",
+  "type": "Person",
+  "quote": "A synthesis note by Adrian Chan (Inquiring Lines, 2026-02-22)",
+  "id": "adrian-chan",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "Inquiring Lines",
+  "type": "Organization",
+  "quote": "A synthesis note by Adrian Chan (Inquiring Lines, 2026-02-22)",
+  "id": "inquiring-lines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "agreement detection",
+  "type": "Concept",
+  "quote": "on agreement detection in multi-agent debate",
+  "id": "agreement-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "multi-agent debate",
+  "type": "Concept",
+  "quote": "on agreement detection in multi-agent debate",
+  "id": "multi-agent-debate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "premature convergence",
+  "type": "Concept",
+  "quote": "Premature convergence, at 61% of iterations, is the dominant failure mode",
+  "id": "premature-convergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "zero-shot stance detection",
+  "type": "Method",
+  "quote": "LLMs perform zero-shot stance detection and polarity detection",
+  "id": "zero-shot-stance-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "polarity detection",
+  "type": "Method",
+  "quote": "LLMs perform zero-shot stance detection and polarity detection",
+  "id": "polarity-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "structured speaker selection protocol",
+  "type": "Method",
+  "quote": "The system uses a structured speaker selection protocol: moderator, participant 1, participant 2, a judge agent",
+  "id": "structured-speaker-selection-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "judge agent",
+  "type": "Tool",
+  "quote": "a judge agent that assesses agreement/continue-debate",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "evaluator agent",
+  "type": "Tool",
+  "quote": "an evaluator agent scoring debate quality on 10 dimensions",
+  "id": "evaluator",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "evidence-based convergence",
+  "type": "Concept",
+  "quote": "distinguishes evidence-based convergence from accommodation-based convergence",
+  "id": "evidence-based-convergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "accommodation-based convergence",
+  "type": "Concept",
+  "quote": "distinguishes evidence-based convergence from accommodation-based convergence",
+  "id": "accommodation-based-convergence",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "Finding Common Ground",
+  "type": "Paper",
+  "quote": "Finding Common Ground demonstrates that a dedicated agreement-detection agent within a multi-agent debate system prevents both failure modes of group deliberation",
+  "id": "finding-common-ground",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "Why do AI systems agree when they should disagree?",
+  "type": "Paper",
+  "quote": "Premature convergence occurs in 61% of iterations, per Why do AI systems agree when they should disagree?",
+  "id": "why-do-ai-systems-agree-when-they-should-disagree",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "stalling on disagreement",
+  "type": "Concept",
+  "quote": "stalling on disagreement and premature convergence",
+  "id": "stalling-on-disagreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "structured turn-taking with explicit agreement checkpoints",
+  "type": "Method",
+  "quote": "the structured turn-taking with explicit agreement checkpoints contributes as much as individual agent capability",
+  "id": "structured-turn-taking-with-explicit-agreement-checkpoints",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+  "kind": "source-note",
+  "surface": "debate quality",
+  "type": "Metric",
+  "quote": "an evaluator agent scoring debate quality on 10 dimensions if agreement is reached",
+  "id": "debate-quality",
+  "how": "new"
  },
  {
   "note": "notes-on-can-compaction-summaries-be-trusted",

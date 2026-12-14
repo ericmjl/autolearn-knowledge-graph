@@ -1,0 +1,174 @@
+{
+ "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "7cda8d0f4b7abf91",
+ "extracted_at": "2026-12-14T07:29:32-05:00",
+ "seconds": 681.1,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 9890,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "agreement",
+   "type": "Concept",
+   "quote": "Can AI systems detect when they've genuinely reached agreement?"
+  },
+  {
+   "name": "LLM",
+   "type": "Tool",
+   "quote": "synthesis note from LLM research papers"
+  },
+  {
+   "name": "Adrian Chan",
+   "type": "Person",
+   "quote": "A synthesis note by Adrian Chan (Inquiring Lines, 2026-02-22)"
+  },
+  {
+   "name": "Inquiring Lines",
+   "type": "Organization",
+   "quote": "A synthesis note by Adrian Chan (Inquiring Lines, 2026-02-22)"
+  },
+  {
+   "name": "agreement detection",
+   "type": "Concept",
+   "quote": "on agreement detection in multi-agent debate"
+  },
+  {
+   "name": "multi-agent debate",
+   "type": "Concept",
+   "quote": "on agreement detection in multi-agent debate"
+  },
+  {
+   "name": "premature convergence",
+   "type": "Concept",
+   "quote": "Premature convergence, at 61% of iterations, is the dominant failure mode"
+  },
+  {
+   "name": "zero-shot stance detection",
+   "type": "Method",
+   "quote": "LLMs perform zero-shot stance detection and polarity detection"
+  },
+  {
+   "name": "polarity detection",
+   "type": "Method",
+   "quote": "LLMs perform zero-shot stance detection and polarity detection"
+  },
+  {
+   "name": "structured speaker selection protocol",
+   "type": "Method",
+   "quote": "The system uses a structured speaker selection protocol: moderator, participant 1, participant 2, a judge agent"
+  },
+  {
+   "name": "judge agent",
+   "type": "Tool",
+   "quote": "a judge agent that assesses agreement/continue-debate"
+  },
+  {
+   "name": "evaluator agent",
+   "type": "Tool",
+   "quote": "an evaluator agent scoring debate quality on 10 dimensions"
+  },
+  {
+   "name": "evidence-based convergence",
+   "type": "Concept",
+   "quote": "distinguishes evidence-based convergence from accommodation-based convergence"
+  },
+  {
+   "name": "accommodation-based convergence",
+   "type": "Concept",
+   "quote": "distinguishes evidence-based convergence from accommodation-based convergence"
+  },
+  {
+   "name": "Finding Common Ground",
+   "type": "Paper",
+   "quote": "Finding Common Ground demonstrates that a dedicated agreement-detection agent within a multi-agent debate system prevents both failure modes of group deliberation"
+  },
+  {
+   "name": "Why do AI systems agree when they should disagree?",
+   "type": "Paper",
+   "quote": "Premature convergence occurs in 61% of iterations, per Why do AI systems agree when they should disagree?"
+  },
+  {
+   "name": "stalling on disagreement",
+   "type": "Concept",
+   "quote": "stalling on disagreement and premature convergence"
+  },
+  {
+   "name": "structured turn-taking with explicit agreement checkpoints",
+   "type": "Method",
+   "quote": "the structured turn-taking with explicit agreement checkpoints contributes as much as individual agent capability"
+  },
+  {
+   "name": "debate quality",
+   "type": "Metric",
+   "quote": "an evaluator agent scoring debate quality on 10 dimensions if agreement is reached"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agreement detection",
+   "relation": "part_of",
+   "target": "multi-agent debate",
+   "quote": "on agreement detection in multi-agent debate",
+   "verifier": "supported",
+   "verifier_reason": "Quote places agreement detection within multi-agent debate."
+  },
+  {
+   "source": "judge agent",
+   "relation": "part_of",
+   "target": "structured speaker selection protocol",
+   "quote": "structured speaker selection protocol: moderator, participant 1, participant 2, a judge agent",
+   "verifier": "supported",
+   "verifier_reason": "Judge agent is listed as a component of the protocol."
+  },
+  {
+   "source": "evaluator agent",
+   "relation": "part_of",
+   "target": "structured speaker selection protocol",
+   "quote": "structured speaker selection protocol: moderator, participant 1, participant 2, a judge agent that assesses agreement/continue-debate, an evaluator agent",
+   "verifier": "supported",
+   "verifier_reason": "Evaluator agent is listed as a component of the protocol."
+  },
+  {
+   "source": "evidence-based convergence",
+   "relation": "contrasts_with",
+   "target": "accommodation-based convergence",
+   "quote": "distinguishes evidence-based convergence from accommodation-based convergence",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly distinguishes the two convergence types."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "multi-agent debate system",
+    "relation": "uses",
+    "target": "agreement-detection agent",
+    "quote": "a dedicated agreement-detection agent within a multi-agent debate system"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "agreement-detection agent",
+    "relation": "part_of",
+    "target": "multi-agent debate system",
+    "quote": "a dedicated agreement-detection agent within a multi-agent debate system"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

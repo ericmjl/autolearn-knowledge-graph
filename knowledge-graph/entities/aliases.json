@@ -8957,7 +8957,9 @@
   "evaluator": {
    "name": "evaluator",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "evaluator agent"
+   ],
    "status": "auto"
   },
   "playwright": {
@@ -9130,7 +9132,8 @@
    "name": "judge",
    "type": "Concept",
    "aliases": [
-    "judges"
+    "judges",
+    "judge agent"
    ],
    "status": "auto"
   },
@@ -41241,6 +41244,108 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "structured-protocol": {
+   "name": "structured protocol",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-convergence": {
+   "name": "silent convergence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-consensus": {
+   "name": "false consensus",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evidence-based-convergence": {
+   "name": "evidence-based convergence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "accommodation-based-convergence": {
+   "name": "accommodation-based convergence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-check": {
+   "name": "structural check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-shot-stance-detection": {
+   "name": "zero-shot stance detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "adrian-chan": {
+   "name": "Adrian Chan",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inquiring-lines": {
+   "name": "Inquiring Lines",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agreement-detection": {
+   "name": "agreement detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "polarity-detection": {
+   "name": "polarity detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-speaker-selection-protocol": {
+   "name": "structured speaker selection protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "finding-common-ground": {
+   "name": "Finding Common Ground",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "why-do-ai-systems-agree-when-they-should-disagree": {
+   "name": "Why do AI systems agree when they should disagree?",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stalling-on-disagreement": {
+   "name": "stalling on disagreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-turn-taking-with-explicit-agreement-checkpoints": {
+   "name": "structured turn-taking with explicit agreement checkpoints",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "debate-quality": {
+   "name": "debate quality",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -60786,6 +60891,36 @@
    "string": 0.828,
    "cosine": 0.767,
    "note": "full-fidelity-tracing-turns-production-failures-into-their-cause",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural check",
+   "b": "structural coherence",
+   "b_id": "structural-coherence",
+   "string": 0.833,
+   "cosine": 0.761,
+   "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "polarity detection",
+   "b": "drift detection",
+   "b_id": "drift-detection",
+   "string": 0.788,
+   "cosine": 0.742,
+   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "debate quality",
+   "b": "average quality",
+   "b_id": "average-quality",
+   "string": 0.759,
+   "cosine": 0.726,
+   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

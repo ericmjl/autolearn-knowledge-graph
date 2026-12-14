@@ -1,0 +1,137 @@
+{
+ "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8c299b4d243c2dc1",
+ "extracted_at": "2026-12-14T07:20:40-05:00",
+ "prompt_tokens": 1423,
+ "completion_tokens": 5287,
+ "reasoning_tokens": 4163,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 155.4,
+ "completion_tokens_all": 5287,
+ "entities": [
+  {
+   "name": "judge agent",
+   "type": "Concept",
+   "quote": "A judge agent that checks every proposed convergence turns silent agreement into a visible failure."
+  },
+  {
+   "name": "structured protocol",
+   "type": "Concept",
+   "quote": "the fix is a judge inside the structured protocol: moderator, participant 1, participant 2, then a judge agent"
+  },
+  {
+   "name": "silent convergence",
+   "type": "Concept",
+   "quote": "rotating leader-follower roles, a dedicated agreement-detection agent, and devil's-advocate roles force dissent and cut silent convergence"
+  },
+  {
+   "name": "premature convergence",
+   "type": "Concept",
+   "quote": "premature convergence at 61% of iterations is the dominant failure mode"
+  },
+  {
+   "name": "false consensus",
+   "type": "Concept",
+   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence."
+  },
+  {
+   "name": "evidence-based convergence",
+   "type": "Concept",
+   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence."
+  },
+  {
+   "name": "accommodation-based convergence",
+   "type": "Concept",
+   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence."
+  },
+  {
+   "name": "devil's-advocate roles",
+   "type": "Method",
+   "quote": "rotating leader-follower roles, a dedicated agreement-detection agent, and devil's-advocate roles force dissent and cut silent convergence"
+  },
+  {
+   "name": "evaluator",
+   "type": "Concept",
+   "quote": "then a judge agent that assesses agreement or continue-debate, and an evaluator that scores debate quality on 10 dimensions only when agreement is reached"
+  },
+  {
+   "name": "multi-agent debate",
+   "type": "Concept",
+   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence."
+  },
+  {
+   "name": "structural check",
+   "type": "Concept",
+   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence."
+  },
+  {
+   "name": "zero-shot stance detection",
+   "type": "Method",
+   "quote": "Zero-shot stance detection and polarity detection (positive, negative, neutral) let even smaller open-source models run that check"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge agent",
+   "relation": "part_of",
+   "target": "structured protocol",
+   "quote": "the fix is a judge inside the structured protocol: moderator, participant 1, participant 2, then a judge agent that assesses agreement or continue-debate",
+   "verifier": "supported",
+   "verifier_reason": "Quote places judge agent inside the structured protocol."
+  },
+  {
+   "source": "evaluator",
+   "relation": "part_of",
+   "target": "structured protocol",
+   "quote": "the fix is a judge inside the structured protocol: moderator, participant 1, participant 2, then a judge agent that assesses agreement or continue-debate, and an evaluator that scores debate quality on 10 dimensions only when agreement is reached",
+   "verifier": "supported",
+   "verifier_reason": "Quote places evaluator inside the structured protocol."
+  },
+  {
+   "source": "devil's-advocate roles",
+   "relation": "improves_on",
+   "target": "silent convergence",
+   "quote": "rotating leader-follower roles, a dedicated agreement-detection agent, and devil's-advocate roles force dissent and cut silent convergence",
+   "verifier": "supported",
+   "verifier_reason": "Roles force dissent and cut silent convergence."
+  },
+  {
+   "source": "multi-agent debate",
+   "relation": "contrasts_with",
+   "target": "structural check",
+   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
+   "verifier": "supported",
+   "verifier_reason": "Debate manufactures false consensus only until structural check intervenes."
+  },
+  {
+   "source": "evidence-based convergence",
+   "relation": "contrasts_with",
+   "target": "accommodation-based convergence",
+   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates evidence-based from accommodation-based convergence."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "false consensus",
+   "relation": "contrasts_with",
+   "target": "evidence-based convergence",
+   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
+   "verifier": "co_mention",
+   "verifier_reason": "False consensus and evidence-based convergence are mentioned but not directly contrasted."
+  }
+ ]
+}

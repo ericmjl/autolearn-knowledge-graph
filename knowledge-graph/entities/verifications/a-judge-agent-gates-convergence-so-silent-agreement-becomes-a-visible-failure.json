@@ -1,0 +1,62 @@
+{
+ "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1129,
+ "completion_tokens": 798,
+ "reasoning_tokens": 570,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.6,
+ "completion_tokens_all": 798,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "judge agent",
+   "relation": "part_of",
+   "target": "structured protocol",
+   "verdict": "supported",
+   "reason": "Quote places judge agent inside the structured protocol."
+  },
+  {
+   "id": 1,
+   "source": "evaluator",
+   "relation": "part_of",
+   "target": "structured protocol",
+   "verdict": "supported",
+   "reason": "Quote places evaluator inside the structured protocol."
+  },
+  {
+   "id": 2,
+   "source": "devil's-advocate roles",
+   "relation": "improves_on",
+   "target": "silent convergence",
+   "verdict": "supported",
+   "reason": "Roles force dissent and cut silent convergence."
+  },
+  {
+   "id": 3,
+   "source": "multi-agent debate",
+   "relation": "contrasts_with",
+   "target": "structural check",
+   "verdict": "supported",
+   "reason": "Debate manufactures false consensus only until structural check intervenes."
+  },
+  {
+   "id": 4,
+   "source": "evidence-based convergence",
+   "relation": "contrasts_with",
+   "target": "accommodation-based convergence",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates evidence-based from accommodation-based convergence."
+  },
+  {
+   "id": 5,
+   "source": "false consensus",
+   "relation": "contrasts_with",
+   "target": "evidence-based convergence",
+   "verdict": "co_mention",
+   "reason": "False consensus and evidence-based convergence are mentioned but not directly contrasted."
+  }
+ ]
+}
