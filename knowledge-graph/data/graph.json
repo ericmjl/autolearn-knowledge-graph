@@ -29124,6 +29124,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cache-continuity-not-the-trigger-decides-compaction-payoff.md"
+    },
+    {
+      "id": "raw-high-agreement-wrong-decisions-cimo-labs",
+      "type": "RawArticle",
+      "label": "High Agreement, Wrong Decisions | CIMO Labs",
+      "title": "High Agreement, Wrong Decisions | CIMO Labs",
+      "url": "https://www.cimolabs.com/blog/agreement-not-calibration",
+      "hash_sha256": "ff44fa20c8d9dbf0",
+      "fetched_at": "2026-12-14T07:02:06Z",
+      "fetch_status": "ok",
+      "domain": "www.cimolabs.com",
+      "path": "raw/high-agreement-wrong-decisions-cimo-labs.md",
+      "created_at": "2026-12-14T07:13:58Z"
+    },
+    {
+      "id": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+      "type": "SourceNote",
+      "label": "Notes on: High Agreement, Wrong Decisions | CIMO Labs",
+      "title": "Notes on: High Agreement, Wrong Decisions | CIMO Labs",
+      "raw": "high-agreement-wrong-decisions-cimo-labs",
+      "url": "https://www.cimolabs.com/blog/agreement-not-calibration",
+      "created_at": "2026-12-14T07:02:48Z",
+      "updated_at": "2026-12-14T07:02:48Z",
+      "path": "source-notes/notes-on-high-agreement-wrong-decisions-cimo-labs.md"
+    },
+    {
+      "id": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+      "type": "EvergreenNote",
+      "label": "Judge validation needs fresh per-policy oracle labels, not a change-event checklist",
+      "title": "Judge validation needs fresh per-policy oracle labels, not a change-event checklist",
+      "slug": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+      "inputs": [
+        "notes-on-high-agreement-wrong-decisions-cimo-labs",
+        "judge-re-validation-runs-on-the-full-configuration-not-just-the-model"
+      ],
+      "provenance_urls": [
+        "https://www.cimolabs.com/blog/agreement-not-calibration",
+        "https://datrick.com/llm-as-judge-calibration-code",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-14T07:10:40Z",
+      "updated_at": "2026-12-14T07:10:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist.md"
     }
   ],
   "edges": [
@@ -44033,6 +44082,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -45056,6 +45168,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses",
       "target": "raw-hierarchical-self-improvement-a-framework-for-task-specific-evolvable-agent-harnesses"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+      "target": "raw-high-agreement-wrong-decisions-cimo-labs"
     },
     {
       "type": "SUMMARIZES",
@@ -50518,6 +50635,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+      "target": "notes-on-high-agreement-wrong-decisions-cimo-labs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+      "target": "judge-re-validation-runs-on-the-full-configuration-not-just-the-model"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "judges-need-recalibration-when-their-model-prompt-or-product-changes",
       "target": "notes-on-how-to-align-llm-judge-with-human-labels-a-hands-on-tutorial"
     },
@@ -53779,69 +53906,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
-      "target": "context-compaction",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
-      "target": "full-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
-      "target": "coding-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
-      "target": "tool-output",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
