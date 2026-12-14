@@ -2722,6 +2722,13 @@
   "publication": "arXiv.org",
   "date": "2024-10-29"
  },
+ "self-preference-bias-in-rubric-based-evaluation-of-large-language-models": {
+  "title": "Self-Preference Bias in Rubric-Based Evaluation of Large Language Models",
+  "url": "https://arxiv.org/abs/2604.06996",
+  "authors": "Pombal, José, Rei, Ricardo, Martins, André F T",
+  "publication": "arXiv.org",
+  "date": "2026-04-08"
+ },
  "semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems": {
   "title": "Semantic Chameleon: Corpus-Dependent Poisoning Attacks and Defenses in RAG Systems",
   "url": "https://arxiv.org/html/2603.18034v1",
