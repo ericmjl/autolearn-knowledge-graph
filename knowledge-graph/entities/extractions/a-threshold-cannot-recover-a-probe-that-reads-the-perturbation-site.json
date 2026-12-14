@@ -1,0 +1,120 @@
+{
+ "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2a9b137f938ea27b",
+ "extracted_at": "2026-12-14T09:20:06-05:00",
+ "prompt_tokens": 1590,
+ "completion_tokens": 4680,
+ "reasoning_tokens": 3675,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.8,
+ "completion_tokens_all": 4680,
+ "entities": [
+  {
+   "name": "KV-cache forked probe suffix",
+   "type": "Method",
+   "quote": "a KV-cache forked probe suffix, about 30 generic tokens placed in a post-user system block, moves the readout past the decay and recovers 95% of the lost TPR"
+  },
+  {
+   "name": "multi-position aggregation",
+   "type": "Method",
+   "quote": "Multi-position aggregation is the architecture-level counterpart: attention- and max-selection aggregators hold both localized and distributed regimes, while uniform-mean aggregation drops 16.8pp under distributed corruption."
+  },
+  {
+   "name": "threshold recalibration",
+   "type": "Method",
+   "quote": "Threshold recalibration is a real fix, but only within a structural limit."
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "the catch rate is reported next to the AUROC, because the AUROC alone stays quiet while catches collapse"
+  },
+  {
+   "name": "TPR",
+   "type": "Metric",
+   "quote": "cuts a single-position probe's TPR at FPR=1% from 97.4% to 85.4%"
+  },
+  {
+   "name": "catch rate",
+   "type": "Metric",
+   "quote": "the catch rate is reported next to the AUROC"
+  },
+  {
+   "name": "augmentation training",
+   "type": "Method",
+   "quote": "versus -3.7pp for augmentation training"
+  },
+  {
+   "name": "class-asymmetric loss",
+   "type": "Concept",
+   "quote": "The loss is class-asymmetric, so malicious samples fall below the fixed threshold far more readily than benign ones."
+  },
+  {
+   "name": "leave-one-dataset-out",
+   "type": "Method",
+   "quote": "Under leave-one-dataset-out the signal worsens: AUC drops 0.998 to 0.81-0.92"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "per-fold accuracy moves with the held-out dataset, not the architecture"
+  },
+  {
+   "name": "perturbation gap",
+   "type": "Concept",
+   "quote": "That discipline cannot close the perturbation gap in the Latent Undertow source."
+  },
+  {
+   "name": "uniform-mean aggregation",
+   "type": "Method",
+   "quote": "while uniform-mean aggregation drops 16.8pp under distributed corruption"
+  }
+ ],
+ "relations": [
+  {
+   "source": "KV-cache forked probe suffix",
+   "relation": "improves_on",
+   "target": "augmentation training",
+   "quote": "a KV-cache forked probe suffix, about 30 generic tokens placed in a post-user system block, moves the readout past the decay and recovers 95% of the lost TPR (-0.60pp residual, versus -3.7pp for augmentation training)",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts -0.60pp residual for suffix vs -3.7pp for augmentation training, showing better performance."
+  },
+  {
+   "source": "multi-position aggregation",
+   "relation": "contrasts_with",
+   "target": "uniform-mean aggregation",
+   "quote": "Multi-position aggregation is the architecture-level counterpart: attention- and max-selection aggregators hold both localized and distributed regimes, while uniform-mean aggregation drops 16.8pp under distributed corruption.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets multi-position aggregation against uniform-mean aggregation, noting the latter drops 16.8pp."
+  },
+  {
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "catch rate",
+   "quote": "The signal for a slid pile is the disagreement between catch rate and AUROC, not a calendar date.",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames disagreement between catch rate and AUROC as the signal, setting them against each other."
+  },
+  {
+   "source": "KV-cache forked probe suffix",
+   "relation": "measured_by",
+   "target": "TPR",
+   "quote": "a KV-cache forked probe suffix, about 30 generic tokens placed in a post-user system block, moves the readout past the decay and recovers 95% of the lost TPR",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the suffix recovers 95% of lost TPR, indicating TPR is the metric it is measured on."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

@@ -41426,6 +41426,144 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "kv-cache-forked-probe-suffix": {
+   "name": "KV-cache forked probe suffix",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-position-aggregation": {
+   "name": "multi-position aggregation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threshold-recalibration": {
+   "name": "threshold recalibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "augmentation-training": {
+   "name": "augmentation training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "class-asymmetric-loss": {
+   "name": "class-asymmetric loss",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leave-one-dataset-out": {
+   "name": "leave-one-dataset-out",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "perturbation-gap": {
+   "name": "perturbation gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uniform-mean-aggregation": {
+   "name": "uniform-mean aggregation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latent-undertow-how-ordinary-typos-break-probes": {
+   "name": "Latent Undertow: How Ordinary Typos Break Probes",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intent-preserving-typing-variation": {
+   "name": "intent-preserving typing variation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hidden-state-activation": {
+   "name": "hidden-state activation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intent-preservation": {
+   "name": "intent preservation",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-position-probes": {
+   "name": "single-position probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stacked-typing-bundle": {
+   "name": "stacked-typing bundle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attention--and-max-selection-aggregators": {
+   "name": "attention- and max-selection aggregators",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kv-cache-fork": {
+   "name": "KV-cache fork",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spatial-decay": {
+   "name": "spatial decay",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemma-4-e4b": {
+   "name": "Gemma-4-E4B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "linear": {
+   "name": "Linear",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attention": {
+   "name": "Attention",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-sequence-mlp": {
+   "name": "full-sequence MLP",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "perturbation-augmented-training": {
+   "name": "perturbation-augmented training",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kv-cache-fork-suffix": {
+   "name": "KV-cache fork suffix",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -61051,6 +61189,106 @@
    "string": 0.867,
    "cosine": 0.867,
    "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "threshold recalibration",
+   "b": "Scheduled re-calibration",
+   "b_id": "scheduled-re-calibration",
+   "string": 0.766,
+   "cosine": 0.784,
+   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "augmentation training",
+   "b": "alignment training",
+   "b_id": "alignment-training",
+   "string": 0.769,
+   "cosine": 0.774,
+   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "leave-one-dataset-out",
+   "b": "leave-one-stratum-out",
+   "b_id": "leave-one-stratum-out",
+   "string": 0.762,
+   "cosine": 0.769,
+   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "perturbation gap",
+   "b": "perturbation tests",
+   "b_id": "perturbation-tests",
+   "string": 0.788,
+   "cosine": 0.848,
+   "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "KV-cache fork",
+   "b": "KV cache",
+   "b_id": "kv-cache",
+   "string": 0.762,
+   "cosine": 0.873,
+   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gemma-4-E4B",
+   "b": "Gemma-4-26b-a4b-it",
+   "b_id": "gemma-4-26b-a4b-it",
+   "string": 0.769,
+   "cosine": 0.926,
+   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Linear",
+   "b": "lineage",
+   "b_id": "lineage",
+   "string": 0.769,
+   "cosine": 0.716,
+   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Attention",
+   "b": "abstention",
+   "b_id": "abstention",
+   "string": 0.842,
+   "cosine": 0.7,
+   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "perturbation-augmented training",
+   "b": "reversal-augmented training",
+   "b_id": "reversal-augmented-training",
+   "string": 0.759,
+   "cosine": 0.779,
+   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "KV-cache fork suffix",
+   "b": "KV-cache forked probe suffix",
+   "b_id": "kv-cache-forked-probe-suffix",
+   "string": 0.833,
+   "cosine": 0.924,
+   "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,46 @@
+{
+ "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1074,
+ "completion_tokens": 855,
+ "reasoning_tokens": 648,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.0,
+ "completion_tokens_all": 855,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "KV-cache forked probe suffix",
+   "relation": "improves_on",
+   "target": "augmentation training",
+   "verdict": "supported",
+   "reason": "Quote contrasts -0.60pp residual for suffix vs -3.7pp for augmentation training, showing better performance."
+  },
+  {
+   "id": 1,
+   "source": "multi-position aggregation",
+   "relation": "contrasts_with",
+   "target": "uniform-mean aggregation",
+   "verdict": "supported",
+   "reason": "Quote sets multi-position aggregation against uniform-mean aggregation, noting the latter drops 16.8pp."
+  },
+  {
+   "id": 2,
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "catch rate",
+   "verdict": "supported",
+   "reason": "Quote frames disagreement between catch rate and AUROC as the signal, setting them against each other."
+  },
+  {
+   "id": 3,
+   "source": "KV-cache forked probe suffix",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "Quote says the suffix recovers 95% of lost TPR, indicating TPR is the metric it is measured on."
+  }
+ ]
+}

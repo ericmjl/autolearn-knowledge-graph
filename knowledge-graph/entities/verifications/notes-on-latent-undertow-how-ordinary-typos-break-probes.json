@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1357,
+ "completion_tokens": 1219,
+ "reasoning_tokens": 829,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.0,
+ "completion_tokens_all": 1219,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "single-position probes",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "Quote reports probes losing TPR at FPR=1%."
+  },
+  {
+   "id": 1,
+   "source": "single-position probes",
+   "relation": "measured_by",
+   "target": "FPR",
+   "verdict": "co_mention",
+   "reason": "FPR=1% is a condition, not the measured metric."
+  },
+  {
+   "id": 2,
+   "source": "KV-cache fork",
+   "relation": "depends_on",
+   "target": "spatial decay",
+   "verdict": "supported",
+   "reason": "Fork exploits spatial decay, relying on it."
+  },
+  {
+   "id": 3,
+   "source": "intent preservation",
+   "relation": "uses",
+   "target": "LLM judge",
+   "verdict": "wrong_type",
+   "reason": "Quote says intent preservation is by LLM judge, not uses it."
+  },
+  {
+   "id": 4,
+   "source": "perturbation-augmented training",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "Augmented probe rises in TPR@FPR=1%."
+  },
+  {
+   "id": 5,
+   "source": "KV-cache fork suffix",
+   "relation": "measured_by",
+   "target": "TPR",
+   "verdict": "supported",
+   "reason": "Suffix recovers TPR@FPR=1%."
+  },
+  {
+   "id": 6,
+   "source": "Attention",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Attention is tied to mean per-fold AUC drop."
+  },
+  {
+   "id": 7,
+   "source": "Linear",
+   "relation": "contrasts_with",
+   "target": "full-sequence MLP",
+   "verdict": "supported",
+   "reason": "Linear's drop is contrasted with full-sequence MLP's larger drop."
+  },
+  {
+   "id": 8,
+   "source": "MultiMax",
+   "relation": "contrasts_with",
+   "target": "Linear",
+   "verdict": "supported",
+   "reason": "MultiMax is explicitly set against Linear."
+  },
+  {
+   "id": 9,
+   "source": "Attention",
+   "relation": "contrasts_with",
+   "target": "full-sequence MLP",
+   "verdict": "co_mention",
+   "reason": "Attention and full-sequence MLP are not directly contrasted."
+  }
+ ]
+}

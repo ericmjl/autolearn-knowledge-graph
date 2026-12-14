@@ -1,0 +1,238 @@
+{
+ "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "bf9508eb6d69792b",
+ "extracted_at": "2026-12-14T09:30:04-05:00",
+ "seconds": 694.3,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 11471,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Latent Undertow: How Ordinary Typos Break Probes",
+   "type": "Paper",
+   "quote": "Notes on: Latent Undertow: How Ordinary Typos Break Probes"
+  },
+  {
+   "name": "intent-preserving typing variation",
+   "type": "Concept",
+   "quote": "ordinary, intent-preserving typing variation (typos, punctuation toggles, capitalization shifts)"
+  },
+  {
+   "name": "hidden-state activation",
+   "type": "Concept",
+   "quote": "rotates the hidden-state activation at the user end-of-turn token"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Method",
+   "quote": "94.6% intent preservation by LLM judge"
+  },
+  {
+   "name": "intent preservation",
+   "type": "Metric",
+   "quote": "94.6% intent preservation by LLM judge"
+  },
+  {
+   "name": "single-position probes",
+   "type": "Method",
+   "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle"
+  },
+  {
+   "name": "stacked-typing bundle",
+   "type": "Concept",
+   "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle"
+  },
+  {
+   "name": "TPR",
+   "type": "Metric",
+   "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle"
+  },
+  {
+   "name": "FPR",
+   "type": "Metric",
+   "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle"
+  },
+  {
+   "name": "multi-position aggregation",
+   "type": "Method",
+   "quote": "Multi-position aggregation cures the localized regime but not distributed corruption; attention- and max-selection aggregators hold up in both."
+  },
+  {
+   "name": "attention- and max-selection aggregators",
+   "type": "Method",
+   "quote": "Multi-position aggregation cures the localized regime but not distributed corruption; attention- and max-selection aggregators hold up in both."
+  },
+  {
+   "name": "KV-cache fork",
+   "type": "Method",
+   "quote": "A KV-cache fork (a ~30-token generic suffix appended after the user message) exploits the spatial decay to relocate the readout past the perturbation"
+  },
+  {
+   "name": "spatial decay",
+   "type": "Concept",
+   "quote": "A KV-cache fork (a ~30-token generic suffix appended after the user message) exploits the spatial decay to relocate the readout past the perturbation"
+  },
+  {
+   "name": "Llama-3.1-8B",
+   "type": "Tool",
+   "quote": "across Llama-3.1-8B, Qwen3-8B and Gemma-4-E4B"
+  },
+  {
+   "name": "Qwen3-8B",
+   "type": "Tool",
+   "quote": "across Llama-3.1-8B, Qwen3-8B and Gemma-4-E4B"
+  },
+  {
+   "name": "Gemma-4-E4B",
+   "type": "Tool",
+   "quote": "across Llama-3.1-8B, Qwen3-8B and Gemma-4-E4B"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "Best mean per-fold AUC drops from 0.998 to 0.918 (Attention)"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "accuracy >99% to 0.77-0.81 across the five architectures"
+  },
+  {
+   "name": "Linear",
+   "type": "Method",
+   "quote": "against Linear's -6.9pp"
+  },
+  {
+   "name": "Attention",
+   "type": "Method",
+   "quote": "Best mean per-fold AUC drops from 0.998 to 0.918 (Attention)"
+  },
+  {
+   "name": "MultiMax",
+   "type": "Method",
+   "quote": "attention and MultiMax drop ~3.8-3.9pp"
+  },
+  {
+   "name": "full-sequence MLP",
+   "type": "Method",
+   "quote": "while full-sequence MLP drops -16.8pp"
+  },
+  {
+   "name": "perturbation-augmented training",
+   "type": "Method",
+   "quote": "Perturbation-augmented training recovers about 70% of the fragility."
+  },
+  {
+   "name": "KV-cache fork suffix",
+   "type": "Method",
+   "quote": "A KV-cache fork suffix closes 95% of the gap."
+  }
+ ],
+ "relations": [
+  {
+   "source": "single-position probes",
+   "relation": "measured_by",
+   "target": "TPR",
+   "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports probes losing TPR at FPR=1%."
+  },
+  {
+   "source": "KV-cache fork",
+   "relation": "depends_on",
+   "target": "spatial decay",
+   "quote": "A KV-cache fork (a ~30-token generic suffix appended after the user message) exploits the spatial decay to relocate the readout past the perturbation",
+   "verifier": "supported",
+   "verifier_reason": "Fork exploits spatial decay, relying on it."
+  },
+  {
+   "source": "perturbation-augmented training",
+   "relation": "measured_by",
+   "target": "TPR",
+   "quote": "Perturbation-augmented training recovers about 70% of the fragility. Augmented probe rises from 85.4% to 93.84+/-0.5% TPR@FPR=1%",
+   "verifier": "supported",
+   "verifier_reason": "Augmented probe rises in TPR@FPR=1%."
+  },
+  {
+   "source": "KV-cache fork suffix",
+   "relation": "measured_by",
+   "target": "TPR",
+   "quote": "A KV-cache fork suffix closes 95% of the gap. A ~30-token post-user system-block suffix relocates the readout past the perturbation: TPR@FPR=1% recovers to 98.65+/-0.02%",
+   "verifier": "supported",
+   "verifier_reason": "Suffix recovers TPR@FPR=1%."
+  },
+  {
+   "source": "Attention",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Best mean per-fold AUC drops from 0.998 to 0.918 (Attention)",
+   "verifier": "supported",
+   "verifier_reason": "Attention is tied to mean per-fold AUC drop."
+  },
+  {
+   "source": "Linear",
+   "relation": "contrasts_with",
+   "target": "full-sequence MLP",
+   "quote": "attention and MultiMax drop ~3.8-3.9pp against Linear's -6.9pp, while full-sequence MLP drops -16.8pp",
+   "verifier": "supported",
+   "verifier_reason": "Linear's drop is contrasted with full-sequence MLP's larger drop."
+  },
+  {
+   "source": "MultiMax",
+   "relation": "contrasts_with",
+   "target": "Linear",
+   "quote": "attention and MultiMax drop ~3.8-3.9pp against Linear's -6.9pp, while full-sequence MLP drops -16.8pp",
+   "verifier": "supported",
+   "verifier_reason": "MultiMax is explicitly set against Linear."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "single-position probes",
+    "relation": "evaluated_on",
+    "target": "stacked-typing bundle",
+    "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle"
+   },
+   "reason": "evaluated_on target is Concept"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 25,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "single-position probes",
+   "relation": "measured_by",
+   "target": "FPR",
+   "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle",
+   "verifier": "co_mention",
+   "verifier_reason": "FPR=1% is a condition, not the measured metric."
+  },
+  {
+   "source": "intent preservation",
+   "relation": "uses",
+   "target": "LLM judge",
+   "quote": "94.6% intent preservation by LLM judge",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says intent preservation is by LLM judge, not uses it."
+  },
+  {
+   "source": "Attention",
+   "relation": "contrasts_with",
+   "target": "full-sequence MLP",
+   "quote": "attention and MultiMax drop ~3.8-3.9pp against Linear's -6.9pp, while full-sequence MLP drops -16.8pp",
+   "verifier": "co_mention",
+   "verifier_reason": "Attention and full-sequence MLP are not directly contrasted."
+  }
+ ]
+}

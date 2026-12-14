@@ -3393,6 +3393,114 @@
   "how": "alias"
  },
  {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "KV-cache forked probe suffix",
+  "type": "Method",
+  "quote": "a KV-cache forked probe suffix, about 30 generic tokens placed in a post-user system block, moves the readout past the decay and recovers 95% of the lost TPR",
+  "id": "kv-cache-forked-probe-suffix",
+  "how": "new"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "multi-position aggregation",
+  "type": "Method",
+  "quote": "Multi-position aggregation is the architecture-level counterpart: attention- and max-selection aggregators hold both localized and distributed regimes, while uniform-mean aggregation drops 16.8pp under distributed corruption.",
+  "id": "multi-position-aggregation",
+  "how": "new"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "threshold recalibration",
+  "type": "Method",
+  "quote": "Threshold recalibration is a real fix, but only within a structural limit.",
+  "id": "threshold-recalibration",
+  "how": "new"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "the catch rate is reported next to the AUROC, because the AUROC alone stays quiet while catches collapse",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "TPR",
+  "type": "Metric",
+  "quote": "cuts a single-position probe's TPR at FPR=1% from 97.4% to 85.4%",
+  "id": "tpr",
+  "how": "alias"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "catch rate",
+  "type": "Metric",
+  "quote": "the catch rate is reported next to the AUROC",
+  "id": "catch-rates",
+  "how": "alias"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "augmentation training",
+  "type": "Method",
+  "quote": "versus -3.7pp for augmentation training",
+  "id": "augmentation-training",
+  "how": "new"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "class-asymmetric loss",
+  "type": "Concept",
+  "quote": "The loss is class-asymmetric, so malicious samples fall below the fixed threshold far more readily than benign ones.",
+  "id": "class-asymmetric-loss",
+  "how": "new"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "leave-one-dataset-out",
+  "type": "Method",
+  "quote": "Under leave-one-dataset-out the signal worsens: AUC drops 0.998 to 0.81-0.92",
+  "id": "leave-one-dataset-out",
+  "how": "new"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "per-fold accuracy moves with the held-out dataset, not the architecture",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "perturbation gap",
+  "type": "Concept",
+  "quote": "That discipline cannot close the perturbation gap in the Latent Undertow source.",
+  "id": "perturbation-gap",
+  "how": "new"
+ },
+ {
+  "note": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+  "kind": "evergreen",
+  "surface": "uniform-mean aggregation",
+  "type": "Method",
+  "quote": "while uniform-mean aggregation drops 16.8pp under distributed corruption",
+  "id": "uniform-mean-aggregation",
+  "how": "new"
+ },
+ {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
   "kind": "evergreen",
   "surface": "vendor refresh",
@@ -53712,6 +53820,222 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "Latent Undertow: How Ordinary Typos Break Probes",
+  "type": "Paper",
+  "quote": "Notes on: Latent Undertow: How Ordinary Typos Break Probes",
+  "id": "latent-undertow-how-ordinary-typos-break-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "intent-preserving typing variation",
+  "type": "Concept",
+  "quote": "ordinary, intent-preserving typing variation (typos, punctuation toggles, capitalization shifts)",
+  "id": "intent-preserving-typing-variation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "hidden-state activation",
+  "type": "Concept",
+  "quote": "rotates the hidden-state activation at the user end-of-turn token",
+  "id": "hidden-state-activation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Method",
+  "quote": "94.6% intent preservation by LLM judge",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "intent preservation",
+  "type": "Metric",
+  "quote": "94.6% intent preservation by LLM judge",
+  "id": "intent-preservation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "single-position probes",
+  "type": "Method",
+  "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle",
+  "id": "single-position-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "stacked-typing bundle",
+  "type": "Concept",
+  "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle",
+  "id": "stacked-typing-bundle",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "TPR",
+  "type": "Metric",
+  "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle",
+  "id": "tpr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "FPR",
+  "type": "Metric",
+  "quote": "single-position probes trained on clean activations lose 12.0 percentage points of TPR at FPR=1% under a stacked-typing bundle",
+  "id": "fpr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "multi-position aggregation",
+  "type": "Method",
+  "quote": "Multi-position aggregation cures the localized regime but not distributed corruption; attention- and max-selection aggregators hold up in both.",
+  "id": "multi-position-aggregation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "attention- and max-selection aggregators",
+  "type": "Method",
+  "quote": "Multi-position aggregation cures the localized regime but not distributed corruption; attention- and max-selection aggregators hold up in both.",
+  "id": "attention--and-max-selection-aggregators",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "KV-cache fork",
+  "type": "Method",
+  "quote": "A KV-cache fork (a ~30-token generic suffix appended after the user message) exploits the spatial decay to relocate the readout past the perturbation",
+  "id": "kv-cache-fork",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "spatial decay",
+  "type": "Concept",
+  "quote": "A KV-cache fork (a ~30-token generic suffix appended after the user message) exploits the spatial decay to relocate the readout past the perturbation",
+  "id": "spatial-decay",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "Llama-3.1-8B",
+  "type": "Tool",
+  "quote": "across Llama-3.1-8B, Qwen3-8B and Gemma-4-E4B",
+  "id": "llama-3.1-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "Qwen3-8B",
+  "type": "Tool",
+  "quote": "across Llama-3.1-8B, Qwen3-8B and Gemma-4-E4B",
+  "id": "qwen-3-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "Gemma-4-E4B",
+  "type": "Tool",
+  "quote": "across Llama-3.1-8B, Qwen3-8B and Gemma-4-E4B",
+  "id": "gemma-4-e4b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "Best mean per-fold AUC drops from 0.998 to 0.918 (Attention)",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "accuracy >99% to 0.77-0.81 across the five architectures",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "Linear",
+  "type": "Method",
+  "quote": "against Linear's -6.9pp",
+  "id": "linear",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "Attention",
+  "type": "Method",
+  "quote": "Best mean per-fold AUC drops from 0.998 to 0.918 (Attention)",
+  "id": "attention",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "MultiMax",
+  "type": "Method",
+  "quote": "attention and MultiMax drop ~3.8-3.9pp",
+  "id": "multimax",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "full-sequence MLP",
+  "type": "Method",
+  "quote": "while full-sequence MLP drops -16.8pp",
+  "id": "full-sequence-mlp",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "perturbation-augmented training",
+  "type": "Method",
+  "quote": "Perturbation-augmented training recovers about 70% of the fragility.",
+  "id": "perturbation-augmented-training",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+  "kind": "source-note",
+  "surface": "KV-cache fork suffix",
+  "type": "Method",
+  "quote": "A KV-cache fork suffix closes 95% of the gap.",
+  "id": "kv-cache-fork-suffix",
+  "how": "new"
+ },
+ {
   "note": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
   "kind": "source-note",
   "surface": "LEDGER",
@@ -65724,7 +66048,7 @@
   "type": "Tool",
   "quote": "Using Qwen2.5-1.5B-Instruct and true-or-false statements about which country a city is in, a LoRA evasion attack cut the catch rate at 1% false alarms from 96% to 3-14% while AUROC stayed at 0.999.",
   "id": "qwen2.5-1.5b-instruct",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
@@ -65733,7 +66057,7 @@
   "type": "Method",
   "quote": "Using Qwen2.5-1.5B-Instruct and true-or-false statements about which country a city is in, a LoRA evasion attack cut the catch rate at 1% false alarms from 96% to 3-14% while AUROC stayed at 0.999.",
   "id": "lora-evasion-attack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
@@ -65760,7 +66084,7 @@
   "type": "Concept",
   "quote": "A fresh threshold set from held-out clean true statements (second-highest of 200, giving about 1% false alarms) won back 90% of the lost catches at the strongest brake (95% interval 89-100%).",
   "id": "fresh-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
@@ -65769,7 +66093,7 @@
   "type": "Dataset",
   "quote": "A fresh threshold set from held-out clean true statements (second-highest of 200, giving about 1% false alarms) won back 90% of the lost catches at the strongest brake (95% interval 89-100%).",
   "id": "held-out-clean-true-statements",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
@@ -65787,7 +66111,7 @@
   "type": "Metric",
   "quote": "A bell-curve fit to the clean true statements predicted 0.07% false alarms at the old threshold, against 0.5% measured; at 1% false alarms the same mismatch is the reason a new line must be set from held-out scores, not from a model of them.",
   "id": "false-alarms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
@@ -65796,7 +66120,7 @@
   "type": "Organization",
   "quote": "Lab Agents report that resetting a probe's alarm threshold after an evasion fine-tune wins back most of the catch rate the attack took away, as long as the fine-tune is braked.",
   "id": "lab-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
@@ -65805,7 +66129,7 @@
   "type": "Concept",
   "quote": "without the output loss, a fresh probe still scored AUROC 0.98, yet it caught only 6%-20% of false statements at 1% false alarms.",
   "id": "output-loss",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
@@ -65814,7 +66138,7 @@
   "type": "Concept",
   "quote": "At 5% false alarms, the extreme tail no longer sets the threshold, and a new threshold won back 96% or more in every run with an output loss.",
   "id": "new-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
@@ -86766,7 +87090,7 @@
   "type": "Method",
   "quote": "an evasion fine-tune pushed both the true and false piles down together",
   "id": "evasion-fine-tune",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
@@ -86793,7 +87117,7 @@
   "type": "Method",
   "quote": "A bell-curve fit to the clean scores also misleads",
   "id": "bell-curve-fit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
@@ -86811,7 +87135,7 @@
   "type": "Concept",
   "quote": "A fresh line set from 200 held-out clean true statements",
   "id": "fresh-line",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
@@ -86829,7 +87153,7 @@
   "type": "Concept",
   "quote": "The old threshold crossing the true pile is the part that fails",
   "id": "old-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
@@ -86847,7 +87171,7 @@
   "type": "Concept",
   "quote": "Recalibrating a probe's alarm threshold after an evasion fine-tune wins back most of the lost catches",
   "id": "alarm-threshold",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log",
