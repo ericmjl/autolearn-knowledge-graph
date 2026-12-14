@@ -232,6 +232,7 @@
 - [[notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog|How to Run Human-in-the-Loop Evaluation for Large Language Model (LLM) Apps | Fiddler AI Blog]]
 - [[notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models|Self-Preference Bias in Rubric-Based Evaluation of Large Language Models]]
 - [[notes-on-high-agreement-wrong-decisions-cimo-labs|High Agreement, Wrong Decisions | CIMO Labs]]
+- [[notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks|VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks]]
 
 ## Notes
 
@@ -485,6 +486,7 @@
 - [[human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop|Human labels refresh golden sets and recalibrate judges in a closed loop]]
 - [[binary-rubrics-do-not-exempt-judges-from-self-preference-bias|Binary rubrics do not exempt judges from self-preference bias]]
 - [[judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist|Judge validation needs fresh per-policy oracle labels, not a change-event checklist]]
+- [[a-same-model-verifier-must-test-disagreement-and-consensus|A same-model verifier must test disagreement and consensus]]
 
 ## Open questions
 

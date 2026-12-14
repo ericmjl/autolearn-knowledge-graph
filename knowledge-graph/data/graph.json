@@ -29269,6 +29269,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse.md"
+    },
+    {
+      "id": "raw-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+      "type": "RawArticle",
+      "label": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+      "title": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+      "url": "https://www.alphaxiv.org/abs/2610.00972",
+      "hash_sha256": "fb48b48eadee8dfe",
+      "fetched_at": "2026-12-14T10:02:43Z",
+      "fetch_status": "ok",
+      "domain": "www.alphaxiv.org",
+      "path": "raw/veriharness-scaling-agentic-verification-for-long-horizon-tasks.md",
+      "created_at": "2026-12-14T10:19:25Z"
+    },
+    {
+      "id": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+      "type": "SourceNote",
+      "label": "Notes on: VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+      "title": "Notes on: VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+      "raw": "veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+      "url": "https://www.alphaxiv.org/abs/2610.00972",
+      "created_at": "2026-12-14T10:03:42Z",
+      "updated_at": "2026-12-14T10:03:42Z",
+      "path": "source-notes/notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks.md"
+    },
+    {
+      "id": "a-same-model-verifier-must-test-disagreement-and-consensus",
+      "type": "EvergreenNote",
+      "label": "A same-model verifier must test disagreement and consensus",
+      "title": "A same-model verifier must test disagreement and consensus",
+      "slug": "a-same-model-verifier-must-test-disagreement-and-consensus",
+      "inputs": [
+        "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+        "same-model-verification-inherits-the-agent-s-blind-spots",
+        "independent-live-verification-beats-agent-self-grading"
+      ],
+      "provenance_urls": [
+        "https://www.alphaxiv.org/abs/2610.00972",
+        "https://ai.info/literacy/ai-agents/verifiers-tests-critics-outcomes",
+        "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework/",
+        "https://en.wikipedia.org/wiki/Oversight",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-14T10:15:39Z",
+      "updated_at": "2026-12-14T10:15:39Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-same-model-verifier-must-test-disagreement-and-consensus.md"
     }
   ],
   "edges": [
@@ -44248,6 +44298,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -46574,6 +46631,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+      "target": "raw-veriharness-scaling-agentic-verification-for-long-horizon-tasks"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-warm-sandbox-pool-openhands-docs",
       "target": "raw-warm-sandbox-pool-openhands-docs"
     },
@@ -47283,6 +47345,21 @@
       "target": "tight-price-gaps-make-the-evaluation-trust-tax-erase-routing-savings",
       "why": "A builds on B\u2019s price-gap/verification-cost ledger and adds the audit-trail re-verification requirement.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-same-model-verifier-must-test-disagreement-and-consensus",
+      "target": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-same-model-verifier-must-test-disagreement-and-consensus",
+      "target": "same-model-verification-inherits-the-agent-s-blind-spots"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-same-model-verifier-must-test-disagreement-and-consensus",
+      "target": "independent-live-verification-beats-agent-self-grading"
     },
     {
       "type": "SYNTHESIZES",
@@ -54042,8 +54119,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
-      "target": "single-agent",
+      "source": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-same-model-verifier-must-test-disagreement-and-consensus",
+      "target": "fresh-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
