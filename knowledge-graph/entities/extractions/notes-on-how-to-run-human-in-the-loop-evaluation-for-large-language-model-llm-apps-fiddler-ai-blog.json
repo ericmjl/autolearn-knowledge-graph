@@ -1,0 +1,117 @@
+{
+ "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8bd6c28ec99f4b86",
+ "extracted_at": "2026-12-13T22:30:20-05:00",
+ "prompt_tokens": 1945,
+ "completion_tokens": 6869,
+ "reasoning_tokens": 5969,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 190.7,
+ "completion_tokens_all": 6869,
+ "entities": [
+  {
+   "name": "Human-in-the-loop evaluation",
+   "type": "Concept",
+   "quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output."
+  },
+  {
+   "name": "automated scoring",
+   "type": "Concept",
+   "quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output."
+  },
+  {
+   "name": "full-coverage judge",
+   "type": "Concept",
+   "quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output."
+  },
+  {
+   "name": "LLM judges",
+   "type": "Tool",
+   "quote": "In one pairwise preference study, subject matter experts agreed with LLM judges 68% of the time in dietetics and 64% in mental health."
+  },
+  {
+   "name": "Pairwise preference study",
+   "type": "Paper",
+   "quote": "In one pairwise preference study, subject matter experts agreed with LLM judges 68% of the time in dietetics and 64% in mental health."
+  },
+  {
+   "name": "Inter-rater agreement",
+   "type": "Concept",
+   "quote": "Have at least two reviewers score the same 20-30 traces independently, resolve disagreements in a calibration session, and track inter-rater agreement with a chance-corrected metric such as Cohen's kappa."
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "track inter-rater agreement with a chance-corrected metric such as Cohen's kappa"
+  },
+  {
+   "name": "Intent-driven sampling",
+   "type": "Method",
+   "quote": "intent-driven sampling of production rather than random draws alone"
+  },
+  {
+   "name": "Random draws",
+   "type": "Concept",
+   "quote": "intent-driven sampling of production rather than random draws alone"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Human-in-the-loop evaluation",
+   "relation": "contrasts_with",
+   "target": "full-coverage judge",
+   "quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts human-in-the-loop evaluation with full-coverage judge."
+  },
+  {
+   "source": "Inter-rater agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "track inter-rater agreement with a chance-corrected metric such as Cohen's kappa",
+   "verifier": "supported",
+   "verifier_reason": "Quote says track inter-rater agreement with Cohen's kappa."
+  },
+  {
+   "source": "Intent-driven sampling",
+   "relation": "contrasts_with",
+   "target": "Random draws",
+   "quote": "intent-driven sampling of production rather than random draws alone",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets intent-driven sampling rather than random draws."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM judges",
+    "relation": "evaluated_on",
+    "target": "Pairwise preference study",
+    "quote": "In one pairwise preference study, subject matter experts agreed with LLM judges 68% of the time in dietetics and 64% in mental health."
+   },
+   "reason": "evaluated_on target is Paper"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Human-in-the-loop evaluation",
+   "relation": "uses",
+   "target": "automated scoring",
+   "quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions automated scoring as calibration anchor, not source actively using it."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1004,
+ "completion_tokens": 838,
+ "reasoning_tokens": 669,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.5,
+ "completion_tokens_all": 838,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Human-in-the-loop evaluation",
+   "relation": "uses",
+   "target": "automated scoring",
+   "verdict": "co_mention",
+   "reason": "Quote mentions automated scoring as calibration anchor, not source actively using it."
+  },
+  {
+   "id": 1,
+   "source": "Human-in-the-loop evaluation",
+   "relation": "contrasts_with",
+   "target": "full-coverage judge",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts human-in-the-loop evaluation with full-coverage judge."
+  },
+  {
+   "id": 2,
+   "source": "Inter-rater agreement",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Quote says track inter-rater agreement with Cohen's kappa."
+  },
+  {
+   "id": 3,
+   "source": "Intent-driven sampling",
+   "relation": "contrasts_with",
+   "target": "Random draws",
+   "verdict": "supported",
+   "reason": "Quote sets intent-driven sampling rather than random draws."
+  }
+ ]
+}

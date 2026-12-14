@@ -20205,6 +20205,114 @@
   "how": "alias"
  },
  {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "the labels re-annotate the golden set and calibrate the automated judges",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "automated judges",
+  "type": "Concept",
+  "quote": "calibrate the automated judges",
+  "id": "automated-judges",
+  "how": "alias"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Agreement is tracked with a chance-corrected metric like Cohen's kappa rather than raw percent",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "stratified human review",
+  "type": "Method",
+  "quote": "Production traffic feeds stratified human review",
+  "id": "stratified-human-review",
+  "how": "new"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "blinded calibration",
+  "type": "Method",
+  "quote": "blinded calibration and re-validation after every material change keep the gate honest",
+  "id": "blinded-calibration",
+  "how": "new"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "closed loop",
+  "type": "Concept",
+  "quote": "Human labels refresh golden sets and recalibrate judges in a closed loop",
+  "id": "closed-loop",
+  "how": "alias"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "Fiddler AI Blog",
+  "type": "Paper",
+  "quote": "How to Run Human-in-the-Loop Evaluation for Large Language Model (LLM) Apps | Fiddler AI Blog",
+  "id": "fiddler-ai-blog",
+  "how": "alias"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "live monitoring",
+  "type": "Concept",
+  "quote": "treat human review and live monitoring as one coupled system",
+  "id": "live-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "groundedness",
+  "type": "Metric",
+  "quote": "A live metric drop, groundedness below minus 0.05 over seven days, enqueues a fresh sample",
+  "id": "groundedness",
+  "how": "new"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "rubric_id",
+  "type": "Concept",
+  "quote": "each annotation carries a rubric_id",
+  "id": "rubric_id",
+  "how": "new"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "stale frozen baseline",
+  "type": "Concept",
+  "quote": "where a stale frozen baseline is positively misleading",
+  "id": "stale-frozen-baseline",
+  "how": "new"
+ },
+ {
+  "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+  "kind": "evergreen",
+  "surface": "automated scoring",
+  "type": "Method",
+  "quote": "Production runs automated scoring on high-volume traffic",
+  "id": "automated-scoring",
+  "how": "new"
+ },
+ {
   "note": "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
   "kind": "evergreen",
   "surface": "hybrid retrieval",
@@ -48741,7 +48849,7 @@
   "type": "Metric",
   "quote": "Rank workflows by total cost and by cost per result",
   "id": "cost-per-result",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48750,7 +48858,7 @@
   "type": "Concept",
   "quote": "Provider invoices show totals by model or by day",
   "id": "provider-invoices",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48759,7 +48867,7 @@
   "type": "Method",
   "quote": "monitoring at the task level rather than by monthly spend",
   "id": "monitoring-at-the-task-level",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48768,7 +48876,7 @@
   "type": "Method",
   "quote": "Tag runs by workflow with separate keys, projects or labels",
   "id": "tag-runs-by-workflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48777,7 +48885,7 @@
   "type": "Concept",
   "quote": "Tag runs by workflow with separate keys, projects or labels",
   "id": "separate-keys",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48786,7 +48894,7 @@
   "type": "Method",
   "quote": "estimate from run counts and sizes until tagging is set up",
   "id": "estimate-from-run-counts-and-sizes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48795,7 +48903,7 @@
   "type": "Concept",
   "quote": "estimate from run counts and sizes until tagging is set up",
   "id": "run-counts-and-sizes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48804,7 +48912,7 @@
   "type": "Concept",
   "quote": "Workflow ranking drives redesign decisions.",
   "id": "workflow-ranking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48813,7 +48921,7 @@
   "type": "Organization",
   "quote": "Notes on: How to measure AI agent cost per workflow | First Deploy",
   "id": "first-deploy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
@@ -48822,7 +48930,7 @@
   "type": "Paper",
   "quote": "Notes on: How to measure AI agent cost per workflow | First Deploy",
   "id": "how-to-measure-ai-agent-cost-per-workflow",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
@@ -48922,6 +49030,87 @@
   "quote": "Use independent acceptance checks for harness changes so repeated iteration does not consume the release test",
   "id": "harness-changes",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "Human-in-the-loop evaluation",
+  "type": "Concept",
+  "quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output.",
+  "id": "human-in-the-loop-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "automated scoring",
+  "type": "Concept",
+  "quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output.",
+  "id": "automated-scoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "full-coverage judge",
+  "type": "Concept",
+  "quote": "Human-in-the-loop evaluation treats trained human reviewers as the calibration anchor for automated scoring, not as a full-coverage judge of every output.",
+  "id": "full-coverage-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Tool",
+  "quote": "In one pairwise preference study, subject matter experts agreed with LLM judges 68% of the time in dietetics and 64% in mental health.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "Pairwise preference study",
+  "type": "Paper",
+  "quote": "In one pairwise preference study, subject matter experts agreed with LLM judges 68% of the time in dietetics and 64% in mental health.",
+  "id": "pairwise-preference-study",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "Inter-rater agreement",
+  "type": "Concept",
+  "quote": "Have at least two reviewers score the same 20-30 traces independently, resolve disagreements in a calibration session, and track inter-rater agreement with a chance-corrected metric such as Cohen's kappa.",
+  "id": "inter-rater-agreement",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "track inter-rater agreement with a chance-corrected metric such as Cohen's kappa",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "Intent-driven sampling",
+  "type": "Method",
+  "quote": "intent-driven sampling of production rather than random draws alone",
+  "id": "intent-driven-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+  "kind": "source-note",
+  "surface": "Random draws",
+  "type": "Concept",
+  "quote": "intent-driven sampling of production rather than random draws alone",
+  "id": "random-draws",
+  "how": "new"
  },
  {
   "note": "notes-on-how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies",
@@ -92211,7 +92400,7 @@
   "type": "Metric",
   "quote": "Tagged spend per accepted result, tracked monthly and after every prompt or model change, is the accounting that tells you whether an agent workflow earns its tokens.",
   "id": "tagged-spend-per-accepted-result",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
@@ -92229,7 +92418,7 @@
   "type": "Method",
   "quote": "the method adds a ranking step: sort workflows by total cost and by cost per result",
   "id": "ranking-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",

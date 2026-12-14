@@ -40516,6 +40516,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "stratified-human-review": {
+   "name": "stratified human review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blinded-calibration": {
+   "name": "blinded calibration",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "live-monitoring": {
+   "name": "live monitoring",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "groundedness": {
+   "name": "groundedness",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric_id": {
+   "name": "rubric_id",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-frozen-baseline": {
+   "name": "stale frozen baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-scoring": {
+   "name": "automated scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-in-the-loop-evaluation": {
+   "name": "Human-in-the-loop evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-coverage-judge": {
+   "name": "full-coverage judge",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pairwise-preference-study": {
+   "name": "Pairwise preference study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inter-rater-agreement": {
+   "name": "Inter-rater agreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intent-driven-sampling": {
+   "name": "Intent-driven sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-draws": {
+   "name": "Random draws",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -59541,6 +59619,56 @@
    "string": 0.75,
    "cosine": 0.791,
    "note": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blinded calibration",
+   "b": "blinded human calibration",
+   "b_id": "blinded-human-calibration",
+   "string": 0.864,
+   "cosine": 0.941,
+   "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "live monitoring",
+   "b": "online monitoring",
+   "b_id": "online-monitoring",
+   "string": 0.875,
+   "cosine": 0.837,
+   "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rubric_id",
+   "b": "rubrics",
+   "b_id": "rubrics",
+   "string": 0.8,
+   "cosine": 0.867,
+   "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Human-in-the-loop evaluation",
+   "b": "human-in-the-loop loop",
+   "b_id": "human-in-the-loop-loop",
+   "string": 0.8,
+   "cosine": 0.913,
+   "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Inter-rater agreement",
+   "b": "inter-judge agreement patterns",
+   "b_id": "inter-judge-agreement-patterns",
+   "string": 0.81,
+   "cosine": 0.762,
+   "note": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

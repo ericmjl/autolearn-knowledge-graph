@@ -1,0 +1,30 @@
+{
+ "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 906,
+ "completion_tokens": 315,
+ "reasoning_tokens": 220,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.8,
+ "completion_tokens_all": 315,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "automated scoring",
+   "relation": "contrasts_with",
+   "target": "stratified human review",
+   "verdict": "supported",
+   "reason": "Quote sets automated scoring against humans handling stratified review with \"while\"."
+  },
+  {
+   "id": 1,
+   "source": "blinded calibration",
+   "relation": "contrasts_with",
+   "target": "stale frozen baseline",
+   "verdict": "supported",
+   "reason": "Quote contrasts blinded calibration with a stale frozen baseline as misleading."
+  }
+ ]
+}

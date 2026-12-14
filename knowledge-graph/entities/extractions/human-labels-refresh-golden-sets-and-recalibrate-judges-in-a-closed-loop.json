@@ -1,0 +1,104 @@
+{
+ "note": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6528e5c285111d4a",
+ "extracted_at": "2026-12-13T22:29:50-05:00",
+ "prompt_tokens": 1501,
+ "completion_tokens": 5292,
+ "reasoning_tokens": 4615,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 160.7,
+ "completion_tokens_all": 5292,
+ "entities": [
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "the labels re-annotate the golden set and calibrate the automated judges"
+  },
+  {
+   "name": "automated judges",
+   "type": "Concept",
+   "quote": "calibrate the automated judges"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Agreement is tracked with a chance-corrected metric like Cohen's kappa rather than raw percent"
+  },
+  {
+   "name": "stratified human review",
+   "type": "Method",
+   "quote": "Production traffic feeds stratified human review"
+  },
+  {
+   "name": "blinded calibration",
+   "type": "Method",
+   "quote": "blinded calibration and re-validation after every material change keep the gate honest"
+  },
+  {
+   "name": "closed loop",
+   "type": "Concept",
+   "quote": "Human labels refresh golden sets and recalibrate judges in a closed loop"
+  },
+  {
+   "name": "Fiddler AI Blog",
+   "type": "Paper",
+   "quote": "How to Run Human-in-the-Loop Evaluation for Large Language Model (LLM) Apps | Fiddler AI Blog"
+  },
+  {
+   "name": "live monitoring",
+   "type": "Concept",
+   "quote": "treat human review and live monitoring as one coupled system"
+  },
+  {
+   "name": "groundedness",
+   "type": "Metric",
+   "quote": "A live metric drop, groundedness below minus 0.05 over seven days, enqueues a fresh sample"
+  },
+  {
+   "name": "rubric_id",
+   "type": "Concept",
+   "quote": "each annotation carries a rubric_id"
+  },
+  {
+   "name": "stale frozen baseline",
+   "type": "Concept",
+   "quote": "where a stale frozen baseline is positively misleading"
+  },
+  {
+   "name": "automated scoring",
+   "type": "Method",
+   "quote": "Production runs automated scoring on high-volume traffic"
+  }
+ ],
+ "relations": [
+  {
+   "source": "automated scoring",
+   "relation": "contrasts_with",
+   "target": "stratified human review",
+   "quote": "Production runs automated scoring on high-volume traffic, tens of thousands of traces per day, while humans handle stratified review",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets automated scoring against humans handling stratified review with \"while\"."
+  },
+  {
+   "source": "blinded calibration",
+   "relation": "contrasts_with",
+   "target": "stale frozen baseline",
+   "quote": "blinded calibration and re-validation after every material change keep the gate honest where a stale frozen baseline is positively misleading",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts blinded calibration with a stale frozen baseline as misleading."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}
