@@ -29469,6 +29469,59 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches.md"
+    },
+    {
+      "id": "raw-latent-undertow-how-ordinary-typos-break-probes",
+      "type": "RawArticle",
+      "label": "Latent Undertow: How Ordinary Typos Break Probes",
+      "title": "Latent Undertow: How Ordinary Typos Break Probes",
+      "url": "https://arxiv.org/html/2609.15994",
+      "hash_sha256": "32b40e97244269ae",
+      "fetched_at": "2026-12-14T14:01:27Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/latent-undertow-how-ordinary-typos-break-probes.md",
+      "created_at": "2026-12-14T14:17:57Z"
+    },
+    {
+      "id": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+      "type": "SourceNote",
+      "label": "Notes on: Latent Undertow: How Ordinary Typos Break Probes",
+      "title": "Notes on: Latent Undertow: How Ordinary Typos Break Probes",
+      "raw": "latent-undertow-how-ordinary-typos-break-probes",
+      "url": "https://arxiv.org/html/2609.15994",
+      "created_at": "2026-12-14T14:02:14Z",
+      "updated_at": "2026-12-14T14:02:14Z",
+      "path": "source-notes/notes-on-latent-undertow-how-ordinary-typos-break-probes.md"
+    },
+    {
+      "id": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+      "type": "EvergreenNote",
+      "label": "A threshold cannot recover a probe that reads the perturbation site",
+      "title": "A threshold cannot recover a probe that reads the perturbation site",
+      "slug": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+      "inputs": [
+        "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+        "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2609.15994",
+        "https://blog.kran.ai/rethreshold-probe-evasion",
+        "https://ai.satyajit.si/articles/activation-probe-monitors",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-14T14:14:24Z",
+      "updated_at": "2026-12-14T14:14:24Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site.md"
     }
   ],
   "edges": [
@@ -45818,6 +45871,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-latent-undertow-how-ordinary-typos-break-probes",
+      "target": "raw-latent-undertow-how-ordinary-typos-break-probes"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
       "target": "raw-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents"
     },
@@ -47715,6 +47773,16 @@
       "type": "SYNTHESIZES",
       "source": "a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming",
       "target": "a-least-privilege-agent-gateway-enforces-policy-outside-the-execution-path"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+      "target": "notes-on-latent-undertow-how-ordinary-typos-break-probes"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
+      "target": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
     },
     {
       "type": "SYNTHESIZES",

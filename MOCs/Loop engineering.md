@@ -271,6 +271,7 @@
 - [[step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem|Step credit and per-bucket pass^k are the same specificity problem]]
 - [[cache-continuity-not-the-trigger-decides-compaction-payoff|Cache continuity, not the trigger, decides compaction payoff]]
 - [[recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches|Recalibrating the probe threshold wins back most evasion-lost catches]]
+- [[a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site|A threshold cannot recover a probe that reads the perturbation site]]
 
 ## Open questions
 

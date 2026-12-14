@@ -62,6 +62,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-hallucination-detection-nli-self-consistency|Hallucination Detection: NLI, Self-Consistency]]
 - [[notes-on-measuring-beyond-accuracy-saturation|Measuring Beyond Accuracy Saturation]]
 - [[notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks|Secure Retrieval-Augmented Generation against Poisoning Attacks]]
+- [[notes-on-latent-undertow-how-ordinary-typos-break-probes|Latent Undertow: How Ordinary Typos Break Probes]]
 
 ## Notes
 
