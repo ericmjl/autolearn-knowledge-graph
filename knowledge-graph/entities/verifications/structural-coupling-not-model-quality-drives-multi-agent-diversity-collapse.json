@@ -1,0 +1,54 @@
+{
+ "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1023,
+ "completion_tokens": 530,
+ "reasoning_tokens": 339,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.9,
+ "completion_tokens_all": 530,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Multi-agent diversity collapse",
+   "relation": "depends_on",
+   "target": "Structural coupling",
+   "verdict": "supported",
+   "reason": "Quote says structural coupling drives the collapse."
+  },
+  {
+   "id": 1,
+   "source": "Structural coupling",
+   "relation": "contrasts_with",
+   "target": "Model quality",
+   "verdict": "supported",
+   "reason": "Quote sets structural coupling against model quality."
+  },
+  {
+   "id": 2,
+   "source": "Authority-driven dynamics",
+   "relation": "contrasts_with",
+   "target": "Junior-dominated groups",
+   "verdict": "supported",
+   "reason": "Quote contrasts authority-driven dynamics with junior-dominated groups."
+  },
+  {
+   "id": 3,
+   "source": "Mutation-fork experiments",
+   "relation": "contrasts_with",
+   "target": "Per-agent probes",
+   "verdict": "supported",
+   "reason": "Quote contrasts flat per-agent probes with collapsing mutation-fork experiments."
+  },
+  {
+   "id": 4,
+   "source": "Composite group diversity monitoring",
+   "relation": "contrasts_with",
+   "target": "Self-correction",
+   "verdict": "supported",
+   "reason": "Quote poses an either/or contrast between the two."
+  }
+ ]
+}

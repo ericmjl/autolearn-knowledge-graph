@@ -41017,6 +41017,114 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "chen": {
+   "name": "Chen",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "diversity-collapse": {
+   "name": "diversity collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-coupling": {
+   "name": "structural coupling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "collective-failure": {
+   "name": "collective failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interaction-structure": {
+   "name": "interaction structure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-insufficiency": {
+   "name": "model insufficiency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "authority-driven-dynamics": {
+   "name": "authority-driven dynamics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "junior-dominated-groups": {
+   "name": "junior-dominated groups",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-diversity": {
+   "name": "semantic diversity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "premature-convergence": {
+   "name": "premature convergence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dense-communication-topologies": {
+   "name": "dense communication topologies",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "independence-and-disagreement": {
+   "name": "independence and disagreement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-quality": {
+   "name": "Model quality",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-diversity-collapse": {
+   "name": "Multi-agent diversity collapse",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-agent-probes": {
+   "name": "Per-agent probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "composite-group-diversity-monitoring": {
+   "name": "Composite group diversity monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "governance-dial": {
+   "name": "Governance dial",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compute-efficiency-paradox": {
+   "name": "Compute efficiency paradox",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -60412,6 +60520,56 @@
    "string": 0.741,
    "cosine": 0.933,
    "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structural coupling",
+   "b": "structural lint",
+   "b_id": "structural-lint",
+   "string": 0.824,
+   "cosine": 0.747,
+   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic diversity",
+   "b": "semantic similarity",
+   "b_id": "semantic-similarity",
+   "string": 0.757,
+   "cosine": 0.826,
+   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Model quality",
+   "b": "model capability",
+   "b_id": "model-capability",
+   "string": 0.759,
+   "cosine": 0.829,
+   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Multi-agent diversity collapse",
+   "b": "diversity collapse",
+   "b_id": "diversity-collapse",
+   "string": 0.75,
+   "cosine": 0.888,
+   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Governance dial",
+   "b": "governance",
+   "b_id": "governance",
+   "string": 0.8,
+   "cosine": 0.84,
+   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

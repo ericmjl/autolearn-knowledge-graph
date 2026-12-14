@@ -23145,7 +23145,7 @@
   "type": "Concept",
   "quote": "In the LinuxArena source, an agent works directly on live, multi-service production environments.",
   "id": "linuxarena",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
@@ -23154,7 +23154,7 @@
   "type": "Concept",
   "quote": "Trusted monitors in live production settings still miss a substantial share of sabotage at realistic false-positive budgets",
   "id": "trusted-monitors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
@@ -23190,7 +23190,7 @@
   "type": "Dataset",
   "quote": "The released LaStraj dataset of human-crafted trajectories evades monitors at substantially higher rates than any model-generated attack elicited in the paper",
   "id": "lastraj",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
@@ -23199,7 +23199,7 @@
   "type": "Metric",
   "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone.",
   "id": "undetected-sabotage-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
@@ -23208,7 +23208,7 @@
   "type": "Method",
   "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone.",
   "id": "async-trajectory-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
@@ -23217,7 +23217,7 @@
   "type": "Method",
   "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone.",
   "id": "human-red-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
@@ -23226,7 +23226,7 @@
   "type": "Concept",
   "quote": "Trusted monitors in live production settings still miss a substantial share of sabotage at realistic false-positive budgets",
   "id": "false-positive-budgets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
@@ -41832,6 +41832,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "Chen",
+  "type": "Person",
+  "quote": "Chen and colleagues run a systematic empirical study of diversity across three bottom-up levels",
+  "id": "chen",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "diversity collapse",
+  "type": "Concept",
+  "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency.",
+  "id": "diversity-collapse",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "structural coupling",
+  "type": "Concept",
+  "quote": "Collapse is characterized as collective failure from structural coupling, a process where interaction inadvertently contracts agent exploration and triggers diversity collapse.",
+  "id": "structural-coupling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "collective failure",
+  "type": "Concept",
+  "quote": "Collapse is characterized as collective failure from structural coupling, a process where interaction inadvertently contracts agent exploration and triggers diversity collapse.",
+  "id": "collective-failure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "interaction structure",
+  "type": "Concept",
+  "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency.",
+  "id": "interaction-structure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "model insufficiency",
+  "type": "Concept",
+  "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency.",
+  "id": "model-insufficiency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "authority-driven dynamics",
+  "type": "Concept",
+  "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups",
+  "id": "authority-driven-dynamics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "junior-dominated groups",
+  "type": "Concept",
+  "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups",
+  "id": "junior-dominated-groups",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "semantic diversity",
+  "type": "Concept",
+  "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups",
+  "id": "semantic-diversity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "premature convergence",
+  "type": "Concept",
+  "quote": "At the system level, dense communication topologies accelerate premature convergence.",
+  "id": "premature-convergence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "dense communication topologies",
+  "type": "Concept",
+  "quote": "At the system level, dense communication topologies accelerate premature convergence.",
+  "id": "dense-communication-topologies",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+  "kind": "source-note",
+  "surface": "independence and disagreement",
+  "type": "Concept",
+  "quote": "The authors highlight the importance of preserving independence and disagreement when designing MAS for creative tasks.",
+  "id": "independence-and-disagreement",
+  "how": "new"
+ },
+ {
   "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
   "kind": "source-note",
   "surface": "METR",
@@ -53178,7 +53286,7 @@
   "type": "Method",
   "quote": "Simple sandboxing is not a viable substitute for monitoring",
   "id": "simple-sandboxing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
@@ -92608,6 +92716,114 @@
   "quote": "baseline failure-mode, baseline score, and verifier pass rate",
   "id": "verifier-pass-rate",
   "how": "alias"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Structural coupling",
+  "type": "Concept",
+  "quote": "Structural coupling is the mechanism: interaction inadvertently contracts agent exploration",
+  "id": "structural-coupling",
+  "how": "alias"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Model quality",
+  "type": "Concept",
+  "quote": "Structural coupling, not model quality, drives multi-agent diversity collapse",
+  "id": "model-quality",
+  "how": "new"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Multi-agent diversity collapse",
+  "type": "Concept",
+  "quote": "Structural coupling, not model quality, drives multi-agent diversity collapse",
+  "id": "multi-agent-diversity-collapse",
+  "how": "new"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Authority-driven dynamics",
+  "type": "Concept",
+  "quote": "authority-driven dynamics suppress semantic diversity against junior-dominated groups",
+  "id": "authority-driven-dynamics",
+  "how": "alias"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Junior-dominated groups",
+  "type": "Concept",
+  "quote": "authority-driven dynamics suppress semantic diversity against junior-dominated groups",
+  "id": "junior-dominated-groups",
+  "how": "alias"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Mutation-fork experiments",
+  "type": "Method",
+  "quote": "only mutation-fork experiments collapsed, five of six, all at turn 53",
+  "id": "mutation-fork-experiments",
+  "how": "alias"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Per-agent probes",
+  "type": "Method",
+  "quote": "per-agent probes stayed flat from turn 10 to turn 500",
+  "id": "per-agent-probes",
+  "how": "new"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Composite group diversity monitoring",
+  "type": "Method",
+  "quote": "does composite group diversity monitoring catch collapse early enough to intervene",
+  "id": "composite-group-diversity-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Self-correction",
+  "type": "Concept",
+  "quote": "or does self-correction stay above the threshold until the tail?",
+  "id": "self-correction",
+  "how": "alias"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Dense communication topologies",
+  "type": "Concept",
+  "quote": "dense communication topologies accelerate premature convergence",
+  "id": "dense-communication-topologies",
+  "how": "alias"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Governance dial",
+  "type": "Concept",
+  "quote": "A governance dial or a bigger model both miss the mechanism.",
+  "id": "governance-dial",
+  "how": "new"
+ },
+ {
+  "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+  "kind": "evergreen",
+  "surface": "Compute efficiency paradox",
+  "type": "Concept",
+  "quote": "finds a compute efficiency paradox on the model level",
+  "id": "compute-efficiency-paradox",
+  "how": "new"
  },
  {
   "note": "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal",

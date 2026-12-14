@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "20bddf7e5f288ae9",
+ "extracted_at": "2026-12-14T04:23:29-05:00",
+ "prompt_tokens": 1457,
+ "completion_tokens": 3557,
+ "reasoning_tokens": 2772,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 181.4,
+ "completion_tokens_all": 3557,
+ "entities": [
+  {
+   "name": "Chen",
+   "type": "Person",
+   "quote": "Chen and colleagues run a systematic empirical study of diversity across three bottom-up levels"
+  },
+  {
+   "name": "diversity collapse",
+   "type": "Concept",
+   "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency."
+  },
+  {
+   "name": "structural coupling",
+   "type": "Concept",
+   "quote": "Collapse is characterized as collective failure from structural coupling, a process where interaction inadvertently contracts agent exploration and triggers diversity collapse."
+  },
+  {
+   "name": "collective failure",
+   "type": "Concept",
+   "quote": "Collapse is characterized as collective failure from structural coupling, a process where interaction inadvertently contracts agent exploration and triggers diversity collapse."
+  },
+  {
+   "name": "interaction structure",
+   "type": "Concept",
+   "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency."
+  },
+  {
+   "name": "model insufficiency",
+   "type": "Concept",
+   "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency."
+  },
+  {
+   "name": "authority-driven dynamics",
+   "type": "Concept",
+   "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups"
+  },
+  {
+   "name": "junior-dominated groups",
+   "type": "Concept",
+   "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups"
+  },
+  {
+   "name": "semantic diversity",
+   "type": "Concept",
+   "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups"
+  },
+  {
+   "name": "premature convergence",
+   "type": "Concept",
+   "quote": "At the system level, dense communication topologies accelerate premature convergence."
+  },
+  {
+   "name": "dense communication topologies",
+   "type": "Concept",
+   "quote": "At the system level, dense communication topologies accelerate premature convergence."
+  },
+  {
+   "name": "independence and disagreement",
+   "type": "Concept",
+   "quote": "The authors highlight the importance of preserving independence and disagreement when designing MAS for creative tasks."
+  }
+ ],
+ "relations": [
+  {
+   "source": "interaction structure",
+   "relation": "contrasts_with",
+   "target": "model insufficiency",
+   "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts interaction structure with inherent model insufficiency."
+  },
+  {
+   "source": "authority-driven dynamics",
+   "relation": "contrasts_with",
+   "target": "junior-dominated groups",
+   "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets authority-driven dynamics against junior-dominated groups."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "structural coupling",
+   "relation": "part_of",
+   "target": "collective failure",
+   "quote": "Collapse is characterized as collective failure from structural coupling, a process where interaction inadvertently contracts agent exploration and triggers diversity collapse.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says collective failure arises from structural coupling, not that it is part of it."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 940,
+ "completion_tokens": 473,
+ "reasoning_tokens": 344,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.7,
+ "completion_tokens_all": 473,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "interaction structure",
+   "relation": "contrasts_with",
+   "target": "model insufficiency",
+   "verdict": "supported",
+   "reason": "Quote contrasts interaction structure with inherent model insufficiency."
+  },
+  {
+   "id": 1,
+   "source": "authority-driven dynamics",
+   "relation": "contrasts_with",
+   "target": "junior-dominated groups",
+   "verdict": "supported",
+   "reason": "Quote sets authority-driven dynamics against junior-dominated groups."
+  },
+  {
+   "id": 2,
+   "source": "structural coupling",
+   "relation": "part_of",
+   "target": "collective failure",
+   "verdict": "wrong_type",
+   "reason": "Quote says collective failure arises from structural coupling, not that it is part of it."
+  }
+ ]
+}

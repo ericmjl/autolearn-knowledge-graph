@@ -1,0 +1,128 @@
+{
+ "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7bfcbbc783db0b7f",
+ "extracted_at": "2026-12-14T04:23:51-05:00",
+ "prompt_tokens": 1443,
+ "completion_tokens": 4206,
+ "reasoning_tokens": 3348,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 203.7,
+ "completion_tokens_all": 4206,
+ "entities": [
+  {
+   "name": "Structural coupling",
+   "type": "Concept",
+   "quote": "Structural coupling is the mechanism: interaction inadvertently contracts agent exploration"
+  },
+  {
+   "name": "Model quality",
+   "type": "Concept",
+   "quote": "Structural coupling, not model quality, drives multi-agent diversity collapse"
+  },
+  {
+   "name": "Multi-agent diversity collapse",
+   "type": "Concept",
+   "quote": "Structural coupling, not model quality, drives multi-agent diversity collapse"
+  },
+  {
+   "name": "Authority-driven dynamics",
+   "type": "Concept",
+   "quote": "authority-driven dynamics suppress semantic diversity against junior-dominated groups"
+  },
+  {
+   "name": "Junior-dominated groups",
+   "type": "Concept",
+   "quote": "authority-driven dynamics suppress semantic diversity against junior-dominated groups"
+  },
+  {
+   "name": "Mutation-fork experiments",
+   "type": "Method",
+   "quote": "only mutation-fork experiments collapsed, five of six, all at turn 53"
+  },
+  {
+   "name": "Per-agent probes",
+   "type": "Method",
+   "quote": "per-agent probes stayed flat from turn 10 to turn 500"
+  },
+  {
+   "name": "Composite group diversity monitoring",
+   "type": "Method",
+   "quote": "does composite group diversity monitoring catch collapse early enough to intervene"
+  },
+  {
+   "name": "Self-correction",
+   "type": "Concept",
+   "quote": "or does self-correction stay above the threshold until the tail?"
+  },
+  {
+   "name": "Dense communication topologies",
+   "type": "Concept",
+   "quote": "dense communication topologies accelerate premature convergence"
+  },
+  {
+   "name": "Governance dial",
+   "type": "Concept",
+   "quote": "A governance dial or a bigger model both miss the mechanism."
+  },
+  {
+   "name": "Compute efficiency paradox",
+   "type": "Concept",
+   "quote": "finds a compute efficiency paradox on the model level"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Multi-agent diversity collapse",
+   "relation": "depends_on",
+   "target": "Structural coupling",
+   "quote": "Structural coupling, not model quality, drives multi-agent diversity collapse",
+   "verifier": "supported",
+   "verifier_reason": "Quote says structural coupling drives the collapse."
+  },
+  {
+   "source": "Structural coupling",
+   "relation": "contrasts_with",
+   "target": "Model quality",
+   "quote": "Structural coupling, not model quality, drives multi-agent diversity collapse",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets structural coupling against model quality."
+  },
+  {
+   "source": "Authority-driven dynamics",
+   "relation": "contrasts_with",
+   "target": "Junior-dominated groups",
+   "quote": "authority-driven dynamics suppress semantic diversity against junior-dominated groups",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts authority-driven dynamics with junior-dominated groups."
+  },
+  {
+   "source": "Mutation-fork experiments",
+   "relation": "contrasts_with",
+   "target": "Per-agent probes",
+   "quote": "per-agent probes stayed flat from turn 10 to turn 500, and only mutation-fork experiments collapsed, five of six, all at turn 53",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts flat per-agent probes with collapsing mutation-fork experiments."
+  },
+  {
+   "source": "Composite group diversity monitoring",
+   "relation": "contrasts_with",
+   "target": "Self-correction",
+   "quote": "does composite group diversity monitoring catch collapse early enough to intervene, or does self-correction stay above the threshold until the tail?",
+   "verifier": "supported",
+   "verifier_reason": "Quote poses an either/or contrast between the two."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
