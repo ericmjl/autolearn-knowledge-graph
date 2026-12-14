@@ -1,0 +1,232 @@
+{
+ "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "effb14fc045e1b3f",
+ "extracted_at": "2026-12-13T18:32:02-05:00",
+ "seconds": 771.1,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 10636,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Counting the Prompt the Model Actually Saw",
+   "type": "Paper",
+   "quote": "Notes on: Counting the Prompt the Model Actually Saw"
+  },
+  {
+   "name": "timetobuildbob.com",
+   "type": "Organization",
+   "quote": "Link: <https://timetobuildbob.com/blog/counting-the-prompt-the-model-actually-saw/>"
+  },
+  {
+   "name": "gptme",
+   "type": "Tool",
+   "quote": "In gptme, a context-compaction trigger counted a local text estimate of the stored conversation log while the provider counted the actual request"
+  },
+  {
+   "name": "context-compaction trigger",
+   "type": "Concept",
+   "quote": "In gptme, a context-compaction trigger counted a local text estimate of the stored conversation log while the provider counted the actual request"
+  },
+  {
+   "name": "Bob",
+   "type": "Person",
+   "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline"
+  },
+  {
+   "name": "submitted fix",
+   "type": "Method",
+   "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline"
+  },
+  {
+   "name": "provider's reported input usage",
+   "type": "Metric",
+   "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline"
+  },
+  {
+   "name": "cached tokens",
+   "type": "Concept",
+   "quote": "Cached tokens stay input context even when billing differs, and a measurement is reused only while its anchored prefix still matches."
+  },
+  {
+   "name": "compaction trigger",
+   "type": "Concept",
+   "quote": "A compaction trigger can have the right threshold and still fire too late by counting the wrong thing."
+  },
+  {
+   "name": "local estimate",
+   "type": "Concept",
+   "quote": "The local estimate of the conversation log is useful but is not the complete provider-bound request"
+  },
+  {
+   "name": "input-usage report",
+   "type": "Concept",
+   "quote": "The provider's input-usage report measures the request it processed rather than the text-only approximation."
+  },
+  {
+   "name": "anchor",
+   "type": "Concept",
+   "quote": "The response carries an anchor with three pieces"
+  },
+  {
+   "name": "summarization",
+   "type": "Method",
+   "quote": "the provider-derived baseline crosses the budget and selects summarization."
+  },
+  {
+   "name": "compaction budget",
+   "type": "Concept",
+   "quote": "totaling 1,010 input tokens against a 1,000-token compaction budget."
+  },
+  {
+   "name": "regression test",
+   "type": "Method",
+   "quote": "The regression test isolates the contract with uncached input 10 tokens"
+  },
+  {
+   "name": "input tokens",
+   "type": "Concept",
+   "quote": "totaling 1,010 input tokens against a 1,000-token compaction budget."
+  },
+  {
+   "name": "prefix",
+   "type": "Concept",
+   "quote": "The anchor covers the prefix, not the tail."
+  },
+  {
+   "name": "local text estimate",
+   "type": "Concept",
+   "quote": "The local text estimate remains the fallback for old conversations without the new metadata"
+  },
+  {
+   "name": "request-time enrichment",
+   "type": "Method",
+   "quote": "Fresh request-time enrichment can change the size"
+  },
+  {
+   "name": "CLI",
+   "type": "Tool",
+   "quote": "both CLI and server request paths attach the measurement"
+  },
+  {
+   "name": "server request paths",
+   "type": "Concept",
+   "quote": "both CLI and server request paths attach the measurement"
+  },
+  {
+   "name": "summarizer",
+   "type": "Tool",
+   "quote": "it does not prove the summarizer will fit or preserve important details"
+  },
+  {
+   "name": "cached-input trigger",
+   "type": "Concept",
+   "quote": "Regression coverage checks the cached-input trigger, tail growth, prefix edits"
+  },
+  {
+   "name": "regression coverage",
+   "type": "Method",
+   "quote": "Regression coverage checks the cached-input trigger, tail growth, prefix edits"
+  },
+  {
+   "name": "measurement",
+   "type": "Concept",
+   "quote": "both CLI and server request paths attach the measurement"
+  }
+ ],
+ "relations": [
+  {
+   "source": "context-compaction trigger",
+   "relation": "part_of",
+   "target": "gptme",
+   "quote": "In gptme, a context-compaction trigger counted a local text estimate of the stored conversation log while the provider counted the actual request",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the context-compaction trigger inside gptme."
+  },
+  {
+   "source": "submitted fix",
+   "relation": "proposed_by",
+   "target": "Bob",
+   "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the submitted fix to Bob."
+  },
+  {
+   "source": "regression test",
+   "relation": "measured_by",
+   "target": "input tokens",
+   "quote": "The regression test isolates the contract with uncached input 10 tokens, cache reads 800 tokens and cache writes 200 tokens, totaling 1,010 input tokens against a 1,000-token compaction budget.",
+   "verifier": "supported",
+   "verifier_reason": "Test isolates contract using token counts totaling 1,010 input tokens."
+  },
+  {
+   "source": "anchor",
+   "relation": "uses",
+   "target": "prefix",
+   "quote": "The anchor covers the prefix, not the tail.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the anchor covers the prefix.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CLI",
+   "relation": "uses",
+   "target": "measurement",
+   "quote": "both CLI and server request paths attach the measurement",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CLI request path attaches the measurement.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "server request paths",
+   "relation": "uses",
+   "target": "measurement",
+   "quote": "both CLI and server request paths attach the measurement",
+   "verifier": "supported",
+   "verifier_reason": "Quote says server request paths attach the measurement.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "local estimate",
+    "relation": "contrasts_with",
+    "target": "input-usage report",
+    "quote": "The local estimate of the conversation log is useful but is not the complete provider-bound request. The provider's input-usage report measures the request it processed rather than the text-only approximation."
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "input tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "submitted fix",
+   "relation": "uses",
+   "target": "provider's reported input usage",
+   "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says the fix uses provider's reported input usage.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -12122,7 +12122,9 @@
   "regression-tests": {
    "name": "regression tests",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "regression test"
+   ],
    "status": "auto"
   },
   "static-developer-controlled-api-calls": {
@@ -15626,7 +15628,9 @@
   "summarizer-agent": {
    "name": "Summarizer Agent",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "summarizer"
+   ],
    "status": "auto"
   },
   "state-machine": {
@@ -33310,7 +33314,9 @@
   "compaction_trigger": {
    "name": "compaction_trigger",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "compaction trigger"
+   ],
    "status": "auto"
   },
   "server_label": {
@@ -40230,6 +40236,120 @@
   "termination-reason-mix": {
    "name": "termination-reason mix",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gptme": {
+   "name": "gptme",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "local-text-estimate": {
+   "name": "local text estimate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-backstop": {
+   "name": "harness backstop",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "counting-the-prompt-the-model-actually-saw": {
+   "name": "Counting the Prompt the Model Actually Saw",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "timetobuildbob.com": {
+   "name": "timetobuildbob.com",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-compaction-trigger": {
+   "name": "context-compaction trigger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bob": {
+   "name": "Bob",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "submitted-fix": {
+   "name": "submitted fix",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provider-s-reported-input-usage": {
+   "name": "provider's reported input usage",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cached-tokens": {
+   "name": "cached tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "local-estimate": {
+   "name": "local estimate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "input-usage-report": {
+   "name": "input-usage report",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-budget": {
+   "name": "compaction budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "request-time-enrichment": {
+   "name": "request-time enrichment",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cli": {
+   "name": "CLI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "server-request-paths": {
+   "name": "server request paths",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cached-input-trigger": {
+   "name": "cached-input trigger",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "regression-coverage": {
+   "name": "regression coverage",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "measurement": {
+   "name": "measurement",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -59077,6 +59197,86 @@
    "string": 0.811,
    "cosine": 0.882,
    "note": "notes-on-detecting-quality-regressions",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "gptme",
+   "b": "GPT",
+   "b_id": "gpt",
+   "string": 0.75,
+   "cosine": 0.78,
+   "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "context-compaction trigger",
+   "b": "compaction_trigger",
+   "b_id": "compaction_trigger",
+   "string": 0.818,
+   "cosine": 0.918,
+   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cached tokens",
+   "b": "scoped tokens",
+   "b_id": "scoped-tokens",
+   "string": 0.75,
+   "cosine": 0.771,
+   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "local estimate",
+   "b": "local text estimate",
+   "b_id": "local-text-estimate",
+   "string": 0.848,
+   "cosine": 0.923,
+   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction budget",
+   "b": "comparison judge",
+   "b_id": "comparison-judge",
+   "string": 0.788,
+   "cosine": 0.539,
+   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CLI",
+   "b": "CI",
+   "b_id": "ci",
+   "string": 0.8,
+   "cosine": 0.753,
+   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regression coverage",
+   "b": "regression cases",
+   "b_id": "regression-cases",
+   "string": 0.765,
+   "cosine": 0.783,
+   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "measurement",
+   "b": "Measurement stack",
+   "b_id": "measurement-stack",
+   "string": 0.786,
+   "cosine": 0.874,
+   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

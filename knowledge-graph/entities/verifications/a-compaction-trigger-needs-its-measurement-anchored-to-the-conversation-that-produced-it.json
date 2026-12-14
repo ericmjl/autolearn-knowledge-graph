@@ -1,0 +1,30 @@
+{
+ "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 918,
+ "completion_tokens": 338,
+ "reasoning_tokens": 246,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.2,
+ "completion_tokens_all": 338,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "gptme",
+   "relation": "uses",
+   "target": "local text estimate",
+   "verdict": "supported",
+   "reason": "Quote says gptme trigger counted a local text estimate."
+  },
+  {
+   "id": 1,
+   "source": "compaction trigger",
+   "relation": "uses",
+   "target": "local text estimate",
+   "verdict": "co_mention",
+   "reason": "Local text estimate is counted by gptme trigger, not compaction trigger."
+  }
+ ]
+}

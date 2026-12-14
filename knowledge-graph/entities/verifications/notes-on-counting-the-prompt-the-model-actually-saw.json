@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1088,
+ "completion_tokens": 1178,
+ "reasoning_tokens": 921,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.7,
+ "completion_tokens_all": 1178,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "context-compaction trigger",
+   "relation": "part_of",
+   "target": "gptme",
+   "verdict": "supported",
+   "reason": "Quote places the context-compaction trigger inside gptme."
+  },
+  {
+   "id": 1,
+   "source": "submitted fix",
+   "relation": "uses",
+   "target": "provider's reported input usage",
+   "verdict": "supported",
+   "reason": "Quote explicitly says the fix uses provider's reported input usage."
+  },
+  {
+   "id": 2,
+   "source": "submitted fix",
+   "relation": "proposed_by",
+   "target": "Bob",
+   "verdict": "supported",
+   "reason": "Quote attributes the submitted fix to Bob."
+  },
+  {
+   "id": 3,
+   "source": "regression test",
+   "relation": "measured_by",
+   "target": "input tokens",
+   "verdict": "supported",
+   "reason": "Test isolates contract using token counts totaling 1,010 input tokens."
+  },
+  {
+   "id": 4,
+   "source": "anchor",
+   "relation": "uses",
+   "target": "prefix",
+   "verdict": "supported",
+   "reason": "Quote says the anchor covers the prefix."
+  },
+  {
+   "id": 5,
+   "source": "CLI",
+   "relation": "uses",
+   "target": "measurement",
+   "verdict": "supported",
+   "reason": "Quote says CLI request path attaches the measurement."
+  },
+  {
+   "id": 6,
+   "source": "server request paths",
+   "relation": "uses",
+   "target": "measurement",
+   "verdict": "supported",
+   "reason": "Quote says server request paths attach the measurement."
+  }
+ ]
+}

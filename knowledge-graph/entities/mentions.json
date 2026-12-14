@@ -396,6 +396,51 @@
   "how": "alias"
  },
  {
+  "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+  "kind": "evergreen",
+  "surface": "compaction trigger",
+  "type": "Concept",
+  "quote": "A compaction trigger can misfire by reusing a number that belongs to a different conversation, not by misreading its threshold.",
+  "id": "compaction_trigger",
+  "how": "auto-merge string=0.94 cos=0.96"
+ },
+ {
+  "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+  "kind": "evergreen",
+  "surface": "gptme",
+  "type": "Tool",
+  "quote": "a gptme trigger counted a local text estimate of the stored log while the provider counted the actual request",
+  "id": "gptme",
+  "how": "new"
+ },
+ {
+  "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+  "kind": "evergreen",
+  "surface": "local text estimate",
+  "type": "Concept",
+  "quote": "a gptme trigger counted a local text estimate of the stored log while the provider counted the actual request",
+  "id": "local-text-estimate",
+  "how": "new"
+ },
+ {
+  "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+  "kind": "evergreen",
+  "surface": "anchor",
+  "type": "Concept",
+  "quote": "then stamps the number with an anchor: the stored-message count, a digest of the prefix's input-relevant structure, and the provider-qualified model identity",
+  "id": "anchor",
+  "how": "alias"
+ },
+ {
+  "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
+  "kind": "evergreen",
+  "surface": "harness backstop",
+  "type": "Concept",
+  "quote": "a long window pushes the trigger into the model and leaves only a harness backstop",
+  "id": "harness-backstop",
+  "how": "new"
+ },
+ {
   "note": "a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise",
   "kind": "evergreen",
   "surface": "compiled wiki",
@@ -38511,6 +38556,231 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "Counting the Prompt the Model Actually Saw",
+  "type": "Paper",
+  "quote": "Notes on: Counting the Prompt the Model Actually Saw",
+  "id": "counting-the-prompt-the-model-actually-saw",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "timetobuildbob.com",
+  "type": "Organization",
+  "quote": "Link: <https://timetobuildbob.com/blog/counting-the-prompt-the-model-actually-saw/>",
+  "id": "timetobuildbob.com",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "gptme",
+  "type": "Tool",
+  "quote": "In gptme, a context-compaction trigger counted a local text estimate of the stored conversation log while the provider counted the actual request",
+  "id": "gptme",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "context-compaction trigger",
+  "type": "Concept",
+  "quote": "In gptme, a context-compaction trigger counted a local text estimate of the stored conversation log while the provider counted the actual request",
+  "id": "context-compaction-trigger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "Bob",
+  "type": "Person",
+  "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline",
+  "id": "bob",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "submitted fix",
+  "type": "Method",
+  "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline",
+  "id": "submitted-fix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "provider's reported input usage",
+  "type": "Metric",
+  "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline",
+  "id": "provider-s-reported-input-usage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "cached tokens",
+  "type": "Concept",
+  "quote": "Cached tokens stay input context even when billing differs, and a measurement is reused only while its anchored prefix still matches.",
+  "id": "cached-tokens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "compaction trigger",
+  "type": "Concept",
+  "quote": "A compaction trigger can have the right threshold and still fire too late by counting the wrong thing.",
+  "id": "compaction_trigger",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "local estimate",
+  "type": "Concept",
+  "quote": "The local estimate of the conversation log is useful but is not the complete provider-bound request",
+  "id": "local-estimate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "input-usage report",
+  "type": "Concept",
+  "quote": "The provider's input-usage report measures the request it processed rather than the text-only approximation.",
+  "id": "input-usage-report",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "anchor",
+  "type": "Concept",
+  "quote": "The response carries an anchor with three pieces",
+  "id": "anchor",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "summarization",
+  "type": "Method",
+  "quote": "the provider-derived baseline crosses the budget and selects summarization.",
+  "id": "summarization",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "compaction budget",
+  "type": "Concept",
+  "quote": "totaling 1,010 input tokens against a 1,000-token compaction budget.",
+  "id": "compaction-budget",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "regression test",
+  "type": "Method",
+  "quote": "The regression test isolates the contract with uncached input 10 tokens",
+  "id": "regression-tests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "input tokens",
+  "type": "Concept",
+  "quote": "totaling 1,010 input tokens against a 1,000-token compaction budget.",
+  "id": "input-tokens",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "prefix",
+  "type": "Concept",
+  "quote": "The anchor covers the prefix, not the tail.",
+  "id": "prefix",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "local text estimate",
+  "type": "Concept",
+  "quote": "The local text estimate remains the fallback for old conversations without the new metadata",
+  "id": "local-text-estimate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "request-time enrichment",
+  "type": "Method",
+  "quote": "Fresh request-time enrichment can change the size",
+  "id": "request-time-enrichment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "CLI",
+  "type": "Tool",
+  "quote": "both CLI and server request paths attach the measurement",
+  "id": "cli",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "server request paths",
+  "type": "Concept",
+  "quote": "both CLI and server request paths attach the measurement",
+  "id": "server-request-paths",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "summarizer",
+  "type": "Tool",
+  "quote": "it does not prove the summarizer will fit or preserve important details",
+  "id": "summarizer-agent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "cached-input trigger",
+  "type": "Concept",
+  "quote": "Regression coverage checks the cached-input trigger, tail growth, prefix edits",
+  "id": "cached-input-trigger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "regression coverage",
+  "type": "Method",
+  "quote": "Regression coverage checks the cached-input trigger, tail growth, prefix edits",
+  "id": "regression-coverage",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+  "kind": "source-note",
+  "surface": "measurement",
+  "type": "Concept",
+  "quote": "both CLI and server request paths attach the measurement",
+  "id": "measurement",
+  "how": "new"
+ },
+ {
   "note": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
   "kind": "source-note",
   "surface": "Cracking the Vault: How Encrypted Reasoning Leaks Through Model Siblings",
@@ -40092,7 +40362,7 @@
   "type": "Concept",
   "quote": "Notes on: Detecting Quality Regressions",
   "id": "quality-regressions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40101,7 +40371,7 @@
   "type": "Method",
   "quote": "judged evaluation cannot be the detector for production quality regressions",
   "id": "judged-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40110,7 +40380,7 @@
   "type": "Concept",
   "quote": "judged evaluation cannot be the detector for production quality regressions",
   "id": "production-quality-regressions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40128,7 +40398,7 @@
   "type": "Method",
   "quote": "layered stack: band trajectories",
   "id": "band-trajectories",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40137,7 +40407,7 @@
   "type": "Concept",
   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
   "id": "shape-of-the-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40146,7 +40416,7 @@
   "type": "Metric",
   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
   "id": "step-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40164,7 +40434,7 @@
   "type": "Metric",
   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
   "id": "retry-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40173,7 +40443,7 @@
   "type": "Metric",
   "quote": "the shape of the run (step count, tool-error rate, retry rate, termination mix)",
   "id": "termination-mix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40182,7 +40452,7 @@
   "type": "Method",
   "quote": "run a fixed canary suite on a schedule",
   "id": "fixed-canary-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40191,7 +40461,7 @@
   "type": "Method",
   "quote": "wire every alert to a rollback action",
   "id": "rollback-action",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40200,7 +40470,7 @@
   "type": "Dataset",
   "quote": "closes confirmed regressions into the offline eval set",
   "id": "offline-eval-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40209,7 +40479,7 @@
   "type": "Concept",
   "quote": "Invariants are the cheapest unambiguous quality signal.",
   "id": "invariants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40218,7 +40488,7 @@
   "type": "Concept",
   "quote": "Structured-output validation failures (flat zero under constrained decoding)",
   "id": "structured-output-validation-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40236,7 +40506,7 @@
   "type": "Concept",
   "quote": "citation grounding in the cited chunk",
   "id": "citation-grounding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40245,7 +40515,7 @@
   "type": "Concept",
   "quote": "policy-gate hit rate",
   "id": "policy-gate-hit-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40254,7 +40524,7 @@
   "type": "Concept",
   "quote": "a tool-argument distribution drift",
   "id": "tool-argument-distribution-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40263,7 +40533,7 @@
   "type": "Concept",
   "quote": "Steps per run (p50, p90, and the fraction hitting the step cap)",
   "id": "steps-per-run",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40272,7 +40542,7 @@
   "type": "Concept",
   "quote": "the fraction hitting the step cap",
   "id": "fraction-hitting-the-step-cap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40299,7 +40569,7 @@
   "type": "Method",
   "quote": "enforced in a pre-merge check that gates CI rather than monitoring",
   "id": "pre-merge-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40317,7 +40587,7 @@
   "type": "Method",
   "quote": "A canary suite on a schedule catches silent third-party changes.",
   "id": "canary-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40335,7 +40605,7 @@
   "type": "Metric",
   "quote": "Step-cap rate, per-tool error rate, and termination-reason mix",
   "id": "step-cap-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40344,7 +40614,7 @@
   "type": "Metric",
   "quote": "Step-cap rate, per-tool error rate, and termination-reason mix",
   "id": "per-tool-error-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-quality-regressions",
@@ -40353,7 +40623,7 @@
   "type": "Metric",
   "quote": "Step-cap rate, per-tool error rate, and termination-reason mix",
   "id": "termination-reason-mix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-detecting-safety-violations-across-many-agent-traces",
