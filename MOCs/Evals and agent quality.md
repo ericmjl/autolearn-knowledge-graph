@@ -498,6 +498,7 @@
 - [[recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches|Recalibrating the probe threshold wins back most evasion-lost catches]]
 - [[one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k|One shared pool of samples per case estimates pass@k and pass^k]]
 - [[provenance-attestation-proves-origin-not-that-the-build-is-safe|Provenance attestation proves origin, not that the build is safe]]
+- [[deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable|Deterministic replay of stored traces keeps unstructured dialogue auditable]]
 
 ## Open questions
 

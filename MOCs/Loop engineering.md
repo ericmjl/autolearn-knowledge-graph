@@ -139,6 +139,7 @@
 - [[notes-on-ai-engineering-evals-regression-gates-in-ci|AI Engineering Evals: Regression Gates in CI]]
 - [[notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training|DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training]]
 - [[notes-on-adaptive-stopping-for-multi-turn-llm-reasoning|Adaptive Stopping for Multi-Turn LLM Reasoning]]
+- [[notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book|The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]]]
 
 ## Notes
 
@@ -274,6 +275,7 @@
 - [[recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches|Recalibrating the probe threshold wins back most evasion-lost catches]]
 - [[a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site|A threshold cannot recover a probe that reads the perturbation site]]
 - [[per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule|Per-turn conformal error budgets turn stopping into a coverage-guaranteed rule]]
+- [[deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable|Deterministic replay of stored traces keeps unstructured dialogue auditable]]
 
 ## Open questions
 

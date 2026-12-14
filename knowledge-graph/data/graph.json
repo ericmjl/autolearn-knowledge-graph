@@ -29889,6 +29889,70 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/repeated-poisoned-passages-flip-detection-direction-across-models.md"
+    },
+    {
+      "id": "reasoning-trace",
+      "type": "Concept",
+      "label": "Reasoning Trace",
+      "created_at": "2026-12-14T22:17:02.930384Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+        "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
+        "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+        "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+        "notes-on-combatting-adversarial-distillation",
+        "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+        "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+        "stored-reasoning-traces-are-secret-bearing-artifacts"
+      ]
+    },
+    {
+      "id": "raw-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "type": "RawArticle",
+      "label": "The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]",
+      "title": "The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]",
+      "url": "https://www.freecodecamp.org/news/ai-agent-engineers-guide-60-patterns-for-building-autonomous-systems-book/",
+      "hash_sha256": "8e50ee851f559f0b",
+      "fetched_at": "2026-12-14T22:04:40Z",
+      "fetch_status": "ok",
+      "domain": "www.freecodecamp.org",
+      "path": "raw/the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book.md",
+      "created_at": "2026-12-14T22:17:02Z"
+    },
+    {
+      "id": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "type": "SourceNote",
+      "label": "Notes on: The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]",
+      "title": "Notes on: The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]",
+      "raw": "the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "url": "https://www.freecodecamp.org/news/ai-agent-engineers-guide-60-patterns-for-building-autonomous-systems-book/",
+      "created_at": "2026-12-14T22:06:45Z",
+      "updated_at": "2026-12-14T22:06:45Z",
+      "path": "source-notes/notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book.md"
+    },
+    {
+      "id": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+      "type": "EvergreenNote",
+      "label": "Deterministic replay of stored traces keeps unstructured dialogue auditable",
+      "title": "Deterministic replay of stored traces keeps unstructured dialogue auditable",
+      "slug": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+      "inputs": [
+        "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+        "unstructured-dialogue-trades-coordination-for-observability"
+      ],
+      "provenance_urls": [
+        "https://www.freecodecamp.org/news/ai-agent-engineers-guide-60-patterns-for-building-autonomous-systems-book/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/"
+      ],
+      "created_at": "2026-12-14T22:13:32Z",
+      "updated_at": "2026-12-14T22:13:32Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable.md"
     }
   ],
   "edges": [
@@ -44987,6 +45051,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-harvey-s-mcp-policy-engine",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-securing-ai-agents-lessons-from-real-world-deployment",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "grounding-cannot-defend-against-poisoned-evidence-built-like-chains",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "rag-poisoning-is-a-corpus-attack-not-a-model-failure",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-poisoned-passages-flip-detection-direction-across-models",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "repeated-poisoned-passages-flip-detection-direction-across-models",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors",
+      "target": "attack-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47175,6 +47309,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-agent-access-model",
       "target": "raw-the-agent-access-model"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "target": "raw-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book"
     },
     {
       "type": "SUMMARIZES",
@@ -50024,6 +50163,16 @@
       "target": "agentic-coding-expands-what-s-buildable-but-atrophies-skills",
       "why": "A builds on B's atrophy/supervision-paradox claim by adding concrete mechanisms, interventions, and a supervision rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+      "target": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+      "target": "unstructured-dialogue-trades-coordination-for-observability"
     },
     {
       "type": "SYNTHESIZES",
@@ -54981,71 +55130,127 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-building-harvey-s-mcp-policy-engine",
-      "target": "attack-surface",
+      "source": "notes-on-can-debugging-skills-be-validated-if-ai-training-degraded-them-first-research-question",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages",
-      "target": "context-length",
+      "source": "notes-on-combatting-adversarial-distillation",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-retrieval-augmented-generation-rag-security-cheat-sheet",
-      "target": "attack-surface",
+      "source": "notes-on-detecting-and-preventing-distillation-attacks",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-securing-ai-agents-lessons-from-real-world-deployment",
-      "target": "attack-surface",
+      "source": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "grounding-cannot-defend-against-poisoned-evidence-built-like-chains",
-      "target": "attack-surface",
+      "source": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks",
-      "target": "attack-surface",
+      "source": "notes-on-openai-s-august-fix-for-theft-of-reasoning-traces-was-quickly-bypassed",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "rag-poisoning-is-a-corpus-attack-not-a-model-failure",
-      "target": "attack-surface",
+      "source": "notes-on-stolen-thoughts-how-encrypted-reasoning-traces-leak-secrets",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "repeated-poisoned-passages-flip-detection-direction-across-models",
-      "target": "attack-surface",
+      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "repeated-poisoned-passages-flip-detection-direction-across-models",
-      "target": "context-length",
+      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "stage-mcp-agent-work-so-no-stage-holds-all-three-trifecta-factors",
-      "target": "attack-surface",
+      "source": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "chain-of-thought-monitoring-catches-hack-presence-but-training-against-it-hides-the-intent",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compaction-summaries-recycle-instructions-into-trusted-state",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "debugging-skill-survives-validation-only-through-observed-process-not-the-fix",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "delayed-safety-regression-not-the-one-shot-win-gates-promotion-of-harness-edits",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "stored-reasoning-traces-are-secret-bearing-artifacts",
+      "target": "reasoning-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "vendor-reasoning-trace-fixes-leave-the-weakness-class-open",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

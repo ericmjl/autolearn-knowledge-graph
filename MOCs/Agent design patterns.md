@@ -72,6 +72,7 @@
 - [[notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure|Diversity Collapse in Multi-Agent LLM Systems: Structural Coupling and Collective Failure in Open-Ended Idea Generation]]
 - [[notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic|Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models]]
 - [[notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents|Benchmarking Open-Ended Multi-Agent Coordination in Language Agents]]
+- [[notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book|The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]]]
 
 ## Notes
 
