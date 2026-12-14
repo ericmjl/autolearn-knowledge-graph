@@ -29057,6 +29057,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/binary-rubrics-do-not-exempt-judges-from-self-preference-bias.md"
+    },
+    {
+      "id": "cost-claims-drawn",
+      "type": "Concept",
+      "label": "Cost Claims Drawn",
+      "created_at": "2026-12-14T06:16:01.942776Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+        "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+        "notes-on-governance-decay-how-context-compaction-silently-erases-safety-constraints-in-long",
+        "notes-on-how-reward-hacking-detection-works-in-ari",
+        "notes-on-probes-in-production",
+        "notes-on-shreyansh-singh-kv-cache-compaction-and-compression-from-attention-sinks-to-learned-memory",
+        "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow",
+        "notes-on-you-don-t-need-a-frontier-model-you-need-a-verifier-ai21"
+      ]
+    },
+    {
+      "id": "raw-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "type": "RawArticle",
+      "label": "Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+      "title": "Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+      "url": "https://codex.danielvaughan.com/2026/04/10/context-compaction-showdown-coding-agents/",
+      "hash_sha256": "54dc49a4ecb52fd9",
+      "fetched_at": "2026-12-14T06:03:14Z",
+      "fetch_status": "ok",
+      "domain": "codex.danielvaughan.com",
+      "path": "raw/context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full.md",
+      "created_at": "2026-12-14T06:16:01Z"
+    },
+    {
+      "id": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "type": "SourceNote",
+      "label": "Notes on: Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+      "title": "Notes on: Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+      "raw": "context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "url": "https://codex.danielvaughan.com/2026/04/10/context-compaction-showdown-coding-agents/",
+      "created_at": "2026-12-14T06:04:25Z",
+      "updated_at": "2026-12-14T06:04:25Z",
+      "path": "source-notes/notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full.md"
+    },
+    {
+      "id": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "type": "EvergreenNote",
+      "label": "Cache continuity, not the trigger, decides compaction payoff",
+      "title": "Cache continuity, not the trigger, decides compaction payoff",
+      "slug": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "inputs": [
+        "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+        "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide"
+      ],
+      "provenance_urls": [
+        "https://codex.danielvaughan.com/2026/04/10/context-compaction-showdown-coding-agents/",
+        "https://langwatch.ai/research/finding-the-optimal-context-window",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-14T06:12:50Z",
+      "updated_at": "2026-12-14T06:12:50Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cache-continuity-not-the-trigger-decides-compaction-payoff.md"
     }
   ],
   "edges": [
@@ -44587,6 +44654,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "raw-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
       "target": "raw-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook"
     },
@@ -47887,6 +47959,16 @@
       "target": "task-properties-not-agent-count-decide-when-multi-agent-complexity-pays",
       "why": "A builds on B's task-property/baseline-strength boundary and adds scaffold accounting, equal-compute baselines, and an audit protocol.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "target": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "target": "set-the-compaction-threshold-by-task-type-and-preserve-a-verbatim-tail-rather-than-a-wide"
     },
     {
       "type": "SYNTHESIZES",
@@ -53697,6 +53779,69 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "context-compaction",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "full-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "target": "coding-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

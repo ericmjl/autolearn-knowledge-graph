@@ -57,6 +57,7 @@
 - [[notes-on-ctxagent-self-controlled-context-management-of-llm-agents|CTXAgent Self-Controlled Context Management of LLM Agents]]
 - [[notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz|A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz]]
 - [[notes-on-counting-the-prompt-the-model-actually-saw|Counting the Prompt the Model Actually Saw]]
+- [[notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full|Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows]]
 
 ## Notes
 
