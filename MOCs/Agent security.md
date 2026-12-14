@@ -90,6 +90,7 @@
 - [[notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments|LinuxArena: A Control Setting for AI Agents in Live Production Software Environments]]
 - [[notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs|Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change]]
 - [[notes-on-latent-undertow-how-ordinary-typos-break-probes|Latent Undertow: How Ordinary Typos Break Probes]]
+- [[notes-on-5-21-an-agent-transcript-is-not-a-log|§5.21 An Agent Transcript Is Not a Log]]
 
 ## Notes
 
@@ -177,6 +178,7 @@
 - [[action-layer-monitoring-and-human-gates-close-the-trifecta-circuit|Action-layer monitoring and human gates close the trifecta circuit]]
 - [[live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors|Live control settings quantify the undetected-sabotage gap of trusted monitors]]
 - [[a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site|A threshold cannot recover a probe that reads the perturbation site]]
+- [[record-actions-at-dispatch-not-at-narration|Record actions at dispatch, not at narration]]
 
 ## Open questions
 
