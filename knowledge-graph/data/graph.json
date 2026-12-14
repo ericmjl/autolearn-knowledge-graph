@@ -29681,6 +29681,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/record-actions-at-dispatch-not-at-narration.md"
+    },
+    {
+      "id": "raw-adaptive-stopping-for-multi-turn-llm-reasoning",
+      "type": "RawArticle",
+      "label": "Adaptive Stopping for Multi-Turn LLM Reasoning",
+      "title": "Adaptive Stopping for Multi-Turn LLM Reasoning",
+      "url": "https://arxiv.org/html/2604.01413",
+      "hash_sha256": "96fc243630726fcd",
+      "fetched_at": "2026-12-14T18:01:47Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/adaptive-stopping-for-multi-turn-llm-reasoning.md",
+      "created_at": "2026-12-14T18:14:12Z"
+    },
+    {
+      "id": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+      "type": "SourceNote",
+      "label": "Notes on: Adaptive Stopping for Multi-Turn LLM Reasoning",
+      "title": "Notes on: Adaptive Stopping for Multi-Turn LLM Reasoning",
+      "raw": "adaptive-stopping-for-multi-turn-llm-reasoning",
+      "url": "https://arxiv.org/html/2604.01413",
+      "created_at": "2026-12-14T18:02:20Z",
+      "updated_at": "2026-12-14T18:02:20Z",
+      "path": "source-notes/notes-on-adaptive-stopping-for-multi-turn-llm-reasoning.md"
+    },
+    {
+      "id": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+      "type": "EvergreenNote",
+      "label": "Per-turn conformal error budgets turn stopping into a coverage-guaranteed rule",
+      "title": "Per-turn conformal error budgets turn stopping into a coverage-guaranteed rule",
+      "slug": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+      "inputs": [
+        "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+        "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops",
+        "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.01413",
+        "https://arxiv.org/html/2606.13814",
+        "https://arxiv.org/html/2503.03586",
+        "https://arxiv.org/abs/2210.03629",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-14T18:10:42Z",
+      "updated_at": "2026-12-14T18:10:42Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule.md"
     }
   ],
   "edges": [
@@ -44758,6 +44807,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-5-21-an-agent-transcript-is-not-a-log",
+      "target": "agent-cannot",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44816,6 +44872,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study",
       "target": "raw-adapting-insider-risk-mitigations-for-agentic-misalignment-an-empirical-study"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
+      "target": "raw-adaptive-stopping-for-multi-turn-llm-reasoning"
     },
     {
       "type": "SUMMARIZES",
@@ -52116,6 +52177,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+      "target": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+      "target": "answer-stability-plus-a-calibrated-margin-stops-wasteful-retrieval-loops"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+      "target": "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "pin-anchor-migrate-and-re-check-the-llm-judge-as-a-versioned-dependency",
       "target": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
     },
@@ -54684,13 +54760,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-5-21-an-agent-transcript-is-not-a-log",
-      "target": "agent-cannot",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

@@ -138,6 +138,7 @@
 - [[notes-on-agentic-coding-in-the-wild-what-13-5-million-production-sessions-reveal-about-your-codex|Agentic Coding in the Wild: What 13.5 Million Production Sessions Reveal About Your Codex CLI Session Strategy]]
 - [[notes-on-ai-engineering-evals-regression-gates-in-ci|AI Engineering Evals: Regression Gates in CI]]
 - [[notes-on-draco-fine-grained-credit-assignment-with-dynamic-rubrics-for-long-horizon-agent-training|DRACO: Fine-Grained Credit Assignment with Dynamic Rubrics for Long-Horizon Agent Training]]
+- [[notes-on-adaptive-stopping-for-multi-turn-llm-reasoning|Adaptive Stopping for Multi-Turn LLM Reasoning]]
 
 ## Notes
 
@@ -272,6 +273,7 @@
 - [[cache-continuity-not-the-trigger-decides-compaction-payoff|Cache continuity, not the trigger, decides compaction payoff]]
 - [[recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches|Recalibrating the probe threshold wins back most evasion-lost catches]]
 - [[a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site|A threshold cannot recover a probe that reads the perturbation site]]
+- [[per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule|Per-turn conformal error budgets turn stopping into a coverage-guaranteed rule]]
 
 ## Open questions
 
