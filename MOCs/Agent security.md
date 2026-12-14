@@ -87,6 +87,7 @@
 - [[notes-on-classifier-context-rot-monitor-performance-degrades-with-context-length|Classifier Context Rot: Monitor Performance Degrades with Context Length]]
 - [[notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges|Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges]]
 - [[notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for|Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For]]
+- [[notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments|LinuxArena: A Control Setting for AI Agents in Live Production Software Environments]]
 
 ## Notes
 
@@ -172,6 +173,7 @@
 - [[artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare|Artifact checks catch covert sabotage; prevention channels keep sabotage rare]]
 - [[a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming|A static-catalog least-privilege gateway waits on the registry that is coming]]
 - [[action-layer-monitoring-and-human-gates-close-the-trifecta-circuit|Action-layer monitoring and human gates close the trifecta circuit]]
+- [[live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors|Live control settings quantify the undetected-sabotage gap of trusted monitors]]
 
 ## Open questions
 

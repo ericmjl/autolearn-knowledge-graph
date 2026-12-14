@@ -29173,6 +29173,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist.md"
+    },
+    {
+      "id": "raw-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+      "type": "RawArticle",
+      "label": "LinuxArena: A Control Setting for AI Agents in Live Production Software Environments",
+      "title": "LinuxArena: A Control Setting for AI Agents in Live Production Software Environments",
+      "url": "https://arxiv.org/html/2604.15384v1",
+      "hash_sha256": "3845d9e4923789fe",
+      "fetched_at": "2026-12-14T08:02:15Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments.md",
+      "created_at": "2026-12-14T08:15:58Z"
+    },
+    {
+      "id": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+      "type": "SourceNote",
+      "label": "Notes on: LinuxArena: A Control Setting for AI Agents in Live Production Software Environments",
+      "title": "Notes on: LinuxArena: A Control Setting for AI Agents in Live Production Software Environments",
+      "raw": "linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+      "url": "https://arxiv.org/html/2604.15384v1",
+      "created_at": "2026-12-14T08:03:25Z",
+      "updated_at": "2026-12-14T08:03:25Z",
+      "path": "source-notes/notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments.md"
+    },
+    {
+      "id": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+      "type": "EvergreenNote",
+      "label": "Live control settings quantify the undetected-sabotage gap of trusted monitors",
+      "title": "Live control settings quantify the undetected-sabotage gap of trusted monitors",
+      "slug": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+      "inputs": [
+        "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+        "trajectory-level-evals-expose-the-misalignment-task-success-hides"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2604.15384v1",
+        "https://arxiv.org/html/2512.20798v1",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://openai.com/index/how-we-monitor-internal-coding-agents-misalignment/"
+      ],
+      "created_at": "2026-12-14T08:12:31Z",
+      "updated_at": "2026-12-14T08:12:31Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors.md"
     }
   ],
   "edges": [
@@ -45421,6 +45470,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+      "target": "raw-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents",
       "target": "raw-llamafirewall-an-open-source-guardrail-system-for-building-secure-ai-agents"
     },
@@ -50726,6 +50780,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+      "target": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+      "target": "trajectory-level-evals-expose-the-misalignment-task-success-hides"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
       "target": "notes-on-securing-our-frontier-model-training-environment"
     },
@@ -53906,6 +53970,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+      "target": "exfiltration",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
