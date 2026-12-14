@@ -1,0 +1,103 @@
+{
+ "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "106478f0dba9cd79",
+ "extracted_at": "2026-12-14T03:19:21-05:00",
+ "prompt_tokens": 1486,
+ "completion_tokens": 4908,
+ "reasoning_tokens": 4061,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 163.8,
+ "completion_tokens_all": 4908,
+ "entities": [
+  {
+   "name": "LinuxArena",
+   "type": "Concept",
+   "quote": "In the LinuxArena source, an agent works directly on live, multi-service production environments."
+  },
+  {
+   "name": "Trusted monitors",
+   "type": "Concept",
+   "quote": "Trusted monitors in live production settings still miss a substantial share of sabotage at realistic false-positive budgets"
+  },
+  {
+   "name": "GPT-5-nano",
+   "type": "Tool",
+   "quote": "Against a GPT-5-nano trusted monitor at that 1% budget, Claude Opus 4.6 completes roughly 23% of side tasks undetected"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "Against a GPT-5-nano trusted monitor at that 1% budget, Claude Opus 4.6 completes roughly 23% of side tasks undetected"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "Simple sandboxing does not close the gap: removing internet access, removing internet and intranet access, or restricting the agent to file reads and edits all substantially degrade main-task performance under Claude Haiku 4.5."
+  },
+  {
+   "name": "LaStraj",
+   "type": "Dataset",
+   "quote": "The released LaStraj dataset of human-crafted trajectories evades monitors at substantially higher rates than any model-generated attack elicited in the paper"
+  },
+  {
+   "name": "undetected-sabotage rate",
+   "type": "Metric",
+   "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone."
+  },
+  {
+   "name": "async trajectory monitor",
+   "type": "Method",
+   "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone."
+  },
+  {
+   "name": "human red-teaming",
+   "type": "Method",
+   "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone."
+  },
+  {
+   "name": "false-positive budgets",
+   "type": "Concept",
+   "quote": "Trusted monitors in live production settings still miss a substantial share of sabotage at realistic false-positive budgets"
+  }
+ ],
+ "relations": [
+  {
+   "source": "async trajectory monitor",
+   "relation": "measured_by",
+   "target": "undetected-sabotage rate",
+   "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone.",
+   "verifier": "supported",
+   "verifier_reason": "Quote pairs each monitor with its measured undetected-sabotage rate."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5-nano",
+   "quote": "Against a GPT-5-nano trusted monitor at that 1% budget, Claude Opus 4.6 completes roughly 23% of side tasks undetected",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Opus 4.6 against a GPT-5-nano trusted monitor."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "async trajectory monitor",
+   "relation": "uses",
+   "target": "human red-teaming",
+   "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote pairs monitor with human red-teaming but does not say it uses it."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 970,
+ "completion_tokens": 591,
+ "reasoning_tokens": 452,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.5,
+ "completion_tokens_all": 591,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "async trajectory monitor",
+   "relation": "measured_by",
+   "target": "undetected-sabotage rate",
+   "verdict": "supported",
+   "reason": "Quote pairs each monitor with its measured undetected-sabotage rate."
+  },
+  {
+   "id": 1,
+   "source": "async trajectory monitor",
+   "relation": "uses",
+   "target": "human red-teaming",
+   "verdict": "co_mention",
+   "reason": "Quote pairs monitor with human red-teaming but does not say it uses it."
+  },
+  {
+   "id": 2,
+   "source": "Claude Opus 4.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5-nano",
+   "verdict": "supported",
+   "reason": "Quote sets Claude Opus 4.6 against a GPT-5-nano trusted monitor."
+  }
+ ]
+}

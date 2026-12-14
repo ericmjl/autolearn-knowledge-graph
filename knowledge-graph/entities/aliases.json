@@ -19200,7 +19200,8 @@
    "type": "Tool",
    "aliases": [
     "gpt-5.4-nano",
-    "GPT-5.4-nano"
+    "GPT-5.4-nano",
+    "GPT-5-nano"
    ],
    "status": "auto"
   },
@@ -40968,6 +40969,54 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "linuxarena": {
+   "name": "LinuxArena",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trusted-monitors": {
+   "name": "Trusted monitors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lastraj": {
+   "name": "LaStraj",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "undetected-sabotage-rate": {
+   "name": "undetected-sabotage rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "async-trajectory-monitor": {
+   "name": "async trajectory monitor",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-red-teaming": {
+   "name": "human red-teaming",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-positive-budgets": {
+   "name": "false-positive budgets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "simple-sandboxing": {
+   "name": "Simple sandboxing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -60313,6 +60362,56 @@
    "string": 0.769,
    "cosine": 0.759,
    "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Trusted monitors",
+   "b": "runtime monitor",
+   "b_id": "runtime-monitor",
+   "string": 0.8,
+   "cosine": 0.744,
+   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "async trajectory monitor",
+   "b": "trajectory-monitoring",
+   "b_id": "trajectory-monitoring",
+   "string": 0.8,
+   "cosine": 0.815,
+   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human red-teaming",
+   "b": "red-teaming",
+   "b_id": "red-teaming",
+   "string": 0.786,
+   "cosine": 0.936,
+   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false-positive budgets",
+   "b": "false positives",
+   "b_id": "false-positives",
+   "string": 0.8,
+   "cosine": 0.834,
+   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Simple sandboxing",
+   "b": "sandboxing",
+   "b_id": "sandboxing",
+   "string": 0.741,
+   "cosine": 0.933,
+   "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

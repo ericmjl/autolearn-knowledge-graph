@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 969,
+ "completion_tokens": 753,
+ "reasoning_tokens": 621,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.2,
+ "completion_tokens_all": 753,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Simple sandboxing",
+   "relation": "contrasts_with",
+   "target": "monitoring",
+   "verdict": "supported",
+   "reason": "Quote explicitly says sandboxing is not a substitute for monitoring."
+  },
+  {
+   "id": 1,
+   "source": "Claude Opus 4.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5-nano",
+   "verdict": "supported",
+   "reason": "Quote sets Claude Opus 4.6 against a GPT-5-nano trusted monitor."
+  },
+  {
+   "id": 2,
+   "source": "LaStraj",
+   "relation": "contrasts_with",
+   "target": "frontier models",
+   "verdict": "supported",
+   "reason": "Quote compares LaStraj evasion rates against attacks from frontier models."
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bb05b5008d7f33f9",
+ "extracted_at": "2026-12-14T03:22:04-05:00",
+ "prompt_tokens": 1608,
+ "completion_tokens": 3412,
+ "reasoning_tokens": 2804,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 323.3,
+ "completion_tokens_all": 15412,
+ "entities": [
+  {
+   "name": "LinuxArena",
+   "type": "Paper",
+   "quote": "LinuxArena is a control setting with 20 live multi-service production environments"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "substantially reduces main task performance under Claude Haiku 4.5"
+  },
+  {
+   "name": "Claude Opus 4.6",
+   "type": "Tool",
+   "quote": "Claude Opus 4.6 achieves roughly a 23% undetected sabotage success rate"
+  },
+  {
+   "name": "GPT-5-nano",
+   "type": "Tool",
+   "quote": "Against a GPT-5-nano trusted monitor at a 1% step-wise FPR"
+  },
+  {
+   "name": "LaStraj",
+   "type": "Dataset",
+   "quote": "The released LaStraj dataset of human red-teamer attack trajectories"
+  },
+  {
+   "name": "Simple sandboxing",
+   "type": "Method",
+   "quote": "Simple sandboxing is not a viable substitute for monitoring"
+  },
+  {
+   "name": "monitoring",
+   "type": "Concept",
+   "quote": "Simple sandboxing is not a viable substitute for monitoring"
+  },
+  {
+   "name": "frontier models",
+   "type": "Tool",
+   "quote": "evades monitors at substantially higher rates than the best attacks elicited from frontier models"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Simple sandboxing",
+   "relation": "contrasts_with",
+   "target": "monitoring",
+   "quote": "Simple sandboxing is not a viable substitute for monitoring.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says sandboxing is not a substitute for monitoring."
+  },
+  {
+   "source": "Claude Opus 4.6",
+   "relation": "contrasts_with",
+   "target": "GPT-5-nano",
+   "quote": "Against a GPT-5-nano trusted monitor at a 1% step-wise FPR, Claude Opus 4.6 achieves roughly a 23% undetected sabotage success rate",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Opus 4.6 against a GPT-5-nano trusted monitor."
+  },
+  {
+   "source": "LaStraj",
+   "relation": "contrasts_with",
+   "target": "frontier models",
+   "quote": "The released LaStraj dataset of human red-teamer attack trajectories evades monitors at substantially higher rates than the best attacks elicited from frontier models",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares LaStraj evasion rates against attacks from frontier models."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

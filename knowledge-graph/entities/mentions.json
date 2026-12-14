@@ -22587,7 +22587,7 @@
   "type": "Concept",
   "quote": "Judge validation is a per-policy oracle event, not a change-event checklist.",
   "id": "change-event-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
@@ -22596,7 +22596,7 @@
   "type": "Concept",
   "quote": "the authors of Shankar et al. (2024) call this co-evolution criteria drift",
   "id": "co-evolution-criteria-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
@@ -22605,7 +22605,7 @@
   "type": "Paper",
   "quote": "the authors of Shankar et al. (2024) call this co-evolution criteria drift",
   "id": "shankar-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
@@ -22614,7 +22614,7 @@
   "type": "Method",
   "quote": "The transport test asks whether E[Y - f(S)] sits at zero on 50-200 freshly labeled outputs of the new policy",
   "id": "transport-test",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
@@ -22623,7 +22623,7 @@
   "type": "Metric",
   "quote": "The transport test asks whether E[Y - f(S)] sits at zero on 50-200 freshly labeled outputs of the new policy",
   "id": "e-y---f",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
@@ -22632,7 +22632,7 @@
   "type": "Method",
   "quote": "Label budgeting follows m ~ (2.8 sigma / delta)^2 oracle labels to detect a bias of delta at 80% power",
   "id": "label-budgeting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
@@ -22641,7 +22641,7 @@
   "type": "Metric",
   "quote": "Label budgeting follows m ~ (2.8 sigma / delta)^2 oracle labels to detect a bias of delta at 80% power",
   "id": "80-power",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "judges-need-recalibration-when-their-model-prompt-or-product-changes",
@@ -23137,6 +23137,96 @@
   "quote": "traffic from 81.7 to 8.1 KiB/action",
   "id": "traffic",
   "how": "alias"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "LinuxArena",
+  "type": "Concept",
+  "quote": "In the LinuxArena source, an agent works directly on live, multi-service production environments.",
+  "id": "linuxarena",
+  "how": "new"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "Trusted monitors",
+  "type": "Concept",
+  "quote": "Trusted monitors in live production settings still miss a substantial share of sabotage at realistic false-positive budgets",
+  "id": "trusted-monitors",
+  "how": "new"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "GPT-5-nano",
+  "type": "Tool",
+  "quote": "Against a GPT-5-nano trusted monitor at that 1% budget, Claude Opus 4.6 completes roughly 23% of side tasks undetected",
+  "id": "gpt-5-nano",
+  "how": "alias"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "Against a GPT-5-nano trusted monitor at that 1% budget, Claude Opus 4.6 completes roughly 23% of side tasks undetected",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "Simple sandboxing does not close the gap: removing internet access, removing internet and intranet access, or restricting the agent to file reads and edits all substantially degrade main-task performance under Claude Haiku 4.5.",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "LaStraj",
+  "type": "Dataset",
+  "quote": "The released LaStraj dataset of human-crafted trajectories evades monitors at substantially higher rates than any model-generated attack elicited in the paper",
+  "id": "lastraj",
+  "how": "new"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "undetected-sabotage rate",
+  "type": "Metric",
+  "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone.",
+  "id": "undetected-sabotage-rate",
+  "how": "new"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "async trajectory monitor",
+  "type": "Method",
+  "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone.",
+  "id": "async-trajectory-monitor",
+  "how": "new"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "human red-teaming",
+  "type": "Method",
+  "quote": "Pair every async trajectory monitor with its measured undetected-sabotage rate and human red-teaming, never with detection alone.",
+  "id": "human-red-teaming",
+  "how": "new"
+ },
+ {
+  "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
+  "kind": "evergreen",
+  "surface": "false-positive budgets",
+  "type": "Concept",
+  "quote": "Trusted monitors in live production settings still miss a substantial share of sabotage at realistic false-positive budgets",
+  "id": "false-positive-budgets",
+  "how": "new"
  },
  {
   "note": "live-internet-evals-need-perimeters-and-an-offline-world-not-just-a-sandbox",
@@ -47580,7 +47670,7 @@
   "type": "Paper",
   "quote": "Notes on: High Agreement, Wrong Decisions | CIMO Labs",
   "id": "high-agreement-wrong-decisions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47589,7 +47679,7 @@
   "type": "Organization",
   "quote": "High Agreement, Wrong Decisions | CIMO Labs",
   "id": "cimo-labs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47598,7 +47688,7 @@
   "type": "Concept",
   "quote": "judge development and judge validation are two different steps that teams collapse into one",
   "id": "judge-development",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47652,7 +47742,7 @@
   "type": "Concept",
   "quote": "Agreement proves ranking, not level calibration",
   "id": "level-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47661,7 +47751,7 @@
   "type": "Method",
   "quote": "The fix is a three-step protocol: split human labels between development and validation",
   "id": "three-step-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47679,7 +47769,7 @@
   "type": "Method",
   "quote": "bootstrap confidence intervals with refits of the calibration function",
   "id": "bootstrap-confidence-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47688,7 +47778,7 @@
   "type": "Concept",
   "quote": "bootstrap confidence intervals with refits of the calibration function",
   "id": "calibration-function",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47706,7 +47796,7 @@
   "type": "Concept",
   "quote": "Agreement metrics prove ranking, not calibration.",
   "id": "agreement-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47724,7 +47814,7 @@
   "type": "Method",
   "quote": "Calibration-aware CIs achieve nominal ~95% coverage",
   "id": "calibration-aware-cis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47733,7 +47823,7 @@
   "type": "Method",
   "quote": "Naive confidence intervals miss calibration uncertainty: at 5% oracle coverage, calibration variance accounts for over 50% of total variance.",
   "id": "naive-confidence-intervals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47751,7 +47841,7 @@
   "type": "Concept",
   "quote": "the adversarial 'Unhelpful' policy failed with delta equals -0.31, p < 0.001.",
   "id": "unhelpful-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47760,7 +47850,7 @@
   "type": "Concept",
   "quote": "Well-behaved policies pass with residuals at zero; the adversarial 'Unhelpful' policy failed with delta equals -0.31, p < 0.001.",
   "id": "well-behaved-policies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47769,7 +47859,7 @@
   "type": "Concept",
   "quote": "The label budget has a principled stopping rule.",
   "id": "label-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -47787,7 +47877,7 @@
   "type": "Metric",
   "quote": "at 80% power",
   "id": "power",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
@@ -53034,6 +53124,78 @@
   "type": "Concept",
   "quote": "The graph replaces hand-reconstruction with a traversable audit path.",
   "id": "hand-reconstruction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+  "kind": "source-note",
+  "surface": "LinuxArena",
+  "type": "Paper",
+  "quote": "LinuxArena is a control setting with 20 live multi-service production environments",
+  "id": "linuxarena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+  "kind": "source-note",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "substantially reduces main task performance under Claude Haiku 4.5",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.6",
+  "type": "Tool",
+  "quote": "Claude Opus 4.6 achieves roughly a 23% undetected sabotage success rate",
+  "id": "claude-opus-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+  "kind": "source-note",
+  "surface": "GPT-5-nano",
+  "type": "Tool",
+  "quote": "Against a GPT-5-nano trusted monitor at a 1% step-wise FPR",
+  "id": "gpt-5-nano",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+  "kind": "source-note",
+  "surface": "LaStraj",
+  "type": "Dataset",
+  "quote": "The released LaStraj dataset of human red-teamer attack trajectories",
+  "id": "lastraj",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+  "kind": "source-note",
+  "surface": "Simple sandboxing",
+  "type": "Method",
+  "quote": "Simple sandboxing is not a viable substitute for monitoring",
+  "id": "simple-sandboxing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+  "kind": "source-note",
+  "surface": "monitoring",
+  "type": "Concept",
+  "quote": "Simple sandboxing is not a viable substitute for monitoring",
+  "id": "monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments",
+  "kind": "source-note",
+  "surface": "frontier models",
+  "type": "Tool",
+  "quote": "evades monitors at substantially higher rates than the best attacks elicited from frontier models",
+  "id": "frontier-models",
   "how": "alias"
  },
  {
