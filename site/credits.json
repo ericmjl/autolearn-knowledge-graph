@@ -713,6 +713,13 @@
   "publication": "DEV Community",
   "date": "2026-06-04"
  },
+ "can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm": {
+  "title": "Can AI systems detect when they've genuinely reached agreement? · synthesis note from LLM research papers",
+  "url": "https://inquiringlines.com/notes/dedicated-agreement-detection-agents-in-multi-agent-systems-improve-debate-effic/",
+  "authors": "Adrian Chan",
+  "publication": "Inquiring Lines",
+  "date": "2026-02-22"
+ },
  "can-compaction-summaries-be-trusted": {
   "title": "Can compaction summaries be trusted?",
   "url": "https://deepthinkingai.org/compaction-summary-injection/",
