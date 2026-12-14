@@ -1,0 +1,289 @@
+{
+ "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "b2fc0d8e6631e7f8",
+ "extracted_at": "2026-12-14T02:30:50-05:00",
+ "seconds": 974.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 26355,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "High Agreement, Wrong Decisions",
+   "type": "Paper",
+   "quote": "Notes on: High Agreement, Wrong Decisions | CIMO Labs"
+  },
+  {
+   "name": "CIMO Labs",
+   "type": "Organization",
+   "quote": "High Agreement, Wrong Decisions | CIMO Labs"
+  },
+  {
+   "name": "judge development",
+   "type": "Concept",
+   "quote": "judge development and judge validation are two different steps that teams collapse into one"
+  },
+  {
+   "name": "judge validation",
+   "type": "Concept",
+   "quote": "judge development and judge validation are two different steps that teams collapse into one"
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "Prompt iteration on a golden set is legitimate"
+  },
+  {
+   "name": "prompt iteration",
+   "type": "Method",
+   "quote": "Prompt iteration on a golden set is legitimate"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Cohen's kappa and Spearman rho do not prove that 0.8 means 80% human quality"
+  },
+  {
+   "name": "Spearman rho",
+   "type": "Metric",
+   "quote": "Cohen's kappa and Spearman rho do not prove that 0.8 means 80% human quality"
+  },
+  {
+   "name": "level calibration",
+   "type": "Concept",
+   "quote": "Agreement proves ranking, not level calibration"
+  },
+  {
+   "name": "three-step protocol",
+   "type": "Method",
+   "quote": "The fix is a three-step protocol: split human labels between development and validation"
+  },
+  {
+   "name": "transport test",
+   "type": "Method",
+   "quote": "run a transport test with 50-200 oracle labels per new policy"
+  },
+  {
+   "name": "bootstrap confidence intervals",
+   "type": "Method",
+   "quote": "bootstrap confidence intervals with refits of the calibration function"
+  },
+  {
+   "name": "calibration function",
+   "type": "Concept",
+   "quote": "bootstrap confidence intervals with refits of the calibration function"
+  },
+  {
+   "name": "oracle labels",
+   "type": "Dataset",
+   "quote": "run a transport test with 50-200 oracle labels per new policy"
+  },
+  {
+   "name": "Agreement metrics",
+   "type": "Concept",
+   "quote": "Agreement metrics prove ranking, not calibration."
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "Agreement metrics prove ranking, not calibration."
+  },
+  {
+   "name": "Calibration-aware CIs",
+   "type": "Method",
+   "quote": "Calibration-aware CIs achieve nominal ~95% coverage"
+  },
+  {
+   "name": "Naive confidence intervals",
+   "type": "Method",
+   "quote": "Naive confidence intervals miss calibration uncertainty: at 5% oracle coverage, calibration variance accounts for over 50% of total variance."
+  },
+  {
+   "name": "Chatbot Arena",
+   "type": "Dataset",
+   "quote": "the uncalibrated approach achieved 0% coverage for oracle policy values in the Chatbot Arena benchmark."
+  },
+  {
+   "name": "'Unhelpful' policy",
+   "type": "Concept",
+   "quote": "the adversarial 'Unhelpful' policy failed with delta equals -0.31, p < 0.001."
+  },
+  {
+   "name": "Well-behaved policies",
+   "type": "Concept",
+   "quote": "Well-behaved policies pass with residuals at zero; the adversarial 'Unhelpful' policy failed with delta equals -0.31, p < 0.001."
+  },
+  {
+   "name": "label budget",
+   "type": "Concept",
+   "quote": "The label budget has a principled stopping rule."
+  },
+  {
+   "name": "bias",
+   "type": "Concept",
+   "quote": "to detect a bias of delta at 80% power"
+  },
+  {
+   "name": "power",
+   "type": "Metric",
+   "quote": "at 80% power"
+  },
+  {
+   "name": "alpha",
+   "type": "Metric",
+   "quote": "two-sided alpha = 0.05"
+  }
+ ],
+ "relations": [
+  {
+   "source": "judge development",
+   "relation": "contrasts_with",
+   "target": "judge validation",
+   "quote": "judge development and judge validation are two different steps that teams collapse into one",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly distinguishes judge development and judge validation as different steps."
+  },
+  {
+   "source": "prompt iteration",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "Prompt iteration on a golden set is legitimate",
+   "verifier": "supported",
+   "verifier_reason": "Prompt iteration is explicitly done on a golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "transport test",
+   "relation": "part_of",
+   "target": "three-step protocol",
+   "quote": "The fix is a three-step protocol: split human labels between development and validation, run a transport test with 50-200 oracle labels per new policy",
+   "verifier": "supported",
+   "verifier_reason": "Transport test is one step in the three-step protocol."
+  },
+  {
+   "source": "bootstrap confidence intervals",
+   "relation": "uses",
+   "target": "calibration function",
+   "quote": "bootstrap confidence intervals with refits of the calibration function",
+   "verifier": "supported",
+   "verifier_reason": "Bootstrap confidence intervals use refits of the calibration function.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "transport test",
+   "relation": "uses",
+   "target": "oracle labels",
+   "quote": "run a transport test with 50-200 oracle labels per new policy",
+   "verifier": "supported",
+   "verifier_reason": "Transport test is run with oracle labels.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "level calibration",
+   "quote": "Agreement proves ranking, not level calibration: a judge that perfectly orders responses can still assign wrong means, so Cohen's kappa and Spearman rho do not prove that 0.8 means 80% human quality",
+   "verifier": "supported",
+   "verifier_reason": "Cohen's kappa is set against level calibration as not proving it."
+  },
+  {
+   "source": "Agreement metrics",
+   "relation": "contrasts_with",
+   "target": "calibration",
+   "quote": "Agreement metrics prove ranking, not calibration.",
+   "verifier": "supported",
+   "verifier_reason": "Agreement metrics are explicitly contrasted with calibration."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "calibration",
+   "quote": "Cohen's kappa measures category agreement, not level calibration either.",
+   "verifier": "supported",
+   "verifier_reason": "Cohen's kappa is explicitly contrasted with level calibration."
+  },
+  {
+   "source": "Calibration-aware CIs",
+   "relation": "improves_on",
+   "target": "Naive confidence intervals",
+   "quote": "Naive confidence intervals miss calibration uncertainty: at 5% oracle coverage, calibration variance accounts for over 50% of total variance. Calibration-aware CIs achieve nominal ~95% coverage",
+   "verifier": "supported",
+   "verifier_reason": "Calibration-aware CIs achieve nominal coverage where naive CIs miss uncertainty."
+  },
+  {
+   "source": "'Unhelpful' policy",
+   "relation": "contrasts_with",
+   "target": "Well-behaved policies",
+   "quote": "Well-behaved policies pass with residuals at zero; the adversarial 'Unhelpful' policy failed with delta equals -0.31, p < 0.001.",
+   "verifier": "supported",
+   "verifier_reason": "Well-behaved policies and the adversarial Unhelpful policy are set against each other."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "bootstrap confidence intervals",
+    "relation": "part_of",
+    "target": "three-step protocol",
+    "quote": "run a transport test with 50-200 oracle labels per new policy against the null that residuals E[Y - f(S)] are zero, and bootstrap confidence intervals with refits of the calibration function"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 28,
+  "relations": 16
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "High Agreement, Wrong Decisions",
+   "relation": "proposed_by",
+   "target": "CIMO Labs",
+   "quote": "High Agreement, Wrong Decisions | CIMO Labs",
+   "verifier": "co_mention",
+   "verifier_reason": "Title and CIMO Labs appear together, but no authorship/proposal relation is asserted."
+  },
+  {
+   "source": "Calibration-aware CIs",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "quote": "Calibration-aware CIs achieve nominal ~95% coverage; the uncalibrated approach achieved 0% coverage for oracle policy values in the Chatbot Arena benchmark.",
+   "verifier": "co_mention",
+   "verifier_reason": "Chatbot Arena is tied to the uncalibrated approach, not calibration-aware CIs."
+  },
+  {
+   "source": "label budget",
+   "relation": "measured_by",
+   "target": "power",
+   "quote": "The label budget has a principled stopping rule. Budget m approximately (2.8 sigma / delta)^2 oracle labels to detect a bias of delta at 80% power",
+   "verifier": "co_mention",
+   "verifier_reason": "Power is a detection parameter, not a measure of the label budget."
+  },
+  {
+   "source": "label budget",
+   "relation": "measured_by",
+   "target": "alpha",
+   "quote": "The label budget has a principled stopping rule. Budget m approximately (2.8 sigma / delta)^2 oracle labels to detect a bias of delta at 80% power, two-sided alpha = 0.05.",
+   "verifier": "co_mention",
+   "verifier_reason": "Alpha is a detection parameter, not a measure of the label budget."
+  },
+  {
+   "source": "bias",
+   "relation": "measured_by",
+   "target": "power",
+   "quote": "to detect a bias of delta at 80% power",
+   "verifier": "co_mention",
+   "verifier_reason": "Power is a detection criterion for bias, not a measurement of bias."
+  }
+ ]
+}

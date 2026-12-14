@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+ "verifier_version": "v2",
+ "candidates": 15,
+ "prompt_tokens": 1468,
+ "completion_tokens": 2463,
+ "reasoning_tokens": 1872,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 65.3,
+ "completion_tokens_all": 2463,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "High Agreement, Wrong Decisions",
+   "relation": "proposed_by",
+   "target": "CIMO Labs",
+   "verdict": "co_mention",
+   "reason": "Title and CIMO Labs appear together, but no authorship/proposal relation is asserted."
+  },
+  {
+   "id": 1,
+   "source": "judge development",
+   "relation": "contrasts_with",
+   "target": "judge validation",
+   "verdict": "supported",
+   "reason": "Quote explicitly distinguishes judge development and judge validation as different steps."
+  },
+  {
+   "id": 2,
+   "source": "prompt iteration",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Prompt iteration is explicitly done on a golden set."
+  },
+  {
+   "id": 3,
+   "source": "transport test",
+   "relation": "part_of",
+   "target": "three-step protocol",
+   "verdict": "supported",
+   "reason": "Transport test is one step in the three-step protocol."
+  },
+  {
+   "id": 4,
+   "source": "bootstrap confidence intervals",
+   "relation": "uses",
+   "target": "calibration function",
+   "verdict": "supported",
+   "reason": "Bootstrap confidence intervals use refits of the calibration function."
+  },
+  {
+   "id": 5,
+   "source": "transport test",
+   "relation": "uses",
+   "target": "oracle labels",
+   "verdict": "supported",
+   "reason": "Transport test is run with oracle labels."
+  },
+  {
+   "id": 6,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "level calibration",
+   "verdict": "supported",
+   "reason": "Cohen's kappa is set against level calibration as not proving it."
+  },
+  {
+   "id": 7,
+   "source": "Agreement metrics",
+   "relation": "contrasts_with",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Agreement metrics are explicitly contrasted with calibration."
+  },
+  {
+   "id": 8,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "calibration",
+   "verdict": "supported",
+   "reason": "Cohen's kappa is explicitly contrasted with level calibration."
+  },
+  {
+   "id": 9,
+   "source": "Calibration-aware CIs",
+   "relation": "improves_on",
+   "target": "Naive confidence intervals",
+   "verdict": "supported",
+   "reason": "Calibration-aware CIs achieve nominal coverage where naive CIs miss uncertainty."
+  },
+  {
+   "id": 10,
+   "source": "Calibration-aware CIs",
+   "relation": "evaluated_on",
+   "target": "Chatbot Arena",
+   "verdict": "co_mention",
+   "reason": "Chatbot Arena is tied to the uncalibrated approach, not calibration-aware CIs."
+  },
+  {
+   "id": 11,
+   "source": "'Unhelpful' policy",
+   "relation": "contrasts_with",
+   "target": "Well-behaved policies",
+   "verdict": "supported",
+   "reason": "Well-behaved policies and the adversarial Unhelpful policy are set against each other."
+  },
+  {
+   "id": 12,
+   "source": "label budget",
+   "relation": "measured_by",
+   "target": "power",
+   "verdict": "co_mention",
+   "reason": "Power is a detection parameter, not a measure of the label budget."
+  },
+  {
+   "id": 13,
+   "source": "label budget",
+   "relation": "measured_by",
+   "target": "alpha",
+   "verdict": "co_mention",
+   "reason": "Alpha is a detection parameter, not a measure of the label budget."
+  },
+  {
+   "id": 14,
+   "source": "bias",
+   "relation": "measured_by",
+   "target": "power",
+   "verdict": "co_mention",
+   "reason": "Power is a detection criterion for bias, not a measurement of bias."
+  }
+ ]
+}

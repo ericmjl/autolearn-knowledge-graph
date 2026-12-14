@@ -1,0 +1,38 @@
+{
+ "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 958,
+ "completion_tokens": 1023,
+ "reasoning_tokens": 863,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.2,
+ "completion_tokens_all": 1023,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Judge validation",
+   "relation": "contrasts_with",
+   "target": "change-event checklist",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets Judge validation against change-event checklist (\"not a change-event checklist\")."
+  },
+  {
+   "id": 1,
+   "source": "transport test",
+   "relation": "uses",
+   "target": "E[Y - f(S)]",
+   "verdict": "co_mention",
+   "reason": "E[Y - f(S)] is a statistic the test checks/scores against, not a tool it employs."
+  },
+  {
+   "id": 2,
+   "source": "label budgeting",
+   "relation": "uses",
+   "target": "80% power",
+   "verdict": "co_mention",
+   "reason": "80% power is a detection criterion/statistic, not something label budgeting actively uses."
+  }
+ ]
+}

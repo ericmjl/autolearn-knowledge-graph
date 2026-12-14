@@ -40842,6 +40842,132 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "change-event-checklist": {
+   "name": "change-event checklist",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "co-evolution-criteria-drift": {
+   "name": "co-evolution criteria drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shankar-et-al.": {
+   "name": "Shankar et al. (2024)",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "transport-test": {
+   "name": "transport test",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "e-y---f": {
+   "name": "E[Y - f(S)]",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "label-budgeting": {
+   "name": "label budgeting",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "80-power": {
+   "name": "80% power",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-agreement-wrong-decisions": {
+   "name": "High Agreement, Wrong Decisions",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cimo-labs": {
+   "name": "CIMO Labs",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judge-development": {
+   "name": "judge development",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "level-calibration": {
+   "name": "level calibration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-step-protocol": {
+   "name": "three-step protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bootstrap-confidence-intervals": {
+   "name": "bootstrap confidence intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-function": {
+   "name": "calibration function",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agreement-metrics": {
+   "name": "Agreement metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibration-aware-cis": {
+   "name": "Calibration-aware CIs",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "naive-confidence-intervals": {
+   "name": "Naive confidence intervals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "unhelpful-policy": {
+   "name": "'Unhelpful' policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "well-behaved-policies": {
+   "name": "Well-behaved policies",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "label-budget": {
+   "name": "label budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "power": {
+   "name": "power",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -60077,6 +60203,116 @@
    "string": 0.828,
    "cosine": 0.851,
    "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "change-event checklist",
+   "b": "change events",
+   "b_id": "change-events",
+   "string": 0.706,
+   "cosine": 0.881,
+   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "co-evolution criteria drift",
+   "b": "Criteria drift",
+   "b_id": "criteria-drift",
+   "string": 0.683,
+   "cosine": 0.862,
+   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Shankar et al. (2024)",
+   "b": "Pan et al. (2022)",
+   "b_id": "pan-et-al.",
+   "string": 0.75,
+   "cosine": 0.787,
+   "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "level calibration",
+   "b": "re-calibration",
+   "b_id": "re-calibration",
+   "string": 0.839,
+   "cosine": 0.803,
+   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bootstrap confidence intervals",
+   "b": "Confidence Intervals",
+   "b_id": "confidence-intervals",
+   "string": 0.792,
+   "cosine": 0.859,
+   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibration function",
+   "b": "calibration run",
+   "b_id": "calibration-run",
+   "string": 0.8,
+   "cosine": 0.845,
+   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agreement metrics",
+   "b": "aggregate metrics",
+   "b_id": "aggregate-metrics",
+   "string": 0.75,
+   "cosine": 0.827,
+   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Calibration-aware CIs",
+   "b": "calibration gate",
+   "b_id": "calibration-gate",
+   "string": 0.778,
+   "cosine": 0.754,
+   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Naive confidence intervals",
+   "b": "Confidence Intervals",
+   "b_id": "confidence-intervals",
+   "string": 0.864,
+   "cosine": 0.872,
+   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "label budget",
+   "b": "label budgeting",
+   "b_id": "label-budgeting",
+   "string": 0.889,
+   "cosine": 0.939,
+   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "power",
+   "b": "80% power",
+   "b_id": "80-power",
+   "string": 0.769,
+   "cosine": 0.759,
+   "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -7890,7 +7890,7 @@
   "type": "Concept",
   "quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone.",
   "id": "compaction-payoff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
@@ -7899,7 +7899,7 @@
   "type": "Concept",
   "quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone.",
   "id": "cache-continuity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
@@ -7908,7 +7908,7 @@
   "type": "Method",
   "quote": "A structured preservation checklist grew the summary from 1,643 to 2,455 tokens at a cost of $0.013, with no earlier trigger fired.",
   "id": "preservation-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
@@ -7962,7 +7962,7 @@
   "type": "Metric",
   "quote": "read the post-compaction hit rate and summary quality before crediting the compaction",
   "id": "post-compaction-hit-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
@@ -22570,6 +22570,78 @@
   "quote": "the new rubric is staged behind a human review gate",
   "id": "human-review-gate",
   "how": "alias"
+ },
+ {
+  "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+  "kind": "evergreen",
+  "surface": "Judge validation",
+  "type": "Concept",
+  "quote": "Judge validation is a per-policy oracle event, not a change-event checklist.",
+  "id": "judge-validation",
+  "how": "alias"
+ },
+ {
+  "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+  "kind": "evergreen",
+  "surface": "change-event checklist",
+  "type": "Concept",
+  "quote": "Judge validation is a per-policy oracle event, not a change-event checklist.",
+  "id": "change-event-checklist",
+  "how": "new"
+ },
+ {
+  "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+  "kind": "evergreen",
+  "surface": "co-evolution criteria drift",
+  "type": "Concept",
+  "quote": "the authors of Shankar et al. (2024) call this co-evolution criteria drift",
+  "id": "co-evolution-criteria-drift",
+  "how": "new"
+ },
+ {
+  "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+  "kind": "evergreen",
+  "surface": "Shankar et al. (2024)",
+  "type": "Paper",
+  "quote": "the authors of Shankar et al. (2024) call this co-evolution criteria drift",
+  "id": "shankar-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+  "kind": "evergreen",
+  "surface": "transport test",
+  "type": "Method",
+  "quote": "The transport test asks whether E[Y - f(S)] sits at zero on 50-200 freshly labeled outputs of the new policy",
+  "id": "transport-test",
+  "how": "new"
+ },
+ {
+  "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+  "kind": "evergreen",
+  "surface": "E[Y - f(S)]",
+  "type": "Metric",
+  "quote": "The transport test asks whether E[Y - f(S)] sits at zero on 50-200 freshly labeled outputs of the new policy",
+  "id": "e-y---f",
+  "how": "new"
+ },
+ {
+  "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+  "kind": "evergreen",
+  "surface": "label budgeting",
+  "type": "Method",
+  "quote": "Label budgeting follows m ~ (2.8 sigma / delta)^2 oracle labels to detect a bias of delta at 80% power",
+  "id": "label-budgeting",
+  "how": "new"
+ },
+ {
+  "note": "judge-validation-needs-fresh-per-policy-oracle-labels-not-a-change-event-checklist",
+  "kind": "evergreen",
+  "surface": "80% power",
+  "type": "Metric",
+  "quote": "Label budgeting follows m ~ (2.8 sigma / delta)^2 oracle labels to detect a bias of delta at 80% power",
+  "id": "80-power",
+  "how": "new"
  },
  {
   "note": "judges-need-recalibration-when-their-model-prompt-or-product-changes",
@@ -38481,7 +38553,7 @@
   "type": "Paper",
   "quote": "Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
   "id": "context-compaction-showdown",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38517,7 +38589,7 @@
   "type": "Method",
   "quote": "Six agents use the Extract pattern",
   "id": "extract-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38526,7 +38598,7 @@
   "type": "Method",
   "quote": "OpenHands uses an Event Store pattern",
   "id": "event-store-pattern",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38535,7 +38607,7 @@
   "type": "Method",
   "quote": "including microcompact and thrashing detection",
   "id": "microcompact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38544,7 +38616,7 @@
   "type": "Method",
   "quote": "including microcompact and thrashing detection",
   "id": "thrashing-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38553,7 +38625,7 @@
   "type": "Concept",
   "quote": "The hidden cost is KV cache invalidation",
   "id": "kv-cache-invalidation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38562,7 +38634,7 @@
   "type": "Method",
   "quote": "A structured pre-compaction checklist raised summary length",
   "id": "structured-pre-compaction-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38571,7 +38643,7 @@
   "type": "Metric",
   "quote": "raised summary length from 1,643 to 2,455 tokens",
   "id": "summary-length",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38580,7 +38652,7 @@
   "type": "Method",
   "quote": "Compact Instructions that let users guide what the summariser preserves",
   "id": "compact-instructions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38589,7 +38661,7 @@
   "type": "Tool",
   "quote": "call the remote /v1/responses/compact endpoint",
   "id": "v1-responses-compact",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38598,7 +38670,7 @@
   "type": "Concept",
   "quote": "receive an AES-encrypted blob the server decrypts",
   "id": "aes-encrypted-blob",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38607,7 +38679,7 @@
   "type": "Method",
   "quote": "Before full summarisation, OpenCode prunes",
   "id": "full-summarisation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38616,7 +38688,7 @@
   "type": "Tool",
   "quote": "Roo Code tags instead of deletes.",
   "id": "roo-code",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38625,7 +38697,7 @@
   "type": "Tool",
   "quote": "tree-sitter extracts function signatures from referenced files to keep structural awareness after compaction.",
   "id": "tree-sitter",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38661,7 +38733,7 @@
   "type": "Method",
   "quote": "Injecting a seven-category checklist (file paths, architectural decisions, error states, function signatures, test results, environment variables, pending tasks) before compaction raised summary length from 1,643 to 2,455 tokens, 49% more, at an additional cost of $0.013.",
   "id": "seven-category-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38688,7 +38760,7 @@
   "type": "Concept",
   "quote": "Long-horizon work should prefer fresh subagents and track compaction counts.",
   "id": "long-horizon-work",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
@@ -38697,7 +38769,7 @@
   "type": "Metric",
   "quote": "about 21 follow-up turns at cached rates",
   "id": "follow-up-turns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
@@ -47499,6 +47571,231 @@
   "type": "Concept",
   "quote": "Execution feedback guides harness rewrites",
   "id": "execution-feedback",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "High Agreement, Wrong Decisions",
+  "type": "Paper",
+  "quote": "Notes on: High Agreement, Wrong Decisions | CIMO Labs",
+  "id": "high-agreement-wrong-decisions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "CIMO Labs",
+  "type": "Organization",
+  "quote": "High Agreement, Wrong Decisions | CIMO Labs",
+  "id": "cimo-labs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "judge development",
+  "type": "Concept",
+  "quote": "judge development and judge validation are two different steps that teams collapse into one",
+  "id": "judge-development",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "judge validation",
+  "type": "Concept",
+  "quote": "judge development and judge validation are two different steps that teams collapse into one",
+  "id": "judge-validation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "Prompt iteration on a golden set is legitimate",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "prompt iteration",
+  "type": "Method",
+  "quote": "Prompt iteration on a golden set is legitimate",
+  "id": "prompt-iteration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Cohen's kappa and Spearman rho do not prove that 0.8 means 80% human quality",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "Spearman rho",
+  "type": "Metric",
+  "quote": "Cohen's kappa and Spearman rho do not prove that 0.8 means 80% human quality",
+  "id": "spearman-rho",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "level calibration",
+  "type": "Concept",
+  "quote": "Agreement proves ranking, not level calibration",
+  "id": "level-calibration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "three-step protocol",
+  "type": "Method",
+  "quote": "The fix is a three-step protocol: split human labels between development and validation",
+  "id": "three-step-protocol",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "transport test",
+  "type": "Method",
+  "quote": "run a transport test with 50-200 oracle labels per new policy",
+  "id": "transport-test",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "bootstrap confidence intervals",
+  "type": "Method",
+  "quote": "bootstrap confidence intervals with refits of the calibration function",
+  "id": "bootstrap-confidence-intervals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "calibration function",
+  "type": "Concept",
+  "quote": "bootstrap confidence intervals with refits of the calibration function",
+  "id": "calibration-function",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "oracle labels",
+  "type": "Dataset",
+  "quote": "run a transport test with 50-200 oracle labels per new policy",
+  "id": "oracle-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "Agreement metrics",
+  "type": "Concept",
+  "quote": "Agreement metrics prove ranking, not calibration.",
+  "id": "agreement-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "Agreement metrics prove ranking, not calibration.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "Calibration-aware CIs",
+  "type": "Method",
+  "quote": "Calibration-aware CIs achieve nominal ~95% coverage",
+  "id": "calibration-aware-cis",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "Naive confidence intervals",
+  "type": "Method",
+  "quote": "Naive confidence intervals miss calibration uncertainty: at 5% oracle coverage, calibration variance accounts for over 50% of total variance.",
+  "id": "naive-confidence-intervals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "Chatbot Arena",
+  "type": "Dataset",
+  "quote": "the uncalibrated approach achieved 0% coverage for oracle policy values in the Chatbot Arena benchmark.",
+  "id": "chatbot-arena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "'Unhelpful' policy",
+  "type": "Concept",
+  "quote": "the adversarial 'Unhelpful' policy failed with delta equals -0.31, p < 0.001.",
+  "id": "unhelpful-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "Well-behaved policies",
+  "type": "Concept",
+  "quote": "Well-behaved policies pass with residuals at zero; the adversarial 'Unhelpful' policy failed with delta equals -0.31, p < 0.001.",
+  "id": "well-behaved-policies",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "label budget",
+  "type": "Concept",
+  "quote": "The label budget has a principled stopping rule.",
+  "id": "label-budget",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "bias",
+  "type": "Concept",
+  "quote": "to detect a bias of delta at 80% power",
+  "id": "bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "power",
+  "type": "Metric",
+  "quote": "at 80% power",
+  "id": "power",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-high-agreement-wrong-decisions-cimo-labs",
+  "kind": "source-note",
+  "surface": "alpha",
+  "type": "Metric",
+  "quote": "two-sided alpha = 0.05",
+  "id": "alpha",
   "how": "alias"
  },
  {
