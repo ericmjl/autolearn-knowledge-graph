@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1492,
+ "completion_tokens": 1921,
+ "reasoning_tokens": 1500,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.8,
+ "completion_tokens_all": 1921,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Opus 4.8",
+   "relation": "evaluated_on",
+   "target": "APEX-Agents",
+   "verdict": "supported",
+   "reason": "Quote places Claude Opus 4.8 on APEX-Agents."
+  },
+  {
+   "id": 1,
+   "source": "VeriHarness",
+   "relation": "uses",
+   "target": "reusable verification skills",
+   "verdict": "supported",
+   "reason": "Quote says VeriHarness gives the LLM reusable verification skills."
+  },
+  {
+   "id": 2,
+   "source": "disagreement resolver",
+   "relation": "part_of",
+   "target": "VeriHarness",
+   "verdict": "supported",
+   "reason": "Disagreement resolver is described within VeriHarness's setup."
+  },
+  {
+   "id": 3,
+   "source": "VeriHarness",
+   "relation": "improves_on",
+   "target": "LLM-as-a-Verifier",
+   "verdict": "supported",
+   "reason": "51.6 versus 49.5 for LLM-as-a-Verifier."
+  },
+  {
+   "id": 4,
+   "source": "VeriHarness",
+   "relation": "evaluated_on",
+   "target": "Workspace-Bench Lite",
+   "verdict": "supported",
+   "reason": "Selection scores 62.0 on Workspace-Bench Lite."
+  },
+  {
+   "id": 5,
+   "source": "Revision",
+   "relation": "improves_on",
+   "target": "single rollout",
+   "verdict": "supported",
+   "reason": "Revision improves over a single rollout explicitly."
+  },
+  {
+   "id": 6,
+   "source": "VeriHarness",
+   "relation": "measured_by",
+   "target": "selection score",
+   "verdict": "supported",
+   "reason": "VeriHarness selection scores 51.6."
+  },
+  {
+   "id": 7,
+   "source": "VeriHarness",
+   "relation": "improves_on",
+   "target": "single rollout",
+   "verdict": "supported",
+   "reason": "51.6 versus 47.2 for a single rollout."
+  },
+  {
+   "id": 8,
+   "source": "Gemini 3.5 Flash",
+   "relation": "evaluated_on",
+   "target": "Workspace-Bench Lite",
+   "verdict": "supported",
+   "reason": "Gemini 3.5 Flash is used on Workspace-Bench Lite."
+  },
+  {
+   "id": 9,
+   "source": "harness",
+   "relation": "contrasts_with",
+   "target": "calibrated score",
+   "verdict": "supported",
+   "reason": "Harness returns checks, not a calibrated score."
+  },
+  {
+   "id": 10,
+   "source": "verifier",
+   "relation": "contrasts_with",
+   "target": "calibrated scalar score",
+   "verdict": "supported",
+   "reason": "Verifier does not provide a calibrated scalar score."
+  }
+ ]
+}

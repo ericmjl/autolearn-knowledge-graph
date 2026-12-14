@@ -1,0 +1,242 @@
+{
+ "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "a40ee0a3d0185558",
+ "extracted_at": "2026-12-14T05:32:11-05:00",
+ "seconds": 721.7,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 9831,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+   "type": "Paper",
+   "quote": "Notes on: VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks"
+  },
+  {
+   "name": "Agentic Verification",
+   "type": "Concept",
+   "quote": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks"
+  },
+  {
+   "name": "VeriHarness",
+   "type": "Method",
+   "quote": "VeriHarness turns the generator's own model into an agentic verifier for long-horizon tasks."
+  },
+  {
+   "name": "Claude Opus 4.8",
+   "type": "Tool",
+   "quote": "ten-rollout pools from Claude Opus 4.8 on APEX-Agents"
+  },
+  {
+   "name": "APEX-Agents",
+   "type": "Dataset",
+   "quote": "ten-rollout pools from Claude Opus 4.8 on APEX-Agents"
+  },
+  {
+   "name": "Gemini 3.5 Flash",
+   "type": "Tool",
+   "quote": "a revision pass added 6.2 points with Gemini 3.5 Flash and 6.4 points with Claude Opus 4.8"
+  },
+  {
+   "name": "LLM-as-a-Verifier",
+   "type": "Method",
+   "quote": "selection beat LLM-as-a-Verifier and an agentic verifier with the same tools but without the protocol"
+  },
+  {
+   "name": "Workspace-Bench Lite",
+   "type": "Dataset",
+   "quote": "on Workspace-Bench Lite, selection scores 62.0 versus 60.4"
+  },
+  {
+   "name": "Revision",
+   "type": "Method",
+   "quote": "Revision improves every model-benchmark setting"
+  },
+  {
+   "name": "single rollout",
+   "type": "Method",
+   "quote": "raising the unweighted average gain over a single rollout"
+  },
+  {
+   "name": "reusable verification skills",
+   "type": "Method",
+   "quote": "evidence tools and reusable verification skills"
+  },
+  {
+   "name": "disagreement resolver",
+   "type": "Method",
+   "quote": "a disagreement resolver checks competing claims"
+  },
+  {
+   "name": "consensus challenger",
+   "type": "Method",
+   "quote": "a consensus challenger proposes how unanimous values"
+  },
+  {
+   "name": "selection score",
+   "type": "Metric",
+   "quote": "VeriHarness selection scores 51.6"
+  },
+  {
+   "name": "harness",
+   "type": "Tool",
+   "quote": "The harness returns checks, not a calibrated score."
+  },
+  {
+   "name": "verifier",
+   "type": "Tool",
+   "quote": "the verifier returns an artifact plus a record of checks, findings and unresolved issues"
+  },
+  {
+   "name": "grader",
+   "type": "Concept",
+   "quote": "neither the grader nor the rubric is accessible"
+  },
+  {
+   "name": "rubric",
+   "type": "Concept",
+   "quote": "neither the grader nor the rubric is accessible"
+  },
+  {
+   "name": "checks",
+   "type": "Concept",
+   "quote": "a record of checks, findings and unresolved issues"
+  },
+  {
+   "name": "calibrated score",
+   "type": "Metric",
+   "quote": "The harness returns checks, not a calibrated score."
+  },
+  {
+   "name": "calibrated scalar score",
+   "type": "Metric",
+   "quote": "it does not provide a calibrated scalar score or a guarantee of correctness"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Opus 4.8",
+   "relation": "evaluated_on",
+   "target": "APEX-Agents",
+   "quote": "ten-rollout pools from Claude Opus 4.8 on APEX-Agents",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Claude Opus 4.8 on APEX-Agents."
+  },
+  {
+   "source": "VeriHarness",
+   "relation": "uses",
+   "target": "reusable verification skills",
+   "quote": "VeriHarness gives the LLM the generator uses a workspace, evidence tools and reusable verification skills",
+   "verifier": "supported",
+   "verifier_reason": "Quote says VeriHarness gives the LLM reusable verification skills.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "disagreement resolver",
+   "relation": "part_of",
+   "target": "VeriHarness",
+   "quote": "VeriHarness gives the LLM the generator uses a workspace, evidence tools and reusable verification skills; a disagreement resolver checks competing claims",
+   "verifier": "supported",
+   "verifier_reason": "Disagreement resolver is described within VeriHarness's setup."
+  },
+  {
+   "source": "VeriHarness",
+   "relation": "improves_on",
+   "target": "LLM-as-a-Verifier",
+   "quote": "VeriHarness selection scores 51.6 on the five-benchmark average versus 49.5 for LLM-as-a-Verifier",
+   "verifier": "supported",
+   "verifier_reason": "51.6 versus 49.5 for LLM-as-a-Verifier."
+  },
+  {
+   "source": "VeriHarness",
+   "relation": "evaluated_on",
+   "target": "Workspace-Bench Lite",
+   "quote": "With Gemini 3.5 Flash, VeriHarness selection scores 51.6 on the five-benchmark average versus 49.5 for LLM-as-a-Verifier, 49.4 for an agentic verifier with the same workspace and evidence tools but not the protocol or skills, and 47.2 for a single rollout; on Workspace-Bench Lite, selection scores 62.0 versus 60.4.",
+   "verifier": "supported",
+   "verifier_reason": "Selection scores 62.0 on Workspace-Bench Lite."
+  },
+  {
+   "source": "Revision",
+   "relation": "improves_on",
+   "target": "single rollout",
+   "quote": "Revision improves every model-benchmark setting, raising the unweighted average gain over a single rollout to 6.2 points with Gemini 3.5 Flash and 6.4 points with Claude Opus 4.8",
+   "verifier": "supported",
+   "verifier_reason": "Revision improves over a single rollout explicitly."
+  },
+  {
+   "source": "VeriHarness",
+   "relation": "measured_by",
+   "target": "selection score",
+   "quote": "VeriHarness selection scores 51.6",
+   "verifier": "supported",
+   "verifier_reason": "VeriHarness selection scores 51.6."
+  },
+  {
+   "source": "VeriHarness",
+   "relation": "improves_on",
+   "target": "single rollout",
+   "quote": "VeriHarness selection scores 51.6 on the five-benchmark average versus 49.5 for LLM-as-a-Verifier, 49.4 for an agentic verifier with the same workspace and evidence tools but not the protocol or skills, and 47.2 for a single rollout",
+   "verifier": "supported",
+   "verifier_reason": "51.6 versus 47.2 for a single rollout."
+  },
+  {
+   "source": "Gemini 3.5 Flash",
+   "relation": "evaluated_on",
+   "target": "Workspace-Bench Lite",
+   "quote": "With Gemini 3.5 Flash, VeriHarness selection scores 51.6 on the five-benchmark average versus 49.5 for LLM-as-a-Verifier, 49.4 for an agentic verifier with the same workspace and evidence tools but not the protocol or skills, and 47.2 for a single rollout; on Workspace-Bench Lite, selection scores 62.0 versus 60.4.",
+   "verifier": "supported",
+   "verifier_reason": "Gemini 3.5 Flash is used on Workspace-Bench Lite."
+  },
+  {
+   "source": "harness",
+   "relation": "contrasts_with",
+   "target": "calibrated score",
+   "quote": "The harness returns checks, not a calibrated score.",
+   "verifier": "supported",
+   "verifier_reason": "Harness returns checks, not a calibrated score."
+  },
+  {
+   "source": "verifier",
+   "relation": "contrasts_with",
+   "target": "calibrated scalar score",
+   "quote": "the verifier returns an artifact plus a record of checks, findings and unresolved issues, and it does not provide a calibrated scalar score or a guarantee of correctness.",
+   "verifier": "supported",
+   "verifier_reason": "Verifier does not provide a calibrated scalar score."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "VeriHarness",
+    "relation": "improves_on",
+    "target": "LLM-as-a-Verifier",
+    "quote": "selection beat LLM-as-a-Verifier and an agentic verifier with the same tools but without the protocol"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "consensus challenger",
+    "relation": "part_of",
+    "target": "VeriHarness",
+    "quote": "a disagreement resolver checks competing claims and a consensus challenger proposes how unanimous values, interpretations or omissions could be wrong"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 26,
+  "relations": 14
+ },
+ "rejected_by_verifier": []
+}

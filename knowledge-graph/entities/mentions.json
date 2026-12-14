@@ -2592,6 +2592,105 @@
   "how": "alias"
  },
  {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "VeriHarness",
+  "type": "Paper",
+  "quote": "In the VeriHarness source, a claim-level analysis of ten-rollout Claude Opus 4.8 pools on APEX-Agents found that 34% of 917 consensus claims were judged incorrect",
+  "id": "veriharness",
+  "how": "new"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "APEX-Agents",
+  "type": "Dataset",
+  "quote": "In the VeriHarness source, a claim-level analysis of ten-rollout Claude Opus 4.8 pools on APEX-Agents found that 34% of 917 consensus claims were judged incorrect",
+  "id": "apex-agents",
+  "how": "new"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.8",
+  "type": "Tool",
+  "quote": "In the VeriHarness source, a claim-level analysis of ten-rollout Claude Opus 4.8 pools on APEX-Agents found that 34% of 917 consensus claims were judged incorrect",
+  "id": "claude-opus-4-8",
+  "how": "auto-merge string=0.93 cos=0.94"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "Gemini 3.5 Flash",
+  "type": "Tool",
+  "quote": "With Gemini 3.5 Flash, the five-benchmark average is 51.6 for selection, 49.4 for an agentic verifier given the same workspace and evidence tools but not the protocol or skills, 49.5 for LLM-as-a-Verifier, and 47.2 for a single rollout.",
+  "id": "gemini-3.8-flash",
+  "how": "alias"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "Workspace-Bench Lite",
+  "type": "Dataset",
+  "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
+  "id": "workspace-bench-lite",
+  "how": "new"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "LLM-as-a-Verifier",
+  "type": "Method",
+  "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
+  "id": "llm-as-a-verifier",
+  "how": "new"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "selection",
+  "type": "Method",
+  "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
+  "id": "selection",
+  "how": "alias"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "agentic verifier",
+  "type": "Method",
+  "quote": "With Gemini 3.5 Flash, the five-benchmark average is 51.6 for selection, 49.4 for an agentic verifier given the same workspace and evidence tools but not the protocol or skills, 49.5 for LLM-as-a-Verifier, and 47.2 for a single rollout.",
+  "id": "agentic-verifier",
+  "how": "new"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "single rollout",
+  "type": "Method",
+  "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
+  "id": "single-rollout",
+  "how": "new"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "revision",
+  "type": "Method",
+  "quote": "On Workspace-Bench Lite, selection reaches 62.0 against 60.4 for LLM-as-a-Verifier, and the revision pass lifts it to 65.4 from 56.5 for a single rollout.",
+  "id": "revision",
+  "how": "new"
+ },
+ {
+  "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+  "kind": "evergreen",
+  "surface": "five-benchmark average",
+  "type": "Metric",
+  "quote": "With Gemini 3.5 Flash, the five-benchmark average is 51.6 for selection, 49.4 for an agentic verifier given the same workspace and evidence tools but not the protocol or skills, 49.5 for LLM-as-a-Verifier, and 47.2 for a single rollout.",
+  "id": "five-benchmark-average",
+  "how": "new"
+ },
+ {
   "note": "a-saturated-benchmark-stays-live-when-re-instrumented-along-non-accuracy-axes",
   "kind": "evergreen",
   "surface": "CORE-Bench Hard",
@@ -41838,7 +41937,7 @@
   "type": "Person",
   "quote": "Chen and colleagues run a systematic empirical study of diversity across three bottom-up levels",
   "id": "chen",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41847,7 +41946,7 @@
   "type": "Concept",
   "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency.",
   "id": "diversity-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41856,7 +41955,7 @@
   "type": "Concept",
   "quote": "Collapse is characterized as collective failure from structural coupling, a process where interaction inadvertently contracts agent exploration and triggers diversity collapse.",
   "id": "structural-coupling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41865,7 +41964,7 @@
   "type": "Concept",
   "quote": "Collapse is characterized as collective failure from structural coupling, a process where interaction inadvertently contracts agent exploration and triggers diversity collapse.",
   "id": "collective-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41874,7 +41973,7 @@
   "type": "Concept",
   "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency.",
   "id": "interaction-structure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41883,7 +41982,7 @@
   "type": "Concept",
   "quote": "The analysis shows that diversity collapse arises primarily from the interaction structure rather than inherent model insufficiency.",
   "id": "model-insufficiency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41892,7 +41991,7 @@
   "type": "Concept",
   "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups",
   "id": "authority-driven-dynamics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41901,7 +42000,7 @@
   "type": "Concept",
   "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups",
   "id": "junior-dominated-groups",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41910,7 +42009,7 @@
   "type": "Concept",
   "quote": "authority-driven dynamics suppress semantic diversity compared to junior-dominated groups",
   "id": "semantic-diversity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41919,7 +42018,7 @@
   "type": "Concept",
   "quote": "At the system level, dense communication topologies accelerate premature convergence.",
   "id": "premature-convergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41928,7 +42027,7 @@
   "type": "Concept",
   "quote": "At the system level, dense communication topologies accelerate premature convergence.",
   "id": "dense-communication-topologies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-diversity-collapse-in-multi-agent-llm-systems-structural-coupling-and-collective-failure",
@@ -41937,7 +42036,7 @@
   "type": "Concept",
   "quote": "The authors highlight the importance of preserving independence and disagreement when designing MAS for creative tasks.",
   "id": "independence-and-disagreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-do-coding-agents-make-developers-faster-the-trials-metaroles",
@@ -75258,6 +75357,195 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+  "type": "Paper",
+  "quote": "Notes on: VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+  "id": "veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "Agentic Verification",
+  "type": "Concept",
+  "quote": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+  "id": "agentic-verification",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "VeriHarness",
+  "type": "Method",
+  "quote": "VeriHarness turns the generator's own model into an agentic verifier for long-horizon tasks.",
+  "id": "veriharness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.8",
+  "type": "Tool",
+  "quote": "ten-rollout pools from Claude Opus 4.8 on APEX-Agents",
+  "id": "claude-opus-4-8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "APEX-Agents",
+  "type": "Dataset",
+  "quote": "ten-rollout pools from Claude Opus 4.8 on APEX-Agents",
+  "id": "apex-agents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "Gemini 3.5 Flash",
+  "type": "Tool",
+  "quote": "a revision pass added 6.2 points with Gemini 3.5 Flash and 6.4 points with Claude Opus 4.8",
+  "id": "gemini-3.8-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Verifier",
+  "type": "Method",
+  "quote": "selection beat LLM-as-a-Verifier and an agentic verifier with the same tools but without the protocol",
+  "id": "llm-as-a-verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "Workspace-Bench Lite",
+  "type": "Dataset",
+  "quote": "on Workspace-Bench Lite, selection scores 62.0 versus 60.4",
+  "id": "workspace-bench-lite",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "Revision",
+  "type": "Method",
+  "quote": "Revision improves every model-benchmark setting",
+  "id": "revision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "single rollout",
+  "type": "Method",
+  "quote": "raising the unweighted average gain over a single rollout",
+  "id": "single-rollout",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "reusable verification skills",
+  "type": "Method",
+  "quote": "evidence tools and reusable verification skills",
+  "id": "reusable-verification-skills",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "disagreement resolver",
+  "type": "Method",
+  "quote": "a disagreement resolver checks competing claims",
+  "id": "disagreement-resolver",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "consensus challenger",
+  "type": "Method",
+  "quote": "a consensus challenger proposes how unanimous values",
+  "id": "consensus-challenger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "selection score",
+  "type": "Metric",
+  "quote": "VeriHarness selection scores 51.6",
+  "id": "selection-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "harness",
+  "type": "Tool",
+  "quote": "The harness returns checks, not a calibrated score.",
+  "id": "harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "verifier",
+  "type": "Tool",
+  "quote": "the verifier returns an artifact plus a record of checks, findings and unresolved issues",
+  "id": "verifier",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "grader",
+  "type": "Concept",
+  "quote": "neither the grader nor the rubric is accessible",
+  "id": "grader",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "rubric",
+  "type": "Concept",
+  "quote": "neither the grader nor the rubric is accessible",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "checks",
+  "type": "Concept",
+  "quote": "a record of checks, findings and unresolved issues",
+  "id": "checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "calibrated score",
+  "type": "Metric",
+  "quote": "The harness returns checks, not a calibrated score.",
+  "id": "calibrated-score",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+  "kind": "source-note",
+  "surface": "calibrated scalar score",
+  "type": "Metric",
+  "quote": "it does not provide a calibrated scalar score or a guarantee of correctness",
+  "id": "calibrated-scalar-score",
+  "how": "new"
+ },
+ {
   "note": "notes-on-warm-sandbox-pool-openhands-docs",
   "kind": "source-note",
   "surface": "warm pools",
@@ -92733,7 +93021,7 @@
   "type": "Concept",
   "quote": "Structural coupling, not model quality, drives multi-agent diversity collapse",
   "id": "model-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
@@ -92742,7 +93030,7 @@
   "type": "Concept",
   "quote": "Structural coupling, not model quality, drives multi-agent diversity collapse",
   "id": "multi-agent-diversity-collapse",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
@@ -92778,7 +93066,7 @@
   "type": "Method",
   "quote": "per-agent probes stayed flat from turn 10 to turn 500",
   "id": "per-agent-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
@@ -92787,7 +93075,7 @@
   "type": "Method",
   "quote": "does composite group diversity monitoring catch collapse early enough to intervene",
   "id": "composite-group-diversity-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
@@ -92814,7 +93102,7 @@
   "type": "Concept",
   "quote": "A governance dial or a bigger model both miss the mechanism.",
   "id": "governance-dial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
@@ -92823,7 +93111,7 @@
   "type": "Concept",
   "quote": "finds a compute efficiency paradox on the model level",
   "id": "compute-efficiency-paradox",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "structured-abstention-rationales-turn-judge-refusal-into-a-coordination-signal",

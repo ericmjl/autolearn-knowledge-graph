@@ -1,0 +1,70 @@
+{
+ "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1363,
+ "completion_tokens": 1247,
+ "reasoning_tokens": 934,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.7,
+ "completion_tokens_all": 1247,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "VeriHarness",
+   "relation": "evaluated_on",
+   "target": "APEX-Agents",
+   "verdict": "co_mention",
+   "reason": "VeriHarness is named as source; APEX-Agents is where Claude pools were analyzed, not VeriHarness itself."
+  },
+  {
+   "id": 1,
+   "source": "Claude Opus 4.8",
+   "relation": "evaluated_on",
+   "target": "APEX-Agents",
+   "verdict": "supported",
+   "reason": "Quote analyzes ten-rollout Claude Opus 4.8 pools on APEX-Agents."
+  },
+  {
+   "id": 2,
+   "source": "Gemini 3.5 Flash",
+   "relation": "measured_by",
+   "target": "five-benchmark average",
+   "verdict": "supported",
+   "reason": "Quote reports Gemini 3.5 Flash five-benchmark average scores."
+  },
+  {
+   "id": 3,
+   "source": "selection",
+   "relation": "evaluated_on",
+   "target": "Workspace-Bench Lite",
+   "verdict": "supported",
+   "reason": "Quote states selection reaches 62.0 on Workspace-Bench Lite."
+  },
+  {
+   "id": 4,
+   "source": "LLM-as-a-Verifier",
+   "relation": "contrasts_with",
+   "target": "agentic verifier",
+   "verdict": "supported",
+   "reason": "Agentic verifier and LLM-as-a-Verifier are compared with distinct scores."
+  },
+  {
+   "id": 5,
+   "source": "selection",
+   "relation": "contrasts_with",
+   "target": "LLM-as-a-Verifier",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets selection against LLM-as-a-Verifier."
+  },
+  {
+   "id": 6,
+   "source": "revision",
+   "relation": "improves_on",
+   "target": "single rollout",
+   "verdict": "supported",
+   "reason": "Revision pass lifts result from 56.5 single rollout to 65.4."
+  }
+ ]
+}

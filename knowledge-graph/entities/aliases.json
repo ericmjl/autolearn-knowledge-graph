@@ -35483,7 +35483,9 @@
   "claude-opus-4-8": {
    "name": "claude-opus-4-8",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Claude Opus 4.8"
+   ],
    "status": "auto"
   },
   "reasoning-summary": {
@@ -41123,6 +41125,96 @@
   "compute-efficiency-paradox": {
    "name": "Compute efficiency paradox",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "veriharness": {
+   "name": "VeriHarness",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "apex-agents": {
+   "name": "APEX-Agents",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "workspace-bench-lite": {
+   "name": "Workspace-Bench Lite",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-a-verifier": {
+   "name": "LLM-as-a-Verifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-verifier": {
+   "name": "agentic verifier",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-rollout": {
+   "name": "single rollout",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "revision": {
+   "name": "revision",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "five-benchmark-average": {
+   "name": "five-benchmark average",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "veriharness-scaling-agentic-verification-for-long-horizon-tasks": {
+   "name": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reusable-verification-skills": {
+   "name": "reusable verification skills",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "disagreement-resolver": {
+   "name": "disagreement resolver",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "consensus-challenger": {
+   "name": "consensus challenger",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "selection-score": {
+   "name": "selection score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "checks": {
+   "name": "checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "calibrated-scalar-score": {
+   "name": "calibrated scalar score",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -60570,6 +60662,86 @@
    "string": 0.8,
    "cosine": 0.84,
    "note": "structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Workspace-Bench Lite",
+   "b": "SWE-bench Lite",
+   "b_id": "swe-bench-lite",
+   "string": 0.765,
+   "cosine": 0.81,
+   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agentic verifier",
+   "b": "Agentic-Verifier-Qwen3-4B",
+   "b_id": "agentic-verifier-qwen3-4b",
+   "string": 0.78,
+   "cosine": 0.884,
+   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "revision",
+   "b": "Eviction",
+   "b_id": "eviction",
+   "string": 0.75,
+   "cosine": 0.694,
+   "note": "a-same-model-verifier-must-test-disagreement-and-consensus",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "disagreement resolver",
+   "b": "disagreement triage",
+   "b_id": "disagreement-triage",
+   "string": 0.75,
+   "cosine": 0.774,
+   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "consensus challenger",
+   "b": "Challenger",
+   "b_id": "challenger",
+   "string": 0.667,
+   "cosine": 0.869,
+   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "selection score",
+   "b": "selection regret",
+   "b_id": "selection-regret",
+   "string": 0.774,
+   "cosine": 0.747,
+   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "checks",
+   "b": "checker",
+   "b_id": "checker",
+   "string": 0.833,
+   "cosine": 0.863,
+   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "calibrated scalar score",
+   "b": "calibrated score",
+   "b_id": "calibrated-score",
+   "string": 0.821,
+   "cosine": 0.864,
+   "note": "notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
