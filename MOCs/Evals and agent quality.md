@@ -237,6 +237,7 @@
 - [[notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm|Can AI systems detect when they've genuinely reached agreement? · synthesis note from LLM research papers]]
 - [[notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs|Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change]]
 - [[notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy|pass@k and pass^k – AI Evals Tutorial | AI Evals Academy]]
+- [[notes-on-slsa-artifact-provenance-acceptance-matrix-2026|SLSA Artifact Provenance Acceptance Matrix (2026)]]
 
 ## Notes
 
@@ -495,6 +496,7 @@
 - [[a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure|A judge agent gates convergence so silent agreement becomes a visible failure]]
 - [[recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches|Recalibrating the probe threshold wins back most evasion-lost catches]]
 - [[one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k|One shared pool of samples per case estimates pass@k and pass^k]]
+- [[provenance-attestation-proves-origin-not-that-the-build-is-safe|Provenance attestation proves origin, not that the build is safe]]
 
 ## Open questions
 

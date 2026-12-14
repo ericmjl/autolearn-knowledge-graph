@@ -29730,6 +29730,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule.md"
+    },
+    {
+      "id": "raw-slsa-artifact-provenance-acceptance-matrix-2026",
+      "type": "RawArticle",
+      "label": "SLSA Artifact Provenance Acceptance Matrix (2026)",
+      "title": "SLSA Artifact Provenance Acceptance Matrix (2026)",
+      "url": "https://www.stingrai.io/blog/slsa-artifact-provenance-acceptance-matrix-2026",
+      "hash_sha256": "c3fd3b9024cc0d14",
+      "fetched_at": "2026-12-14T19:03:41Z",
+      "fetch_status": "ok",
+      "domain": "www.stingrai.io",
+      "path": "raw/slsa-artifact-provenance-acceptance-matrix-2026.md",
+      "created_at": "2026-12-14T19:17:24Z"
+    },
+    {
+      "id": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+      "type": "SourceNote",
+      "label": "Notes on: SLSA Artifact Provenance Acceptance Matrix (2026)",
+      "title": "Notes on: SLSA Artifact Provenance Acceptance Matrix (2026)",
+      "raw": "slsa-artifact-provenance-acceptance-matrix-2026",
+      "url": "https://www.stingrai.io/blog/slsa-artifact-provenance-acceptance-matrix-2026",
+      "created_at": "2026-12-14T19:04:44Z",
+      "updated_at": "2026-12-14T19:04:44Z",
+      "path": "source-notes/notes-on-slsa-artifact-provenance-acceptance-matrix-2026.md"
+    },
+    {
+      "id": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+      "type": "EvergreenNote",
+      "label": "Provenance attestation proves origin, not that the build is safe",
+      "title": "Provenance attestation proves origin, not that the build is safe",
+      "slug": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+      "inputs": [
+        "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+        "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
+      ],
+      "provenance_urls": [
+        "https://www.stingrai.io/blog/slsa-artifact-provenance-acceptance-matrix-2026",
+        "https://sygentai.com/blog/2026-09-11-grade-the-artifact-a-checker-can-verify-not-the-agents-account-of-the-work",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-14T19:13:30Z",
+      "updated_at": "2026-12-14T19:13:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/provenance-attestation-proves-origin-not-that-the-build-is-safe.md"
     }
   ],
   "edges": [
@@ -46865,6 +46913,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+      "target": "raw-slsa-artifact-provenance-acceptance-matrix-2026"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-software-agent-wikipedia",
       "target": "raw-software-agent-wikipedia"
     },
@@ -52470,6 +52523,16 @@
       "target": "grounding-cannot-defend-against-poisoned-evidence-built-like-chains",
       "why": "A adds a new failure condition to the same structural lesson: in-place insider edits bypass ingestion-time provenance checks, extending B's claim that grounding/provenance cannot defend the retrieved channel.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+      "target": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+      "target": "verify-the-artifact-with-a-checker-the-agent-cannot-edit"
     },
     {
       "type": "SYNTHESIZES",
