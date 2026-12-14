@@ -2869,6 +2869,13 @@
   "publication": "Splunk",
   "date": "2026-09-11"
  },
+ "slsa-artifact-provenance-acceptance-matrix-2026": {
+  "title": "SLSA Artifact Provenance Acceptance Matrix (2026)",
+  "url": "https://www.stingrai.io/blog/slsa-artifact-provenance-acceptance-matrix-2026",
+  "authors": "Arafat Afzalzada",
+  "publication": "Stingrai Inc.",
+  "date": "2026-10-16"
+ },
  "software-agent-wikipedia": {
   "title": "Software agent (Wikipedia)",
   "url": "https://en.wikipedia.org/wiki/Software_agent",
