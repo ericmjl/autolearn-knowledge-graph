@@ -3254,6 +3254,13 @@
   "publication": "ape.socialcatalystlab.org",
   "date": "2026-09-25"
  },
+ "veriharness-scaling-agentic-verification-for-long-horizon-tasks": {
+  "title": "VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks",
+  "url": "https://www.alphaxiv.org/abs/2610.00972",
+  "authors": "Caiqi Zhang, Rujun Han, Zifeng Wang, Zoey CuiZhu, Nigel Collier, Tomas Pfister, Chen-Yu Lee",
+  "publication": "Alphaxiv",
+  "date": "2026-10-01"
+ },
  "warm-sandbox-pool-openhands-docs": {
   "title": "Warm Sandbox Pool - OpenHands Docs",
   "url": "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
