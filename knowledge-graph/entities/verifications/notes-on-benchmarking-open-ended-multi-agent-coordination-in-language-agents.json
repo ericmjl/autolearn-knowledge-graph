@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1456,
+ "completion_tokens": 1283,
+ "reasoning_tokens": 845,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.4,
+ "completion_tokens_all": 1283,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "alem",
+   "relation": "uses",
+   "target": "Craftax-like dynamics",
+   "verdict": "supported",
+   "reason": "Quote says alem is built on Craftax-like dynamics."
+  },
+  {
+   "id": 1,
+   "source": "alem",
+   "relation": "contrasts_with",
+   "target": "MARL baselines",
+   "verdict": "co_mention",
+   "reason": "Quote mentions alem and MARL baselines but does not contrast them."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.4-High",
+   "relation": "measured_by",
+   "target": "Base%",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.4-High's Base% across difficulties."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.4-High",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.4-High's Coord.% values."
+  },
+  {
+   "id": 4,
+   "source": "Gemini-3.1-Pro-High",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "verdict": "supported",
+   "reason": "Quote states Gemini-3.1-Pro-High reaches 17.5% Coord.%."
+  },
+  {
+   "id": 5,
+   "source": "Gemma-4-31B-it",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "verdict": "supported",
+   "reason": "Quote reports Gemma-4-31B-it Coord.% values."
+  },
+  {
+   "id": 6,
+   "source": "Gemini-3.1-Pro-High",
+   "relation": "measured_by",
+   "target": "Base%",
+   "verdict": "supported",
+   "reason": "Quote reports Gemini-3.1-Pro-High Base% values."
+  },
+  {
+   "id": 7,
+   "source": "Gemma-4-31B-it",
+   "relation": "measured_by",
+   "target": "Base%",
+   "verdict": "supported",
+   "reason": "Quote reports Gemma-4-31B-it Base% values."
+  },
+  {
+   "id": 8,
+   "source": "mixed-model teams",
+   "relation": "contrasts_with",
+   "target": "homogeneous baseline",
+   "verdict": "supported",
+   "reason": "Quote sets mixed-model teams against homogeneous baseline."
+  },
+  {
+   "id": 9,
+   "source": "mixed-model teams",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "verdict": "supported",
+   "reason": "Quote scores mixed-model teams on Coord.%."
+  },
+  {
+   "id": 10,
+   "source": "homogeneous baseline",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "verdict": "supported",
+   "reason": "Quote places homogeneous baseline on Coord.% comparison."
+  }
+ ]
+}

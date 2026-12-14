@@ -1,0 +1,62 @@
+{
+ "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1165,
+ "completion_tokens": 620,
+ "reasoning_tokens": 374,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.1,
+ "completion_tokens_all": 620,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-5.4-High",
+   "relation": "measured_by",
+   "target": "base-task score",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports GPT-5.4-High's base-task score."
+  },
+  {
+   "id": 1,
+   "source": "GPT-5.4-High",
+   "relation": "measured_by",
+   "target": "coordination reward",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports GPT-5.4-High's coordination reward."
+  },
+  {
+   "id": 2,
+   "source": "Gemini-3.1-Pro-High",
+   "relation": "measured_by",
+   "target": "base progress",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports Gemini-3.1-Pro-High's base progress."
+  },
+  {
+   "id": 3,
+   "source": "Gemini-3.1-Pro-High",
+   "relation": "measured_by",
+   "target": "coordination reward",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports Gemini-3.1-Pro-High's coordination reward."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5.4-High",
+   "relation": "contrasts_with",
+   "target": "Gemini-3.1-Pro-High",
+   "verdict": "supported",
+   "reason": "Quote sets the two models' profiles against each other."
+  },
+  {
+   "id": 5,
+   "source": "coordination",
+   "relation": "contrasts_with",
+   "target": "base-task competence",
+   "verdict": "supported",
+   "reason": "Quote says evaluate coordination separately from base-task competence."
+  }
+ ]
+}

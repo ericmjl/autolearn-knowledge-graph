@@ -1,0 +1,142 @@
+{
+ "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "319c7ee832611c8a",
+ "extracted_at": "2026-12-14T15:21:07-05:00",
+ "prompt_tokens": 1365,
+ "completion_tokens": 4846,
+ "reasoning_tokens": 3660,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 175.2,
+ "completion_tokens_all": 4846,
+ "entities": [
+  {
+   "name": "GPT-5.4-High",
+   "type": "Tool",
+   "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%) yet lands at 7.0%, 4.0%, and 4.2% coordination reward"
+  },
+  {
+   "name": "Gemini-3.1-Pro-High",
+   "type": "Tool",
+   "quote": "Gemini-3.1-Pro-High pairs 13.8% base progress with 17.5% coordination reward"
+  },
+  {
+   "name": "base-task score",
+   "type": "Metric",
+   "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%)"
+  },
+  {
+   "name": "coordination reward",
+   "type": "Metric",
+   "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%) yet lands at 7.0%, 4.0%, and 4.2% coordination reward"
+  },
+  {
+   "name": "base progress",
+   "type": "Metric",
+   "quote": "Gemini-3.1-Pro-High pairs 13.8% base progress with 17.5% coordination reward"
+  },
+  {
+   "name": "coordination",
+   "type": "Concept",
+   "quote": "Coordination is a distinct shortfall that a single aggregate score hides."
+  },
+  {
+   "name": "base-task competence",
+   "type": "Concept",
+   "quote": "Evaluate coordination separately from base-task competence, not as one aggregate"
+  },
+  {
+   "name": "coordination conversion",
+   "type": "Concept",
+   "quote": "the missing ingredient is coordination conversion, since most models never advance past Basic achievements."
+  },
+  {
+   "name": "aggregate score",
+   "type": "Concept",
+   "quote": "Coordination is a distinct shortfall that a single aggregate score hides."
+  },
+  {
+   "name": "separate axes",
+   "type": "Concept",
+   "quote": "report base progress and coordination reward on separate axes"
+  },
+  {
+   "name": "multi-agent systems",
+   "type": "Concept",
+   "quote": "Evaluate multi-agent systems with separated base and coordination scores per difficulty"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-5.4-High",
+   "relation": "measured_by",
+   "target": "base-task score",
+   "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports GPT-5.4-High's base-task score."
+  },
+  {
+   "source": "GPT-5.4-High",
+   "relation": "measured_by",
+   "target": "coordination reward",
+   "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%) yet lands at 7.0%, 4.0%, and 4.2% coordination reward",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports GPT-5.4-High's coordination reward."
+  },
+  {
+   "source": "Gemini-3.1-Pro-High",
+   "relation": "measured_by",
+   "target": "base progress",
+   "quote": "Gemini-3.1-Pro-High pairs 13.8% base progress with 17.5% coordination reward",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports Gemini-3.1-Pro-High's base progress."
+  },
+  {
+   "source": "Gemini-3.1-Pro-High",
+   "relation": "measured_by",
+   "target": "coordination reward",
+   "quote": "Gemini-3.1-Pro-High pairs 13.8% base progress with 17.5% coordination reward",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports Gemini-3.1-Pro-High's coordination reward."
+  },
+  {
+   "source": "GPT-5.4-High",
+   "relation": "contrasts_with",
+   "target": "Gemini-3.1-Pro-High",
+   "quote": "GPT-5.4-High's strong base score never translates into coordinated progress while Gemini-3.1-Pro-High's modest base score pairs with high coordination reward.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two models' profiles against each other."
+  },
+  {
+   "source": "coordination",
+   "relation": "contrasts_with",
+   "target": "base-task competence",
+   "quote": "Evaluate coordination separately from base-task competence, not as one aggregate",
+   "verifier": "supported",
+   "verifier_reason": "Quote says evaluate coordination separately from base-task competence."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "separate axes",
+    "relation": "contrasts_with",
+    "target": "aggregate score",
+    "quote": "report base progress and coordination reward on separate axes, because a single aggregate hides the gap that decomposition is supposed to close."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

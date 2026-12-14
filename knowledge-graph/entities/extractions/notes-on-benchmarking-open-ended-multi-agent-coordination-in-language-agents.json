@@ -1,0 +1,189 @@
+{
+ "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1b4235ac4629b0c0",
+ "extracted_at": "2026-12-14T15:21:48-05:00",
+ "prompt_tokens": 1864,
+ "completion_tokens": 6333,
+ "reasoning_tokens": 4736,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 216.9,
+ "completion_tokens_all": 6333,
+ "entities": [
+  {
+   "name": "alem",
+   "type": "Tool",
+   "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics"
+  },
+  {
+   "name": "Craftax-like dynamics",
+   "type": "Concept",
+   "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics"
+  },
+  {
+   "name": "MARL baselines",
+   "type": "Method",
+   "quote": "evaluates 13 zero-shot LLMs against trained MARL baselines"
+  },
+  {
+   "name": "GPT-5.4-High",
+   "type": "Tool",
+   "quote": "GPT-5.4-High reaches the second-highest Base% across difficulties (14.1%, 10.0%, 11.8%)"
+  },
+  {
+   "name": "Gemini-3.1-Pro-High",
+   "type": "Tool",
+   "quote": "the top model, Gemini-3.1-Pro-High, reaches 17.5% Coord.%"
+  },
+  {
+   "name": "Gemma-4-31B-it",
+   "type": "Tool",
+   "quote": "Removing communication drops Gemini-3.1-Pro-High from 17.5 to 5.3 Coord.% and Gemma-4-31B-it from 8.8 to 3.8 Coord.%"
+  },
+  {
+   "name": "mixed-model teams",
+   "type": "Concept",
+   "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.%"
+  },
+  {
+   "name": "homogeneous baseline",
+   "type": "Concept",
+   "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.%"
+  },
+  {
+   "name": "Coord.%",
+   "type": "Metric",
+   "quote": "the top model, Gemini-3.1-Pro-High, reaches 17.5% Coord.%"
+  },
+  {
+   "name": "Base%",
+   "type": "Metric",
+   "quote": "GPT-5.4-High reaches the second-highest Base% across difficulties (14.1%, 10.0%, 11.8%)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "alem",
+   "relation": "uses",
+   "target": "Craftax-like dynamics",
+   "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics",
+   "verifier": "supported",
+   "verifier_reason": "Quote says alem is built on Craftax-like dynamics.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT-5.4-High",
+   "relation": "measured_by",
+   "target": "Base%",
+   "quote": "GPT-5.4-High reaches the second-highest Base% across difficulties (14.1%, 10.0%, 11.8%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.4-High's Base% across difficulties."
+  },
+  {
+   "source": "GPT-5.4-High",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "quote": "GPT-5.4-High reaches the second-highest Base% across difficulties (14.1%, 10.0%, 11.8%) but its Coord.% is far lower (7.0%, 4.0%, 4.2%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.4-High's Coord.% values."
+  },
+  {
+   "source": "Gemini-3.1-Pro-High",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "quote": "the top model, Gemini-3.1-Pro-High, reaches 17.5% Coord.%",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Gemini-3.1-Pro-High reaches 17.5% Coord.%."
+  },
+  {
+   "source": "Gemma-4-31B-it",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "quote": "Removing communication drops Gemini-3.1-Pro-High from 17.5 to 5.3 Coord.% and Gemma-4-31B-it from 8.8 to 3.8 Coord.%",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemma-4-31B-it Coord.% values."
+  },
+  {
+   "source": "Gemini-3.1-Pro-High",
+   "relation": "measured_by",
+   "target": "Base%",
+   "quote": "Reducing reasoning to the lowest setting lowers Gemini-3.1-Pro-High's Coord.% from 17.5 to 9.7 and Base% from 13.8 to 10.3",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemini-3.1-Pro-High Base% values."
+  },
+  {
+   "source": "Gemma-4-31B-it",
+   "relation": "measured_by",
+   "target": "Base%",
+   "quote": "Gemma-4-31B-it's Coord.% from 8.8 to 5.5 and Base% from 7.3 to 4.6",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Gemma-4-31B-it Base% values."
+  },
+  {
+   "source": "mixed-model teams",
+   "relation": "contrasts_with",
+   "target": "homogeneous baseline",
+   "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.% by 3.3 percentage points on average",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets mixed-model teams against homogeneous baseline."
+  },
+  {
+   "source": "mixed-model teams",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.% by 3.3 percentage points on average",
+   "verifier": "supported",
+   "verifier_reason": "Quote scores mixed-model teams on Coord.%."
+  },
+  {
+   "source": "homogeneous baseline",
+   "relation": "measured_by",
+   "target": "Coord.%",
+   "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.% by 3.3 percentage points on average",
+   "verifier": "supported",
+   "verifier_reason": "Quote places homogeneous baseline on Coord.% comparison."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "JAX",
+    "type": "Tool",
+    "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "alem",
+    "relation": "uses",
+    "target": "JAX",
+    "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "alem",
+   "relation": "contrasts_with",
+   "target": "MARL baselines",
+   "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics, and evaluates 13 zero-shot LLMs against trained MARL baselines",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions alem and MARL baselines but does not contrast them."
+  }
+ ]
+}

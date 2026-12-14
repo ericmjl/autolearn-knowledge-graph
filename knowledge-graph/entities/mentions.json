@@ -15570,6 +15570,105 @@
   "how": "alias"
  },
  {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "GPT-5.4-High",
+  "type": "Tool",
+  "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%) yet lands at 7.0%, 4.0%, and 4.2% coordination reward",
+  "id": "gpt-5.4-high",
+  "how": "new"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "Gemini-3.1-Pro-High",
+  "type": "Tool",
+  "quote": "Gemini-3.1-Pro-High pairs 13.8% base progress with 17.5% coordination reward",
+  "id": "gemini-3.1-pro-high",
+  "how": "new"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "base-task score",
+  "type": "Metric",
+  "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%)",
+  "id": "base-task-score",
+  "how": "new"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "coordination reward",
+  "type": "Metric",
+  "quote": "GPT-5.4-High reaches the second-highest base-task score across difficulties (14.1%, 10.0%, 11.8%) yet lands at 7.0%, 4.0%, and 4.2% coordination reward",
+  "id": "coordination-reward",
+  "how": "new"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "base progress",
+  "type": "Metric",
+  "quote": "Gemini-3.1-Pro-High pairs 13.8% base progress with 17.5% coordination reward",
+  "id": "base-progress",
+  "how": "new"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "coordination",
+  "type": "Concept",
+  "quote": "Coordination is a distinct shortfall that a single aggregate score hides.",
+  "id": "coordination",
+  "how": "alias"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "base-task competence",
+  "type": "Concept",
+  "quote": "Evaluate coordination separately from base-task competence, not as one aggregate",
+  "id": "base-task-competence",
+  "how": "new"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "coordination conversion",
+  "type": "Concept",
+  "quote": "the missing ingredient is coordination conversion, since most models never advance past Basic achievements.",
+  "id": "coordination-conversion",
+  "how": "new"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "aggregate score",
+  "type": "Concept",
+  "quote": "Coordination is a distinct shortfall that a single aggregate score hides.",
+  "id": "aggregate-scores",
+  "how": "alias"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "separate axes",
+  "type": "Concept",
+  "quote": "report base progress and coordination reward on separate axes",
+  "id": "separate-axes",
+  "how": "new"
+ },
+ {
+  "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+  "kind": "evergreen",
+  "surface": "multi-agent systems",
+  "type": "Concept",
+  "quote": "Evaluate multi-agent systems with separated base and coordination scores per difficulty",
+  "id": "multi-agent-systems",
+  "how": "alias"
+ },
+ {
   "note": "evaluation-instruments-decay-with-age-and-exposure-and-refresh-restores-discriminative",
   "kind": "evergreen",
   "surface": "Evaluation instrument",
@@ -34854,6 +34953,96 @@
   "type": "Tool",
   "quote": "Llama-3.1-8B frequently fails format/instruction requirements",
   "id": "llama-3.1-8b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "alem",
+  "type": "Tool",
+  "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics",
+  "id": "alem",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "Craftax-like dynamics",
+  "type": "Concept",
+  "quote": "The paper introduces alem, a JAX-based benchmark for open-ended multi-agent coordination built on Craftax-like dynamics",
+  "id": "craftax-like-dynamics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "MARL baselines",
+  "type": "Method",
+  "quote": "evaluates 13 zero-shot LLMs against trained MARL baselines",
+  "id": "marl-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "GPT-5.4-High",
+  "type": "Tool",
+  "quote": "GPT-5.4-High reaches the second-highest Base% across difficulties (14.1%, 10.0%, 11.8%)",
+  "id": "gpt-5.4-high",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "Gemini-3.1-Pro-High",
+  "type": "Tool",
+  "quote": "the top model, Gemini-3.1-Pro-High, reaches 17.5% Coord.%",
+  "id": "gemini-3.1-pro-high",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "Gemma-4-31B-it",
+  "type": "Tool",
+  "quote": "Removing communication drops Gemini-3.1-Pro-High from 17.5 to 5.3 Coord.% and Gemma-4-31B-it from 8.8 to 3.8 Coord.%",
+  "id": "gemma-4-31b-it",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "mixed-model teams",
+  "type": "Concept",
+  "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.%",
+  "id": "mixed-model-teams",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "homogeneous baseline",
+  "type": "Concept",
+  "quote": "All six mixed-model teams on Hard scored below their homogeneous baseline on Coord.%",
+  "id": "homogeneous-baseline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "Coord.%",
+  "type": "Metric",
+  "quote": "the top model, Gemini-3.1-Pro-High, reaches 17.5% Coord.%",
+  "id": "coord.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
+  "kind": "source-note",
+  "surface": "Base%",
+  "type": "Metric",
+  "quote": "GPT-5.4-High reaches the second-highest Base% across difficulties (14.1%, 10.0%, 11.8%)",
+  "id": "base-agent",
   "how": "alias"
  },
  {
@@ -70116,7 +70305,7 @@
   "type": "Concept",
   "quote": "The source says a signed SLSA artifact provenance attestation is evidence to evaluate, not a deployment decision.",
   "id": "slsa-artifact-provenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
@@ -70125,7 +70314,7 @@
   "type": "Concept",
   "quote": "The source says a signed SLSA artifact provenance attestation is evidence to evaluate, not a deployment decision.",
   "id": "deployment-decision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
@@ -70134,7 +70323,7 @@
   "type": "Concept",
   "quote": "A valid provenance signature is not a safety claim.",
   "id": "provenance-signature",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
@@ -70143,7 +70332,7 @@
   "type": "Concept",
   "quote": "A valid provenance signature is not a safety claim.",
   "id": "safety-claim",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
@@ -70170,7 +70359,7 @@
   "type": "Concept",
   "quote": "Build track provenance describes how the package was built, while Source track evidence concerns the trustworthiness and completeness of how the source revision was created",
   "id": "build-track-provenance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
@@ -70179,7 +70368,7 @@
   "type": "Concept",
   "quote": "Build track provenance describes how the package was built, while Source track evidence concerns the trustworthiness and completeness of how the source revision was created",
   "id": "source-track-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
@@ -70188,7 +70377,7 @@
   "type": "Concept",
   "quote": "Mutable labels cannot replace the digest.",
   "id": "mutable-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
@@ -70206,7 +70395,7 @@
   "type": "Concept",
   "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call.",
   "id": "acceptance-record",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
@@ -70215,7 +70404,7 @@
   "type": "Concept",
   "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call.",
   "id": "policy-snapshot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-software-agent-wikipedia",
@@ -86217,7 +86406,7 @@
   "type": "Concept",
   "quote": "Provenance attestation proves where an artifact's bytes come from, not that the build is safe",
   "id": "attestation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
@@ -86253,7 +86442,7 @@
   "type": "Tool",
   "quote": "According to the SLSA source, unrecognized external parameters fail verification because a parameter the policy does not understand can change what was built",
   "id": "slsa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
@@ -86262,7 +86451,7 @@
   "type": "Concept",
   "quote": "the consumer should record the source, buildType and external parameter checks against a policy it controls rather than a level label",
   "id": "policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
@@ -86280,7 +86469,7 @@
   "type": "Concept",
   "quote": "correctness and origin are two separate decisions, each with its own gate",
   "id": "origin",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
@@ -86298,7 +86487,7 @@
   "type": "Concept",
   "quote": "Signature validity proves that the statement arrived through an accepted signing mechanism; it says nothing about whether the builder is approved for this release",
   "id": "signature-validity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
@@ -86307,7 +86496,7 @@
   "type": "Concept",
   "quote": "keep the digest binding and the trusted-builder map versioned",
   "id": "trusted-builder-map",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "provider-patches-close-the-path-the-application-owns-the-state-boundary",

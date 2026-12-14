@@ -14516,7 +14516,9 @@
   "base-agent": {
    "name": "base agent",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Base%"
+   ],
    "status": "auto"
   },
   "hackbench": {
@@ -27073,7 +27075,9 @@
   "aggregate-scores": {
    "name": "aggregate scores",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "aggregate score"
+   ],
    "status": "auto"
   },
   "sentinel-job": {
@@ -41912,6 +41916,90 @@
   "trusted-builder-map": {
    "name": "trusted-builder map",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-5.4-high": {
+   "name": "GPT-5.4-High",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gemini-3.1-pro-high": {
+   "name": "Gemini-3.1-Pro-High",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "base-task-score": {
+   "name": "base-task score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coordination-reward": {
+   "name": "coordination reward",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "base-progress": {
+   "name": "base progress",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "base-task-competence": {
+   "name": "base-task competence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coordination-conversion": {
+   "name": "coordination conversion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "separate-axes": {
+   "name": "separate axes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alem": {
+   "name": "alem",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "craftax-like-dynamics": {
+   "name": "Craftax-like dynamics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "marl-baselines": {
+   "name": "MARL baselines",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mixed-model-teams": {
+   "name": "mixed-model teams",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "homogeneous-baseline": {
+   "name": "homogeneous baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coord.": {
+   "name": "Coord.%",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -61849,6 +61937,56 @@
    "string": 0.8,
    "cosine": 0.687,
    "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT-5.4-High",
+   "b": "GPT-5.4 Thinking",
+   "b_id": "gpt-5.4-thinking",
+   "string": 0.786,
+   "cosine": 0.851,
+   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gemini-3.1-Pro-High",
+   "b": "Gemini 3.1 Pro",
+   "b_id": "gemini-3.1-pro",
+   "string": 0.848,
+   "cosine": 0.886,
+   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "base progress",
+   "b": "Progress",
+   "b_id": "progress",
+   "string": 0.762,
+   "cosine": 0.846,
+   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "separate axes",
+   "b": "separate keys",
+   "b_id": "separate-keys",
+   "string": 0.833,
+   "cosine": 0.759,
+   "note": "evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MARL baselines",
+   "b": "Eval baseline",
+   "b_id": "eval-baseline",
+   "string": 0.846,
+   "cosine": 0.797,
+   "note": "notes-on-benchmarking-open-ended-multi-agent-coordination-in-language-agents",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
