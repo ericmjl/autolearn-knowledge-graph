@@ -601,6 +601,13 @@
   "publication": "arXiv",
   "date": "2010-12-03"
  },
+ "beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic": {
+  "title": "Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models",
+  "url": "https://arxiv.org/html/2511.17602",
+  "authors": "Sushant Mehta",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering": {
   "title": "Bias in the Loop: Auditing LLM-as-a-Judge for Software Engineering",
   "url": "https://arxiv.org/html/2604.16790",
