@@ -202,6 +202,13 @@
   "publication": "Splunk",
   "date": "2026-02-12"
  },
+ "agent-observability-splunk-6c47c1": {
+  "title": "Agent Observability | Splunk",
+  "url": "https://galileo.ai/blog/calibrate-llm-judge-human-annotations",
+  "authors": "",
+  "publication": "Splunk",
+  "date": "2026-02-12"
+ },
  "agent-observability-splunk-ca1da2": {
   "title": "Agent Observability | Splunk",
   "url": "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery",
