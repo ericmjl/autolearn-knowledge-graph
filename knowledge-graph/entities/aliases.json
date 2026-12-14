@@ -41824,6 +41824,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "slsa-artifact-provenance": {
+   "name": "SLSA artifact provenance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deployment-decision": {
+   "name": "deployment decision",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-signature": {
+   "name": "provenance signature",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "safety-claim": {
+   "name": "safety claim",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "build-track-provenance": {
+   "name": "Build track provenance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-track-evidence": {
+   "name": "Source track evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mutable-labels": {
+   "name": "mutable labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "acceptance-record": {
+   "name": "acceptance record",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy-snapshot": {
+   "name": "policy snapshot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attestation": {
+   "name": "attestation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "slsa": {
+   "name": "SLSA",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "policy": {
+   "name": "policy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "origin": {
+   "name": "origin",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "signature-validity": {
+   "name": "signature validity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trusted-builder-map": {
+   "name": "trusted-builder map",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -61719,6 +61809,46 @@
    "string": 0.8,
    "cosine": 0.784,
    "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "deployment decision",
+   "b": "deployment distribution",
+   "b_id": "deployment-distribution",
+   "string": 0.81,
+   "cosine": 0.827,
+   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "safety claim",
+   "b": "safety cases",
+   "b_id": "safety-cases",
+   "string": 0.783,
+   "cosine": 0.818,
+   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "acceptance record",
+   "b": "acceptance checks",
+   "b_id": "acceptance-checks",
+   "string": 0.788,
+   "cosine": 0.832,
+   "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "attestation",
+   "b": "Attention",
+   "b_id": "attention",
+   "string": 0.8,
+   "cosine": 0.687,
+   "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

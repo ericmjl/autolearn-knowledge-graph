@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1147,
+ "completion_tokens": 1030,
+ "reasoning_tokens": 768,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.2,
+ "completion_tokens_all": 1030,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SLSA artifact provenance",
+   "relation": "contrasts_with",
+   "target": "deployment decision",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts provenance attestation with deployment decision."
+  },
+  {
+   "id": 1,
+   "source": "provenance signature",
+   "relation": "contrasts_with",
+   "target": "safety claim",
+   "verdict": "supported",
+   "reason": "Quote explicitly says provenance signature is not a safety claim."
+  },
+  {
+   "id": 2,
+   "source": "SBOM",
+   "relation": "contrasts_with",
+   "target": "provenance",
+   "verdict": "wrong_type",
+   "reason": "Quote says SBOM complements provenance, not that they contrast."
+  },
+  {
+   "id": 3,
+   "source": "Build track provenance",
+   "relation": "contrasts_with",
+   "target": "Source track evidence",
+   "verdict": "supported",
+   "reason": "Quote contrasts build-track provenance with source-track evidence."
+  },
+  {
+   "id": 4,
+   "source": "mutable labels",
+   "relation": "contrasts_with",
+   "target": "digest",
+   "verdict": "supported",
+   "reason": "Quote says mutable labels cannot replace the digest."
+  },
+  {
+   "id": 5,
+   "source": "acceptance record",
+   "relation": "depends_on",
+   "target": "digest",
+   "verdict": "supported",
+   "reason": "Record carries digest that controls the decision."
+  },
+  {
+   "id": 6,
+   "source": "acceptance record",
+   "relation": "depends_on",
+   "target": "policy snapshot",
+   "verdict": "supported",
+   "reason": "Record retains policy snapshot to reproduce the call."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5250d87a408bfb9c",
+ "extracted_at": "2026-12-14T14:25:06-05:00",
+ "prompt_tokens": 1511,
+ "completion_tokens": 4808,
+ "reasoning_tokens": 3888,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 418.8,
+ "completion_tokens_all": 16808,
+ "entities": [
+  {
+   "name": "attestation",
+   "type": "Concept",
+   "quote": "Provenance attestation proves where an artifact's bytes come from, not that the build is safe"
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "An SBOM rides alongside provenance, never instead of it: it lists components while provenance claims origin and build process"
+  },
+  {
+   "name": "SBOM",
+   "type": "Concept",
+   "quote": "An SBOM rides alongside provenance, never instead of it: it lists components while provenance claims origin and build process"
+  },
+  {
+   "name": "digest",
+   "type": "Concept",
+   "quote": "The first gate is the digest: the consumer computes the digest of the bytes being deployed and confirms that the statement's subject matches it"
+  },
+  {
+   "name": "SLSA",
+   "type": "Tool",
+   "quote": "According to the SLSA source, unrecognized external parameters fail verification because a parameter the policy does not understand can change what was built"
+  },
+  {
+   "name": "policy",
+   "type": "Concept",
+   "quote": "the consumer should record the source, buildType and external parameter checks against a policy it controls rather than a level label"
+  },
+  {
+   "name": "correctness",
+   "type": "Concept",
+   "quote": "a checkable artifact settles correctness, not provenance, because an answer that looks right may have been derived from the wrong data or recalled from training"
+  },
+  {
+   "name": "origin",
+   "type": "Concept",
+   "quote": "correctness and origin are two separate decisions, each with its own gate"
+  },
+  {
+   "name": "mutable labels",
+   "type": "Concept",
+   "quote": "Mutable labels cannot replace the digest: tags update, download pages serve new builds under familiar filenames"
+  },
+  {
+   "name": "signature validity",
+   "type": "Concept",
+   "quote": "Signature validity proves that the statement arrived through an accepted signing mechanism; it says nothing about whether the builder is approved for this release"
+  },
+  {
+   "name": "trusted-builder map",
+   "type": "Concept",
+   "quote": "keep the digest binding and the trusted-builder map versioned"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SBOM",
+   "relation": "contrasts_with",
+   "target": "provenance",
+   "quote": "An SBOM rides alongside provenance, never instead of it: it lists components while provenance claims origin and build process",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets SBOM and provenance as distinct, not interchangeable."
+  },
+  {
+   "source": "correctness",
+   "relation": "contrasts_with",
+   "target": "origin",
+   "quote": "correctness and origin are two separate decisions, each with its own gate",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates correctness and origin as distinct decisions."
+  },
+  {
+   "source": "mutable labels",
+   "relation": "contrasts_with",
+   "target": "digest",
+   "quote": "Mutable labels cannot replace the digest: tags update, download pages serve new builds under familiar filenames",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts mutable labels with digest as non-interchangeable."
+  },
+  {
+   "source": "SLSA",
+   "relation": "depends_on",
+   "target": "policy",
+   "quote": "According to the SLSA source, unrecognized external parameters fail verification because a parameter the policy does not understand can change what was built",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties SLSA verification to policy understanding parameters."
+  },
+  {
+   "source": "attestation",
+   "relation": "depends_on",
+   "target": "digest",
+   "quote": "The first gate is the digest: the consumer computes the digest of the bytes being deployed and confirms that the statement's subject matches it, because a valid attestation for a different package version or a different build does not bless the binary in hand",
+   "verifier": "supported",
+   "verifier_reason": "Quote makes digest match a required gate for attestation."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

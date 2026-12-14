@@ -27321,7 +27321,7 @@
   "type": "Method",
   "quote": "MiCP, a conformal prediction framework for multi-turn LLM reasoning, allocates the overall error budget across turns instead of applying a single global threshold.",
   "id": "micp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
@@ -27330,7 +27330,7 @@
   "type": "Method",
   "quote": "It assigns distinct error budgets to different turns, enabling early stopping while maintaining an overall coverage guarantee, which single-shot CP methods cannot provide.",
   "id": "single-shot-cp-methods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
@@ -27339,7 +27339,7 @@
   "type": "Method",
   "quote": "Every adaptive RAG and ReAct pipeline needs to decide when to stop",
   "id": "adaptive-rag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
@@ -27366,7 +27366,7 @@
   "type": "Dataset",
   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
   "id": "triviaqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
@@ -27393,7 +27393,7 @@
   "type": "Dataset",
   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
   "id": "2wikimhqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
@@ -27402,7 +27402,7 @@
   "type": "Tool",
   "quote": "On five single-hop and multi-hop QA benchmarks (NQ, TriviaQA, HotpotQA, MuSiQue, 2WikiMHQA) with Gemma-2-9B-IT, Qwen3.5-9B, and GPT-4o-mini, MiCP keeps coverage at or above 1-alpha and improves inference efficiency, with grid search over turn-budget allocations selecting the best policy.",
   "id": "gemma-2-9b-it",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-adaptive-stopping-for-multi-turn-llm-reasoning",
@@ -70110,6 +70110,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "SLSA artifact provenance",
+  "type": "Concept",
+  "quote": "The source says a signed SLSA artifact provenance attestation is evidence to evaluate, not a deployment decision.",
+  "id": "slsa-artifact-provenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "deployment decision",
+  "type": "Concept",
+  "quote": "The source says a signed SLSA artifact provenance attestation is evidence to evaluate, not a deployment decision.",
+  "id": "deployment-decision",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "provenance signature",
+  "type": "Concept",
+  "quote": "A valid provenance signature is not a safety claim.",
+  "id": "provenance-signature",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "safety claim",
+  "type": "Concept",
+  "quote": "A valid provenance signature is not a safety claim.",
+  "id": "safety-claim",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "SBOM",
+  "type": "Concept",
+  "quote": "An SBOM complements provenance but does not replace it.",
+  "id": "sbom",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "An SBOM complements provenance but does not replace it.",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "Build track provenance",
+  "type": "Concept",
+  "quote": "Build track provenance describes how the package was built, while Source track evidence concerns the trustworthiness and completeness of how the source revision was created",
+  "id": "build-track-provenance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "Source track evidence",
+  "type": "Concept",
+  "quote": "Build track provenance describes how the package was built, while Source track evidence concerns the trustworthiness and completeness of how the source revision was created",
+  "id": "source-track-evidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "mutable labels",
+  "type": "Concept",
+  "quote": "Mutable labels cannot replace the digest.",
+  "id": "mutable-labels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "digest",
+  "type": "Concept",
+  "quote": "Mutable labels cannot replace the digest.",
+  "id": "digests",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "acceptance record",
+  "type": "Concept",
+  "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call.",
+  "id": "acceptance-record",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+  "kind": "source-note",
+  "surface": "policy snapshot",
+  "type": "Concept",
+  "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call.",
+  "id": "policy-snapshot",
+  "how": "new"
+ },
+ {
   "note": "notes-on-software-agent-wikipedia",
   "kind": "source-note",
   "surface": "software agent",
@@ -83985,7 +84093,7 @@
   "type": "Method",
   "quote": "Naive per-turn conformal calibration gives no coverage guarantee",
   "id": "naive-per-turn-conformal-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
@@ -83994,7 +84102,7 @@
   "type": "Concept",
   "quote": "prefer the coverage-preserving budget over a bare margin guard",
   "id": "coverage-preserving-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
@@ -84003,7 +84111,7 @@
   "type": "Concept",
   "quote": "prefer the coverage-preserving budget over a bare margin guard",
   "id": "bare-margin-guard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
@@ -84012,7 +84120,7 @@
   "type": "Method",
   "quote": "with grid search over the per-turn allocation choosing the stopping policy",
   "id": "grid-search",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
@@ -84021,7 +84129,7 @@
   "type": "Concept",
   "quote": "a \"Can't Answer\" label is returned",
   "id": "can-t-answer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
@@ -84030,7 +84138,7 @@
   "type": "Concept",
   "quote": "interleaving beats context dumping when discrimination is the point",
   "id": "interleaving",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
@@ -84039,7 +84147,7 @@
   "type": "Concept",
   "quote": "interleaving beats context dumping when discrimination is the point",
   "id": "context-dumping",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-turn-conformal-error-budgets-turn-stopping-into-a-coverage-guaranteed-rule",
@@ -86101,6 +86209,105 @@
   "quote": "Where signing infrastructure is weak, graduate the bootstrapping levels: TLS URL verification capped at 0.5, hash pinning at 0.6, cross-source verification at 0.8, and full C2PA-style attestation at 1.0.",
   "id": "cross-source-verification",
   "how": "alias"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "attestation",
+  "type": "Concept",
+  "quote": "Provenance attestation proves where an artifact's bytes come from, not that the build is safe",
+  "id": "attestation",
+  "how": "new"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "An SBOM rides alongside provenance, never instead of it: it lists components while provenance claims origin and build process",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "SBOM",
+  "type": "Concept",
+  "quote": "An SBOM rides alongside provenance, never instead of it: it lists components while provenance claims origin and build process",
+  "id": "sbom",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "digest",
+  "type": "Concept",
+  "quote": "The first gate is the digest: the consumer computes the digest of the bytes being deployed and confirms that the statement's subject matches it",
+  "id": "digests",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "SLSA",
+  "type": "Tool",
+  "quote": "According to the SLSA source, unrecognized external parameters fail verification because a parameter the policy does not understand can change what was built",
+  "id": "slsa",
+  "how": "new"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "policy",
+  "type": "Concept",
+  "quote": "the consumer should record the source, buildType and external parameter checks against a policy it controls rather than a level label",
+  "id": "policy",
+  "how": "new"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "correctness",
+  "type": "Concept",
+  "quote": "a checkable artifact settles correctness, not provenance, because an answer that looks right may have been derived from the wrong data or recalled from training",
+  "id": "correctness",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "origin",
+  "type": "Concept",
+  "quote": "correctness and origin are two separate decisions, each with its own gate",
+  "id": "origin",
+  "how": "new"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "mutable labels",
+  "type": "Concept",
+  "quote": "Mutable labels cannot replace the digest: tags update, download pages serve new builds under familiar filenames",
+  "id": "mutable-labels",
+  "how": "alias"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "signature validity",
+  "type": "Concept",
+  "quote": "Signature validity proves that the statement arrived through an accepted signing mechanism; it says nothing about whether the builder is approved for this release",
+  "id": "signature-validity",
+  "how": "new"
+ },
+ {
+  "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+  "kind": "evergreen",
+  "surface": "trusted-builder map",
+  "type": "Concept",
+  "quote": "keep the digest binding and the trusted-builder map versioned",
+  "id": "trusted-builder-map",
+  "how": "new"
  },
  {
   "note": "provider-patches-close-the-path-the-application-owns-the-state-boundary",

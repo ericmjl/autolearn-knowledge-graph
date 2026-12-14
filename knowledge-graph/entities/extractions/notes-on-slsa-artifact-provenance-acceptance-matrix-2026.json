@@ -1,0 +1,145 @@
+{
+ "note": "notes-on-slsa-artifact-provenance-acceptance-matrix-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "fe7487b1b483dea0",
+ "extracted_at": "2026-12-14T14:21:39-05:00",
+ "prompt_tokens": 1620,
+ "completion_tokens": 4516,
+ "reasoning_tokens": 3376,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 215.0,
+ "completion_tokens_all": 4516,
+ "entities": [
+  {
+   "name": "SLSA artifact provenance",
+   "type": "Concept",
+   "quote": "The source says a signed SLSA artifact provenance attestation is evidence to evaluate, not a deployment decision."
+  },
+  {
+   "name": "deployment decision",
+   "type": "Concept",
+   "quote": "The source says a signed SLSA artifact provenance attestation is evidence to evaluate, not a deployment decision."
+  },
+  {
+   "name": "provenance signature",
+   "type": "Concept",
+   "quote": "A valid provenance signature is not a safety claim."
+  },
+  {
+   "name": "safety claim",
+   "type": "Concept",
+   "quote": "A valid provenance signature is not a safety claim."
+  },
+  {
+   "name": "SBOM",
+   "type": "Concept",
+   "quote": "An SBOM complements provenance but does not replace it."
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "An SBOM complements provenance but does not replace it."
+  },
+  {
+   "name": "Build track provenance",
+   "type": "Concept",
+   "quote": "Build track provenance describes how the package was built, while Source track evidence concerns the trustworthiness and completeness of how the source revision was created"
+  },
+  {
+   "name": "Source track evidence",
+   "type": "Concept",
+   "quote": "Build track provenance describes how the package was built, while Source track evidence concerns the trustworthiness and completeness of how the source revision was created"
+  },
+  {
+   "name": "mutable labels",
+   "type": "Concept",
+   "quote": "Mutable labels cannot replace the digest."
+  },
+  {
+   "name": "digest",
+   "type": "Concept",
+   "quote": "Mutable labels cannot replace the digest."
+  },
+  {
+   "name": "acceptance record",
+   "type": "Concept",
+   "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call."
+  },
+  {
+   "name": "policy snapshot",
+   "type": "Concept",
+   "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call."
+  }
+ ],
+ "relations": [
+  {
+   "source": "SLSA artifact provenance",
+   "relation": "contrasts_with",
+   "target": "deployment decision",
+   "quote": "The source says a signed SLSA artifact provenance attestation is evidence to evaluate, not a deployment decision.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts provenance attestation with deployment decision."
+  },
+  {
+   "source": "provenance signature",
+   "relation": "contrasts_with",
+   "target": "safety claim",
+   "quote": "A valid provenance signature is not a safety claim.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says provenance signature is not a safety claim."
+  },
+  {
+   "source": "Build track provenance",
+   "relation": "contrasts_with",
+   "target": "Source track evidence",
+   "quote": "Build track provenance describes how the package was built, while Source track evidence concerns the trustworthiness and completeness of how the source revision was created",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts build-track provenance with source-track evidence."
+  },
+  {
+   "source": "mutable labels",
+   "relation": "contrasts_with",
+   "target": "digest",
+   "quote": "Mutable labels cannot replace the digest.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says mutable labels cannot replace the digest."
+  },
+  {
+   "source": "acceptance record",
+   "relation": "depends_on",
+   "target": "digest",
+   "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call.",
+   "verifier": "supported",
+   "verifier_reason": "Record carries digest that controls the decision."
+  },
+  {
+   "source": "acceptance record",
+   "relation": "depends_on",
+   "target": "policy snapshot",
+   "quote": "An acceptance record must be reproducible for a later reviewer. The record carries both the familiar name and the immutable digest, with the digest controlling the decision, plus the verifier output, attestation reference and policy snapshot retained together so a release approver or auditor can reproduce the call.",
+   "verifier": "supported",
+   "verifier_reason": "Record retains policy snapshot to reproduce the call."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "SBOM",
+   "relation": "contrasts_with",
+   "target": "provenance",
+   "quote": "An SBOM complements provenance but does not replace it.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says SBOM complements provenance, not that they contrast."
+  }
+ ]
+}

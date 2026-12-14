@@ -1,0 +1,54 @@
+{
+ "note": "provenance-attestation-proves-origin-not-that-the-build-is-safe",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1038,
+ "completion_tokens": 918,
+ "reasoning_tokens": 723,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.6,
+ "completion_tokens_all": 918,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SBOM",
+   "relation": "contrasts_with",
+   "target": "provenance",
+   "verdict": "supported",
+   "reason": "Quote sets SBOM and provenance as distinct, not interchangeable."
+  },
+  {
+   "id": 1,
+   "source": "correctness",
+   "relation": "contrasts_with",
+   "target": "origin",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates correctness and origin as distinct decisions."
+  },
+  {
+   "id": 2,
+   "source": "mutable labels",
+   "relation": "contrasts_with",
+   "target": "digest",
+   "verdict": "supported",
+   "reason": "Quote contrasts mutable labels with digest as non-interchangeable."
+  },
+  {
+   "id": 3,
+   "source": "SLSA",
+   "relation": "depends_on",
+   "target": "policy",
+   "verdict": "supported",
+   "reason": "Quote ties SLSA verification to policy understanding parameters."
+  },
+  {
+   "id": 4,
+   "source": "attestation",
+   "relation": "depends_on",
+   "target": "digest",
+   "verdict": "supported",
+   "reason": "Quote makes digest match a required gate for attestation."
+  }
+ ]
+}
