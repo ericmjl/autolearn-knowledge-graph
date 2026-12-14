@@ -28903,6 +28903,61 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows.md"
+    },
+    {
+      "id": "raw-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "type": "RawArticle",
+      "label": "How to Run Human-in-the-Loop Evaluation for Large Language Model (LLM) Apps | Fiddler AI Blog",
+      "title": "How to Run Human-in-the-Loop Evaluation for Large Language Model (LLM) Apps | Fiddler AI Blog",
+      "url": "https://www.fiddler.ai/blog/human-in-the-loop-evaluation-llm-apps",
+      "hash_sha256": "383c58b493ac387d",
+      "fetched_at": "2026-12-14T03:04:55Z",
+      "fetch_status": "ok",
+      "domain": "www.fiddler.ai",
+      "path": "raw/how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog.md",
+      "created_at": "2026-12-14T03:26:27Z"
+    },
+    {
+      "id": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "type": "SourceNote",
+      "label": "Notes on: How to Run Human-in-the-Loop Evaluation for Large Language Model (LLM) Apps | Fiddler AI Blog",
+      "title": "Notes on: How to Run Human-in-the-Loop Evaluation for Large Language Model (LLM) Apps | Fiddler AI Blog",
+      "raw": "how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "url": "https://www.fiddler.ai/blog/human-in-the-loop-evaluation-llm-apps",
+      "created_at": "2026-12-14T03:07:09Z",
+      "updated_at": "2026-12-14T03:07:09Z",
+      "path": "source-notes/notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog.md"
+    },
+    {
+      "id": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+      "type": "EvergreenNote",
+      "label": "Human labels refresh golden sets and recalibrate judges in a closed loop",
+      "title": "Human labels refresh golden sets and recalibrate judges in a closed loop",
+      "slug": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+      "inputs": [
+        "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+        "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic"
+      ],
+      "provenance_urls": [
+        "https://www.fiddler.ai/blog/human-in-the-loop-evaluation-llm-apps",
+        "https://oneuptime.com/blog/post/2026-08-31-maintain-stale-llm-golden-dataset/view",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-14T03:20:23Z",
+      "updated_at": "2026-12-14T03:22:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop.md"
     }
   ],
   "edges": [
@@ -43665,6 +43720,111 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-token-is-not-a-unit-of-work",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "review-time-is-a-continuously-tracked-line-of-agent-cost",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -44773,6 +44933,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-regression-test-self-evolving-ai-agent-edits",
       "target": "raw-how-to-regression-test-self-evolving-ai-agent-edits"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "raw-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog"
     },
     {
       "type": "SUMMARIZES",
@@ -49759,6 +49924,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+      "target": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "human-labels-refresh-golden-sets-and-recalibrate-judges-in-a-closed-loop",
+      "target": "a-calibrated-judge-needs-a-golden-set-that-refreshes-with-production-traffic"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
       "target": "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems"
     },
@@ -53349,106 +53524,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-token-is-not-a-unit-of-work",
-      "target": "total-cost",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
-      "target": "agent-cost",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
-      "target": "total-cost",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy",
-      "target": "agent-cost",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
-      "target": "total-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-swe-mem-and-the-case-for-learned-compaction-what-adaptive-memory-management-means-for",
-      "target": "total-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-why-ai-agent-benchmarks-ignore-cost-and-why-it-matters",
-      "target": "total-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "eval-driven-model-routing-keeps-agents-on-the-cost-accuracy-frontier",
-      "target": "agent-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "optimize-agent-cost-and-accuracy-jointly-not-accuracy-alone",
-      "target": "agent-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "proactive-selective-compaction-beats-fixed-thresholds-on-cache-reuse",
-      "target": "total-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "review-time-is-a-continuously-tracked-line-of-agent-cost",
-      "target": "agent-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier",
-      "target": "total-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "runtime-budget-caps-not-self-prediction-keep-agent-cost-inside-a-per-task-ceiling",
-      "target": "agent-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
-      "target": "total-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows",
-      "target": "routing",
+      "source": "notes-on-how-to-run-human-in-the-loop-evaluation-for-large-language-model-llm-apps-fiddler-ai-blog",
+      "target": "token-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
