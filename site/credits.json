@@ -3212,6 +3212,13 @@
   "publication": "arXiv",
   "date": "2026-06-15"
  },
+ "tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent": {
+  "title": "Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations",
+  "url": "https://arxiv.org/html/2608.00711",
+  "authors": "Beijing",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "training-agents-to-self-report-misbehavior": {
   "title": "Training agents to self-report misbehavior",
   "url": "https://alignment.openai.com/self-incrimination/",
