@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1250,
+ "completion_tokens": 1210,
+ "reasoning_tokens": 924,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.3,
+ "completion_tokens_all": 1210,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LoRA evasion attack",
+   "relation": "evaluated_on",
+   "target": "Qwen2.5-1.5B-Instruct",
+   "verdict": "wrong_type",
+   "reason": "Quote says the attack uses Qwen2.5-1.5B-Instruct, not that it is evaluated on it."
+  },
+  {
+   "id": 1,
+   "source": "LoRA evasion attack",
+   "relation": "measured_by",
+   "target": "catch rate",
+   "verdict": "supported",
+   "reason": "Quote reports the attack cutting the catch rate from 96% to 3-14%."
+  },
+  {
+   "id": 2,
+   "source": "Qwen2.5-1.5B-Instruct",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "co_mention",
+   "reason": "Qwen2.5-1.5B-Instruct and AUROC appear together, but AUROC is not tied to the model."
+  },
+  {
+   "id": 3,
+   "source": "LoRA evasion attack",
+   "relation": "measured_by",
+   "target": "AUROC",
+   "verdict": "supported",
+   "reason": "Quote states the attack kept AUROC at 0.999 while cutting catch rate."
+  },
+  {
+   "id": 4,
+   "source": "fresh threshold",
+   "relation": "uses",
+   "target": "held-out clean true statements",
+   "verdict": "supported",
+   "reason": "Quote says the fresh threshold was set from held-out clean true statements."
+  },
+  {
+   "id": 5,
+   "source": "new threshold",
+   "relation": "depends_on",
+   "target": "output loss",
+   "verdict": "co_mention",
+   "reason": "Quote mentions output loss as a run condition, not a dependency of the threshold."
+  }
+ ]
+}

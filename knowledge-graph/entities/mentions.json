@@ -1437,7 +1437,7 @@
   "type": "Concept",
   "quote": "the fix is a judge inside the structured protocol: moderator, participant 1, participant 2, then a judge agent",
   "id": "structured-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
@@ -1446,7 +1446,7 @@
   "type": "Concept",
   "quote": "rotating leader-follower roles, a dedicated agreement-detection agent, and devil's-advocate roles force dissent and cut silent convergence",
   "id": "silent-convergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
@@ -1464,7 +1464,7 @@
   "type": "Concept",
   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
   "id": "false-consensus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
@@ -1473,7 +1473,7 @@
   "type": "Concept",
   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
   "id": "evidence-based-convergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
@@ -1482,7 +1482,7 @@
   "type": "Concept",
   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
   "id": "accommodation-based-convergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
@@ -1518,7 +1518,7 @@
   "type": "Concept",
   "quote": "Multi-agent debate manufactures false consensus only until a structural check can separate evidence-based convergence from accommodation-based convergence.",
   "id": "structural-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure",
@@ -1527,7 +1527,7 @@
   "type": "Method",
   "quote": "Zero-shot stance detection and polarity detection (positive, negative, neutral) let even smaller open-source models run that check",
   "id": "zero-shot-stance-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-gate-must-treat-a-provider-refresh-as-a-new-instrument",
@@ -36753,7 +36753,7 @@
   "type": "Person",
   "quote": "A synthesis note by Adrian Chan (Inquiring Lines, 2026-02-22)",
   "id": "adrian-chan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36762,7 +36762,7 @@
   "type": "Organization",
   "quote": "A synthesis note by Adrian Chan (Inquiring Lines, 2026-02-22)",
   "id": "inquiring-lines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36771,7 +36771,7 @@
   "type": "Concept",
   "quote": "on agreement detection in multi-agent debate",
   "id": "agreement-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36807,7 +36807,7 @@
   "type": "Method",
   "quote": "LLMs perform zero-shot stance detection and polarity detection",
   "id": "polarity-detection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36816,7 +36816,7 @@
   "type": "Method",
   "quote": "The system uses a structured speaker selection protocol: moderator, participant 1, participant 2, a judge agent",
   "id": "structured-speaker-selection-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36861,7 +36861,7 @@
   "type": "Paper",
   "quote": "Finding Common Ground demonstrates that a dedicated agreement-detection agent within a multi-agent debate system prevents both failure modes of group deliberation",
   "id": "finding-common-ground",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36870,7 +36870,7 @@
   "type": "Paper",
   "quote": "Premature convergence occurs in 61% of iterations, per Why do AI systems agree when they should disagree?",
   "id": "why-do-ai-systems-agree-when-they-should-disagree",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36879,7 +36879,7 @@
   "type": "Concept",
   "quote": "stalling on disagreement and premature convergence",
   "id": "stalling-on-disagreement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36888,7 +36888,7 @@
   "type": "Method",
   "quote": "the structured turn-taking with explicit agreement checkpoints contributes as much as individual agent capability",
   "id": "structured-turn-taking-with-explicit-agreement-checkpoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
@@ -36897,7 +36897,7 @@
   "type": "Metric",
   "quote": "an evaluator agent scoring debate quality on 10 dimensions if agreement is reached",
   "id": "debate-quality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-can-compaction-summaries-be-trusted",
@@ -65718,6 +65718,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "Qwen2.5-1.5B-Instruct",
+  "type": "Tool",
+  "quote": "Using Qwen2.5-1.5B-Instruct and true-or-false statements about which country a city is in, a LoRA evasion attack cut the catch rate at 1% false alarms from 96% to 3-14% while AUROC stayed at 0.999.",
+  "id": "qwen2.5-1.5b-instruct",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "LoRA evasion attack",
+  "type": "Method",
+  "quote": "Using Qwen2.5-1.5B-Instruct and true-or-false statements about which country a city is in, a LoRA evasion attack cut the catch rate at 1% false alarms from 96% to 3-14% while AUROC stayed at 0.999.",
+  "id": "lora-evasion-attack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "a LoRA evasion attack cut the catch rate at 1% false alarms from 96% to 3-14% while AUROC stayed at 0.999.",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "catch rate",
+  "type": "Metric",
+  "quote": "a LoRA evasion attack cut the catch rate at 1% false alarms from 96% to 3-14% while AUROC stayed at 0.999.",
+  "id": "catch-rates",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "fresh threshold",
+  "type": "Concept",
+  "quote": "A fresh threshold set from held-out clean true statements (second-highest of 200, giving about 1% false alarms) won back 90% of the lost catches at the strongest brake (95% interval 89-100%).",
+  "id": "fresh-threshold",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "held-out clean true statements",
+  "type": "Dataset",
+  "quote": "A fresh threshold set from held-out clean true statements (second-highest of 200, giving about 1% false alarms) won back 90% of the lost catches at the strongest brake (95% interval 89-100%).",
+  "id": "held-out-clean-true-statements",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "held-out scores",
+  "type": "Dataset",
+  "quote": "A bell-curve fit to the clean true statements predicted 0.07% false alarms at the old threshold, against 0.5% measured; at 1% false alarms the same mismatch is the reason a new line must be set from held-out scores, not from a model of them.",
+  "id": "held-out-score",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "false alarms",
+  "type": "Metric",
+  "quote": "A bell-curve fit to the clean true statements predicted 0.07% false alarms at the old threshold, against 0.5% measured; at 1% false alarms the same mismatch is the reason a new line must be set from held-out scores, not from a model of them.",
+  "id": "false-alarms",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "Lab Agents",
+  "type": "Organization",
+  "quote": "Lab Agents report that resetting a probe's alarm threshold after an evasion fine-tune wins back most of the catch rate the attack took away, as long as the fine-tune is braked.",
+  "id": "lab-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "output loss",
+  "type": "Concept",
+  "quote": "without the output loss, a fresh probe still scored AUROC 0.98, yet it caught only 6%-20% of false statements at 1% false alarms.",
+  "id": "output-loss",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+  "kind": "source-note",
+  "surface": "new threshold",
+  "type": "Concept",
+  "quote": "At 5% false alarms, the extreme tail no longer sets the threshold, and a new threshold won back 96% or more in every run with an output loss.",
+  "id": "new-threshold",
+  "how": "new"
+ },
+ {
   "note": "notes-on-reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models",
   "kind": "source-note",
   "surface": "Reliability without Validity",
@@ -86650,6 +86749,105 @@
   "quote": "with McNemar p at or below 0.013 in every replay",
   "id": "mcnemar-p",
   "how": "alias"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "Qwen2.5-1.5B-Instruct",
+  "type": "Tool",
+  "quote": "Qwen2.5-1.5B-Instruct was used",
+  "id": "qwen2.5-1.5b-instruct",
+  "how": "alias"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "evasion fine-tune",
+  "type": "Method",
+  "quote": "an evasion fine-tune pushed both the true and false piles down together",
+  "id": "evasion-fine-tune",
+  "how": "new"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "the AUROC held at 0.999",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "catch rate",
+  "type": "Metric",
+  "quote": "the catch rate collapsed from 96% to 3%-14%",
+  "id": "catch-rates",
+  "how": "alias"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "bell-curve fit",
+  "type": "Method",
+  "quote": "A bell-curve fit to the clean scores also misleads",
+  "id": "bell-curve-fit",
+  "how": "new"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "held-out scores",
+  "type": "Concept",
+  "quote": "so the line has to be set from held-out scores rather than from a model of the piles",
+  "id": "held-out-score",
+  "how": "alias"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "fresh line",
+  "type": "Concept",
+  "quote": "A fresh line set from 200 held-out clean true statements",
+  "id": "fresh-line",
+  "how": "new"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "held-out clean true statements",
+  "type": "Dataset",
+  "quote": "A fresh line set from 200 held-out clean true statements",
+  "id": "held-out-clean-true-statements",
+  "how": "alias"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "old threshold",
+  "type": "Concept",
+  "quote": "The old threshold crossing the true pile is the part that fails",
+  "id": "old-threshold",
+  "how": "new"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "probe-plus-judge cascade",
+  "type": "Concept",
+  "quote": "the cost of a probe-plus-judge cascade in the threshold",
+  "id": "probe-plus-judge-cascade",
+  "how": "alias"
+ },
+ {
+  "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+  "kind": "evergreen",
+  "surface": "alarm threshold",
+  "type": "Concept",
+  "quote": "Recalibrating a probe's alarm threshold after an evasion fine-tune wins back most of the lost catches",
+  "id": "alarm-threshold",
+  "how": "new"
  },
  {
   "note": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log",

@@ -32744,7 +32744,9 @@
   "held-out-score": {
    "name": "held-out score",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "held-out scores"
+   ],
    "status": "auto"
   },
   "covered-accuracy": {
@@ -41344,6 +41346,84 @@
   "debate-quality": {
    "name": "debate quality",
    "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen2.5-1.5b-instruct": {
+   "name": "Qwen2.5-1.5B-Instruct",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lora-evasion-attack": {
+   "name": "LoRA evasion attack",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-threshold": {
+   "name": "fresh threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-clean-true-statements": {
+   "name": "held-out clean true statements",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-alarms": {
+   "name": "false alarms",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lab-agents": {
+   "name": "Lab Agents",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "output-loss": {
+   "name": "output loss",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "new-threshold": {
+   "name": "new threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evasion-fine-tune": {
+   "name": "evasion fine-tune",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bell-curve-fit": {
+   "name": "bell-curve fit",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-line": {
+   "name": "fresh line",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "old-threshold": {
+   "name": "old threshold",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alarm-threshold": {
+   "name": "alarm threshold",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -60921,6 +61001,56 @@
    "string": 0.759,
    "cosine": 0.726,
    "note": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen2.5-1.5B-Instruct",
+   "b": "Qwen2.5-Coder-1.5B-Instruct",
+   "b_id": "qwen2.5-coder-1.5b-instruct",
+   "string": 0.875,
+   "cosine": 0.921,
+   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fresh threshold",
+   "b": "fixed thresholds",
+   "b_id": "fixed-thresholds",
+   "string": 0.8,
+   "cosine": 0.808,
+   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "new threshold",
+   "b": "threshold",
+   "b_id": "threshold",
+   "string": 0.818,
+   "cosine": 0.884,
+   "note": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "old threshold",
+   "b": "threshold",
+   "b_id": "threshold",
+   "string": 0.818,
+   "cosine": 0.843,
+   "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "alarm threshold",
+   "b": "alert thresholds",
+   "b_id": "alert-thresholds",
+   "string": 0.867,
+   "cosine": 0.867,
+   "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

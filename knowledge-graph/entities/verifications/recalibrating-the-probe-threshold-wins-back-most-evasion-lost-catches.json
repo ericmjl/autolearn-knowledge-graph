@@ -1,0 +1,54 @@
+{
+ "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1082,
+ "completion_tokens": 913,
+ "reasoning_tokens": 699,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.4,
+ "completion_tokens_all": 913,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Qwen2.5-1.5B-Instruct",
+   "relation": "uses",
+   "target": "evasion fine-tune",
+   "verdict": "co_mention",
+   "reason": "Qwen was used; evasion fine-tune is mentioned separately, not as something Qwen uses."
+  },
+  {
+   "id": 1,
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "catch rate",
+   "verdict": "supported",
+   "reason": "AUROC held while catch rate collapsed, setting them against each other."
+  },
+  {
+   "id": 2,
+   "source": "bell-curve fit",
+   "relation": "contrasts_with",
+   "target": "held-out scores",
+   "verdict": "supported",
+   "reason": "Bell-curve fit misleads; held-out scores are preferred instead."
+  },
+  {
+   "id": 3,
+   "source": "fresh line",
+   "relation": "depends_on",
+   "target": "held-out clean true statements",
+   "verdict": "supported",
+   "reason": "Fresh line is set from 200 held-out clean true statements."
+  },
+  {
+   "id": 4,
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "old threshold",
+   "verdict": "supported",
+   "reason": "AUROC is rejected as health signal; old threshold is the failing part."
+  }
+ ]
+}

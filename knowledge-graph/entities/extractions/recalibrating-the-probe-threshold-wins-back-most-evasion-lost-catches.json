@@ -1,0 +1,124 @@
+{
+ "note": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "18c58f6cde1be2e5",
+ "extracted_at": "2026-12-14T08:18:58-05:00",
+ "prompt_tokens": 1588,
+ "completion_tokens": 6724,
+ "reasoning_tokens": 5829,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 214.7,
+ "completion_tokens_all": 6724,
+ "entities": [
+  {
+   "name": "Qwen2.5-1.5B-Instruct",
+   "type": "Tool",
+   "quote": "Qwen2.5-1.5B-Instruct was used"
+  },
+  {
+   "name": "evasion fine-tune",
+   "type": "Method",
+   "quote": "an evasion fine-tune pushed both the true and false piles down together"
+  },
+  {
+   "name": "AUROC",
+   "type": "Metric",
+   "quote": "the AUROC held at 0.999"
+  },
+  {
+   "name": "catch rate",
+   "type": "Metric",
+   "quote": "the catch rate collapsed from 96% to 3%-14%"
+  },
+  {
+   "name": "bell-curve fit",
+   "type": "Method",
+   "quote": "A bell-curve fit to the clean scores also misleads"
+  },
+  {
+   "name": "held-out scores",
+   "type": "Concept",
+   "quote": "so the line has to be set from held-out scores rather than from a model of the piles"
+  },
+  {
+   "name": "fresh line",
+   "type": "Concept",
+   "quote": "A fresh line set from 200 held-out clean true statements"
+  },
+  {
+   "name": "held-out clean true statements",
+   "type": "Dataset",
+   "quote": "A fresh line set from 200 held-out clean true statements"
+  },
+  {
+   "name": "old threshold",
+   "type": "Concept",
+   "quote": "The old threshold crossing the true pile is the part that fails"
+  },
+  {
+   "name": "probe-plus-judge cascade",
+   "type": "Concept",
+   "quote": "the cost of a probe-plus-judge cascade in the threshold"
+  },
+  {
+   "name": "alarm threshold",
+   "type": "Concept",
+   "quote": "Recalibrating a probe's alarm threshold after an evasion fine-tune wins back most of the lost catches"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "catch rate",
+   "quote": "the AUROC held at 0.999 while the catch rate collapsed from 96% to 3%-14%",
+   "verifier": "supported",
+   "verifier_reason": "AUROC held while catch rate collapsed, setting them against each other."
+  },
+  {
+   "source": "bell-curve fit",
+   "relation": "contrasts_with",
+   "target": "held-out scores",
+   "quote": "A bell-curve fit to the clean scores also misleads, predicting 0.07% false alarms where the measured rate is 0.5%, so the line has to be set from held-out scores rather than from a model of the piles.",
+   "verifier": "supported",
+   "verifier_reason": "Bell-curve fit misleads; held-out scores are preferred instead."
+  },
+  {
+   "source": "fresh line",
+   "relation": "depends_on",
+   "target": "held-out clean true statements",
+   "quote": "A fresh line set from 200 held-out clean true statements won back 90% of the lost catches",
+   "verifier": "supported",
+   "verifier_reason": "Fresh line is set from 200 held-out clean true statements."
+  },
+  {
+   "source": "AUROC",
+   "relation": "contrasts_with",
+   "target": "old threshold",
+   "quote": "so AUROC is not the health signal. The old threshold crossing the true pile is the part that fails",
+   "verifier": "supported",
+   "verifier_reason": "AUROC is rejected as health signal; old threshold is the failing part."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Qwen2.5-1.5B-Instruct",
+   "relation": "uses",
+   "target": "evasion fine-tune",
+   "quote": "Qwen2.5-1.5B-Instruct was used: an evasion fine-tune pushed both the true and false piles down together",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen was used; evasion fine-tune is mentioned separately, not as something Qwen uses."
+  }
+ ]
+}
