@@ -1,0 +1,174 @@
+{
+ "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+ "verifier_version": "v2",
+ "candidates": 20,
+ "prompt_tokens": 1951,
+ "completion_tokens": 3222,
+ "reasoning_tokens": 2433,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 79.3,
+ "completion_tokens_all": 3222,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "OpenHands",
+   "relation": "uses",
+   "target": "Event Store pattern",
+   "verdict": "supported",
+   "reason": "Quote explicitly says OpenHands uses an Event Store pattern."
+  },
+  {
+   "id": 1,
+   "source": "Extract pattern",
+   "relation": "contrasts_with",
+   "target": "Event Store pattern",
+   "verdict": "supported",
+   "reason": "Quote sets Extract pattern (six agents) against Event Store pattern (OpenHands)."
+  },
+  {
+   "id": 2,
+   "source": "Gemini CLI",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "verdict": "supported",
+   "reason": "Quote says trigger thresholds differ sharply between Gemini CLI and OpenCode."
+  },
+  {
+   "id": 3,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "microcompact",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code adds five mechanisms including microcompact."
+  },
+  {
+   "id": 4,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "thrashing detection",
+   "verdict": "supported",
+   "reason": "Quote says Claude Code adds five mechanisms including thrashing detection."
+  },
+  {
+   "id": 5,
+   "source": "structured pre-compaction checklist",
+   "relation": "measured_by",
+   "target": "summary length",
+   "verdict": "supported",
+   "reason": "Quote says the checklist raised summary length, measuring it by that metric."
+  },
+  {
+   "id": 6,
+   "source": "OpenHands",
+   "relation": "contrasts_with",
+   "target": "Extract pattern",
+   "verdict": "supported",
+   "reason": "Quote contrasts OpenHands Event Store pattern with six agents' Extract pattern."
+  },
+  {
+   "id": 7,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "Extract pattern",
+   "verdict": "supported",
+   "reason": "Quote lists Codex CLI among agents using the Extract pattern."
+  },
+  {
+   "id": 8,
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "Extract pattern",
+   "verdict": "supported",
+   "reason": "Quote lists Claude Code among agents using the Extract pattern."
+  },
+  {
+   "id": 9,
+   "source": "Gemini CLI",
+   "relation": "uses",
+   "target": "Extract pattern",
+   "verdict": "supported",
+   "reason": "Quote lists Gemini CLI among agents using the Extract pattern."
+  },
+  {
+   "id": 10,
+   "source": "OpenCode",
+   "relation": "uses",
+   "target": "Extract pattern",
+   "verdict": "supported",
+   "reason": "Quote lists OpenCode among agents using the Extract pattern."
+  },
+  {
+   "id": 11,
+   "source": "microcompact",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote lists microcompact among Claude Code's five compaction mechanisms."
+  },
+  {
+   "id": 12,
+   "source": "Compact Instructions",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote lists Compact Instructions among Claude Code's five mechanisms."
+  },
+  {
+   "id": 13,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "/v1/responses/compact",
+   "verdict": "supported",
+   "reason": "Quote says Codex models in Codex CLI call the remote /v1/responses/compact endpoint."
+  },
+  {
+   "id": 14,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "AES-encrypted blob",
+   "verdict": "co_mention",
+   "reason": "Quote says Codex models receive an AES-encrypted blob, not that Codex CLI uses it."
+  },
+  {
+   "id": 15,
+   "source": "OpenCode",
+   "relation": "uses",
+   "target": "full summarisation",
+   "verdict": "supported",
+   "reason": "Quote describes OpenCode pruning before full summarisation as a last resort."
+  },
+  {
+   "id": 16,
+   "source": "Roo Code",
+   "relation": "uses",
+   "target": "tree-sitter",
+   "verdict": "supported",
+   "reason": "Quote says tree-sitter extracts signatures for Roo Code's compaction."
+  },
+  {
+   "id": 17,
+   "source": "seven-category checklist",
+   "relation": "measured_by",
+   "target": "summary length",
+   "verdict": "supported",
+   "reason": "Quote says the seven-category checklist raised summary length."
+  },
+  {
+   "id": 18,
+   "source": "long-horizon work",
+   "relation": "uses",
+   "target": "fresh subagents",
+   "verdict": "co_mention",
+   "reason": "Quote says long-horizon work should prefer fresh subagents, not that it uses them."
+  },
+  {
+   "id": 19,
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "follow-up turns",
+   "verdict": "supported",
+   "reason": "Quote equates compaction cost to about 21 follow-up turns."
+  }
+ ]
+}

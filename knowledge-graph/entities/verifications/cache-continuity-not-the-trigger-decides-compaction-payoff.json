@@ -1,0 +1,54 @@
+{
+ "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1046,
+ "completion_tokens": 629,
+ "reasoning_tokens": 444,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.9,
+ "completion_tokens_all": 629,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Compaction payoff",
+   "relation": "depends_on",
+   "target": "Cache continuity",
+   "verdict": "supported",
+   "reason": "Quote says payoff comes from cache continuity."
+  },
+  {
+   "id": 1,
+   "source": "Compaction payoff",
+   "relation": "depends_on",
+   "target": "Preservation checklist",
+   "verdict": "supported",
+   "reason": "Quote says payoff comes from preservation checklist."
+  },
+  {
+   "id": 2,
+   "source": "Gemini CLI",
+   "relation": "part_of",
+   "target": "Coding agents",
+   "verdict": "supported",
+   "reason": "Gemini CLI is named among seven coding agents."
+  },
+  {
+   "id": 3,
+   "source": "Gemini CLI",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "verdict": "supported",
+   "reason": "Quote contrasts Gemini CLI and OpenCode budgets."
+  },
+  {
+   "id": 4,
+   "source": "OpenCode",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "Quote juxtaposes OpenCode and Claude Code approaches."
+  }
+ ]
+}

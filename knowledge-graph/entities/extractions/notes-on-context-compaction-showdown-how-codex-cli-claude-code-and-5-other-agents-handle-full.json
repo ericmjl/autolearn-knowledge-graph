@@ -1,0 +1,342 @@
+{
+ "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "6d83e3a97adbbb9f",
+ "extracted_at": "2026-12-14T01:31:41-05:00",
+ "seconds": 906.6,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 17697,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows"
+  },
+  {
+   "name": "Context Compaction Showdown",
+   "type": "Paper",
+   "quote": "Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows"
+  },
+  {
+   "name": "Gemini CLI",
+   "type": "Tool",
+   "quote": "from Gemini CLI at 50% of the window to OpenCode at 96-99%"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "from Gemini CLI at 50% of the window to OpenCode at 96-99%"
+  },
+  {
+   "name": "OpenHands",
+   "type": "Tool",
+   "quote": "OpenHands uses an Event Store pattern"
+  },
+  {
+   "name": "Extract pattern",
+   "type": "Method",
+   "quote": "Six agents use the Extract pattern"
+  },
+  {
+   "name": "Event Store pattern",
+   "type": "Method",
+   "quote": "OpenHands uses an Event Store pattern"
+  },
+  {
+   "name": "microcompact",
+   "type": "Method",
+   "quote": "including microcompact and thrashing detection"
+  },
+  {
+   "name": "thrashing detection",
+   "type": "Method",
+   "quote": "including microcompact and thrashing detection"
+  },
+  {
+   "name": "KV cache invalidation",
+   "type": "Concept",
+   "quote": "The hidden cost is KV cache invalidation"
+  },
+  {
+   "name": "structured pre-compaction checklist",
+   "type": "Method",
+   "quote": "A structured pre-compaction checklist raised summary length"
+  },
+  {
+   "name": "summary length",
+   "type": "Metric",
+   "quote": "raised summary length from 1,643 to 2,455 tokens"
+  },
+  {
+   "name": "Compact Instructions",
+   "type": "Method",
+   "quote": "Compact Instructions that let users guide what the summariser preserves"
+  },
+  {
+   "name": "/v1/responses/compact",
+   "type": "Tool",
+   "quote": "call the remote /v1/responses/compact endpoint"
+  },
+  {
+   "name": "AES-encrypted blob",
+   "type": "Concept",
+   "quote": "receive an AES-encrypted blob the server decrypts"
+  },
+  {
+   "name": "full summarisation",
+   "type": "Method",
+   "quote": "Before full summarisation, OpenCode prunes"
+  },
+  {
+   "name": "Roo Code",
+   "type": "Tool",
+   "quote": "Roo Code tags instead of deletes."
+  },
+  {
+   "name": "tree-sitter",
+   "type": "Tool",
+   "quote": "tree-sitter extracts function signatures from referenced files to keep structural awareness after compaction."
+  },
+  {
+   "name": "Pi",
+   "type": "Tool",
+   "quote": "Pi uses separate prompt templates for initial and subsequent compactions and accumulates an XML record of which files were modified and how"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic cache reads cost roughly 92% less than cold reads, $0.019 versus $0.23 for 60,000 tokens."
+  },
+  {
+   "name": "KV cache",
+   "type": "Concept",
+   "quote": "Compaction destroys KV cache and costs turns."
+  },
+  {
+   "name": "seven-category checklist",
+   "type": "Method",
+   "quote": "Injecting a seven-category checklist (file paths, architectural decisions, error states, function signatures, test results, environment variables, pending tasks) before compaction raised summary length from 1,643 to 2,455 tokens, 49% more, at an additional cost of $0.013."
+  },
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "A compaction on a 125,000-token context costs $0.40, about 21 follow-up turns at cached rates"
+  },
+  {
+   "name": "fresh subagents",
+   "type": "Method",
+   "quote": "Long-horizon work should prefer fresh subagents and track compaction counts."
+  },
+  {
+   "name": "long-horizon work",
+   "type": "Concept",
+   "quote": "Long-horizon work should prefer fresh subagents and track compaction counts."
+  },
+  {
+   "name": "follow-up turns",
+   "type": "Metric",
+   "quote": "about 21 follow-up turns at cached rates"
+  }
+ ],
+ "relations": [
+  {
+   "source": "OpenHands",
+   "relation": "uses",
+   "target": "Event Store pattern",
+   "quote": "OpenHands uses an Event Store pattern: an append-only event log, suppression markers instead of deletion, and computed message views that keep compaction reversible.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says OpenHands uses an Event Store pattern.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Extract pattern",
+   "relation": "contrasts_with",
+   "target": "Event Store pattern",
+   "quote": "Six agents use the Extract pattern, summarising and replacing older turns, which discards original history and compounds information loss across rounds. OpenHands uses an Event Store pattern",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Extract pattern (six agents) against Event Store pattern (OpenHands)."
+  },
+  {
+   "source": "Gemini CLI",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "quote": "Trigger thresholds differ sharply, from Gemini CLI at 50% of the window to OpenCode at 96-99%",
+   "verifier": "supported",
+   "verifier_reason": "Quote says trigger thresholds differ sharply between Gemini CLI and OpenCode."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "microcompact",
+   "quote": "with Claude Code adding five mechanisms including microcompact and thrashing detection",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Code adds five mechanisms including microcompact.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "thrashing detection",
+   "quote": "with Claude Code adding five mechanisms including microcompact and thrashing detection",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Claude Code adds five mechanisms including thrashing detection.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "structured pre-compaction checklist",
+   "relation": "measured_by",
+   "target": "summary length",
+   "quote": "A structured pre-compaction checklist raised summary length from 1,643 to 2,455 tokens (49%) for a negligible cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the checklist raised summary length, measuring it by that metric."
+  },
+  {
+   "source": "OpenHands",
+   "relation": "contrasts_with",
+   "target": "Extract pattern",
+   "quote": "Six agents use the Extract pattern, summarising and replacing older turns, which discards original history and compounds information loss across rounds. OpenHands uses an Event Store pattern",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts OpenHands Event Store pattern with six agents' Extract pattern."
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "Extract pattern",
+   "quote": "Six of seven agents (Codex CLI, Claude Code, Gemini CLI, OpenCode, Roo Code, Pi) use the Extract pattern, summarising and replacing older messages with an LLM summary.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Codex CLI among agents using the Extract pattern.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "uses",
+   "target": "Extract pattern",
+   "quote": "Six of seven agents (Codex CLI, Claude Code, Gemini CLI, OpenCode, Roo Code, Pi) use the Extract pattern, summarising and replacing older messages with an LLM summary.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Claude Code among agents using the Extract pattern.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Gemini CLI",
+   "relation": "uses",
+   "target": "Extract pattern",
+   "quote": "Six of seven agents (Codex CLI, Claude Code, Gemini CLI, OpenCode, Roo Code, Pi) use the Extract pattern, summarising and replacing older messages with an LLM summary.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Gemini CLI among agents using the Extract pattern.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenCode",
+   "relation": "uses",
+   "target": "Extract pattern",
+   "quote": "Six of seven agents (Codex CLI, Claude Code, Gemini CLI, OpenCode, Roo Code, Pi) use the Extract pattern, summarising and replacing older messages with an LLM summary.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists OpenCode among agents using the Extract pattern.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "microcompact",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "quote": "Claude Code stacks five compaction mechanisms. Microcompact (inline cleanup without LLM), tool output clearing, full LLM summarisation, cross-session cache reuse, and Compact Instructions that let users guide what the summariser preserves.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists microcompact among Claude Code's five compaction mechanisms."
+  },
+  {
+   "source": "Compact Instructions",
+   "relation": "part_of",
+   "target": "Claude Code",
+   "quote": "Claude Code stacks five compaction mechanisms. Microcompact (inline cleanup without LLM), tool output clearing, full LLM summarisation, cross-session cache reuse, and Compact Instructions that let users guide what the summariser preserves.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists Compact Instructions among Claude Code's five mechanisms."
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "/v1/responses/compact",
+   "quote": "Codex CLI runs two separate compaction paths. Non-Codex models use a local LLM summarisation with a _summary prefix, while Codex models call the remote /v1/responses/compact endpoint and receive an AES-encrypted blob the server decrypts on the next turn.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Codex models in Codex CLI call the remote /v1/responses/compact endpoint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenCode",
+   "relation": "uses",
+   "target": "full summarisation",
+   "quote": "OpenCode protects the recent tool-output tail. Before full summarisation, OpenCode prunes content older than a protected last 40,000 tokens of tool output, with a minimum prunable threshold of 20,000 tokens, and treats compaction as a last resort.",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes OpenCode pruning before full summarisation as a last resort.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Roo Code",
+   "relation": "uses",
+   "target": "tree-sitter",
+   "quote": "Roo Code tags instead of deletes. Summarised segments are tagged with a condenseParent UUID rather than discarded, and tree-sitter extracts function signatures from referenced files to keep structural awareness after compaction.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says tree-sitter extracts signatures for Roo Code's compaction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "seven-category checklist",
+   "relation": "measured_by",
+   "target": "summary length",
+   "quote": "Injecting a seven-category checklist (file paths, architectural decisions, error states, function signatures, test results, environment variables, pending tasks) before compaction raised summary length from 1,643 to 2,455 tokens, 49% more, at an additional cost of $0.013.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the seven-category checklist raised summary length."
+  },
+  {
+   "source": "compaction",
+   "relation": "measured_by",
+   "target": "follow-up turns",
+   "quote": "A compaction on a 125,000-token context costs $0.40, about 21 follow-up turns at cached rates",
+   "verifier": "supported",
+   "verifier_reason": "Quote equates compaction cost to about 21 follow-up turns."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 39,
+  "relations": 23
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "AES-encrypted blob",
+   "quote": "Codex CLI runs two separate compaction paths. Non-Codex models use a local LLM summarisation with a _summary prefix, while Codex models call the remote /v1/responses/compact endpoint and receive an AES-encrypted blob the server decrypts on the next turn.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Codex models receive an AES-encrypted blob, not that Codex CLI uses it."
+  },
+  {
+   "source": "long-horizon work",
+   "relation": "uses",
+   "target": "fresh subagents",
+   "quote": "Long-horizon work should prefer fresh subagents and track compaction counts.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says long-horizon work should prefer fresh subagents, not that it uses them."
+  }
+ ]
+}

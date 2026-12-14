@@ -1,0 +1,129 @@
+{
+ "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0c0afe9a46d45921",
+ "extracted_at": "2026-12-14T01:22:38-05:00",
+ "prompt_tokens": 1356,
+ "completion_tokens": 3772,
+ "reasoning_tokens": 2858,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 366.2,
+ "completion_tokens_all": 15772,
+ "entities": [
+  {
+   "name": "Compaction payoff",
+   "type": "Concept",
+   "quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone."
+  },
+  {
+   "name": "Cache continuity",
+   "type": "Concept",
+   "quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone."
+  },
+  {
+   "name": "Preservation checklist",
+   "type": "Method",
+   "quote": "A structured preservation checklist grew the summary from 1,643 to 2,455 tokens at a cost of $0.013, with no earlier trigger fired."
+  },
+  {
+   "name": "KV cache",
+   "type": "Concept",
+   "quote": "The real cost sits in the KV cache."
+  },
+  {
+   "name": "Gemini CLI",
+   "type": "Tool",
+   "quote": "Gemini CLI fires at 50% of the window"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "OpenCode at 96-99% with the last 40,000 tokens of tool output protected"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code stacks five mechanisms before reaching a full summarisation"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic charges roughly $0.019 for a cached read against $0.23 cold for 60,000 tokens."
+  },
+  {
+   "name": "Post-compaction hit rate",
+   "type": "Metric",
+   "quote": "read the post-compaction hit rate and summary quality before crediting the compaction"
+  },
+  {
+   "name": "Coding agents",
+   "type": "Concept",
+   "quote": "the seven coding agents pick very different budgets: Gemini CLI fires at 50% of the window"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Compaction payoff",
+   "relation": "depends_on",
+   "target": "Cache continuity",
+   "quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says payoff comes from cache continuity."
+  },
+  {
+   "source": "Compaction payoff",
+   "relation": "depends_on",
+   "target": "Preservation checklist",
+   "quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says payoff comes from preservation checklist."
+  },
+  {
+   "source": "Gemini CLI",
+   "relation": "part_of",
+   "target": "Coding agents",
+   "quote": "the seven coding agents pick very different budgets: Gemini CLI fires at 50% of the window",
+   "verifier": "supported",
+   "verifier_reason": "Gemini CLI is named among seven coding agents."
+  },
+  {
+   "source": "Gemini CLI",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "quote": "Gemini CLI fires at 50% of the window, OpenCode at 96-99% with the last 40,000 tokens of tool output protected",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Gemini CLI and OpenCode budgets."
+  },
+  {
+   "source": "OpenCode",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "OpenCode at 96-99% with the last 40,000 tokens of tool output protected, and Claude Code stacks five mechanisms before reaching a full summarisation",
+   "verifier": "supported",
+   "verifier_reason": "Quote juxtaposes OpenCode and Claude Code approaches."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Compaction payoff",
+    "relation": "measured_by",
+    "target": "Post-compaction hit rate",
+    "quote": "read the post-compaction hit rate and summary quality before crediting the compaction"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

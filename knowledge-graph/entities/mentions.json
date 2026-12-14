@@ -7611,7 +7611,7 @@
   "type": "Concept",
   "quote": "This is a per-criterion version of the label-driven bias in the label-driven bias note",
   "id": "label-driven-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
@@ -7620,7 +7620,7 @@
   "type": "Method",
   "quote": "the bias runs through per-criterion binary verdicts rather than a single holistic score",
   "id": "per-criterion-binary-verdicts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
@@ -7629,7 +7629,7 @@
   "type": "Concept",
   "quote": "the bias runs through per-criterion binary verdicts rather than a single holistic score",
   "id": "single-holistic-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
@@ -7638,7 +7638,7 @@
   "type": "Method",
   "quote": "Ensembling multiple judges mitigates the bias in rubric settings just as in other settings",
   "id": "ensembling-multiple-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
@@ -7674,7 +7674,7 @@
   "type": "Concept",
   "quote": "Negative rubrics and subjective topics like communication and emergency referrals are particularly susceptible",
   "id": "negative-rubrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "budget-contracts-turn-sufficiency-gates-into-a-termination-condition",
@@ -7881,6 +7881,96 @@
   "type": "Concept",
   "quote": "samples, scaffolding)",
   "id": "scaffolding",
+  "how": "alias"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "Compaction payoff",
+  "type": "Concept",
+  "quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone.",
+  "id": "compaction-payoff",
+  "how": "new"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "Cache continuity",
+  "type": "Concept",
+  "quote": "Compaction payoff comes from cache continuity and the preservation checklist, not from the trigger alone.",
+  "id": "cache-continuity",
+  "how": "new"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "Preservation checklist",
+  "type": "Method",
+  "quote": "A structured preservation checklist grew the summary from 1,643 to 2,455 tokens at a cost of $0.013, with no earlier trigger fired.",
+  "id": "preservation-checklist",
+  "how": "new"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "KV cache",
+  "type": "Concept",
+  "quote": "The real cost sits in the KV cache.",
+  "id": "kv-cache",
+  "how": "alias"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "Gemini CLI",
+  "type": "Tool",
+  "quote": "Gemini CLI fires at 50% of the window",
+  "id": "gemini-cli",
+  "how": "alias"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "OpenCode at 96-99% with the last 40,000 tokens of tool output protected",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code stacks five mechanisms before reaching a full summarisation",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic charges roughly $0.019 for a cached read against $0.23 cold for 60,000 tokens.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "Post-compaction hit rate",
+  "type": "Metric",
+  "quote": "read the post-compaction hit rate and summary quality before crediting the compaction",
+  "id": "post-compaction-hit-rate",
+  "how": "new"
+ },
+ {
+  "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+  "kind": "evergreen",
+  "surface": "Coding agents",
+  "type": "Concept",
+  "quote": "the seven coding agents pick very different budgets: Gemini CLI fires at 50% of the window",
+  "id": "coding-agents",
   "how": "alias"
  },
  {
@@ -38367,6 +38457,249 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Codex CLI",
+  "type": "Tool",
+  "quote": "How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+  "id": "codex-cli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Context Compaction Showdown",
+  "type": "Paper",
+  "quote": "Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows",
+  "id": "context-compaction-showdown",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Gemini CLI",
+  "type": "Tool",
+  "quote": "from Gemini CLI at 50% of the window to OpenCode at 96-99%",
+  "id": "gemini-cli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "from Gemini CLI at 50% of the window to OpenCode at 96-99%",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "OpenHands",
+  "type": "Tool",
+  "quote": "OpenHands uses an Event Store pattern",
+  "id": "openhands",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Extract pattern",
+  "type": "Method",
+  "quote": "Six agents use the Extract pattern",
+  "id": "extract-pattern",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Event Store pattern",
+  "type": "Method",
+  "quote": "OpenHands uses an Event Store pattern",
+  "id": "event-store-pattern",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "microcompact",
+  "type": "Method",
+  "quote": "including microcompact and thrashing detection",
+  "id": "microcompact",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "thrashing detection",
+  "type": "Method",
+  "quote": "including microcompact and thrashing detection",
+  "id": "thrashing-detection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "KV cache invalidation",
+  "type": "Concept",
+  "quote": "The hidden cost is KV cache invalidation",
+  "id": "kv-cache-invalidation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "structured pre-compaction checklist",
+  "type": "Method",
+  "quote": "A structured pre-compaction checklist raised summary length",
+  "id": "structured-pre-compaction-checklist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "summary length",
+  "type": "Metric",
+  "quote": "raised summary length from 1,643 to 2,455 tokens",
+  "id": "summary-length",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Compact Instructions",
+  "type": "Method",
+  "quote": "Compact Instructions that let users guide what the summariser preserves",
+  "id": "compact-instructions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "/v1/responses/compact",
+  "type": "Tool",
+  "quote": "call the remote /v1/responses/compact endpoint",
+  "id": "v1-responses-compact",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "AES-encrypted blob",
+  "type": "Concept",
+  "quote": "receive an AES-encrypted blob the server decrypts",
+  "id": "aes-encrypted-blob",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "full summarisation",
+  "type": "Method",
+  "quote": "Before full summarisation, OpenCode prunes",
+  "id": "full-summarisation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Roo Code",
+  "type": "Tool",
+  "quote": "Roo Code tags instead of deletes.",
+  "id": "roo-code",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "tree-sitter",
+  "type": "Tool",
+  "quote": "tree-sitter extracts function signatures from referenced files to keep structural awareness after compaction.",
+  "id": "tree-sitter",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Pi",
+  "type": "Tool",
+  "quote": "Pi uses separate prompt templates for initial and subsequent compactions and accumulates an XML record of which files were modified and how",
+  "id": "pi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic cache reads cost roughly 92% less than cold reads, $0.019 versus $0.23 for 60,000 tokens.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "KV cache",
+  "type": "Concept",
+  "quote": "Compaction destroys KV cache and costs turns.",
+  "id": "kv-cache",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "seven-category checklist",
+  "type": "Method",
+  "quote": "Injecting a seven-category checklist (file paths, architectural decisions, error states, function signatures, test results, environment variables, pending tasks) before compaction raised summary length from 1,643 to 2,455 tokens, 49% more, at an additional cost of $0.013.",
+  "id": "seven-category-checklist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "A compaction on a 125,000-token context costs $0.40, about 21 follow-up turns at cached rates",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "fresh subagents",
+  "type": "Method",
+  "quote": "Long-horizon work should prefer fresh subagents and track compaction counts.",
+  "id": "fresh-subagent",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "long-horizon work",
+  "type": "Concept",
+  "quote": "Long-horizon work should prefer fresh subagents and track compaction counts.",
+  "id": "long-horizon-work",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+  "kind": "source-note",
+  "surface": "follow-up turns",
+  "type": "Metric",
+  "quote": "about 21 follow-up turns at cached rates",
+  "id": "follow-up-turns",
+  "how": "new"
+ },
+ {
   "note": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
   "kind": "source-note",
   "surface": "Context rot",
@@ -66903,7 +67236,7 @@
   "type": "Concept",
   "quote": "rubric-based evaluation, where judges issue binary verdicts on individual criteria",
   "id": "rubric-based-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
@@ -66939,7 +67272,7 @@
   "type": "Method",
   "quote": "Ensembling multiple judges helps mitigate SPB, but without fully eliminating it",
   "id": "ensembling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
@@ -66957,7 +67290,7 @@
   "type": "Paper",
   "quote": "Notes on: Self-Preference Bias in Rubric-Based Evaluation of Large Language Models",
   "id": "self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems",

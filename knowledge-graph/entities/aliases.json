@@ -24747,7 +24747,9 @@
   "fresh-subagent": {
    "name": "fresh subagent",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "fresh subagents"
+   ],
    "status": "auto"
   },
   "forked-subagent": {
@@ -40712,6 +40714,132 @@
   "self-preference-bias-in-rubric-based-evaluation-of-large-language-models": {
    "name": "Self-Preference Bias in Rubric-Based Evaluation of Large Language Models",
    "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-payoff": {
+   "name": "Compaction payoff",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache-continuity": {
+   "name": "Cache continuity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "preservation-checklist": {
+   "name": "Preservation checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "post-compaction-hit-rate": {
+   "name": "Post-compaction hit rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-compaction-showdown": {
+   "name": "Context Compaction Showdown",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "extract-pattern": {
+   "name": "Extract pattern",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "event-store-pattern": {
+   "name": "Event Store pattern",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "microcompact": {
+   "name": "microcompact",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "thrashing-detection": {
+   "name": "thrashing detection",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kv-cache-invalidation": {
+   "name": "KV cache invalidation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-pre-compaction-checklist": {
+   "name": "structured pre-compaction checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "summary-length": {
+   "name": "summary length",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compact-instructions": {
+   "name": "Compact Instructions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "v1-responses-compact": {
+   "name": "/v1/responses/compact",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aes-encrypted-blob": {
+   "name": "AES-encrypted blob",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "full-summarisation": {
+   "name": "full summarisation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "roo-code": {
+   "name": "Roo Code",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tree-sitter": {
+   "name": "tree-sitter",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "seven-category-checklist": {
+   "name": "seven-category checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-horizon-work": {
+   "name": "long-horizon work",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "follow-up-turns": {
+   "name": "follow-up turns",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -59869,6 +59997,86 @@
    "string": 0.778,
    "cosine": 0.567,
    "note": "notes-on-self-preference-bias-in-rubric-based-evaluation-of-large-language-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Post-compaction hit rate",
+   "b": "post-compaction error rate",
+   "b_id": "post-compaction-error-rate",
+   "string": 0.84,
+   "cosine": 0.85,
+   "note": "cache-continuity-not-the-trigger-decides-compaction-payoff",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Event Store pattern",
+   "b": "Vector store",
+   "b_id": "vector-store",
+   "string": 0.783,
+   "cosine": 0.694,
+   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "KV cache invalidation",
+   "b": "Cache invalidation",
+   "b_id": "cache-invalidation",
+   "string": 0.923,
+   "cosine": 0.839,
+   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Compact Instructions",
+   "b": "imperative instructions",
+   "b_id": "imperative-instructions",
+   "string": 0.78,
+   "cosine": 0.794,
+   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "/v1/responses/compact",
+   "b": "/responses/compact",
+   "b_id": "responses-compact",
+   "string": 0.919,
+   "cosine": 0.919,
+   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AES-encrypted blob",
+   "b": "encrypted blob",
+   "b_id": "encrypted-blob",
+   "string": 0.875,
+   "cosine": 0.857,
+   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "full summarisation",
+   "b": "LLM summarization",
+   "b_id": "llm-summarization",
+   "string": 0.857,
+   "cosine": 0.795,
+   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "long-horizon work",
+   "b": "long-horizon agents",
+   "b_id": "long-horizon-agents",
+   "string": 0.828,
+   "cosine": 0.851,
+   "note": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
