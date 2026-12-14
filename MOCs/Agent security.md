@@ -88,6 +88,7 @@
 - [[notes-on-know-thy-judge-on-the-robustness-meta-evaluation-of-llm-safety-judges|Know Thy Judge - On the Robustness Meta-Evaluation of LLM Safety Judges]]
 - [[notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for|Your Agent Has a Lethal Trifecta Nobody Shipped a Fix For]]
 - [[notes-on-linuxarena-a-control-setting-for-ai-agents-in-live-production-software-environments|LinuxArena: A Control Setting for AI Agents in Live Production Software Environments]]
+- [[notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs|Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change]]
 
 ## Notes
 

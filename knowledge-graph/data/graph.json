@@ -29417,6 +29417,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure.md"
+    },
+    {
+      "id": "raw-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+      "type": "RawArticle",
+      "label": "Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change",
+      "title": "Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change",
+      "url": "https://blog.kran.ai/rethreshold-probe-evasion",
+      "hash_sha256": "513e2baf6a8b4159",
+      "fetched_at": "2026-12-14T13:02:24Z",
+      "fetch_status": "ok",
+      "domain": "blog.kran.ai",
+      "path": "raw/recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs.md",
+      "created_at": "2026-12-14T13:14:45Z"
+    },
+    {
+      "id": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+      "type": "SourceNote",
+      "label": "Notes on: Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change",
+      "title": "Notes on: Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change",
+      "raw": "recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+      "url": "https://blog.kran.ai/rethreshold-probe-evasion",
+      "created_at": "2026-12-14T13:04:09Z",
+      "updated_at": "2026-12-14T13:04:09Z",
+      "path": "source-notes/notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs.md"
+    },
+    {
+      "id": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+      "type": "EvergreenNote",
+      "label": "Recalibrating the probe threshold wins back most evasion-lost catches",
+      "title": "Recalibrating the probe threshold wins back most evasion-lost catches",
+      "slug": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+      "inputs": [
+        "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+        "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
+      ],
+      "provenance_urls": [
+        "https://blog.kran.ai/rethreshold-probe-evasion",
+        "https://ai.satyajit.si/articles/activation-probe-monitors",
+        "https://arxiv.org/html/2609.19101v2",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://www.goodfire.com/research/reward-hacking-activation-monitors"
+      ],
+      "created_at": "2026-12-14T13:10:58Z",
+      "updated_at": "2026-12-14T13:10:58Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches.md"
     }
   ],
   "edges": [
@@ -44473,6 +44525,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -46316,6 +46375,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-reasoning-models-openai-api",
       "target": "raw-reasoning-models-openai-api"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs",
+      "target": "raw-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
     },
     {
       "type": "SUMMARIZES",
@@ -52307,6 +52371,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+      "target": "notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches",
+      "target": "probe-cascade-cost-lives-in-the-threshold-not-the-probe"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "reconstruction-decodes-the-attacker-s-own-channels-not-the-raw-log",
       "target": "notes-on-brief-independent-investigation-of-agents-behavior-reasoning-and-collaboration-in-the"
     },
@@ -54314,13 +54388,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm",
-      "target": "multi-agent-systems",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

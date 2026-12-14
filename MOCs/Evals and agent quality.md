@@ -235,6 +235,7 @@
 - [[notes-on-veriharness-scaling-agentic-verification-for-long-horizon-tasks|VeriHarness: Scaling Agentic Verification for Long-Horizon Tasks]]
 - [[notes-on-agent-observability-splunk-6c47c1|Agent Observability | Splunk]]
 - [[notes-on-can-ai-systems-detect-when-they-ve-genuinely-reached-agreement-synthesis-note-from-llm|Can AI systems detect when they've genuinely reached agreement? · synthesis note from LLM research papers]]
+- [[notes-on-recalibrating-probe-thresholds-undoes-most-probe-evasion-in-qwen2-5-1-5b-when-outputs|Recalibrating Probe Thresholds Undoes Most Probe Evasion in Qwen2.5-1.5B When Outputs Barely Change]]
 
 ## Notes
 
@@ -491,6 +492,7 @@
 - [[a-same-model-verifier-must-test-disagreement-and-consensus|A same-model verifier must test disagreement and consensus]]
 - [[full-fidelity-tracing-turns-production-failures-into-their-cause|Full-fidelity tracing turns production failures into their cause]]
 - [[a-judge-agent-gates-convergence-so-silent-agreement-becomes-a-visible-failure|A judge agent gates convergence so silent agreement becomes a visible failure]]
+- [[recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches|Recalibrating the probe threshold wins back most evasion-lost catches]]
 
 ## Open questions
 

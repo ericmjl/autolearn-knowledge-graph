@@ -270,6 +270,7 @@
 - [[a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it|A compaction trigger needs its measurement anchored to the conversation that produced it]]
 - [[step-credit-and-per-bucket-pass-k-are-the-same-specificity-problem|Step credit and per-bucket pass^k are the same specificity problem]]
 - [[cache-continuity-not-the-trigger-decides-compaction-payoff|Cache continuity, not the trigger, decides compaction payoff]]
+- [[recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches|Recalibrating the probe threshold wins back most evasion-lost catches]]
 
 ## Open questions
 
