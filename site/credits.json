@@ -1679,6 +1679,13 @@
   "publication": "Huggingface",
   "date": "2026-02-18"
  },
+ "illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages": {
+  "title": "Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts",
+  "url": "https://arxiv.org/html/2610.41012",
+  "authors": "Mehrdad Ghassabi Affiliation University",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "improving-token-efficiency-in-github-agentic-workflows": {
   "title": "Improving token efficiency in GitHub Agentic Workflows",
   "url": "https://github.blog/ai-and-ml/github-copilot/improving-token-efficiency-in-github-agentic-workflows/",
