@@ -25131,7 +25131,9 @@
   "mcp-style-agent": {
    "name": "MCP-style agent",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "MCP-style agents"
+   ],
    "status": "auto"
   },
   "staging": {
@@ -40349,6 +40351,96 @@
   },
   "measurement": {
    "name": "measurement",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trifecta-circuit": {
+   "name": "trifecta circuit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-layer-guardrails": {
+   "name": "prompt-layer guardrails",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "action-layer-monitoring": {
+   "name": "action-layer monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-approval-gates": {
+   "name": "human approval gates",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-task-least-privilege": {
+   "name": "per-task least privilege",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "image-rendering": {
+   "name": "image rendering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gitlab-duo": {
+   "name": "GitLab Duo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trust-boundary": {
+   "name": "trust boundary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "support-ticket-injection": {
+   "name": "support-ticket injection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "willison": {
+   "name": "Willison",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cyera-labs": {
+   "name": "Cyera Labs",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-kernel": {
+   "name": "Semantic Kernel",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "owasp-top-10-for-agentic-applications": {
+   "name": "OWASP Top 10 for Agentic Applications",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "guardrail-products": {
+   "name": "guardrail products",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "architecture": {
+   "name": "architecture",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -59277,6 +59369,66 @@
    "string": 0.786,
    "cosine": 0.874,
    "note": "notes-on-counting-the-prompt-the-model-actually-saw",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "action-layer monitoring",
+   "b": "multi-layer monitoring system",
+   "b_id": "multi-layer-monitoring-system",
+   "string": 0.844,
+   "cosine": 0.818,
+   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human approval gates",
+   "b": "Human approval",
+   "b_id": "human-approval",
+   "string": 0.848,
+   "cosine": 0.863,
+   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-task least privilege",
+   "b": "least privilege",
+   "b_id": "least-privilege",
+   "string": 0.769,
+   "cosine": 0.863,
+   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GitLab Duo",
+   "b": "GitLab's Duo Chatbot",
+   "b_id": "gitlab-s-duo-chatbot",
+   "string": 0.667,
+   "cosine": 0.872,
+   "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "guardrail products",
+   "b": "Guardrail models",
+   "b_id": "guardrail-models",
+   "string": 0.75,
+   "cosine": 0.844,
+   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "architecture",
+   "b": "Eval architecture",
+   "b_id": "eval-architecture",
+   "string": 0.828,
+   "cosine": 0.775,
+   "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

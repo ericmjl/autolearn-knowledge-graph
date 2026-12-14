@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "58b299e7d0c80c57",
+ "extracted_at": "2026-12-13T19:20:01-05:00",
+ "prompt_tokens": 1954,
+ "completion_tokens": 5173,
+ "reasoning_tokens": 4367,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 246.9,
+ "completion_tokens_all": 5173,
+ "entities": [
+  {
+   "name": "lethal trifecta",
+   "type": "Concept",
+   "quote": "The lethal trifecta is a structural vulnerability baked into most production agents."
+  },
+  {
+   "name": "Willison",
+   "type": "Person",
+   "quote": "Willison's formulation: an agent is dangerous when it holds private data access, exposure to untrusted content, and external communication."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "type": "Tool",
+   "quote": "Microsoft 365 Copilot reached organizational data, untrusted email, and external channels in a working exploit."
+  },
+  {
+   "name": "Cyera Labs",
+   "type": "Organization",
+   "quote": "Cyera Labs documented a customer hiding a prompt injection inside a support ticket."
+  },
+  {
+   "name": "GitHub MCP",
+   "type": "Tool",
+   "quote": "GitHub MCP and GitLab Duo both fell to injected instructions in public content."
+  },
+  {
+   "name": "GitLab Duo",
+   "type": "Tool",
+   "quote": "GitHub MCP and GitLab Duo both fell to injected instructions in public content."
+  },
+  {
+   "name": "Semantic Kernel",
+   "type": "Tool",
+   "quote": "Microsoft's Defender Security Research Team found two Semantic Kernel CVEs in May 2026."
+  },
+  {
+   "name": "MCP",
+   "type": "Tool",
+   "quote": "The MCP surface grew fast and is now a government-flagged concern."
+  },
+  {
+   "name": "OWASP Top 10 for Agentic Applications",
+   "type": "Paper",
+   "quote": "the OWASP Top 10 for Agentic Applications (December 2025) codified risks like agent goal hijacking and tool misuse."
+  },
+  {
+   "name": "guardrail products",
+   "type": "Concept",
+   "quote": "Guardrail products do not prevent the trifecta and are not the answer."
+  },
+  {
+   "name": "architecture",
+   "type": "Concept",
+   "quote": "Production agents need architecture, not a guardrail product."
+  },
+  {
+   "name": "prompt injection",
+   "type": "Concept",
+   "quote": "Prompt injection weaponized through tool use reaches remote code execution."
+  }
+ ],
+ "relations": [
+  {
+   "source": "lethal trifecta",
+   "relation": "proposed_by",
+   "target": "Willison",
+   "quote": "The lethal trifecta is a structural vulnerability baked into most production agents.** Willison's formulation: an agent is dangerous when it holds private data access, exposure to untrusted content, and external communication.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the lethal trifecta to Willison's formulation."
+  },
+  {
+   "source": "architecture",
+   "relation": "contrasts_with",
+   "target": "guardrail products",
+   "quote": "Production agents need architecture, not a guardrail product.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets architecture against guardrail product as alternatives."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "guardrail products",
+    "relation": "contrasts_with",
+    "target": "lethal trifecta",
+    "quote": "Guardrail products do not prevent the trifecta and are not the answer."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

@@ -402,7 +402,7 @@
   "type": "Concept",
   "quote": "A compaction trigger can misfire by reusing a number that belongs to a different conversation, not by misreading its threshold.",
   "id": "compaction_trigger",
-  "how": "auto-merge string=0.94 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
@@ -411,7 +411,7 @@
   "type": "Tool",
   "quote": "a gptme trigger counted a local text estimate of the stored log while the provider counted the actual request",
   "id": "gptme",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
@@ -420,7 +420,7 @@
   "type": "Concept",
   "quote": "a gptme trigger counted a local text estimate of the stored log while the provider counted the actual request",
   "id": "local-text-estimate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it",
@@ -438,7 +438,7 @@
   "type": "Concept",
   "quote": "a long window pushes the trigger into the model and leaves only a harness backstop",
   "id": "harness-backstop",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-compiled-wiki-needs-a-lifecycle-or-it-fills-with-plausible-noise",
@@ -3553,6 +3553,114 @@
   "quote": "the abstention share is often the first observable symptom of prompt instability or distribution shift",
   "id": "distribution-shift",
   "how": "alias"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "trifecta circuit",
+  "type": "Concept",
+  "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
+  "id": "trifecta-circuit",
+  "how": "new"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "prompt-layer guardrails",
+  "type": "Concept",
+  "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
+  "id": "prompt-layer-guardrails",
+  "how": "new"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "action-layer monitoring",
+  "type": "Method",
+  "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
+  "id": "action-layer-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "human approval gates",
+  "type": "Method",
+  "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
+  "id": "human-approval-gates",
+  "how": "new"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "MCP-style agents",
+  "type": "Method",
+  "quote": "Run MCP-style agents with per-task least privilege, monitor tool calls and data flows, and require human approval before any action that reads restricted data and sends it out.",
+  "id": "mcp-style-agent",
+  "how": "alias"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "per-task least privilege",
+  "type": "Concept",
+  "quote": "Run MCP-style agents with per-task least privilege, monitor tool calls and data flows, and require human approval before any action that reads restricted data and sends it out.",
+  "id": "per-task-least-privilege",
+  "how": "new"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "Microsoft 365 Copilot",
+  "type": "Tool",
+  "quote": "Microsoft 365 Copilot reached organizational data through image rendering",
+  "id": "microsoft-365-copilot",
+  "how": "alias"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "image rendering",
+  "type": "Method",
+  "quote": "Microsoft 365 Copilot reached organizational data through image rendering",
+  "id": "image-rendering",
+  "how": "new"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "GitHub MCP",
+  "type": "Tool",
+  "quote": "GitHub MCP and GitLab Duo leaked private repositories through public content",
+  "id": "github-mcp",
+  "how": "alias"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "GitLab Duo",
+  "type": "Tool",
+  "quote": "GitHub MCP and GitLab Duo leaked private repositories through public content",
+  "id": "gitlab-duo",
+  "how": "new"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "trust boundary",
+  "type": "Concept",
+  "quote": "stop any action that crosses a trust boundary without a human approval",
+  "id": "trust-boundary",
+  "how": "new"
+ },
+ {
+  "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+  "kind": "evergreen",
+  "surface": "support-ticket injection",
+  "type": "Concept",
+  "quote": "after a support-ticket injection",
+  "id": "support-ticket-injection",
+  "how": "new"
  },
  {
   "note": "activation-patterns-expose-rag-poisoning-that-retrieval-filters-miss",
@@ -38562,7 +38670,7 @@
   "type": "Paper",
   "quote": "Notes on: Counting the Prompt the Model Actually Saw",
   "id": "counting-the-prompt-the-model-actually-saw",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38571,7 +38679,7 @@
   "type": "Organization",
   "quote": "Link: <https://timetobuildbob.com/blog/counting-the-prompt-the-model-actually-saw/>",
   "id": "timetobuildbob.com",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38589,7 +38697,7 @@
   "type": "Concept",
   "quote": "In gptme, a context-compaction trigger counted a local text estimate of the stored conversation log while the provider counted the actual request",
   "id": "context-compaction-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38598,7 +38706,7 @@
   "type": "Person",
   "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline",
   "id": "bob",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38607,7 +38715,7 @@
   "type": "Method",
   "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline",
   "id": "submitted-fix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38616,7 +38724,7 @@
   "type": "Metric",
   "quote": "Bob's submitted fix (gptme/gptme#4036) uses the provider's reported input usage as the baseline",
   "id": "provider-s-reported-input-usage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38625,7 +38733,7 @@
   "type": "Concept",
   "quote": "Cached tokens stay input context even when billing differs, and a measurement is reused only while its anchored prefix still matches.",
   "id": "cached-tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38643,7 +38751,7 @@
   "type": "Concept",
   "quote": "The local estimate of the conversation log is useful but is not the complete provider-bound request",
   "id": "local-estimate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38652,7 +38760,7 @@
   "type": "Concept",
   "quote": "The provider's input-usage report measures the request it processed rather than the text-only approximation.",
   "id": "input-usage-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38679,7 +38787,7 @@
   "type": "Concept",
   "quote": "totaling 1,010 input tokens against a 1,000-token compaction budget.",
   "id": "compaction-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38724,7 +38832,7 @@
   "type": "Method",
   "quote": "Fresh request-time enrichment can change the size",
   "id": "request-time-enrichment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38733,7 +38841,7 @@
   "type": "Tool",
   "quote": "both CLI and server request paths attach the measurement",
   "id": "cli",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38742,7 +38850,7 @@
   "type": "Concept",
   "quote": "both CLI and server request paths attach the measurement",
   "id": "server-request-paths",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38760,7 +38868,7 @@
   "type": "Concept",
   "quote": "Regression coverage checks the cached-input trigger, tail growth, prefix edits",
   "id": "cached-input-trigger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38769,7 +38877,7 @@
   "type": "Method",
   "quote": "Regression coverage checks the cached-input trigger, tail growth, prefix edits",
   "id": "regression-coverage",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-counting-the-prompt-the-model-actually-saw",
@@ -38778,7 +38886,7 @@
   "type": "Concept",
   "quote": "both CLI and server request paths attach the measurement",
   "id": "measurement",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cracking-the-vault-how-encrypted-reasoning-leaks-through-model-siblings",
@@ -76866,6 +76974,114 @@
   "type": "Metric",
   "quote": "The post advises reporting Pass^k next to Mean@k",
   "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "lethal trifecta",
+  "type": "Concept",
+  "quote": "The lethal trifecta is a structural vulnerability baked into most production agents.",
+  "id": "lethal-trifecta",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "Willison",
+  "type": "Person",
+  "quote": "Willison's formulation: an agent is dangerous when it holds private data access, exposure to untrusted content, and external communication.",
+  "id": "willison",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "Microsoft 365 Copilot",
+  "type": "Tool",
+  "quote": "Microsoft 365 Copilot reached organizational data, untrusted email, and external channels in a working exploit.",
+  "id": "microsoft-365-copilot",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "Cyera Labs",
+  "type": "Organization",
+  "quote": "Cyera Labs documented a customer hiding a prompt injection inside a support ticket.",
+  "id": "cyera-labs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "GitHub MCP",
+  "type": "Tool",
+  "quote": "GitHub MCP and GitLab Duo both fell to injected instructions in public content.",
+  "id": "github-mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "GitLab Duo",
+  "type": "Tool",
+  "quote": "GitHub MCP and GitLab Duo both fell to injected instructions in public content.",
+  "id": "gitlab-duo",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "Semantic Kernel",
+  "type": "Tool",
+  "quote": "Microsoft's Defender Security Research Team found two Semantic Kernel CVEs in May 2026.",
+  "id": "semantic-kernel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "The MCP surface grew fast and is now a government-flagged concern.",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "OWASP Top 10 for Agentic Applications",
+  "type": "Paper",
+  "quote": "the OWASP Top 10 for Agentic Applications (December 2025) codified risks like agent goal hijacking and tool misuse.",
+  "id": "owasp-top-10-for-agentic-applications",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "guardrail products",
+  "type": "Concept",
+  "quote": "Guardrail products do not prevent the trifecta and are not the answer.",
+  "id": "guardrail-products",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "architecture",
+  "type": "Concept",
+  "quote": "Production agents need architecture, not a guardrail product.",
+  "id": "architecture",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+  "kind": "source-note",
+  "surface": "prompt injection",
+  "type": "Concept",
+  "quote": "Prompt injection weaponized through tool use reaches remote code execution.",
+  "id": "prompt-injection",
   "how": "alias"
  },
  {

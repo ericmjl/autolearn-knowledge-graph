@@ -1,0 +1,46 @@
+{
+ "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 995,
+ "completion_tokens": 613,
+ "reasoning_tokens": 438,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.3,
+ "completion_tokens_all": 613,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "action-layer monitoring",
+   "relation": "improves_on",
+   "target": "prompt-layer guardrails",
+   "verdict": "supported",
+   "reason": "Quote says action-layer monitoring closes what prompt-layer guardrails leave open."
+  },
+  {
+   "id": 1,
+   "source": "human approval gates",
+   "relation": "improves_on",
+   "target": "prompt-layer guardrails",
+   "verdict": "supported",
+   "reason": "Quote says human approval gates close what prompt-layer guardrails leave open."
+  },
+  {
+   "id": 2,
+   "source": "MCP-style agents",
+   "relation": "uses",
+   "target": "per-task least privilege",
+   "verdict": "supported",
+   "reason": "Quote instructs running MCP-style agents with per-task least privilege."
+  },
+  {
+   "id": 3,
+   "source": "Microsoft 365 Copilot",
+   "relation": "uses",
+   "target": "image rendering",
+   "verdict": "co_mention",
+   "reason": "Image rendering is a means/channel, not a tool the Copilot uses."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "note": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4c83f0c1240f1a76",
+ "extracted_at": "2026-12-13T19:19:18-05:00",
+ "prompt_tokens": 1383,
+ "completion_tokens": 4412,
+ "reasoning_tokens": 3519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 204.4,
+ "completion_tokens_all": 4412,
+ "entities": [
+  {
+   "name": "trifecta circuit",
+   "type": "Concept",
+   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open."
+  },
+  {
+   "name": "prompt-layer guardrails",
+   "type": "Concept",
+   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open."
+  },
+  {
+   "name": "action-layer monitoring",
+   "type": "Method",
+   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open."
+  },
+  {
+   "name": "human approval gates",
+   "type": "Method",
+   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open."
+  },
+  {
+   "name": "MCP-style agents",
+   "type": "Method",
+   "quote": "Run MCP-style agents with per-task least privilege, monitor tool calls and data flows, and require human approval before any action that reads restricted data and sends it out."
+  },
+  {
+   "name": "per-task least privilege",
+   "type": "Concept",
+   "quote": "Run MCP-style agents with per-task least privilege, monitor tool calls and data flows, and require human approval before any action that reads restricted data and sends it out."
+  },
+  {
+   "name": "Microsoft 365 Copilot",
+   "type": "Tool",
+   "quote": "Microsoft 365 Copilot reached organizational data through image rendering"
+  },
+  {
+   "name": "image rendering",
+   "type": "Method",
+   "quote": "Microsoft 365 Copilot reached organizational data through image rendering"
+  },
+  {
+   "name": "GitHub MCP",
+   "type": "Tool",
+   "quote": "GitHub MCP and GitLab Duo leaked private repositories through public content"
+  },
+  {
+   "name": "GitLab Duo",
+   "type": "Tool",
+   "quote": "GitHub MCP and GitLab Duo leaked private repositories through public content"
+  },
+  {
+   "name": "trust boundary",
+   "type": "Concept",
+   "quote": "stop any action that crosses a trust boundary without a human approval"
+  },
+  {
+   "name": "support-ticket injection",
+   "type": "Concept",
+   "quote": "after a support-ticket injection"
+  }
+ ],
+ "relations": [
+  {
+   "source": "action-layer monitoring",
+   "relation": "improves_on",
+   "target": "prompt-layer guardrails",
+   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says action-layer monitoring closes what prompt-layer guardrails leave open."
+  },
+  {
+   "source": "human approval gates",
+   "relation": "improves_on",
+   "target": "prompt-layer guardrails",
+   "quote": "Action-layer monitoring and human approval gates close the trifecta circuit that prompt-layer guardrails leave open.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says human approval gates close what prompt-layer guardrails leave open."
+  },
+  {
+   "source": "MCP-style agents",
+   "relation": "uses",
+   "target": "per-task least privilege",
+   "quote": "Run MCP-style agents with per-task least privilege, monitor tool calls and data flows, and require human approval before any action that reads restricted data and sends it out.",
+   "verifier": "supported",
+   "verifier_reason": "Quote instructs running MCP-style agents with per-task least privilege.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Microsoft 365 Copilot",
+   "relation": "uses",
+   "target": "image rendering",
+   "quote": "Microsoft 365 Copilot reached organizational data through image rendering",
+   "verifier": "co_mention",
+   "verifier_reason": "Image rendering is a means/channel, not a tool the Copilot uses."
+  }
+ ]
+}

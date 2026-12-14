@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 912,
+ "completion_tokens": 281,
+ "reasoning_tokens": 194,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 10.4,
+ "completion_tokens_all": 281,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "lethal trifecta",
+   "relation": "proposed_by",
+   "target": "Willison",
+   "verdict": "supported",
+   "reason": "Quote attributes the lethal trifecta to Willison's formulation."
+  },
+  {
+   "id": 1,
+   "source": "architecture",
+   "relation": "contrasts_with",
+   "target": "guardrail products",
+   "verdict": "supported",
+   "reason": "Quote sets architecture against guardrail product as alternatives."
+  }
+ ]
+}
