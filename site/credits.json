@@ -3016,6 +3016,13 @@
   "publication": "Abner Shang",
   "date": "2026-05-29"
  },
+ "subagent": {
+  "title": "Subagent",
+  "url": "https://gptme.org/docs/tools/subagent.html",
+  "authors": "Erik Bjäreholt",
+  "publication": "Gptme",
+  "date": "2026-01-01"
+ },
  "sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval": {
   "title": "SURE-RAG: Sufficiency and Uncertainty-Aware Evidence Verification for Selective Retrieval-Augmented Generation",
   "url": "https://arxiv.org/html/2605.03534v1",
