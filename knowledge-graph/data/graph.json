@@ -31209,6 +31209,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot.md"
+    },
+    {
+      "id": "raw-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+      "type": "RawArticle",
+      "label": "LLM as Judge vs Human Evaluation: \u03ba 0.6 Before CI \u2014 Gen\u03b1i",
+      "title": "LLM as Judge vs Human Evaluation: \u03ba 0.6 Before CI \u2014 Gen\u03b1i",
+      "url": "https://genalphai.com/llm-as-judge-evaluation-close-the-human-review-gap/",
+      "hash_sha256": "c71e9d91a897a538",
+      "fetched_at": "2026-12-15T22:01:54Z",
+      "fetch_status": "ok",
+      "domain": "genalphai.com",
+      "path": "raw/llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i.md",
+      "created_at": "2026-12-15T22:18:04Z"
+    },
+    {
+      "id": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+      "type": "SourceNote",
+      "label": "Notes on: LLM as Judge vs Human Evaluation: \u03ba 0.6 Before CI \u2014 Gen\u03b1i",
+      "title": "Notes on: LLM as Judge vs Human Evaluation: \u03ba 0.6 Before CI \u2014 Gen\u03b1i",
+      "raw": "llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+      "url": "https://genalphai.com/llm-as-judge-evaluation-close-the-human-review-gap/",
+      "created_at": "2026-12-15T22:02:34Z",
+      "updated_at": "2026-12-15T22:02:34Z",
+      "path": "source-notes/notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i.md"
+    },
+    {
+      "id": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+      "type": "EvergreenNote",
+      "label": "A judge may gate CI only after chance-corrected kappa, position-swap, and per-metric checks pass",
+      "title": "A judge may gate CI only after chance-corrected kappa, position-swap, and per-metric checks pass",
+      "slug": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+      "inputs": [
+        "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+        "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest"
+      ],
+      "provenance_urls": [
+        "https://genalphai.com/llm-as-judge-evaluation-close-the-human-review-gap/",
+        "https://selfship.ai/blog/llm-as-a-judge/",
+        "https://tianpan.co/blog/2026/04/27/llm-judge-bias-audit-length-position-format",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-15T22:14:37Z",
+      "updated_at": "2026-12-15T22:14:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks.md"
     }
   ],
   "edges": [
@@ -47084,6 +47134,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -48507,6 +48585,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i",
       "target": "raw-llm-as-judge-reliability-the-cohen-s-kappa-every-production-eval-needs-gen-i"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+      "target": "raw-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i"
     },
     {
       "type": "SUMMARIZES",
@@ -50102,6 +50185,16 @@
       "target": "a-calibrated-judge-gates-only-the-decisions-its-measured-precision-supports",
       "why": "B takes A\u2019s broader recalibration trigger and adds the provider-refresh/drift-layer mechanism.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+      "target": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+      "target": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest"
     },
     {
       "type": "SYNTHESIZES",
@@ -57458,29 +57551,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
-      "target": "tool-calls",
+      "source": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
-      "target": "tool-definitions",
+      "source": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
