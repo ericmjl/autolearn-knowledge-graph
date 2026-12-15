@@ -279,6 +279,7 @@
 - [[deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable|Deterministic replay of stored traces keeps unstructured dialogue auditable]]
 - [[topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones|Topology-weighted severity ranks hub-concentrated errors above peripheral ones]]
 - [[the-unassisted-control-condition-is-the-hardest-data-point-to-collect|The unassisted control condition is the hardest data point to collect]]
+- [[code-side-caps-bind-the-stop-condition-for-retrieval-loops|Code-side caps bind the stop condition for retrieval loops]]
 
 ## Open questions
 

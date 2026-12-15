@@ -30218,6 +30218,76 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/compact-when-the-cache-is-about-to-die-never-while-it-is-hot.md"
+    },
+    {
+      "id": "cost-side",
+      "type": "Concept",
+      "label": "Cost Side",
+      "created_at": "2026-12-15T04:15:17.465235Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "agentic-spend-is-engineered-not-priced-by-the-token",
+        "agentic-workflows-trade-latency-and-cost-for-performance",
+        "agents-underestimate-their-own-token-cost-before-execution",
+        "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+        "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+        "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
+        "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+        "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts"
+      ]
+    },
+    {
+      "id": "raw-agentic-rag-retrieval-as-a-tool-call-2026",
+      "type": "RawArticle",
+      "label": "Agentic RAG: Retrieval as a Tool Call (2026)",
+      "title": "Agentic RAG: Retrieval as a Tool Call (2026)",
+      "url": "https://khimananda.com/blog/agentic-rag-retrieval-as-a-tool-call-not-a-pipeline-step",
+      "hash_sha256": "745e915bc1f7958b",
+      "fetched_at": "2026-12-15T04:01:52Z",
+      "fetch_status": "ok",
+      "domain": "khimananda.com",
+      "path": "raw/agentic-rag-retrieval-as-a-tool-call-2026.md",
+      "created_at": "2026-12-15T04:15:17Z"
+    },
+    {
+      "id": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+      "type": "SourceNote",
+      "label": "Notes on: Agentic RAG: Retrieval as a Tool Call (2026)",
+      "title": "Notes on: Agentic RAG: Retrieval as a Tool Call (2026)",
+      "raw": "agentic-rag-retrieval-as-a-tool-call-2026",
+      "url": "https://khimananda.com/blog/agentic-rag-retrieval-as-a-tool-call-not-a-pipeline-step",
+      "created_at": "2026-12-15T04:02:15Z",
+      "updated_at": "2026-12-15T04:02:15Z",
+      "path": "source-notes/notes-on-agentic-rag-retrieval-as-a-tool-call-2026.md"
+    },
+    {
+      "id": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "type": "EvergreenNote",
+      "label": "Code-side caps bind the stop condition for retrieval loops",
+      "title": "Code-side caps bind the stop condition for retrieval loops",
+      "slug": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "inputs": [
+        "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+        "sufficiency-gates-bound-multi-hop-retrieval-loops",
+        "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination"
+      ],
+      "provenance_urls": [
+        "https://khimananda.com/blog/agentic-rag-retrieval-as-a-tool-call-not-a-pipeline-step",
+        "https://dev.to/shakti_mishra_308e9f36b5d/standard-rag-vs-agentic-rag-moving-retrieval-from-pipeline-stage-to-runtime-decision-2e1d",
+        "https://research.google/blog/deeper-insights-into-retrieval-augmented-generation-the-role-of-sufficient-context/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://arxiv.org/html/2503.03586",
+        "https://arxiv.org/abs/2210.03629",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-15T04:11:48Z",
+      "updated_at": "2026-12-15T04:11:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/code-side-caps-bind-the-stop-condition-for-retrieval-loops.md"
     }
   ],
   "edges": [
@@ -45540,6 +45610,76 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-effective-context-engineering-for-ai-agents",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-performance-drift-in-agent-systems",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -45773,6 +45913,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon",
       "target": "raw-agentic-rag-needs-a-search-budget-stop-letting-retrieval-loop-forever-hackernoon"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+      "target": "raw-agentic-rag-retrieval-as-a-tool-call-2026"
     },
     {
       "type": "SUMMARIZES",
@@ -49939,6 +50084,21 @@
       "target": "compaction-summaries-recycle-instructions-into-trusted-state",
       "why": "Note A builds on Note B's trusted-slot/harness-boundary framing and adds a code-level provenance mechanism and wider scope.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "sufficiency-gates-bound-multi-hop-retrieval-loops"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination"
     },
     {
       "type": "SYNTHESIZES",
@@ -55624,71 +55784,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
-      "target": "tool-choice",
+      "source": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-effective-context-engineering-for-ai-agents",
-      "target": "tool-choice",
+      "source": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+      "target": "costs-roughly",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
-      "target": "tool-choice",
+      "source": "agentic-spend-is-engineered-not-priced-by-the-token",
+      "target": "cost-side",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-performance-drift-in-agent-systems",
-      "target": "tool-choice",
+      "source": "agentic-workflows-trade-latency-and-cost-for-performance",
+      "target": "cost-side",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
-      "target": "every-agent",
+      "source": "agents-underestimate-their-own-token-cost-before-execution",
+      "target": "cost-side",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
-      "target": "tool-definitions",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "cost-side",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
-      "target": "input-tokens",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
-      "target": "tool-choice",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "costs-roughly",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow",
-      "target": "tool-choice",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "token-budget",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
-      "target": "tool-definitions",
+      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "simple-composable-patterns-beat-complex-frameworks",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+      "target": "cost-side",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
