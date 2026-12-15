@@ -143,6 +143,7 @@
 - [[notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding|The Study METR Couldn't Run: What a Failed Control Group Reveals About AI Coding]]
 - [[notes-on-we-are-changing-our-developer-productivity-experiment-design|We are Changing our Developer Productivity Experiment Design]]
 - [[notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool|The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls]]
+- [[notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors|Self-Harness: Harnesses That Improve ThemselvesThanks: Corresponding Authors]]
 
 ## Notes
 
@@ -284,6 +285,7 @@
 - [[code-side-caps-bind-the-stop-condition-for-retrieval-loops|Code-side caps bind the stop condition for retrieval loops]]
 - [[fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity|Fixed tasks, observational data, and tighter experiments carry the honest productivity signal]]
 - [[the-gap-between-stopping-and-success-is-the-silent-failure-signal|The gap between stopping and success is the silent-failure signal]]
+- [[clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits|Clustered failure mechanisms, not one-shot wins, drive harness self-edits]]
 
 ## Open questions
 

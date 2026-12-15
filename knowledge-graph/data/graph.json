@@ -30562,6 +30562,63 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/the-gap-between-stopping-and-success-is-the-silent-failure-signal.md"
+    },
+    {
+      "id": "raw-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+      "type": "RawArticle",
+      "label": "Self-Harness: Harnesses That Improve ThemselvesThanks: Corresponding Authors",
+      "title": "Self-Harness: Harnesses That Improve ThemselvesThanks: Corresponding Authors",
+      "url": "https://arxiv.org/html/2606.09498v1",
+      "hash_sha256": "a8abd48d0419b8e3",
+      "fetched_at": "2026-12-15T10:04:11Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors.md",
+      "created_at": "2026-12-15T10:17:47Z"
+    },
+    {
+      "id": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+      "type": "SourceNote",
+      "label": "Notes on: Self-Harness: Harnesses That Improve ThemselvesThanks: Corresponding Authors",
+      "title": "Notes on: Self-Harness: Harnesses That Improve ThemselvesThanks: Corresponding Authors",
+      "raw": "self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+      "url": "https://arxiv.org/html/2606.09498v1",
+      "created_at": "2026-12-15T10:05:26Z",
+      "updated_at": "2026-12-15T10:05:26Z",
+      "path": "source-notes/notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors.md"
+    },
+    {
+      "id": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+      "type": "EvergreenNote",
+      "label": "Clustered failure mechanisms, not one-shot wins, drive harness self-edits",
+      "title": "Clustered failure mechanisms, not one-shot wins, drive harness self-edits",
+      "slug": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+      "inputs": [
+        "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+        "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.09498v1",
+        "https://arxiv.org/html/2611.23476v1",
+        "https://arxiv.org/html/2607.12227v4",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://arxiv.org/html/2607.08124v3"
+      ],
+      "created_at": "2026-12-15T10:14:14Z",
+      "updated_at": "2026-12-15T10:14:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits.md"
     }
   ],
   "edges": [
@@ -46136,6 +46193,97 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-state-bound-receipts-gate-release-not-green-tests",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "gates-automate-ending-the-run-but-semantics-need-an-external-check",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "green-exit-codes-certify-nothing-so-verify-the-artifact",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -48174,6 +48322,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-self-generated-prompt-injections-in-compaction-summaries",
       "target": "raw-self-generated-prompt-injections-in-compaction-summaries"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+      "target": "raw-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors"
     },
     {
       "type": "SUMMARIZES",
@@ -50524,6 +50677,16 @@
       "type": "SYNTHESIZES",
       "source": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
       "target": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+      "target": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+      "target": "regret-guided-gating-turns-harness-selection-into-a-non-regression-decision"
     },
     {
       "type": "SYNTHESIZES",
@@ -56320,92 +56483,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
-      "target": "agents-fail",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "fresh-state-bound-receipts-gate-release-not-green-tests",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "gates-automate-ending-the-run-but-semantics-need-an-external-check",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "green-exit-codes-certify-nothing-so-verify-the-artifact",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
-      "target": "every-tool",
+      "source": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+      "target": "agent-behavior",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
