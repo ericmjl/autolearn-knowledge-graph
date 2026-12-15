@@ -31056,6 +31056,62 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset.md"
+    },
+    {
+      "id": "raw-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "type": "RawArticle",
+      "label": "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
+      "title": "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
+      "url": "https://arxiv.org/html/2605.10912",
+      "hash_sha256": "387e306cd35df097",
+      "fetched_at": "2026-12-15T19:01:52Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation.md",
+      "created_at": "2026-12-15T19:17:40Z"
+    },
+    {
+      "id": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "type": "SourceNote",
+      "label": "Notes on: WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
+      "title": "Notes on: WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
+      "raw": "wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "url": "https://arxiv.org/html/2605.10912",
+      "created_at": "2026-12-15T19:03:23Z",
+      "updated_at": "2026-12-15T19:03:23Z",
+      "path": "source-notes/notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation.md"
+    },
+    {
+      "id": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "type": "EvergreenNote",
+      "label": "Native-runtime long-horizon benchmarking separates capability from scaffold",
+      "title": "Native-runtime long-horizon benchmarking separates capability from scaffold",
+      "slug": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "inputs": [
+        "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+        "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval",
+        "harness-evolution-makes-the-harness-itself-the-optimization-target"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2605.10912",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://lilianweng.github.io/posts/2026-07-04-harness/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/"
+      ],
+      "created_at": "2026-12-15T19:13:49Z",
+      "updated_at": "2026-12-15T19:13:49Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold.md"
     }
   ],
   "edges": [
@@ -46840,6 +46896,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+      "target": "chain-of-thought",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49463,6 +49526,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search",
       "target": "raw-wider-or-deeper-scaling-llm-inference-time-compute-with-adaptive-branching-tree-search"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "raw-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation"
     },
     {
       "type": "SUMMARIZES",
@@ -54186,6 +54254,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "transcript-audits-and-sealed-harnesses-separate-capability-from-answer-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "harness-evolution-makes-the-harness-itself-the-optimization-target"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "nine-correlated-judges-carry-about-two-votes-of-information",
       "target": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels"
     },
@@ -57164,8 +57247,57 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
-      "target": "chain-of-thought",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "model-capability",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

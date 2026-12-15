@@ -288,6 +288,7 @@
 - [[the-gap-between-stopping-and-success-is-the-silent-failure-signal|The gap between stopping and success is the silent-failure signal]]
 - [[clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits|Clustered failure mechanisms, not one-shot wins, drive harness self-edits]]
 - [[a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap|A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap]]
+- [[native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold|Native-runtime long-horizon benchmarking separates capability from scaffold]]
 
 ## Open questions
 

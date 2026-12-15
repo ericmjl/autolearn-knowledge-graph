@@ -251,6 +251,7 @@
 - [[notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system|LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub]]
 - [[notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites|Production AI Agent Eval Suite: CI/CD Gates | Eval Suites]]
 - [[notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think|The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think]]
+- [[notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation|WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation]]
 
 ## Notes
 
