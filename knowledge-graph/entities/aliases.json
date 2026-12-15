@@ -1275,7 +1275,9 @@
   "cohen-s-kappa": {
    "name": "Cohen's kappa",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "Cohen's-kappa"
+   ],
    "status": "auto"
   },
   "containment": {
@@ -42928,6 +42930,66 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "gwet-s-ac1": {
+   "name": "Gwet's AC1",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "landis-and-koch": {
+   "name": "Landis and Koch",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mchugh-2012": {
+   "name": "McHugh 2012",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rarest-class": {
+   "name": "rarest class",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-version-change": {
+   "name": "model version change",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recalibration-cadences": {
+   "name": "recalibration cadences",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "future-agi": {
+   "name": "Future AGI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "galileo": {
+   "name": "Galileo",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric-ambiguity": {
+   "name": "Rubric ambiguity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latenteval": {
+   "name": "LatentEval",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -63473,6 +63535,26 @@
    "string": 0.688,
    "cosine": 0.893,
    "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Gwet's AC1",
+   "b": "Gwet's AC2",
+   "b_id": "gwet-s-ac2",
+   "string": 0.9,
+   "cosine": 0.892,
+   "note": "kappa-pass-lines-are-conventions-not-standards",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recalibration cadences",
+   "b": "calibration cadence",
+   "b_id": "calibration-cadence",
+   "string": 0.95,
+   "cosine": 0.859,
+   "note": "kappa-pass-lines-are-conventions-not-standards",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

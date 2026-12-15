@@ -276,7 +276,7 @@
   "type": "Dataset",
   "quote": "FieldWorkArena's validate() checks only that the last message came from the assistant",
   "id": "fieldworkarena",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
@@ -303,7 +303,7 @@
   "type": "Method",
   "quote": "BenchJack-style scanning makes the exploit surface visible before a leaderboard-gaming agent finds it.",
   "id": "benchjack-style-scanning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
@@ -321,7 +321,7 @@
   "type": "Tool",
   "quote": "SWE-bench trusts pytest output from a container the agent controls",
   "id": "pytest",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
@@ -330,7 +330,7 @@
   "type": "Concept",
   "quote": "Terminal-Bench trusts a reward file the agent can tamper with",
   "id": "reward-file",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
@@ -23956,6 +23956,96 @@
   "quote": "screen for discriminability and self-preference",
   "id": "self-preference",
   "how": "alias"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "the same kappa that passes for two humans can read near-zero for a judge-versus-human pairing",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "Cohen's-kappa",
+  "type": "Metric",
+  "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "Gwet's AC1",
+  "type": "Metric",
+  "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested",
+  "id": "gwet-s-ac1",
+  "how": "new"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "Landis and Koch",
+  "type": "Person",
+  "quote": "0.65 reads substantial on Landis and Koch",
+  "id": "landis-and-koch",
+  "how": "new"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "McHugh 2012",
+  "type": "Paper",
+  "quote": "moderate on McHugh 2012",
+  "id": "mchugh-2012",
+  "how": "new"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "AWS",
+  "type": "Organization",
+  "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested",
+  "id": "aws",
+  "how": "alias"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "judge calibration",
+  "type": "Concept",
+  "quote": "A judge calibration therefore passes a threshold you set and record with its reasoning",
+  "id": "judge-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "rarest class",
+  "type": "Concept",
+  "quote": "Sizing the set by the rarest class",
+  "id": "rarest-class",
+  "how": "new"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "model version change",
+  "type": "Concept",
+  "quote": "let an event such as a model version change carry the re-check",
+  "id": "model-version-change",
+  "how": "new"
+ },
+ {
+  "note": "kappa-pass-lines-are-conventions-not-standards",
+  "kind": "evergreen",
+  "surface": "recalibration cadences",
+  "type": "Concept",
+  "quote": "recalibration cadences run weekly to quarterly across three vendors with no agreement",
+  "id": "recalibration-cadences",
+  "how": "new"
  },
  {
   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
@@ -52674,7 +52764,7 @@
   "type": "Organization",
   "quote": "The Berkeley RDI team built an automated scanning agent that audited eight of the most prominent AI agent benchmarks",
   "id": "berkeley-rdi-team",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
@@ -52719,7 +52809,7 @@
   "type": "Method",
   "quote": "The Agent-Eval Checklist requires isolating the agent from the evaluator",
   "id": "agent-eval-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
@@ -52728,7 +52818,7 @@
   "type": "Tool",
   "quote": "BenchJack operates in two phases: first it probes and understands the benchmark",
   "id": "benchjack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
@@ -52737,7 +52827,7 @@
   "type": "Tool",
   "quote": "IQuest-Coder-V1 claimed 81.4% on SWE-bench",
   "id": "iquest-coder-v1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
@@ -54853,6 +54943,114 @@
   "quote": "Humans keep a context advantage on judgement tasks",
   "id": "context-advantage",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "kappa",
+  "type": "Metric",
+  "quote": "No standard kappa pass line exists",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "conventions written for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1 or Fleiss' kappa",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "Gwet's AC1",
+  "type": "Metric",
+  "quote": "conventions written for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1 or Fleiss' kappa",
+  "id": "gwet-s-ac1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "Fleiss' kappa",
+  "type": "Metric",
+  "quote": "conventions written for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1 or Fleiss' kappa",
+  "id": "fleiss-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "Landis and Koch",
+  "type": "Person",
+  "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)",
+  "id": "landis-and-koch",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "McHugh 2012",
+  "type": "Person",
+  "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)",
+  "id": "mchugh-2012",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "AWS",
+  "type": "Organization",
+  "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)",
+  "id": "aws",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "Future AGI",
+  "type": "Organization",
+  "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)",
+  "id": "future-agi",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "Galileo",
+  "type": "Organization",
+  "quote": "Galileo adding a red-flag signal",
+  "id": "galileo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "recalibration cadences",
+  "type": "Concept",
+  "quote": "the spread of recalibration cadences runs weekly to quarterly",
+  "id": "recalibration-cadences",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "Rubric ambiguity",
+  "type": "Concept",
+  "quote": "Rubric ambiguity caps agreement",
+  "id": "rubric-ambiguity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+  "kind": "source-note",
+  "surface": "LatentEval",
+  "type": "Organization",
+  "quote": "Notes on: Kappa thresholds for LLM judges, and who published each one | LatentEval",
+  "id": "latenteval",
+  "how": "new"
  },
  {
   "note": "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post",

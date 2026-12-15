@@ -1,0 +1,130 @@
+{
+ "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0c56d4d8f07e00a9",
+ "extracted_at": "2026-12-15T03:17:39-05:00",
+ "prompt_tokens": 1786,
+ "completion_tokens": 5658,
+ "reasoning_tokens": 4630,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 201.7,
+ "completion_tokens_all": 5658,
+ "entities": [
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "No standard kappa pass line exists"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "conventions written for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1 or Fleiss' kappa"
+  },
+  {
+   "name": "Gwet's AC1",
+   "type": "Metric",
+   "quote": "conventions written for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1 or Fleiss' kappa"
+  },
+  {
+   "name": "Fleiss' kappa",
+   "type": "Metric",
+   "quote": "conventions written for two-human Cohen's kappa do not transfer to judge-vs-human Gwet's AC1 or Fleiss' kappa"
+  },
+  {
+   "name": "Landis and Koch",
+   "type": "Person",
+   "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)"
+  },
+  {
+   "name": "McHugh 2012",
+   "type": "Person",
+   "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)"
+  },
+  {
+   "name": "AWS",
+   "type": "Organization",
+   "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)"
+  },
+  {
+   "name": "Future AGI",
+   "type": "Organization",
+   "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)"
+  },
+  {
+   "name": "Galileo",
+   "type": "Organization",
+   "quote": "Galileo adding a red-flag signal"
+  },
+  {
+   "name": "recalibration cadences",
+   "type": "Concept",
+   "quote": "the spread of recalibration cadences runs weekly to quarterly"
+  },
+  {
+   "name": "Rubric ambiguity",
+   "type": "Concept",
+   "quote": "Rubric ambiguity caps agreement"
+  },
+  {
+   "name": "LatentEval",
+   "type": "Organization",
+   "quote": "Notes on: Kappa thresholds for LLM judges, and who published each one | LatentEval"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Landis and Koch",
+   "relation": "contrasts_with",
+   "target": "McHugh 2012",
+   "quote": "0.65 reads substantial on Landis and Koch but moderate on McHugh 2012",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Landis and Koch and McHugh 2012 against each other on same value."
+  },
+  {
+   "source": "Landis and Koch",
+   "relation": "contrasts_with",
+   "target": "AWS",
+   "quote": "Landis and Koch reads the kappa moderate and the AC1 almost perfect while AWS reads the kappa usable and refuses the AC1",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Landis and Koch's readings with AWS's readings."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "Gwet's AC1",
+   "quote": "A band for Cohen's kappa does not transfer to Gwet's AC1 or Fleiss' kappa",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Cohen's kappa band with Gwet's AC1."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "Fleiss' kappa",
+   "quote": "A band for Cohen's kappa does not transfer to Gwet's AC1 or Fleiss' kappa",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Cohen's kappa band with Fleiss' kappa."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Landis and Koch",
+   "relation": "uses",
+   "target": "kappa",
+   "quote": "Landis and Koch reads the kappa moderate",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Landis and Koch reads/interprets kappa.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

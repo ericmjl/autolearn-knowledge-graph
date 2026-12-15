@@ -1,0 +1,104 @@
+{
+ "note": "kappa-pass-lines-are-conventions-not-standards",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "64a8454ff391cbea",
+ "extracted_at": "2026-12-15T03:21:15-05:00",
+ "prompt_tokens": 1384,
+ "completion_tokens": 5775,
+ "reasoning_tokens": 5093,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 414.8,
+ "completion_tokens_all": 17775,
+ "entities": [
+  {
+   "name": "kappa",
+   "type": "Metric",
+   "quote": "the same kappa that passes for two humans can read near-zero for a judge-versus-human pairing"
+  },
+  {
+   "name": "Cohen's-kappa",
+   "type": "Metric",
+   "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested"
+  },
+  {
+   "name": "Gwet's AC1",
+   "type": "Metric",
+   "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested"
+  },
+  {
+   "name": "Landis and Koch",
+   "type": "Person",
+   "quote": "0.65 reads substantial on Landis and Koch"
+  },
+  {
+   "name": "McHugh 2012",
+   "type": "Paper",
+   "quote": "moderate on McHugh 2012"
+  },
+  {
+   "name": "AWS",
+   "type": "Organization",
+   "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested"
+  },
+  {
+   "name": "judge calibration",
+   "type": "Concept",
+   "quote": "A judge calibration therefore passes a threshold you set and record with its reasoning"
+  },
+  {
+   "name": "rarest class",
+   "type": "Concept",
+   "quote": "Sizing the set by the rarest class"
+  },
+  {
+   "name": "model version change",
+   "type": "Concept",
+   "quote": "let an event such as a model version change carry the re-check"
+  },
+  {
+   "name": "recalibration cadences",
+   "type": "Concept",
+   "quote": "recalibration cadences run weekly to quarterly across three vendors with no agreement"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Landis and Koch",
+   "relation": "contrasts_with",
+   "target": "McHugh 2012",
+   "quote": "0.65 reads substantial on Landis and Koch and moderate on McHugh 2012",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two scales against each other for the same value."
+  },
+  {
+   "source": "Cohen's-kappa",
+   "relation": "contrasts_with",
+   "target": "Gwet's AC1",
+   "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Cohen's-kappa wording with untested Gwet's AC1."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AWS",
+   "relation": "uses",
+   "target": "Cohen's-kappa",
+   "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions AWS's Cohen's-kappa wording but does not clearly assert active use.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "note": "kappa-pass-lines-are-conventions-not-standards",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 948,
+ "completion_tokens": 679,
+ "reasoning_tokens": 539,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.3,
+ "completion_tokens_all": 679,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Landis and Koch",
+   "relation": "contrasts_with",
+   "target": "McHugh 2012",
+   "verdict": "supported",
+   "reason": "Quote sets the two scales against each other for the same value."
+  },
+  {
+   "id": 1,
+   "source": "AWS",
+   "relation": "uses",
+   "target": "Cohen's-kappa",
+   "verdict": "co_mention",
+   "reason": "Quote mentions AWS's Cohen's-kappa wording but does not clearly assert active use."
+  },
+  {
+   "id": 2,
+   "source": "Cohen's-kappa",
+   "relation": "contrasts_with",
+   "target": "Gwet's AC1",
+   "verdict": "supported",
+   "reason": "Quote contrasts Cohen's-kappa wording with untested Gwet's AC1."
+  }
+ ]
+}

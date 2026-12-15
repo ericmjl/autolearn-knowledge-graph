@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1029,
+ "completion_tokens": 1019,
+ "reasoning_tokens": 804,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.2,
+ "completion_tokens_all": 1019,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Landis and Koch",
+   "relation": "contrasts_with",
+   "target": "McHugh 2012",
+   "verdict": "supported",
+   "reason": "Quote sets Landis and Koch and McHugh 2012 against each other on same value."
+  },
+  {
+   "id": 1,
+   "source": "Landis and Koch",
+   "relation": "contrasts_with",
+   "target": "AWS",
+   "verdict": "supported",
+   "reason": "Quote contrasts Landis and Koch's readings with AWS's readings."
+  },
+  {
+   "id": 2,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "Gwet's AC1",
+   "verdict": "supported",
+   "reason": "Quote contrasts Cohen's kappa band with Gwet's AC1."
+  },
+  {
+   "id": 3,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "Fleiss' kappa",
+   "verdict": "supported",
+   "reason": "Quote contrasts Cohen's kappa band with Fleiss' kappa."
+  },
+  {
+   "id": 4,
+   "source": "Landis and Koch",
+   "relation": "uses",
+   "target": "kappa",
+   "verdict": "supported",
+   "reason": "Quote says Landis and Koch reads/interprets kappa."
+  }
+ ]
+}
