@@ -1994,6 +1994,13 @@
   "publication": "Genαi",
   "date": "2026-06-28"
  },
+ "llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i": {
+  "title": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
+  "url": "https://genalphai.com/llm-as-judge-evaluation-close-the-human-review-gap/",
+  "authors": "Srijan",
+  "publication": "Genαi",
+  "date": "2026-06-22"
+ },
  "llm-confidence-scoring-and-abstention-a-practical-guide": {
   "title": "LLM Confidence Scoring and Abstention: A Practical Guide",
   "url": "https://sincllm.com/blog/llm-confidence-scoring-abstention",
