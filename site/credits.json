@@ -2561,6 +2561,13 @@
   "publication": "Learn Mechanistic Interpretability",
   "date": "2026-02-17"
  },
+ "prompt-caching-how-viktor-runs-threads-80-cheaper": {
+  "title": "Prompt caching: how Viktor runs threads 80% cheaper",
+  "url": "https://viktor.com/blog/how-we-built-viktor-around-prompt-caching",
+  "authors": "",
+  "publication": "Viktor",
+  "date": "2026-12-07"
+ },
  "promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems": {
   "title": "PromptOps: Iterative Prompt Optimization for LLM-as-a-Judge Systems",
   "url": "https://arxiv.org/html/2611.07123",
