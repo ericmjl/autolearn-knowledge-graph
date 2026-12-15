@@ -246,6 +246,7 @@
 - [[notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval|Kappa thresholds for LLM judges, and who published each one | LatentEval]]
 - [[notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work|The 80% Problem: Why Getting an LLM System to 'Works in Demo' Is 20% of the Work]]
 - [[notes-on-llm-eval-canary-separate-regression-from-sampling-noise|LLM Eval Canary: Separate Regression From Sampling Noise]]
+- [[notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise|LLM-as-a-Judge Bias: We Audited 10 AI Judges (839 Calls) | Startrise]]
 
 ## Notes
 
@@ -514,6 +515,7 @@
 - [[kappa-pass-lines-are-conventions-not-standards|Kappa pass lines are conventions, not standards]]
 - [[a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap|A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap]]
 - [[a-trial-level-canary-turns-a-score-dip-into-a-sized-response|A trial-level canary turns a score dip into a sized response]]
+- [[blind-panels-hide-names-not-self-preference-bias|Blind panels hide names, not self-preference bias]]
 
 ## Open questions
 

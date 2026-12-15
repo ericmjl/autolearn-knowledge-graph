@@ -30721,6 +30721,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-trial-level-canary-turns-a-score-dip-into-a-sized-response.md"
+    },
+    {
+      "id": "raw-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+      "type": "RawArticle",
+      "label": "LLM-as-a-Judge Bias: We Audited 10 AI Judges (839 Calls) | Startrise",
+      "title": "LLM-as-a-Judge Bias: We Audited 10 AI Judges (839 Calls) | Startrise",
+      "url": "https://www.startrise.io/blog/llm-judge-bias/",
+      "hash_sha256": "d9e37d5afa0ff3d5",
+      "fetched_at": "2026-12-15T13:01:59Z",
+      "fetch_status": "ok",
+      "domain": "www.startrise.io",
+      "path": "raw/llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise.md",
+      "created_at": "2026-12-15T13:14:25Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-Judge Bias: We Audited 10 AI Judges (839 Calls) | Startrise",
+      "title": "Notes on: LLM-as-a-Judge Bias: We Audited 10 AI Judges (839 Calls) | Startrise",
+      "raw": "llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+      "url": "https://www.startrise.io/blog/llm-judge-bias/",
+      "created_at": "2026-12-15T13:03:20Z",
+      "updated_at": "2026-12-15T13:03:20Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise.md"
+    },
+    {
+      "id": "blind-panels-hide-names-not-self-preference-bias",
+      "type": "EvergreenNote",
+      "label": "Blind panels hide names, not self-preference bias",
+      "title": "Blind panels hide names, not self-preference bias",
+      "slug": "blind-panels-hide-names-not-self-preference-bias",
+      "inputs": [
+        "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+        "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias"
+      ],
+      "provenance_urls": [
+        "https://www.startrise.io/blog/llm-judge-bias/",
+        "https://mlflow.org/articles/integrating-evaluation-into-ai-workflows-2026-guide/",
+        "https://arxiv.org/html/2511.21140",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-15T13:11:10Z",
+      "updated_at": "2026-12-15T13:11:10Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/blind-panels-hide-names-not-self-preference-bias.md"
     }
   ],
   "edges": [
@@ -46407,6 +46457,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47765,6 +47822,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-agent-evals-graders-metrics-and-release-gates",
       "target": "raw-llm-agent-evals-graders-metrics-and-release-gates"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+      "target": "raw-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise"
     },
     {
       "type": "SUMMARIZES",
@@ -50514,6 +50576,16 @@
       "type": "SYNTHESIZES",
       "source": "binary-rubrics-do-not-exempt-judges-from-self-preference-bias",
       "target": "self-and-other-labels-not-output-quality-drive-llm-judge-bias"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "blind-panels-hide-names-not-self-preference-bias",
+      "target": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "blind-panels-hide-names-not-self-preference-bias",
+      "target": "scheduled-re-calibration-fixes-error-rate-bias-not-authorship-bias"
     },
     {
       "type": "SYNTHESIZES",
@@ -56633,13 +56705,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
