@@ -30771,6 +30771,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/blind-panels-hide-names-not-self-preference-bias.md"
+    },
+    {
+      "id": "raw-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+      "type": "RawArticle",
+      "label": "The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
+      "title": "The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
+      "url": "https://tianpan.co/blog/2026-06-03-the-llm-judge-ensemble-that-agreed-because-all-judges-were-the-same-family",
+      "hash_sha256": "6a2fa41baf580411",
+      "fetched_at": "2026-12-15T14:01:52Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co.md",
+      "created_at": "2026-12-15T14:13:05Z"
+    },
+    {
+      "id": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+      "type": "SourceNote",
+      "label": "Notes on: The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
+      "title": "Notes on: The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
+      "raw": "the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+      "url": "https://tianpan.co/blog/2026-06-03-the-llm-judge-ensemble-that-agreed-because-all-judges-were-the-same-family",
+      "created_at": "2026-12-15T14:02:24Z",
+      "updated_at": "2026-12-15T14:02:24Z",
+      "path": "source-notes/notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co.md"
+    },
+    {
+      "id": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+      "type": "EvergreenNote",
+      "label": "Cross-family ensembles turn inter-judge agreement into a quality signal",
+      "title": "Cross-family ensembles turn inter-judge agreement into a quality signal",
+      "slug": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+      "inputs": [
+        "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+        "blind-panels-hide-names-not-self-preference-bias"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026-06-03-the-llm-judge-ensemble-that-agreed-because-all-judges-were-the-same-family",
+        "https://www.startrise.io/blog/llm-judge-bias/",
+        "https://mlflow.org/articles/integrating-evaluation-into-ai-workflows-2026-guide/",
+        "https://arxiv.org/html/2511.21140",
+        "https://aclanthology.org/2026.findings-emnlp.1571/",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-15T14:09:40Z",
+      "updated_at": "2026-12-15T14:09:40Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal.md"
     }
   ],
   "edges": [
@@ -48755,6 +48806,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+      "target": "raw-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co",
       "target": "raw-the-llm-judge-is-a-versioned-dependency-not-neutral-infrastructure-tianpan-co"
     },
@@ -51468,6 +51524,16 @@
       "target": "when-a-stress-test-gain-evaporates-the-gain-lives-in-the-protocol",
       "why": "A builds on B's stress-test/protocol-bound claim and adds the credit rule and evidence for when a harness gain may be credited.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+      "target": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+      "target": "blind-panels-hide-names-not-self-preference-bias"
     },
     {
       "type": "SYNTHESIZES",
@@ -56705,6 +56771,20 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
