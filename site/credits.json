@@ -3184,6 +3184,13 @@
   "publication": "Karim Bhalwani",
   "date": "2026-03-01"
  },
+ "the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think": {
+  "title": "The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think",
+  "url": "https://luminitydigital.com/coverage-illusion-red-team-metrics-architectural-failure-modes/",
+  "authors": "Tom M Gomez",
+  "publication": "Luminity Digital, Inc.",
+  "date": "2026-05-11"
+ },
  "the-enterprise-guide-to-securing-coding-agents": {
   "title": "The enterprise guide to securing coding agents",
   "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents",
