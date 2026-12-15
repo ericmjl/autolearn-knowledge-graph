@@ -20,6 +20,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic|Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models]]
 - [[notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent|Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations]]
 - [[notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse|Golden dataset evaluation: build and maintain LLM test sets - Langfuse]]
+- [[notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next|How We Broke Top AI Agent Benchmarks: And What Comes Next]]
 
 ## Notes
 

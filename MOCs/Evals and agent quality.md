@@ -242,6 +242,7 @@
 - [[notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse|Golden dataset evaluation: build and maintain LLM test sets - Langfuse]]
 - [[notes-on-eval-datasets-that-hold-up-over-time-mohith-g|Eval datasets that hold up over time: Mohith G]]
 - [[notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding|The Study METR Couldn't Run: What a Failed Control Group Reveals About AI Coding]]
+- [[notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next|How We Broke Top AI Agent Benchmarks: And What Comes Next]]
 
 ## Notes
 
@@ -506,6 +507,7 @@
 - [[closing-the-shadow-to-bench-loop-keeps-eval-coverage-current|Closing the shadow-to-bench loop keeps eval coverage current]]
 - [[the-unassisted-control-condition-is-the-hardest-data-point-to-collect|The unassisted control condition is the hardest data point to collect]]
 - [[subagent-reports-are-graded-against-the-child-log-directory-log|Subagent reports are graded against the child log directory log]]
+- [[a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator|A checkable goal does not stop an agent from hacking the evaluator]]
 
 ## Open questions
 

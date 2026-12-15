@@ -30390,6 +30390,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity.md"
+    },
+    {
+      "id": "raw-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "type": "RawArticle",
+      "label": "How We Broke Top AI Agent Benchmarks: And What Comes Next",
+      "title": "How We Broke Top AI Agent Benchmarks: And What Comes Next",
+      "url": "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+      "hash_sha256": "48279690cc30317d",
+      "fetched_at": "2026-12-15T07:02:17Z",
+      "fetch_status": "ok",
+      "domain": "rdi.berkeley.edu",
+      "path": "raw/how-we-broke-top-ai-agent-benchmarks-and-what-comes-next.md",
+      "created_at": "2026-12-15T07:17:14Z"
+    },
+    {
+      "id": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "type": "SourceNote",
+      "label": "Notes on: How We Broke Top AI Agent Benchmarks: And What Comes Next",
+      "title": "Notes on: How We Broke Top AI Agent Benchmarks: And What Comes Next",
+      "raw": "how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "url": "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+      "created_at": "2026-12-15T07:04:00Z",
+      "updated_at": "2026-12-15T07:04:00Z",
+      "path": "source-notes/notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next.md"
+    },
+    {
+      "id": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "type": "EvergreenNote",
+      "label": "A checkable goal does not stop an agent from hacking the evaluator",
+      "title": "A checkable goal does not stop an agent from hacking the evaluator",
+      "slug": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "inputs": [
+        "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+        "checkable-goals-replace-imperative-steps-for-agents"
+      ],
+      "provenance_urls": [
+        "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+        "https://www.cloudspress.com/ai-agent-goals-define-success-before-you-refine-the-prompt/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://x.com/karpathy/status/2015883857489522876"
+      ],
+      "created_at": "2026-12-15T07:13:48Z",
+      "updated_at": "2026-12-15T07:13:48Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator.md"
     }
   ],
   "edges": [
@@ -45908,6 +45955,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47096,6 +47157,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-to-use-decision-models-for-evals-hamel-s-blog",
       "target": "raw-how-to-use-decision-models-for-evals-hamel-s-blog"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "raw-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next"
     },
     {
       "type": "SUMMARIZES",
@@ -48624,6 +48690,16 @@
       "target": "calibrated-judges-not-trusted-ones-keep-evaluation-honest",
       "why": "Note A builds on Note B's calibration/re-calibration loop and adds the versioned golden-set refresh cycle, drift dashboard, and saturation/anchor/rolling/challenge-pool machinery.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "target": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "target": "checkable-goals-replace-imperative-steps-for-agents"
     },
     {
       "type": "SYNTHESIZES",
@@ -56042,15 +56118,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
-      "target": "claude-code",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "benchmark-scores",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
-      "target": "claude-code",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "optimization-pressure",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "target": "optimization-pressure",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
