@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1072,
+ "completion_tokens": 908,
+ "reasoning_tokens": 689,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.4,
+ "completion_tokens_all": 908,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Viktor",
+   "relation": "uses",
+   "target": "prompt cache",
+   "verdict": "supported",
+   "reason": "Quote says Viktor's thread engine treats prompt cache as first-class component."
+  },
+  {
+   "id": 1,
+   "source": "Claude Opus 4.8",
+   "relation": "measured_by",
+   "target": "81.8% reduction",
+   "verdict": "co_mention",
+   "reason": "Quote reports an 81.8% reduction on Claude Opus 4.8, not a benchmark measurement."
+  },
+  {
+   "id": 2,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "breakpoints",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Anthropic uses explicit breakpoints."
+  },
+  {
+   "id": 3,
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "5-minute sliding TTL",
+   "verdict": "supported",
+   "reason": "Quote explicitly lists a 5-minute sliding TTL as used by Anthropic."
+  },
+  {
+   "id": 4,
+   "source": "Anthropic",
+   "relation": "contrasts_with",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote sets Anthropic's explicit breakpoints against OpenAI's automatic caching."
+  }
+ ]
+}

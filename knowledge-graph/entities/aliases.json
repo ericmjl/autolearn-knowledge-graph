@@ -42550,6 +42550,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "cache-lifecycle": {
+   "name": "Cache lifecycle",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "operating-rule": {
+   "name": "Operating rule",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "81.8-reduction": {
+   "name": "81.8% reduction",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "append-only-log": {
+   "name": "Append-only log",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "viktor": {
+   "name": "Viktor",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prompt-cache": {
+   "name": "prompt cache",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "breakpoints": {
+   "name": "breakpoints",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "5-minute-sliding-ttl": {
+   "name": "5-minute sliding TTL",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -62935,6 +62983,46 @@
    "string": 0.778,
    "cosine": 0.762,
    "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Cache lifecycle",
+   "b": "Lifecycle",
+   "b_id": "lifecycle",
+   "string": 0.75,
+   "cosine": 0.816,
+   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Operating rule",
+   "b": "grading rules",
+   "b_id": "grading-rules",
+   "string": 0.769,
+   "cosine": 0.715,
+   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Append-only log",
+   "b": "append-mostly log",
+   "b_id": "append-mostly-log",
+   "string": 0.875,
+   "cosine": 0.878,
+   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prompt cache",
+   "b": "prompt caching",
+   "b_id": "prompt-caching",
+   "string": 0.846,
+   "cosine": 0.908,
+   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

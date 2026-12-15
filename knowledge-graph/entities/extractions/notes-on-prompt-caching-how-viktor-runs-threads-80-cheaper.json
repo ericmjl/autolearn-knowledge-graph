@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a653dc91658d0f72",
+ "extracted_at": "2026-12-14T22:28:12-05:00",
+ "prompt_tokens": 1922,
+ "completion_tokens": 4398,
+ "reasoning_tokens": 3635,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 517.1,
+ "completion_tokens_all": 16398,
+ "entities": [
+  {
+   "name": "Viktor",
+   "type": "Organization",
+   "quote": "Viktor's thread engine treats the provider's prompt cache as a first-class lifecycle component"
+  },
+  {
+   "name": "prompt cache",
+   "type": "Concept",
+   "quote": "Viktor's thread engine treats the provider's prompt cache as a first-class lifecycle component"
+  },
+  {
+   "name": "Claude Opus 4.8",
+   "type": "Tool",
+   "quote": "On Claude Opus 4.8, a 25% premium writes a prefix into the cache"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic uses explicit breakpoints, a 1.25x write premium, and a 5-minute sliding TTL"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI caches automatically and bills 0.1x, with no breakpoints"
+  },
+  {
+   "name": "breakpoints",
+   "type": "Concept",
+   "quote": "Anthropic uses explicit breakpoints"
+  },
+  {
+   "name": "5-minute sliding TTL",
+   "type": "Concept",
+   "quote": "a 5-minute sliding TTL"
+  },
+  {
+   "name": "81.8% reduction",
+   "type": "Metric",
+   "quote": "the running example drops from $11.35 to $2.07, an 81.8% reduction"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Viktor",
+   "relation": "uses",
+   "target": "prompt cache",
+   "quote": "Viktor's thread engine treats the provider's prompt cache as a first-class lifecycle component",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Viktor's thread engine treats prompt cache as first-class component.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "breakpoints",
+   "quote": "Anthropic uses explicit breakpoints",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Anthropic uses explicit breakpoints.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "uses",
+   "target": "5-minute sliding TTL",
+   "quote": "Anthropic uses explicit breakpoints, a 1.25x write premium, and a 5-minute sliding TTL",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly lists a 5-minute sliding TTL as used by Anthropic.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Anthropic",
+   "relation": "contrasts_with",
+   "target": "OpenAI",
+   "quote": "Anthropic uses explicit breakpoints, a 1.25x write premium, and a 5-minute sliding TTL tuned for the 3-minute idle clock; OpenAI caches automatically and bills 0.1x, with no breakpoints",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Anthropic's explicit breakpoints against OpenAI's automatic caching."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Opus 4.8",
+   "relation": "measured_by",
+   "target": "81.8% reduction",
+   "quote": "On Claude Opus 4.8, a 25% premium writes a prefix into the cache and every subsequent read costs a tenth of the normal price; the running example drops from $11.35 to $2.07, an 81.8% reduction",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports an 81.8% reduction on Claude Opus 4.8, not a benchmark measurement."
+  }
+ ]
+}

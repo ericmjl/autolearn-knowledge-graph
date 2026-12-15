@@ -194,7 +194,7 @@ cycle any more. Leave the file alone.
 - `kg.py search` already retries with backoff and falls back to engines known to work from this box. If it still prints `"results": []`, reword the query (shorter, fewer quoted terms) rather than repeating it. If every search in the run is empty, stop and say search is down: the guard records that as a skipped run, not a failed one.
 - Load the kg-kgindex-invocation skill before the first kgindex recall/dupcheck in an hourly-cycle run, not only after the --body-file failure; set a 600000ms+ Bash timeout for that first call, and do not re-run after a timeout
 - In autolearn-knowledge-graph hourly cycle, never webfetch to judge or choose between candidate sources before kg.py add-source; judge from the kg.py search snippet and commit immediately. Webfetching to compare candidates is the documented recurring failure mode.
-- In the hourly knowledge-wiki cycle, do not narrate candidate-selection planning across many paragraphs without tool calls; execute the next step (e.g. add-source) immediately and report.
+- In the hourly knowledge-wiki cycle, never narrate planning across multiple paragraphs in any phase (candidate-selection, drafting, gate-check, synthesis) without a tool call in the same turn; execute the next step immediately (load kg-add-source first, then kg.py add-source or the gate command) and report.
 
 ## Workflow
 

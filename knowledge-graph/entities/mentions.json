@@ -10206,6 +10206,105 @@
   "how": "alias"
  },
  {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "Compaction",
+  "type": "Method",
+  "quote": "Compaction timing follows the cache lifecycle",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "Cache lifecycle",
+  "type": "Concept",
+  "quote": "Compaction timing follows the cache lifecycle",
+  "id": "cache-lifecycle",
+  "how": "new"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "Operating rule",
+  "type": "Concept",
+  "quote": "The combined rule is an operating rule, not a constant",
+  "id": "operating-rule",
+  "how": "new"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "tau",
+  "type": "Metric",
+  "quote": "tau, the share of budget in use at the first call",
+  "id": "tau",
+  "how": "alias"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "Compression",
+  "type": "Metric",
+  "quote": "the compression factor Tin(rk)/Tin(rk+1)",
+  "id": "compression",
+  "how": "alias"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.8",
+  "type": "Tool",
+  "quote": "the example thread drops from $11.35 to $2.07 on Claude Opus 4.8",
+  "id": "claude-opus-4-8",
+  "how": "alias"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "81.8% reduction",
+  "type": "Metric",
+  "quote": "an 81.8% reduction",
+  "id": "81.8-reduction",
+  "how": "new"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "inside the 5-minute Anthropic TTL that closes at minute 5",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "Append-only log",
+  "type": "Method",
+  "quote": "every thread run as an append-only log",
+  "id": "append-only-log",
+  "how": "new"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "Summarization",
+  "type": "Method",
+  "quote": "Summarization rides the thread's own cache rather than a fresh call",
+  "id": "summarization",
+  "how": "alias"
+ },
+ {
+  "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+  "kind": "evergreen",
+  "surface": "GPT",
+  "type": "Tool",
+  "quote": "GPT 3.7x",
+  "id": "gpt",
+  "how": "alias"
+ },
+ {
   "note": "compaction-earns-its-keep-when-drift-and-recovery-are-priced-in",
   "kind": "evergreen",
   "surface": "Agent Context Compaction Cost",
@@ -66195,6 +66294,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+  "kind": "source-note",
+  "surface": "Viktor",
+  "type": "Organization",
+  "quote": "Viktor's thread engine treats the provider's prompt cache as a first-class lifecycle component",
+  "id": "viktor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+  "kind": "source-note",
+  "surface": "prompt cache",
+  "type": "Concept",
+  "quote": "Viktor's thread engine treats the provider's prompt cache as a first-class lifecycle component",
+  "id": "prompt-cache",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.8",
+  "type": "Tool",
+  "quote": "On Claude Opus 4.8, a 25% premium writes a prefix into the cache",
+  "id": "claude-opus-4-8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic uses explicit breakpoints, a 1.25x write premium, and a 5-minute sliding TTL",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI caches automatically and bills 0.1x, with no breakpoints",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+  "kind": "source-note",
+  "surface": "breakpoints",
+  "type": "Concept",
+  "quote": "Anthropic uses explicit breakpoints",
+  "id": "breakpoints",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+  "kind": "source-note",
+  "surface": "5-minute sliding TTL",
+  "type": "Concept",
+  "quote": "a 5-minute sliding TTL",
+  "id": "5-minute-sliding-ttl",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+  "kind": "source-note",
+  "surface": "81.8% reduction",
+  "type": "Metric",
+  "quote": "the running example drops from $11.35 to $2.07, an 81.8% reduction",
+  "id": "81.8-reduction",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
   "kind": "source-note",
   "surface": "PromptOps",
@@ -75336,7 +75507,7 @@
   "type": "Method",
   "quote": "In METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases",
   "id": "july-2025-randomized-controlled-trial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75345,7 +75516,7 @@
   "type": "Tool",
   "quote": "allowing AI assistants made developers 19% slower",
   "id": "ai-assistants",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75354,7 +75525,7 @@
   "type": "Metric",
   "quote": "allowing AI assistants made developers 19% slower",
   "id": "19-slower",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75363,7 +75534,7 @@
   "type": "Metric",
   "quote": "even though they had predicted a 24% speedup beforehand",
   "id": "24-speedup",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75372,7 +75543,7 @@
   "type": "Method",
   "quote": "METR launched a larger follow-up in August 2025 to see if the result would hold up",
   "id": "august-2025-follow-up",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75381,7 +75552,7 @@
   "type": "Concept",
   "quote": "too many developers refused to be randomized into the no-AI condition",
   "id": "no-ai-condition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75390,7 +75561,7 @@
   "type": "Method",
   "quote": "A companion survey of 349 technical workers found a median self-reported gain",
   "id": "companion-survey",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75399,7 +75570,7 @@
   "type": "Metric",
   "quote": "found a median self-reported gain of a 2x increase in the value of their work",
   "id": "self-reported-gain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75408,7 +75579,7 @@
   "type": "Organization",
   "quote": "METR's own staff reported the lowest self-rated productivity gains of any group surveyed",
   "id": "metr-s-own-staff",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -75417,7 +75588,7 @@
   "type": "Concept",
   "quote": "AI use has moved from a tool developers evaluate against alternatives to a baseline behavior",
   "id": "baseline-behavior",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
@@ -97935,7 +98106,7 @@
   "type": "Concept",
   "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI",
   "id": "july-2025-metr-trial",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
@@ -97962,7 +98133,7 @@
   "type": "Metric",
   "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI and actually taking 19% longer",
   "id": "19-longer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
@@ -97971,7 +98142,7 @@
   "type": "Concept",
   "quote": "The junior skill-formation arm still stays measurable",
   "id": "junior-skill-formation-arm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
@@ -97980,7 +98151,7 @@
   "type": "Concept",
   "quote": "but the expert slowdown cannot be re-randomized",
   "id": "expert-slowdown",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",
