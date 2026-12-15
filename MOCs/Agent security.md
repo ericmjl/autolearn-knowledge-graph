@@ -92,6 +92,7 @@
 - [[notes-on-latent-undertow-how-ordinary-typos-break-probes|Latent Undertow: How Ordinary Typos Break Probes]]
 - [[notes-on-5-21-an-agent-transcript-is-not-a-log|§5.21 An Agent Transcript Is Not a Log]]
 - [[notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages|Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts]]
+- [[notes-on-subagent|Subagent]]
 
 ## Notes
 

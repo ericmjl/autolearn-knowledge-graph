@@ -30288,6 +30288,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/code-side-caps-bind-the-stop-condition-for-retrieval-loops.md"
+    },
+    {
+      "id": "raw-subagent",
+      "type": "RawArticle",
+      "label": "Subagent",
+      "title": "Subagent",
+      "url": "https://gptme.org/docs/tools/subagent.html",
+      "hash_sha256": "fc80c7737fe41a5b",
+      "fetched_at": "2026-12-15T05:03:52Z",
+      "fetch_status": "ok",
+      "domain": "gptme.org",
+      "path": "raw/subagent.md",
+      "created_at": "2026-12-15T05:17:25Z"
+    },
+    {
+      "id": "notes-on-subagent",
+      "type": "SourceNote",
+      "label": "Notes on: Subagent",
+      "title": "Notes on: Subagent",
+      "raw": "subagent",
+      "url": "https://gptme.org/docs/tools/subagent.html",
+      "created_at": "2026-12-15T05:05:46Z",
+      "updated_at": "2026-12-15T05:05:46Z",
+      "path": "source-notes/notes-on-subagent.md"
+    },
+    {
+      "id": "subagent-reports-are-graded-against-the-child-log-directory-log",
+      "type": "EvergreenNote",
+      "label": "Subagent reports are graded against the child log directory log",
+      "title": "Subagent reports are graded against the child log directory log",
+      "slug": "subagent-reports-are-graded-against-the-child-log-directory-log",
+      "inputs": [
+        "notes-on-subagent",
+        "subagent-reports-are-auditable-only-against-the-transcript"
+      ],
+      "provenance_urls": [
+        "https://gptme.org/docs/tools/subagent.html",
+        "https://arxiv.org/html/2609.20812",
+        "https://arxiv.org/html/2611.17041",
+        "https://arxiv.org/html/2606.02060",
+        "https://arxiv.org/html/2609.17930v1",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-15T05:13:47Z",
+      "updated_at": "2026-12-15T05:13:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/subagent-reports-are-graded-against-the-child-log-directory-log.md"
     }
   ],
   "edges": [
@@ -45680,6 +45732,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-spend-is-engineered-not-priced-by-the-token",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agentic-workflows-trade-latency-and-cost-for-performance",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "agents-underestimate-their-own-token-cost-before-execution",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "simple-composable-patterns-beat-complex-frameworks",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47833,6 +47983,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-stop-summarizing-your-context-start-querying-it",
       "target": "raw-stop-summarizing-your-context-start-querying-it"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-subagent",
+      "target": "raw-subagent"
     },
     {
       "type": "SUMMARIZES",
@@ -54896,6 +55051,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "subagent-reports-are-graded-against-the-child-log-directory-log",
+      "target": "notes-on-subagent"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "subagent-reports-are-graded-against-the-child-log-directory-log",
+      "target": "subagent-reports-are-auditable-only-against-the-transcript"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "subtle-and-spread-first-mistakes-remain-the-hardest-error-to-localize",
       "target": "notes-on-where-do-deep-research-agents-go-wrong-span-level-error-localization-in-agent-trajectories"
     },
@@ -55784,99 +55949,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
-      "target": "routing",
+      "source": "notes-on-subagent",
+      "target": "fresh-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
-      "target": "costs-roughly",
+      "source": "notes-on-subagent",
+      "target": "tool-descriptions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "agentic-spend-is-engineered-not-priced-by-the-token",
-      "target": "cost-side",
+      "source": "subagent-reports-are-graded-against-the-child-log-directory-log",
+      "target": "fresh-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "agentic-workflows-trade-latency-and-cost-for-performance",
-      "target": "cost-side",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "agents-underestimate-their-own-token-cost-before-execution",
-      "target": "cost-side",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
-      "target": "cost-side",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
-      "target": "costs-roughly",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "focused-decomposition-pays-off-only-while-measured-coordination-stays-below-the-gain",
-      "target": "cost-side",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "runtime-policy-enforcement-moves-prompt-injection-defenses-out-of-the-prompt",
-      "target": "cost-side",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "simple-composable-patterns-beat-complex-frameworks",
-      "target": "cost-side",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "token-efficiency-comes-from-removing-avoidable-work-not-from-smaller-context-windows",
-      "target": "cost-side",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
-      "target": "cost-side",
+      "source": "subagent-reports-are-graded-against-the-child-log-directory-log",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

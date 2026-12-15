@@ -505,6 +505,7 @@
 - [[golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals|Golden-set drift shows up as divergence between experiment scores and production signals]]
 - [[closing-the-shadow-to-bench-loop-keeps-eval-coverage-current|Closing the shadow-to-bench loop keeps eval coverage current]]
 - [[the-unassisted-control-condition-is-the-hardest-data-point-to-collect|The unassisted control condition is the hardest data point to collect]]
+- [[subagent-reports-are-graded-against-the-child-log-directory-log|Subagent reports are graded against the child log directory log]]
 
 ## Open questions
 

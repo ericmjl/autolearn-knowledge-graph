@@ -30,6 +30,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks|Hierarchical contamination detection catches semantic benchmark leakage that token checks miss]]
 - [[repeated-poisoned-passages-flip-detection-direction-across-models|Repeated poisoned passages flip detection direction across models]]
 - [[topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones|Topology-weighted severity ranks hub-concentrated errors above peripheral ones]]
+- [[subagent-reports-are-graded-against-the-child-log-directory-log|Subagent reports are graded against the child log directory log]]
 
 ## Open questions
 
