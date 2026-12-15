@@ -1665,6 +1665,13 @@
   "publication": "Hamel’s Blog",
   "date": "2026-10-20"
  },
+ "how-we-broke-top-ai-agent-benchmarks-and-what-comes-next": {
+  "title": "How We Broke Top AI Agent Benchmarks: And What Comes Next",
+  "url": "https://rdi.berkeley.edu/blog/trustworthy-benchmarks-cont/",
+  "authors": "",
+  "publication": "rdi.berkeley.edu",
+  "date": "2025-06-05"
+ },
  "how-we-built-our-multi-agent-research-system": {
   "title": "How we built our multi-agent research system",
   "url": "https://www.anthropic.com/research/multi-agent-research-system",
