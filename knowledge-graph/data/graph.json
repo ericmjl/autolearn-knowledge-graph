@@ -31112,6 +31112,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold.md"
+    },
+    {
+      "id": "raw-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "type": "RawArticle",
+      "label": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+      "title": "The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+      "url": "https://tianpan.co/blog/2026-07-05-the-golden-dataset-that-rots",
+      "hash_sha256": "e95453675b3e1485",
+      "fetched_at": "2026-12-15T20:01:42Z",
+      "fetch_status": "ok",
+      "domain": "tianpan.co",
+      "path": "raw/the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product.md",
+      "created_at": "2026-12-15T20:14:33Z"
+    },
+    {
+      "id": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "type": "SourceNote",
+      "label": "Notes on: The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+      "title": "Notes on: The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co",
+      "raw": "the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "url": "https://tianpan.co/blog/2026-07-05-the-golden-dataset-that-rots",
+      "created_at": "2026-12-15T20:02:11Z",
+      "updated_at": "2026-12-15T20:02:11Z",
+      "path": "source-notes/notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product.md"
+    },
+    {
+      "id": "four-rot-modes-hide-underneath-the-green",
+      "type": "EvergreenNote",
+      "label": "Four rot modes hide underneath the green",
+      "title": "Four rot modes hide underneath the green",
+      "slug": "four-rot-modes-hide-underneath-the-green",
+      "inputs": [
+        "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+        "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"
+      ],
+      "provenance_urls": [
+        "https://tianpan.co/blog/2026-07-05-the-golden-dataset-that-rots",
+        "https://www.kunalganglani.com/blog/ai-engineering-evals-gates",
+        "https://tianpan.co/blog/2026/04/28/gold-eval-drift-shadow-eval-distribution-shift",
+        "https://stackoverflow.blog/2026/10/07/evals-as-a-deployment-gate-and-how-to-know-when-they-drift/",
+        "https://www.langchain.com/blog/agent-evaluation-readiness-checklist",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-15T20:11:22Z",
+      "updated_at": "2026-12-15T20:11:22Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/four-rot-modes-hide-underneath-the-green.md"
     }
   ],
   "edges": [
@@ -46903,6 +46954,62 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "agent-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "context-management",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+      "target": "model-capability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49201,6 +49308,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better",
       "target": "raw-the-evaluation-crisis-why-nobody-actually-knowsif-their-llm-is-getting-better"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "target": "raw-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product"
     },
     {
       "type": "SUMMARIZES",
@@ -52733,6 +52845,16 @@
       "target": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
       "why": "B independently evidences A's claim that split boundaries impose real costs: added boundaries degrade inter-agent coherence, reinforcing that work fitting in one context window should avoid graph handoffs.",
       "relation": "supports"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "weekly-intake-monthly-promotion-quarterly-re-balance-keep-eval-sets-honest"
     },
     {
       "type": "SYNTHESIZES",
@@ -57247,57 +57369,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
-      "target": "tool-calls",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
-      "target": "harness-choice",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "target": "overfitting",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
-      "target": "agent-evaluation",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
-      "target": "context-management",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
-      "target": "harness-evolution",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
-      "target": "model-capability",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "overfitting",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

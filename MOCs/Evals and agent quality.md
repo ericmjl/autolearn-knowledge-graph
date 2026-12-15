@@ -252,6 +252,7 @@
 - [[notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites|Production AI Agent Eval Suite: CI/CD Gates | Eval Suites]]
 - [[notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think|The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think]]
 - [[notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation|WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation]]
+- [[notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product|The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co]]
 
 ## Notes
 
@@ -524,6 +525,7 @@
 - [[cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal|Cross-family ensembles turn inter-judge agreement into a quality signal]]
 - [[a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check|A production judge needs three gates and a feedback loop, not one check]]
 - [[fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release|Fast cheap checks gate merges while paired pass^k runs nightly and pre-release]]
+- [[four-rot-modes-hide-underneath-the-green|Four rot modes hide underneath the green]]
 
 ## Open questions
 
