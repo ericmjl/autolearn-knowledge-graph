@@ -30822,6 +30822,80 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal.md"
+    },
+    {
+      "id": "agent-tool",
+      "type": "Concept",
+      "label": "Agent Tool",
+      "created_at": "2026-12-15T15:15:03.862287Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "long-horizon-agents-need-agent-initiated-context-management-not-just-bigger-windows",
+        "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+        "notes-on-how-we-built-our-multi-agent-research-system",
+        "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+        "notes-on-quantifying-overclaiming-propensity-in-frontier-llm-agents",
+        "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+        "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+        "specialized-agents-fail-through-coordination-not-capability"
+      ]
+    },
+    {
+      "id": "raw-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+      "type": "RawArticle",
+      "label": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub",
+      "title": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub",
+      "url": "https://oh-bug.com/posts/llm-as-a-judge-production-rubric-bias-regression-testing/",
+      "hash_sha256": "66d1d4b1a483df28",
+      "fetched_at": "2026-12-15T15:02:07Z",
+      "fetch_status": "ok",
+      "domain": "oh-bug.com",
+      "path": "raw/llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system.md",
+      "created_at": "2026-12-15T15:15:03Z"
+    },
+    {
+      "id": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+      "type": "SourceNote",
+      "label": "Notes on: LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub",
+      "title": "Notes on: LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub",
+      "raw": "llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+      "url": "https://oh-bug.com/posts/llm-as-a-judge-production-rubric-bias-regression-testing/",
+      "created_at": "2026-12-15T15:02:58Z",
+      "updated_at": "2026-12-15T15:02:58Z",
+      "path": "source-notes/notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system.md"
+    },
+    {
+      "id": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+      "type": "EvergreenNote",
+      "label": "A production judge needs three gates and a feedback loop, not one check",
+      "title": "A production judge needs three gates and a feedback loop, not one check",
+      "slug": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+      "inputs": [
+        "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+        "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check"
+      ],
+      "provenance_urls": [
+        "https://oh-bug.com/posts/llm-as-a-judge-production-rubric-bias-regression-testing/",
+        "https://mlflow.org/articles/judge-consistency-llm/",
+        "https://arxiv.org/html/2606.19544v1",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model",
+        "https://mlflow.org/articles/continuous-llm-evaluation/",
+        "https://arxiv.org/html/2608.18300v3",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-15T15:11:46Z",
+      "updated_at": "2026-12-15T15:11:46Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check.md"
     }
   ],
   "edges": [
@@ -46515,6 +46589,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+      "target": "judge-reliability",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+      "target": "costs-roughly",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47903,6 +47991,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship",
       "target": "raw-llm-as-a-judge-fails-when-the-rubric-can-drift-selfship"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+      "target": "raw-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system"
     },
     {
       "type": "SUMMARIZES",
@@ -49681,6 +49774,16 @@
       "target": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
       "why": "Note A builds on Note B\u2019s union-level gate proposal and adds a new failure mode/scope: the gate can certify text-construction traces rather than chain support.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+      "target": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+      "target": "judge-validation-is-a-recurring-per-change-gate-not-a-launch-check"
     },
     {
       "type": "SYNTHESIZES",
@@ -56774,15 +56877,43 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
-      "target": "judge-reliability",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "agent-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
-      "target": "costs-roughly",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+      "target": "feedback-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
