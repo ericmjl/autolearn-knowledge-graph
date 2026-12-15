@@ -1812,6 +1812,13 @@
   "publication": "DeepLearning.AI",
   "date": "2026-10-16"
  },
+ "kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval": {
+  "title": "Kappa thresholds for LLM judges, and who published each one | LatentEval",
+  "url": "https://latenteval.ai/research/kappa-thresholds-for-llm-judges",
+  "authors": "LatentEval",
+  "publication": "LatentEval",
+  "date": "2026-08-24"
+ },
  "karpathy-on-coding-with-claude-and-leverage-x-post": {
   "title": "Karpathy on coding with Claude and leverage (X post)",
   "url": "https://x.com/karpathy/status/2015883857489522876",
