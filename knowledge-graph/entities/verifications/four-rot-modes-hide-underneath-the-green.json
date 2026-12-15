@@ -1,0 +1,78 @@
+{
+ "note": "four-rot-modes-hide-underneath-the-green",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1205,
+ "completion_tokens": 1341,
+ "reasoning_tokens": 1020,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.1,
+ "completion_tokens_all": 1341,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "coverage gaps",
+   "relation": "part_of",
+   "target": "Four rot modes",
+   "verdict": "supported",
+   "reason": "Quote lists coverage gaps as one of the four rot modes."
+  },
+  {
+   "id": 1,
+   "source": "stale labels",
+   "relation": "part_of",
+   "target": "Four rot modes",
+   "verdict": "supported",
+   "reason": "Quote lists stale labels as one of the four rot modes."
+  },
+  {
+   "id": 2,
+   "source": "distribution skew",
+   "relation": "part_of",
+   "target": "Four rot modes",
+   "verdict": "supported",
+   "reason": "Quote lists distribution skew as one of the four rot modes."
+  },
+  {
+   "id": 3,
+   "source": "overfitting to the frozen set",
+   "relation": "part_of",
+   "target": "Four rot modes",
+   "verdict": "supported",
+   "reason": "Quote lists overfitting to the frozen set as one of the four rot modes."
+  },
+  {
+   "id": 4,
+   "source": "overfitting to the frozen set",
+   "relation": "uses",
+   "target": "Goodhart's law",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but Goodhart's law acts on the tweaks, not used by overfitting."
+  },
+  {
+   "id": 5,
+   "source": "fallback rate",
+   "relation": "part_of",
+   "target": "four drift signals",
+   "verdict": "supported",
+   "reason": "Quote lists fallback rate as one of the four drift signals."
+  },
+  {
+   "id": 6,
+   "source": "four drift signals",
+   "relation": "uses",
+   "target": "weekly intake",
+   "verdict": "supported",
+   "reason": "Quote says four drift signals route the weekly intake."
+  },
+  {
+   "id": 7,
+   "source": "Meta AI",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is a metric Meta AI reports, not a benchmark it is measured on."
+  }
+ ]
+}

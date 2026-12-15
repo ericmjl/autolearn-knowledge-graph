@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6936143fb5651abf",
+ "extracted_at": "2026-12-15T15:17:10-05:00",
+ "prompt_tokens": 1711,
+ "completion_tokens": 4219,
+ "reasoning_tokens": 3224,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.9,
+ "completion_tokens_all": 4219,
+ "entities": [
+  {
+   "name": "eval drift",
+   "type": "Concept",
+   "quote": "Eval drift is silent: nothing breaks and checks keep landing."
+  },
+  {
+   "name": "golden dataset",
+   "type": "Concept",
+   "quote": "The author treats the golden dataset as a living asset with the same governance as code"
+  },
+  {
+   "name": "coverage gaps",
+   "type": "Concept",
+   "quote": "Coverage gaps hide the fresh bugs."
+  },
+  {
+   "name": "stale labels",
+   "type": "Concept",
+   "quote": "Stale labels accumulate as ground truth shifts underneath."
+  },
+  {
+   "name": "distribution skew",
+   "type": "Concept",
+   "quote": "Distribution skew makes the aggregate score a weighted average over the wrong weights."
+  },
+  {
+   "name": "frozen set",
+   "type": "Concept",
+   "quote": "A frozen set becomes a target, not a measurement."
+  },
+  {
+   "name": "manufactured confidence",
+   "type": "Concept",
+   "quote": "A green suite gets trust; manufactured confidence is the expensive kind"
+  },
+  {
+   "name": "no-eval",
+   "type": "Concept",
+   "quote": "no-eval makes teams cautious while a green check makes them confident"
+  },
+  {
+   "name": "model regression",
+   "type": "Concept",
+   "quote": "Model regression is loud (metric drop, red dashboard, someone paged); eval drift produces no alarm"
+  },
+  {
+   "name": "Goodhart's law",
+   "type": "Concept",
+   "quote": "until the system learns the test rather than the task, and Goodhart's law does the rest"
+  },
+  {
+   "name": "Meta AI",
+   "type": "Organization",
+   "quote": "Meta AI research found evaluation datasets skewed toward simple queries overestimated production RAG quality"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "with accuracy dropping 25-30% once measured on a realistic query distribution"
+  }
+ ],
+ "relations": [
+  {
+   "source": "eval drift",
+   "relation": "contrasts_with",
+   "target": "model regression",
+   "quote": "Model regression is loud (metric drop, red dashboard, someone paged); eval drift produces no alarm, the checks keep landing, and the team flies blind with the instrument panel showing all-clear.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts loud model regression with silent eval drift."
+  },
+  {
+   "source": "manufactured confidence",
+   "relation": "contrasts_with",
+   "target": "no-eval",
+   "quote": "A green suite gets trust; manufactured confidence is the expensive kind, and no-eval makes teams cautious while a green check makes them confident.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts cautious no-eval with confident green-check/manufactured confidence."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "golden dataset",
+    "relation": "uses",
+    "target": "code review",
+    "quote": "The teams that get this right treat the golden dataset as a first-class artifact: it is versioned, changes to ground truth get code review, and deleting or modifying a labeled case is treated as production risk, not housekeeping."
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "frozen set",
+   "relation": "depends_on",
+   "target": "Goodhart's law",
+   "quote": "A frozen set becomes a target, not a measurement. If the eval never changes, every prompt tweak and model swap optimizes against the same few hundred cases until the system learns the test rather than the task, and Goodhart's law does the rest.",
+   "verifier": "co_mention",
+   "verifier_reason": "Frozen set and Goodhart's law are mentioned together, but no dependency is asserted."
+  },
+  {
+   "source": "distribution skew",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "Distribution skew makes the aggregate score a weighted average over the wrong weights. When cases are individually valid but the mix no longer matches production (60% simple lookups vs a multi-step-reasoning production mix), the score misleads; Meta AI research found evaluation datasets skewed toward simple queries overestimated production RAG quality, with accuracy dropping 25-30% once measured on a realistic query distribution.",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is reported as a metric affected by skew, not a benchmark measuring skew."
+  }
+ ]
+}

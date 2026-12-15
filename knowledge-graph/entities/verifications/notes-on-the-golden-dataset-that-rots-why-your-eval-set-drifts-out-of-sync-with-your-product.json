@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1098,
+ "completion_tokens": 859,
+ "reasoning_tokens": 682,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.1,
+ "completion_tokens_all": 859,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "eval drift",
+   "relation": "contrasts_with",
+   "target": "model regression",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts loud model regression with silent eval drift."
+  },
+  {
+   "id": 1,
+   "source": "manufactured confidence",
+   "relation": "contrasts_with",
+   "target": "no-eval",
+   "verdict": "supported",
+   "reason": "Quote contrasts cautious no-eval with confident green-check/manufactured confidence."
+  },
+  {
+   "id": 2,
+   "source": "frozen set",
+   "relation": "depends_on",
+   "target": "Goodhart's law",
+   "verdict": "co_mention",
+   "reason": "Frozen set and Goodhart's law are mentioned together, but no dependency is asserted."
+  },
+  {
+   "id": 3,
+   "source": "distribution skew",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "co_mention",
+   "reason": "Accuracy is reported as a metric affected by skew, not a benchmark measuring skew."
+  }
+ ]
+}

@@ -18297,6 +18297,114 @@
   "how": "alias"
  },
  {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "Four rot modes",
+  "type": "Concept",
+  "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled",
+  "id": "four-rot-modes",
+  "how": "new"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "coverage gaps",
+  "type": "Concept",
+  "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled",
+  "id": "coverage-gaps",
+  "how": "new"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "stale labels",
+  "type": "Concept",
+  "quote": "stale labels as ground truth shifts under policy or quality-bar changes",
+  "id": "stale-labels",
+  "how": "new"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "distribution skew",
+  "type": "Concept",
+  "quote": "distribution skew that makes the aggregate score a weighted average over the wrong weights",
+  "id": "distribution-skew",
+  "how": "new"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "overfitting to the frozen set",
+  "type": "Concept",
+  "quote": "overfitting to the frozen set, where every prompt tweak becomes a run against the same few hundred cases and Goodhart's law does the rest",
+  "id": "overfitting-to-the-frozen-set",
+  "how": "new"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "Goodhart's law",
+  "type": "Concept",
+  "quote": "overfitting to the frozen set, where every prompt tweak becomes a run against the same few hundred cases and Goodhart's law does the rest",
+  "id": "goodhart-s-law",
+  "how": "alias"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "four drift signals",
+  "type": "Concept",
+  "quote": "four drift signals route the weekly intake: fallback rate, tool error rate, no-relevant-context retrieval, and length-or-language shift",
+  "id": "four-drift-signals",
+  "how": "new"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "fallback rate",
+  "type": "Metric",
+  "quote": "four drift signals route the weekly intake: fallback rate, tool error rate, no-relevant-context retrieval, and length-or-language shift",
+  "id": "fallback-rate",
+  "how": "new"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "Meta AI",
+  "type": "Organization",
+  "quote": "with Meta AI reporting accuracy dropping twenty-five to thirty percent once measured on a realistic distribution",
+  "id": "meta-ai",
+  "how": "new"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "with Meta AI reporting accuracy dropping twenty-five to thirty percent once measured on a realistic distribution",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "weekly intake",
+  "type": "Concept",
+  "quote": "four drift signals route the weekly intake",
+  "id": "weekly-intake",
+  "how": "alias"
+ },
+ {
+  "note": "four-rot-modes-hide-underneath-the-green",
+  "kind": "evergreen",
+  "surface": "quarterly re-balance",
+  "type": "Concept",
+  "quote": "the quarterly re-balance doubles as the anti-Goodhart purge of cases the model has learned to pass",
+  "id": "quarterly-re-balance",
+  "how": "new"
+ },
+ {
   "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
   "kind": "evergreen",
   "surface": "calibrated judge",
@@ -27474,7 +27582,7 @@
   "type": "Dataset",
   "quote": "WildClawBench runs 60 human-authored, bilingual, multimodal tasks inside isolated Docker containers hosting the real CLI harnesses",
   "id": "wildclawbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
@@ -27501,7 +27609,7 @@
   "type": "Method",
   "quote": "it grades with deterministic checks, environment-state auditing of side effects, and an LLM/VLM judge",
   "id": "llm-vlm-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
@@ -27510,7 +27618,7 @@
   "type": "Tool",
   "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent",
   "id": "mimo-v2-pro",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
@@ -27546,7 +27654,7 @@
   "type": "Dataset",
   "quote": "Skill augmentation adds 5.2 points overall for GPT 5.4, with a +22.4 jump on Code Intelligence",
   "id": "code-intelligence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
@@ -27573,7 +27681,7 @@
   "type": "Metric",
   "quote": "cost-per-score differs wildly, from Claude Opus 4.7 at 62.2% for $1.29 per task",
   "id": "cost-per-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -77298,6 +77406,114 @@
   "type": "Paper",
   "quote": "The article cites Hamel Husain's 2025 survey, Braintrust report, and practitioner interviews",
   "id": "braintrust-report",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "eval drift",
+  "type": "Concept",
+  "quote": "Eval drift is silent: nothing breaks and checks keep landing.",
+  "id": "eval-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Concept",
+  "quote": "The author treats the golden dataset as a living asset with the same governance as code",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "coverage gaps",
+  "type": "Concept",
+  "quote": "Coverage gaps hide the fresh bugs.",
+  "id": "coverage-gaps",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "stale labels",
+  "type": "Concept",
+  "quote": "Stale labels accumulate as ground truth shifts underneath.",
+  "id": "stale-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "distribution skew",
+  "type": "Concept",
+  "quote": "Distribution skew makes the aggregate score a weighted average over the wrong weights.",
+  "id": "distribution-skew",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "frozen set",
+  "type": "Concept",
+  "quote": "A frozen set becomes a target, not a measurement.",
+  "id": "frozen-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "manufactured confidence",
+  "type": "Concept",
+  "quote": "A green suite gets trust; manufactured confidence is the expensive kind",
+  "id": "manufactured-confidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "no-eval",
+  "type": "Concept",
+  "quote": "no-eval makes teams cautious while a green check makes them confident",
+  "id": "no-eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "model regression",
+  "type": "Concept",
+  "quote": "Model regression is loud (metric drop, red dashboard, someone paged); eval drift produces no alarm",
+  "id": "model-regression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "Goodhart's law",
+  "type": "Concept",
+  "quote": "until the system learns the test rather than the task, and Goodhart's law does the rest",
+  "id": "goodhart-s-law",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "Meta AI",
+  "type": "Organization",
+  "quote": "Meta AI research found evaluation datasets skewed toward simple queries overestimated production RAG quality",
+  "id": "meta-ai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "with accuracy dropping 25-30% once measured on a realistic query distribution",
+  "id": "accuracy",
   "how": "alias"
  },
  {

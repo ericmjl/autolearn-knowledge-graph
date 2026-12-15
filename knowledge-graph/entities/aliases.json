@@ -43822,6 +43822,78 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "four-rot-modes": {
+   "name": "Four rot modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-gaps": {
+   "name": "coverage gaps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-labels": {
+   "name": "stale labels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distribution-skew": {
+   "name": "distribution skew",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "overfitting-to-the-frozen-set": {
+   "name": "overfitting to the frozen set",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-drift-signals": {
+   "name": "four drift signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fallback-rate": {
+   "name": "fallback rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "meta-ai": {
+   "name": "Meta AI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quarterly-re-balance": {
+   "name": "quarterly re-balance",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "manufactured-confidence": {
+   "name": "manufactured confidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-eval": {
+   "name": "no-eval",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-regression": {
+   "name": "model regression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -65017,6 +65089,76 @@
    "string": 0.8,
    "cosine": 0.775,
    "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "coverage gaps",
+   "b": "coverage heatmap",
+   "b_id": "coverage-heatmap",
+   "string": 0.786,
+   "cosine": 0.726,
+   "note": "four-rot-modes-hide-underneath-the-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stale labels",
+   "b": "mutable labels",
+   "b_id": "mutable-labels",
+   "string": 0.833,
+   "cosine": 0.774,
+   "note": "four-rot-modes-hide-underneath-the-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "distribution skew",
+   "b": "distribution shift",
+   "b_id": "distribution-shift",
+   "string": 0.8,
+   "cosine": 0.837,
+   "note": "four-rot-modes-hide-underneath-the-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "four drift signals",
+   "b": "Drift signal",
+   "b_id": "drift-signal",
+   "string": 0.828,
+   "cosine": 0.851,
+   "note": "four-rot-modes-hide-underneath-the-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Meta AI",
+   "b": "Meta",
+   "b_id": "meta",
+   "string": 0.727,
+   "cosine": 0.892,
+   "note": "four-rot-modes-hide-underneath-the-green",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "no-eval",
+   "b": "evals",
+   "b_id": "evals",
+   "string": 0.727,
+   "cosine": 0.869,
+   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model regression",
+   "b": "judge-model regressions",
+   "b_id": "judge-model-regressions",
+   "string": 0.842,
+   "cosine": 0.86,
+   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

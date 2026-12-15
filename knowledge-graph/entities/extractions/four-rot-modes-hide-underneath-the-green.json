@@ -1,0 +1,155 @@
+{
+ "note": "four-rot-modes-hide-underneath-the-green",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2b0bf537bea46e61",
+ "extracted_at": "2026-12-15T15:22:08-05:00",
+ "prompt_tokens": 1452,
+ "completion_tokens": 7166,
+ "reasoning_tokens": 5982,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 418.7,
+ "completion_tokens_all": 19166,
+ "entities": [
+  {
+   "name": "Four rot modes",
+   "type": "Concept",
+   "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled"
+  },
+  {
+   "name": "coverage gaps",
+   "type": "Concept",
+   "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled"
+  },
+  {
+   "name": "stale labels",
+   "type": "Concept",
+   "quote": "stale labels as ground truth shifts under policy or quality-bar changes"
+  },
+  {
+   "name": "distribution skew",
+   "type": "Concept",
+   "quote": "distribution skew that makes the aggregate score a weighted average over the wrong weights"
+  },
+  {
+   "name": "overfitting to the frozen set",
+   "type": "Concept",
+   "quote": "overfitting to the frozen set, where every prompt tweak becomes a run against the same few hundred cases and Goodhart's law does the rest"
+  },
+  {
+   "name": "Goodhart's law",
+   "type": "Concept",
+   "quote": "overfitting to the frozen set, where every prompt tweak becomes a run against the same few hundred cases and Goodhart's law does the rest"
+  },
+  {
+   "name": "four drift signals",
+   "type": "Concept",
+   "quote": "four drift signals route the weekly intake: fallback rate, tool error rate, no-relevant-context retrieval, and length-or-language shift"
+  },
+  {
+   "name": "fallback rate",
+   "type": "Metric",
+   "quote": "four drift signals route the weekly intake: fallback rate, tool error rate, no-relevant-context retrieval, and length-or-language shift"
+  },
+  {
+   "name": "Meta AI",
+   "type": "Organization",
+   "quote": "with Meta AI reporting accuracy dropping twenty-five to thirty percent once measured on a realistic distribution"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "with Meta AI reporting accuracy dropping twenty-five to thirty percent once measured on a realistic distribution"
+  },
+  {
+   "name": "weekly intake",
+   "type": "Concept",
+   "quote": "four drift signals route the weekly intake"
+  },
+  {
+   "name": "quarterly re-balance",
+   "type": "Concept",
+   "quote": "the quarterly re-balance doubles as the anti-Goodhart purge of cases the model has learned to pass"
+  }
+ ],
+ "relations": [
+  {
+   "source": "coverage gaps",
+   "relation": "part_of",
+   "target": "Four rot modes",
+   "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists coverage gaps as one of the four rot modes."
+  },
+  {
+   "source": "stale labels",
+   "relation": "part_of",
+   "target": "Four rot modes",
+   "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled, stale labels as ground truth shifts under policy or quality-bar changes",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists stale labels as one of the four rot modes."
+  },
+  {
+   "source": "distribution skew",
+   "relation": "part_of",
+   "target": "Four rot modes",
+   "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled, stale labels as ground truth shifts under policy or quality-bar changes, distribution skew that makes the aggregate score a weighted average over the wrong weights",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists distribution skew as one of the four rot modes."
+  },
+  {
+   "source": "overfitting to the frozen set",
+   "relation": "part_of",
+   "target": "Four rot modes",
+   "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled, stale labels as ground truth shifts under policy or quality-bar changes, distribution skew that makes the aggregate score a weighted average over the wrong weights, and overfitting to the frozen set",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists overfitting to the frozen set as one of the four rot modes."
+  },
+  {
+   "source": "fallback rate",
+   "relation": "part_of",
+   "target": "four drift signals",
+   "quote": "four drift signals route the weekly intake: fallback rate, tool error rate, no-relevant-context retrieval, and length-or-language shift",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists fallback rate as one of the four drift signals."
+  },
+  {
+   "source": "four drift signals",
+   "relation": "uses",
+   "target": "weekly intake",
+   "quote": "four drift signals route the weekly intake",
+   "verifier": "supported",
+   "verifier_reason": "Quote says four drift signals route the weekly intake.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "overfitting to the frozen set",
+   "relation": "uses",
+   "target": "Goodhart's law",
+   "quote": "overfitting to the frozen set, where every prompt tweak becomes a run against the same few hundred cases and Goodhart's law does the rest",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but Goodhart's law acts on the tweaks, not used by overfitting."
+  },
+  {
+   "source": "Meta AI",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "with Meta AI reporting accuracy dropping twenty-five to thirty percent once measured on a realistic distribution",
+   "verifier": "co_mention",
+   "verifier_reason": "Accuracy is a metric Meta AI reports, not a benchmark it is measured on."
+  }
+ ]
+}
