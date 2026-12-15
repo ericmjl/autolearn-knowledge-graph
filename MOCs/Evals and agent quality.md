@@ -245,6 +245,7 @@
 - [[notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next|How We Broke Top AI Agent Benchmarks: And What Comes Next]]
 - [[notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval|Kappa thresholds for LLM judges, and who published each one | LatentEval]]
 - [[notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work|The 80% Problem: Why Getting an LLM System to 'Works in Demo' Is 20% of the Work]]
+- [[notes-on-llm-eval-canary-separate-regression-from-sampling-noise|LLM Eval Canary: Separate Regression From Sampling Noise]]
 
 ## Notes
 
@@ -512,6 +513,7 @@
 - [[a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator|A checkable goal does not stop an agent from hacking the evaluator]]
 - [[kappa-pass-lines-are-conventions-not-standards|Kappa pass lines are conventions, not standards]]
 - [[a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap|A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap]]
+- [[a-trial-level-canary-turns-a-score-dip-into-a-sized-response|A trial-level canary turns a score dip into a sized response]]
 
 ## Open questions
 

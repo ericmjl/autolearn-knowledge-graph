@@ -30673,6 +30673,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap.md"
+    },
+    {
+      "id": "raw-llm-eval-canary-separate-regression-from-sampling-noise",
+      "type": "RawArticle",
+      "label": "LLM Eval Canary: Separate Regression From Sampling Noise",
+      "title": "LLM Eval Canary: Separate Regression From Sampling Noise",
+      "url": "https://www.itechguides.com/how-to-build-a-post-launch-eval-canary-that-separates-llm-regression-from-sampling-noise/",
+      "hash_sha256": "59061612f46ba854",
+      "fetched_at": "2026-12-15T12:02:01Z",
+      "fetch_status": "ok",
+      "domain": "www.itechguides.com",
+      "path": "raw/llm-eval-canary-separate-regression-from-sampling-noise.md",
+      "created_at": "2026-12-15T12:19:31Z"
+    },
+    {
+      "id": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+      "type": "SourceNote",
+      "label": "Notes on: LLM Eval Canary: Separate Regression From Sampling Noise",
+      "title": "Notes on: LLM Eval Canary: Separate Regression From Sampling Noise",
+      "raw": "llm-eval-canary-separate-regression-from-sampling-noise",
+      "url": "https://www.itechguides.com/how-to-build-a-post-launch-eval-canary-that-separates-llm-regression-from-sampling-noise/",
+      "created_at": "2026-12-15T12:03:00Z",
+      "updated_at": "2026-12-15T12:03:00Z",
+      "path": "source-notes/notes-on-llm-eval-canary-separate-regression-from-sampling-noise.md"
+    },
+    {
+      "id": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+      "type": "EvergreenNote",
+      "label": "A trial-level canary turns a score dip into a sized response",
+      "title": "A trial-level canary turns a score dip into a sized response",
+      "slug": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+      "inputs": [
+        "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+        "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline"
+      ],
+      "provenance_urls": [
+        "https://www.itechguides.com/how-to-build-a-post-launch-eval-canary-that-separates-llm-regression-from-sampling-noise/",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-15T12:15:44Z",
+      "updated_at": "2026-12-15T12:15:44Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-trial-level-canary-turns-a-score-dip-into-a-sized-response.md"
     }
   ],
   "edges": [
@@ -46345,6 +46393,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47768,6 +47830,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas",
       "target": "raw-llm-drift-detection-build-a-behavior-canary-for-production-ai-pavel-duglas"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+      "target": "raw-llm-eval-canary-separate-regression-from-sampling-noise"
     },
     {
       "type": "SUMMARIZES",
@@ -49668,6 +49735,16 @@
       "type": "SYNTHESIZES",
       "source": "a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site",
       "target": "recalibrating-the-probe-threshold-wins-back-most-evasion-lost-catches"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+      "target": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+      "target": "eval-graders-should-turn-scores-into-a-baseline-decision-not-a-headline"
     },
     {
       "type": "SYNTHESIZES",
@@ -56559,15 +56636,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
-      "target": "human-in-the-loop",
+      "source": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
