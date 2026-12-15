@@ -1189,6 +1189,13 @@
   "publication": "The Testing Academy",
   "date": "2026-07-09"
  },
+ "eval-datasets-that-hold-up-over-time-mohith-g": {
+  "title": "Eval datasets that hold up over time: Mohith G",
+  "url": "https://mohithg.com/writing/eval-datasets-that-hold-up.html",
+  "authors": "Mohith G",
+  "publication": "Mohith G",
+  "date": "2026-04-29"
+ },
  "eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog": {
   "title": "Eval Drift: Why Your LLM Evaluations Stop Working (And How to Detect It) | Composo Blog",
   "url": "https://www.composo.ai/post/eval-drift/",
