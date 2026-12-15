@@ -9816,7 +9816,7 @@
   "type": "Dataset",
   "quote": "with triage, the synthetic bench grows to cover what shadow caught",
   "id": "synthetic-bench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
@@ -9834,7 +9834,7 @@
   "type": "Concept",
   "quote": "that loop runs through provenance tags, monthly or quarterly refresh from production, and per-case discrimination tracking.",
   "id": "provenance-tags",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
@@ -9843,7 +9843,7 @@
   "type": "Metric",
   "quote": "that loop runs through provenance tags, monthly or quarterly refresh from production, and per-case discrimination tracking.",
   "id": "per-case-discrimination-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
@@ -9852,7 +9852,7 @@
   "type": "Method",
   "quote": "bench versioning makes a pass-rate drop attributable to the prompt rather than the bench.",
   "id": "bench-versioning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
@@ -9861,7 +9861,7 @@
   "type": "Concept",
   "quote": "Severity tiers keep the bench actionable: critical cases block merges on regression, aspirational cases stay on a quality dashboard, and bench versioning makes a pass-rate drop attributable to the prompt rather than the bench.",
   "id": "severity-tiers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
@@ -9870,7 +9870,7 @@
   "type": "Person",
   "quote": "Eval datasets that hold up over time: Mohith G",
   "id": "mohith-g",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -44709,7 +44709,7 @@
   "type": "Paper",
   "quote": "Notes on: Eval datasets that hold up over time: Mohith G",
   "id": "eval-datasets-that-hold-up-over-time",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
@@ -44718,7 +44718,7 @@
   "type": "Concept",
   "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful.",
   "id": "distribution-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
@@ -44727,7 +44727,7 @@
   "type": "Concept",
   "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful.",
   "id": "solved-case-rot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
@@ -44736,7 +44736,7 @@
   "type": "Concept",
   "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful.",
   "id": "rubric-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
@@ -44754,7 +44754,7 @@
   "type": "Concept",
   "quote": "Measure per-case discrimination, not just aggregate pass rates.",
   "id": "per-case-discrimination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
@@ -44763,7 +44763,7 @@
   "type": "Metric",
   "quote": "Measure per-case discrimination, not just aggregate pass rates.",
   "id": "aggregate-pass-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
@@ -44772,7 +44772,7 @@
   "type": "Concept",
   "quote": "Rotate the synthetic cases.",
   "id": "synthetic-cases",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
@@ -44781,7 +44781,7 @@
   "type": "Concept",
   "quote": "Triage shadow-eval failures into the bench.",
   "id": "shadow-eval-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
@@ -75321,6 +75321,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "In METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "July 2025 randomized controlled trial",
+  "type": "Method",
+  "quote": "In METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases",
+  "id": "july-2025-randomized-controlled-trial",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "AI assistants",
+  "type": "Tool",
+  "quote": "allowing AI assistants made developers 19% slower",
+  "id": "ai-assistants",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "19% slower",
+  "type": "Metric",
+  "quote": "allowing AI assistants made developers 19% slower",
+  "id": "19-slower",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "24% speedup",
+  "type": "Metric",
+  "quote": "even though they had predicted a 24% speedup beforehand",
+  "id": "24-speedup",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "August 2025 follow-up",
+  "type": "Method",
+  "quote": "METR launched a larger follow-up in August 2025 to see if the result would hold up",
+  "id": "august-2025-follow-up",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "no-AI condition",
+  "type": "Concept",
+  "quote": "too many developers refused to be randomized into the no-AI condition",
+  "id": "no-ai-condition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "companion survey",
+  "type": "Method",
+  "quote": "A companion survey of 349 technical workers found a median self-reported gain",
+  "id": "companion-survey",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "self-reported gain",
+  "type": "Metric",
+  "quote": "found a median self-reported gain of a 2x increase in the value of their work",
+  "id": "self-reported-gain",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "METR's own staff",
+  "type": "Organization",
+  "quote": "METR's own staff reported the lowest self-rated productivity gains of any group surveyed",
+  "id": "metr-s-own-staff",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+  "kind": "source-note",
+  "surface": "baseline behavior",
+  "type": "Concept",
+  "quote": "AI use has moved from a tool developers evaluate against alternatives to a baseline behavior",
+  "id": "baseline-behavior",
+  "how": "new"
+ },
+ {
   "note": "notes-on-tinyastral-transferring-self-evolving-harnesses-to-tiny-generalist-manipulation-agents",
   "kind": "source-note",
   "surface": "TinyAstral",
@@ -97819,6 +97918,69 @@
   "quote": "it pays with lossy handoffs on anything interdependent",
   "id": "lossy-handoffs",
   "how": "alias"
+ },
+ {
+  "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+  "kind": "evergreen",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+  "kind": "evergreen",
+  "surface": "July 2025 METR trial",
+  "type": "Concept",
+  "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI",
+  "id": "july-2025-metr-trial",
+  "how": "new"
+ },
+ {
+  "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+  "kind": "evergreen",
+  "surface": "August 2025 follow-up",
+  "type": "Concept",
+  "quote": "METR's August 2025 follow-up was meant to test whether the verdict held with more developers and more time to adapt",
+  "id": "august-2025-follow-up",
+  "how": "alias"
+ },
+ {
+  "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+  "kind": "evergreen",
+  "surface": "no-AI condition",
+  "type": "Concept",
+  "quote": "too many developers refused to be randomized into the no-AI condition",
+  "id": "no-ai-condition",
+  "how": "alias"
+ },
+ {
+  "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+  "kind": "evergreen",
+  "surface": "19% longer",
+  "type": "Metric",
+  "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI and actually taking 19% longer",
+  "id": "19-longer",
+  "how": "new"
+ },
+ {
+  "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+  "kind": "evergreen",
+  "surface": "junior skill-formation arm",
+  "type": "Concept",
+  "quote": "The junior skill-formation arm still stays measurable",
+  "id": "junior-skill-formation-arm",
+  "how": "new"
+ },
+ {
+  "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+  "kind": "evergreen",
+  "surface": "expert slowdown",
+  "type": "Concept",
+  "quote": "but the expert slowdown cannot be re-randomized",
+  "id": "expert-slowdown",
+  "how": "new"
  },
  {
   "note": "three-surface-instruments-detect-compaction-induced-agent-drift",

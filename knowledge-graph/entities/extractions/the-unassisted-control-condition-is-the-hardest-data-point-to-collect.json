@@ -1,0 +1,104 @@
+{
+ "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5ef610e04d295958",
+ "extracted_at": "2026-12-14T21:26:59-05:00",
+ "prompt_tokens": 1464,
+ "completion_tokens": 7385,
+ "reasoning_tokens": 6686,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 388.0,
+ "completion_tokens_all": 7385,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI"
+  },
+  {
+   "name": "July 2025 METR trial",
+   "type": "Concept",
+   "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI"
+  },
+  {
+   "name": "August 2025 follow-up",
+   "type": "Concept",
+   "quote": "METR's August 2025 follow-up was meant to test whether the verdict held with more developers and more time to adapt"
+  },
+  {
+   "name": "no-AI condition",
+   "type": "Concept",
+   "quote": "too many developers refused to be randomized into the no-AI condition"
+  },
+  {
+   "name": "19% longer",
+   "type": "Metric",
+   "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI and actually taking 19% longer"
+  },
+  {
+   "name": "junior skill-formation arm",
+   "type": "Concept",
+   "quote": "The junior skill-formation arm still stays measurable"
+  },
+  {
+   "name": "expert slowdown",
+   "type": "Concept",
+   "quote": "but the expert slowdown cannot be re-randomized"
+  }
+ ],
+ "relations": [
+  {
+   "source": "August 2025 follow-up",
+   "relation": "depends_on",
+   "target": "no-AI condition",
+   "quote": "METR's August 2025 follow-up was meant to test whether the verdict held with more developers and more time to adapt, but the experiment stalled: too many developers refused to be randomized into the no-AI condition",
+   "verifier": "supported",
+   "verifier_reason": "Experiment stalled because developers refused to be randomized into the no-AI condition."
+  },
+  {
+   "source": "July 2025 METR trial",
+   "relation": "measured_by",
+   "target": "19% longer",
+   "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI and actually taking 19% longer",
+   "verifier": "supported",
+   "verifier_reason": "Trial found developers actually taking 19% longer, reporting that statistic."
+  },
+  {
+   "source": "junior skill-formation arm",
+   "relation": "contrasts_with",
+   "target": "expert slowdown",
+   "quote": "The junior skill-formation arm still stays measurable, but the expert slowdown cannot be re-randomized",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets junior arm's measurability against expert slowdown's re-randomization failure."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "July 2025 METR trial",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "The July 2025 METR trial found experienced developers predicting a 24% speedup with AI",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote names METR's trial but does not say METR introduced it."
+  },
+  {
+   "source": "August 2025 follow-up",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "METR's August 2025 follow-up was meant to test whether the verdict held with more developers and more time to adapt",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote attributes follow-up to METR but does not assert METR proposed it."
+  }
+ ]
+}

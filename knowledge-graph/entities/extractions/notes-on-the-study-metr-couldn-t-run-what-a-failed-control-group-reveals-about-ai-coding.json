@@ -1,0 +1,156 @@
+{
+ "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "286ca28eccaac3b3",
+ "extracted_at": "2026-12-14T21:30:44-05:00",
+ "prompt_tokens": 1675,
+ "completion_tokens": 5519,
+ "reasoning_tokens": 4378,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 610.1,
+ "completion_tokens_all": 17519,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "In METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases"
+  },
+  {
+   "name": "July 2025 randomized controlled trial",
+   "type": "Method",
+   "quote": "In METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases"
+  },
+  {
+   "name": "AI assistants",
+   "type": "Tool",
+   "quote": "allowing AI assistants made developers 19% slower"
+  },
+  {
+   "name": "19% slower",
+   "type": "Metric",
+   "quote": "allowing AI assistants made developers 19% slower"
+  },
+  {
+   "name": "24% speedup",
+   "type": "Metric",
+   "quote": "even though they had predicted a 24% speedup beforehand"
+  },
+  {
+   "name": "August 2025 follow-up",
+   "type": "Method",
+   "quote": "METR launched a larger follow-up in August 2025 to see if the result would hold up"
+  },
+  {
+   "name": "no-AI condition",
+   "type": "Concept",
+   "quote": "too many developers refused to be randomized into the no-AI condition"
+  },
+  {
+   "name": "companion survey",
+   "type": "Method",
+   "quote": "A companion survey of 349 technical workers found a median self-reported gain"
+  },
+  {
+   "name": "self-reported gain",
+   "type": "Metric",
+   "quote": "found a median self-reported gain of a 2x increase in the value of their work"
+  },
+  {
+   "name": "METR's own staff",
+   "type": "Organization",
+   "quote": "METR's own staff reported the lowest self-rated productivity gains of any group surveyed"
+  },
+  {
+   "name": "baseline behavior",
+   "type": "Concept",
+   "quote": "AI use has moved from a tool developers evaluate against alternatives to a baseline behavior"
+  }
+ ],
+ "relations": [
+  {
+   "source": "July 2025 randomized controlled trial",
+   "relation": "uses",
+   "target": "AI assistants",
+   "quote": "In METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases, allowing AI assistants made developers 19% slower",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the trial allowed AI assistants, making developers slower.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "July 2025 randomized controlled trial",
+   "relation": "contrasts_with",
+   "target": "24% speedup",
+   "quote": "In METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases, allowing AI assistants made developers 19% slower, even though they had predicted a 24% speedup beforehand",
+   "verifier": "supported",
+   "verifier_reason": "Actual 19% slowdown is set against predicted 24% speedup."
+  },
+  {
+   "source": "July 2025 randomized controlled trial",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "In METR's July 2025 randomized controlled trial of 16 experienced open-source developers on mature codebases",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the trial to METR (\"METR's July 2025 randomized controlled trial\")."
+  },
+  {
+   "source": "August 2025 follow-up",
+   "relation": "uses",
+   "target": "no-AI condition",
+   "quote": "METR launched a larger follow-up in August 2025 to see if the result would hold up with more developers and more time to adapt, but the experiment failed because too many developers refused to be randomized into the no-AI condition",
+   "verifier": "supported",
+   "verifier_reason": "Follow-up randomized developers into a no-AI condition, which failed.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "companion survey",
+   "relation": "measured_by",
+   "target": "self-reported gain",
+   "quote": "A companion survey of 349 technical workers found a median self-reported gain of a 2x increase in the value of their work",
+   "verifier": "supported",
+   "verifier_reason": "Survey found a median self-reported gain of 2x increase."
+  },
+  {
+   "source": "companion survey",
+   "relation": "contrasts_with",
+   "target": "METR's own staff",
+   "quote": "A companion survey of 349 technical workers found a median self-reported gain of a 2x increase in the value of their work, but METR's own staff reported the lowest self-rated productivity gains of any group surveyed",
+   "verifier": "supported",
+   "verifier_reason": "Survey result is contrasted with METR's own staff reporting lowest gains."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "July 2025 randomized controlled trial",
+    "relation": "measured_by",
+    "target": "19% slower",
+    "quote": "allowing AI assistants made developers 19% slower"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "baseline behavior",
+    "relation": "depends_on",
+    "target": "AI assistants",
+    "quote": "AI use has moved from a tool developers evaluate against alternatives to a baseline behavior they actively resist having removed"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

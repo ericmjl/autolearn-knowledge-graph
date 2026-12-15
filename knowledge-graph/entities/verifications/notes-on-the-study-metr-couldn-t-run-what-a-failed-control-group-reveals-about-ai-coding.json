@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1179,
+ "completion_tokens": 1335,
+ "reasoning_tokens": 1081,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 35.8,
+ "completion_tokens_all": 1335,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "July 2025 randomized controlled trial",
+   "relation": "uses",
+   "target": "AI assistants",
+   "verdict": "supported",
+   "reason": "Quote says the trial allowed AI assistants, making developers slower."
+  },
+  {
+   "id": 1,
+   "source": "July 2025 randomized controlled trial",
+   "relation": "contrasts_with",
+   "target": "24% speedup",
+   "verdict": "supported",
+   "reason": "Actual 19% slowdown is set against predicted 24% speedup."
+  },
+  {
+   "id": 2,
+   "source": "July 2025 randomized controlled trial",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "supported",
+   "reason": "Quote attributes the trial to METR (\"METR's July 2025 randomized controlled trial\")."
+  },
+  {
+   "id": 3,
+   "source": "August 2025 follow-up",
+   "relation": "uses",
+   "target": "no-AI condition",
+   "verdict": "supported",
+   "reason": "Follow-up randomized developers into a no-AI condition, which failed."
+  },
+  {
+   "id": 4,
+   "source": "companion survey",
+   "relation": "measured_by",
+   "target": "self-reported gain",
+   "verdict": "supported",
+   "reason": "Survey found a median self-reported gain of 2x increase."
+  },
+  {
+   "id": 5,
+   "source": "companion survey",
+   "relation": "contrasts_with",
+   "target": "METR's own staff",
+   "verdict": "supported",
+   "reason": "Survey result is contrasted with METR's own staff reporting lowest gains."
+  }
+ ]
+}

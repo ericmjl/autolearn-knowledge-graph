@@ -42466,6 +42466,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "july-2025-randomized-controlled-trial": {
+   "name": "July 2025 randomized controlled trial",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-assistants": {
+   "name": "AI assistants",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "19-slower": {
+   "name": "19% slower",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "24-speedup": {
+   "name": "24% speedup",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "august-2025-follow-up": {
+   "name": "August 2025 follow-up",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-ai-condition": {
+   "name": "no-AI condition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "companion-survey": {
+   "name": "companion survey",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-reported-gain": {
+   "name": "self-reported gain",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "metr-s-own-staff": {
+   "name": "METR's own staff",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-behavior": {
+   "name": "baseline behavior",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "july-2025-metr-trial": {
+   "name": "July 2025 METR trial",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "19-longer": {
+   "name": "19% longer",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "junior-skill-formation-arm": {
+   "name": "junior skill-formation arm",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expert-slowdown": {
+   "name": "expert slowdown",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -62801,6 +62885,56 @@
    "string": 0.733,
    "cosine": 0.908,
    "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "July 2025 randomized controlled trial",
+   "b": "randomized controlled trial",
+   "b_id": "randomized-controlled-trial",
+   "string": 0.844,
+   "cosine": 0.808,
+   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "no-AI condition",
+   "b": "minority condition",
+   "b_id": "minority-condition",
+   "string": 0.788,
+   "cosine": 0.673,
+   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "companion survey",
+   "b": "Compaction summaries",
+   "b_id": "compaction-summaries",
+   "string": 0.765,
+   "cosine": 0.598,
+   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "baseline behavior",
+   "b": "agent behavior",
+   "b_id": "agent-behavior",
+   "string": 0.774,
+   "cosine": 0.781,
+   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "19% longer",
+   "b": "19% slower",
+   "b_id": "19-slower",
+   "string": 0.778,
+   "cosine": 0.762,
+   "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

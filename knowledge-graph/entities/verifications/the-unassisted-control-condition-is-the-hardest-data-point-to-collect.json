@@ -1,0 +1,54 @@
+{
+ "note": "the-unassisted-control-condition-is-the-hardest-data-point-to-collect",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1075,
+ "completion_tokens": 1139,
+ "reasoning_tokens": 918,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 73.2,
+ "completion_tokens_all": 1139,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "July 2025 METR trial",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "co_mention",
+   "reason": "Quote names METR's trial but does not say METR introduced it."
+  },
+  {
+   "id": 1,
+   "source": "August 2025 follow-up",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "co_mention",
+   "reason": "Quote attributes follow-up to METR but does not assert METR proposed it."
+  },
+  {
+   "id": 2,
+   "source": "August 2025 follow-up",
+   "relation": "depends_on",
+   "target": "no-AI condition",
+   "verdict": "supported",
+   "reason": "Experiment stalled because developers refused to be randomized into the no-AI condition."
+  },
+  {
+   "id": 3,
+   "source": "July 2025 METR trial",
+   "relation": "measured_by",
+   "target": "19% longer",
+   "verdict": "supported",
+   "reason": "Trial found developers actually taking 19% longer, reporting that statistic."
+  },
+  {
+   "id": 4,
+   "source": "junior skill-formation arm",
+   "relation": "contrasts_with",
+   "target": "expert slowdown",
+   "verdict": "supported",
+   "reason": "Quote sets junior arm's measurability against expert slowdown's re-randomization failure."
+  }
+ ]
+}
