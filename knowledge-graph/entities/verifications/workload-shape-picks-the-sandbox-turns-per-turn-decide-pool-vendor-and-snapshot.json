@@ -1,0 +1,54 @@
+{
+ "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1099,
+ "completion_tokens": 521,
+ "reasoning_tokens": 314,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.2,
+ "completion_tokens_all": 521,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Warm pools",
+   "relation": "improves_on",
+   "target": "Cold start",
+   "verdict": "supported",
+   "reason": "Quote says warm pools cut sandbox cold starts, improving on cold start."
+  },
+  {
+   "id": 1,
+   "source": "Snapshot caches",
+   "relation": "improves_on",
+   "target": "Cold start",
+   "verdict": "supported",
+   "reason": "Quote says cold start can drop below 100ms with snapshot caches."
+  },
+  {
+   "id": 2,
+   "source": "Daytona",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "verdict": "supported",
+   "reason": "Daytona pick set against Modal pick as alternatives with tradeoffs."
+  },
+  {
+   "id": 3,
+   "source": "E2B",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "verdict": "supported",
+   "reason": "E2B grouped with Daytona vs Modal/Vercel as alternatives."
+  },
+  {
+   "id": 4,
+   "source": "Cloudflare",
+   "relation": "contrasts_with",
+   "target": "Vercel",
+   "verdict": "supported",
+   "reason": "Cloudflare grouped with Daytona vs Vercel as alternatives."
+  }
+ ]
+}

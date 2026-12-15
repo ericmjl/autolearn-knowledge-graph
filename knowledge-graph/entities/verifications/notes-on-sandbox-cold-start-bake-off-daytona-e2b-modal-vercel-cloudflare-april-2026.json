@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1093,
+ "completion_tokens": 466,
+ "reasoning_tokens": 252,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.2,
+ "completion_tokens_all": 466,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Daytona",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "verdict": "supported",
+   "reason": "Quote sets Daytona's cold-start bet against Modal's execution-duration bet."
+  },
+  {
+   "id": 1,
+   "source": "Cloudflare",
+   "relation": "contrasts_with",
+   "target": "Vercel",
+   "verdict": "supported",
+   "reason": "Cloudflare and Vercel are placed in opposing groups with different priorities."
+  },
+  {
+   "id": 2,
+   "source": "cold-start latency",
+   "relation": "contrasts_with",
+   "target": "end-user latency",
+   "verdict": "supported",
+   "reason": "Quote explicitly says cold-start latency is not end-user latency."
+  },
+  {
+   "id": 3,
+   "source": "Cloudflare",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "verdict": "supported",
+   "reason": "Quote compares Cloudflare and Modal on cost and environment tradeoffs."
+  },
+  {
+   "id": 4,
+   "source": "E2B",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "verdict": "supported",
+   "reason": "E2B and Modal are contrasted via cold-start vs execution-duration bets."
+  }
+ ]
+}

@@ -1,0 +1,189 @@
+{
+ "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e6dec443165935de",
+ "extracted_at": "2026-12-15T16:14:02-05:00",
+ "prompt_tokens": 1606,
+ "completion_tokens": 4576,
+ "reasoning_tokens": 3219,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 123.5,
+ "completion_tokens_all": 4576,
+ "entities": [
+  {
+   "name": "Daytona",
+   "type": "Tool",
+   "quote": "Daytona runs 27-90ms cold start, E2B runs 150ms, Cloudflare runs sub-50ms globally."
+  },
+  {
+   "name": "E2B",
+   "type": "Tool",
+   "quote": "Daytona runs 27-90ms cold start, E2B runs 150ms, Cloudflare runs sub-50ms globally."
+  },
+  {
+   "name": "Modal",
+   "type": "Tool",
+   "quote": "Modal and Vercel are betting execution duration matters more than the spin-up."
+  },
+  {
+   "name": "Vercel",
+   "type": "Tool",
+   "quote": "Modal and Vercel are betting execution duration matters more than the spin-up."
+  },
+  {
+   "name": "Cloudflare",
+   "type": "Tool",
+   "quote": "Cloudflare runs sub-50ms globally"
+  },
+  {
+   "name": "cold-start latency",
+   "type": "Metric",
+   "quote": "Cold-start latency is not the end-user latency."
+  },
+  {
+   "name": "execution duration",
+   "type": "Concept",
+   "quote": "Modal and Vercel are betting execution duration matters more than the spin-up."
+  },
+  {
+   "name": "snapshot caches",
+   "type": "Method",
+   "quote": "Every vendor's documented cold start can be cut significantly with snapshot caches and pre-warmed pools"
+  },
+  {
+   "name": "sandbox lock-in",
+   "type": "Concept",
+   "quote": "Sandbox lock-in is expensive."
+  },
+  {
+   "name": "end-user latency",
+   "type": "Concept",
+   "quote": "Cold-start latency is not the end-user latency."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Daytona",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "quote": "Daytona, E2B and Cloudflare are betting microsecond-to-low-ms cold start matters. Modal and Vercel are betting execution duration matters more than the spin-up.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Daytona's cold-start bet against Modal's execution-duration bet."
+  },
+  {
+   "source": "Cloudflare",
+   "relation": "contrasts_with",
+   "target": "Vercel",
+   "quote": "Daytona, E2B and Cloudflare are betting microsecond-to-low-ms cold start matters. Modal and Vercel are betting execution duration matters more than the spin-up.",
+   "verifier": "supported",
+   "verifier_reason": "Cloudflare and Vercel are placed in opposing groups with different priorities."
+  },
+  {
+   "source": "cold-start latency",
+   "relation": "contrasts_with",
+   "target": "end-user latency",
+   "quote": "Cold-start latency is not the end-user latency.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says cold-start latency is not end-user latency."
+  },
+  {
+   "source": "Cloudflare",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "quote": "Cloudflare is the cheapest for short bursts, Modal is the most expensive at base rates but its cost includes a beefier execution environment, and E2B's snapshot-restore is the line item to watch.",
+   "verifier": "supported",
+   "verifier_reason": "Quote compares Cloudflare and Modal on cost and environment tradeoffs."
+  },
+  {
+   "source": "E2B",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "quote": "Daytona, E2B and Cloudflare are betting microsecond-to-low-ms cold start matters. Modal and Vercel are betting execution duration matters more than the spin-up.",
+   "verifier": "supported",
+   "verifier_reason": "E2B and Modal are contrasted via cold-start vs execution-duration bets."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Daytona",
+    "relation": "measured_by",
+    "target": "cold-start latency",
+    "quote": "Daytona runs 27-90ms cold start, E2B runs 150ms, Cloudflare runs sub-50ms globally."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "E2B",
+    "relation": "measured_by",
+    "target": "cold-start latency",
+    "quote": "Daytona runs 27-90ms cold start, E2B runs 150ms, Cloudflare runs sub-50ms globally."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Cloudflare",
+    "relation": "measured_by",
+    "target": "cold-start latency",
+    "quote": "Daytona runs 27-90ms cold start, E2B runs 150ms, Cloudflare runs sub-50ms globally."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "cold-start latency",
+    "relation": "contrasts_with",
+    "target": "execution duration",
+    "quote": "Daytona, E2B and Cloudflare are betting microsecond-to-low-ms cold start matters. Modal and Vercel are betting execution duration matters more than the spin-up."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "snapshot caches",
+    "relation": "improves_on",
+    "target": "cold-start latency",
+    "quote": "Every vendor's documented cold start can be cut significantly with snapshot caches and pre-warmed pools"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Vercel",
+    "relation": "contrasts_with",
+    "target": "cold-start latency",
+    "quote": "Vercel and Modal optimize for execution time over spin-up, so their cold-start tax is real but irrelevant for >30s jobs."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Modal",
+    "relation": "contrasts_with",
+    "target": "cold-start latency",
+    "quote": "Vercel and Modal optimize for execution time over spin-up, so their cold-start tax is real but irrelevant for >30s jobs."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}

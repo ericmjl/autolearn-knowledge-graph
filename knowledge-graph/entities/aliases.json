@@ -43894,6 +43894,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "daytona": {
+   "name": "Daytona",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cold-start-latency": {
+   "name": "cold-start latency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "execution-duration": {
+   "name": "execution duration",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "snapshot-caches": {
+   "name": "snapshot caches",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sandbox-lock-in": {
+   "name": "sandbox lock-in",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "end-user-latency": {
+   "name": "end-user latency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latency-budget": {
+   "name": "Latency budget",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -65159,6 +65201,36 @@
    "string": 0.842,
    "cosine": 0.86,
    "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "execution duration",
+   "b": "execution drift",
+   "b_id": "execution-drift",
+   "string": 0.788,
+   "cosine": 0.746,
+   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sandbox lock-in",
+   "b": "Vendor lock-in",
+   "b_id": "vendor-lock-in",
+   "string": 0.759,
+   "cosine": 0.747,
+   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Latency budget",
+   "b": "latency",
+   "b_id": "latency",
+   "string": 0.667,
+   "cosine": 0.889,
+   "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,123 @@
+{
+ "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3634200b34235065",
+ "extracted_at": "2026-12-15T16:13:40-05:00",
+ "prompt_tokens": 1593,
+ "completion_tokens": 3482,
+ "reasoning_tokens": 2538,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 101.9,
+ "completion_tokens_all": 3482,
+ "entities": [
+  {
+   "name": "Warm pools",
+   "type": "Method",
+   "quote": "Warm pools and snapshot caches cut sandbox cold starts"
+  },
+  {
+   "name": "Snapshot caches",
+   "type": "Method",
+   "quote": "every vendor's documented cold start can drop well below 100ms with snapshot caches and pre-warmed pools"
+  },
+  {
+   "name": "Cold start",
+   "type": "Concept",
+   "quote": "Warm pools and snapshot caches cut sandbox cold starts"
+  },
+  {
+   "name": "Daytona",
+   "type": "Tool",
+   "quote": "Daytona, E2B and Cloudflare bet on microsecond-to-low-ms cold start (Daytona 27-90ms, E2B 150ms, Cloudflare sub-50ms globally)"
+  },
+  {
+   "name": "E2B",
+   "type": "Tool",
+   "quote": "Daytona, E2B and Cloudflare bet on microsecond-to-low-ms cold start (Daytona 27-90ms, E2B 150ms, Cloudflare sub-50ms globally)"
+  },
+  {
+   "name": "Cloudflare",
+   "type": "Tool",
+   "quote": "Daytona, E2B and Cloudflare bet on microsecond-to-low-ms cold start (Daytona 27-90ms, E2B 150ms, Cloudflare sub-50ms globally)"
+  },
+  {
+   "name": "Modal",
+   "type": "Tool",
+   "quote": "while Modal and Vercel bet execution duration matters more"
+  },
+  {
+   "name": "Vercel",
+   "type": "Tool",
+   "quote": "while Modal and Vercel bet execution duration matters more"
+  },
+  {
+   "name": "Latency budget",
+   "type": "Metric",
+   "quote": "If turns are dense and the latency budget is under 500ms, the pool and the low-latency vendor both pay."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Warm pools",
+   "relation": "improves_on",
+   "target": "Cold start",
+   "quote": "Warm pools and snapshot caches cut sandbox cold starts",
+   "verifier": "supported",
+   "verifier_reason": "Quote says warm pools cut sandbox cold starts, improving on cold start."
+  },
+  {
+   "source": "Snapshot caches",
+   "relation": "improves_on",
+   "target": "Cold start",
+   "quote": "every vendor's documented cold start can drop well below 100ms with snapshot caches and pre-warmed pools",
+   "verifier": "supported",
+   "verifier_reason": "Quote says cold start can drop below 100ms with snapshot caches."
+  },
+  {
+   "source": "Daytona",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "quote": "a Daytona/E2B/Cloudflare pick buys 27-150ms spin-up at the cost of higher base rates, while a Modal/Vercel pick buys cheap execution at the cost of thousands of milliseconds of spin-up.",
+   "verifier": "supported",
+   "verifier_reason": "Daytona pick set against Modal pick as alternatives with tradeoffs."
+  },
+  {
+   "source": "E2B",
+   "relation": "contrasts_with",
+   "target": "Modal",
+   "quote": "a Daytona/E2B/Cloudflare pick buys 27-150ms spin-up at the cost of higher base rates, while a Modal/Vercel pick buys cheap execution at the cost of thousands of milliseconds of spin-up.",
+   "verifier": "supported",
+   "verifier_reason": "E2B grouped with Daytona vs Modal/Vercel as alternatives."
+  },
+  {
+   "source": "Cloudflare",
+   "relation": "contrasts_with",
+   "target": "Vercel",
+   "quote": "a Daytona/E2B/Cloudflare pick buys 27-150ms spin-up at the cost of higher base rates, while a Modal/Vercel pick buys cheap execution at the cost of thousands of milliseconds of spin-up.",
+   "verifier": "supported",
+   "verifier_reason": "Cloudflare grouped with Daytona vs Vercel as alternatives."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "Workload shape",
+    "type": "Concept",
+    "quote": "the real decision is the workload's turn structure, not the vendor's headline cold-start number"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

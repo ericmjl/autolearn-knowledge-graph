@@ -18303,7 +18303,7 @@
   "type": "Concept",
   "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled",
   "id": "four-rot-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -18312,7 +18312,7 @@
   "type": "Concept",
   "quote": "Four rot modes hide underneath that green: coverage gaps from shipped features the set never sampled",
   "id": "coverage-gaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -18321,7 +18321,7 @@
   "type": "Concept",
   "quote": "stale labels as ground truth shifts under policy or quality-bar changes",
   "id": "stale-labels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -18330,7 +18330,7 @@
   "type": "Concept",
   "quote": "distribution skew that makes the aggregate score a weighted average over the wrong weights",
   "id": "distribution-skew",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -18339,7 +18339,7 @@
   "type": "Concept",
   "quote": "overfitting to the frozen set, where every prompt tweak becomes a run against the same few hundred cases and Goodhart's law does the rest",
   "id": "overfitting-to-the-frozen-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -18357,7 +18357,7 @@
   "type": "Concept",
   "quote": "four drift signals route the weekly intake: fallback rate, tool error rate, no-relevant-context retrieval, and length-or-language shift",
   "id": "four-drift-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -18366,7 +18366,7 @@
   "type": "Metric",
   "quote": "four drift signals route the weekly intake: fallback rate, tool error rate, no-relevant-context retrieval, and length-or-language shift",
   "id": "fallback-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -18375,7 +18375,7 @@
   "type": "Organization",
   "quote": "with Meta AI reporting accuracy dropping twenty-five to thirty percent once measured on a realistic distribution",
   "id": "meta-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "four-rot-modes-hide-underneath-the-green",
@@ -18402,7 +18402,7 @@
   "type": "Concept",
   "quote": "the quarterly re-balance doubles as the anti-Goodhart purge of cases the model has learned to pass",
   "id": "quarterly-re-balance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fresh-human-labels-and-kappa-keep-a-calibrated-judge-honest",
@@ -71901,6 +71901,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "Daytona",
+  "type": "Tool",
+  "quote": "Daytona runs 27-90ms cold start, E2B runs 150ms, Cloudflare runs sub-50ms globally.",
+  "id": "daytona",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "E2B",
+  "type": "Tool",
+  "quote": "Daytona runs 27-90ms cold start, E2B runs 150ms, Cloudflare runs sub-50ms globally.",
+  "id": "e2b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "Modal",
+  "type": "Tool",
+  "quote": "Modal and Vercel are betting execution duration matters more than the spin-up.",
+  "id": "modal",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "Vercel",
+  "type": "Tool",
+  "quote": "Modal and Vercel are betting execution duration matters more than the spin-up.",
+  "id": "vercel",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "Cloudflare",
+  "type": "Tool",
+  "quote": "Cloudflare runs sub-50ms globally",
+  "id": "cloudflare",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "cold-start latency",
+  "type": "Metric",
+  "quote": "Cold-start latency is not the end-user latency.",
+  "id": "cold-start-latency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "execution duration",
+  "type": "Concept",
+  "quote": "Modal and Vercel are betting execution duration matters more than the spin-up.",
+  "id": "execution-duration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "snapshot caches",
+  "type": "Method",
+  "quote": "Every vendor's documented cold start can be cut significantly with snapshot caches and pre-warmed pools",
+  "id": "snapshot-caches",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "sandbox lock-in",
+  "type": "Concept",
+  "quote": "Sandbox lock-in is expensive.",
+  "id": "sandbox-lock-in",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+  "kind": "source-note",
+  "surface": "end-user latency",
+  "type": "Concept",
+  "quote": "Cold-start latency is not the end-user latency.",
+  "id": "end-user-latency",
+  "how": "new"
+ },
+ {
   "note": "notes-on-scaling-test-time-compute-for-llm-agents",
   "kind": "source-note",
   "surface": "ATTS",
@@ -77469,7 +77559,7 @@
   "type": "Concept",
   "quote": "A green suite gets trust; manufactured confidence is the expensive kind",
   "id": "manufactured-confidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
@@ -77478,7 +77568,7 @@
   "type": "Concept",
   "quote": "no-eval makes teams cautious while a green check makes them confident",
   "id": "no-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
@@ -77487,7 +77577,7 @@
   "type": "Concept",
   "quote": "Model regression is loud (metric drop, red dashboard, someone paged); eval drift produces no alarm",
   "id": "model-regression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
@@ -105271,6 +105361,87 @@
   "quote": "write tests first, use a browser MCP, write a naive correct algorithm then optimize it",
   "id": "browser-mcp",
   "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "Warm pools",
+  "type": "Method",
+  "quote": "Warm pools and snapshot caches cut sandbox cold starts",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "Snapshot caches",
+  "type": "Method",
+  "quote": "every vendor's documented cold start can drop well below 100ms with snapshot caches and pre-warmed pools",
+  "id": "snapshot-caches",
+  "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "Cold start",
+  "type": "Concept",
+  "quote": "Warm pools and snapshot caches cut sandbox cold starts",
+  "id": "cold-start",
+  "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "Daytona",
+  "type": "Tool",
+  "quote": "Daytona, E2B and Cloudflare bet on microsecond-to-low-ms cold start (Daytona 27-90ms, E2B 150ms, Cloudflare sub-50ms globally)",
+  "id": "daytona",
+  "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "E2B",
+  "type": "Tool",
+  "quote": "Daytona, E2B and Cloudflare bet on microsecond-to-low-ms cold start (Daytona 27-90ms, E2B 150ms, Cloudflare sub-50ms globally)",
+  "id": "e2b",
+  "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "Cloudflare",
+  "type": "Tool",
+  "quote": "Daytona, E2B and Cloudflare bet on microsecond-to-low-ms cold start (Daytona 27-90ms, E2B 150ms, Cloudflare sub-50ms globally)",
+  "id": "cloudflare",
+  "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "Modal",
+  "type": "Tool",
+  "quote": "while Modal and Vercel bet execution duration matters more",
+  "id": "modal",
+  "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "Vercel",
+  "type": "Tool",
+  "quote": "while Modal and Vercel bet execution duration matters more",
+  "id": "vercel",
+  "how": "alias"
+ },
+ {
+  "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+  "kind": "evergreen",
+  "surface": "Latency budget",
+  "type": "Metric",
+  "quote": "If turns are dense and the latency budget is under 500ms, the pool and the low-latency vendor both pay.",
+  "id": "latency-budget",
+  "how": "new"
  },
  {
   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
