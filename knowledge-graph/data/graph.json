@@ -30945,6 +30945,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release.md"
+    },
+    {
+      "id": "raw-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+      "type": "RawArticle",
+      "label": "The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think",
+      "title": "The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think",
+      "url": "https://luminitydigital.com/coverage-illusion-red-team-metrics-architectural-failure-modes/",
+      "hash_sha256": "bbd24e2f538acba6",
+      "fetched_at": "2026-12-15T17:02:12Z",
+      "fetch_status": "ok",
+      "domain": "luminitydigital.com",
+      "path": "raw/the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think.md",
+      "created_at": "2026-12-15T17:11:51Z"
+    },
+    {
+      "id": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+      "type": "SourceNote",
+      "label": "Notes on: The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think",
+      "title": "Notes on: The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think",
+      "raw": "the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+      "url": "https://luminitydigital.com/coverage-illusion-red-team-metrics-architectural-failure-modes/",
+      "created_at": "2026-12-15T17:02:44Z",
+      "updated_at": "2026-12-15T17:02:44Z",
+      "path": "source-notes/notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think.md"
+    },
+    {
+      "id": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+      "type": "EvergreenNote",
+      "label": "Coverage breadth in red-team reports hides architectural failure modes",
+      "title": "Coverage breadth in red-team reports hides architectural failure modes",
+      "slug": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+      "inputs": [
+        "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+        "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
+        "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming"
+      ],
+      "provenance_urls": [
+        "https://luminitydigital.com/coverage-illusion-red-team-metrics-architectural-failure-modes/",
+        "https://www.microsoft.com/en-us/security/blog/2026/06/04/updating-taxonomy-failure-modes-agentic-ai-systems-year-red-teaming-taught-us/",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/rag-failure-modes.html",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-15T17:07:36Z",
+      "updated_at": "2026-12-15T17:07:36Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/coverage-breadth-in-red-team-reports-hides-architectural-failure-modes.md"
     }
   ],
   "edges": [
@@ -46694,6 +46743,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+      "target": "eval-suite",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -48967,6 +49030,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-the-bottleneck-moved-most-teams-have-not-karim-bhalwani",
       "target": "raw-the-bottleneck-moved-most-teams-have-not-karim-bhalwani"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+      "target": "raw-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think"
     },
     {
       "type": "SUMMARIZES",
@@ -51689,6 +51757,21 @@
       "type": "SYNTHESIZES",
       "source": "count-tokens-by-category-and-per-tool-to-catch-context-bloat-early",
       "target": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+      "target": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+      "target": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+      "target": "notes-on-updating-the-taxonomy-of-failure-modes-in-agentic-ai-systems-what-a-year-of-red-teaming"
     },
     {
       "type": "SYNTHESIZES",
@@ -56983,15 +57066,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
-      "target": "eval-suite",
+      "source": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
-      "target": "eval-suite",
+      "source": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+      "target": "long-horizon-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+      "target": "multi-agent-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

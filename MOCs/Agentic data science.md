@@ -21,6 +21,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent|Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations]]
 - [[notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse|Golden dataset evaluation: build and maintain LLM test sets - Langfuse]]
 - [[notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next|How We Broke Top AI Agent Benchmarks: And What Comes Next]]
+- [[notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think|The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think]]
 
 ## Notes
 
@@ -32,6 +33,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[repeated-poisoned-passages-flip-detection-direction-across-models|Repeated poisoned passages flip detection direction across models]]
 - [[topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones|Topology-weighted severity ranks hub-concentrated errors above peripheral ones]]
 - [[subagent-reports-are-graded-against-the-child-log-directory-log|Subagent reports are graded against the child log directory log]]
+- [[coverage-breadth-in-red-team-reports-hides-architectural-failure-modes|Coverage breadth in red-team reports hides architectural failure modes]]
 
 ## Open questions
 

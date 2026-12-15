@@ -123,6 +123,7 @@
 - [[tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows|Tagged spend per accepted result, tracked monthly and after changes, ranks workflows]]
 - [[structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse|Structural coupling, not model quality, drives multi-agent diversity collapse]]
 - [[evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate|Evaluate coordination separately from base-task competence, not as one aggregate]]
+- [[coverage-breadth-in-red-team-reports-hides-architectural-failure-modes|Coverage breadth in red-team reports hides architectural failure modes]]
 
 ## Open questions
 
