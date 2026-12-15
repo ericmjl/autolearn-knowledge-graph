@@ -8304,7 +8304,7 @@
   "type": "Method",
   "quote": "Blind panels hide names, not self-preference bias",
   "id": "blinded-panel",
-  "how": "auto-merge string=0.92 cos=0.93"
+  "how": "alias"
  },
  {
   "note": "blind-panels-hide-names-not-self-preference-bias",
@@ -8313,7 +8313,7 @@
   "type": "Concept",
   "quote": "Scores carry a familiarity signal: models prefer text that feels familiar to them, and nothing is more familiar than a model's own output.",
   "id": "familiarity-signal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blind-panels-hide-names-not-self-preference-bias",
@@ -8322,7 +8322,7 @@
   "type": "Metric",
   "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5.",
   "id": "self-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "blind-panels-hide-names-not-self-preference-bias",
@@ -13759,6 +13759,78 @@
   "quote": "cross-corpus Pro V2 (24.07% vs 30.37%, RawHarness 27.04%)",
   "id": "rawharness",
   "how": "alias"
+ },
+ {
+  "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+  "kind": "evergreen",
+  "surface": "cross-family judge ensemble",
+  "type": "Concept",
+  "quote": "A cross-family judge ensemble makes inter-judge agreement a quality signal",
+  "id": "cross-family-judge-ensemble",
+  "how": "new"
+ },
+ {
+  "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+  "kind": "evergreen",
+  "surface": "same-family ensemble",
+  "type": "Concept",
+  "quote": "a same-family ensemble measures intra-family consistency",
+  "id": "same-family-ensemble",
+  "how": "new"
+ },
+ {
+  "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+  "kind": "evergreen",
+  "surface": "inter-judge agreement",
+  "type": "Concept",
+  "quote": "makes inter-judge agreement a quality signal",
+  "id": "inter-judge-agreement-patterns",
+  "how": "alias"
+ },
+ {
+  "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+  "kind": "evergreen",
+  "surface": "inter-rater reliability",
+  "type": "Metric",
+  "quote": "reports it as inter-rater reliability",
+  "id": "inter-rater-reliability",
+  "how": "alias"
+ },
+ {
+  "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+  "kind": "evergreen",
+  "surface": "self-preference",
+  "type": "Concept",
+  "quote": "self-preference adds roughly 10 to 25 percent uniform bias",
+  "id": "self-preference",
+  "how": "alias"
+ },
+ {
+  "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+  "kind": "evergreen",
+  "surface": "family bias",
+  "type": "Concept",
+  "quote": "family bias survives even when the checkpoint differs but the lineage matches",
+  "id": "family-bias",
+  "how": "new"
+ },
+ {
+  "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+  "kind": "evergreen",
+  "surface": "human gold set",
+  "type": "Concept",
+  "quote": "against a human gold set",
+  "id": "human-gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+  "kind": "evergreen",
+  "surface": "position-swap orderings",
+  "type": "Method",
+  "quote": "position-swap orderings",
+  "id": "position-swap-orderings",
+  "how": "new"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -56985,7 +57057,7 @@
   "type": "Organization",
   "quote": "A Startrise audit made ten frontier models grade each other's frontend work",
   "id": "startrise",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
@@ -57021,7 +57093,7 @@
   "type": "Tool",
   "quote": "GPT-5.6 Terra finished 6th on the leaderboard yet paired a 17.30 discrimination",
   "id": "gpt-5.6-terra",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
@@ -76479,6 +76551,105 @@
   "type": "Concept",
   "quote": "A sustained drop in the k=0 pass rate signals a generator-side regression rather than judge drift.",
   "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
+  "type": "Paper",
+  "quote": "Notes on: The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
+  "id": "llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family---tianpan.co",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "intra-family consistency",
+  "type": "Concept",
+  "quote": "an LLM judge ensemble drawn from a single model family reports intra-family consistency, not inter-judge reliability",
+  "id": "intra-family-consistency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "inter-judge reliability",
+  "type": "Concept",
+  "quote": "an LLM judge ensemble drawn from a single model family reports intra-family consistency, not inter-judge reliability",
+  "id": "inter-judge-reliability",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "inter-judge alpha",
+  "type": "Metric",
+  "quote": "the 0.83 inter-judge alpha measures intra-family consistency, not inter-rater reliability.",
+  "id": "inter-judge-alpha",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "self-preference",
+  "type": "Concept",
+  "quote": "Self-preference adds roughly 10 to 25 percent uniform bias.",
+  "id": "self-preference",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "cross-family sampling",
+  "type": "Method",
+  "quote": "Cross-family sampling is the anchor, not optional.",
+  "id": "cross-family-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "position-swap discipline",
+  "type": "Method",
+  "quote": "Position-swap discipline composes with cross-family aggregation.",
+  "id": "position-swap-discipline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "composition policy",
+  "type": "Method",
+  "quote": "A written composition policy is the cheapest defensible discipline.",
+  "id": "composition-policy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "gold set",
+  "type": "Dataset",
+  "quote": "mandates inter-judge agreement alongside ensemble-vs-human agreement on a periodic gold set",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "weighted vote",
+  "type": "Method",
+  "quote": "weighted vote from per-family calibration against a human gold set",
+  "id": "weighted-vote",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "The 2026 default ensemble looks like one judge from Anthropic, one from OpenAI and one from Google",
+  "id": "anthropic",
   "how": "alias"
  },
  {

@@ -1,0 +1,38 @@
+{
+ "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 950,
+ "completion_tokens": 911,
+ "reasoning_tokens": 780,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 55.5,
+ "completion_tokens_all": 911,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "cross-family judge ensemble",
+   "relation": "contrasts_with",
+   "target": "same-family ensemble",
+   "verdict": "supported",
+   "reason": "Quote sets the two ensembles against each other with contrasting purposes."
+  },
+  {
+   "id": 1,
+   "source": "cross-family judge ensemble",
+   "relation": "uses",
+   "target": "inter-judge agreement",
+   "verdict": "supported",
+   "reason": "Quote says the ensemble makes inter-judge agreement a quality signal."
+  },
+  {
+   "id": 2,
+   "source": "same-family ensemble",
+   "relation": "measured_by",
+   "target": "inter-rater reliability",
+   "verdict": "co_mention",
+   "reason": "Quote reports intra-family consistency as inter-rater reliability, not measurement by it."
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "66c1e5269a45f64c",
+ "extracted_at": "2026-12-15T09:16:43-05:00",
+ "prompt_tokens": 1368,
+ "completion_tokens": 3733,
+ "reasoning_tokens": 3192,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 177.2,
+ "completion_tokens_all": 3733,
+ "entities": [
+  {
+   "name": "cross-family judge ensemble",
+   "type": "Concept",
+   "quote": "A cross-family judge ensemble makes inter-judge agreement a quality signal"
+  },
+  {
+   "name": "same-family ensemble",
+   "type": "Concept",
+   "quote": "a same-family ensemble measures intra-family consistency"
+  },
+  {
+   "name": "inter-judge agreement",
+   "type": "Concept",
+   "quote": "makes inter-judge agreement a quality signal"
+  },
+  {
+   "name": "inter-rater reliability",
+   "type": "Metric",
+   "quote": "reports it as inter-rater reliability"
+  },
+  {
+   "name": "self-preference",
+   "type": "Concept",
+   "quote": "self-preference adds roughly 10 to 25 percent uniform bias"
+  },
+  {
+   "name": "family bias",
+   "type": "Concept",
+   "quote": "family bias survives even when the checkpoint differs but the lineage matches"
+  },
+  {
+   "name": "human gold set",
+   "type": "Concept",
+   "quote": "against a human gold set"
+  },
+  {
+   "name": "position-swap orderings",
+   "type": "Method",
+   "quote": "position-swap orderings"
+  }
+ ],
+ "relations": [
+  {
+   "source": "cross-family judge ensemble",
+   "relation": "contrasts_with",
+   "target": "same-family ensemble",
+   "quote": "A cross-family judge ensemble makes inter-judge agreement a quality signal; a same-family ensemble measures intra-family consistency and reports it as inter-rater reliability.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two ensembles against each other with contrasting purposes."
+  },
+  {
+   "source": "cross-family judge ensemble",
+   "relation": "uses",
+   "target": "inter-judge agreement",
+   "quote": "A cross-family judge ensemble makes inter-judge agreement a quality signal",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the ensemble makes inter-judge agreement a quality signal.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "same-family ensemble",
+   "relation": "measured_by",
+   "target": "inter-rater reliability",
+   "quote": "a same-family ensemble measures intra-family consistency and reports it as inter-rater reliability",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote reports intra-family consistency as inter-rater reliability, not measurement by it."
+  }
+ ]
+}

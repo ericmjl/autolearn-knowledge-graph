@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1053,
+ "completion_tokens": 1022,
+ "reasoning_tokens": 830,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.2,
+ "completion_tokens_all": 1022,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "intra-family consistency",
+   "relation": "contrasts_with",
+   "target": "inter-judge reliability",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts intra-family consistency with inter-judge reliability."
+  },
+  {
+   "id": 1,
+   "source": "intra-family consistency",
+   "relation": "measured_by",
+   "target": "inter-judge alpha",
+   "verdict": "supported",
+   "reason": "Quote states inter-judge alpha measures intra-family consistency."
+  },
+  {
+   "id": 2,
+   "source": "cross-family sampling",
+   "relation": "uses",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote describes cross-family ensemble including one Anthropic judge."
+  },
+  {
+   "id": 3,
+   "source": "composition policy",
+   "relation": "depends_on",
+   "target": "gold set",
+   "verdict": "supported",
+   "reason": "Policy mandates agreement on a periodic gold set."
+  },
+  {
+   "id": 4,
+   "source": "weighted vote",
+   "relation": "depends_on",
+   "target": "gold set",
+   "verdict": "supported",
+   "reason": "Weighted vote is calibrated against a human gold set."
+  }
+ ]
+}

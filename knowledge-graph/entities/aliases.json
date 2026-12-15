@@ -3301,7 +3301,9 @@
   "inter-judge-agreement-patterns": {
    "name": "inter-judge agreement patterns",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "inter-judge agreement"
+   ],
    "status": "auto"
   },
   "static-unweighted-majority-voting": {
@@ -43338,6 +43340,78 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "cross-family-judge-ensemble": {
+   "name": "cross-family judge ensemble",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "same-family-ensemble": {
+   "name": "same-family ensemble",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "family-bias": {
+   "name": "family bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-swap-orderings": {
+   "name": "position-swap orderings",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family---tianpan.co": {
+   "name": "The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intra-family-consistency": {
+   "name": "intra-family consistency",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inter-judge-reliability": {
+   "name": "inter-judge reliability",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inter-judge-alpha": {
+   "name": "inter-judge alpha",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-family-sampling": {
+   "name": "cross-family sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-swap-discipline": {
+   "name": "position-swap discipline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "composition-policy": {
+   "name": "composition policy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weighted-vote": {
+   "name": "weighted vote",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -64203,6 +64277,36 @@
    "string": 0.75,
    "cosine": 0.817,
    "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position-swap orderings",
+   "b": "position-swap",
+   "b_id": "position-swap",
+   "string": 0.743,
+   "cosine": 0.892,
+   "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "intra-family consistency",
+   "b": "n-gram consistency",
+   "b_id": "n-gram-consistency",
+   "string": 0.762,
+   "cosine": 0.749,
+   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "inter-judge reliability",
+   "b": "Judge reliability",
+   "b_id": "judge-reliability",
+   "string": 0.85,
+   "cosine": 0.897,
+   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
