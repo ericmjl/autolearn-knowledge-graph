@@ -1,0 +1,54 @@
+{
+ "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1060,
+ "completion_tokens": 376,
+ "reasoning_tokens": 184,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.6,
+ "completion_tokens_all": 376,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "task completion",
+   "relation": "contrasts_with",
+   "target": "grounded success",
+   "verdict": "supported",
+   "reason": "Quote sets task completion against grounded success as distinct signals."
+  },
+  {
+   "id": 1,
+   "source": "swallowed rejection",
+   "relation": "part_of",
+   "target": "failure shapes",
+   "verdict": "supported",
+   "reason": "Quote lists swallowed rejection among the four failure shapes."
+  },
+  {
+   "id": 2,
+   "source": "empty-result hallucination",
+   "relation": "part_of",
+   "target": "failure shapes",
+   "verdict": "supported",
+   "reason": "Quote lists empty-result hallucination among the four failure shapes."
+  },
+  {
+   "id": 3,
+   "source": "partial completion",
+   "relation": "part_of",
+   "target": "failure shapes",
+   "verdict": "supported",
+   "reason": "Quote lists partial completion among the four failure shapes."
+  },
+  {
+   "id": 4,
+   "source": "compensating retry storm",
+   "relation": "part_of",
+   "target": "failure shapes",
+   "verdict": "supported",
+   "reason": "Quote lists compensating retry storm among the four failure shapes."
+  }
+ ]
+}

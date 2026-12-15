@@ -42990,6 +42990,90 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "aggregate-success-rate": {
+   "name": "aggregate success rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "boundary-metrics": {
+   "name": "boundary metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-completion": {
+   "name": "task completion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "silent-failure-rate": {
+   "name": "silent-failure rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fail-closed": {
+   "name": "fail closed",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alert-on-shape": {
+   "name": "alert on shape",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "swallowed-rejection": {
+   "name": "swallowed rejection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "completion-rate": {
+   "name": "completion rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "grounded-success": {
+   "name": "grounded success",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-shapes": {
+   "name": "failure shapes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "empty-result-hallucination": {
+   "name": "empty-result hallucination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "partial-completion": {
+   "name": "partial completion",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compensating-retry-storm": {
+   "name": "compensating retry storm",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "persistence-workaround-synthesis": {
+   "name": "persistence-workaround synthesis",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -63555,6 +63639,86 @@
    "string": 0.95,
    "cosine": 0.859,
    "note": "kappa-pass-lines-are-conventions-not-standards",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "aggregate success rate",
+   "b": "aggregate pass rates",
+   "b_id": "aggregate-pass-rates",
+   "string": 0.829,
+   "cosine": 0.777,
+   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task completion",
+   "b": "task-completion eval",
+   "b_id": "task-completion-eval",
+   "string": 0.857,
+   "cosine": 0.873,
+   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "silent-failure rate",
+   "b": "failure rates",
+   "b_id": "failure-rates",
+   "string": 0.774,
+   "cosine": 0.781,
+   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fail closed",
+   "b": "fail loud",
+   "b_id": "fail-loud",
+   "string": 0.8,
+   "cosine": 0.761,
+   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "completion rate",
+   "b": "goal completion rate",
+   "b_id": "goal-completion-rate",
+   "string": 0.857,
+   "cosine": 0.924,
+   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "empty-result hallucination",
+   "b": "pure hallucination",
+   "b_id": "pure-hallucination",
+   "string": 0.773,
+   "cosine": 0.777,
+   "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compensating retry storm",
+   "b": "Retry storms",
+   "b_id": "retry-storms",
+   "string": 0.667,
+   "cosine": 0.887,
+   "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "persistence-workaround synthesis",
+   "b": "persistence workarounds",
+   "b_id": "persistence-workarounds",
+   "string": 0.83,
+   "cosine": 0.885,
+   "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

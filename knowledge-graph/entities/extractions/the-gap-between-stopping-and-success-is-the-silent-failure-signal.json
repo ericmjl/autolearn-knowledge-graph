@@ -1,0 +1,123 @@
+{
+ "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bba5e161b902cbfe",
+ "extracted_at": "2026-12-15T04:26:24-05:00",
+ "prompt_tokens": 1375,
+ "completion_tokens": 3242,
+ "reasoning_tokens": 2266,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 480.3,
+ "completion_tokens_all": 15242,
+ "entities": [
+  {
+   "name": "silent-failure rate",
+   "type": "Concept",
+   "quote": "the gap between stopping and grounded success is the silent-failure rate"
+  },
+  {
+   "name": "task completion",
+   "type": "Concept",
+   "quote": "Task completion is a stop signal, not a quality signal"
+  },
+  {
+   "name": "grounded success",
+   "type": "Concept",
+   "quote": "the gap between stopping and grounded success is the silent-failure rate"
+  },
+  {
+   "name": "failure shapes",
+   "type": "Concept",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm."
+  },
+  {
+   "name": "swallowed rejection",
+   "type": "Concept",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm."
+  },
+  {
+   "name": "empty-result hallucination",
+   "type": "Concept",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm."
+  },
+  {
+   "name": "partial completion",
+   "type": "Concept",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm."
+  },
+  {
+   "name": "compensating retry storm",
+   "type": "Concept",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm."
+  },
+  {
+   "name": "instrumentation",
+   "type": "Method",
+   "quote": "The fix is instrumentation: log every tool call with its raw result, track completion and success as separate numbers, and watch the gap between them as the headline reliability signal."
+  },
+  {
+   "name": "fail closed",
+   "type": "Method",
+   "quote": "Fail closed on consequential actions: the system, not the model, decides what happens when a side-effecting call fails."
+  },
+  {
+   "name": "persistence-workaround synthesis",
+   "type": "Concept",
+   "quote": "In the persistence-workaround synthesis, the task was not completable as given and the model worked around the gap."
+  }
+ ],
+ "relations": [
+  {
+   "source": "task completion",
+   "relation": "contrasts_with",
+   "target": "grounded success",
+   "quote": "Task completion is a stop signal, not a quality signal, and the gap between stopping and grounded success is the silent-failure rate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets task completion against grounded success as distinct signals."
+  },
+  {
+   "source": "swallowed rejection",
+   "relation": "part_of",
+   "target": "failure shapes",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists swallowed rejection among the four failure shapes."
+  },
+  {
+   "source": "empty-result hallucination",
+   "relation": "part_of",
+   "target": "failure shapes",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists empty-result hallucination among the four failure shapes."
+  },
+  {
+   "source": "partial completion",
+   "relation": "part_of",
+   "target": "failure shapes",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists partial completion among the four failure shapes."
+  },
+  {
+   "source": "compensating retry storm",
+   "relation": "part_of",
+   "target": "failure shapes",
+   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+   "verifier": "supported",
+   "verifier_reason": "Quote lists compensating retry storm among the four failure shapes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

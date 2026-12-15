@@ -23982,7 +23982,7 @@
   "type": "Metric",
   "quote": "AWS refuses to lend its Cohen's-kappa wording to a Gwet's AC1 it never tested",
   "id": "gwet-s-ac1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "kappa-pass-lines-are-conventions-not-standards",
@@ -23991,7 +23991,7 @@
   "type": "Person",
   "quote": "0.65 reads substantial on Landis and Koch",
   "id": "landis-and-koch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "kappa-pass-lines-are-conventions-not-standards",
@@ -24000,7 +24000,7 @@
   "type": "Paper",
   "quote": "moderate on McHugh 2012",
   "id": "mchugh-2012",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "kappa-pass-lines-are-conventions-not-standards",
@@ -24027,7 +24027,7 @@
   "type": "Concept",
   "quote": "Sizing the set by the rarest class",
   "id": "rarest-class",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "kappa-pass-lines-are-conventions-not-standards",
@@ -24036,7 +24036,7 @@
   "type": "Concept",
   "quote": "let an event such as a model version change carry the re-check",
   "id": "model-version-change",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "kappa-pass-lines-are-conventions-not-standards",
@@ -24045,7 +24045,7 @@
   "type": "Concept",
   "quote": "recalibration cadences run weekly to quarterly across three vendors with no agreement",
   "id": "recalibration-cadences",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
@@ -55014,7 +55014,7 @@
   "type": "Organization",
   "quote": "five published kappa bands from four sources (Landis and Koch 1977, McHugh 2012, AWS sample-GEDD, Future AGI inter-annotator and judge-to-human)",
   "id": "future-agi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
@@ -55023,7 +55023,7 @@
   "type": "Organization",
   "quote": "Galileo adding a red-flag signal",
   "id": "galileo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
@@ -55041,7 +55041,7 @@
   "type": "Concept",
   "quote": "Rubric ambiguity caps agreement",
   "id": "rubric-ambiguity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
@@ -55050,7 +55050,7 @@
   "type": "Organization",
   "quote": "Notes on: Kappa thresholds for LLM judges, and who published each one | LatentEval",
   "id": "latenteval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-karpathy-on-coding-with-claude-and-leverage-x-post",
@@ -76336,6 +76336,105 @@
   "quote": "leaderboards should adopt harness-model pairs with tokens per solved task, average no-action turns, and the failure-category vector as first-class metrics alongside pass rate",
   "id": "harness-model-pair",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "silent failure",
+  "type": "Concept",
+  "quote": "Silent failures form a taxonomy.",
+  "id": "silent-failure",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "aggregate success rate",
+  "type": "Metric",
+  "quote": "Aggregate success rate is anticorrelated with the truth.",
+  "id": "aggregate-success-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "boundary metrics",
+  "type": "Concept",
+  "quote": "Boundary metrics (request in, response out) treat the trajectory as a black box",
+  "id": "boundary-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "task completion",
+  "type": "Concept",
+  "quote": "Task completion only means the agent stopped and emitted a response",
+  "id": "task-completion",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "success",
+  "type": "Concept",
+  "quote": "success means the response was grounded in successful tool calls",
+  "id": "success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "silent-failure rate",
+  "type": "Metric",
+  "quote": "the gap between the two is the silent-failure rate",
+  "id": "silent-failure-rate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "fail closed",
+  "type": "Method",
+  "quote": "Consequential actions must fail closed.",
+  "id": "fail-closed",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "idempotency",
+  "type": "Concept",
+  "quote": "wrapping consequential actions in idempotency and explicit failure semantics",
+  "id": "idempotency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "alert on shape",
+  "type": "Method",
+  "quote": "Alert on shape, not just volume.",
+  "id": "alert-on-shape",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "swallowed rejection",
+  "type": "Concept",
+  "quote": "The swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm are the four named shapes.",
+  "id": "swallowed-rejection",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+  "kind": "source-note",
+  "surface": "completion rate",
+  "type": "Metric",
+  "quote": "fires before the completion rate ever moves",
+  "id": "completion-rate",
+  "how": "new"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -98935,6 +99034,105 @@
   "quote": "Context Rot: How Increasing Input Tokens Impacts LLM Performance",
   "id": "context-rot",
   "how": "alias"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "silent-failure rate",
+  "type": "Concept",
+  "quote": "the gap between stopping and grounded success is the silent-failure rate",
+  "id": "silent-failure-rate",
+  "how": "alias"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "task completion",
+  "type": "Concept",
+  "quote": "Task completion is a stop signal, not a quality signal",
+  "id": "task-completion",
+  "how": "alias"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "grounded success",
+  "type": "Concept",
+  "quote": "the gap between stopping and grounded success is the silent-failure rate",
+  "id": "grounded-success",
+  "how": "new"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "failure shapes",
+  "type": "Concept",
+  "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+  "id": "failure-shapes",
+  "how": "new"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "swallowed rejection",
+  "type": "Concept",
+  "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+  "id": "swallowed-rejection",
+  "how": "alias"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "empty-result hallucination",
+  "type": "Concept",
+  "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+  "id": "empty-result-hallucination",
+  "how": "new"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "partial completion",
+  "type": "Concept",
+  "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+  "id": "partial-completion",
+  "how": "new"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "compensating retry storm",
+  "type": "Concept",
+  "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
+  "id": "compensating-retry-storm",
+  "how": "new"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "instrumentation",
+  "type": "Method",
+  "quote": "The fix is instrumentation: log every tool call with its raw result, track completion and success as separate numbers, and watch the gap between them as the headline reliability signal.",
+  "id": "instrumentation",
+  "how": "alias"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "fail closed",
+  "type": "Method",
+  "quote": "Fail closed on consequential actions: the system, not the model, decides what happens when a side-effecting call fails.",
+  "id": "fail-closed",
+  "how": "alias"
+ },
+ {
+  "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+  "kind": "evergreen",
+  "surface": "persistence-workaround synthesis",
+  "type": "Concept",
+  "quote": "In the persistence-workaround synthesis, the task was not completable as given and the model worked around the gap.",
+  "id": "persistence-workaround-synthesis",
+  "how": "new"
  },
  {
   "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",

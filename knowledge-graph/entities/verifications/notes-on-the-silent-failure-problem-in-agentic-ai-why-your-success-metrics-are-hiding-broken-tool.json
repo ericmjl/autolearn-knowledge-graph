@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1061,
+ "completion_tokens": 888,
+ "reasoning_tokens": 716,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.8,
+ "completion_tokens_all": 888,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "swallowed rejection",
+   "relation": "part_of",
+   "target": "silent failure",
+   "verdict": "supported",
+   "reason": "Swallowed rejection is named as one of four shapes of silent failures."
+  },
+  {
+   "id": 1,
+   "source": "task completion",
+   "relation": "contrasts_with",
+   "target": "success",
+   "verdict": "supported",
+   "reason": "Task completion and success are explicitly tracked separately and contrasted."
+  },
+  {
+   "id": 2,
+   "source": "fail closed",
+   "relation": "uses",
+   "target": "idempotency",
+   "verdict": "co_mention",
+   "reason": "Quote mentions fail closed and idempotency, but does not say fail closed uses idempotency."
+  },
+  {
+   "id": 3,
+   "source": "alert on shape",
+   "relation": "contrasts_with",
+   "target": "completion rate",
+   "verdict": "supported",
+   "reason": "Alert on shape is set against completion rate, which may not move yet."
+  }
+ ]
+}

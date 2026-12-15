@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "345bb4b0e39a24d0",
+ "extracted_at": "2026-12-15T04:27:23-05:00",
+ "prompt_tokens": 1541,
+ "completion_tokens": 4485,
+ "reasoning_tokens": 3680,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 538.6,
+ "completion_tokens_all": 16485,
+ "entities": [
+  {
+   "name": "silent failure",
+   "type": "Concept",
+   "quote": "Silent failures form a taxonomy."
+  },
+  {
+   "name": "aggregate success rate",
+   "type": "Metric",
+   "quote": "Aggregate success rate is anticorrelated with the truth."
+  },
+  {
+   "name": "boundary metrics",
+   "type": "Concept",
+   "quote": "Boundary metrics (request in, response out) treat the trajectory as a black box"
+  },
+  {
+   "name": "task completion",
+   "type": "Concept",
+   "quote": "Task completion only means the agent stopped and emitted a response"
+  },
+  {
+   "name": "success",
+   "type": "Concept",
+   "quote": "success means the response was grounded in successful tool calls"
+  },
+  {
+   "name": "silent-failure rate",
+   "type": "Metric",
+   "quote": "the gap between the two is the silent-failure rate"
+  },
+  {
+   "name": "fail closed",
+   "type": "Method",
+   "quote": "Consequential actions must fail closed."
+  },
+  {
+   "name": "idempotency",
+   "type": "Concept",
+   "quote": "wrapping consequential actions in idempotency and explicit failure semantics"
+  },
+  {
+   "name": "alert on shape",
+   "type": "Method",
+   "quote": "Alert on shape, not just volume."
+  },
+  {
+   "name": "swallowed rejection",
+   "type": "Concept",
+   "quote": "The swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm are the four named shapes."
+  },
+  {
+   "name": "completion rate",
+   "type": "Metric",
+   "quote": "fires before the completion rate ever moves"
+  }
+ ],
+ "relations": [
+  {
+   "source": "swallowed rejection",
+   "relation": "part_of",
+   "target": "silent failure",
+   "quote": "Silent failures form a taxonomy. The swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm are the four named shapes.",
+   "verifier": "supported",
+   "verifier_reason": "Swallowed rejection is named as one of four shapes of silent failures."
+  },
+  {
+   "source": "task completion",
+   "relation": "contrasts_with",
+   "target": "success",
+   "quote": "Completion and success must be tracked separately. Task completion only means the agent stopped and emitted a response; success means the response was grounded in successful tool calls, and the gap between the two is the silent-failure rate.",
+   "verifier": "supported",
+   "verifier_reason": "Task completion and success are explicitly tracked separately and contrasted."
+  },
+  {
+   "source": "alert on shape",
+   "relation": "contrasts_with",
+   "target": "completion rate",
+   "quote": "Alert on shape, not just volume. A sudden shift in tool-call outcomes (more empties, more rejections, more retries per task) is a leading indicator of degradation that fires before the completion rate ever moves.",
+   "verifier": "supported",
+   "verifier_reason": "Alert on shape is set against completion rate, which may not move yet."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "fail closed",
+   "relation": "uses",
+   "target": "idempotency",
+   "quote": "Consequential actions must fail closed. For tool calls with real side effects, the system rather than the model must decide what happens on failure, wrapping consequential actions in idempotency and explicit failure semantics.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions fail closed and idempotency, but does not say fail closed uses idempotency."
+  }
+ ]
+}
