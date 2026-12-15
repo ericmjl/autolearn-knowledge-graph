@@ -2616,7 +2616,7 @@
   "type": "Concept",
   "quote": "The mechanism is three gates: a pre-commit gate over a small golden set that blocks a merge when a critical sample fails",
   "id": "three-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
@@ -2634,7 +2634,7 @@
   "type": "Concept",
   "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check.",
   "id": "one-validation-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
@@ -2661,7 +2661,7 @@
   "type": "Concept",
   "quote": "The feedback channel is the human review queue: low-confidence scores in a band (about 0.75-0.85), high-risk traffic, and cases where multiple judges disagree feed results back into rubric revision and golden dataset growth",
   "id": "rubric-revision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
@@ -2670,7 +2670,7 @@
   "type": "Paper",
   "quote": "- [[notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system|LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub]]",
   "id": "llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
@@ -17205,6 +17205,105 @@
   "type": "Tool",
   "quote": "a single GPT-4o-mini at 0.432 versus 0.567",
   "id": "gpt-4o-mini",
+  "how": "alias"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "block and report split",
+  "type": "Concept",
+  "quote": "The block and report split is the mechanism that keeps a stochastic gate from being both slow and ignored.",
+  "id": "block-and-report-split",
+  "how": "new"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "McNemar's test",
+  "type": "Method",
+  "quote": "For paired binary outcomes, McNemar's test reads the switches between pass and fail.",
+  "id": "mcnemar-s-test",
+  "how": "alias"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "paired binary outcomes",
+  "type": "Concept",
+  "quote": "For paired binary outcomes, McNemar's test reads the switches between pass and fail.",
+  "id": "paired-binary-outcomes",
+  "how": "new"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "pass^3",
+  "type": "Metric",
+  "quote": "a nightly job runs each task three times and records pass^3 next to the cost per attempt",
+  "id": "pass-3",
+  "how": "alias"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "cost per attempt",
+  "type": "Metric",
+  "quote": "a nightly job runs each task three times and records pass^3 next to the cost per attempt",
+  "id": "cost-per-attempt",
+  "how": "new"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "PR gate",
+  "type": "Tool",
+  "quote": "the PR gate keeps one deterministic trial and a tolerance band",
+  "id": "pr-gate",
+  "how": "alias"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "tolerance band",
+  "type": "Concept",
+  "quote": "the PR gate keeps one deterministic trial and a tolerance band",
+  "id": "tolerance-band",
+  "how": "alias"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "nightly job",
+  "type": "Tool",
+  "quote": "a nightly job runs each task three times and records pass^3 next to the cost per attempt",
+  "id": "nightly-job",
+  "how": "new"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "release verdict",
+  "type": "Concept",
+  "quote": "a release verdict needs repeated sampling, paired comparison of baseline and candidate on the same cases, per-slice effects, and an honest inconclusive verdict.",
+  "id": "release-verdict",
+  "how": "new"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "paired comparison",
+  "type": "Method",
+  "quote": "a release verdict needs repeated sampling, paired comparison of baseline and candidate on the same cases, per-slice effects, and an honest inconclusive verdict.",
+  "id": "paired-comparison",
+  "how": "alias"
+ },
+ {
+  "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+  "kind": "evergreen",
+  "surface": "deterministic tier",
+  "type": "Concept",
+  "quote": "so cost ceilings belong in the deterministic tier",
+  "id": "deterministic-tier",
   "how": "alias"
  },
  {
@@ -57975,7 +58074,7 @@
   "type": "Concept",
   "quote": "a pre-commit gate over a small golden dataset",
   "id": "pre-commit-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -57984,7 +58083,7 @@
   "type": "Concept",
   "quote": "a pre-release gate over the full set comparing old and new versions with P0 failures blocked",
   "id": "pre-release-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58002,7 +58101,7 @@
   "type": "Method",
   "quote": "feeds results back into rubric revision, few-shot examples, and the golden dataset",
   "id": "few-shot-examples",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58011,7 +58110,7 @@
   "type": "Concept",
   "quote": "with P0 failures blocked",
   "id": "p0-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58020,7 +58119,7 @@
   "type": "Concept",
   "quote": "Pitfalls named: averages hiding P0 failures, same-model-family judges, overly broad rubrics, position and style bias, and optimizing for a fixed judge score.",
   "id": "position-and-style-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58029,7 +58128,7 @@
   "type": "Concept",
   "quote": "Pitfalls named: averages hiding P0 failures, same-model-family judges, overly broad rubrics, position and style bias, and optimizing for a fixed judge score.",
   "id": "same-model-family-judges",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58038,7 +58137,7 @@
   "type": "Method",
   "quote": "a chosen scoring mode (point-wise, pairwise, or dimension-wise)",
   "id": "scoring-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58047,7 +58146,7 @@
   "type": "Concept",
   "quote": "structured JSON output so results flow into tables, dashboards, gates, and spot-checks",
   "id": "structured-json-output",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58056,7 +58155,7 @@
   "type": "Method",
   "quote": "Point-wise scoring suits online monitoring and regression testing",
   "id": "point-wise-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58074,7 +58173,7 @@
   "type": "Method",
   "quote": "dimension-wise scoring evaluates accuracy, relevance, format compliance, and tool call accuracy simultaneously and is more costly.",
   "id": "dimension-wise-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58101,7 +58200,7 @@
   "type": "Concept",
   "quote": "Three gates replace one-off evaluation: pre-commit, pre-release, and asynchronous online observation.",
   "id": "asynchronous-online-observation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58119,7 +58218,7 @@
   "type": "Concept",
   "quote": "Using the same model or model family introduces preference overlap and is insensitive to certain errors; retain human spot-checking on top.",
   "id": "preference-overlap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58137,7 +58236,7 @@
   "type": "Concept",
   "quote": "rather than align with user and business goals",
   "id": "user-and-business-goals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58146,7 +58245,7 @@
   "type": "Concept",
   "quote": "the judge must be one of several quality signals",
   "id": "quality-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -58155,7 +58254,7 @@
   "type": "Concept",
   "quote": "not the sole objective function",
   "id": "sole-objective-function",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
@@ -67984,6 +68083,105 @@
   "quote": "versus 87.9% for standard attention",
   "id": "standard-attention",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "pass^k",
+  "type": "Metric",
+  "quote": "The τ-bench authors introduced pass^k, the chance an agent succeeds on all k independent tries of the same task",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "HumanEval",
+  "type": "Dataset",
+  "quote": "HumanEval's pass@k fits a verifier that can select a working candidate",
+  "id": "humaneval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "τ-bench",
+  "type": "Dataset",
+  "quote": "The τ-bench authors introduced pass^k, the chance an agent succeeds on all k independent tries of the same task",
+  "id": "τ-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "τ²-bench",
+  "type": "Dataset",
+  "quote": "τ²-bench's dual-control environment, where both the agent and a simulated user can change shared state",
+  "id": "τ-bench",
+  "how": "auto-merge string=0.93 cos=0.92"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "Inspect AI",
+  "type": "Tool",
+  "quote": "Inspect AI supports Docker and other sandboxes per sample",
+  "id": "inspect-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "Docker",
+  "type": "Tool",
+  "quote": "Inspect AI supports Docker and other sandboxes per sample",
+  "id": "docker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "Promptfoo",
+  "type": "Tool",
+  "quote": "add Promptfoo as a project dev dependency and commit the npm lockfile",
+  "id": "promptfoo",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "Evan Miller",
+  "type": "Person",
+  "quote": "Evan Miller's error-bars paper recommends standard errors",
+  "id": "evan-miller",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "error-bars paper",
+  "type": "Paper",
+  "quote": "Evan Miller's error-bars paper recommends standard errors",
+  "id": "error-bars-paper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "McNemar's test",
+  "type": "Method",
+  "quote": "for paired binary outcomes use McNemar's test on the pass-to-fail switches",
+  "id": "mcnemar-s-test",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+  "kind": "source-note",
+  "surface": "dual-control environment",
+  "type": "Concept",
+  "quote": "τ²-bench's dual-control environment, where both the agent and a simulated user can change shared state",
+  "id": "dual-control-environment",
+  "how": "new"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",

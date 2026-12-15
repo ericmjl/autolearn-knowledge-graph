@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 957,
+ "completion_tokens": 729,
+ "reasoning_tokens": 573,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 37.5,
+ "completion_tokens_all": 729,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Inspect AI",
+   "relation": "uses",
+   "target": "Docker",
+   "verdict": "supported",
+   "reason": "Quote says Inspect AI supports Docker."
+  },
+  {
+   "id": 1,
+   "source": "error-bars paper",
+   "relation": "proposed_by",
+   "target": "Evan Miller",
+   "verdict": "supported",
+   "reason": "Quote attributes the error-bars paper to Evan Miller."
+  },
+  {
+   "id": 2,
+   "source": "τ²-bench",
+   "relation": "uses",
+   "target": "dual-control environment",
+   "verdict": "supported",
+   "reason": "Quote identifies τ²-bench's dual-control environment."
+  },
+  {
+   "id": 3,
+   "source": "HumanEval",
+   "relation": "uses",
+   "target": "pass^k",
+   "verdict": "co_mention",
+   "reason": "pass@k is a metric, not a tool HumanEval uses."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1007,
+ "completion_tokens": 1770,
+ "reasoning_tokens": 1583,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 100.7,
+ "completion_tokens_all": 1770,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "nightly job",
+   "relation": "measured_by",
+   "target": "pass^3",
+   "verdict": "supported",
+   "reason": "Quote says the nightly job records pass^3."
+  },
+  {
+   "id": 1,
+   "source": "nightly job",
+   "relation": "measured_by",
+   "target": "cost per attempt",
+   "verdict": "supported",
+   "reason": "Quote says the nightly job records cost per attempt."
+  },
+  {
+   "id": 2,
+   "source": "PR gate",
+   "relation": "uses",
+   "target": "tolerance band",
+   "verdict": "supported",
+   "reason": "Quote says the PR gate keeps a tolerance band."
+  },
+  {
+   "id": 3,
+   "source": "McNemar's test",
+   "relation": "uses",
+   "target": "paired binary outcomes",
+   "verdict": "supported",
+   "reason": "Quote says McNemar's test reads switches for paired binary outcomes."
+  },
+  {
+   "id": 4,
+   "source": "release verdict",
+   "relation": "depends_on",
+   "target": "paired comparison",
+   "verdict": "supported",
+   "reason": "Quote says a release verdict needs paired comparison."
+  }
+ ]
+}

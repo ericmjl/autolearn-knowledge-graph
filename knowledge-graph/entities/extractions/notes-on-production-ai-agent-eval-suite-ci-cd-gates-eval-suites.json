@@ -1,0 +1,132 @@
+{
+ "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "23125994ec8417c0",
+ "extracted_at": "2026-12-15T11:23:43-05:00",
+ "prompt_tokens": 2060,
+ "completion_tokens": 4577,
+ "reasoning_tokens": 3692,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 222.2,
+ "completion_tokens_all": 4577,
+ "entities": [
+  {
+   "name": "pass^k",
+   "type": "Metric",
+   "quote": "The τ-bench authors introduced pass^k, the chance an agent succeeds on all k independent tries of the same task"
+  },
+  {
+   "name": "HumanEval",
+   "type": "Dataset",
+   "quote": "HumanEval's pass@k fits a verifier that can select a working candidate"
+  },
+  {
+   "name": "τ-bench",
+   "type": "Dataset",
+   "quote": "The τ-bench authors introduced pass^k, the chance an agent succeeds on all k independent tries of the same task"
+  },
+  {
+   "name": "τ²-bench",
+   "type": "Dataset",
+   "quote": "τ²-bench's dual-control environment, where both the agent and a simulated user can change shared state"
+  },
+  {
+   "name": "Inspect AI",
+   "type": "Tool",
+   "quote": "Inspect AI supports Docker and other sandboxes per sample"
+  },
+  {
+   "name": "Docker",
+   "type": "Tool",
+   "quote": "Inspect AI supports Docker and other sandboxes per sample"
+  },
+  {
+   "name": "Promptfoo",
+   "type": "Tool",
+   "quote": "add Promptfoo as a project dev dependency and commit the npm lockfile"
+  },
+  {
+   "name": "Evan Miller",
+   "type": "Person",
+   "quote": "Evan Miller's error-bars paper recommends standard errors"
+  },
+  {
+   "name": "error-bars paper",
+   "type": "Paper",
+   "quote": "Evan Miller's error-bars paper recommends standard errors"
+  },
+  {
+   "name": "McNemar's test",
+   "type": "Method",
+   "quote": "for paired binary outcomes use McNemar's test on the pass-to-fail switches"
+  },
+  {
+   "name": "dual-control environment",
+   "type": "Concept",
+   "quote": "τ²-bench's dual-control environment, where both the agent and a simulated user can change shared state"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Inspect AI",
+   "relation": "uses",
+   "target": "Docker",
+   "quote": "Inspect AI supports Docker and other sandboxes per sample.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Inspect AI supports Docker.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "error-bars paper",
+   "relation": "proposed_by",
+   "target": "Evan Miller",
+   "quote": "Evan Miller's error-bars paper recommends standard errors, clustered when questions share a source",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the error-bars paper to Evan Miller."
+  },
+  {
+   "source": "τ²-bench",
+   "relation": "uses",
+   "target": "dual-control environment",
+   "quote": "τ²-bench's dual-control environment, where both the agent and a simulated user can change shared state",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies τ²-bench's dual-control environment.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass^k",
+    "relation": "contrasts_with",
+    "target": "pass@k",
+    "quote": "HumanEval's pass@k fits a verifier that can select a working candidate, while pass^k reports for a user who needs every independent attempt to succeed."
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "HumanEval",
+   "relation": "uses",
+   "target": "pass^k",
+   "quote": "HumanEval's pass@k fits a verifier that can select a working candidate",
+   "verifier": "co_mention",
+   "verifier_reason": "pass@k is a metric, not a tool HumanEval uses.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

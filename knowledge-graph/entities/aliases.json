@@ -18211,7 +18211,9 @@
   "τ-bench": {
    "name": "τ-bench",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "τ²-bench"
+   ],
    "status": "auto"
   },
   "statistical-process-control": {
@@ -43532,6 +43534,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "block-and-report-split": {
+   "name": "block and report split",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "paired-binary-outcomes": {
+   "name": "paired binary outcomes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-attempt": {
+   "name": "cost per attempt",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nightly-job": {
+   "name": "nightly job",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "release-verdict": {
+   "name": "release verdict",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "inspect-ai": {
+   "name": "Inspect AI",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "promptfoo": {
+   "name": "Promptfoo",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evan-miller": {
+   "name": "Evan Miller",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-bars-paper": {
+   "name": "error-bars paper",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-control-environment": {
+   "name": "dual-control environment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -64537,6 +64599,26 @@
    "string": 0.8,
    "cosine": 0.689,
    "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Inspect AI",
+   "b": "Inspect",
+   "b_id": "inspect",
+   "string": 0.824,
+   "cosine": 0.871,
+   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Promptfoo",
+   "b": "PromptOps",
+   "b_id": "promptops",
+   "string": 0.824,
+   "cosine": 0.826,
+   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

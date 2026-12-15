@@ -195,7 +195,11 @@ cycle any more. Leave the file alone.
 - Load the kg-kgindex-invocation skill before the first kgindex recall/dupcheck in an hourly-cycle run, not only after the --body-file failure; set a 600000ms+ Bash timeout for that first call, and do not re-run after a timeout
 - In autolearn-knowledge-graph hourly cycle, never webfetch to judge or choose between candidate sources before kg.py add-source; judge from the kg.py search snippet and commit immediately. Webfetching to compare candidates is the documented recurring failure mode.
 - In the hourly knowledge-wiki cycle, never narrate planning across multiple paragraphs in any phase (candidate-selection, drafting, gate-check, synthesis) without a tool call in the same turn; execute the next step immediately (load kg-add-source first, then kg.py add-source or the gate command) and report.
+- Load the kg-add-source skill as the very first action of the run (before kg.py sample and searches), not at the add-source gate
+- In the autolearn-knowledge-graph hourly cycle, load the kg-add-source skill as the first action of the run - before kg.py sample, searches, candidate weighing, or webfetch
+- Load the kg-add-source skill as the VERY FIRST action of the run (before any prose, sample, searches, or candidate reads), and execute kg.py add-source in the same turn once a candidate is chosen from the snippet - no greps, no run.json re-reads, no candidate-selection narration.
 
 ## Workflow
 
 - When the user interrupts with 'Take action now', stop narrating and execute tool calls in the same turn
+- In the autolearn-knowledge-graph hourly cycle, when the user interrupts mid-cycle with 'Take action now', stop narrating and execute the pending tool call (or file write) in the same turn instead of writing more prose
