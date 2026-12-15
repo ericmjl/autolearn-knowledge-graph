@@ -1,0 +1,22 @@
+{
+ "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 851,
+ "completion_tokens": 500,
+ "reasoning_tokens": 442,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.7,
+ "completion_tokens_all": 500,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "retrieval loop",
+   "relation": "depends_on",
+   "target": "code-side caps",
+   "verdict": "co_mention",
+   "reason": "Quote says loop stops because of caps; no need-to-work dependency asserted."
+  }
+ ]
+}

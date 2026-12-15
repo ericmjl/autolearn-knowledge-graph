@@ -10134,6 +10134,114 @@
   "how": "alias"
  },
  {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "retrieval loop",
+  "type": "Concept",
+  "quote": "An interleaved retrieval loop stops because of code-side caps",
+  "id": "retrieval-loop",
+  "how": "alias"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "code-side caps",
+  "type": "Concept",
+  "quote": "An interleaved retrieval loop stops because of code-side caps",
+  "id": "code-side-caps",
+  "how": "new"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "no-progress check",
+  "type": "Method",
+  "quote": "a no-progress check that stops the loop when a new retrieval surfaces the same three chunks the previous hop already surfaced",
+  "id": "no-progress-check",
+  "how": "new"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "duplicate-query check",
+  "type": "Method",
+  "quote": "a duplicate-query check that treats a repeated search as a stop signal",
+  "id": "duplicate-query-check",
+  "how": "new"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "sufficiency-gate",
+  "type": "Concept",
+  "quote": "In the sufficiency-gate evergreen, the gate is the loop's termination condition",
+  "id": "sufficiency-gates",
+  "how": "alias"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "Static CoT",
+  "type": "Method",
+  "quote": "Static CoT stays competitive on flat, isolated-function tasks",
+  "id": "static-cot",
+  "how": "new"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "routing",
+  "type": "Method",
+  "quote": "the same discipline pairs with routing, a cheap classifier sending simple lookups to single-hop retrieval",
+  "id": "routing",
+  "how": "alias"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "hop-count logging",
+  "type": "Method",
+  "quote": "hop-count logging with hop-level contribution is the way to tell whether the caps are too tight",
+  "id": "hop-count-logging",
+  "how": "new"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "MAX_HOPS",
+  "type": "Tool",
+  "quote": "MAX_HOPS and the token budget bound the loop's shape",
+  "id": "max_hops",
+  "how": "alias"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "token budget",
+  "type": "Concept",
+  "quote": "MAX_HOPS and the token budget bound the loop's shape",
+  "id": "token-budget",
+  "how": "alias"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "context-dependent discrimination",
+  "type": "Concept",
+  "quote": "the loop earns its cost on context-dependent discrimination",
+  "id": "context-dependent-discrimination",
+  "how": "new"
+ },
+ {
+  "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+  "kind": "evergreen",
+  "surface": "denial-of-service vector",
+  "type": "Concept",
+  "quote": "an unbounded loop against a live index is a denial-of-service vector",
+  "id": "denial-of-service-vector",
+  "how": "new"
+ },
+ {
   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
   "kind": "evergreen",
   "surface": "Cohort evals",
@@ -10221,7 +10329,7 @@
   "type": "Concept",
   "quote": "Compaction timing follows the cache lifecycle",
   "id": "cache-lifecycle",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
@@ -10230,7 +10338,7 @@
   "type": "Concept",
   "quote": "The combined rule is an operating rule, not a constant",
   "id": "operating-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
@@ -10266,7 +10374,7 @@
   "type": "Metric",
   "quote": "an 81.8% reduction",
   "id": "81.8-reduction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
@@ -10284,7 +10392,7 @@
   "type": "Method",
   "quote": "every thread run as an append-only log",
   "id": "append-only-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
@@ -31354,6 +31462,114 @@
   "quote": "update claim coverage and contradictions",
   "id": "claim-coverage",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "Agentic RAG",
+  "type": "Paper",
+  "quote": "Notes on: Agentic RAG: Retrieval as a Tool Call (2026)",
+  "id": "agentic-rag",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "single-pass RAG",
+  "type": "Concept",
+  "quote": "classic single-pass RAG fails questions whose second search is only constructible after seeing the first result",
+  "id": "single-pass-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "agentic loop",
+  "type": "Method",
+  "quote": "an agentic loop that re-queries with evidence-informed refinements can close that gap",
+  "id": "agentic-loop",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "Retrieval as a Tool Call",
+  "type": "Method",
+  "quote": "**Retrieval as a tool call, not a pipeline step.** Registering the retriever as a tool lets the model decide whether, when, and how many times to call it",
+  "id": "retrieval-as-a-tool-call",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "hard hop limit",
+  "type": "Concept",
+  "quote": "A hard hop limit, a hard limit on total evidence gathered, a duplicate-query check, and a no-progress check",
+  "id": "hard-hop-limit",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "Route by query shape",
+  "type": "Method",
+  "quote": "**Route by query shape.** Simple queries go straight to single-pass retrieval; only cross-referencing questions go to the agentic path",
+  "id": "route-by-query-shape",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "hop count",
+  "type": "Metric",
+  "quote": "Log the hop count, each hop's query, and whether each hop introduced evidence the previous one lacked",
+  "id": "hop-count",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "recall@k",
+  "type": "Metric",
+  "quote": "the hop-level recall@k and precision@k metrics apply on hop three as on hop one",
+  "id": "recall-k",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "precision@k",
+  "type": "Metric",
+  "quote": "the hop-level recall@k and precision@k metrics apply on hop three as on hop one",
+  "id": "precision-k",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "OpenTelemetry",
+  "type": "Tool",
+  "quote": "OpenTelemetry's gen_ai.execute_tool.duration is the natural place to track it",
+  "id": "opentelemetry",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "gen_ai.execute_tool.duration",
+  "type": "Metric",
+  "quote": "OpenTelemetry's gen_ai.execute_tool.duration is the natural place to track it",
+  "id": "gen_ai.execute_tool.duration",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+  "kind": "source-note",
+  "surface": "Cost scales with hop count",
+  "type": "Concept",
+  "quote": "**Cost scales with hop count.** A two-hop answer costs roughly twice a single-pass answer in retrieval calls and generation tokens",
+  "id": "cost-scales-with-hop-count",
+  "how": "new"
  },
  {
   "note": "notes-on-agentic-verification",
@@ -66300,7 +66516,7 @@
   "type": "Organization",
   "quote": "Viktor's thread engine treats the provider's prompt cache as a first-class lifecycle component",
   "id": "viktor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
@@ -66309,7 +66525,7 @@
   "type": "Concept",
   "quote": "Viktor's thread engine treats the provider's prompt cache as a first-class lifecycle component",
   "id": "prompt-cache",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
@@ -66345,7 +66561,7 @@
   "type": "Concept",
   "quote": "Anthropic uses explicit breakpoints",
   "id": "breakpoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
@@ -66354,7 +66570,7 @@
   "type": "Concept",
   "quote": "a 5-minute sliding TTL",
   "id": "5-minute-sliding-ttl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",

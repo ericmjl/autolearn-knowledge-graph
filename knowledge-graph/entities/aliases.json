@@ -3052,7 +3052,8 @@
    "name": "Sufficiency gates",
    "type": "Concept",
    "aliases": [
-    "sufficiency gate"
+    "sufficiency gate",
+    "sufficiency-gate"
    ],
    "status": "auto"
   },
@@ -42598,6 +42599,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "code-side-caps": {
+   "name": "code-side caps",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-progress-check": {
+   "name": "no-progress check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "duplicate-query-check": {
+   "name": "duplicate-query check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "static-cot": {
+   "name": "Static CoT",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hop-count-logging": {
+   "name": "hop-count logging",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-dependent-discrimination": {
+   "name": "context-dependent discrimination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "denial-of-service-vector": {
+   "name": "denial-of-service vector",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-pass-rag": {
+   "name": "single-pass RAG",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-as-a-tool-call": {
+   "name": "Retrieval as a Tool Call",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hard-hop-limit": {
+   "name": "hard hop limit",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "route-by-query-shape": {
+   "name": "Route by query shape",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hop-count": {
+   "name": "hop count",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "recall-k": {
+   "name": "recall@k",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "precision-k": {
+   "name": "precision@k",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gen_ai.execute_tool.duration": {
+   "name": "gen_ai.execute_tool.duration",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-scales-with-hop-count": {
+   "name": "Cost scales with hop count",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -63023,6 +63120,46 @@
    "string": 0.846,
    "cosine": 0.908,
    "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Static CoT",
+   "b": "static mode",
+   "b_id": "static-mode",
+   "string": 0.762,
+   "cosine": 0.751,
+   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-pass RAG",
+   "b": "single pass",
+   "b_id": "single-pass",
+   "string": 0.846,
+   "cosine": 0.855,
+   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "recall@k",
+   "b": "Recall@5",
+   "b_id": "recall-5",
+   "string": 0.875,
+   "cosine": 0.854,
+   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "precision@k",
+   "b": "Precision@1",
+   "b_id": "precision-1",
+   "string": 0.909,
+   "cosine": 0.884,
+   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

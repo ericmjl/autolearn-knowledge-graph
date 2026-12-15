@@ -1,0 +1,96 @@
+{
+ "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d7d560142f2e23f1",
+ "extracted_at": "2026-12-14T23:18:44-05:00",
+ "prompt_tokens": 1610,
+ "completion_tokens": 6028,
+ "reasoning_tokens": 5389,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 175.9,
+ "completion_tokens_all": 6028,
+ "entities": [
+  {
+   "name": "retrieval loop",
+   "type": "Concept",
+   "quote": "An interleaved retrieval loop stops because of code-side caps"
+  },
+  {
+   "name": "code-side caps",
+   "type": "Concept",
+   "quote": "An interleaved retrieval loop stops because of code-side caps"
+  },
+  {
+   "name": "no-progress check",
+   "type": "Method",
+   "quote": "a no-progress check that stops the loop when a new retrieval surfaces the same three chunks the previous hop already surfaced"
+  },
+  {
+   "name": "duplicate-query check",
+   "type": "Method",
+   "quote": "a duplicate-query check that treats a repeated search as a stop signal"
+  },
+  {
+   "name": "sufficiency-gate",
+   "type": "Concept",
+   "quote": "In the sufficiency-gate evergreen, the gate is the loop's termination condition"
+  },
+  {
+   "name": "Static CoT",
+   "type": "Method",
+   "quote": "Static CoT stays competitive on flat, isolated-function tasks"
+  },
+  {
+   "name": "routing",
+   "type": "Method",
+   "quote": "the same discipline pairs with routing, a cheap classifier sending simple lookups to single-hop retrieval"
+  },
+  {
+   "name": "hop-count logging",
+   "type": "Method",
+   "quote": "hop-count logging with hop-level contribution is the way to tell whether the caps are too tight"
+  },
+  {
+   "name": "MAX_HOPS",
+   "type": "Tool",
+   "quote": "MAX_HOPS and the token budget bound the loop's shape"
+  },
+  {
+   "name": "token budget",
+   "type": "Concept",
+   "quote": "MAX_HOPS and the token budget bound the loop's shape"
+  },
+  {
+   "name": "context-dependent discrimination",
+   "type": "Concept",
+   "quote": "the loop earns its cost on context-dependent discrimination"
+  },
+  {
+   "name": "denial-of-service vector",
+   "type": "Concept",
+   "quote": "an unbounded loop against a live index is a denial-of-service vector"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 1
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "retrieval loop",
+   "relation": "depends_on",
+   "target": "code-side caps",
+   "quote": "An interleaved retrieval loop stops because of code-side caps",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says loop stops because of caps; no need-to-work dependency asserted."
+  }
+ ]
+}

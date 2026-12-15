@@ -1,0 +1,114 @@
+{
+ "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7c14bedd96fc05e5",
+ "extracted_at": "2026-12-14T23:22:21-05:00",
+ "prompt_tokens": 1493,
+ "completion_tokens": 5806,
+ "reasoning_tokens": 4918,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 389.7,
+ "completion_tokens_all": 17806,
+ "entities": [
+  {
+   "name": "Agentic RAG",
+   "type": "Paper",
+   "quote": "Notes on: Agentic RAG: Retrieval as a Tool Call (2026)"
+  },
+  {
+   "name": "single-pass RAG",
+   "type": "Concept",
+   "quote": "classic single-pass RAG fails questions whose second search is only constructible after seeing the first result"
+  },
+  {
+   "name": "agentic loop",
+   "type": "Method",
+   "quote": "an agentic loop that re-queries with evidence-informed refinements can close that gap"
+  },
+  {
+   "name": "Retrieval as a Tool Call",
+   "type": "Method",
+   "quote": "**Retrieval as a tool call, not a pipeline step.** Registering the retriever as a tool lets the model decide whether, when, and how many times to call it"
+  },
+  {
+   "name": "hard hop limit",
+   "type": "Concept",
+   "quote": "A hard hop limit, a hard limit on total evidence gathered, a duplicate-query check, and a no-progress check"
+  },
+  {
+   "name": "Route by query shape",
+   "type": "Method",
+   "quote": "**Route by query shape.** Simple queries go straight to single-pass retrieval; only cross-referencing questions go to the agentic path"
+  },
+  {
+   "name": "hop count",
+   "type": "Metric",
+   "quote": "Log the hop count, each hop's query, and whether each hop introduced evidence the previous one lacked"
+  },
+  {
+   "name": "recall@k",
+   "type": "Metric",
+   "quote": "the hop-level recall@k and precision@k metrics apply on hop three as on hop one"
+  },
+  {
+   "name": "precision@k",
+   "type": "Metric",
+   "quote": "the hop-level recall@k and precision@k metrics apply on hop three as on hop one"
+  },
+  {
+   "name": "OpenTelemetry",
+   "type": "Tool",
+   "quote": "OpenTelemetry's gen_ai.execute_tool.duration is the natural place to track it"
+  },
+  {
+   "name": "gen_ai.execute_tool.duration",
+   "type": "Metric",
+   "quote": "OpenTelemetry's gen_ai.execute_tool.duration is the natural place to track it"
+  },
+  {
+   "name": "Cost scales with hop count",
+   "type": "Concept",
+   "quote": "**Cost scales with hop count.** A two-hop answer costs roughly twice a single-pass answer in retrieval calls and generation tokens"
+  }
+ ],
+ "relations": [
+  {
+   "source": "agentic loop",
+   "relation": "improves_on",
+   "target": "single-pass RAG",
+   "quote": "classic single-pass RAG fails questions whose second search is only constructible after seeing the first result, and that an agentic loop that re-queries with evidence-informed refinements can close that gap",
+   "verifier": "supported",
+   "verifier_reason": "Quote says agentic loop can close the gap single-pass RAG fails."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "OpenTelemetry",
+   "relation": "uses",
+   "target": "gen_ai.execute_tool.duration",
+   "quote": "OpenTelemetry's gen_ai.execute_tool.duration is the natural place to track it",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies OpenTelemetry's metric as the natural place to track it.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Cost scales with hop count",
+   "relation": "measured_by",
+   "target": "hop count",
+   "quote": "**Cost scales with hop count.** A two-hop answer costs roughly twice a single-pass answer in retrieval calls and generation tokens",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote asserts cost scales with hop count, not that cost is measured by it."
+  }
+ ]
+}
