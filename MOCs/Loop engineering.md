@@ -144,6 +144,7 @@
 - [[notes-on-we-are-changing-our-developer-productivity-experiment-design|We are Changing our Developer Productivity Experiment Design]]
 - [[notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool|The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls]]
 - [[notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors|Self-Harness: Harnesses That Improve ThemselvesThanks: Corresponding Authors]]
+- [[notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work|The 80% Problem: Why Getting an LLM System to 'Works in Demo' Is 20% of the Work]]
 
 ## Notes
 
@@ -286,6 +287,7 @@
 - [[fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity|Fixed tasks, observational data, and tighter experiments carry the honest productivity signal]]
 - [[the-gap-between-stopping-and-success-is-the-silent-failure-signal|The gap between stopping and success is the silent-failure signal]]
 - [[clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits|Clustered failure mechanisms, not one-shot wins, drive harness self-edits]]
+- [[a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap|A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap]]
 
 ## Open questions
 

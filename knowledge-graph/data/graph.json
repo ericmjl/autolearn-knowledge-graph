@@ -30619,6 +30619,60 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits.md"
+    },
+    {
+      "id": "raw-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+      "type": "RawArticle",
+      "label": "The 80% Problem: Why Getting an LLM System to 'Works in Demo' Is 20% of the Work",
+      "title": "The 80% Problem: Why Getting an LLM System to 'Works in Demo' Is 20% of the Work",
+      "url": "https://dev.to/techlogstack/the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work-3cni",
+      "hash_sha256": "618acaa794e1a847",
+      "fetched_at": "2026-12-15T11:03:55Z",
+      "fetch_status": "ok",
+      "domain": "dev.to",
+      "path": "raw/the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work.md",
+      "created_at": "2026-12-15T11:18:40Z"
+    },
+    {
+      "id": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+      "type": "SourceNote",
+      "label": "Notes on: The 80% Problem: Why Getting an LLM System to 'Works in Demo' Is 20% of the Work",
+      "title": "Notes on: The 80% Problem: Why Getting an LLM System to 'Works in Demo' Is 20% of the Work",
+      "raw": "the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+      "url": "https://dev.to/techlogstack/the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work-3cni",
+      "created_at": "2026-12-15T11:04:58Z",
+      "updated_at": "2026-12-15T11:04:58Z",
+      "path": "source-notes/notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work.md"
+    },
+    {
+      "id": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+      "type": "EvergreenNote",
+      "label": "A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap",
+      "title": "A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap",
+      "slug": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+      "inputs": [
+        "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+        "calibrated-judges-not-trusted-ones-keep-evaluation-honest"
+      ],
+      "provenance_urls": [
+        "https://dev.to/techlogstack/the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work-3cni",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-15T11:15:30Z",
+      "updated_at": "2026-12-15T11:15:30Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap.md"
     }
   ],
   "edges": [
@@ -46284,6 +46338,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -48505,6 +48566,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+      "target": "raw-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
       "target": "raw-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection"
     },
@@ -49430,6 +49496,16 @@
       "target": "passage-level-sufficiency-gates-under-detect-in-multi-hop-retrieval",
       "why": "Note A builds on Note B\u2019s union-level gate proposal and adds a new failure mode/scope: the gate can certify text-construction traces rather than chain support.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+      "target": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+      "target": "calibrated-judges-not-trusted-ones-keep-evaluation-honest"
     },
     {
       "type": "SYNTHESIZES",
@@ -56483,8 +56559,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
-      "target": "agent-behavior",
+      "source": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+      "target": "human-in-the-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
