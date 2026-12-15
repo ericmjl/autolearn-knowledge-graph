@@ -2239,6 +2239,13 @@
   "publication": "Yoonho Lee",
   "date": "2026-01-01"
  },
+ "microvm-snapshotting-warm-starts-no-warm-pool": {
+  "title": "microVM Snapshotting: Warm Starts, No Warm Pool",
+  "url": "https://www.pandastack.ai/blog/microvm-snapshotting-warm-starts/",
+  "authors": "Ajay Kumar",
+  "publication": "PandaStack",
+  "date": "2026-07-06"
+ },
  "milestone-based-agent-evaluation-snorkel-research": {
   "title": "Milestone-Based Agent Evaluation | Snorkel Research",
   "url": "https://snorkel.ai/blog/long-horizon-ai-agent-evaluation-training/",
