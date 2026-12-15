@@ -31259,6 +31259,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks.md"
+    },
+    {
+      "id": "raw-microvm-snapshotting-warm-starts-no-warm-pool",
+      "type": "RawArticle",
+      "label": "microVM Snapshotting: Warm Starts, No Warm Pool",
+      "title": "microVM Snapshotting: Warm Starts, No Warm Pool",
+      "url": "https://www.pandastack.ai/blog/microvm-snapshotting-warm-starts/",
+      "hash_sha256": "92b4a1d78ad6166d",
+      "fetched_at": "2026-12-15T23:02:14Z",
+      "fetch_status": "ok",
+      "domain": "www.pandastack.ai",
+      "path": "raw/microvm-snapshotting-warm-starts-no-warm-pool.md",
+      "created_at": "2026-12-15T23:14:44Z"
+    },
+    {
+      "id": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+      "type": "SourceNote",
+      "label": "Notes on: microVM Snapshotting: Warm Starts, No Warm Pool",
+      "title": "Notes on: microVM Snapshotting: Warm Starts, No Warm Pool",
+      "raw": "microvm-snapshotting-warm-starts-no-warm-pool",
+      "url": "https://www.pandastack.ai/blog/microvm-snapshotting-warm-starts/",
+      "created_at": "2026-12-15T23:02:58Z",
+      "updated_at": "2026-12-15T23:02:58Z",
+      "path": "source-notes/notes-on-microvm-snapshotting-warm-starts-no-warm-pool.md"
+    },
+    {
+      "id": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+      "type": "EvergreenNote",
+      "label": "Snapshot-restore buys warm-pool speed without the idle tax",
+      "title": "Snapshot-restore buys warm-pool speed without the idle tax",
+      "slug": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+      "inputs": [
+        "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+        "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+      ],
+      "provenance_urls": [
+        "https://www.pandastack.ai/blog/microvm-snapshotting-warm-starts/",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk"
+      ],
+      "created_at": "2026-12-15T23:10:56Z",
+      "updated_at": "2026-12-15T23:10:56Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/snapshot-restore-buys-warm-pool-speed-without-the-idle-tax.md"
     }
   ],
   "edges": [
@@ -47162,6 +47208,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -48760,6 +48820,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-meta-harness-end-to-end-optimization-of-model-harnesses",
       "target": "raw-meta-harness-end-to-end-optimization-of-model-harnesses"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+      "target": "raw-microvm-snapshotting-warm-starts-no-warm-pool"
     },
     {
       "type": "SUMMARIZES",
@@ -56358,6 +56423,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+      "target": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+      "target": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "software-agents-are-autonomous-goal-directed-entities-acting-on-their-environment",
       "target": "notes-on-agent-wikipedia"
     },
@@ -57548,20 +57623,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }

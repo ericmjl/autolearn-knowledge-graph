@@ -145,6 +145,7 @@
 - [[notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool|The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls]]
 - [[notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors|Self-Harness: Harnesses That Improve ThemselvesThanks: Corresponding Authors]]
 - [[notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work|The 80% Problem: Why Getting an LLM System to 'Works in Demo' Is 20% of the Work]]
+- [[notes-on-microvm-snapshotting-warm-starts-no-warm-pool|microVM Snapshotting: Warm Starts, No Warm Pool]]
 
 ## Notes
 
@@ -289,6 +290,7 @@
 - [[clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits|Clustered failure mechanisms, not one-shot wins, drive harness self-edits]]
 - [[a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap|A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap]]
 - [[native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold|Native-runtime long-horizon benchmarking separates capability from scaffold]]
+- [[snapshot-restore-buys-warm-pool-speed-without-the-idle-tax|Snapshot-restore buys warm-pool speed without the idle tax]]
 
 ## Open questions
 
