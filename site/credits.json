@@ -2631,6 +2631,13 @@
   "publication": "arXiv",
   "date": "2026-06-23"
  },
+ "proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward": {
+  "title": "Proxy Reward Internalization and Mechanistic Exploitation: A Learned Precursor to Reward Hacking and Its Generalization",
+  "url": "https://arxiv.org/html/2606.09711",
+  "authors": "Affiliation UC Davis Affiliation Virginia Tech mbeigi edu lfuhuang edu",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "quantifying-and-mitigating-self-preference-bias-of-llm-judges": {
   "title": "Quantifying and Mitigating Self-Preference Bias of LLM Judges",
   "url": "https://arxiv.org/html/2604.22891v4",
