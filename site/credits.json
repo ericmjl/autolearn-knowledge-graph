@@ -1903,6 +1903,13 @@
   "publication": "Igor Yakushev",
   "date": "2026-06-09"
  },
+ "llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise": {
+  "title": "LLM-as-a-Judge Bias: We Audited 10 AI Judges (839 Calls) | Startrise",
+  "url": "https://www.startrise.io/blog/llm-judge-bias/",
+  "authors": "Misha Petrov",
+  "publication": "Startrise",
+  "date": "2026-07-26"
+ },
  "llm-as-a-judge-calibration-for-code-evaluation-datrick": {
   "title": "LLM-as-a-Judge Calibration for Code Evaluation | Datrick",
   "url": "https://datrick.com/llm-as-judge-calibration-code",
