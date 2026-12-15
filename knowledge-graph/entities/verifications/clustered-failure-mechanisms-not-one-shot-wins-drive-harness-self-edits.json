@@ -1,0 +1,78 @@
+{
+ "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1343,
+ "completion_tokens": 2028,
+ "reasoning_tokens": 1696,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 49.6,
+ "completion_tokens_all": 2028,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Self-Harness",
+   "relation": "uses",
+   "target": "verifier-grounded signatures",
+   "verdict": "supported",
+   "reason": "Quote says traces are clustered by verifier-grounded signatures."
+  },
+  {
+   "id": 1,
+   "source": "Self-Harness",
+   "relation": "measured_by",
+   "target": "held-out pass rates",
+   "verdict": "co_mention",
+   "reason": "Self-Harness reports rates for MiniMax, not itself measured by them."
+  },
+  {
+   "id": 2,
+   "source": "MiniMax M2.5",
+   "relation": "measured_by",
+   "target": "held-out pass rates",
+   "verdict": "supported",
+   "reason": "Held-out pass rates are reported for MiniMax M2.5."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "measured_by",
+   "target": "held-out pass rates",
+   "verdict": "supported",
+   "reason": "Held-out pass rates are reported for Qwen3.5-35B-A3B."
+  },
+  {
+   "id": 4,
+   "source": "GLM-5",
+   "relation": "measured_by",
+   "target": "held-out pass rates",
+   "verdict": "supported",
+   "reason": "Held-out pass rates are reported for GLM-5."
+  },
+  {
+   "id": 5,
+   "source": "regret-gating",
+   "relation": "depends_on",
+   "target": "held-out oracle",
+   "verdict": "co_mention",
+   "reason": "Held-out oracle is a post-selection audit, not required for gating."
+  },
+  {
+   "id": 6,
+   "source": "regret-gating",
+   "relation": "measured_by",
+   "target": "tokens per task",
+   "verdict": "supported",
+   "reason": "Quote reports a 54.5% cut in tokens per task."
+  },
+  {
+   "id": 7,
+   "source": "sequential tasks",
+   "relation": "contrasts_with",
+   "target": "scalar pass-rate screen",
+   "verdict": "supported",
+   "reason": "Sequential-task self-editing cannot run one scalar pass-rate screen."
+  }
+ ]
+}

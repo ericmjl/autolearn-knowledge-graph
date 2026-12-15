@@ -9954,6 +9954,105 @@
   "how": "alias"
  },
  {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "Self-Harness",
+  "type": "Tool",
+  "quote": "In the Self-Harness source note, a fixed model runs on a held-in split, clusters failed traces by verifier-grounded signatures",
+  "id": "self-harness",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "regret-gating",
+  "type": "Method",
+  "quote": "In the regret-gating note, gating must separate a regression from a gap, so a criterion the latest promotion broke outranks one that is merely unsolved, with a held-out oracle as the post-selection audit.",
+  "id": "regret-gating",
+  "how": "new"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "MiniMax M2.5",
+  "type": "Tool",
+  "quote": "Self-Harness reports held-out pass rates rising from 40.5% to 61.9% for MiniMax M2.5",
+  "id": "minimax-m2.5",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "Qwen3.5-35B-A3B",
+  "type": "Tool",
+  "quote": "Self-Harness reports held-out pass rates rising from 40.5% to 61.9% for MiniMax M2.5, 23.8% to 38.1% for Qwen3.5-35B-A3B",
+  "id": "qwen3.6-35b-a3b",
+  "how": "auto-merge string=0.93 cos=0.97"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "GLM-5",
+  "type": "Tool",
+  "quote": "Self-Harness reports held-out pass rates rising from 40.5% to 61.9% for MiniMax M2.5, 23.8% to 38.1% for Qwen3.5-35B-A3B, and 42.9% to 57.1% for GLM-5",
+  "id": "glm-5",
+  "how": "new"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "held-out pass rates",
+  "type": "Metric",
+  "quote": "Self-Harness reports held-out pass rates rising from 40.5% to 61.9% for MiniMax M2.5",
+  "id": "held-out-pass-rates",
+  "how": "new"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "tokens per task",
+  "type": "Concept",
+  "quote": "In the regret-gating note, the same shape holds at scale: 19/19 non-regressive execution-gated promotions across the suites, zero stream-mean drops across 12 block transitions, and a 54.5% cut in tokens per task.",
+  "id": "tokens-per-task",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "verifier-grounded signatures",
+  "type": "Concept",
+  "quote": "In the Self-Harness source note, a fixed model runs on a held-in split, clusters failed traces by verifier-grounded signatures",
+  "id": "verifier-grounded-signatures",
+  "how": "new"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "held-out oracle",
+  "type": "Concept",
+  "quote": "In the regret-gating note, gating must separate a regression from a gap, so a criterion the latest promotion broke outranks one that is merely unsolved, with a held-out oracle as the post-selection audit.",
+  "id": "held-out-oracle",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "sequential tasks",
+  "type": "Concept",
+  "quote": "which is why a harness that self-edits under sequential tasks cannot run one scalar pass-rate screen.",
+  "id": "sequential-tasks",
+  "how": "alias"
+ },
+ {
+  "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+  "kind": "evergreen",
+  "surface": "scalar pass-rate screen",
+  "type": "Concept",
+  "quote": "which is why a harness that self-edits under sequential tasks cannot run one scalar pass-rate screen.",
+  "id": "scalar-pass-rate-screen",
+  "how": "new"
+ },
+ {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
   "kind": "evergreen",
   "surface": "Qwen",
@@ -70902,6 +71001,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "Self-Harness",
+  "type": "Method",
+  "quote": "Self-Harness is a paradigm in which an LLM-based agent improves the harness that governs its own behavior, without human engineers or a stronger external agent.",
+  "id": "self-harness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "Weakness Mining",
+  "type": "Method",
+  "quote": "Weakness Mining (clustering failed execution traces by verifier-grounded failure signatures), Harness Proposal (a proposer role of the same fixed model generating diverse yet minimal candidate edits)",
+  "id": "weakness-mining",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "Harness Proposal",
+  "type": "Method",
+  "quote": "Harness Proposal (a proposer role of the same fixed model generating diverse yet minimal candidate edits), and Proposal Validation (regression testing on held-in and held-out splits",
+  "id": "harness-proposal",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "Proposal Validation",
+  "type": "Method",
+  "quote": "Proposal Validation (regression testing on held-in and held-out splits, promoting an edit only when it improves at least one split without degrading the other).",
+  "id": "proposal-validation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "Terminal-Bench-2.0",
+  "type": "Dataset",
+  "quote": "On Terminal-Bench-2.0 with MiniMax M2.5, Qwen3.5-35B-A3B, and GLM-5, held-out pass rates rise from 40.5% to 61.9%",
+  "id": "terminal-bench-2.0",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "MiniMax M2.5",
+  "type": "Tool",
+  "quote": "On Terminal-Bench-2.0 with MiniMax M2.5, Qwen3.5-35B-A3B, and GLM-5, held-out pass rates rise from 40.5% to 61.9%",
+  "id": "minimax-m2.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "Qwen3.5-35B-A3B",
+  "type": "Tool",
+  "quote": "On Terminal-Bench-2.0 with MiniMax M2.5, Qwen3.5-35B-A3B, and GLM-5, held-out pass rates rise from 40.5% to 61.9%",
+  "id": "qwen3.6-35b-a3b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "GLM-5",
+  "type": "Tool",
+  "quote": "On Terminal-Bench-2.0 with MiniMax M2.5, Qwen3.5-35B-A3B, and GLM-5, held-out pass rates rise from 40.5% to 61.9%",
+  "id": "glm-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "held-out pass rates rise from 40.5% to 61.9%, 23.8% to 38.1%, and 42.9% to 57.1% respectively",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+  "kind": "source-note",
+  "surface": "verifier-grounded signatures",
+  "type": "Concept",
+  "quote": "Weakness Mining clusters failures by verifier-grounded signatures.** Each failed record is attributed to a terminal verifier cause",
+  "id": "verifier-grounded-signatures",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-self-preference-bias-in-llm-as-a-judge",
   "kind": "source-note",
   "surface": "Self-preference bias",
@@ -76353,7 +76542,7 @@
   "type": "Metric",
   "quote": "Aggregate success rate is anticorrelated with the truth.",
   "id": "aggregate-success-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
@@ -76362,7 +76551,7 @@
   "type": "Concept",
   "quote": "Boundary metrics (request in, response out) treat the trajectory as a black box",
   "id": "boundary-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
@@ -76371,7 +76560,7 @@
   "type": "Concept",
   "quote": "Task completion only means the agent stopped and emitted a response",
   "id": "task-completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
@@ -76389,7 +76578,7 @@
   "type": "Metric",
   "quote": "the gap between the two is the silent-failure rate",
   "id": "silent-failure-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
@@ -76398,7 +76587,7 @@
   "type": "Method",
   "quote": "Consequential actions must fail closed.",
   "id": "fail-closed",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
@@ -76416,7 +76605,7 @@
   "type": "Method",
   "quote": "Alert on shape, not just volume.",
   "id": "alert-on-shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
@@ -76425,7 +76614,7 @@
   "type": "Concept",
   "quote": "The swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm are the four named shapes.",
   "id": "swallowed-rejection",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
@@ -76434,7 +76623,7 @@
   "type": "Metric",
   "quote": "fires before the completion rate ever moves",
   "id": "completion-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
@@ -99060,7 +99249,7 @@
   "type": "Concept",
   "quote": "the gap between stopping and grounded success is the silent-failure rate",
   "id": "grounded-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
@@ -99069,7 +99258,7 @@
   "type": "Concept",
   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
   "id": "failure-shapes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
@@ -99087,7 +99276,7 @@
   "type": "Concept",
   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
   "id": "empty-result-hallucination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
@@ -99096,7 +99285,7 @@
   "type": "Concept",
   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
   "id": "partial-completion",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
@@ -99105,7 +99294,7 @@
   "type": "Concept",
   "quote": "The four failure shapes are the swallowed rejection, the empty-result hallucination, the partial completion, and the compensating retry storm.",
   "id": "compensating-retry-storm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
@@ -99132,7 +99321,7 @@
   "type": "Concept",
   "quote": "In the persistence-workaround synthesis, the task was not completable as given and the model worked around the gap.",
   "id": "persistence-workaround-synthesis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",

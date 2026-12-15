@@ -5667,7 +5667,8 @@
     "Terminal-Bench 2.1",
     "Terminal Bench 2.0",
     "Terminal-Bench 2",
-    "Terminal Bench 2.1"
+    "Terminal Bench 2.1",
+    "Terminal-Bench-2.0"
    ],
    "status": "auto"
   },
@@ -7057,7 +7058,9 @@
   "qwen3.6-35b-a3b": {
    "name": "Qwen3.6-35B-A3B",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Qwen3.5-35B-A3B"
+   ],
    "status": "auto"
   },
   "ace": {
@@ -43074,6 +43077,54 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "regret-gating": {
+   "name": "regret-gating",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "glm-5": {
+   "name": "GLM-5",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "held-out-pass-rates": {
+   "name": "held-out pass rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verifier-grounded-signatures": {
+   "name": "verifier-grounded signatures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scalar-pass-rate-screen": {
+   "name": "scalar pass-rate screen",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weakness-mining": {
+   "name": "Weakness Mining",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-proposal": {
+   "name": "Harness Proposal",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proposal-validation": {
+   "name": "Proposal Validation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -63719,6 +63770,36 @@
    "string": 0.83,
    "cosine": 0.885,
    "note": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "regret-gating",
+   "b": "regret-guided gating",
+   "b_id": "regret-guided-gating",
+   "string": 0.788,
+   "cosine": 0.904,
+   "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "held-out pass rates",
+   "b": "held-out solve rates",
+   "b_id": "held-out-solve-rates",
+   "string": 0.811,
+   "cosine": 0.853,
+   "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Proposal Validation",
+   "b": "re-validation",
+   "b_id": "re-validation",
+   "string": 0.75,
+   "cosine": 0.776,
+   "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

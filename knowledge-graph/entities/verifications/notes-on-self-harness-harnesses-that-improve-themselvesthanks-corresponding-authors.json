@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1595,
+ "completion_tokens": 915,
+ "reasoning_tokens": 539,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.2,
+ "completion_tokens_all": 915,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Weakness Mining",
+   "relation": "part_of",
+   "target": "Self-Harness",
+   "verdict": "supported",
+   "reason": "Weakness Mining is one of three stages in Self-Harness."
+  },
+  {
+   "id": 1,
+   "source": "Harness Proposal",
+   "relation": "part_of",
+   "target": "Self-Harness",
+   "verdict": "supported",
+   "reason": "Harness Proposal is one of three stages in Self-Harness."
+  },
+  {
+   "id": 2,
+   "source": "Proposal Validation",
+   "relation": "part_of",
+   "target": "Self-Harness",
+   "verdict": "supported",
+   "reason": "Proposal Validation is one of three stages in Self-Harness."
+  },
+  {
+   "id": 3,
+   "source": "MiniMax M2.5",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench-2.0",
+   "verdict": "supported",
+   "reason": "MiniMax M2.5 is listed on Terminal-Bench-2.0 with pass-rate change."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3.5-35B-A3B",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench-2.0",
+   "verdict": "supported",
+   "reason": "Qwen3.5-35B-A3B is listed on Terminal-Bench-2.0 with pass-rate change."
+  },
+  {
+   "id": 5,
+   "source": "GLM-5",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench-2.0",
+   "verdict": "supported",
+   "reason": "GLM-5 is listed on Terminal-Bench-2.0 with pass-rate change."
+  },
+  {
+   "id": 6,
+   "source": "MiniMax M2.5",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "MiniMax M2.5 is reported with held-in pass rates."
+  },
+  {
+   "id": 7,
+   "source": "GLM-5",
+   "relation": "measured_by",
+   "target": "pass rate",
+   "verdict": "supported",
+   "reason": "GLM-5 is reported with held-in pass rates."
+  },
+  {
+   "id": 8,
+   "source": "Weakness Mining",
+   "relation": "uses",
+   "target": "verifier-grounded signatures",
+   "verdict": "supported",
+   "reason": "Weakness Mining clusters failures by verifier-grounded signatures."
+  }
+ ]
+}
