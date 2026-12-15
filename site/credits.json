@@ -328,6 +328,13 @@
   "publication": "Hackernoon",
   "date": "2026-08-24"
  },
+ "agentic-rag-retrieval-as-a-tool-call-2026": {
+  "title": "Agentic RAG: Retrieval as a Tool Call (2026)",
+  "url": "https://khimananda.com/blog/agentic-rag-retrieval-as-a-tool-call-not-a-pipeline-step",
+  "authors": "Khimananda Oli",
+  "publication": "Khimanand_Oli",
+  "date": "2026-10-30"
+ },
  "agentic-verification": {
   "title": "Agentic Verification",
   "url": "https://addyo.substack.com/p/agentic-verification",
