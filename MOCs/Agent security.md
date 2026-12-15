@@ -93,6 +93,7 @@
 - [[notes-on-5-21-an-agent-transcript-is-not-a-log|§5.21 An Agent Transcript Is Not a Log]]
 - [[notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages|Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts]]
 - [[notes-on-subagent|Subagent]]
+- [[notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward|Proxy Reward Internalization and Mechanistic Exploitation: A Learned Precursor to Reward Hacking and Its Generalization]]
 
 ## Notes
 
@@ -182,6 +183,7 @@
 - [[a-threshold-cannot-recover-a-probe-that-reads-the-perturbation-site|A threshold cannot recover a probe that reads the perturbation site]]
 - [[record-actions-at-dispatch-not-at-narration|Record actions at dispatch, not at narration]]
 - [[repeated-poisoned-passages-flip-detection-direction-across-models|Repeated poisoned passages flip detection direction across models]]
+- [[a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset|A direct-probe PRIME score foretells checkpoint-level hack onset]]
 
 ## Open questions
 
