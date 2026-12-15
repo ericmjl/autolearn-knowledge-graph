@@ -12536,7 +12536,9 @@
   "human-review-queue": {
    "name": "human review queue",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Human review queues"
+   ],
    "status": "auto"
   },
   "goodhart-effects": {
@@ -27885,7 +27887,9 @@
   "production-judges": {
    "name": "Production judges",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "production judge"
+   ],
    "status": "auto"
   },
   "layered-filter": {
@@ -29922,7 +29926,9 @@
   "pairwise-comparisons": {
    "name": "pairwise comparisons",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Pairwise comparison"
+   ],
    "status": "auto"
   },
   "launch-checklist": {
@@ -43410,6 +43416,120 @@
   "weighted-vote": {
    "name": "weighted vote",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-gates": {
+   "name": "three gates",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-validation-check": {
+   "name": "one validation check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric-revision": {
+   "name": "rubric revision",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system": {
+   "name": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-commit-gate": {
+   "name": "pre-commit gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-release-gate": {
+   "name": "pre-release gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "few-shot-examples": {
+   "name": "few-shot examples",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p0-failures": {
+   "name": "P0 failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "position-and-style-bias": {
+   "name": "position and style bias",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "same-model-family-judges": {
+   "name": "same-model-family judges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scoring-mode": {
+   "name": "scoring mode",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-json-output": {
+   "name": "structured JSON output",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "point-wise-scoring": {
+   "name": "Point-wise scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dimension-wise-scoring": {
+   "name": "Dimension-wise scoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "asynchronous-online-observation": {
+   "name": "asynchronous online observation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "preference-overlap": {
+   "name": "preference overlap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "user-and-business-goals": {
+   "name": "user and business goals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "quality-signals": {
+   "name": "quality signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sole-objective-function": {
+   "name": "sole objective function",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -64307,6 +64427,116 @@
    "string": 0.85,
    "cosine": 0.897,
    "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "three gates",
+   "b": "three audits",
+   "b_id": "three-audits",
+   "string": 0.762,
+   "cosine": 0.731,
+   "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "one validation check",
+   "b": "contamination check",
+   "b_id": "contamination-check",
+   "string": 0.769,
+   "cosine": 0.741,
+   "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pre-release gate",
+   "b": "Release gate",
+   "b_id": "release-gate",
+   "string": 0.857,
+   "cosine": 0.839,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "few-shot examples",
+   "b": "Few-shot prompting",
+   "b_id": "few-shot-prompting",
+   "string": 0.647,
+   "cosine": 0.879,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position and style bias",
+   "b": "Position bias",
+   "b_id": "position-bias",
+   "string": 0.706,
+   "cosine": 0.898,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "same-model-family judges",
+   "b": "Same-family judge",
+   "b_id": "same-family-judge",
+   "string": 0.85,
+   "cosine": 0.887,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "scoring mode",
+   "b": "Second model",
+   "b_id": "second-model",
+   "string": 0.75,
+   "cosine": 0.596,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "structured JSON output",
+   "b": "structured outputs",
+   "b_id": "structured-outputs",
+   "string": 0.872,
+   "cosine": 0.842,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Point-wise scoring",
+   "b": "holistic pointwise scoring",
+   "b_id": "holistic-pointwise-scoring",
+   "string": 0.773,
+   "cosine": 0.864,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Dimension-wise scoring",
+   "b": "Point-wise scoring",
+   "b_id": "point-wise-scoring",
+   "string": 0.75,
+   "cosine": 0.857,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "quality signals",
+   "b": "quality SLO",
+   "b_id": "quality-slo",
+   "string": 0.8,
+   "cosine": 0.689,
+   "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

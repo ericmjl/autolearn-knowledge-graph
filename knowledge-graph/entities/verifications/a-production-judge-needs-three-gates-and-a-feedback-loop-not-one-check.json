@@ -1,0 +1,54 @@
+{
+ "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1054,
+ "completion_tokens": 1016,
+ "reasoning_tokens": 795,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.8,
+ "completion_tokens_all": 1016,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "production judge",
+   "relation": "depends_on",
+   "target": "three gates",
+   "verdict": "supported",
+   "reason": "Quote says production judge holds release together only when three gates surround it."
+  },
+  {
+   "id": 1,
+   "source": "production judge",
+   "relation": "depends_on",
+   "target": "feedback loop",
+   "verdict": "supported",
+   "reason": "Quote says production judge needs three gates and a feedback loop to hold release."
+  },
+  {
+   "id": 2,
+   "source": "production judge",
+   "relation": "contrasts_with",
+   "target": "one validation check",
+   "verdict": "supported",
+   "reason": "Quote contrasts three gates/feedback loop with \"not one validation check\"."
+  },
+  {
+   "id": 3,
+   "source": "three gates",
+   "relation": "uses",
+   "target": "golden set",
+   "verdict": "supported",
+   "reason": "Quote describes three gates, including a pre-commit gate over a small golden set."
+  },
+  {
+   "id": 4,
+   "source": "human review queue",
+   "relation": "uses",
+   "target": "rubric revision",
+   "verdict": "co_mention",
+   "reason": "Quote says human review queue feeds results into rubric revision, not that it uses it."
+  }
+ ]
+}

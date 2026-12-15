@@ -1,0 +1,116 @@
+{
+ "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1b4cbe39489a6784",
+ "extracted_at": "2026-12-15T10:18:52-05:00",
+ "prompt_tokens": 1422,
+ "completion_tokens": 6325,
+ "reasoning_tokens": 5337,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 194.6,
+ "completion_tokens_all": 6325,
+ "entities": [
+  {
+   "name": "production judge",
+   "type": "Concept",
+   "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check."
+  },
+  {
+   "name": "three gates",
+   "type": "Concept",
+   "quote": "The mechanism is three gates: a pre-commit gate over a small golden set that blocks a merge when a critical sample fails"
+  },
+  {
+   "name": "feedback loop",
+   "type": "Concept",
+   "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check."
+  },
+  {
+   "name": "one validation check",
+   "type": "Concept",
+   "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check."
+  },
+  {
+   "name": "golden set",
+   "type": "Dataset",
+   "quote": "The mechanism is three gates: a pre-commit gate over a small golden set that blocks a merge when a critical sample fails"
+  },
+  {
+   "name": "human review queue",
+   "type": "Concept",
+   "quote": "The feedback channel is the human review queue: low-confidence scores in a band (about 0.75-0.85), high-risk traffic, and cases where multiple judges disagree feed results back into rubric revision and golden dataset growth"
+  },
+  {
+   "name": "rubric revision",
+   "type": "Concept",
+   "quote": "The feedback channel is the human review queue: low-confidence scores in a band (about 0.75-0.85), high-risk traffic, and cases where multiple judges disagree feed results back into rubric revision and golden dataset growth"
+  },
+  {
+   "name": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System",
+   "type": "Paper",
+   "quote": "- [[notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system|LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub]]"
+  },
+  {
+   "name": "LLM Pioneer Hub",
+   "type": "Organization",
+   "quote": "- [[notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system|LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub]]"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production judge",
+   "relation": "depends_on",
+   "target": "three gates",
+   "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production judge holds release together only when three gates surround it."
+  },
+  {
+   "source": "production judge",
+   "relation": "depends_on",
+   "target": "feedback loop",
+   "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says production judge needs three gates and a feedback loop to hold release."
+  },
+  {
+   "source": "production judge",
+   "relation": "contrasts_with",
+   "target": "one validation check",
+   "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts three gates/feedback loop with \"not one validation check\"."
+  },
+  {
+   "source": "three gates",
+   "relation": "uses",
+   "target": "golden set",
+   "quote": "The mechanism is three gates: a pre-commit gate over a small golden set that blocks a merge when a critical sample fails",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes three gates, including a pre-commit gate over a small golden set.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "human review queue",
+   "relation": "uses",
+   "target": "rubric revision",
+   "quote": "The feedback channel is the human review queue: low-confidence scores in a band (about 0.75-0.85), high-risk traffic, and cases where multiple judges disagree feed results back into rubric revision and golden dataset growth",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says human review queue feeds results into rubric revision, not that it uses it."
+  }
+ ]
+}

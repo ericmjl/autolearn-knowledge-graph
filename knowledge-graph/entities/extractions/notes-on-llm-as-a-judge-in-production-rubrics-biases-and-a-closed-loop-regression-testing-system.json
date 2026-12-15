@@ -1,0 +1,268 @@
+{
+ "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "e24032abc13e6961",
+ "extracted_at": "2026-12-15T10:29:09-05:00",
+ "seconds": 805.9,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 12885,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM-as-a-Judge",
+   "type": "Concept",
+   "quote": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System"
+  },
+  {
+   "name": "LLM Pioneer Hub",
+   "type": "Organization",
+   "quote": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub"
+  },
+  {
+   "name": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System",
+   "type": "Paper",
+   "quote": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Concept",
+   "quote": "The source lays out how to deploy an LLM judge in production rather than as a one-off scoring prompt."
+  },
+  {
+   "name": "rubric",
+   "type": "Concept",
+   "quote": "a rubric written as observable conditions"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "a pre-commit gate over a small golden dataset"
+  },
+  {
+   "name": "pre-commit gate",
+   "type": "Concept",
+   "quote": "a pre-commit gate over a small golden dataset"
+  },
+  {
+   "name": "pre-release gate",
+   "type": "Concept",
+   "quote": "a pre-release gate over the full set comparing old and new versions with P0 failures blocked"
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "Human review runs as three queues (low-confidence, high-risk, disagreement)"
+  },
+  {
+   "name": "few-shot examples",
+   "type": "Method",
+   "quote": "feeds results back into rubric revision, few-shot examples, and the golden dataset"
+  },
+  {
+   "name": "P0 failures",
+   "type": "Concept",
+   "quote": "with P0 failures blocked"
+  },
+  {
+   "name": "position and style bias",
+   "type": "Concept",
+   "quote": "Pitfalls named: averages hiding P0 failures, same-model-family judges, overly broad rubrics, position and style bias, and optimizing for a fixed judge score."
+  },
+  {
+   "name": "same-model-family judges",
+   "type": "Concept",
+   "quote": "Pitfalls named: averages hiding P0 failures, same-model-family judges, overly broad rubrics, position and style bias, and optimizing for a fixed judge score."
+  },
+  {
+   "name": "scoring mode",
+   "type": "Method",
+   "quote": "a chosen scoring mode (point-wise, pairwise, or dimension-wise)"
+  },
+  {
+   "name": "structured JSON output",
+   "type": "Concept",
+   "quote": "structured JSON output so results flow into tables, dashboards, gates, and spot-checks"
+  },
+  {
+   "name": "Point-wise scoring",
+   "type": "Method",
+   "quote": "Point-wise scoring suits online monitoring and regression testing"
+  },
+  {
+   "name": "Pairwise comparison",
+   "type": "Method",
+   "quote": "pairwise comparison compares models, prompts, or retrieval strategies and is prone to position bias, mitigated by swapping candidate order"
+  },
+  {
+   "name": "Dimension-wise scoring",
+   "type": "Method",
+   "quote": "dimension-wise scoring evaluates accuracy, relevance, format compliance, and tool call accuracy simultaneously and is more costly."
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "dimension-wise scoring evaluates accuracy, relevance, format compliance, and tool call accuracy simultaneously and is more costly."
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "pairwise comparison compares models, prompts, or retrieval strategies and is prone to position bias, mitigated by swapping candidate order"
+  },
+  {
+   "name": "asynchronous online observation",
+   "type": "Concept",
+   "quote": "Three gates replace one-off evaluation: pre-commit, pre-release, and asynchronous online observation."
+  },
+  {
+   "name": "Human review queues",
+   "type": "Concept",
+   "quote": "Human review queues: low-confidence (0.75-0.85), high-risk, and disagreement cases."
+  },
+  {
+   "name": "preference overlap",
+   "type": "Concept",
+   "quote": "Using the same model or model family introduces preference overlap and is insensitive to certain errors; retain human spot-checking on top."
+  },
+  {
+   "name": "judge score",
+   "type": "Concept",
+   "quote": "Never optimize for a fixed judge score long-term."
+  },
+  {
+   "name": "user and business goals",
+   "type": "Concept",
+   "quote": "rather than align with user and business goals"
+  },
+  {
+   "name": "quality signals",
+   "type": "Concept",
+   "quote": "the judge must be one of several quality signals"
+  },
+  {
+   "name": "sole objective function",
+   "type": "Concept",
+   "quote": "not the sole objective function"
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "the judge must be one of several quality signals"
+  }
+ ],
+ "relations": [
+  {
+   "source": "pre-commit gate",
+   "relation": "evaluated_on",
+   "target": "golden dataset",
+   "quote": "a pre-commit gate over a small golden dataset",
+   "verifier": "supported",
+   "verifier_reason": "Gate is explicitly over a small golden dataset."
+  },
+  {
+   "source": "pre-release gate",
+   "relation": "uses",
+   "target": "P0 failures",
+   "quote": "a pre-release gate over the full set comparing old and new versions with P0 failures blocked",
+   "verifier": "supported",
+   "verifier_reason": "Gate compares versions with P0 failures blocked.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Point-wise scoring",
+   "relation": "contrasts_with",
+   "target": "Pairwise comparison",
+   "quote": "Point-wise scoring suits online monitoring and regression testing; pairwise comparison compares models, prompts, or retrieval strategies",
+   "verifier": "supported",
+   "verifier_reason": "Point-wise and pairwise are set against different uses."
+  },
+  {
+   "source": "Pairwise comparison",
+   "relation": "contrasts_with",
+   "target": "Dimension-wise scoring",
+   "quote": "pairwise comparison compares models, prompts, or retrieval strategies and is prone to position bias, mitigated by swapping candidate order; dimension-wise scoring evaluates accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Pairwise and dimension-wise are presented as alternatives."
+  },
+  {
+   "source": "judge score",
+   "relation": "contrasts_with",
+   "target": "user and business goals",
+   "quote": "A team optimizing for one judge score over a long period learns to game the judge rather than align with user and business goals",
+   "verifier": "supported",
+   "verifier_reason": "Judge score is set against aligning with user/business goals."
+  },
+  {
+   "source": "judge",
+   "relation": "part_of",
+   "target": "quality signals",
+   "quote": "the judge must be one of several quality signals",
+   "verifier": "supported",
+   "verifier_reason": "Judge is one of several quality signals."
+  },
+  {
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "sole objective function",
+   "quote": "the judge must be one of several quality signals, not the sole objective function",
+   "verifier": "supported",
+   "verifier_reason": "Judge is not the sole objective function."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "rubric",
+    "relation": "part_of",
+    "target": "LLM judge",
+    "quote": "A production-ready judge is built in four layers: the inputs it receives (original question, system instructions, candidate answer, reference answer or golden label, evidence chunks, agent tool trajectory, permitted tools, output constraints), a rubric written as observable conditions"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 32,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "human review",
+   "relation": "uses",
+   "target": "few-shot examples",
+   "quote": "Human review runs as three queues (low-confidence, high-risk, disagreement) and feeds results back into rubric revision, few-shot examples, and the golden dataset.",
+   "verifier": "co_mention",
+   "verifier_reason": "Human review feeds results into few-shot examples, not uses them."
+  },
+  {
+   "source": "Dimension-wise scoring",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "dimension-wise scoring evaluates accuracy, relevance, format compliance, and tool call accuracy simultaneously and is more costly.",
+   "verifier": "wrong_direction",
+   "verifier_reason": "Dimension-wise scoring evaluates accuracy, not is measured by it."
+  },
+  {
+   "source": "pre-commit gate",
+   "relation": "contrasts_with",
+   "target": "pre-release gate",
+   "quote": "Three gates replace one-off evaluation: pre-commit, pre-release, and asynchronous online observation.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both gates listed together, no contrast asserted."
+  },
+  {
+   "source": "pre-commit gate",
+   "relation": "contrasts_with",
+   "target": "asynchronous online observation",
+   "quote": "Three gates replace one-off evaluation: pre-commit, pre-release, and asynchronous online observation.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both listed together, no contrast asserted."
+  }
+ ]
+}

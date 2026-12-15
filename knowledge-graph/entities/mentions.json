@@ -2601,6 +2601,87 @@
   "how": "alias"
  },
  {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "production judge",
+  "type": "Concept",
+  "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check.",
+  "id": "production-judges",
+  "how": "alias"
+ },
+ {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "three gates",
+  "type": "Concept",
+  "quote": "The mechanism is three gates: a pre-commit gate over a small golden set that blocks a merge when a critical sample fails",
+  "id": "three-gates",
+  "how": "new"
+ },
+ {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "feedback loop",
+  "type": "Concept",
+  "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check.",
+  "id": "feedback-loop",
+  "how": "alias"
+ },
+ {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "one validation check",
+  "type": "Concept",
+  "quote": "A production judge holds a release together only when three gates and a feedback loop surround it, not one validation check.",
+  "id": "one-validation-check",
+  "how": "new"
+ },
+ {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Dataset",
+  "quote": "The mechanism is three gates: a pre-commit gate over a small golden set that blocks a merge when a critical sample fails",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "human review queue",
+  "type": "Concept",
+  "quote": "The feedback channel is the human review queue: low-confidence scores in a band (about 0.75-0.85), high-risk traffic, and cases where multiple judges disagree feed results back into rubric revision and golden dataset growth",
+  "id": "human-review-queue",
+  "how": "alias"
+ },
+ {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "rubric revision",
+  "type": "Concept",
+  "quote": "The feedback channel is the human review queue: low-confidence scores in a band (about 0.75-0.85), high-risk traffic, and cases where multiple judges disagree feed results back into rubric revision and golden dataset growth",
+  "id": "rubric-revision",
+  "how": "new"
+ },
+ {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System",
+  "type": "Paper",
+  "quote": "- [[notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system|LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub]]",
+  "id": "llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "how": "new"
+ },
+ {
+  "note": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+  "kind": "evergreen",
+  "surface": "LLM Pioneer Hub",
+  "type": "Organization",
+  "quote": "- [[notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system|LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub]]",
+  "id": "llm-pioneer-hub",
+  "how": "alias"
+ },
+ {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
   "kind": "evergreen",
   "surface": "production mirroring flywheel",
@@ -13767,7 +13848,7 @@
   "type": "Concept",
   "quote": "A cross-family judge ensemble makes inter-judge agreement a quality signal",
   "id": "cross-family-judge-ensemble",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
@@ -13776,7 +13857,7 @@
   "type": "Concept",
   "quote": "a same-family ensemble measures intra-family consistency",
   "id": "same-family-ensemble",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
@@ -13812,7 +13893,7 @@
   "type": "Concept",
   "quote": "family bias survives even when the checkpoint differs but the lineage matches",
   "id": "family-bias",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal",
@@ -13830,7 +13911,7 @@
   "type": "Method",
   "quote": "position-swap orderings",
   "id": "position-swap-orderings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
@@ -57834,6 +57915,258 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge",
+  "type": "Concept",
+  "quote": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "LLM Pioneer Hub",
+  "type": "Organization",
+  "quote": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub",
+  "id": "llm-pioneer-hub",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System",
+  "type": "Paper",
+  "quote": "LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub",
+  "id": "llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "LLM judge",
+  "type": "Concept",
+  "quote": "The source lays out how to deploy an LLM judge in production rather than as a one-off scoring prompt.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "rubric",
+  "type": "Concept",
+  "quote": "a rubric written as observable conditions",
+  "id": "rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "a pre-commit gate over a small golden dataset",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "pre-commit gate",
+  "type": "Concept",
+  "quote": "a pre-commit gate over a small golden dataset",
+  "id": "pre-commit-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "pre-release gate",
+  "type": "Concept",
+  "quote": "a pre-release gate over the full set comparing old and new versions with P0 failures blocked",
+  "id": "pre-release-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "human review",
+  "type": "Concept",
+  "quote": "Human review runs as three queues (low-confidence, high-risk, disagreement)",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "few-shot examples",
+  "type": "Method",
+  "quote": "feeds results back into rubric revision, few-shot examples, and the golden dataset",
+  "id": "few-shot-examples",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "P0 failures",
+  "type": "Concept",
+  "quote": "with P0 failures blocked",
+  "id": "p0-failures",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "position and style bias",
+  "type": "Concept",
+  "quote": "Pitfalls named: averages hiding P0 failures, same-model-family judges, overly broad rubrics, position and style bias, and optimizing for a fixed judge score.",
+  "id": "position-and-style-bias",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "same-model-family judges",
+  "type": "Concept",
+  "quote": "Pitfalls named: averages hiding P0 failures, same-model-family judges, overly broad rubrics, position and style bias, and optimizing for a fixed judge score.",
+  "id": "same-model-family-judges",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "scoring mode",
+  "type": "Method",
+  "quote": "a chosen scoring mode (point-wise, pairwise, or dimension-wise)",
+  "id": "scoring-mode",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "structured JSON output",
+  "type": "Concept",
+  "quote": "structured JSON output so results flow into tables, dashboards, gates, and spot-checks",
+  "id": "structured-json-output",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "Point-wise scoring",
+  "type": "Method",
+  "quote": "Point-wise scoring suits online monitoring and regression testing",
+  "id": "point-wise-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "Pairwise comparison",
+  "type": "Method",
+  "quote": "pairwise comparison compares models, prompts, or retrieval strategies and is prone to position bias, mitigated by swapping candidate order",
+  "id": "pairwise-comparisons",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "Dimension-wise scoring",
+  "type": "Method",
+  "quote": "dimension-wise scoring evaluates accuracy, relevance, format compliance, and tool call accuracy simultaneously and is more costly.",
+  "id": "dimension-wise-scoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "dimension-wise scoring evaluates accuracy, relevance, format compliance, and tool call accuracy simultaneously and is more costly.",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "pairwise comparison compares models, prompts, or retrieval strategies and is prone to position bias, mitigated by swapping candidate order",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "asynchronous online observation",
+  "type": "Concept",
+  "quote": "Three gates replace one-off evaluation: pre-commit, pre-release, and asynchronous online observation.",
+  "id": "asynchronous-online-observation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "Human review queues",
+  "type": "Concept",
+  "quote": "Human review queues: low-confidence (0.75-0.85), high-risk, and disagreement cases.",
+  "id": "human-review-queue",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "preference overlap",
+  "type": "Concept",
+  "quote": "Using the same model or model family introduces preference overlap and is insensitive to certain errors; retain human spot-checking on top.",
+  "id": "preference-overlap",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "judge score",
+  "type": "Concept",
+  "quote": "Never optimize for a fixed judge score long-term.",
+  "id": "judge-score",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "user and business goals",
+  "type": "Concept",
+  "quote": "rather than align with user and business goals",
+  "id": "user-and-business-goals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "quality signals",
+  "type": "Concept",
+  "quote": "the judge must be one of several quality signals",
+  "id": "quality-signals",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "sole objective function",
+  "type": "Concept",
+  "quote": "not the sole objective function",
+  "id": "sole-objective-function",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+  "kind": "source-note",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "the judge must be one of several quality signals",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-llm-as-a-judge-is-not-an-oracle-why-self-improving-agents-need-deterministic-guardrails",
   "kind": "source-note",
   "surface": "LLM-as-a-Judge Is Not an Oracle",
@@ -76560,7 +76893,7 @@
   "type": "Paper",
   "quote": "Notes on: The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co",
   "id": "llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family---tianpan.co",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
@@ -76569,7 +76902,7 @@
   "type": "Concept",
   "quote": "an LLM judge ensemble drawn from a single model family reports intra-family consistency, not inter-judge reliability",
   "id": "intra-family-consistency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
@@ -76578,7 +76911,7 @@
   "type": "Concept",
   "quote": "an LLM judge ensemble drawn from a single model family reports intra-family consistency, not inter-judge reliability",
   "id": "inter-judge-reliability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
@@ -76587,7 +76920,7 @@
   "type": "Metric",
   "quote": "the 0.83 inter-judge alpha measures intra-family consistency, not inter-rater reliability.",
   "id": "inter-judge-alpha",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
@@ -76605,7 +76938,7 @@
   "type": "Method",
   "quote": "Cross-family sampling is the anchor, not optional.",
   "id": "cross-family-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
@@ -76614,7 +76947,7 @@
   "type": "Method",
   "quote": "Position-swap discipline composes with cross-family aggregation.",
   "id": "position-swap-discipline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
@@ -76623,7 +76956,7 @@
   "type": "Method",
   "quote": "A written composition policy is the cheapest defensible discipline.",
   "id": "composition-policy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",
@@ -76641,7 +76974,7 @@
   "type": "Method",
   "quote": "weighted vote from per-family calibration against a human gold set",
   "id": "weighted-vote",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co",

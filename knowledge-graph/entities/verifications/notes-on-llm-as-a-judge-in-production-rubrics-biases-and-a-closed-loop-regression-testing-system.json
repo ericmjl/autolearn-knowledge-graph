@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1272,
+ "completion_tokens": 1774,
+ "reasoning_tokens": 1372,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 47.9,
+ "completion_tokens_all": 1774,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "pre-commit gate",
+   "relation": "evaluated_on",
+   "target": "golden dataset",
+   "verdict": "supported",
+   "reason": "Gate is explicitly over a small golden dataset."
+  },
+  {
+   "id": 1,
+   "source": "human review",
+   "relation": "uses",
+   "target": "few-shot examples",
+   "verdict": "co_mention",
+   "reason": "Human review feeds results into few-shot examples, not uses them."
+  },
+  {
+   "id": 2,
+   "source": "pre-release gate",
+   "relation": "uses",
+   "target": "P0 failures",
+   "verdict": "supported",
+   "reason": "Gate compares versions with P0 failures blocked."
+  },
+  {
+   "id": 3,
+   "source": "Dimension-wise scoring",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "wrong_direction",
+   "reason": "Dimension-wise scoring evaluates accuracy, not is measured by it."
+  },
+  {
+   "id": 4,
+   "source": "Point-wise scoring",
+   "relation": "contrasts_with",
+   "target": "Pairwise comparison",
+   "verdict": "supported",
+   "reason": "Point-wise and pairwise are set against different uses."
+  },
+  {
+   "id": 5,
+   "source": "Pairwise comparison",
+   "relation": "contrasts_with",
+   "target": "Dimension-wise scoring",
+   "verdict": "supported",
+   "reason": "Pairwise and dimension-wise are presented as alternatives."
+  },
+  {
+   "id": 6,
+   "source": "pre-commit gate",
+   "relation": "contrasts_with",
+   "target": "pre-release gate",
+   "verdict": "co_mention",
+   "reason": "Both gates listed together, no contrast asserted."
+  },
+  {
+   "id": 7,
+   "source": "pre-commit gate",
+   "relation": "contrasts_with",
+   "target": "asynchronous online observation",
+   "verdict": "co_mention",
+   "reason": "Both listed together, no contrast asserted."
+  },
+  {
+   "id": 8,
+   "source": "judge score",
+   "relation": "contrasts_with",
+   "target": "user and business goals",
+   "verdict": "supported",
+   "reason": "Judge score is set against aligning with user/business goals."
+  },
+  {
+   "id": 9,
+   "source": "judge",
+   "relation": "part_of",
+   "target": "quality signals",
+   "verdict": "supported",
+   "reason": "Judge is one of several quality signals."
+  },
+  {
+   "id": 10,
+   "source": "judge",
+   "relation": "contrasts_with",
+   "target": "sole objective function",
+   "verdict": "supported",
+   "reason": "Judge is not the sole objective function."
+  }
+ ]
+}
