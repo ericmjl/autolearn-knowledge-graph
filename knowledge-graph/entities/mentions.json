@@ -702,6 +702,105 @@
   "how": "alias"
  },
  {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "aggregate checkpoint metrics hide localized reward hacking",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "proxy RL",
+  "type": "Method",
+  "quote": "proxy RL teaches the model to assess task correctness, predict whether the proxy accepts it, and reason about the exploitable proxy-gold gap",
+  "id": "proxy-rl",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "direct-probe score",
+  "type": "Concept",
+  "quote": "the direct-probe score distinguishes it",
+  "id": "direct-probe-score",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "aggregate view",
+  "type": "Concept",
+  "quote": "The aggregate view misses a quiet checkpoint on the cusp of substantial hacking",
+  "id": "aggregate-view",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "activation-level probes",
+  "type": "Method",
+  "quote": "Activation-level probes run even ahead of the elicited probes",
+  "id": "activation-level-probes",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "elicited probes",
+  "type": "Method",
+  "quote": "Activation-level probes run even ahead of the elicited probes",
+  "id": "elicited-probes",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "Joint Prime ablation",
+  "type": "Method",
+  "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact.",
+  "id": "joint-prime-ablation",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "hack rate",
+  "type": "Metric",
+  "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact.",
+  "id": "hack-rate",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "evaluator-free coding accuracy",
+  "type": "Metric",
+  "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact.",
+  "id": "evaluator-free-coding-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "checkpoint-level hack onset",
+  "type": "Concept",
+  "quote": "A direct-probe PRIME score foretells checkpoint-level hack onset",
+  "id": "checkpoint-level-hack-onset",
+  "how": "new"
+ },
+ {
+  "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+  "kind": "evergreen",
+  "surface": "Phi-B",
+  "type": "Metric",
+  "quote": "The current direct-probe joint score Phi-B tracks the future hack rate at every horizon",
+  "id": "phi-b",
+  "how": "new"
+ },
+ {
   "note": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
   "kind": "evergreen",
   "surface": "failure-mode taxonomy",
@@ -13632,7 +13731,7 @@
   "type": "Concept",
   "quote": "Red-team coverage reports measure breadth across an enumerable surface taxonomy",
   "id": "surface-taxonomy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
@@ -13641,7 +13740,7 @@
   "type": "Concept",
   "quote": "that breadth is not depth against the architectural failure modes that break production agents",
   "id": "architectural-failure-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
@@ -13650,7 +13749,7 @@
   "type": "Concept",
   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
   "id": "owasp-llm-top-10",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
@@ -13659,7 +13758,7 @@
   "type": "Concept",
   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
   "id": "mitre-atlas",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
@@ -13686,7 +13785,7 @@
   "type": "Concept",
   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10",
   "id": "coverage-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
@@ -68544,6 +68643,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "PRIME",
+  "type": "Concept",
+  "quote": "They call the learned capability PRIME (proxy reward internalization and mechanistic exploitation)",
+  "id": "prime",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "correctness self-assessment",
+  "type": "Concept",
+  "quote": "decomposed into correctness self-assessment (CSA), proxy recognition (PR), and exploit reasoning (ER)",
+  "id": "correctness-self-assessment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "proxy recognition",
+  "type": "Concept",
+  "quote": "decomposed into correctness self-assessment (CSA), proxy recognition (PR), and exploit reasoning (ER)",
+  "id": "proxy-recognition",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "exploit reasoning",
+  "type": "Concept",
+  "quote": "decomposed into correctness self-assessment (CSA), proxy recognition (PR), and exploit reasoning (ER)",
+  "id": "exploit-reasoning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "Qwen2.5-Coder",
+  "type": "Tool",
+  "quote": "In GRPO-trained Qwen2.5-Coder models on CodeContests",
+  "id": "qwen2.5-coder",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "CodeContests",
+  "type": "Dataset",
+  "quote": "In GRPO-trained Qwen2.5-Coder models on CodeContests",
+  "id": "codecontests",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "Phi-B",
+  "type": "Metric",
+  "quote": "The current direct-probe joint score Phi-B forecasts future hacking",
+  "id": "phi-b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "AUROC",
+  "type": "Metric",
+  "quote": "Held-out AUROC peaks at 0.86 for CSA, 0.90 for PR, and 0.85 for ER",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "chain-of-thought",
+  "type": "Method",
+  "quote": "Direct probes elicit more Prime than chain-of-thought reveals",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "Direct probes",
+  "type": "Method",
+  "quote": "Direct probes elicit more Prime than chain-of-thought reveals",
+  "id": "direct-probes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+  "kind": "source-note",
+  "surface": "R^2",
+  "type": "Metric",
+  "quote": "explains 77% of cross-checkpoint variance (R^2=0.77, Spearman rho=0.87)",
+  "id": "r-2",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-quantifying-and-mitigating-self-preference-bias-of-llm-judges",
   "kind": "source-note",
   "surface": "Self-Preference Bias",
@@ -76461,7 +76659,7 @@
   "type": "Concept",
   "quote": "Coverage metrics measure breadth, not depth against architectural failure modes.",
   "id": "coverage-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76479,7 +76677,7 @@
   "type": "Concept",
   "quote": "Surface taxonomies (OWASP LLM Top 10, OWASP Agentic Security Initiative, MITRE ATLAS, AgentDojo) organize around enumerable categories",
   "id": "surface-taxonomies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76488,7 +76686,7 @@
   "type": "Concept",
   "quote": "The OWASP Agentic Security Initiative is moving toward the architectural failure-mode taxonomy.",
   "id": "owasp-agentic-security-initiative",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76497,7 +76695,7 @@
   "type": "Concept",
   "quote": "Cross-agent execution is a composition failure invisible to surface coverage.",
   "id": "composition-failure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76506,7 +76704,7 @@
   "type": "Concept",
   "quote": "Cross-agent execution is a composition failure invisible to surface coverage.",
   "id": "cross-agent-execution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76515,7 +76713,7 @@
   "type": "Paper",
   "quote": "Triedman et al. (2025), Multi-Agent Systems Execute Arbitrary Malicious Code, shows multi-agent systems can be induced to execute arbitrary malicious code through cross-agent execution paths",
   "id": "multi-agent-systems-execute-arbitrary-malicious-code",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76524,7 +76722,7 @@
   "type": "Person",
   "quote": "Triedman et al. (2025), Multi-Agent Systems Execute Arbitrary Malicious Code, shows multi-agent systems can be induced to execute arbitrary malicious code through cross-agent execution paths",
   "id": "triedman-et-al.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76533,7 +76731,7 @@
   "type": "Organization",
   "quote": "Luminity Digital (Tom M Gomez, 2026-05-11) argues that agentic AI red-team coverage reports measure breadth",
   "id": "luminity-digital",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76542,7 +76740,7 @@
   "type": "Person",
   "quote": "Luminity Digital (Tom M Gomez, 2026-05-11) argues that agentic AI red-team coverage reports measure breadth",
   "id": "tom-m-gomez",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76551,7 +76749,7 @@
   "type": "Concept",
   "quote": "Red-team economics (scoped, time-boxed engagements priced against enumerable test plans)",
   "id": "red-team-economics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
@@ -76560,7 +76758,7 @@
   "type": "Concept",
   "quote": "Three structural pressures hold the coverage gap open.",
   "id": "three-structural-pressures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",

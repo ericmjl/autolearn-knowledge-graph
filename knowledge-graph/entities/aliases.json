@@ -43690,6 +43690,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "proxy-rl": {
+   "name": "proxy RL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-probe-score": {
+   "name": "direct-probe score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-view": {
+   "name": "aggregate view",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "activation-level-probes": {
+   "name": "activation-level probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "elicited-probes": {
+   "name": "elicited probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "joint-prime-ablation": {
+   "name": "Joint Prime ablation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hack-rate": {
+   "name": "hack rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluator-free-coding-accuracy": {
+   "name": "evaluator-free coding accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "checkpoint-level-hack-onset": {
+   "name": "checkpoint-level hack onset",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "phi-b": {
+   "name": "Phi-B",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prime": {
+   "name": "PRIME",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "correctness-self-assessment": {
+   "name": "correctness self-assessment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "proxy-recognition": {
+   "name": "proxy recognition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exploit-reasoning": {
+   "name": "exploit reasoning",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "codecontests": {
+   "name": "CodeContests",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "direct-probes": {
+   "name": "Direct probes",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -64755,6 +64851,116 @@
    "string": 0.765,
    "cosine": 0.823,
    "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "proxy RL",
+   "b": "proxy",
+   "b_id": "proxy",
+   "string": 0.769,
+   "cosine": 0.817,
+   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "direct-probe score",
+   "b": "indirect probes",
+   "b_id": "indirect-probes",
+   "string": 0.75,
+   "cosine": 0.796,
+   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "aggregate view",
+   "b": "aggregate scores",
+   "b_id": "aggregate-scores",
+   "string": 0.759,
+   "cosine": 0.877,
+   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "activation-level probes",
+   "b": "activation probes",
+   "b_id": "activation-probes",
+   "string": 0.842,
+   "cosine": 0.92,
+   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evaluator-free coding accuracy",
+   "b": "evaluator accuracy",
+   "b_id": "evaluator-accuracy",
+   "string": 0.75,
+   "cosine": 0.846,
+   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Phi-B",
+   "b": "phi",
+   "b_id": "phi",
+   "string": 0.75,
+   "cosine": 0.846,
+   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "PRIME",
+   "b": "PRISM",
+   "b_id": "prism",
+   "string": 0.8,
+   "cosine": 0.725,
+   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "correctness self-assessment",
+   "b": "self-assessment",
+   "b_id": "self-assessment",
+   "string": 0.714,
+   "cosine": 0.869,
+   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "exploit reasoning",
+   "b": "explicit rankings",
+   "b_id": "explicit-rankings",
+   "string": 0.788,
+   "cosine": 0.557,
+   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CodeContests",
+   "b": "Code Contest",
+   "b_id": "code-contest",
+   "string": 0.957,
+   "cosine": 0.78,
+   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Direct probes",
+   "b": "indirect probes",
+   "b_id": "indirect-probes",
+   "string": 0.923,
+   "cosine": 0.872,
+   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

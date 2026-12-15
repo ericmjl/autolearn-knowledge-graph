@@ -1,0 +1,38 @@
+{
+ "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 942,
+ "completion_tokens": 596,
+ "reasoning_tokens": 477,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.6,
+ "completion_tokens_all": 596,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "direct-probe score",
+   "relation": "improves_on",
+   "target": "aggregate view",
+   "verdict": "supported",
+   "reason": "Direct-probe score distinguishes what aggregate view misses."
+  },
+  {
+   "id": 1,
+   "source": "activation-level probes",
+   "relation": "improves_on",
+   "target": "elicited probes",
+   "verdict": "supported",
+   "reason": "Activation-level probes run ahead of elicited probes."
+  },
+  {
+   "id": 2,
+   "source": "Joint Prime ablation",
+   "relation": "measured_by",
+   "target": "hack rate",
+   "verdict": "supported",
+   "reason": "Ablation is reported by reduction in hack rate."
+  }
+ ]
+}

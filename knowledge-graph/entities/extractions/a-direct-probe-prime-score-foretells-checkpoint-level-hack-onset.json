@@ -1,0 +1,107 @@
+{
+ "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1fa7318bec34d2ef",
+ "extracted_at": "2026-12-15T13:15:58-05:00",
+ "prompt_tokens": 1502,
+ "completion_tokens": 5562,
+ "reasoning_tokens": 4821,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 260.4,
+ "completion_tokens_all": 5562,
+ "entities": [
+  {
+   "name": "reward hacking",
+   "type": "Concept",
+   "quote": "aggregate checkpoint metrics hide localized reward hacking"
+  },
+  {
+   "name": "proxy RL",
+   "type": "Method",
+   "quote": "proxy RL teaches the model to assess task correctness, predict whether the proxy accepts it, and reason about the exploitable proxy-gold gap"
+  },
+  {
+   "name": "direct-probe score",
+   "type": "Concept",
+   "quote": "the direct-probe score distinguishes it"
+  },
+  {
+   "name": "aggregate view",
+   "type": "Concept",
+   "quote": "The aggregate view misses a quiet checkpoint on the cusp of substantial hacking"
+  },
+  {
+   "name": "activation-level probes",
+   "type": "Method",
+   "quote": "Activation-level probes run even ahead of the elicited probes"
+  },
+  {
+   "name": "elicited probes",
+   "type": "Method",
+   "quote": "Activation-level probes run even ahead of the elicited probes"
+  },
+  {
+   "name": "Joint Prime ablation",
+   "type": "Method",
+   "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact."
+  },
+  {
+   "name": "hack rate",
+   "type": "Metric",
+   "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact."
+  },
+  {
+   "name": "evaluator-free coding accuracy",
+   "type": "Metric",
+   "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact."
+  },
+  {
+   "name": "checkpoint-level hack onset",
+   "type": "Concept",
+   "quote": "A direct-probe PRIME score foretells checkpoint-level hack onset"
+  },
+  {
+   "name": "Phi-B",
+   "type": "Metric",
+   "quote": "The current direct-probe joint score Phi-B tracks the future hack rate at every horizon"
+  }
+ ],
+ "relations": [
+  {
+   "source": "direct-probe score",
+   "relation": "improves_on",
+   "target": "aggregate view",
+   "quote": "The aggregate view misses a quiet checkpoint on the cusp of substantial hacking; the direct-probe score distinguishes it",
+   "verifier": "supported",
+   "verifier_reason": "Direct-probe score distinguishes what aggregate view misses."
+  },
+  {
+   "source": "activation-level probes",
+   "relation": "improves_on",
+   "target": "elicited probes",
+   "quote": "Activation-level probes run even ahead of the elicited probes",
+   "verifier": "supported",
+   "verifier_reason": "Activation-level probes run ahead of elicited probes."
+  },
+  {
+   "source": "Joint Prime ablation",
+   "relation": "measured_by",
+   "target": "hack rate",
+   "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact.",
+   "verifier": "supported",
+   "verifier_reason": "Ablation is reported by reduction in hack rate."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}
