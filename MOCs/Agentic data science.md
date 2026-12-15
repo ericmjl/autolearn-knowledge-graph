@@ -19,6 +19,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation|WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation]]
 - [[notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic|Beyond Surface-Level Similarity: Hierarchical Contamination Detection for Synthetic Training Data in Foundation Models]]
 - [[notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent|Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations]]
+- [[notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse|Golden dataset evaluation: build and maintain LLM test sets - Langfuse]]
 
 ## Notes
 

@@ -239,6 +239,7 @@
 - [[notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy|pass@k and pass^k – AI Evals Tutorial | AI Evals Academy]]
 - [[notes-on-slsa-artifact-provenance-acceptance-matrix-2026|SLSA Artifact Provenance Acceptance Matrix (2026)]]
 - [[notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages|Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts]]
+- [[notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse|Golden dataset evaluation: build and maintain LLM test sets - Langfuse]]
 
 ## Notes
 
@@ -499,6 +500,7 @@
 - [[one-shared-pool-of-samples-per-case-estimates-pass-k-and-pass-k|One shared pool of samples per case estimates pass@k and pass^k]]
 - [[provenance-attestation-proves-origin-not-that-the-build-is-safe|Provenance attestation proves origin, not that the build is safe]]
 - [[deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable|Deterministic replay of stored traces keeps unstructured dialogue auditable]]
+- [[golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals|Golden-set drift shows up as divergence between experiment scores and production signals]]
 
 ## Open questions
 

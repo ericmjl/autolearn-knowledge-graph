@@ -30001,6 +30001,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones.md"
+    },
+    {
+      "id": "raw-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+      "type": "RawArticle",
+      "label": "Golden dataset evaluation: build and maintain LLM test sets - Langfuse",
+      "title": "Golden dataset evaluation: build and maintain LLM test sets - Langfuse",
+      "url": "https://langfuse.com/resources/engineering/golden-dataset-evaluation",
+      "hash_sha256": "e53be2c96fa65083",
+      "fetched_at": "2026-12-15T00:01:47Z",
+      "fetch_status": "ok",
+      "domain": "langfuse.com",
+      "path": "raw/golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse.md",
+      "created_at": "2026-12-15T00:14:53Z"
+    },
+    {
+      "id": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+      "type": "SourceNote",
+      "label": "Notes on: Golden dataset evaluation: build and maintain LLM test sets - Langfuse",
+      "title": "Notes on: Golden dataset evaluation: build and maintain LLM test sets - Langfuse",
+      "raw": "golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+      "url": "https://langfuse.com/resources/engineering/golden-dataset-evaluation",
+      "created_at": "2026-12-15T00:02:30Z",
+      "updated_at": "2026-12-15T00:02:30Z",
+      "path": "source-notes/notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse.md"
+    },
+    {
+      "id": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+      "type": "EvergreenNote",
+      "label": "Golden-set drift shows up as divergence between experiment scores and production signals",
+      "title": "Golden-set drift shows up as divergence between experiment scores and production signals",
+      "slug": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+      "inputs": [
+        "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+        "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+      ],
+      "provenance_urls": [
+        "https://langfuse.com/resources/engineering/golden-dataset-evaluation",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/introducing-evaluation-engine.html",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://galileo.ai/blog/multi-agent-ai-system-failure-recovery",
+        "https://en.wikipedia.org/wiki/Test",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.composo.ai/post/eval-drift/"
+      ],
+      "created_at": "2026-12-15T00:11:37Z",
+      "updated_at": "2026-12-15T00:11:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals.md"
     }
   ],
   "edges": [
@@ -45295,6 +45347,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "target": "agent-trajectories",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+      "target": "intermediate-reasoning-steps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -46278,6 +46344,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt",
       "target": "raw-github-paradime-io-dbt-llm-evals-the-warehouse-native-llm-evaluation-package-for-dbt"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+      "target": "raw-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse"
     },
     {
       "type": "SUMMARIZES",
@@ -51081,6 +51152,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+      "target": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+      "target": "small-tuned-evaluators-carry-the-per-call-layer-tolerance-is-a-recall-number"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
       "target": "notes-on-building-a-golden-eval-dataset-from-production-traffic"
     },
@@ -55319,15 +55400,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
-      "target": "agent-trajectories",
+      "source": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
-      "target": "intermediate-reasoning-steps",
+      "source": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+      "target": "prompt-injection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
