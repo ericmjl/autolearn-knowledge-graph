@@ -30437,6 +30437,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator.md"
+    },
+    {
+      "id": "raw-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+      "type": "RawArticle",
+      "label": "Kappa thresholds for LLM judges, and who published each one | LatentEval",
+      "title": "Kappa thresholds for LLM judges, and who published each one | LatentEval",
+      "url": "https://latenteval.ai/research/kappa-thresholds-for-llm-judges",
+      "hash_sha256": "1bf06ed69ce4d365",
+      "fetched_at": "2026-12-15T08:02:25Z",
+      "fetch_status": "ok",
+      "domain": "latenteval.ai",
+      "path": "raw/kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval.md",
+      "created_at": "2026-12-15T08:13:36Z"
+    },
+    {
+      "id": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+      "type": "SourceNote",
+      "label": "Notes on: Kappa thresholds for LLM judges, and who published each one | LatentEval",
+      "title": "Notes on: Kappa thresholds for LLM judges, and who published each one | LatentEval",
+      "raw": "kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+      "url": "https://latenteval.ai/research/kappa-thresholds-for-llm-judges",
+      "created_at": "2026-12-15T08:03:10Z",
+      "updated_at": "2026-12-15T08:03:10Z",
+      "path": "source-notes/notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval.md"
+    },
+    {
+      "id": "kappa-pass-lines-are-conventions-not-standards",
+      "type": "EvergreenNote",
+      "label": "Kappa pass lines are conventions, not standards",
+      "title": "Kappa pass lines are conventions, not standards",
+      "slug": "kappa-pass-lines-are-conventions-not-standards",
+      "inputs": [
+        "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+        "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number"
+      ],
+      "provenance_urls": [
+        "https://latenteval.ai/research/kappa-thresholds-for-llm-judges",
+        "https://dev.to/maya_andersson_dev/calibration-set-size-for-llm-as-judge-when-50-traces-is-enough-and-when-200-is-mandatory-d1d",
+        "https://www.tekstream.com/blog/llm-as-a-judge-calibration-ai-quality/",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/"
+      ],
+      "created_at": "2026-12-15T08:10:02Z",
+      "updated_at": "2026-12-15T08:10:02Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/kappa-pass-lines-are-conventions-not-standards.md"
     }
   ],
   "edges": [
@@ -45969,6 +46020,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "benchmark-scores",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "evaluation-runs",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+      "target": "optimization-pressure",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+      "target": "optimization-pressure",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47262,6 +47355,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math",
       "target": "raw-judgement-tasks-is-where-humans-have-the-edge-don-t-overgeneralize-from-progress-in-math"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval",
+      "target": "raw-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval"
     },
     {
       "type": "SUMMARIZES",
@@ -52751,6 +52849,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "kappa-pass-lines-are-conventions-not-standards",
+      "target": "notes-on-kappa-thresholds-for-llm-judges-and-who-published-each-one-latenteval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "kappa-pass-lines-are-conventions-not-standards",
+      "target": "judge-calibration-sets-must-be-sized-by-the-rarest-class-not-a-round-number"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
       "target": "notes-on-latent-reasoning-the-trace-you-stop-getting"
     },
@@ -56115,48 +56223,6 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
-      "target": "benchmark-scores",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
-      "target": "evaluation-runs",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
-      "target": "optimization-pressure",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
-      "target": "prompt-injection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
-      "target": "optimization-pressure",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
     }
   ]
 }
