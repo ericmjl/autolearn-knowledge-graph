@@ -30340,6 +30340,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/subagent-reports-are-graded-against-the-child-log-directory-log.md"
+    },
+    {
+      "id": "raw-we-are-changing-our-developer-productivity-experiment-design",
+      "type": "RawArticle",
+      "label": "We are Changing our Developer Productivity Experiment Design",
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "hash_sha256": "73ea08479339e9e3",
+      "fetched_at": "2026-12-15T06:01:55Z",
+      "fetch_status": "ok",
+      "domain": "metr.org",
+      "path": "raw/we-are-changing-our-developer-productivity-experiment-design.md",
+      "created_at": "2026-12-15T06:15:50Z"
+    },
+    {
+      "id": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+      "type": "SourceNote",
+      "label": "Notes on: We are Changing our Developer Productivity Experiment Design",
+      "title": "Notes on: We are Changing our Developer Productivity Experiment Design",
+      "raw": "we-are-changing-our-developer-productivity-experiment-design",
+      "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+      "created_at": "2026-12-15T06:02:48Z",
+      "updated_at": "2026-12-15T06:02:48Z",
+      "path": "source-notes/notes-on-we-are-changing-our-developer-productivity-experiment-design.md"
+    },
+    {
+      "id": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+      "type": "EvergreenNote",
+      "label": "Fixed tasks, observational data, and tighter experiments carry the honest productivity signal",
+      "title": "Fixed tasks, observational data, and tighter experiments carry the honest productivity signal",
+      "slug": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+      "inputs": [
+        "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+        "randomized-slowdowns-failed-to-replicate-observational-gains-took-over"
+      ],
+      "provenance_urls": [
+        "https://metr.org/blog/2026-02-24-uplift-update/",
+        "https://metaroles.ai/posts/coding-agents-developer-productivity",
+        "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+        "https://www.anthropic.com/research/AI-assistance-coding-skills",
+        "https://larsfaye.com/articles/agentic-coding-is-a-trap",
+        "https://x.com/karpathy/status/2015883857489522876",
+        "https://metr.org/blog/2026-05-11-ai-usage-survey/"
+      ],
+      "created_at": "2026-12-15T06:12:14Z",
+      "updated_at": "2026-12-15T06:12:14Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity.md"
     }
   ],
   "edges": [
@@ -45830,6 +45880,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-subagent",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-subagent",
+      "target": "tool-descriptions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-reports-are-graded-against-the-child-log-directory-log",
+      "target": "fresh-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "subagent-reports-are-graded-against-the-child-log-directory-log",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -48258,6 +48336,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-warm-sandbox-pool-openhands-docs",
       "target": "raw-warm-sandbox-pool-openhands-docs"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+      "target": "raw-we-are-changing-our-developer-productivity-experiment-design"
     },
     {
       "type": "SUMMARIZES",
@@ -51385,6 +51468,16 @@
       "target": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes",
       "why": "A builds on B by adding first-mistake localization and verifier-based gating beyond pass^k/end-state scoring.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+      "target": "notes-on-we-are-changing-our-developer-productivity-experiment-design"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+      "target": "randomized-slowdowns-failed-to-replicate-observational-gains-took-over"
     },
     {
       "type": "SYNTHESIZES",
@@ -55949,29 +56042,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-subagent",
-      "target": "fresh-context",
+      "source": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-subagent",
-      "target": "tool-descriptions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "subagent-reports-are-graded-against-the-child-log-directory-log",
-      "target": "fresh-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "subagent-reports-are-graded-against-the-child-log-directory-log",
-      "target": "tool-calls",
+      "source": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
