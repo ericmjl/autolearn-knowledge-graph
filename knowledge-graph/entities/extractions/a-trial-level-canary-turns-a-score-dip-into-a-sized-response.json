@@ -1,0 +1,124 @@
+{
+ "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "aa6a8a5c89ba49e1",
+ "extracted_at": "2026-12-15T07:26:42-05:00",
+ "prompt_tokens": 1502,
+ "completion_tokens": 4297,
+ "reasoning_tokens": 3495,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 388.5,
+ "completion_tokens_all": 16297,
+ "entities": [
+  {
+   "name": "trial-level canary",
+   "type": "Concept",
+   "quote": "A trial-level canary turns a score dip into a sized response"
+  },
+  {
+   "name": "score dip",
+   "type": "Concept",
+   "quote": "A score dip is only a signal to act when the record keeps results for each item and each trial"
+  },
+  {
+   "name": "per-trial machinery",
+   "type": "Concept",
+   "quote": "The per-trial machinery comes from the grader note: unreliable cases get three samples with a majority decision"
+  },
+  {
+   "name": "majority decision",
+   "type": "Method",
+   "quote": "unreliable cases get three samples with a majority decision"
+  },
+  {
+   "name": "majority rule",
+   "type": "Method",
+   "quote": "the trial count and the majority rule serve the declared boundary rather than the other way around"
+  },
+  {
+   "name": "boundary",
+   "type": "Concept",
+   "quote": "Declare the boundary before the first run"
+  },
+  {
+   "name": "sequential inference method",
+   "type": "Method",
+   "quote": "or uses a sequential inference method"
+  },
+  {
+   "name": "repeated fixed-sample checks",
+   "type": "Method",
+   "quote": "repeated fixed-sample checks stopped at a threshold break the advertised false-positive guarantee"
+  },
+  {
+   "name": "false-positive guarantee",
+   "type": "Concept",
+   "quote": "repeated fixed-sample checks stopped at a threshold break the advertised false-positive guarantee"
+  },
+  {
+   "name": "NIST",
+   "type": "Organization",
+   "quote": "NIST's 22 models, 198 items, and 8 trials are treated as details of one study"
+  },
+  {
+   "name": "frozen set",
+   "type": "Concept",
+   "quote": "more trials characterize variability on the frozen set"
+  },
+  {
+   "name": "defined response",
+   "type": "Concept",
+   "quote": "threshold crossing starts a defined response, investigate, reproduce, and contain"
+  }
+ ],
+ "relations": [
+  {
+   "source": "trial-level canary",
+   "relation": "uses",
+   "target": "score dip",
+   "quote": "A trial-level canary turns a score dip into a sized response",
+   "verifier": "supported",
+   "verifier_reason": "Quote says canary turns a score dip into a sized response.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "per-trial machinery",
+   "relation": "uses",
+   "target": "majority decision",
+   "quote": "The per-trial machinery comes from the grader note: unreliable cases get three samples with a majority decision",
+   "verifier": "supported",
+   "verifier_reason": "Per-trial machinery is described as three samples with a majority decision.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "majority rule",
+   "relation": "depends_on",
+   "target": "boundary",
+   "quote": "the trial count and the majority rule serve the declared boundary rather than the other way around",
+   "verifier": "supported",
+   "verifier_reason": "Quote says majority rule serves the declared boundary, not vice versa."
+  },
+  {
+   "source": "sequential inference method",
+   "relation": "improves_on",
+   "target": "repeated fixed-sample checks",
+   "quote": "repeated fixed-sample checks stopped at a threshold break the advertised false-positive guarantee, so the analysis predefines the sample size and time of analysis or uses a sequential inference method",
+   "verifier": "supported",
+   "verifier_reason": "Repeated fixed-sample checks break the guarantee; sequential inference is the alternative."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

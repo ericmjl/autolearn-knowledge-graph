@@ -43204,6 +43204,114 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "trial-level-canary": {
+   "name": "trial-level canary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "score-dip": {
+   "name": "score dip",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-trial-machinery": {
+   "name": "per-trial machinery",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "majority-decision": {
+   "name": "majority decision",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "majority-rule": {
+   "name": "majority rule",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sequential-inference-method": {
+   "name": "sequential inference method",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "repeated-fixed-sample-checks": {
+   "name": "repeated fixed-sample checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "false-positive-guarantee": {
+   "name": "false-positive guarantee",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "defined-response": {
+   "name": "defined response",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-canary": {
+   "name": "eval canary",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "repeated-trials": {
+   "name": "repeated trials",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "item-level-results": {
+   "name": "item-level results",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "defined-target": {
+   "name": "defined target",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-average": {
+   "name": "single average",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nist-ai-800-3": {
+   "name": "NIST AI 800-3",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-sample-results": {
+   "name": "fixed-sample results",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threshold-crossing": {
+   "name": "threshold crossing",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "target-definition": {
+   "name": "target definition",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -63959,6 +64067,96 @@
    "string": 0.741,
    "cosine": 0.877,
    "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "majority decision",
+   "b": "majority condition",
+   "b_id": "majority-condition",
+   "string": 0.8,
+   "cosine": 0.835,
+   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "majority rule",
+   "b": "Majority Vote",
+   "b_id": "majority-vote",
+   "string": 0.769,
+   "cosine": 0.875,
+   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sequential inference method",
+   "b": "Sequential Refinement",
+   "b_id": "sequential-refinement",
+   "string": 0.78,
+   "cosine": 0.731,
+   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "false-positive guarantee",
+   "b": "false-positive budgets",
+   "b_id": "false-positive-budgets",
+   "string": 0.756,
+   "cosine": 0.782,
+   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "defined response",
+   "b": "single responses",
+   "b_id": "single-responses",
+   "string": 0.774,
+   "cosine": 0.778,
+   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "repeated trials",
+   "b": "Repeated paired trials",
+   "b_id": "repeated-paired-trials",
+   "string": 0.8,
+   "cosine": 0.891,
+   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single average",
+   "b": "single-pass RAG",
+   "b_id": "single-pass-rag",
+   "string": 0.759,
+   "cosine": 0.621,
+   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "threshold crossing",
+   "b": "threshold tuning",
+   "b_id": "threshold-tuning",
+   "string": 0.765,
+   "cosine": 0.757,
+   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "target definition",
+   "b": "Tool definitions",
+   "b_id": "tool-definitions",
+   "string": 0.75,
+   "cosine": 0.739,
+   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

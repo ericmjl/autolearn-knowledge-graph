@@ -2607,7 +2607,7 @@
   "type": "Concept",
   "quote": "A production mirroring flywheel",
   "id": "production-mirroring-flywheel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2616,7 +2616,7 @@
   "type": "Concept",
   "quote": "not a bigger benchmark",
   "id": "bigger-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2625,7 +2625,7 @@
   "type": "Concept",
   "quote": "closes the demo-to-production gap",
   "id": "demo-to-production-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2634,7 +2634,7 @@
   "type": "Organization",
   "quote": "Shopify's Flow agent",
   "id": "shopify",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2643,7 +2643,7 @@
   "type": "Tool",
   "quote": "Shopify's Flow agent passed",
   "id": "flow-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2661,7 +2661,7 @@
   "type": "Dataset",
   "quote": "passed a hand-crafted 300-example benchmark",
   "id": "300-example-benchmark",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2670,7 +2670,7 @@
   "type": "Tool",
   "quote": "retrained weekly on H200 GPUs with caching",
   "id": "h200-gpus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2679,7 +2679,7 @@
   "type": "Concept",
   "quote": "The evaluation gate comes from the sampled judges evergreen",
   "id": "evaluation-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2688,7 +2688,7 @@
   "type": "Metric",
   "quote": "human-label calibration above roughly 0.80",
   "id": "human-label-calibration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
@@ -2706,7 +2706,7 @@
   "type": "Concept",
   "quote": "it refreshes from confirmed production failures",
   "id": "confirmed-production-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
@@ -3688,6 +3688,114 @@
   "quote": "while uniform-mean aggregation drops 16.8pp under distributed corruption",
   "id": "uniform-mean-aggregation",
   "how": "alias"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "trial-level canary",
+  "type": "Concept",
+  "quote": "A trial-level canary turns a score dip into a sized response",
+  "id": "trial-level-canary",
+  "how": "new"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "score dip",
+  "type": "Concept",
+  "quote": "A score dip is only a signal to act when the record keeps results for each item and each trial",
+  "id": "score-dip",
+  "how": "new"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "per-trial machinery",
+  "type": "Concept",
+  "quote": "The per-trial machinery comes from the grader note: unreliable cases get three samples with a majority decision",
+  "id": "per-trial-machinery",
+  "how": "new"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "majority decision",
+  "type": "Method",
+  "quote": "unreliable cases get three samples with a majority decision",
+  "id": "majority-decision",
+  "how": "new"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "majority rule",
+  "type": "Method",
+  "quote": "the trial count and the majority rule serve the declared boundary rather than the other way around",
+  "id": "majority-rule",
+  "how": "new"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "boundary",
+  "type": "Concept",
+  "quote": "Declare the boundary before the first run",
+  "id": "boundary",
+  "how": "alias"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "sequential inference method",
+  "type": "Method",
+  "quote": "or uses a sequential inference method",
+  "id": "sequential-inference-method",
+  "how": "new"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "repeated fixed-sample checks",
+  "type": "Method",
+  "quote": "repeated fixed-sample checks stopped at a threshold break the advertised false-positive guarantee",
+  "id": "repeated-fixed-sample-checks",
+  "how": "new"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "false-positive guarantee",
+  "type": "Concept",
+  "quote": "repeated fixed-sample checks stopped at a threshold break the advertised false-positive guarantee",
+  "id": "false-positive-guarantee",
+  "how": "new"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "NIST",
+  "type": "Organization",
+  "quote": "NIST's 22 models, 198 items, and 8 trials are treated as details of one study",
+  "id": "nist",
+  "how": "alias"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "frozen set",
+  "type": "Concept",
+  "quote": "more trials characterize variability on the frozen set",
+  "id": "frozen-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+  "kind": "evergreen",
+  "surface": "defined response",
+  "type": "Concept",
+  "quote": "threshold crossing starts a defined response, investigate, reproduce, and contain",
+  "id": "defined-response",
+  "how": "new"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -58347,6 +58455,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "eval canary",
+  "type": "Concept",
+  "quote": "A post-launch eval canary can show whether quality appears to have slipped, but a lower score alone cannot say why.",
+  "id": "eval-canary",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "repeated trials",
+  "type": "Method",
+  "quote": "Run repeated trials on the same cases when generation variability is material, preserve per-item per-trial outcomes instead of a single average",
+  "id": "repeated-trials",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "item-level results",
+  "type": "Concept",
+  "quote": "The source advises building the canary around a defined target, keeping item-level results and repeated trials",
+  "id": "item-level-results",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "defined target",
+  "type": "Concept",
+  "quote": "The source advises building the canary around a defined target, keeping item-level results and repeated trials",
+  "id": "defined-target",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "single average",
+  "type": "Concept",
+  "quote": "Run repeated trials on the same cases when generation variability is material, preserve per-item per-trial outcomes instead of a single average",
+  "id": "single-average",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "NIST AI 800-3",
+  "type": "Paper",
+  "quote": "NIST AI 800-3 covered 22 frontier LLMs across three benchmarks, with a GPQA-Diamond comparison of 22 models, 198 items, and 8 trials",
+  "id": "nist-ai-800-3",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "GPQA-Diamond",
+  "type": "Dataset",
+  "quote": "NIST AI 800-3 covered 22 frontier LLMs across three benchmarks, with a GPQA-Diamond comparison of 22 models, 198 items, and 8 trials",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "fixed-sample results",
+  "type": "Concept",
+  "quote": "Repeatedly checking ordinary fixed-sample results and stopping when a threshold is crossed can invalidate the advertised false-positive guarantee",
+  "id": "fixed-sample-results",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "sequential inference method",
+  "type": "Method",
+  "quote": "predefine the sample size and time of analysis or use a sequential inference method designed for continuous looks",
+  "id": "sequential-inference-method",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "threshold crossing",
+  "type": "Concept",
+  "quote": "Threshold crossing starts a response, not a verdict.",
+  "id": "threshold-crossing",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "production monitoring",
+  "type": "Concept",
+  "quote": "Production monitoring grows a new canary version.",
+  "id": "production-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+  "kind": "source-note",
+  "surface": "target definition",
+  "type": "Concept",
+  "quote": "Target definition comes before the statistical test.",
+  "id": "target-definition",
+  "how": "new"
+ },
+ {
   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",
   "kind": "source-note",
   "surface": "LLM judge",
@@ -74508,7 +74724,7 @@
   "type": "Method",
   "quote": "Benchmarks pass early but reflect engineer-imagined distributions; production mirroring surfaces the long-tail merchant intent the benchmark never captured.",
   "id": "production-mirroring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
@@ -74526,7 +74742,7 @@
   "type": "Tool",
   "quote": "Shopify's early Flow agent judge scored Kappa 0.02 against human evaluators, barely better than chance; iterative prompt and rubric improvement against disagreement patterns brought it to 0.61",
   "id": "flow-agent-judge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
@@ -74562,7 +74778,7 @@
   "type": "Method",
   "quote": "Weekly retraining cycles on H200 GPUs (a 12-hour full run per cycle), made economically viable by intelligent caching that reruns only steps affected by a change",
   "id": "weekly-retraining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",

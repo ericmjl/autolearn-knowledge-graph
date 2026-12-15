@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bad511757e6635d3",
+ "extracted_at": "2026-12-15T07:26:47-05:00",
+ "prompt_tokens": 1596,
+ "completion_tokens": 4750,
+ "reasoning_tokens": 3653,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 393.6,
+ "completion_tokens_all": 16750,
+ "entities": [
+  {
+   "name": "eval canary",
+   "type": "Concept",
+   "quote": "A post-launch eval canary can show whether quality appears to have slipped, but a lower score alone cannot say why."
+  },
+  {
+   "name": "repeated trials",
+   "type": "Method",
+   "quote": "Run repeated trials on the same cases when generation variability is material, preserve per-item per-trial outcomes instead of a single average"
+  },
+  {
+   "name": "item-level results",
+   "type": "Concept",
+   "quote": "The source advises building the canary around a defined target, keeping item-level results and repeated trials"
+  },
+  {
+   "name": "defined target",
+   "type": "Concept",
+   "quote": "The source advises building the canary around a defined target, keeping item-level results and repeated trials"
+  },
+  {
+   "name": "single average",
+   "type": "Concept",
+   "quote": "Run repeated trials on the same cases when generation variability is material, preserve per-item per-trial outcomes instead of a single average"
+  },
+  {
+   "name": "NIST AI 800-3",
+   "type": "Paper",
+   "quote": "NIST AI 800-3 covered 22 frontier LLMs across three benchmarks, with a GPQA-Diamond comparison of 22 models, 198 items, and 8 trials"
+  },
+  {
+   "name": "GPQA-Diamond",
+   "type": "Dataset",
+   "quote": "NIST AI 800-3 covered 22 frontier LLMs across three benchmarks, with a GPQA-Diamond comparison of 22 models, 198 items, and 8 trials"
+  },
+  {
+   "name": "fixed-sample results",
+   "type": "Concept",
+   "quote": "Repeatedly checking ordinary fixed-sample results and stopping when a threshold is crossed can invalidate the advertised false-positive guarantee"
+  },
+  {
+   "name": "sequential inference method",
+   "type": "Method",
+   "quote": "predefine the sample size and time of analysis or use a sequential inference method designed for continuous looks"
+  },
+  {
+   "name": "threshold crossing",
+   "type": "Concept",
+   "quote": "Threshold crossing starts a response, not a verdict."
+  },
+  {
+   "name": "production monitoring",
+   "type": "Concept",
+   "quote": "Production monitoring grows a new canary version."
+  },
+  {
+   "name": "target definition",
+   "type": "Concept",
+   "quote": "Target definition comes before the statistical test."
+  }
+ ],
+ "relations": [
+  {
+   "source": "eval canary",
+   "relation": "uses",
+   "target": "repeated trials",
+   "quote": "A post-launch eval canary can show whether quality appears to have slipped, but a lower score alone cannot say why. The source advises building the canary around a defined target, keeping item-level results and repeated trials",
+   "verifier": "supported",
+   "verifier_reason": "Quote advises building the canary around repeated trials and item-level results.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "repeated trials",
+   "relation": "improves_on",
+   "target": "single average",
+   "quote": "Run repeated trials on the same cases when generation variability is material, preserve per-item per-trial outcomes instead of a single average",
+   "verifier": "supported",
+   "verifier_reason": "Quote says preserve per-item per-trial outcomes instead of a single average."
+  },
+  {
+   "source": "fixed-sample results",
+   "relation": "contrasts_with",
+   "target": "sequential inference method",
+   "quote": "Repeatedly checking ordinary fixed-sample results and stopping when a threshold is crossed can invalidate the advertised false-positive guarantee; predefine the sample size and time of analysis or use a sequential inference method designed for continuous looks.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets fixed-sample checking against sequential inference for continuous looks."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "eval canary",
+    "relation": "uses",
+    "target": "item-level results",
+    "quote": "The source advises building the canary around a defined target, keeping item-level results and repeated trials"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "eval canary",
+    "relation": "depends_on",
+    "target": "defined target",
+    "quote": "The source advises building the canary around a defined target, keeping item-level results and repeated trials"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "NIST AI 800-3",
+   "relation": "evaluated_on",
+   "target": "GPQA-Diamond",
+   "quote": "NIST AI 800-3 covered 22 frontier LLMs across three benchmarks, with a GPQA-Diamond comparison of 22 models, 198 items, and 8 trials",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions NIST AI 800-3 and GPQA-Diamond, but does not say NIST was evaluated on it."
+  }
+ ]
+}

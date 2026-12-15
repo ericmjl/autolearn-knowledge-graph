@@ -1,0 +1,46 @@
+{
+ "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 980,
+ "completion_tokens": 758,
+ "reasoning_tokens": 593,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 26.0,
+ "completion_tokens_all": 758,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "trial-level canary",
+   "relation": "uses",
+   "target": "score dip",
+   "verdict": "supported",
+   "reason": "Quote says canary turns a score dip into a sized response."
+  },
+  {
+   "id": 1,
+   "source": "per-trial machinery",
+   "relation": "uses",
+   "target": "majority decision",
+   "verdict": "supported",
+   "reason": "Per-trial machinery is described as three samples with a majority decision."
+  },
+  {
+   "id": 2,
+   "source": "majority rule",
+   "relation": "depends_on",
+   "target": "boundary",
+   "verdict": "supported",
+   "reason": "Quote says majority rule serves the declared boundary, not vice versa."
+  },
+  {
+   "id": 3,
+   "source": "sequential inference method",
+   "relation": "improves_on",
+   "target": "repeated fixed-sample checks",
+   "verdict": "supported",
+   "reason": "Repeated fixed-sample checks break the guarantee; sequential inference is the alternative."
+  }
+ ]
+}

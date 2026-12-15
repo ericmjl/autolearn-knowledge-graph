@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1055,
+ "completion_tokens": 822,
+ "reasoning_tokens": 640,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.3,
+ "completion_tokens_all": 822,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "eval canary",
+   "relation": "uses",
+   "target": "repeated trials",
+   "verdict": "supported",
+   "reason": "Quote advises building the canary around repeated trials and item-level results."
+  },
+  {
+   "id": 1,
+   "source": "repeated trials",
+   "relation": "improves_on",
+   "target": "single average",
+   "verdict": "supported",
+   "reason": "Quote says preserve per-item per-trial outcomes instead of a single average."
+  },
+  {
+   "id": 2,
+   "source": "NIST AI 800-3",
+   "relation": "evaluated_on",
+   "target": "GPQA-Diamond",
+   "verdict": "co_mention",
+   "reason": "Quote mentions NIST AI 800-3 and GPQA-Diamond, but does not say NIST was evaluated on it."
+  },
+  {
+   "id": 3,
+   "source": "fixed-sample results",
+   "relation": "contrasts_with",
+   "target": "sequential inference method",
+   "verdict": "supported",
+   "reason": "Quote sets fixed-sample checking against sequential inference for continuous looks."
+  }
+ ]
+}
