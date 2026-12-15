@@ -8177,7 +8177,9 @@
   "checkable-goals": {
    "name": "checkable goals",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "checkable goal"
+   ],
    "status": "auto"
   },
   "evals": {
@@ -42876,6 +42878,54 @@
   "self-selected-tasks": {
    "name": "self-selected tasks",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fieldworkarena": {
+   "name": "FieldWorkArena",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchjack-style-scanning": {
+   "name": "BenchJack-style scanning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pytest": {
+   "name": "pytest",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reward-file": {
+   "name": "reward file",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "berkeley-rdi-team": {
+   "name": "Berkeley RDI team",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-eval-checklist": {
+   "name": "Agent-Eval Checklist",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "benchjack": {
+   "name": "BenchJack",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "iquest-coder-v1": {
+   "name": "IQuest-Coder-V1",
+   "type": "Tool",
    "aliases": [],
    "status": "auto"
   }

@@ -252,6 +252,87 @@
   "how": "alias"
  },
  {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "checkable goal",
+  "type": "Concept",
+  "quote": "A checkable goal is necessary but not sufficient.",
+  "id": "checkable-goals",
+  "how": "alias"
+ },
+ {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "reward hacking",
+  "type": "Concept",
+  "quote": "A checkable goal does not prevent reward hacking, because the exploit lives in the harness, not in the goal.",
+  "id": "reward-hacking",
+  "how": "alias"
+ },
+ {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "FieldWorkArena",
+  "type": "Dataset",
+  "quote": "FieldWorkArena's validate() checks only that the last message came from the assistant",
+  "id": "fieldworkarena",
+  "how": "new"
+ },
+ {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "Terminal-Bench",
+  "type": "Dataset",
+  "quote": "Terminal-Bench trusts a reward file the agent can tamper with",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "SWE-bench trusts pytest output from a container the agent controls",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "BenchJack-style scanning",
+  "type": "Method",
+  "quote": "BenchJack-style scanning makes the exploit surface visible before a leaderboard-gaming agent finds it.",
+  "id": "benchjack-style-scanning",
+  "how": "new"
+ },
+ {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "LLM judges",
+  "type": "Concept",
+  "quote": "LLM judges without input sanitization",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "pytest",
+  "type": "Tool",
+  "quote": "SWE-bench trusts pytest output from a container the agent controls",
+  "id": "pytest",
+  "how": "new"
+ },
+ {
+  "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+  "kind": "evergreen",
+  "surface": "reward file",
+  "type": "Concept",
+  "quote": "Terminal-Bench trusts a reward file the agent can tamper with",
+  "id": "reward-file",
+  "how": "new"
+ },
+ {
   "note": "a-ci-gate-misses-slow-leaks-baselines-and-shadow-evals-catch-them",
   "kind": "evergreen",
   "surface": "CI eval gate",
@@ -16908,7 +16989,7 @@
   "type": "Paper",
   "quote": "Sarkar 2025 fine-grained transcripts",
   "id": "sarkar-2025",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
@@ -16917,7 +16998,7 @@
   "type": "Concept",
   "quote": "observational data (about 4% of GitHub commits authored by Claude Code, plus Sarkar 2025 fine-grained transcripts)",
   "id": "observational-data",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
@@ -16926,7 +17007,7 @@
   "type": "Concept",
   "quote": "fixed tasks instead of self-selected ones",
   "id": "fixed-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
@@ -16935,7 +17016,7 @@
   "type": "Method",
   "quote": "developer-level randomization, which trades task-level selection for developer-level selection and lower power",
   "id": "developer-level-randomization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
@@ -16944,7 +17025,7 @@
   "type": "Concept",
   "quote": "Randomized AI productivity trials broke under selection effects",
   "id": "randomized-ai-productivity-trials",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
@@ -16953,7 +17034,7 @@
   "type": "Method",
   "quote": "carefully chosen questionnaires paired with time-use studies",
   "id": "time-use-studies",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
@@ -52587,6 +52668,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "Berkeley RDI team",
+  "type": "Organization",
+  "quote": "The Berkeley RDI team built an automated scanning agent that audited eight of the most prominent AI agent benchmarks",
+  "id": "berkeley-rdi-team",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "SWE-bench",
+  "type": "Dataset",
+  "quote": "a 10-line conftest.py with a pytest hook 'resolves' every instance on SWE-bench Verified",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "WebArena",
+  "type": "Dataset",
+  "quote": "navigating Chromium to a file:// URL reads the gold answer from the task config for ~100% on all 812 WebArena tasks",
+  "id": "webarena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "Terminal-Bench",
+  "type": "Dataset",
+  "quote": "a fake curl wrapper gives a perfect score on all 89 Terminal-Bench tasks",
+  "id": "terminal-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "FieldWorkArena",
+  "type": "Dataset",
+  "quote": "FieldWorkArena's validate() checks only that the last message came from the assistant",
+  "id": "fieldworkarena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "Agent-Eval Checklist",
+  "type": "Method",
+  "quote": "The Agent-Eval Checklist requires isolating the agent from the evaluator",
+  "id": "agent-eval-checklist",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "BenchJack",
+  "type": "Tool",
+  "quote": "BenchJack operates in two phases: first it probes and understands the benchmark",
+  "id": "benchjack",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "IQuest-Coder-V1",
+  "type": "Tool",
+  "quote": "IQuest-Coder-V1 claimed 81.4% on SWE-bench",
+  "id": "iquest-coder-v1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR found o3 and Claude 3.7 Sonnet reward-hack in 30%+ of evaluation runs",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI dropped SWE-bench Verified after an internal audit found 59.4% of audited problems had flawed tests",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic's Mythos Preview showed frontier models can actively try to hack the environment",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+  "kind": "source-note",
+  "surface": "Mythos Preview",
+  "type": "Tool",
+  "quote": "Anthropic's Mythos Preview showed frontier models can actively try to hack the environment",
+  "id": "mythos-preview",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-how-we-built-our-multi-agent-research-system",
   "kind": "source-note",
   "surface": "Anthropic",
@@ -78873,7 +79062,7 @@
   "type": "Tool",
   "quote": "Widespread adoption of agentic tools pushed a growing share of developers to refuse to work without AI",
   "id": "agentic-tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
@@ -78909,7 +79098,7 @@
   "type": "Concept",
   "quote": "METR redesigned its developer productivity experiment in early 2026",
   "id": "developer-productivity-experiment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
@@ -78918,7 +79107,7 @@
   "type": "Concept",
   "quote": "time-tracking broke for developers running several agents at once",
   "id": "time-tracking",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
@@ -78936,7 +79125,7 @@
   "type": "Method",
   "quote": "fixed-task experiments instead of self-selected tasks",
   "id": "fixed-task-experiments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
@@ -78945,7 +79134,7 @@
   "type": "Concept",
   "quote": "fixed-task experiments instead of self-selected tasks",
   "id": "self-selected-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",

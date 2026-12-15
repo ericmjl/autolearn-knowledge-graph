@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1187,
+ "completion_tokens": 855,
+ "reasoning_tokens": 579,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.2,
+ "completion_tokens_all": 855,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Berkeley RDI team",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "verdict": "co_mention",
+   "reason": "Team built an agent that audited SWE-bench; not itself evaluated on it."
+  },
+  {
+   "id": 1,
+   "source": "Berkeley RDI team",
+   "relation": "evaluated_on",
+   "target": "WebArena",
+   "verdict": "co_mention",
+   "reason": "WebArena is listed among audited benchmarks, not a test of the team."
+  },
+  {
+   "id": 2,
+   "source": "Berkeley RDI team",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "verdict": "co_mention",
+   "reason": "Terminal-Bench is listed among audited benchmarks, not a test of the team."
+  },
+  {
+   "id": 3,
+   "source": "Berkeley RDI team",
+   "relation": "evaluated_on",
+   "target": "FieldWorkArena",
+   "verdict": "co_mention",
+   "reason": "FieldWorkArena is listed among audited benchmarks, not a test of the team."
+  },
+  {
+   "id": 4,
+   "source": "IQuest-Coder-V1",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "verdict": "supported",
+   "reason": "Quote states IQuest-Coder-V1 claimed 81.4% on SWE-bench."
+  },
+  {
+   "id": 5,
+   "source": "Mythos Preview",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Quote identifies Mythos Preview as Anthropic's, implying Anthropic introduced it."
+  }
+ ]
+}

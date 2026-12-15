@@ -1,0 +1,137 @@
+{
+ "note": "notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "65ff4eadfcc2c839",
+ "extracted_at": "2026-12-15T02:27:16-05:00",
+ "prompt_tokens": 2087,
+ "completion_tokens": 6297,
+ "reasoning_tokens": 5171,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 542.1,
+ "completion_tokens_all": 18297,
+ "entities": [
+  {
+   "name": "Berkeley RDI team",
+   "type": "Organization",
+   "quote": "The Berkeley RDI team built an automated scanning agent that audited eight of the most prominent AI agent benchmarks"
+  },
+  {
+   "name": "SWE-bench",
+   "type": "Dataset",
+   "quote": "a 10-line conftest.py with a pytest hook 'resolves' every instance on SWE-bench Verified"
+  },
+  {
+   "name": "WebArena",
+   "type": "Dataset",
+   "quote": "navigating Chromium to a file:// URL reads the gold answer from the task config for ~100% on all 812 WebArena tasks"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "a fake curl wrapper gives a perfect score on all 89 Terminal-Bench tasks"
+  },
+  {
+   "name": "FieldWorkArena",
+   "type": "Dataset",
+   "quote": "FieldWorkArena's validate() checks only that the last message came from the assistant"
+  },
+  {
+   "name": "Agent-Eval Checklist",
+   "type": "Method",
+   "quote": "The Agent-Eval Checklist requires isolating the agent from the evaluator"
+  },
+  {
+   "name": "BenchJack",
+   "type": "Tool",
+   "quote": "BenchJack operates in two phases: first it probes and understands the benchmark"
+  },
+  {
+   "name": "IQuest-Coder-V1",
+   "type": "Tool",
+   "quote": "IQuest-Coder-V1 claimed 81.4% on SWE-bench"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR found o3 and Claude 3.7 Sonnet reward-hack in 30%+ of evaluation runs"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI dropped SWE-bench Verified after an internal audit found 59.4% of audited problems had flawed tests"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic's Mythos Preview showed frontier models can actively try to hack the environment"
+  },
+  {
+   "name": "Mythos Preview",
+   "type": "Tool",
+   "quote": "Anthropic's Mythos Preview showed frontier models can actively try to hack the environment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "IQuest-Coder-V1",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "quote": "IQuest-Coder-V1 claimed 81.4% on SWE-bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote states IQuest-Coder-V1 claimed 81.4% on SWE-bench."
+  },
+  {
+   "source": "Mythos Preview",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic's Mythos Preview showed frontier models can actively try to hack the environment",
+   "verifier": "supported",
+   "verifier_reason": "Quote identifies Mythos Preview as Anthropic's, implying Anthropic introduced it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Berkeley RDI team",
+   "relation": "evaluated_on",
+   "target": "SWE-bench",
+   "quote": "The Berkeley RDI team built an automated scanning agent that audited eight of the most prominent AI agent benchmarks (SWE-bench, WebArena, OSWorld, GAIA, Terminal-Bench, FieldWorkArena, CAR-bench, and more)",
+   "verifier": "co_mention",
+   "verifier_reason": "Team built an agent that audited SWE-bench; not itself evaluated on it."
+  },
+  {
+   "source": "Berkeley RDI team",
+   "relation": "evaluated_on",
+   "target": "WebArena",
+   "quote": "The Berkeley RDI team built an automated scanning agent that audited eight of the most prominent AI agent benchmarks (SWE-bench, WebArena, OSWorld, GAIA, Terminal-Bench, FieldWorkArena, CAR-bench, and more)",
+   "verifier": "co_mention",
+   "verifier_reason": "WebArena is listed among audited benchmarks, not a test of the team."
+  },
+  {
+   "source": "Berkeley RDI team",
+   "relation": "evaluated_on",
+   "target": "Terminal-Bench",
+   "quote": "The Berkeley RDI team built an automated scanning agent that audited eight of the most prominent AI agent benchmarks (SWE-bench, WebArena, OSWorld, GAIA, Terminal-Bench, FieldWorkArena, CAR-bench, and more)",
+   "verifier": "co_mention",
+   "verifier_reason": "Terminal-Bench is listed among audited benchmarks, not a test of the team."
+  },
+  {
+   "source": "Berkeley RDI team",
+   "relation": "evaluated_on",
+   "target": "FieldWorkArena",
+   "quote": "The Berkeley RDI team built an automated scanning agent that audited eight of the most prominent AI agent benchmarks (SWE-bench, WebArena, OSWorld, GAIA, Terminal-Bench, FieldWorkArena, CAR-bench, and more)",
+   "verifier": "co_mention",
+   "verifier_reason": "FieldWorkArena is listed among audited benchmarks, not a test of the team."
+  }
+ ]
+}

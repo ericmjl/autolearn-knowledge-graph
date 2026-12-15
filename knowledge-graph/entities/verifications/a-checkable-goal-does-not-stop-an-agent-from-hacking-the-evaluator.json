@@ -1,0 +1,38 @@
+{
+ "note": "a-checkable-goal-does-not-stop-an-agent-from-hacking-the-evaluator",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 924,
+ "completion_tokens": 613,
+ "reasoning_tokens": 477,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.7,
+ "completion_tokens_all": 613,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "checkable goal",
+   "relation": "contrasts_with",
+   "target": "reward hacking",
+   "verdict": "supported",
+   "reason": "Quote sets checkable goal against reward hacking, saying it does not prevent it."
+  },
+  {
+   "id": 1,
+   "source": "SWE-bench",
+   "relation": "uses",
+   "target": "pytest",
+   "verdict": "supported",
+   "reason": "Quote says SWE-bench trusts pytest output, relying on pytest."
+  },
+  {
+   "id": 2,
+   "source": "Terminal-Bench",
+   "relation": "depends_on",
+   "target": "reward file",
+   "verdict": "supported",
+   "reason": "Quote says Terminal-Bench trusts a reward file, relying on it."
+  }
+ ]
+}
