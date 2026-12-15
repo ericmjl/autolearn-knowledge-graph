@@ -10149,7 +10149,7 @@
   "type": "Concept",
   "quote": "An interleaved retrieval loop stops because of code-side caps",
   "id": "code-side-caps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
@@ -10158,7 +10158,7 @@
   "type": "Method",
   "quote": "a no-progress check that stops the loop when a new retrieval surfaces the same three chunks the previous hop already surfaced",
   "id": "no-progress-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
@@ -10167,7 +10167,7 @@
   "type": "Method",
   "quote": "a duplicate-query check that treats a repeated search as a stop signal",
   "id": "duplicate-query-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
@@ -10185,7 +10185,7 @@
   "type": "Method",
   "quote": "Static CoT stays competitive on flat, isolated-function tasks",
   "id": "static-cot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
@@ -10203,7 +10203,7 @@
   "type": "Method",
   "quote": "hop-count logging with hop-level contribution is the way to tell whether the caps are too tight",
   "id": "hop-count-logging",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
@@ -10230,7 +10230,7 @@
   "type": "Concept",
   "quote": "the loop earns its cost on context-dependent discrimination",
   "id": "context-dependent-discrimination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-side-caps-bind-the-stop-condition-for-retrieval-loops",
@@ -10239,7 +10239,7 @@
   "type": "Concept",
   "quote": "an unbounded loop against a live index is a denial-of-service vector",
   "id": "denial-of-service-vector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
@@ -31479,7 +31479,7 @@
   "type": "Concept",
   "quote": "classic single-pass RAG fails questions whose second search is only constructible after seeing the first result",
   "id": "single-pass-rag",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
@@ -31497,7 +31497,7 @@
   "type": "Method",
   "quote": "**Retrieval as a tool call, not a pipeline step.** Registering the retriever as a tool lets the model decide whether, when, and how many times to call it",
   "id": "retrieval-as-a-tool-call",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
@@ -31506,7 +31506,7 @@
   "type": "Concept",
   "quote": "A hard hop limit, a hard limit on total evidence gathered, a duplicate-query check, and a no-progress check",
   "id": "hard-hop-limit",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
@@ -31515,7 +31515,7 @@
   "type": "Method",
   "quote": "**Route by query shape.** Simple queries go straight to single-pass retrieval; only cross-referencing questions go to the agentic path",
   "id": "route-by-query-shape",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
@@ -31524,7 +31524,7 @@
   "type": "Metric",
   "quote": "Log the hop count, each hop's query, and whether each hop introduced evidence the previous one lacked",
   "id": "hop-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
@@ -31533,7 +31533,7 @@
   "type": "Metric",
   "quote": "the hop-level recall@k and precision@k metrics apply on hop three as on hop one",
   "id": "recall-k",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
@@ -31542,7 +31542,7 @@
   "type": "Metric",
   "quote": "the hop-level recall@k and precision@k metrics apply on hop three as on hop one",
   "id": "precision-k",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
@@ -31560,7 +31560,7 @@
   "type": "Metric",
   "quote": "OpenTelemetry's gen_ai.execute_tool.duration is the natural place to track it",
   "id": "gen_ai.execute_tool.duration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
@@ -31569,7 +31569,7 @@
   "type": "Concept",
   "quote": "**Cost scales with hop count.** A two-hop answer costs roughly twice a single-pass answer in retrieval calls and generation tokens",
   "id": "cost-scales-with-hop-count",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agentic-verification",
@@ -72693,6 +72693,177 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "Subagent",
+  "type": "Concept",
+  "quote": "Notes on: Subagent",
+  "id": "subagents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "gptme",
+  "type": "Tool",
+  "quote": "The gptme Subagent doc describes how a parent agent spawns, monitors, and audits child agents.",
+  "id": "gptme",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "parent agent",
+  "type": "Concept",
+  "quote": "The gptme Subagent doc describes how a parent agent spawns, monitors, and audits child agents.",
+  "id": "parent-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "child agents",
+  "type": "Concept",
+  "quote": "The gptme Subagent doc describes how a parent agent spawns, monitors, and audits child agents.",
+  "id": "child-agents",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "subagent_read_log",
+  "type": "Method",
+  "quote": "The parent can read that log with subagent_read_log()",
+  "id": "subagent_read_log",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "subagent_status",
+  "type": "Method",
+  "quote": "check live status with subagent_status()",
+  "id": "subagent_status",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "subagent_wait",
+  "type": "Method",
+  "quote": "wait explicitly with subagent_wait()",
+  "id": "subagent_wait",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "subagent_snapshots",
+  "type": "Method",
+  "quote": "list owner-scoped snapshots with subagent_snapshots()",
+  "id": "subagent_snapshots",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "context_mode=full",
+  "type": "Concept",
+  "quote": "What they inherit (in context_mode=full) is only workspace files listed in gptme.toml [prompt]",
+  "id": "context_mode-full",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "max_result_chars",
+  "type": "Concept",
+  "quote": "subagent_wait() truncates result text to max_result_chars (default 2000) to keep the parent's context clean",
+  "id": "max_result_chars",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "logdir",
+  "type": "Concept",
+  "quote": "The full conversation log is available at the logdir path",
+  "id": "logdir",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "parent_logdir",
+  "type": "Concept",
+  "quote": "subagent_snapshots() is owner-scoped to the parent_logdir and never drains completion or progress queues",
+  "id": "parent_logdir",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "ReturnType",
+  "type": "Concept",
+  "quote": "The ReturnType status field is a Literal of running, success, failure, clarification_needed, timeout, budget_exceeded, cancelled, blocked_external, and cleanup_required",
+  "id": "returntype",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "subagent_continue()",
+  "type": "Method",
+  "quote": "subagent_continue() reuses a finished non-isolated child so it keeps its full conversation/session context",
+  "id": "subagent_continue",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "context_window",
+  "type": "Concept",
+  "quote": "context_window=0 gives the strongest isolation (only agent identity and tool descriptions, no workspace files)",
+  "id": "context-window",
+  "how": "auto-merge string=0.93 cos=0.97"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "context_turns",
+  "type": "Concept",
+  "quote": "context_turns forwards the last N turns of the parent conversation",
+  "id": "context_turns",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "redact_secrets",
+  "type": "Concept",
+  "quote": "redact_secrets=True (default) redacts API keys, tokens, and passwords from workspace context",
+  "id": "redact_secrets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "workspace context",
+  "type": "Concept",
+  "quote": "redacts API keys, tokens, and passwords from workspace context",
+  "id": "workspace-context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-subagent",
+  "kind": "source-note",
+  "surface": "API keys, tokens, and passwords",
+  "type": "Concept",
+  "quote": "redacts API keys, tokens, and passwords from workspace context",
+  "id": "api-keys-tokens-and-passwords",
+  "how": "new"
+ },
+ {
   "note": "notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval",
   "kind": "source-note",
   "surface": "SURE-RAG",
@@ -97008,6 +97179,69 @@
   "type": "Concept",
   "quote": "must be checked against merged read records",
   "id": "merged-read-records",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+  "kind": "evergreen",
+  "surface": "gptme",
+  "type": "Tool",
+  "quote": "In the gptme Subagent source, the child starts with fresh context",
+  "id": "gptme",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+  "kind": "evergreen",
+  "surface": "subagent_read_log",
+  "type": "Tool",
+  "quote": "retrievable with subagent_read_log with bounded max_messages",
+  "id": "subagent_read_log",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+  "kind": "evergreen",
+  "surface": "subagent_wait",
+  "type": "Tool",
+  "quote": "subagent_wait returns only a truncated view",
+  "id": "subagent_wait",
+  "how": "alias"
+ },
+ {
+  "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+  "kind": "evergreen",
+  "surface": "log directory",
+  "type": "Concept",
+  "quote": "The full conversation log lives at the child's log directory path",
+  "id": "log-directory",
+  "how": "new"
+ },
+ {
+  "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+  "kind": "evergreen",
+  "surface": "bounded character budget",
+  "type": "Concept",
+  "quote": "truncated to a bounded character budget (2000 by default)",
+  "id": "bounded-character-budget",
+  "how": "new"
+ },
+ {
+  "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+  "kind": "evergreen",
+  "surface": "fresh context",
+  "type": "Concept",
+  "quote": "the child starts with fresh context",
+  "id": "fresh-context",
+  "how": "new"
+ },
+ {
+  "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+  "kind": "evergreen",
+  "surface": "coverage claim",
+  "type": "Concept",
+  "quote": "a coverage claim from a delegating agent is not evidence that coverage happened",
+  "id": "claim-coverage",
   "how": "alias"
  },
  {

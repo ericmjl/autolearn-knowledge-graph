@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-subagent",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1208,
+ "completion_tokens": 1524,
+ "reasoning_tokens": 1179,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 39.5,
+ "completion_tokens_all": 1524,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "parent agent",
+   "relation": "uses",
+   "target": "child agents",
+   "verdict": "supported",
+   "reason": "Quote says parent agent spawns, monitors, and audits child agents."
+  },
+  {
+   "id": 1,
+   "source": "subagent_wait",
+   "relation": "uses",
+   "target": "max_result_chars",
+   "verdict": "supported",
+   "reason": "subagent_wait() truncates result text to max_result_chars."
+  },
+  {
+   "id": 2,
+   "source": "subagent_read_log",
+   "relation": "uses",
+   "target": "logdir",
+   "verdict": "co_mention",
+   "reason": "Logdir is a path/location; read_log reads the log, not clearly uses logdir."
+  },
+  {
+   "id": 3,
+   "source": "subagent_snapshots",
+   "relation": "uses",
+   "target": "parent_logdir",
+   "verdict": "supported",
+   "reason": "subagent_snapshots() is owner-scoped to parent_logdir."
+  },
+  {
+   "id": 4,
+   "source": "context_window",
+   "relation": "contrasts_with",
+   "target": "context_turns",
+   "verdict": "supported",
+   "reason": "Quote contrasts context_window limiting inherited context vs context_turns forwarding turns."
+  },
+  {
+   "id": 5,
+   "source": "subagent_continue()",
+   "relation": "depends_on",
+   "target": "logdir",
+   "verdict": "supported",
+   "reason": "Logdir persistence is needed for status/wait/continue to work after restart."
+  },
+  {
+   "id": 6,
+   "source": "gptme",
+   "relation": "uses",
+   "target": "logdir",
+   "verdict": "co_mention",
+   "reason": "Logdir is used by status/wait/continue; gptme is only restart context."
+  },
+  {
+   "id": 7,
+   "source": "redact_secrets",
+   "relation": "uses",
+   "target": "workspace context",
+   "verdict": "supported",
+   "reason": "redact_secrets redacts secrets from workspace context."
+  }
+ ]
+}

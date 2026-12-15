@@ -1,0 +1,214 @@
+{
+ "note": "notes-on-subagent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "648738ad542f63d9",
+ "extracted_at": "2026-12-15T00:30:07-05:00",
+ "seconds": 723.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11846,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Subagent",
+   "type": "Concept",
+   "quote": "Notes on: Subagent"
+  },
+  {
+   "name": "gptme",
+   "type": "Tool",
+   "quote": "The gptme Subagent doc describes how a parent agent spawns, monitors, and audits child agents."
+  },
+  {
+   "name": "parent agent",
+   "type": "Concept",
+   "quote": "The gptme Subagent doc describes how a parent agent spawns, monitors, and audits child agents."
+  },
+  {
+   "name": "child agents",
+   "type": "Concept",
+   "quote": "The gptme Subagent doc describes how a parent agent spawns, monitors, and audits child agents."
+  },
+  {
+   "name": "subagent_read_log",
+   "type": "Method",
+   "quote": "The parent can read that log with subagent_read_log()"
+  },
+  {
+   "name": "subagent_status",
+   "type": "Method",
+   "quote": "check live status with subagent_status()"
+  },
+  {
+   "name": "subagent_wait",
+   "type": "Method",
+   "quote": "wait explicitly with subagent_wait()"
+  },
+  {
+   "name": "subagent_snapshots",
+   "type": "Method",
+   "quote": "list owner-scoped snapshots with subagent_snapshots()"
+  },
+  {
+   "name": "context_mode=full",
+   "type": "Concept",
+   "quote": "What they inherit (in context_mode=full) is only workspace files listed in gptme.toml [prompt]"
+  },
+  {
+   "name": "max_result_chars",
+   "type": "Concept",
+   "quote": "subagent_wait() truncates result text to max_result_chars (default 2000) to keep the parent's context clean"
+  },
+  {
+   "name": "logdir",
+   "type": "Concept",
+   "quote": "The full conversation log is available at the logdir path"
+  },
+  {
+   "name": "parent_logdir",
+   "type": "Concept",
+   "quote": "subagent_snapshots() is owner-scoped to the parent_logdir and never drains completion or progress queues"
+  },
+  {
+   "name": "ReturnType",
+   "type": "Concept",
+   "quote": "The ReturnType status field is a Literal of running, success, failure, clarification_needed, timeout, budget_exceeded, cancelled, blocked_external, and cleanup_required"
+  },
+  {
+   "name": "subagent_continue()",
+   "type": "Method",
+   "quote": "subagent_continue() reuses a finished non-isolated child so it keeps its full conversation/session context"
+  },
+  {
+   "name": "context_window",
+   "type": "Concept",
+   "quote": "context_window=0 gives the strongest isolation (only agent identity and tool descriptions, no workspace files)"
+  },
+  {
+   "name": "context_turns",
+   "type": "Concept",
+   "quote": "context_turns forwards the last N turns of the parent conversation"
+  },
+  {
+   "name": "redact_secrets",
+   "type": "Concept",
+   "quote": "redact_secrets=True (default) redacts API keys, tokens, and passwords from workspace context"
+  },
+  {
+   "name": "workspace context",
+   "type": "Concept",
+   "quote": "redacts API keys, tokens, and passwords from workspace context"
+  },
+  {
+   "name": "API keys, tokens, and passwords",
+   "type": "Concept",
+   "quote": "redacts API keys, tokens, and passwords from workspace context"
+  }
+ ],
+ "relations": [
+  {
+   "source": "parent agent",
+   "relation": "uses",
+   "target": "child agents",
+   "quote": "a parent agent spawns, monitors, and audits child agents",
+   "verifier": "supported",
+   "verifier_reason": "Quote says parent agent spawns, monitors, and audits child agents.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "subagent_wait",
+   "relation": "uses",
+   "target": "max_result_chars",
+   "quote": "subagent_wait() truncates result text to max_result_chars (default 2000)",
+   "verifier": "supported",
+   "verifier_reason": "subagent_wait() truncates result text to max_result_chars.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "subagent_snapshots",
+   "relation": "uses",
+   "target": "parent_logdir",
+   "quote": "subagent_snapshots() is owner-scoped to the parent_logdir and never drains completion or progress queues",
+   "verifier": "supported",
+   "verifier_reason": "subagent_snapshots() is owner-scoped to parent_logdir.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "context_window",
+   "relation": "contrasts_with",
+   "target": "context_turns",
+   "quote": "context_window=N limits inherited context to at most N messages in thread mode, and context_turns forwards the last N turns of the parent conversation",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts context_window limiting inherited context vs context_turns forwarding turns."
+  },
+  {
+   "source": "subagent_continue()",
+   "relation": "depends_on",
+   "target": "logdir",
+   "quote": "subagent_continue() reuses a finished non-isolated child so it keeps its full conversation/session context, and registry metadata is persisted in the child's logdir so status/wait/continue still work after a gptme restart",
+   "verifier": "supported",
+   "verifier_reason": "Logdir persistence is needed for status/wait/continue to work after restart."
+  },
+  {
+   "source": "redact_secrets",
+   "relation": "uses",
+   "target": "workspace context",
+   "quote": "redact_secrets=True (default) redacts API keys, tokens, and passwords from workspace context",
+   "verifier": "supported",
+   "verifier_reason": "redact_secrets redacts secrets from workspace context.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "gptme",
+    "type": "Tool",
+    "quote": "workspace files listed in gptme.toml [prompt]"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "gptme",
+    "relation": "uses",
+    "target": "context_mode=full",
+    "quote": "What they inherit (in context_mode=full) is only workspace files listed in gptme.toml [prompt]"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 25,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "subagent_read_log",
+   "relation": "uses",
+   "target": "logdir",
+   "quote": "The full conversation log is available at the logdir path, and subagent_read_log(agent_id, max_messages=50, include_system=False, message_filter=None) reads it with a formatted log output",
+   "verifier": "co_mention",
+   "verifier_reason": "Logdir is a path/location; read_log reads the log, not clearly uses logdir."
+  },
+  {
+   "source": "gptme",
+   "relation": "uses",
+   "target": "logdir",
+   "quote": "registry metadata is persisted in the child's logdir so status/wait/continue still work after a gptme restart",
+   "verifier": "co_mention",
+   "verifier_reason": "Logdir is used by status/wait/continue; gptme is only restart context."
+  }
+ ]
+}

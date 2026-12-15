@@ -1,0 +1,96 @@
+{
+ "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "307d68644ddd8a2d",
+ "extracted_at": "2026-12-15T00:20:00-05:00",
+ "prompt_tokens": 1342,
+ "completion_tokens": 4046,
+ "reasoning_tokens": 3453,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 122.0,
+ "completion_tokens_all": 4046,
+ "entities": [
+  {
+   "name": "gptme",
+   "type": "Tool",
+   "quote": "In the gptme Subagent source, the child starts with fresh context"
+  },
+  {
+   "name": "subagent_read_log",
+   "type": "Tool",
+   "quote": "retrievable with subagent_read_log with bounded max_messages"
+  },
+  {
+   "name": "subagent_wait",
+   "type": "Tool",
+   "quote": "subagent_wait returns only a truncated view"
+  },
+  {
+   "name": "log directory",
+   "type": "Concept",
+   "quote": "The full conversation log lives at the child's log directory path"
+  },
+  {
+   "name": "bounded character budget",
+   "type": "Concept",
+   "quote": "truncated to a bounded character budget (2000 by default)"
+  },
+  {
+   "name": "fresh context",
+   "type": "Concept",
+   "quote": "the child starts with fresh context"
+  },
+  {
+   "name": "coverage claim",
+   "type": "Concept",
+   "quote": "a coverage claim from a delegating agent is not evidence that coverage happened"
+  }
+ ],
+ "relations": [
+  {
+   "source": "subagent_wait",
+   "relation": "contrasts_with",
+   "target": "subagent_read_log",
+   "quote": "retrievable with subagent_read_log with bounded max_messages, optional system-message inclusion, and role filters; subagent_wait returns only a truncated view",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts subagent_read_log retrieval with subagent_wait's truncated view."
+  },
+  {
+   "source": "bounded character budget",
+   "relation": "contrasts_with",
+   "target": "log directory",
+   "quote": "the result the parent gets is truncated to a bounded character budget (2000 by default) before any of it reaches the parent. The full conversation log lives at the child's log directory path",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts truncated bounded-budget result with full log at directory."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "subagent_read_log",
+   "relation": "uses",
+   "target": "log directory",
+   "quote": "The full conversation log lives at the child's log directory path, retrievable with subagent_read_log",
+   "verifier": "co_mention",
+   "verifier_reason": "Log directory is a location; subagent_read_log retrieves from it, not clearly uses it."
+  },
+  {
+   "source": "gptme",
+   "relation": "uses",
+   "target": "fresh context",
+   "quote": "In the gptme Subagent source, the child starts with fresh context",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says the child starts with fresh context, not gptme itself."
+  }
+ ]
+}

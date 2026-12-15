@@ -27397,7 +27397,8 @@
    "name": "subagents",
    "type": "Concept",
    "aliases": [
-    "subagent"
+    "subagent",
+    "Subagent"
    ],
    "status": "auto"
   },
@@ -31087,7 +31088,9 @@
   "context-window": {
    "name": "context window",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "context_window"
+   ],
    "status": "auto"
   },
   "task-completion-eval": {
@@ -42692,6 +42695,120 @@
   },
   "cost-scales-with-hop-count": {
    "name": "Cost scales with hop count",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parent-agent": {
+   "name": "parent agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "child-agents": {
+   "name": "child agents",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagent_read_log": {
+   "name": "subagent_read_log",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagent_status": {
+   "name": "subagent_status",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagent_wait": {
+   "name": "subagent_wait",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagent_snapshots": {
+   "name": "subagent_snapshots",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context_mode-full": {
+   "name": "context_mode=full",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "max_result_chars": {
+   "name": "max_result_chars",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "logdir": {
+   "name": "logdir",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "parent_logdir": {
+   "name": "parent_logdir",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "returntype": {
+   "name": "ReturnType",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "subagent_continue": {
+   "name": "subagent_continue()",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context_turns": {
+   "name": "context_turns",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "redact_secrets": {
+   "name": "redact_secrets",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "workspace-context": {
+   "name": "workspace context",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "api-keys-tokens-and-passwords": {
+   "name": "API keys, tokens, and passwords",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "log-directory": {
+   "name": "log directory",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bounded-character-budget": {
+   "name": "bounded character budget",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fresh-context": {
+   "name": "fresh context",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -63160,6 +63277,36 @@
    "string": 0.909,
    "cosine": 0.884,
    "note": "notes-on-agentic-rag-retrieval-as-a-tool-call-2026",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "subagent_wait",
+   "b": "subagent_status",
+   "b_id": "subagent_status",
+   "string": 0.815,
+   "cosine": 0.821,
+   "note": "notes-on-subagent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "subagent_snapshots",
+   "b": "subagent_status",
+   "b_id": "subagent_status",
+   "string": 0.774,
+   "cosine": 0.807,
+   "note": "notes-on-subagent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fresh context",
+   "b": "fresh-context review",
+   "b_id": "fresh-context-review",
+   "string": 0.788,
+   "cosine": 0.898,
+   "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

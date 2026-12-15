@@ -1,0 +1,46 @@
+{
+ "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1009,
+ "completion_tokens": 860,
+ "reasoning_tokens": 675,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.5,
+ "completion_tokens_all": 860,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "subagent_read_log",
+   "relation": "uses",
+   "target": "log directory",
+   "verdict": "co_mention",
+   "reason": "Log directory is a location; subagent_read_log retrieves from it, not clearly uses it."
+  },
+  {
+   "id": 1,
+   "source": "subagent_wait",
+   "relation": "contrasts_with",
+   "target": "subagent_read_log",
+   "verdict": "supported",
+   "reason": "Quote contrasts subagent_read_log retrieval with subagent_wait's truncated view."
+  },
+  {
+   "id": 2,
+   "source": "gptme",
+   "relation": "uses",
+   "target": "fresh context",
+   "verdict": "co_mention",
+   "reason": "Quote says the child starts with fresh context, not gptme itself."
+  },
+  {
+   "id": 3,
+   "source": "bounded character budget",
+   "relation": "contrasts_with",
+   "target": "log directory",
+   "verdict": "supported",
+   "reason": "Quote contrasts truncated bounded-budget result with full log at directory."
+  }
+ ]
+}
