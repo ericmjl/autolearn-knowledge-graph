@@ -3401,6 +3401,13 @@
   "publication": "OpenHands Docs",
   "date": "2026-11-17"
  },
+ "we-are-changing-our-developer-productivity-experiment-design": {
+  "title": "We are Changing our Developer Productivity Experiment Design",
+  "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+  "authors": "METR",
+  "publication": "METR Blog",
+  "date": "2026-02-24"
+ },
  "webgrapheval-multi-turn-trajectory-evaluation-for-web-agents-using-graph-representation": {
   "title": "WebGraphEval: Multi-Turn Trajectory Evaluation for Web Agents using Graph Representation",
   "url": "https://arxiv.org/html/2510.19205",
