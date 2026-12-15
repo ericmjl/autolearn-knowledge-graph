@@ -18099,6 +18099,78 @@
   "how": "alias"
  },
  {
+  "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+  "kind": "evergreen",
+  "surface": "Golden-set drift",
+  "type": "Concept",
+  "quote": "Golden-set drift shows up as divergence between experiment scores and production signals",
+  "id": "gold-set-drift",
+  "how": "auto-merge string=0.93 cos=0.94"
+ },
+ {
+  "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+  "kind": "evergreen",
+  "surface": "divergence",
+  "type": "Concept",
+  "quote": "The detection is the divergence.",
+  "id": "divergence",
+  "how": "new"
+ },
+ {
+  "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+  "kind": "evergreen",
+  "surface": "tolerance",
+  "type": "Concept",
+  "quote": "the tolerance on a tuned evaluator is a recall number that gets re-measured after every model swap and significant product change",
+  "id": "tolerance",
+  "how": "alias"
+ },
+ {
+  "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+  "kind": "evergreen",
+  "surface": "recall",
+  "type": "Metric",
+  "quote": "the tolerance on a tuned evaluator is a recall number that gets re-measured after every model swap and significant product change",
+  "id": "recall",
+  "how": "alias"
+ },
+ {
+  "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+  "kind": "evergreen",
+  "surface": "Langfuse",
+  "type": "Organization",
+  "quote": "In the Langfuse source note, the set is a living test suite carrying dated, deduped, versioned items, not a frozen fixture.",
+  "id": "langfuse",
+  "how": "alias"
+ },
+ {
+  "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "treat any gap between the golden set and production signals as a re-baseline event rather than a pass",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+  "kind": "evergreen",
+  "surface": "production signals",
+  "type": "Concept",
+  "quote": "Strong experiment scores alongside weakening production signals such as user feedback and online evaluator scores mean the set no longer represents traffic",
+  "id": "production-signals",
+  "how": "new"
+ },
+ {
+  "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+  "kind": "evergreen",
+  "surface": "re-baseline event",
+  "type": "Concept",
+  "quote": "treat any gap between the golden set and production signals as a re-baseline event rather than a pass",
+  "id": "re-baseline-event",
+  "how": "new"
+ },
+ {
   "note": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
   "kind": "evergreen",
   "surface": "Golden sets",
@@ -47439,6 +47511,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "Langfuse",
+  "type": "Organization",
+  "quote": "The Langfuse engineering guide defines a golden dataset",
+  "id": "langfuse",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "defines a golden dataset as a curated collection of inputs with reviewed reference outputs",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "reviewed reference outputs",
+  "type": "Concept",
+  "quote": "a curated collection of inputs with reviewed reference outputs",
+  "id": "reviewed-reference-outputs",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "production signals",
+  "type": "Concept",
+  "quote": "production signals such as user feedback or online evaluator scores weaken",
+  "id": "production-signals",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "dataset drift",
+  "type": "Concept",
+  "quote": "Dataset drift is detected by divergence between experiment scores and production signals.",
+  "id": "dataset-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "synthetic items",
+  "type": "Concept",
+  "quote": "Synthetic items fill gaps but must extend, not replace, a production-grounded core.",
+  "id": "synthetic-items",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "production-grounded core",
+  "type": "Concept",
+  "quote": "Synthetic items fill gaps but must extend, not replace, a production-grounded core.",
+  "id": "production-grounded-core",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "failure modes",
+  "type": "Concept",
+  "quote": "Coverage of failure modes, not just happy paths, matters most",
+  "id": "failure-modes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "dataset",
+  "type": "Dataset",
+  "quote": "Every failure mode that caused an incident or support ticket belongs in the dataset.",
+  "id": "dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "append-mostly log",
+  "type": "Concept",
+  "quote": "the set is an append-mostly log with dated items",
+  "id": "append-mostly-log",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "CI regression gates",
+  "type": "Method",
+  "quote": "CI regression gates that fail on a delta against a designated baseline",
+  "id": "ci-regression-gates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+  "kind": "source-note",
+  "surface": "pinned versions",
+  "type": "Concept",
+  "quote": "experiments run against pinned versions",
+  "id": "pinned-versions",
+  "how": "new"
+ },
+ {
   "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",
   "kind": "source-note",
   "surface": "Golden eval datasets",
@@ -75606,7 +75786,7 @@
   "type": "Concept",
   "quote": "The authors introduce Schema, a topology-aware evaluation framework for scientific agents, which rebuilds benchmark tasks from a scientific concept graph and scores agent trajectories instead of only final answers.",
   "id": "scientific-concept-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
@@ -75615,7 +75795,7 @@
   "type": "Tool",
   "quote": "then Intervention edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger so the rerun strictly isolates the downstream impact.",
   "id": "agdebugger",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
@@ -75624,7 +75804,7 @@
   "type": "Method",
   "quote": "then Intervention edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger so the rerun strictly isolates the downstream impact.",
   "id": "intervention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
@@ -75651,7 +75831,7 @@
   "type": "Dataset",
   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268.",
   "id": "protein-domain",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
@@ -75660,7 +75840,7 @@
   "type": "Metric",
   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268.",
   "id": "hs-w",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
@@ -75669,7 +75849,7 @@
   "type": "Concept",
   "quote": "Wrong answers are driven mainly by mapping errors (retrieving correct evidence but failing to connect it), which are comparatively recoverable, while fact errors exhibit the lowest repairability",
   "id": "mapping-errors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
@@ -75678,7 +75858,7 @@
   "type": "Concept",
   "quote": "Wrong answers are driven mainly by mapping errors (retrieving correct evidence but failing to connect it), which are comparatively recoverable, while fact errors exhibit the lowest repairability",
   "id": "fact-errors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
@@ -75687,7 +75867,7 @@
   "type": "Concept",
   "quote": "Hub concepts remain comparatively recoverable, whereas long-tail rare concepts collapse to near-zero repairability",
   "id": "hub-concepts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
@@ -75696,7 +75876,7 @@
   "type": "Concept",
   "quote": "Hub concepts remain comparatively recoverable, whereas long-tail rare concepts collapse to near-zero repairability",
   "id": "long-tail-rare-concepts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-training-agents-to-self-report-misbehavior-78bfbc",
@@ -98529,7 +98709,7 @@
   "type": "Concept",
   "quote": "Topology-weighted severity ranks errors that sit on highly connected concept hubs above errors on peripheral concepts, and that ordering is invisible to terminal accuracy.",
   "id": "topology-weighted-severity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
@@ -98538,7 +98718,7 @@
   "type": "Metric",
   "quote": "Topology-weighted severity ranks errors that sit on highly connected concept hubs above errors on peripheral concepts, and that ordering is invisible to terminal accuracy.",
   "id": "terminal-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
@@ -98583,7 +98763,7 @@
   "type": "Concept",
   "quote": "the token-level delta localizes the ungrounded span in one answer, and the graph-weighted severity quantifies what the error costs if it propagates through a chain that depends on it.",
   "id": "token-level-delta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
@@ -98592,7 +98772,7 @@
   "type": "Concept",
   "quote": "the token-level delta localizes the ungrounded span in one answer, and the graph-weighted severity quantifies what the error costs if it propagates through a chain that depends on it.",
   "id": "graph-weighted-severity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",

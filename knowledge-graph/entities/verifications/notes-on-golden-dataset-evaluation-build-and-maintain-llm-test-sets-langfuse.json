@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 976,
+ "completion_tokens": 848,
+ "reasoning_tokens": 648,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.1,
+ "completion_tokens_all": 848,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "golden dataset",
+   "relation": "proposed_by",
+   "target": "Langfuse",
+   "verdict": "supported",
+   "reason": "Langfuse engineering guide defines the golden dataset."
+  },
+  {
+   "id": 1,
+   "source": "golden dataset",
+   "relation": "depends_on",
+   "target": "reviewed reference outputs",
+   "verdict": "wrong_type",
+   "reason": "Quote says golden dataset comprises inputs with reviewed reference outputs, not that it depends on them."
+  },
+  {
+   "id": 2,
+   "source": "dataset drift",
+   "relation": "depends_on",
+   "target": "production signals",
+   "verdict": "co_mention",
+   "reason": "Production signals are mentioned as one side of divergence, not as a dependency."
+  },
+  {
+   "id": 3,
+   "source": "synthetic items",
+   "relation": "contrasts_with",
+   "target": "production-grounded core",
+   "verdict": "supported",
+   "reason": "Synthetic items must extend, not replace, the production-grounded core."
+  },
+  {
+   "id": 4,
+   "source": "failure modes",
+   "relation": "part_of",
+   "target": "dataset",
+   "verdict": "supported",
+   "reason": "Failure modes belong in the dataset."
+  }
+ ]
+}

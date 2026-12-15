@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e50f2125c812c6db",
+ "extracted_at": "2026-12-14T19:19:34-05:00",
+ "prompt_tokens": 1848,
+ "completion_tokens": 6297,
+ "reasoning_tokens": 5503,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 226.4,
+ "completion_tokens_all": 6297,
+ "entities": [
+  {
+   "name": "Langfuse",
+   "type": "Organization",
+   "quote": "The Langfuse engineering guide defines a golden dataset"
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "defines a golden dataset as a curated collection of inputs with reviewed reference outputs"
+  },
+  {
+   "name": "reviewed reference outputs",
+   "type": "Concept",
+   "quote": "a curated collection of inputs with reviewed reference outputs"
+  },
+  {
+   "name": "production signals",
+   "type": "Concept",
+   "quote": "production signals such as user feedback or online evaluator scores weaken"
+  },
+  {
+   "name": "dataset drift",
+   "type": "Concept",
+   "quote": "Dataset drift is detected by divergence between experiment scores and production signals."
+  },
+  {
+   "name": "synthetic items",
+   "type": "Concept",
+   "quote": "Synthetic items fill gaps but must extend, not replace, a production-grounded core."
+  },
+  {
+   "name": "production-grounded core",
+   "type": "Concept",
+   "quote": "Synthetic items fill gaps but must extend, not replace, a production-grounded core."
+  },
+  {
+   "name": "failure modes",
+   "type": "Concept",
+   "quote": "Coverage of failure modes, not just happy paths, matters most"
+  },
+  {
+   "name": "dataset",
+   "type": "Dataset",
+   "quote": "Every failure mode that caused an incident or support ticket belongs in the dataset."
+  },
+  {
+   "name": "append-mostly log",
+   "type": "Concept",
+   "quote": "the set is an append-mostly log with dated items"
+  },
+  {
+   "name": "CI regression gates",
+   "type": "Method",
+   "quote": "CI regression gates that fail on a delta against a designated baseline"
+  },
+  {
+   "name": "pinned versions",
+   "type": "Concept",
+   "quote": "experiments run against pinned versions"
+  }
+ ],
+ "relations": [
+  {
+   "source": "golden dataset",
+   "relation": "proposed_by",
+   "target": "Langfuse",
+   "quote": "The Langfuse engineering guide defines a golden dataset",
+   "verifier": "supported",
+   "verifier_reason": "Langfuse engineering guide defines the golden dataset."
+  },
+  {
+   "source": "synthetic items",
+   "relation": "contrasts_with",
+   "target": "production-grounded core",
+   "quote": "Synthetic items fill gaps but must extend, not replace, a production-grounded core.",
+   "verifier": "supported",
+   "verifier_reason": "Synthetic items must extend, not replace, the production-grounded core."
+  },
+  {
+   "source": "failure modes",
+   "relation": "part_of",
+   "target": "dataset",
+   "quote": "Every failure mode that caused an incident or support ticket belongs in the dataset.",
+   "verifier": "supported",
+   "verifier_reason": "Failure modes belong in the dataset."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "golden dataset",
+   "relation": "depends_on",
+   "target": "reviewed reference outputs",
+   "quote": "defines a golden dataset as a curated collection of inputs with reviewed reference outputs",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says golden dataset comprises inputs with reviewed reference outputs, not that it depends on them."
+  },
+  {
+   "source": "dataset drift",
+   "relation": "depends_on",
+   "target": "production signals",
+   "quote": "Dataset drift is detected by divergence between experiment scores and production signals.",
+   "verifier": "co_mention",
+   "verifier_reason": "Production signals are mentioned as one side of divergence, not as a dependency."
+  }
+ ]
+}

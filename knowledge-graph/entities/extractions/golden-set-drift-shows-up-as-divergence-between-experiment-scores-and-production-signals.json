@@ -1,0 +1,93 @@
+{
+ "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f55bd459383d4556",
+ "extracted_at": "2026-12-14T19:18:04-05:00",
+ "prompt_tokens": 1344,
+ "completion_tokens": 3105,
+ "reasoning_tokens": 2380,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 136.7,
+ "completion_tokens_all": 3105,
+ "entities": [
+  {
+   "name": "Golden-set drift",
+   "type": "Concept",
+   "quote": "Golden-set drift shows up as divergence between experiment scores and production signals"
+  },
+  {
+   "name": "divergence",
+   "type": "Concept",
+   "quote": "The detection is the divergence."
+  },
+  {
+   "name": "tolerance",
+   "type": "Concept",
+   "quote": "the tolerance on a tuned evaluator is a recall number that gets re-measured after every model swap and significant product change"
+  },
+  {
+   "name": "recall",
+   "type": "Metric",
+   "quote": "the tolerance on a tuned evaluator is a recall number that gets re-measured after every model swap and significant product change"
+  },
+  {
+   "name": "Langfuse",
+   "type": "Organization",
+   "quote": "In the Langfuse source note, the set is a living test suite carrying dated, deduped, versioned items, not a frozen fixture."
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "treat any gap between the golden set and production signals as a re-baseline event rather than a pass"
+  },
+  {
+   "name": "production signals",
+   "type": "Concept",
+   "quote": "Strong experiment scores alongside weakening production signals such as user feedback and online evaluator scores mean the set no longer represents traffic"
+  },
+  {
+   "name": "re-baseline event",
+   "type": "Concept",
+   "quote": "treat any gap between the golden set and production signals as a re-baseline event rather than a pass"
+  }
+ ],
+ "relations": [
+  {
+   "source": "tolerance",
+   "relation": "measured_by",
+   "target": "recall",
+   "quote": "the tolerance on a tuned evaluator is a recall number that gets re-measured after every model swap and significant product change",
+   "verifier": "supported",
+   "verifier_reason": "Quote states tolerance is a recall number, re-measured after changes."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Golden-set drift",
+   "relation": "uses",
+   "target": "divergence",
+   "quote": "Golden-set drift shows up as divergence between experiment scores and production signals",
+   "verifier": "co_mention",
+   "verifier_reason": "Drift is described as showing up as divergence, not as using divergence."
+  },
+  {
+   "source": "golden set",
+   "relation": "contrasts_with",
+   "target": "production signals",
+   "quote": "treat any gap between the golden set and production signals as a re-baseline event rather than a pass",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions gap between golden set and production signals, not contrast."
+  }
+ ]
+}

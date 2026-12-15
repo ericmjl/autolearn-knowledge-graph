@@ -10602,7 +10602,8 @@
    "name": "Gold-set drift",
    "type": "Concept",
    "aliases": [
-    "Gold set drift"
+    "Gold set drift",
+    "Golden-set drift"
    ],
    "status": "auto"
   },
@@ -42315,6 +42316,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "divergence": {
+   "name": "divergence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-signals": {
+   "name": "production signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-baseline-event": {
+   "name": "re-baseline event",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reviewed-reference-outputs": {
+   "name": "reviewed reference outputs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dataset-drift": {
+   "name": "dataset drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-items": {
+   "name": "synthetic items",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-grounded-core": {
+   "name": "production-grounded core",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-modes": {
+   "name": "failure modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "append-mostly-log": {
+   "name": "append-mostly log",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-regression-gates": {
+   "name": "CI regression gates",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pinned-versions": {
+   "name": "pinned versions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -62500,6 +62567,76 @@
    "string": 0.776,
    "cosine": 0.854,
    "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "divergence",
+   "b": "trajectory divergence",
+   "b_id": "trajectory-divergence",
+   "string": 0.645,
+   "cosine": 0.868,
+   "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production signals",
+   "b": "online production signals",
+   "b_id": "online-production-signals",
+   "string": 0.829,
+   "cosine": 0.89,
+   "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "re-baseline event",
+   "b": "re-baseline",
+   "b_id": "re-baseline",
+   "string": 0.786,
+   "cosine": 0.897,
+   "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dataset drift",
+   "b": "Data drift",
+   "b_id": "data-drift",
+   "string": 0.87,
+   "cosine": 0.88,
+   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic items",
+   "b": "synthetic checks",
+   "b_id": "synthetic-checks",
+   "string": 0.759,
+   "cosine": 0.83,
+   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "failure modes",
+   "b": "Silent Failure Mode",
+   "b_id": "silent-failure-mode",
+   "string": 0.774,
+   "cosine": 0.846,
+   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CI regression gates",
+   "b": "Regression Gates",
+   "b_id": "regression-gates",
+   "string": 0.909,
+   "cosine": 0.895,
+   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
