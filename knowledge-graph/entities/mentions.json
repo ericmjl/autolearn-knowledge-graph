@@ -14028,7 +14028,7 @@
   "type": "Concept",
   "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable",
   "id": "deterministic-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
@@ -14037,7 +14037,7 @@
   "type": "Concept",
   "quote": "Deterministic replay of stored traces keeps unstructured dialogue auditable",
   "id": "stored-traces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
@@ -14064,7 +14064,7 @@
   "type": "Metric",
   "quote": "alarming at a z-score of 4",
   "id": "z-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
@@ -14073,7 +14073,7 @@
   "type": "Tool",
   "quote": "Then reach for a query against the trace store before the chat transcript",
   "id": "trace-store",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable",
@@ -14091,7 +14091,7 @@
   "type": "Concept",
   "quote": "Instrument the trace spine before a second agent arrives",
   "id": "trace-spine",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "diversity-of-reasoning-paths-beats-deeper-search-in-one-tree",
@@ -73023,7 +73023,7 @@
   "type": "Tool",
   "quote": "organized around five canonical failure modes (looped reasoning, tool spoofing, context exhaustion, goal drift, silent success on the wrong task) and a deterministic-harness reference implementation",
   "id": "deterministic-harness-reference-implementation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
@@ -73032,7 +73032,7 @@
   "type": "Concept",
   "quote": "Its deployment chapter states the observability contract: per-step tracing with structured data, queryable traces, deterministic replay of historical sessions, and drift detection on output distributions.",
   "id": "observability-contract",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
@@ -73059,7 +73059,7 @@
   "type": "Tool",
   "quote": "Replay substitutes a RecordedPolicy and re-runs the harness",
   "id": "recordedpolicy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
@@ -73086,7 +73086,7 @@
   "type": "Method",
   "quote": "pairs cost-and-latency budgets enforced at the tool-call level with prompt versioning",
   "id": "prompt-versioning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
@@ -73104,7 +73104,7 @@
   "type": "Concept",
   "quote": "Structured outputs include a rationale: str field per decision",
   "id": "rationale",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
@@ -75589,6 +75589,114 @@
   "quote": "Centralized coordination improved performance by 80.9% over a single agent",
   "id": "single-agent",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "Schema",
+  "type": "Method",
+  "quote": "The authors introduce Schema, a topology-aware evaluation framework for scientific agents, which rebuilds benchmark tasks from a scientific concept graph and scores agent trajectories instead of only final answers.",
+  "id": "schema",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "scientific concept graph",
+  "type": "Concept",
+  "quote": "The authors introduce Schema, a topology-aware evaluation framework for scientific agents, which rebuilds benchmark tasks from a scientific concept graph and scores agent trajectories instead of only final answers.",
+  "id": "scientific-concept-graph",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "AGDebugger",
+  "type": "Tool",
+  "quote": "then Intervention edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger so the rerun strictly isolates the downstream impact.",
+  "id": "agdebugger",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "Intervention",
+  "type": "Method",
+  "quote": "then Intervention edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger so the rerun strictly isolates the downstream impact.",
+  "id": "intervention",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268.",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "GPT-5.4-mini",
+  "type": "Tool",
+  "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268.",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "Protein Domain",
+  "type": "Dataset",
+  "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268.",
+  "id": "protein-domain",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "HS^w",
+  "type": "Metric",
+  "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268.",
+  "id": "hs-w",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "mapping errors",
+  "type": "Concept",
+  "quote": "Wrong answers are driven mainly by mapping errors (retrieving correct evidence but failing to connect it), which are comparatively recoverable, while fact errors exhibit the lowest repairability",
+  "id": "mapping-errors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "fact errors",
+  "type": "Concept",
+  "quote": "Wrong answers are driven mainly by mapping errors (retrieving correct evidence but failing to connect it), which are comparatively recoverable, while fact errors exhibit the lowest repairability",
+  "id": "fact-errors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "hub concepts",
+  "type": "Concept",
+  "quote": "Hub concepts remain comparatively recoverable, whereas long-tail rare concepts collapse to near-zero repairability",
+  "id": "hub-concepts",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+  "kind": "source-note",
+  "surface": "long-tail rare concepts",
+  "type": "Concept",
+  "quote": "Hub concepts remain comparatively recoverable, whereas long-tail rare concepts collapse to near-zero repairability",
+  "id": "long-tail-rare-concepts",
+  "how": "new"
  },
  {
   "note": "notes-on-training-agents-to-self-report-misbehavior-78bfbc",
@@ -98413,6 +98521,78 @@
   "quote": "Names and descriptions are the selection surface, and once every tool rests on that surface the visible pool stops identifying the right tool.",
   "id": "selection-surface",
   "how": "alias"
+ },
+ {
+  "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+  "kind": "evergreen",
+  "surface": "topology-weighted severity",
+  "type": "Concept",
+  "quote": "Topology-weighted severity ranks errors that sit on highly connected concept hubs above errors on peripheral concepts, and that ordering is invisible to terminal accuracy.",
+  "id": "topology-weighted-severity",
+  "how": "new"
+ },
+ {
+  "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+  "kind": "evergreen",
+  "surface": "terminal accuracy",
+  "type": "Metric",
+  "quote": "Topology-weighted severity ranks errors that sit on highly connected concept hubs above errors on peripheral concepts, and that ordering is invisible to terminal accuracy.",
+  "id": "terminal-accuracy",
+  "how": "new"
+ },
+ {
+  "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+  "kind": "evergreen",
+  "surface": "HS^w",
+  "type": "Metric",
+  "quote": "yet differ sharply in topology-weighted severity, HS^w 0.362 versus 0.268.",
+  "id": "hs-w",
+  "how": "alias"
+ },
+ {
+  "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+  "kind": "evergreen",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59)",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+  "kind": "evergreen",
+  "surface": "GPT-5.4-mini",
+  "type": "Tool",
+  "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59)",
+  "id": "gpt-5-mini",
+  "how": "alias"
+ },
+ {
+  "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+  "kind": "evergreen",
+  "surface": "Protein-domain",
+  "type": "Dataset",
+  "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59)",
+  "id": "protein-domain",
+  "how": "alias"
+ },
+ {
+  "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+  "kind": "evergreen",
+  "surface": "token-level delta",
+  "type": "Concept",
+  "quote": "the token-level delta localizes the ungrounded span in one answer, and the graph-weighted severity quantifies what the error costs if it propagates through a chain that depends on it.",
+  "id": "token-level-delta",
+  "how": "new"
+ },
+ {
+  "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+  "kind": "evergreen",
+  "surface": "graph-weighted severity",
+  "type": "Concept",
+  "quote": "the token-level delta localizes the ungrounded span in one answer, and the graph-weighted severity quantifies what the error costs if it propagates through a chain that depends on it.",
+  "id": "graph-weighted-severity",
+  "how": "new"
  },
  {
   "note": "trace-graphs-make-agent-audit-a-backward-walk-from-claim-to-evidence",

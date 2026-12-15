@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1307,
+ "completion_tokens": 986,
+ "reasoning_tokens": 626,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.3,
+ "completion_tokens_all": 986,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Schema",
+   "relation": "uses",
+   "target": "scientific concept graph",
+   "verdict": "supported",
+   "reason": "Schema rebuilds benchmark tasks from a scientific concept graph."
+  },
+  {
+   "id": 1,
+   "source": "Intervention",
+   "relation": "uses",
+   "target": "AGDebugger",
+   "verdict": "supported",
+   "reason": "Intervention freezes upstream state via AGDebugger."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "evaluated_on",
+   "target": "Protein Domain",
+   "verdict": "supported",
+   "reason": "DeepSeek-V4-Flash is tied on Protein Domain accuracy."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "Protein Domain",
+   "verdict": "supported",
+   "reason": "GPT-5.4-mini is tied on Protein Domain accuracy."
+  },
+  {
+   "id": 4,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "HS^w",
+   "verdict": "supported",
+   "reason": "DeepSeek-V4-Flash has HS^w 0.362 in trajectory quality."
+  },
+  {
+   "id": 5,
+   "source": "GPT-5.4-mini",
+   "relation": "measured_by",
+   "target": "HS^w",
+   "verdict": "supported",
+   "reason": "GPT-5.4-mini has HS^w 0.268 in trajectory quality."
+  },
+  {
+   "id": 6,
+   "source": "mapping errors",
+   "relation": "contrasts_with",
+   "target": "fact errors",
+   "verdict": "supported",
+   "reason": "Mapping errors are contrasted with fact errors on repairability."
+  },
+  {
+   "id": 7,
+   "source": "hub concepts",
+   "relation": "contrasts_with",
+   "target": "long-tail rare concepts",
+   "verdict": "supported",
+   "reason": "Hub concepts contrast with long-tail rare concepts on repairability."
+  },
+  {
+   "id": 8,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-5.4-mini",
+   "verdict": "supported",
+   "reason": "The two models tie on accuracy but differ sharply in trajectory quality."
+  }
+ ]
+}

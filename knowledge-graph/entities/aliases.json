@@ -9094,7 +9094,8 @@
    "name": "GPT-5-mini",
    "type": "Tool",
    "aliases": [
-    "gpt-5.4-mini"
+    "gpt-5.4-mini",
+    "GPT-5.4-mini"
    ],
    "status": "auto"
   },
@@ -42234,6 +42235,86 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "scientific-concept-graph": {
+   "name": "scientific concept graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agdebugger": {
+   "name": "AGDebugger",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "intervention": {
+   "name": "Intervention",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "protein-domain": {
+   "name": "Protein Domain",
+   "type": "Dataset",
+   "aliases": [
+    "Protein-domain"
+   ],
+   "status": "auto"
+  },
+  "hs-w": {
+   "name": "HS^w",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mapping-errors": {
+   "name": "mapping errors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fact-errors": {
+   "name": "fact errors",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hub-concepts": {
+   "name": "hub concepts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-tail-rare-concepts": {
+   "name": "long-tail rare concepts",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "topology-weighted-severity": {
+   "name": "topology-weighted severity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "terminal-accuracy": {
+   "name": "terminal accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "token-level-delta": {
+   "name": "token-level delta",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "graph-weighted-severity": {
+   "name": "graph-weighted severity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -62369,6 +62450,56 @@
    "string": 0.75,
    "cosine": 0.826,
    "note": "notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Intervention",
+   "b": "interaction",
+   "b_id": "interaction",
+   "string": 0.783,
+   "cosine": 0.784,
+   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fact errors",
+   "b": "Factual errors",
+   "b_id": "factual-errors",
+   "string": 0.87,
+   "cosine": 0.915,
+   "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "terminal accuracy",
+   "b": "raw accuracy",
+   "b_id": "raw-accuracy",
+   "string": 0.759,
+   "cosine": 0.753,
+   "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "token-level delta",
+   "b": "token-level detection",
+   "b_id": "token-level-detection",
+   "string": 0.811,
+   "cosine": 0.827,
+   "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "graph-weighted severity",
+   "b": "topology-weighted severity",
+   "b_id": "topology-weighted-severity",
+   "string": 0.776,
+   "cosine": 0.854,
+   "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

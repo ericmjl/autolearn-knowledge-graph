@@ -1,0 +1,117 @@
+{
+ "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f292de1399cd3e99",
+ "extracted_at": "2026-12-14T18:22:38-05:00",
+ "prompt_tokens": 1514,
+ "completion_tokens": 4412,
+ "reasoning_tokens": 3283,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 239.4,
+ "completion_tokens_all": 4412,
+ "entities": [
+  {
+   "name": "topology-weighted severity",
+   "type": "Concept",
+   "quote": "Topology-weighted severity ranks errors that sit on highly connected concept hubs above errors on peripheral concepts, and that ordering is invisible to terminal accuracy."
+  },
+  {
+   "name": "terminal accuracy",
+   "type": "Metric",
+   "quote": "Topology-weighted severity ranks errors that sit on highly connected concept hubs above errors on peripheral concepts, and that ordering is invisible to terminal accuracy."
+  },
+  {
+   "name": "HS^w",
+   "type": "Metric",
+   "quote": "yet differ sharply in topology-weighted severity, HS^w 0.362 versus 0.268."
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "type": "Tool",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59)"
+  },
+  {
+   "name": "GPT-5.4-mini",
+   "type": "Tool",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59)"
+  },
+  {
+   "name": "Protein-domain",
+   "type": "Dataset",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59)"
+  },
+  {
+   "name": "token-level delta",
+   "type": "Concept",
+   "quote": "the token-level delta localizes the ungrounded span in one answer, and the graph-weighted severity quantifies what the error costs if it propagates through a chain that depends on it."
+  },
+  {
+   "name": "graph-weighted severity",
+   "type": "Concept",
+   "quote": "the token-level delta localizes the ungrounded span in one answer, and the graph-weighted severity quantifies what the error costs if it propagates through a chain that depends on it."
+  }
+ ],
+ "relations": [
+  {
+   "source": "topology-weighted severity",
+   "relation": "contrasts_with",
+   "target": "terminal accuracy",
+   "quote": "Topology-weighted severity ranks errors that sit on highly connected concept hubs above errors on peripheral concepts, and that ordering is invisible to terminal accuracy.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets topology-weighted severity ordering against terminal accuracy invisibility."
+  },
+  {
+   "source": "topology-weighted severity",
+   "relation": "measured_by",
+   "target": "HS^w",
+   "quote": "yet differ sharply in topology-weighted severity, HS^w 0.362 versus 0.268.",
+   "verifier": "supported",
+   "verifier_reason": "HS^w is the metric reported for topology-weighted severity values."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "evaluated_on",
+   "target": "Protein-domain",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states DeepSeek-V4-Flash ties on Protein-domain accuracy."
+  },
+  {
+   "source": "GPT-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "Protein-domain",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-5.4-mini ties on Protein-domain accuracy."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-5.4-mini",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein-domain accuracy (0.59) yet differ sharply in topology-weighted severity",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts tie on accuracy with sharp severity differences."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "token-level delta",
+   "relation": "contrasts_with",
+   "target": "graph-weighted severity",
+   "quote": "the token-level delta localizes the ungrounded span in one answer, and the graph-weighted severity quantifies what the error costs if it propagates through a chain that depends on it.",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are described as complementary, not set against each other."
+  }
+ ]
+}

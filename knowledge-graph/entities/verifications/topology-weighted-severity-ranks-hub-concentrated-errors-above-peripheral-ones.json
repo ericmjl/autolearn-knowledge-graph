@@ -1,0 +1,62 @@
+{
+ "note": "topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1133,
+ "completion_tokens": 792,
+ "reasoning_tokens": 552,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 60.9,
+ "completion_tokens_all": 792,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "topology-weighted severity",
+   "relation": "contrasts_with",
+   "target": "terminal accuracy",
+   "verdict": "supported",
+   "reason": "Quote sets topology-weighted severity ordering against terminal accuracy invisibility."
+  },
+  {
+   "id": 1,
+   "source": "topology-weighted severity",
+   "relation": "measured_by",
+   "target": "HS^w",
+   "verdict": "supported",
+   "reason": "HS^w is the metric reported for topology-weighted severity values."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "evaluated_on",
+   "target": "Protein-domain",
+   "verdict": "supported",
+   "reason": "Quote states DeepSeek-V4-Flash ties on Protein-domain accuracy."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "Protein-domain",
+   "verdict": "supported",
+   "reason": "Quote states GPT-5.4-mini ties on Protein-domain accuracy."
+  },
+  {
+   "id": 4,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-5.4-mini",
+   "verdict": "supported",
+   "reason": "Quote contrasts tie on accuracy with sharp severity differences."
+  },
+  {
+   "id": 5,
+   "source": "token-level delta",
+   "relation": "contrasts_with",
+   "target": "graph-weighted severity",
+   "verdict": "co_mention",
+   "reason": "Both are described as complementary, not set against each other."
+  }
+ ]
+}

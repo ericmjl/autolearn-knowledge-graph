@@ -1,0 +1,164 @@
+{
+ "note": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "7e9f7ae93c1c9cbb",
+ "extracted_at": "2026-12-14T18:23:36-05:00",
+ "prompt_tokens": 1851,
+ "completion_tokens": 5567,
+ "reasoning_tokens": 4015,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 297.6,
+ "completion_tokens_all": 5567,
+ "entities": [
+  {
+   "name": "Schema",
+   "type": "Method",
+   "quote": "The authors introduce Schema, a topology-aware evaluation framework for scientific agents, which rebuilds benchmark tasks from a scientific concept graph and scores agent trajectories instead of only final answers."
+  },
+  {
+   "name": "scientific concept graph",
+   "type": "Concept",
+   "quote": "The authors introduce Schema, a topology-aware evaluation framework for scientific agents, which rebuilds benchmark tasks from a scientific concept graph and scores agent trajectories instead of only final answers."
+  },
+  {
+   "name": "AGDebugger",
+   "type": "Tool",
+   "quote": "then Intervention edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger so the rerun strictly isolates the downstream impact."
+  },
+  {
+   "name": "Intervention",
+   "type": "Method",
+   "quote": "then Intervention edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger so the rerun strictly isolates the downstream impact."
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "type": "Tool",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268."
+  },
+  {
+   "name": "GPT-5.4-mini",
+   "type": "Tool",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268."
+  },
+  {
+   "name": "Protein Domain",
+   "type": "Dataset",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268."
+  },
+  {
+   "name": "HS^w",
+   "type": "Metric",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268."
+  },
+  {
+   "name": "mapping errors",
+   "type": "Concept",
+   "quote": "Wrong answers are driven mainly by mapping errors (retrieving correct evidence but failing to connect it), which are comparatively recoverable, while fact errors exhibit the lowest repairability"
+  },
+  {
+   "name": "fact errors",
+   "type": "Concept",
+   "quote": "Wrong answers are driven mainly by mapping errors (retrieving correct evidence but failing to connect it), which are comparatively recoverable, while fact errors exhibit the lowest repairability"
+  },
+  {
+   "name": "hub concepts",
+   "type": "Concept",
+   "quote": "Hub concepts remain comparatively recoverable, whereas long-tail rare concepts collapse to near-zero repairability"
+  },
+  {
+   "name": "long-tail rare concepts",
+   "type": "Concept",
+   "quote": "Hub concepts remain comparatively recoverable, whereas long-tail rare concepts collapse to near-zero repairability"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Schema",
+   "relation": "uses",
+   "target": "scientific concept graph",
+   "quote": "The authors introduce Schema, a topology-aware evaluation framework for scientific agents, which rebuilds benchmark tasks from a scientific concept graph",
+   "verifier": "supported",
+   "verifier_reason": "Schema rebuilds benchmark tasks from a scientific concept graph.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Intervention",
+   "relation": "uses",
+   "target": "AGDebugger",
+   "quote": "then Intervention edits a selected subset of hallucinated claims and freezes upstream state via AGDebugger",
+   "verifier": "supported",
+   "verifier_reason": "Intervention freezes upstream state via AGDebugger.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "evaluated_on",
+   "target": "Protein Domain",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59)",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek-V4-Flash is tied on Protein Domain accuracy."
+  },
+  {
+   "source": "GPT-5.4-mini",
+   "relation": "evaluated_on",
+   "target": "Protein Domain",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59)",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.4-mini is tied on Protein Domain accuracy."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "HS^w",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268.",
+   "verifier": "supported",
+   "verifier_reason": "DeepSeek-V4-Flash has HS^w 0.362 in trajectory quality."
+  },
+  {
+   "source": "GPT-5.4-mini",
+   "relation": "measured_by",
+   "target": "HS^w",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality, with topology-weighted hallucination severity (HS^w) of 0.362 vs 0.268.",
+   "verifier": "supported",
+   "verifier_reason": "GPT-5.4-mini has HS^w 0.268 in trajectory quality."
+  },
+  {
+   "source": "mapping errors",
+   "relation": "contrasts_with",
+   "target": "fact errors",
+   "quote": "Wrong answers are driven mainly by mapping errors (retrieving correct evidence but failing to connect it), which are comparatively recoverable, while fact errors exhibit the lowest repairability",
+   "verifier": "supported",
+   "verifier_reason": "Mapping errors are contrasted with fact errors on repairability."
+  },
+  {
+   "source": "hub concepts",
+   "relation": "contrasts_with",
+   "target": "long-tail rare concepts",
+   "quote": "Hub concepts remain comparatively recoverable, whereas long-tail rare concepts collapse to near-zero repairability",
+   "verifier": "supported",
+   "verifier_reason": "Hub concepts contrast with long-tail rare concepts on repairability."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "contrasts_with",
+   "target": "GPT-5.4-mini",
+   "quote": "DeepSeek-V4-Flash and GPT-5.4-mini tie on Protein Domain accuracy (0.59) yet differ sharply in trajectory quality",
+   "verifier": "supported",
+   "verifier_reason": "The two models tie on accuracy but differ sharply in trajectory quality."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}
