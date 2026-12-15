@@ -25724,7 +25724,9 @@
   "blinded-panel": {
    "name": "blinded panel",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "Blind panels"
+   ],
    "status": "auto"
   },
   "quarantine-and-attribution": {
@@ -43310,6 +43312,30 @@
   "target-definition": {
    "name": "target definition",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "familiarity-signal": {
+   "name": "familiarity signal",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-bias": {
+   "name": "self-bias",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "startrise": {
+   "name": "Startrise",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gpt-5.6-terra": {
+   "name": "GPT-5.6 Terra",
+   "type": "Tool",
    "aliases": [],
    "status": "auto"
   }
@@ -64157,6 +64183,26 @@
    "string": 0.75,
    "cosine": 0.739,
    "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-bias",
+   "b": "bias",
+   "b_id": "bias",
+   "string": 0.5,
+   "cosine": 0.872,
+   "note": "blind-panels-hide-names-not-self-preference-bias",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "GPT-5.6 Terra",
+   "b": "GPT-6 Astra",
+   "b_id": "gpt-6-astra",
+   "string": 0.75,
+   "cosine": 0.817,
+   "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

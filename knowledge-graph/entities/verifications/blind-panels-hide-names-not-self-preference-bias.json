@@ -1,0 +1,62 @@
+{
+ "note": "blind-panels-hide-names-not-self-preference-bias",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1143,
+ "completion_tokens": 1070,
+ "reasoning_tokens": 830,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 34.0,
+ "completion_tokens_all": 1070,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Haiku 4.5",
+   "relation": "measured_by",
+   "target": "self-bias",
+   "verdict": "supported",
+   "reason": "Quote reports self-bias value +7.04 for Claude Haiku 4.5."
+  },
+  {
+   "id": 1,
+   "source": "Claude Sonnet 5",
+   "relation": "measured_by",
+   "target": "self-bias",
+   "verdict": "supported",
+   "reason": "Quote reports self-bias value -1.39 for Claude Sonnet 5."
+  },
+  {
+   "id": 2,
+   "source": "self-bias",
+   "relation": "depends_on",
+   "target": "Leniency",
+   "verdict": "supported",
+   "reason": "Leniency must be subtracted before self-bias is read."
+  },
+  {
+   "id": 3,
+   "source": "Claude Opus 5",
+   "relation": "part_of",
+   "target": "Blind panels",
+   "verdict": "supported",
+   "reason": "Opus 5 sat on its own blind panel."
+  },
+  {
+   "id": 4,
+   "source": "error-rate channel",
+   "relation": "contrasts_with",
+   "target": "authorship channel",
+   "verdict": "supported",
+   "reason": "Error-rate channel is kept honest while authorship channel survives."
+  },
+  {
+   "id": 5,
+   "source": "Blind panels",
+   "relation": "contrasts_with",
+   "target": "self-preference bias",
+   "verdict": "supported",
+   "reason": "Blind panels hide names, not self-preference bias."
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "810905470952db72",
+ "extracted_at": "2026-12-15T08:22:41-05:00",
+ "prompt_tokens": 2086,
+ "completion_tokens": 6434,
+ "reasoning_tokens": 5372,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 461.8,
+ "completion_tokens_all": 18434,
+ "entities": [
+  {
+   "name": "Startrise",
+   "type": "Organization",
+   "quote": "A Startrise audit made ten frontier models grade each other's frontend work"
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "Claude Haiku 4.5 was simultaneously the most lenient and the most self-favouring judge"
+  },
+  {
+   "name": "Claude Sonnet 5",
+   "type": "Tool",
+   "quote": "Claude Sonnet 5 (-1.39), Grok 4.5 (-0.93), and Kimi K3 (-0.83) all rated their own work below the panel gave it"
+  },
+  {
+   "name": "Claude Opus 5",
+   "type": "Tool",
+   "quote": "Claude Opus 5 was the harshest judge yet still favoured its own work."
+  },
+  {
+   "name": "GPT-5.6 Terra",
+   "type": "Tool",
+   "quote": "GPT-5.6 Terra finished 6th on the leaderboard yet paired a 17.30 discrimination"
+  },
+  {
+   "name": "GPT-5.6 Luna",
+   "type": "Tool",
+   "quote": "behind only GPT-5.6 Luna's 17.65"
+  },
+  {
+   "name": "Kimi K3",
+   "type": "Tool",
+   "quote": "Kimi K3 (-0.83)"
+  },
+  {
+   "name": "self-bias",
+   "type": "Metric",
+   "quote": "Measured self-bias ranged from +7.04 (Claude Haiku 4.5) to -1.39 (Claude Sonnet 5)"
+  },
+  {
+   "name": "leniency",
+   "type": "Metric",
+   "quote": "Leniency is the judge's mean score relative to the panel average (positive grades soft)"
+  },
+  {
+   "name": "discrimination",
+   "type": "Metric",
+   "quote": "17.30 discrimination"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "strong agreement (3.94, lower is better)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Haiku 4.5",
+   "relation": "measured_by",
+   "target": "self-bias",
+   "quote": "Measured self-bias ranged from +7.04 (Claude Haiku 4.5) to -1.39 (Claude Sonnet 5) across ten judges.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports measured self-bias for Claude Haiku 4.5."
+  },
+  {
+   "source": "Claude Sonnet 5",
+   "relation": "measured_by",
+   "target": "self-bias",
+   "quote": "Measured self-bias ranged from +7.04 (Claude Haiku 4.5) to -1.39 (Claude Sonnet 5) across ten judges.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly reports measured self-bias for Claude Sonnet 5."
+  },
+  {
+   "source": "GPT-5.6 Terra",
+   "relation": "measured_by",
+   "target": "discrimination",
+   "quote": "GPT-5.6 Terra finished 6th on the leaderboard yet paired a 17.30 discrimination",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.6 Terra's discrimination value."
+  },
+  {
+   "source": "GPT-5.6 Luna",
+   "relation": "measured_by",
+   "target": "discrimination",
+   "quote": "GPT-5.6 Terra finished 6th on the leaderboard yet paired a 17.30 discrimination (second-widest spread between best and worst work, behind only GPT-5.6 Luna's 17.65)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.6 Luna's discrimination value."
+  },
+  {
+   "source": "GPT-5.6 Terra",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "GPT-5.6 Terra finished 6th on the leaderboard yet paired a 17.30 discrimination (second-widest spread between best and worst work, behind only GPT-5.6 Luna's 17.65) with strong agreement (3.94, lower is better)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT-5.6 Terra's agreement value."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Claude Opus 5",
+    "relation": "measured_by",
+    "target": "leniency",
+    "quote": "Claude Opus 5 graded the field 7.25 points below the panel average (leniency -7.25)"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1129,
+ "completion_tokens": 738,
+ "reasoning_tokens": 537,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.4,
+ "completion_tokens_all": 738,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Haiku 4.5",
+   "relation": "measured_by",
+   "target": "self-bias",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports measured self-bias for Claude Haiku 4.5."
+  },
+  {
+   "id": 1,
+   "source": "Claude Sonnet 5",
+   "relation": "measured_by",
+   "target": "self-bias",
+   "verdict": "supported",
+   "reason": "Quote explicitly reports measured self-bias for Claude Sonnet 5."
+  },
+  {
+   "id": 2,
+   "source": "GPT-5.6 Terra",
+   "relation": "measured_by",
+   "target": "discrimination",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.6 Terra's discrimination value."
+  },
+  {
+   "id": 3,
+   "source": "GPT-5.6 Luna",
+   "relation": "measured_by",
+   "target": "discrimination",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.6 Luna's discrimination value."
+  },
+  {
+   "id": 4,
+   "source": "GPT-5.6 Terra",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Quote reports GPT-5.6 Terra's agreement value."
+  }
+ ]
+}

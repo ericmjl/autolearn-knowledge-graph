@@ -3696,7 +3696,7 @@
   "type": "Concept",
   "quote": "A trial-level canary turns a score dip into a sized response",
   "id": "trial-level-canary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -3705,7 +3705,7 @@
   "type": "Concept",
   "quote": "A score dip is only a signal to act when the record keeps results for each item and each trial",
   "id": "score-dip",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -3714,7 +3714,7 @@
   "type": "Concept",
   "quote": "The per-trial machinery comes from the grader note: unreliable cases get three samples with a majority decision",
   "id": "per-trial-machinery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -3723,7 +3723,7 @@
   "type": "Method",
   "quote": "unreliable cases get three samples with a majority decision",
   "id": "majority-decision",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -3732,7 +3732,7 @@
   "type": "Method",
   "quote": "the trial count and the majority rule serve the declared boundary rather than the other way around",
   "id": "majority-rule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -3750,7 +3750,7 @@
   "type": "Method",
   "quote": "or uses a sequential inference method",
   "id": "sequential-inference-method",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -3759,7 +3759,7 @@
   "type": "Method",
   "quote": "repeated fixed-sample checks stopped at a threshold break the advertised false-positive guarantee",
   "id": "repeated-fixed-sample-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -3768,7 +3768,7 @@
   "type": "Concept",
   "quote": "repeated fixed-sample checks stopped at a threshold break the advertised false-positive guarantee",
   "id": "false-positive-guarantee",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-trial-level-canary-turns-a-score-dip-into-a-sized-response",
@@ -3795,7 +3795,7 @@
   "type": "Concept",
   "quote": "threshold crossing starts a defined response, investigate, reproduce, and contain",
   "id": "defined-response",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-vendor-refresh-is-a-pre-registered-re-audit-trigger-not-a-new-baseline",
@@ -8286,6 +8286,96 @@
   "type": "Concept",
   "quote": "Negative rubrics and subjective topics like communication and emergency referrals are particularly susceptible",
   "id": "negative-rubrics",
+  "how": "alias"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "self-preference bias",
+  "type": "Concept",
+  "quote": "Blind panels hide names, not self-preference bias",
+  "id": "self-preference-bias",
+  "how": "alias"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "Blind panels",
+  "type": "Method",
+  "quote": "Blind panels hide names, not self-preference bias",
+  "id": "blinded-panel",
+  "how": "auto-merge string=0.92 cos=0.93"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "familiarity signal",
+  "type": "Concept",
+  "quote": "Scores carry a familiarity signal: models prefer text that feels familiar to them, and nothing is more familiar than a model's own output.",
+  "id": "familiarity-signal",
+  "how": "new"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "self-bias",
+  "type": "Metric",
+  "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5.",
+  "id": "self-bias",
+  "how": "new"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "Leniency",
+  "type": "Metric",
+  "quote": "Leniency must be subtracted before self-bias is read, because a generous grader and a self-favouring grader are different failures.",
+  "id": "leniency",
+  "how": "alias"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5.",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "Claude Sonnet 5",
+  "type": "Tool",
+  "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5.",
+  "id": "claude-sonnet-5",
+  "how": "alias"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "Claude Opus 5",
+  "type": "Tool",
+  "quote": "Claude Opus 5 graded the field 7.25 points below the panel average yet still awarded itself +2.87, and because Opus 5 won the benchmark and sat on its own blind panel, the results were reported as a tie, not a win.",
+  "id": "claude-opus-5",
+  "how": "alias"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "error-rate channel",
+  "type": "Concept",
+  "quote": "a scheduled refresh keeps the error-rate channel honest while the authorship channel survives",
+  "id": "error-rate-channel",
+  "how": "alias"
+ },
+ {
+  "note": "blind-panels-hide-names-not-self-preference-bias",
+  "kind": "evergreen",
+  "surface": "authorship channel",
+  "type": "Concept",
+  "quote": "a scheduled refresh keeps the error-rate channel honest while the authorship channel survives",
+  "id": "authorship-channel",
   "how": "alias"
  },
  {
@@ -56889,6 +56979,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "Startrise",
+  "type": "Organization",
+  "quote": "A Startrise audit made ten frontier models grade each other's frontend work",
+  "id": "startrise",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "Claude Haiku 4.5",
+  "type": "Tool",
+  "quote": "Claude Haiku 4.5 was simultaneously the most lenient and the most self-favouring judge",
+  "id": "claude-haiku-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "Claude Sonnet 5",
+  "type": "Tool",
+  "quote": "Claude Sonnet 5 (-1.39), Grok 4.5 (-0.93), and Kimi K3 (-0.83) all rated their own work below the panel gave it",
+  "id": "claude-sonnet-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "Claude Opus 5",
+  "type": "Tool",
+  "quote": "Claude Opus 5 was the harshest judge yet still favoured its own work.",
+  "id": "claude-opus-5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Terra",
+  "type": "Tool",
+  "quote": "GPT-5.6 Terra finished 6th on the leaderboard yet paired a 17.30 discrimination",
+  "id": "gpt-5.6-terra",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Luna",
+  "type": "Tool",
+  "quote": "behind only GPT-5.6 Luna's 17.65",
+  "id": "gpt-5.6-luna",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "Kimi K3",
+  "type": "Tool",
+  "quote": "Kimi K3 (-0.83)",
+  "id": "kimi-k3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "self-bias",
+  "type": "Metric",
+  "quote": "Measured self-bias ranged from +7.04 (Claude Haiku 4.5) to -1.39 (Claude Sonnet 5)",
+  "id": "self-bias",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "leniency",
+  "type": "Metric",
+  "quote": "Leniency is the judge's mean score relative to the panel average (positive grades soft)",
+  "id": "leniency",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "discrimination",
+  "type": "Metric",
+  "quote": "17.30 discrimination",
+  "id": "discrimination",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise",
+  "kind": "source-note",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "strong agreement (3.94, lower is better)",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-llm-as-a-judge-calibration-for-code-evaluation-datrick",
   "kind": "source-note",
   "surface": "judge",
@@ -58461,7 +58650,7 @@
   "type": "Concept",
   "quote": "A post-launch eval canary can show whether quality appears to have slipped, but a lower score alone cannot say why.",
   "id": "eval-canary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
@@ -58470,7 +58659,7 @@
   "type": "Method",
   "quote": "Run repeated trials on the same cases when generation variability is material, preserve per-item per-trial outcomes instead of a single average",
   "id": "repeated-trials",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
@@ -58479,7 +58668,7 @@
   "type": "Concept",
   "quote": "The source advises building the canary around a defined target, keeping item-level results and repeated trials",
   "id": "item-level-results",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
@@ -58488,7 +58677,7 @@
   "type": "Concept",
   "quote": "The source advises building the canary around a defined target, keeping item-level results and repeated trials",
   "id": "defined-target",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
@@ -58497,7 +58686,7 @@
   "type": "Concept",
   "quote": "Run repeated trials on the same cases when generation variability is material, preserve per-item per-trial outcomes instead of a single average",
   "id": "single-average",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
@@ -58506,7 +58695,7 @@
   "type": "Paper",
   "quote": "NIST AI 800-3 covered 22 frontier LLMs across three benchmarks, with a GPQA-Diamond comparison of 22 models, 198 items, and 8 trials",
   "id": "nist-ai-800-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
@@ -58524,7 +58713,7 @@
   "type": "Concept",
   "quote": "Repeatedly checking ordinary fixed-sample results and stopping when a threshold is crossed can invalidate the advertised false-positive guarantee",
   "id": "fixed-sample-results",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
@@ -58542,7 +58731,7 @@
   "type": "Concept",
   "quote": "Threshold crossing starts a response, not a verdict.",
   "id": "threshold-crossing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-canary-separate-regression-from-sampling-noise",
@@ -58560,7 +58749,7 @@
   "type": "Concept",
   "quote": "Target definition comes before the statistical test.",
   "id": "target-definition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh",

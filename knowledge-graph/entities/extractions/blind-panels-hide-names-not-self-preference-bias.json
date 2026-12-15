@@ -1,0 +1,126 @@
+{
+ "note": "blind-panels-hide-names-not-self-preference-bias",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "54ad63c37bb4cb48",
+ "extracted_at": "2026-12-15T08:22:26-05:00",
+ "prompt_tokens": 1443,
+ "completion_tokens": 5647,
+ "reasoning_tokens": 4525,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 446.6,
+ "completion_tokens_all": 17647,
+ "entities": [
+  {
+   "name": "self-preference bias",
+   "type": "Concept",
+   "quote": "Blind panels hide names, not self-preference bias"
+  },
+  {
+   "name": "Blind panels",
+   "type": "Method",
+   "quote": "Blind panels hide names, not self-preference bias"
+  },
+  {
+   "name": "familiarity signal",
+   "type": "Concept",
+   "quote": "Scores carry a familiarity signal: models prefer text that feels familiar to them, and nothing is more familiar than a model's own output."
+  },
+  {
+   "name": "self-bias",
+   "type": "Metric",
+   "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5."
+  },
+  {
+   "name": "Leniency",
+   "type": "Metric",
+   "quote": "Leniency must be subtracted before self-bias is read, because a generous grader and a self-favouring grader are different failures."
+  },
+  {
+   "name": "Claude Haiku 4.5",
+   "type": "Tool",
+   "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5."
+  },
+  {
+   "name": "Claude Sonnet 5",
+   "type": "Tool",
+   "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5."
+  },
+  {
+   "name": "Claude Opus 5",
+   "type": "Tool",
+   "quote": "Claude Opus 5 graded the field 7.25 points below the panel average yet still awarded itself +2.87, and because Opus 5 won the benchmark and sat on its own blind panel, the results were reported as a tie, not a win."
+  },
+  {
+   "name": "error-rate channel",
+   "type": "Concept",
+   "quote": "a scheduled refresh keeps the error-rate channel honest while the authorship channel survives"
+  },
+  {
+   "name": "authorship channel",
+   "type": "Concept",
+   "quote": "a scheduled refresh keeps the error-rate channel honest while the authorship channel survives"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Haiku 4.5",
+   "relation": "measured_by",
+   "target": "self-bias",
+   "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports self-bias value +7.04 for Claude Haiku 4.5."
+  },
+  {
+   "source": "Claude Sonnet 5",
+   "relation": "measured_by",
+   "target": "self-bias",
+   "quote": "measured self-bias ran from +7.04 for Claude Haiku 4.5, the most lenient judge at +6.92, down to -1.39 for Claude Sonnet 5.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports self-bias value -1.39 for Claude Sonnet 5."
+  },
+  {
+   "source": "self-bias",
+   "relation": "depends_on",
+   "target": "Leniency",
+   "quote": "Leniency must be subtracted before self-bias is read, because a generous grader and a self-favouring grader are different failures.",
+   "verifier": "supported",
+   "verifier_reason": "Leniency must be subtracted before self-bias is read."
+  },
+  {
+   "source": "Claude Opus 5",
+   "relation": "part_of",
+   "target": "Blind panels",
+   "quote": "Claude Opus 5 graded the field 7.25 points below the panel average yet still awarded itself +2.87, and because Opus 5 won the benchmark and sat on its own blind panel, the results were reported as a tie, not a win.",
+   "verifier": "supported",
+   "verifier_reason": "Opus 5 sat on its own blind panel."
+  },
+  {
+   "source": "error-rate channel",
+   "relation": "contrasts_with",
+   "target": "authorship channel",
+   "quote": "a scheduled refresh keeps the error-rate channel honest while the authorship channel survives",
+   "verifier": "supported",
+   "verifier_reason": "Error-rate channel is kept honest while authorship channel survives."
+  },
+  {
+   "source": "Blind panels",
+   "relation": "contrasts_with",
+   "target": "self-preference bias",
+   "quote": "Blind panels hide names, not self-preference bias",
+   "verifier": "supported",
+   "verifier_reason": "Blind panels hide names, not self-preference bias."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
