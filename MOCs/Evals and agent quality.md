@@ -249,6 +249,7 @@
 - [[notes-on-llm-as-a-judge-bias-we-audited-10-ai-judges-839-calls-startrise|LLM-as-a-Judge Bias: We Audited 10 AI Judges (839 Calls) | Startrise]]
 - [[notes-on-the-llm-as-judge-ensemble-that-agreed-because-all-judges-were-the-same-family-tianpan-co|The LLM-as-Judge Ensemble That Agreed Because All Judges Were the Same Family - TianPan.co]]
 - [[notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system|LLM-as-a-Judge in Production: Rubrics, Biases, and a Closed-Loop Regression Testing System | LLM Pioneer Hub]]
+- [[notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites|Production AI Agent Eval Suite: CI/CD Gates | Eval Suites]]
 
 ## Notes
 
@@ -520,6 +521,7 @@
 - [[blind-panels-hide-names-not-self-preference-bias|Blind panels hide names, not self-preference bias]]
 - [[cross-family-ensembles-turn-inter-judge-agreement-into-a-quality-signal|Cross-family ensembles turn inter-judge agreement into a quality signal]]
 - [[a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check|A production judge needs three gates and a feedback loop, not one check]]
+- [[fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release|Fast cheap checks gate merges while paired pass^k runs nightly and pre-release]]
 
 ## Open questions
 

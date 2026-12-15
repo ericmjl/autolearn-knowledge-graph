@@ -30896,6 +30896,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check.md"
+    },
+    {
+      "id": "raw-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+      "type": "RawArticle",
+      "label": "Production AI Agent Eval Suite: CI/CD Gates | Eval Suites",
+      "title": "Production AI Agent Eval Suite: CI/CD Gates | Eval Suites",
+      "url": "https://www.evalsuites.com/guides/production-ai-agent-eval-suite-ci-cd",
+      "hash_sha256": "ffd60a8231ad17b4",
+      "fetched_at": "2026-12-15T16:02:21Z",
+      "fetch_status": "ok",
+      "domain": "www.evalsuites.com",
+      "path": "raw/production-ai-agent-eval-suite-ci-cd-gates-eval-suites.md",
+      "created_at": "2026-12-15T16:18:58Z"
+    },
+    {
+      "id": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+      "type": "SourceNote",
+      "label": "Notes on: Production AI Agent Eval Suite: CI/CD Gates | Eval Suites",
+      "title": "Notes on: Production AI Agent Eval Suite: CI/CD Gates | Eval Suites",
+      "raw": "production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+      "url": "https://www.evalsuites.com/guides/production-ai-agent-eval-suite-ci-cd",
+      "created_at": "2026-12-15T16:03:18Z",
+      "updated_at": "2026-12-15T16:03:18Z",
+      "path": "source-notes/notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites.md"
+    },
+    {
+      "id": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+      "type": "EvergreenNote",
+      "label": "Fast cheap checks gate merges while paired pass^k runs nightly and pre-release",
+      "title": "Fast cheap checks gate merges while paired pass^k runs nightly and pre-release",
+      "slug": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+      "inputs": [
+        "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+        "repeated-paired-trials-beat-single-run-release-gates"
+      ],
+      "provenance_urls": [
+        "https://www.evalsuites.com/guides/production-ai-agent-eval-suite-ci-cd",
+        "https://makeyouragent.ai/blog/stop-flaky-ai-agent-evals-release-gates",
+        "https://www.endorlabs.com/learn/why-evals-are-the-missing-layer-in-integration-testing",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-15T16:15:12Z",
+      "updated_at": "2026-12-15T16:15:12Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release.md"
     }
   ],
   "edges": [
@@ -46603,6 +46652,48 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
+      "target": "agent-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -48461,6 +48552,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-probes-in-production",
       "target": "raw-probes-in-production"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+      "target": "raw-production-ai-agent-eval-suite-ci-cd-gates-eval-suites"
     },
     {
       "type": "SUMMARIZES",
@@ -52229,6 +52325,16 @@
       "target": "independent-artifact-checks-not-agent-self-reports-expose-covert-misalignment",
       "why": "A keeps B\u2019s core claim that self-reports are not trustworthy and adds concrete detector/evidence detail.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+      "target": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+      "target": "repeated-paired-trials-beat-single-run-release-gates"
     },
     {
       "type": "SYNTHESIZES",
@@ -56877,43 +56983,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-the-complete-guide-for-2026-articles-braintrust",
-      "target": "agent-tool",
+      "source": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-to-build-multi-agent-systems-with-claude-code",
-      "target": "agent-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-llm-as-a-judge-in-production-rubrics-biases-and-a-closed-loop-regression-testing-system",
-      "target": "agent-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-99-success-paradox-when-near-perfect-retrieval-equals-random-selection",
-      "target": "agent-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
-      "target": "agent-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-production-judge-needs-three-gates-and-a-feedback-loop-not-one-check",
-      "target": "feedback-loop",
+      "source": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
+      "target": "eval-suite",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
