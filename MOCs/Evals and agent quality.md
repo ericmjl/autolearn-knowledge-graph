@@ -241,6 +241,7 @@
 - [[notes-on-illusory-truth-or-salient-anomaly-model-dependent-responses-to-repeated-poisoned-passages|Illusory Truth or Salient Anomaly? Model-Dependent Responses to Repeated Poisoned Passages in RAG-Style Contexts]]
 - [[notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse|Golden dataset evaluation: build and maintain LLM test sets - Langfuse]]
 - [[notes-on-eval-datasets-that-hold-up-over-time-mohith-g|Eval datasets that hold up over time: Mohith G]]
+- [[notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding|The Study METR Couldn't Run: What a Failed Control Group Reveals About AI Coding]]
 
 ## Notes
 
@@ -503,6 +504,7 @@
 - [[deterministic-replay-of-stored-traces-keeps-unstructured-dialogue-auditable|Deterministic replay of stored traces keeps unstructured dialogue auditable]]
 - [[golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals|Golden-set drift shows up as divergence between experiment scores and production signals]]
 - [[closing-the-shadow-to-bench-loop-keeps-eval-coverage-current|Closing the shadow-to-bench loop keeps eval coverage current]]
+- [[the-unassisted-control-condition-is-the-hardest-data-point-to-collect|The unassisted control condition is the hardest data point to collect]]
 
 ## Open questions
 
