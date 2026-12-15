@@ -42382,6 +42382,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "synthetic-bench": {
+   "name": "synthetic bench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "provenance-tags": {
+   "name": "provenance tags",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-case-discrimination-tracking": {
+   "name": "per-case discrimination tracking",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bench-versioning": {
+   "name": "bench versioning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "severity-tiers": {
+   "name": "severity tiers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mohith-g": {
+   "name": "Mohith G",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-datasets-that-hold-up-over-time": {
+   "name": "Eval datasets that hold up over time",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "distribution-drift": {
+   "name": "distribution drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "solved-case-rot": {
+   "name": "solved-case rot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rubric-drift": {
+   "name": "rubric drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-case-discrimination": {
+   "name": "per-case discrimination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-pass-rates": {
+   "name": "aggregate pass rates",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "synthetic-cases": {
+   "name": "synthetic cases",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shadow-eval-failures": {
+   "name": "shadow-eval failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -62637,6 +62721,86 @@
    "string": 0.909,
    "cosine": 0.895,
    "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "provenance tags",
+   "b": "provenance tracking",
+   "b_id": "provenance-tracking",
+   "string": 0.848,
+   "cosine": 0.865,
+   "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bench versioning",
+   "b": "Versioning",
+   "b_id": "versioning",
+   "string": 0.769,
+   "cosine": 0.844,
+   "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "severity tiers",
+   "b": "Severity-tiered alerts",
+   "b_id": "severity-tiered-alerts",
+   "string": 0.765,
+   "cosine": 0.858,
+   "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "distribution drift",
+   "b": "distribution shift",
+   "b_id": "distribution-shift",
+   "string": 0.889,
+   "cosine": 0.866,
+   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rubric drift",
+   "b": "metric drift",
+   "b_id": "metric-drift",
+   "string": 0.75,
+   "cosine": 0.804,
+   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-case discrimination",
+   "b": "discrimination",
+   "b_id": "discrimination",
+   "string": 0.757,
+   "cosine": 0.821,
+   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "synthetic cases",
+   "b": "synthetic edge cases",
+   "b_id": "synthetic-edge-cases",
+   "string": 0.848,
+   "cosine": 0.892,
+   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "shadow-eval failures",
+   "b": "shadow eval",
+   "b_id": "shadow-eval",
+   "string": 0.733,
+   "cosine": 0.908,
+   "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -9792,6 +9792,87 @@
   "how": "alias"
  },
  {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "shadow set",
+  "type": "Concept",
+  "quote": "the shadow set runs in parallel with the gold set: it reports whether today's items still look like production, and disagreement is the drift alarm.",
+  "id": "shadow-set",
+  "how": "alias"
+ },
+ {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "gold set",
+  "type": "Concept",
+  "quote": "the shadow set runs in parallel with the gold set",
+  "id": "gold-set",
+  "how": "alias"
+ },
+ {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "synthetic bench",
+  "type": "Dataset",
+  "quote": "with triage, the synthetic bench grows to cover what shadow caught",
+  "id": "synthetic-bench",
+  "how": "new"
+ },
+ {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "triage",
+  "type": "Method",
+  "quote": "a disciplined triage path turns its flags into bench cases",
+  "id": "triage",
+  "how": "alias"
+ },
+ {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "provenance tags",
+  "type": "Concept",
+  "quote": "that loop runs through provenance tags, monthly or quarterly refresh from production, and per-case discrimination tracking.",
+  "id": "provenance-tags",
+  "how": "new"
+ },
+ {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "per-case discrimination tracking",
+  "type": "Metric",
+  "quote": "that loop runs through provenance tags, monthly or quarterly refresh from production, and per-case discrimination tracking.",
+  "id": "per-case-discrimination-tracking",
+  "how": "new"
+ },
+ {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "bench versioning",
+  "type": "Method",
+  "quote": "bench versioning makes a pass-rate drop attributable to the prompt rather than the bench.",
+  "id": "bench-versioning",
+  "how": "new"
+ },
+ {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "severity tiers",
+  "type": "Concept",
+  "quote": "Severity tiers keep the bench actionable: critical cases block merges on regression, aspirational cases stay on a quality dashboard, and bench versioning makes a pass-rate drop attributable to the prompt rather than the bench.",
+  "id": "severity-tiers",
+  "how": "new"
+ },
+ {
+  "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+  "kind": "evergreen",
+  "surface": "Mohith G",
+  "type": "Person",
+  "quote": "Eval datasets that hold up over time: Mohith G",
+  "id": "mohith-g",
+  "how": "new"
+ },
+ {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
   "kind": "evergreen",
   "surface": "Qwen",
@@ -18105,7 +18186,7 @@
   "type": "Concept",
   "quote": "Golden-set drift shows up as divergence between experiment scores and production signals",
   "id": "gold-set-drift",
-  "how": "auto-merge string=0.93 cos=0.94"
+  "how": "alias"
  },
  {
   "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
@@ -18114,7 +18195,7 @@
   "type": "Concept",
   "quote": "The detection is the divergence.",
   "id": "divergence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
@@ -18159,7 +18240,7 @@
   "type": "Concept",
   "quote": "Strong experiment scores alongside weakening production signals such as user feedback and online evaluator scores mean the set no longer represents traffic",
   "id": "production-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "golden-set-drift-shows-up-as-divergence-between-experiment-scores-and-production-signals",
@@ -18168,7 +18249,7 @@
   "type": "Concept",
   "quote": "treat any gap between the golden set and production signals as a re-baseline event rather than a pass",
   "id": "re-baseline-event",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "golden-sets-built-from-production-traffic-beat-benchmarks-built-from-imagined-edge-cases",
@@ -44613,6 +44694,96 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "Mohith G",
+  "type": "Person",
+  "quote": "Notes on: Eval datasets that hold up over time: Mohith G",
+  "id": "mohith-g",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "Eval datasets that hold up over time",
+  "type": "Paper",
+  "quote": "Notes on: Eval datasets that hold up over time: Mohith G",
+  "id": "eval-datasets-that-hold-up-over-time",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "distribution drift",
+  "type": "Concept",
+  "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful.",
+  "id": "distribution-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "solved-case rot",
+  "type": "Concept",
+  "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful.",
+  "id": "solved-case-rot",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "rubric drift",
+  "type": "Concept",
+  "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful.",
+  "id": "rubric-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "provenance",
+  "type": "Concept",
+  "quote": "Tag every case with provenance.",
+  "id": "provenance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "per-case discrimination",
+  "type": "Concept",
+  "quote": "Measure per-case discrimination, not just aggregate pass rates.",
+  "id": "per-case-discrimination",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "aggregate pass rates",
+  "type": "Metric",
+  "quote": "Measure per-case discrimination, not just aggregate pass rates.",
+  "id": "aggregate-pass-rates",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "synthetic cases",
+  "type": "Concept",
+  "quote": "Rotate the synthetic cases.",
+  "id": "synthetic-cases",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+  "kind": "source-note",
+  "surface": "shadow-eval failures",
+  "type": "Concept",
+  "quote": "Triage shadow-eval failures into the bench.",
+  "id": "shadow-eval-failures",
+  "how": "new"
+ },
+ {
   "note": "notes-on-eval-drift-why-your-llm-evaluations-stop-working-and-how-to-detect-it-composo-blog",
   "kind": "source-note",
   "surface": "Eval Drift",
@@ -47535,7 +47706,7 @@
   "type": "Concept",
   "quote": "a curated collection of inputs with reviewed reference outputs",
   "id": "reviewed-reference-outputs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -47553,7 +47724,7 @@
   "type": "Concept",
   "quote": "Dataset drift is detected by divergence between experiment scores and production signals.",
   "id": "dataset-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -47562,7 +47733,7 @@
   "type": "Concept",
   "quote": "Synthetic items fill gaps but must extend, not replace, a production-grounded core.",
   "id": "synthetic-items",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -47571,7 +47742,7 @@
   "type": "Concept",
   "quote": "Synthetic items fill gaps but must extend, not replace, a production-grounded core.",
   "id": "production-grounded-core",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -47580,7 +47751,7 @@
   "type": "Concept",
   "quote": "Coverage of failure modes, not just happy paths, matters most",
   "id": "failure-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -47598,7 +47769,7 @@
   "type": "Concept",
   "quote": "the set is an append-mostly log with dated items",
   "id": "append-mostly-log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -47607,7 +47778,7 @@
   "type": "Method",
   "quote": "CI regression gates that fail on a delta against a designated baseline",
   "id": "ci-regression-gates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse",
@@ -47616,7 +47787,7 @@
   "type": "Concept",
   "quote": "experiments run against pinned versions",
   "id": "pinned-versions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-golden-eval-datasets-rot-how-to-keep-yours-honest",

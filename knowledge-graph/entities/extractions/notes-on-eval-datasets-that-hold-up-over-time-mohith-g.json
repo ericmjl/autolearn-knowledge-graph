@@ -1,0 +1,95 @@
+{
+ "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b0faa7b8fa356f11",
+ "extracted_at": "2026-12-14T20:16:49-05:00",
+ "prompt_tokens": 1589,
+ "completion_tokens": 2871,
+ "reasoning_tokens": 2273,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 90.1,
+ "completion_tokens_all": 2871,
+ "entities": [
+  {
+   "name": "Mohith G",
+   "type": "Person",
+   "quote": "Notes on: Eval datasets that hold up over time: Mohith G"
+  },
+  {
+   "name": "Eval datasets that hold up over time",
+   "type": "Paper",
+   "quote": "Notes on: Eval datasets that hold up over time: Mohith G"
+  },
+  {
+   "name": "distribution drift",
+   "type": "Concept",
+   "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful."
+  },
+  {
+   "name": "solved-case rot",
+   "type": "Concept",
+   "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful."
+  },
+  {
+   "name": "rubric drift",
+   "type": "Concept",
+   "quote": "Distribution drift, solved-case rot, and rubric drift turn a bench into a museum piece that returns numbers and tells you nothing useful."
+  },
+  {
+   "name": "provenance",
+   "type": "Concept",
+   "quote": "Tag every case with provenance."
+  },
+  {
+   "name": "per-case discrimination",
+   "type": "Concept",
+   "quote": "Measure per-case discrimination, not just aggregate pass rates."
+  },
+  {
+   "name": "aggregate pass rates",
+   "type": "Metric",
+   "quote": "Measure per-case discrimination, not just aggregate pass rates."
+  },
+  {
+   "name": "synthetic cases",
+   "type": "Concept",
+   "quote": "Rotate the synthetic cases."
+  },
+  {
+   "name": "shadow-eval failures",
+   "type": "Concept",
+   "quote": "Triage shadow-eval failures into the bench."
+  }
+ ],
+ "relations": [
+  {
+   "source": "per-case discrimination",
+   "relation": "contrasts_with",
+   "target": "aggregate pass rates",
+   "quote": "Measure per-case discrimination, not just aggregate pass rates.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts measuring per-case discrimination with aggregate pass rates."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Eval datasets that hold up over time",
+   "relation": "proposed_by",
+   "target": "Mohith G",
+   "quote": "Notes on: Eval datasets that hold up over time: Mohith G",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only lists topic and person in a notes title; no assertion that Mohith G proposed the dataset."
+  }
+ ]
+}

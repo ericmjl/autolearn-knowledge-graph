@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-eval-datasets-that-hold-up-over-time-mohith-g",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 891,
+ "completion_tokens": 394,
+ "reasoning_tokens": 294,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.5,
+ "completion_tokens_all": 394,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Eval datasets that hold up over time",
+   "relation": "proposed_by",
+   "target": "Mohith G",
+   "verdict": "co_mention",
+   "reason": "Quote only lists topic and person in a notes title; no assertion that Mohith G proposed the dataset."
+  },
+  {
+   "id": 1,
+   "source": "per-case discrimination",
+   "relation": "contrasts_with",
+   "target": "aggregate pass rates",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts measuring per-case discrimination with aggregate pass rates."
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "17c2abedd67bcfbb",
+ "extracted_at": "2026-12-14T20:17:30-05:00",
+ "prompt_tokens": 1399,
+ "completion_tokens": 4486,
+ "reasoning_tokens": 3835,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 131.9,
+ "completion_tokens_all": 4486,
+ "entities": [
+  {
+   "name": "shadow set",
+   "type": "Concept",
+   "quote": "the shadow set runs in parallel with the gold set: it reports whether today's items still look like production, and disagreement is the drift alarm."
+  },
+  {
+   "name": "gold set",
+   "type": "Concept",
+   "quote": "the shadow set runs in parallel with the gold set"
+  },
+  {
+   "name": "synthetic bench",
+   "type": "Dataset",
+   "quote": "with triage, the synthetic bench grows to cover what shadow caught"
+  },
+  {
+   "name": "triage",
+   "type": "Method",
+   "quote": "a disciplined triage path turns its flags into bench cases"
+  },
+  {
+   "name": "provenance tags",
+   "type": "Concept",
+   "quote": "that loop runs through provenance tags, monthly or quarterly refresh from production, and per-case discrimination tracking."
+  },
+  {
+   "name": "per-case discrimination tracking",
+   "type": "Metric",
+   "quote": "that loop runs through provenance tags, monthly or quarterly refresh from production, and per-case discrimination tracking."
+  },
+  {
+   "name": "bench versioning",
+   "type": "Method",
+   "quote": "bench versioning makes a pass-rate drop attributable to the prompt rather than the bench."
+  },
+  {
+   "name": "severity tiers",
+   "type": "Concept",
+   "quote": "Severity tiers keep the bench actionable: critical cases block merges on regression, aspirational cases stay on a quality dashboard, and bench versioning makes a pass-rate drop attributable to the prompt rather than the bench."
+  },
+  {
+   "name": "Mohith G",
+   "type": "Person",
+   "quote": "Eval datasets that hold up over time: Mohith G"
+  }
+ ],
+ "relations": [
+  {
+   "source": "shadow set",
+   "relation": "contrasts_with",
+   "target": "gold set",
+   "quote": "the shadow set runs in parallel with the gold set: it reports whether today's items still look like production, and disagreement is the drift alarm.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets shadow and gold sets against each other via disagreement as drift alarm."
+  },
+  {
+   "source": "synthetic bench",
+   "relation": "depends_on",
+   "target": "triage",
+   "quote": "with triage, the synthetic bench grows to cover what shadow caught",
+   "verifier": "supported",
+   "verifier_reason": "Synthetic bench grows to cover shadow findings only with triage."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "shadow set",
+   "relation": "uses",
+   "target": "triage",
+   "quote": "Run the shadow set as a watcher and close the loop every cycle: triage flags into candidate cases",
+   "verifier": "co_mention",
+   "verifier_reason": "Both appear in the loop, but shadow set is not explicitly said to call triage."
+  }
+ ]
+}

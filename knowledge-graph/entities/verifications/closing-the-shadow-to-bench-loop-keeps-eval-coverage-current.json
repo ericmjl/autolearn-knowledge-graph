@@ -1,0 +1,38 @@
+{
+ "note": "closing-the-shadow-to-bench-loop-keeps-eval-coverage-current",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 932,
+ "completion_tokens": 652,
+ "reasoning_tokens": 519,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.3,
+ "completion_tokens_all": 652,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "shadow set",
+   "relation": "contrasts_with",
+   "target": "gold set",
+   "verdict": "supported",
+   "reason": "Quote sets shadow and gold sets against each other via disagreement as drift alarm."
+  },
+  {
+   "id": 1,
+   "source": "synthetic bench",
+   "relation": "depends_on",
+   "target": "triage",
+   "verdict": "supported",
+   "reason": "Synthetic bench grows to cover shadow findings only with triage."
+  },
+  {
+   "id": 2,
+   "source": "shadow set",
+   "relation": "uses",
+   "target": "triage",
+   "verdict": "co_mention",
+   "reason": "Both appear in the loop, but shadow set is not explicitly said to call triage."
+  }
+ ]
+}
