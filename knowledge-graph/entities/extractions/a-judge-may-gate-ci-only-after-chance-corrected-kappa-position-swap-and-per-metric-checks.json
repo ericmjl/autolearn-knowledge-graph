@@ -1,0 +1,113 @@
+{
+ "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "e50af17ffd3f3900",
+ "extracted_at": "2026-12-15T17:20:03-05:00",
+ "prompt_tokens": 1520,
+ "completion_tokens": 3077,
+ "reasoning_tokens": 2295,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 88.1,
+ "completion_tokens_all": 3077,
+ "entities": [
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "Exact-match agreement overstates Cohen's kappa by 33 to 41 percentage points on MT-Bench"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "Exact-match agreement overstates Cohen's kappa by 33 to 41 percentage points on MT-Bench"
+  },
+  {
+   "name": "frozen calibration set",
+   "type": "Concept",
+   "quote": "Do not promote a judge to gate status until kappa and position-swap checks pass on the frozen calibration set"
+  },
+  {
+   "name": "position-swap checks",
+   "type": "Method",
+   "quote": "Do not promote a judge to gate status until kappa and position-swap checks pass on the frozen calibration set"
+  },
+  {
+   "name": "per-metric thresholds",
+   "type": "Concept",
+   "quote": "Per-metric thresholds replace the single blended quality score."
+  },
+  {
+   "name": "single blended quality score",
+   "type": "Concept",
+   "quote": "Per-metric thresholds replace the single blended quality score."
+  },
+  {
+   "name": "confidence theater",
+   "type": "Concept",
+   "quote": "a fast, biased judge can turn every pull request into confidence theater"
+  },
+  {
+   "name": "panel fragility",
+   "type": "Concept",
+   "quote": "Per-metric gates, panel fragility, and the multilingual acceptance-rate gap become mandatory checks rather than advisory remarks."
+  },
+  {
+   "name": "multilingual acceptance-rate gap",
+   "type": "Concept",
+   "quote": "Per-metric gates, panel fragility, and the multilingual acceptance-rate gap become mandatory checks rather than advisory remarks."
+  },
+  {
+   "name": "pass rate",
+   "type": "Metric",
+   "quote": "reports kappa next to the pass rate"
+  }
+ ],
+ "relations": [
+  {
+   "source": "MT-Bench",
+   "relation": "measured_by",
+   "target": "Cohen's kappa",
+   "quote": "Exact-match agreement overstates Cohen's kappa by 33 to 41 percentage points on MT-Bench",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties Cohen's kappa to MT-Bench as the metric used there."
+  },
+  {
+   "source": "position-swap checks",
+   "relation": "depends_on",
+   "target": "frozen calibration set",
+   "quote": "Do not promote a judge to gate status until kappa and position-swap checks pass on the frozen calibration set",
+   "verifier": "supported",
+   "verifier_reason": "Position-swap checks must pass on the frozen calibration set."
+  },
+  {
+   "source": "per-metric thresholds",
+   "relation": "contrasts_with",
+   "target": "single blended quality score",
+   "quote": "Per-metric thresholds replace the single blended quality score.",
+   "verifier": "supported",
+   "verifier_reason": "Per-metric thresholds replace the single blended quality score."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Cohen's kappa",
+    "relation": "depends_on",
+    "target": "frozen calibration set",
+    "quote": "Do not promote a judge to gate status until kappa and position-swap checks pass on the frozen calibration set"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

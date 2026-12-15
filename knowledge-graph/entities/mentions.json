@@ -1818,6 +1818,96 @@
   "how": "alias"
  },
  {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "Exact-match agreement overstates Cohen's kappa by 33 to 41 percentage points on MT-Bench",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "Exact-match agreement overstates Cohen's kappa by 33 to 41 percentage points on MT-Bench",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "frozen calibration set",
+  "type": "Concept",
+  "quote": "Do not promote a judge to gate status until kappa and position-swap checks pass on the frozen calibration set",
+  "id": "frozen-calibration-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "position-swap checks",
+  "type": "Method",
+  "quote": "Do not promote a judge to gate status until kappa and position-swap checks pass on the frozen calibration set",
+  "id": "position-swap-checks",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "per-metric thresholds",
+  "type": "Concept",
+  "quote": "Per-metric thresholds replace the single blended quality score.",
+  "id": "per-metric-thresholds",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "single blended quality score",
+  "type": "Concept",
+  "quote": "Per-metric thresholds replace the single blended quality score.",
+  "id": "single-blended-quality-score",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "confidence theater",
+  "type": "Concept",
+  "quote": "a fast, biased judge can turn every pull request into confidence theater",
+  "id": "confidence-theater",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "panel fragility",
+  "type": "Concept",
+  "quote": "Per-metric gates, panel fragility, and the multilingual acceptance-rate gap become mandatory checks rather than advisory remarks.",
+  "id": "panel-fragility",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "multilingual acceptance-rate gap",
+  "type": "Concept",
+  "quote": "Per-metric gates, panel fragility, and the multilingual acceptance-rate gap become mandatory checks rather than advisory remarks.",
+  "id": "multilingual-acceptance-rate-gap",
+  "how": "new"
+ },
+ {
+  "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+  "kind": "evergreen",
+  "surface": "pass rate",
+  "type": "Metric",
+  "quote": "reports kappa next to the pass rate",
+  "id": "pass-rate",
+  "how": "alias"
+ },
+ {
   "note": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
   "kind": "evergreen",
   "surface": "leaky harness",
@@ -59436,6 +59526,258 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "LLM as Judge",
+  "type": "Concept",
+  "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "Human Evaluation",
+  "type": "Concept",
+  "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
+  "id": "human-evaluation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "κ",
+  "type": "Metric",
+  "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
+  "id": "κ",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "Genαi",
+  "type": "Organization",
+  "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
+  "id": "genαi",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "human review",
+  "type": "Concept",
+  "quote": "not a replacement for human review",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "MT-Bench",
+  "type": "Dataset",
+  "quote": "on MT-Bench (cohort mean about 38.6 pp)",
+  "id": "mt-bench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "Cohen's kappa",
+  "type": "Metric",
+  "quote": "CI readiness should lead with Cohen's kappa",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "exact-match agreement",
+  "type": "Metric",
+  "quote": "exact-match agreement overstates chance-corrected reliability",
+  "id": "exact-match-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "raw percent agreement",
+  "type": "Metric",
+  "quote": "not raw percent agreement",
+  "id": "raw-percent-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "CI readiness",
+  "type": "Concept",
+  "quote": "CI readiness should lead with Cohen's kappa",
+  "id": "ci-readiness",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "dual orderings",
+  "type": "Method",
+  "quote": "run dual orderings for every pairwise case",
+  "id": "dual-orderings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "LLM judges",
+  "type": "Concept",
+  "quote": "LLM judges cost roughly $0.003 per case versus $25-$150 for human review.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "exact match",
+  "type": "Metric",
+  "quote": "exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench",
+  "id": "exact-match",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "Norman, Rivera, and Hughes",
+  "type": "Person",
+  "quote": "Norman, Rivera, and Hughes (June 2026) ran roughly 541,000 judgments across 21 judges and found exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench",
+  "id": "norman-rivera-and-hughes",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "test-retest consistency",
+  "type": "Metric",
+  "quote": "High test-retest consistency is not validity.",
+  "id": "test-retest-consistency",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "validity",
+  "type": "Concept",
+  "quote": "High test-retest consistency is not validity.",
+  "id": "validity",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "Calibration",
+  "type": "Concept",
+  "quote": "Calibration needs 100-300 double-annotated human traces and dual orderings.",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "CI gates",
+  "type": "Concept",
+  "quote": "CI gates should use per-metric thresholds, not a blended score.",
+  "id": "ci-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "per-metric thresholds",
+  "type": "Concept",
+  "quote": "CI gates should use per-metric thresholds, not a blended score.",
+  "id": "per-metric-thresholds",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "Apple",
+  "type": "Organization",
+  "quote": "Apple's 2026 study of nine frontier models from seven families found only about two independent votes of information",
+  "id": "apple",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "Apple's 2026 study",
+  "type": "Paper",
+  "quote": "Apple's 2026 study of nine frontier models from seven families found only about two independent votes of information",
+  "id": "apple-s-2026-study",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "CARE",
+  "type": "Method",
+  "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks",
+  "id": "care",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "aggregation error",
+  "type": "Metric",
+  "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks",
+  "id": "aggregation-error",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "public benchmarks",
+  "type": "Dataset",
+  "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks",
+  "id": "public-benchmarks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "production eval pyramid",
+  "type": "Concept",
+  "quote": "A production eval pyramid runs deterministic checks everywhere, reference tests for known-answer regressions, LLM judges for semantic quality, and human escalation for uncertain or high-risk outputs",
+  "id": "production-eval-pyramid",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "nine-judge panels",
+  "type": "Concept",
+  "quote": "Nine-judge panels collapse to roughly two independent votes",
+  "id": "nine-judge-panels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "independent voting",
+  "type": "Concept",
+  "quote": "panel accuracy 8 to 22 percentage points below what independent voting would imply",
+  "id": "independent-voting",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+  "kind": "source-note",
+  "surface": "pairwise accuracy",
+  "type": "Metric",
+  "quote": "Pairwise accuracy above 90% can still mask up to about 43 percentage-point acceptance-rate gaps under a global cutoff across 23 languages",
+  "id": "pairwise-accuracy",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-llm-confidence-scoring-and-abstention-a-practical-guide",
   "kind": "source-note",
   "surface": "confidence scoring",
@@ -71907,7 +72249,7 @@
   "type": "Tool",
   "quote": "Daytona runs 27-90ms cold start, E2B runs 150ms, Cloudflare runs sub-50ms globally.",
   "id": "daytona",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
@@ -71952,7 +72294,7 @@
   "type": "Metric",
   "quote": "Cold-start latency is not the end-user latency.",
   "id": "cold-start-latency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
@@ -71961,7 +72303,7 @@
   "type": "Concept",
   "quote": "Modal and Vercel are betting execution duration matters more than the spin-up.",
   "id": "execution-duration",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
@@ -71970,7 +72312,7 @@
   "type": "Method",
   "quote": "Every vendor's documented cold start can be cut significantly with snapshot caches and pre-warmed pools",
   "id": "snapshot-caches",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
@@ -71979,7 +72321,7 @@
   "type": "Concept",
   "quote": "Sandbox lock-in is expensive.",
   "id": "sandbox-lock-in",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
@@ -71988,7 +72330,7 @@
   "type": "Concept",
   "quote": "Cold-start latency is not the end-user latency.",
   "id": "end-user-latency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-scaling-test-time-compute-for-llm-agents",
@@ -105441,7 +105783,7 @@
   "type": "Metric",
   "quote": "If turns are dense and the latency budget is under 500ms, the pool and the low-latency vendor both pay.",
   "id": "latency-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",

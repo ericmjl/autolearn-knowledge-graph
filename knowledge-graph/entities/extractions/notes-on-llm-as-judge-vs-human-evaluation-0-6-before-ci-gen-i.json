@@ -1,0 +1,346 @@
+{
+ "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "0ce65f525affeeb0",
+ "extracted_at": "2026-12-15T17:32:45-05:00",
+ "seconds": 844.3,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 13934,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "LLM as Judge",
+   "type": "Concept",
+   "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi"
+  },
+  {
+   "name": "Human Evaluation",
+   "type": "Concept",
+   "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi"
+  },
+  {
+   "name": "κ",
+   "type": "Metric",
+   "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi"
+  },
+  {
+   "name": "Genαi",
+   "type": "Organization",
+   "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi"
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "not a replacement for human review"
+  },
+  {
+   "name": "MT-Bench",
+   "type": "Dataset",
+   "quote": "on MT-Bench (cohort mean about 38.6 pp)"
+  },
+  {
+   "name": "Cohen's kappa",
+   "type": "Metric",
+   "quote": "CI readiness should lead with Cohen's kappa"
+  },
+  {
+   "name": "exact-match agreement",
+   "type": "Metric",
+   "quote": "exact-match agreement overstates chance-corrected reliability"
+  },
+  {
+   "name": "raw percent agreement",
+   "type": "Metric",
+   "quote": "not raw percent agreement"
+  },
+  {
+   "name": "CI readiness",
+   "type": "Concept",
+   "quote": "CI readiness should lead with Cohen's kappa"
+  },
+  {
+   "name": "dual orderings",
+   "type": "Method",
+   "quote": "run dual orderings for every pairwise case"
+  },
+  {
+   "name": "LLM judges",
+   "type": "Concept",
+   "quote": "LLM judges cost roughly $0.003 per case versus $25-$150 for human review."
+  },
+  {
+   "name": "exact match",
+   "type": "Metric",
+   "quote": "exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench"
+  },
+  {
+   "name": "Norman, Rivera, and Hughes",
+   "type": "Person",
+   "quote": "Norman, Rivera, and Hughes (June 2026) ran roughly 541,000 judgments across 21 judges and found exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench"
+  },
+  {
+   "name": "test-retest consistency",
+   "type": "Metric",
+   "quote": "High test-retest consistency is not validity."
+  },
+  {
+   "name": "validity",
+   "type": "Concept",
+   "quote": "High test-retest consistency is not validity."
+  },
+  {
+   "name": "Calibration",
+   "type": "Concept",
+   "quote": "Calibration needs 100-300 double-annotated human traces and dual orderings."
+  },
+  {
+   "name": "CI gates",
+   "type": "Concept",
+   "quote": "CI gates should use per-metric thresholds, not a blended score."
+  },
+  {
+   "name": "per-metric thresholds",
+   "type": "Concept",
+   "quote": "CI gates should use per-metric thresholds, not a blended score."
+  },
+  {
+   "name": "Apple",
+   "type": "Organization",
+   "quote": "Apple's 2026 study of nine frontier models from seven families found only about two independent votes of information"
+  },
+  {
+   "name": "Apple's 2026 study",
+   "type": "Paper",
+   "quote": "Apple's 2026 study of nine frontier models from seven families found only about two independent votes of information"
+  },
+  {
+   "name": "CARE",
+   "type": "Method",
+   "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks"
+  },
+  {
+   "name": "aggregation error",
+   "type": "Metric",
+   "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks"
+  },
+  {
+   "name": "public benchmarks",
+   "type": "Dataset",
+   "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks"
+  },
+  {
+   "name": "production eval pyramid",
+   "type": "Concept",
+   "quote": "A production eval pyramid runs deterministic checks everywhere, reference tests for known-answer regressions, LLM judges for semantic quality, and human escalation for uncertain or high-risk outputs"
+  },
+  {
+   "name": "nine-judge panels",
+   "type": "Concept",
+   "quote": "Nine-judge panels collapse to roughly two independent votes"
+  },
+  {
+   "name": "independent voting",
+   "type": "Concept",
+   "quote": "panel accuracy 8 to 22 percentage points below what independent voting would imply"
+  },
+  {
+   "name": "pairwise accuracy",
+   "type": "Metric",
+   "quote": "Pairwise accuracy above 90% can still mask up to about 43 percentage-point acceptance-rate gaps under a global cutoff across 23 languages"
+  }
+ ],
+ "relations": [
+  {
+   "source": "LLM as Judge",
+   "relation": "contrasts_with",
+   "target": "Human Evaluation",
+   "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
+   "verifier": "supported",
+   "verifier_reason": "Title explicitly sets LLM as Judge against Human Evaluation."
+  },
+  {
+   "source": "LLM as Judge",
+   "relation": "measured_by",
+   "target": "κ",
+   "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports κ 0.6 for the LLM-as-Judge comparison."
+  },
+  {
+   "source": "exact-match agreement",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "exact-match agreement overstates chance-corrected reliability by 33 to 41 percentage points on MT-Bench (cohort mean about 38.6 pp).",
+   "verifier": "supported",
+   "verifier_reason": "Exact-match agreement is reported on MT-Bench."
+  },
+  {
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "raw percent agreement",
+   "quote": "CI readiness should lead with Cohen's kappa, not raw percent agreement.",
+   "verifier": "supported",
+   "verifier_reason": "Cohen's kappa is set against raw percent agreement."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "contrasts_with",
+   "target": "human review",
+   "quote": "LLM judges cost roughly $0.003 per case versus $25-$150 for human review.",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges are contrasted with human review via versus."
+  },
+  {
+   "source": "exact match",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "quote": "exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench",
+   "verifier": "supported",
+   "verifier_reason": "Exact match is set against Cohen's kappa."
+  },
+  {
+   "source": "exact match",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench",
+   "verifier": "supported",
+   "verifier_reason": "Exact match is reported on MT-Bench."
+  },
+  {
+   "source": "test-retest consistency",
+   "relation": "contrasts_with",
+   "target": "validity",
+   "quote": "High test-retest consistency is not validity.",
+   "verifier": "supported",
+   "verifier_reason": "High test-retest consistency is explicitly not validity."
+  },
+  {
+   "source": "Calibration",
+   "relation": "depends_on",
+   "target": "dual orderings",
+   "quote": "Calibration needs 100-300 double-annotated human traces and dual orderings.",
+   "verifier": "supported",
+   "verifier_reason": "Calibration needs dual orderings."
+  },
+  {
+   "source": "CI gates",
+   "relation": "uses",
+   "target": "per-metric thresholds",
+   "quote": "CI gates should use per-metric thresholds, not a blended score.",
+   "verifier": "supported",
+   "verifier_reason": "CI gates should use per-metric thresholds.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Apple's 2026 study",
+   "relation": "proposed_by",
+   "target": "Apple",
+   "quote": "Apple's 2026 study of nine frontier models from seven families found only about two independent votes of information",
+   "verifier": "supported",
+   "verifier_reason": "The study is explicitly Apple's 2026 study."
+  },
+  {
+   "source": "CARE",
+   "relation": "measured_by",
+   "target": "aggregation error",
+   "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "CARE is reported by reduction in aggregation error."
+  },
+  {
+   "source": "CARE",
+   "relation": "evaluated_on",
+   "target": "public benchmarks",
+   "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks",
+   "verifier": "supported",
+   "verifier_reason": "CARE is reported across 12 public benchmarks."
+  },
+  {
+   "source": "LLM judges",
+   "relation": "part_of",
+   "target": "production eval pyramid",
+   "quote": "A production eval pyramid runs deterministic checks everywhere, reference tests for known-answer regressions, LLM judges for semantic quality, and human escalation for uncertain or high-risk outputs",
+   "verifier": "supported",
+   "verifier_reason": "LLM judges are a stage in the production eval pyramid."
+  },
+  {
+   "source": "nine-judge panels",
+   "relation": "contrasts_with",
+   "target": "independent voting",
+   "quote": "Nine-judge panels collapse to roughly two independent votes.** Apple's 2026 study of nine frontier models from seven families found only about two independent votes of information, with panel accuracy 8 to 22 percentage points below what independent voting would imply",
+   "verifier": "supported",
+   "verifier_reason": "Nine-judge panels are contrasted with independent voting."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "acceptance-rate gap",
+    "type": "Metric",
+    "quote": "Pairwise accuracy above 90% can still mask up to about 43 percentage-point acceptance-rate gaps under a global cutoff across 23 languages"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM-as-judge",
+    "relation": "contrasts_with",
+    "target": "human review",
+    "quote": "The article treats LLM-as-judge evaluation as a calibration problem, not a replacement for human review."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "LLM-as-judge",
+    "relation": "uses",
+    "target": "dual orderings",
+    "quote": "score the same set with the judge, run dual orderings for every pairwise case"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pairwise accuracy",
+    "relation": "contrasts_with",
+    "target": "acceptance-rate gap",
+    "quote": "Pairwise accuracy above 90% can still mask up to about 43 percentage-point acceptance-rate gaps under a global cutoff across 23 languages"
+   },
+   "reason": "endpoint not an extracted entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 35,
+  "relations": 20
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "CI readiness",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "quote": "CI readiness should lead with Cohen's kappa, not raw percent agreement.",
+   "verifier": "supported",
+   "verifier_reason": "CI readiness should lead with Cohen's kappa.",
+   "rule": "uses with Metric object dropped"
+  },
+  {
+   "source": "Norman, Rivera, and Hughes",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "quote": "Norman, Rivera, and Hughes (June 2026) ran roughly 541,000 judgments across 21 judges and found exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench",
+   "verifier": "co_mention",
+   "verifier_reason": "People ran judgments; MT-Bench is mentioned, not as their evaluation target."
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+ "verifier_version": "v2",
+ "candidates": 17,
+ "prompt_tokens": 1565,
+ "completion_tokens": 2386,
+ "reasoning_tokens": 1769,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 57.8,
+ "completion_tokens_all": 2386,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "LLM as Judge",
+   "relation": "contrasts_with",
+   "target": "Human Evaluation",
+   "verdict": "supported",
+   "reason": "Title explicitly sets LLM as Judge against Human Evaluation."
+  },
+  {
+   "id": 1,
+   "source": "LLM as Judge",
+   "relation": "measured_by",
+   "target": "κ",
+   "verdict": "supported",
+   "reason": "Quote reports κ 0.6 for the LLM-as-Judge comparison."
+  },
+  {
+   "id": 2,
+   "source": "exact-match agreement",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "Exact-match agreement is reported on MT-Bench."
+  },
+  {
+   "id": 3,
+   "source": "CI readiness",
+   "relation": "uses",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "CI readiness should lead with Cohen's kappa."
+  },
+  {
+   "id": 4,
+   "source": "Cohen's kappa",
+   "relation": "contrasts_with",
+   "target": "raw percent agreement",
+   "verdict": "supported",
+   "reason": "Cohen's kappa is set against raw percent agreement."
+  },
+  {
+   "id": 5,
+   "source": "LLM judges",
+   "relation": "contrasts_with",
+   "target": "human review",
+   "verdict": "supported",
+   "reason": "LLM judges are contrasted with human review via versus."
+  },
+  {
+   "id": 6,
+   "source": "Norman, Rivera, and Hughes",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "co_mention",
+   "reason": "People ran judgments; MT-Bench is mentioned, not as their evaluation target."
+  },
+  {
+   "id": 7,
+   "source": "exact match",
+   "relation": "contrasts_with",
+   "target": "Cohen's kappa",
+   "verdict": "supported",
+   "reason": "Exact match is set against Cohen's kappa."
+  },
+  {
+   "id": 8,
+   "source": "exact match",
+   "relation": "evaluated_on",
+   "target": "MT-Bench",
+   "verdict": "supported",
+   "reason": "Exact match is reported on MT-Bench."
+  },
+  {
+   "id": 9,
+   "source": "test-retest consistency",
+   "relation": "contrasts_with",
+   "target": "validity",
+   "verdict": "supported",
+   "reason": "High test-retest consistency is explicitly not validity."
+  },
+  {
+   "id": 10,
+   "source": "Calibration",
+   "relation": "depends_on",
+   "target": "dual orderings",
+   "verdict": "supported",
+   "reason": "Calibration needs dual orderings."
+  },
+  {
+   "id": 11,
+   "source": "CI gates",
+   "relation": "uses",
+   "target": "per-metric thresholds",
+   "verdict": "supported",
+   "reason": "CI gates should use per-metric thresholds."
+  },
+  {
+   "id": 12,
+   "source": "Apple's 2026 study",
+   "relation": "proposed_by",
+   "target": "Apple",
+   "verdict": "supported",
+   "reason": "The study is explicitly Apple's 2026 study."
+  },
+  {
+   "id": 13,
+   "source": "CARE",
+   "relation": "measured_by",
+   "target": "aggregation error",
+   "verdict": "supported",
+   "reason": "CARE is reported by reduction in aggregation error."
+  },
+  {
+   "id": 14,
+   "source": "CARE",
+   "relation": "evaluated_on",
+   "target": "public benchmarks",
+   "verdict": "supported",
+   "reason": "CARE is reported across 12 public benchmarks."
+  },
+  {
+   "id": 15,
+   "source": "LLM judges",
+   "relation": "part_of",
+   "target": "production eval pyramid",
+   "verdict": "supported",
+   "reason": "LLM judges are a stage in the production eval pyramid."
+  },
+  {
+   "id": 16,
+   "source": "nine-judge panels",
+   "relation": "contrasts_with",
+   "target": "independent voting",
+   "verdict": "supported",
+   "reason": "Nine-judge panels are contrasted with independent voting."
+  }
+ ]
+}

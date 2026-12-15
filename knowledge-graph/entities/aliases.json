@@ -122,7 +122,8 @@
     "LLM judge",
     "LLM-as-judge pipeline",
     "LLM-as-Judge",
-    "LLM-judge"
+    "LLM-judge",
+    "LLM as Judge"
    ],
    "status": "reviewed",
    "review": "Eric approved merge 2026-12-04; canonical name is LLM-as-a-judge"
@@ -43936,6 +43937,114 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "position-swap-checks": {
+   "name": "position-swap checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-metric-thresholds": {
+   "name": "per-metric thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-blended-quality-score": {
+   "name": "single blended quality score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-theater": {
+   "name": "confidence theater",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "panel-fragility": {
+   "name": "panel fragility",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multilingual-acceptance-rate-gap": {
+   "name": "multilingual acceptance-rate gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-evaluation": {
+   "name": "Human Evaluation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "κ": {
+   "name": "κ",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-readiness": {
+   "name": "CI readiness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-orderings": {
+   "name": "dual orderings",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "norman-rivera-and-hughes": {
+   "name": "Norman, Rivera, and Hughes",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "test-retest-consistency": {
+   "name": "test-retest consistency",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "validity": {
+   "name": "validity",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "apple-s-2026-study": {
+   "name": "Apple's 2026 study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "care": {
+   "name": "CARE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregation-error": {
+   "name": "aggregation error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-eval-pyramid": {
+   "name": "production eval pyramid",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nine-judge-panels": {
+   "name": "nine-judge panels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -65231,6 +65340,76 @@
    "string": 0.667,
    "cosine": 0.889,
    "note": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "position-swap checks",
+   "b": "position-swap",
+   "b_id": "position-swap",
+   "string": 0.812,
+   "cosine": 0.917,
+   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-metric thresholds",
+   "b": "per-task threshold",
+   "b_id": "per-task-threshold",
+   "string": 0.789,
+   "cosine": 0.856,
+   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "confidence theater",
+   "b": "Confidence Intervals",
+   "b_id": "confidence-intervals",
+   "string": 0.757,
+   "cosine": 0.699,
+   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Human Evaluation",
+   "b": "human-only evaluation",
+   "b_id": "human-only-evaluation",
+   "string": 0.865,
+   "cosine": 0.895,
+   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CARE",
+   "b": "CORE-Agent",
+   "b_id": "core-agent",
+   "string": 0.75,
+   "cosine": 0.645,
+   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production eval pyramid",
+   "b": "production evaluation",
+   "b_id": "production-evaluation",
+   "string": 0.773,
+   "cosine": 0.827,
+   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "nine-judge panels",
+   "b": "9-judge panel",
+   "b_id": "9-judge-panel",
+   "string": 0.828,
+   "cosine": 0.939,
+   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
