@@ -58,6 +58,7 @@
 - [[role-assignment-beats-model-choice-in-setting-the-cost-accuracy-frontier|Role assignment beats model choice in setting the cost-accuracy frontier]]
 - [[tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows|Tagged spend per accepted result, tracked monthly and after changes, ranks workflows]]
 - [[cache-continuity-not-the-trigger-decides-compaction-payoff|Cache continuity, not the trigger, decides compaction payoff]]
+- [[workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot|Workload shape picks the sandbox: turns per turn decide pool, vendor, and snapshot]]
 
 ## Open questions
 

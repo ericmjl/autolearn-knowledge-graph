@@ -75,6 +75,7 @@
 - [[notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book|The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]]]
 - [[notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent|Tracing the Cascade: A Topology-Aware Evaluation Framework for Scientific Agent Hallucinations]]
 - [[notes-on-we-are-changing-our-developer-productivity-experiment-design|We are Changing our Developer Productivity Experiment Design]]
+- [[notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026|Sandbox Cold Start Bake-Off: Daytona, E2B, Modal, Vercel, Cloudflare — April 2026]]
 
 ## Notes
 
@@ -124,6 +125,7 @@
 - [[structural-coupling-not-model-quality-drives-multi-agent-diversity-collapse|Structural coupling, not model quality, drives multi-agent diversity collapse]]
 - [[evaluate-coordination-separately-from-base-task-competence-not-as-one-aggregate|Evaluate coordination separately from base-task competence, not as one aggregate]]
 - [[coverage-breadth-in-red-team-reports-hides-architectural-failure-modes|Coverage breadth in red-team reports hides architectural failure modes]]
+- [[workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot|Workload shape picks the sandbox: turns per turn decide pool, vendor, and snapshot]]
 
 ## Open questions
 

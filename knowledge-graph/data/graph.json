@@ -31163,6 +31163,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/four-rot-modes-hide-underneath-the-green.md"
+    },
+    {
+      "id": "raw-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+      "type": "RawArticle",
+      "label": "Sandbox Cold Start Bake-Off: Daytona, E2B, Modal, Vercel, Cloudflare \u2014 April 2026",
+      "title": "Sandbox Cold Start Bake-Off: Daytona, E2B, Modal, Vercel, Cloudflare \u2014 April 2026",
+      "url": "https://www.getqpro.com/blog/sandbox-startup-benchmark-2026",
+      "hash_sha256": "6f63cf0d0fcc8486",
+      "fetched_at": "2026-12-15T21:01:31Z",
+      "fetch_status": "ok",
+      "domain": "www.getqpro.com",
+      "path": "raw/sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026.md",
+      "created_at": "2026-12-15T21:10:40Z"
+    },
+    {
+      "id": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+      "type": "SourceNote",
+      "label": "Notes on: Sandbox Cold Start Bake-Off: Daytona, E2B, Modal, Vercel, Cloudflare \u2014 April 2026",
+      "title": "Notes on: Sandbox Cold Start Bake-Off: Daytona, E2B, Modal, Vercel, Cloudflare \u2014 April 2026",
+      "raw": "sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+      "url": "https://www.getqpro.com/blog/sandbox-startup-benchmark-2026",
+      "created_at": "2026-12-15T21:01:59Z",
+      "updated_at": "2026-12-15T21:01:59Z",
+      "path": "source-notes/notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026.md"
+    },
+    {
+      "id": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+      "type": "EvergreenNote",
+      "label": "Workload shape picks the sandbox: turns per turn decide pool, vendor, and snapshot",
+      "title": "Workload shape picks the sandbox: turns per turn decide pool, vendor, and snapshot",
+      "slug": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+      "inputs": [
+        "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+        "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+      ],
+      "provenance_urls": [
+        "https://www.getqpro.com/blog/sandbox-startup-benchmark-2026",
+        "https://docs.openhands.dev/cookbook/warm-sandbox-pool",
+        "https://dev.to/aiagentengineering/how-to-sandbox-ai-agents-in-2026-firecracker-gvisor-runtimes-isolation-strategies-14pk"
+      ],
+      "created_at": "2026-12-15T21:07:03Z",
+      "updated_at": "2026-12-15T21:07:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot.md"
     }
   ],
   "edges": [
@@ -47010,6 +47056,34 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "four-rot-modes-hide-underneath-the-green",
+      "target": "overfitting",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49028,6 +49102,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports",
       "target": "raw-same-model-same-tasks-4-4-the-cost-the-harness-nobody-reports"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+      "target": "raw-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026"
     },
     {
       "type": "SUMMARIZES",
@@ -57325,6 +57404,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+      "target": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+      "target": "warm-pools-buy-fast-startup-with-idle-sandbox-capacity"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "zero-effect-success-hides-behind-http-200-so-token-counts-and-content-length-trip-it",
       "target": "notes-on-your-agent-returned-200-and-did-nothing-detecting-silent-failures-with-token-counts"
     },
@@ -57369,29 +57458,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
-      "target": "eval-set",
+      "source": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product",
-      "target": "overfitting",
+      "source": "notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "four-rot-modes-hide-underneath-the-green",
-      "target": "eval-set",
+      "source": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "four-rot-modes-hide-underneath-the-green",
-      "target": "overfitting",
+      "source": "workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot",
+      "target": "tool-definitions",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
