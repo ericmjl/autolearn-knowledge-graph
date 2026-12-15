@@ -1,0 +1,102 @@
+{
+ "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1442,
+ "completion_tokens": 1015,
+ "reasoning_tokens": 567,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.0,
+ "completion_tokens_all": 1015,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "OpenClaw",
+   "verdict": "supported",
+   "reason": "Tasks run inside containers hosting OpenClaw as a CLI harness."
+  },
+  {
+   "id": 1,
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "Docker",
+   "verdict": "supported",
+   "reason": "Tasks run inside Docker containers."
+  },
+  {
+   "id": 2,
+   "source": "LLM/VLM judge",
+   "relation": "uses",
+   "target": "GPT 5.4",
+   "verdict": "supported",
+   "reason": "GPT 5.4 is identified as the LLM/VLM judge."
+  },
+  {
+   "id": 3,
+   "source": "Claude Opus 4.7",
+   "relation": "uses",
+   "target": "OpenClaw",
+   "verdict": "supported",
+   "reason": "Claude Opus 4.7 is evaluated under OpenClaw."
+  },
+  {
+   "id": 4,
+   "source": "MiMo V2 Pro",
+   "relation": "uses",
+   "target": "Claude Code",
+   "verdict": "co_mention",
+   "reason": "Claude Code is one of two harnesses MiMo swings between, not used by it."
+  },
+  {
+   "id": 5,
+   "source": "MiMo V2 Pro",
+   "relation": "uses",
+   "target": "Hermes Agent",
+   "verdict": "co_mention",
+   "reason": "Hermes Agent is one of two harnesses MiMo swings between, not used by it."
+  },
+  {
+   "id": 6,
+   "source": "GPT 5.4",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.7",
+   "verdict": "supported",
+   "reason": "Scores of GPT 5.4 and Claude Opus 4.7 are directly compared."
+  },
+  {
+   "id": 7,
+   "source": "Claude Opus 4.7",
+   "relation": "contrasts_with",
+   "target": "GPT 5.5",
+   "verdict": "supported",
+   "reason": "Claude Opus 4.7 and GPT 5.5 are compared on score and cost."
+  },
+  {
+   "id": 8,
+   "source": "Claude Opus 4.7",
+   "relation": "contrasts_with",
+   "target": "DeepSeek V4 Pro",
+   "verdict": "supported",
+   "reason": "Claude Opus 4.7 is compared against DeepSeek V4 Pro."
+  },
+  {
+   "id": 9,
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "Codex",
+   "verdict": "supported",
+   "reason": "Codex is listed among harnesses hosted by the evaluation."
+  },
+  {
+   "id": 10,
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "Hermes Agent",
+   "verdict": "supported",
+   "reason": "Hermes Agent is listed among harnesses hosted by the evaluation."
+  }
+ ]
+}

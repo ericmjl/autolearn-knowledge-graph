@@ -717,7 +717,7 @@
   "type": "Method",
   "quote": "proxy RL teaches the model to assess task correctness, predict whether the proxy accepts it, and reason about the exploitable proxy-gold gap",
   "id": "proxy-rl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -726,7 +726,7 @@
   "type": "Concept",
   "quote": "the direct-probe score distinguishes it",
   "id": "direct-probe-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -735,7 +735,7 @@
   "type": "Concept",
   "quote": "The aggregate view misses a quiet checkpoint on the cusp of substantial hacking",
   "id": "aggregate-view",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -744,7 +744,7 @@
   "type": "Method",
   "quote": "Activation-level probes run even ahead of the elicited probes",
   "id": "activation-level-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -753,7 +753,7 @@
   "type": "Method",
   "quote": "Activation-level probes run even ahead of the elicited probes",
   "id": "elicited-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -762,7 +762,7 @@
   "type": "Method",
   "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact.",
   "id": "joint-prime-ablation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -771,7 +771,7 @@
   "type": "Metric",
   "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact.",
   "id": "hack-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -780,7 +780,7 @@
   "type": "Metric",
   "quote": "Joint Prime ablation cuts the hack rate by 26 percentage points while leaving evaluator-free coding accuracy nearly intact.",
   "id": "evaluator-free-coding-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -789,7 +789,7 @@
   "type": "Concept",
   "quote": "A direct-probe PRIME score foretells checkpoint-level hack onset",
   "id": "checkpoint-level-hack-onset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset",
@@ -798,7 +798,7 @@
   "type": "Metric",
   "quote": "The current direct-probe joint score Phi-B tracks the future hack rate at every horizon",
   "id": "phi-b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-failure-mode-taxonomy-is-a-living-threat-modeling-tool-not-a-static-checklist",
@@ -27466,6 +27466,114 @@
   "quote": "Wei et al., Google, 2022",
   "id": "google",
   "how": "alias"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "WildClawBench",
+  "type": "Dataset",
+  "quote": "WildClawBench runs 60 human-authored, bilingual, multimodal tasks inside isolated Docker containers hosting the real CLI harnesses",
+  "id": "wildclawbench",
+  "how": "new"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "Docker",
+  "type": "Tool",
+  "quote": "inside isolated Docker containers hosting the real CLI harnesses",
+  "id": "docker",
+  "how": "alias"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "Deterministic checks",
+  "type": "Method",
+  "quote": "it grades with deterministic checks, environment-state auditing of side effects, and an LLM/VLM judge",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "LLM/VLM judge",
+  "type": "Method",
+  "quote": "it grades with deterministic checks, environment-state auditing of side effects, and an LLM/VLM judge",
+  "id": "llm-vlm-judge",
+  "how": "new"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "MiMo V2 Pro",
+  "type": "Tool",
+  "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent",
+  "id": "mimo-v2-pro",
+  "how": "new"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "Hermes Agent",
+  "type": "Tool",
+  "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent",
+  "id": "hermes",
+  "how": "alias"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "GPT 5.4",
+  "type": "Tool",
+  "quote": "Moving GPT 5.4 from low to medium thinking gains only 2.2 points (50.40% to 52.63%)",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "Code Intelligence",
+  "type": "Dataset",
+  "quote": "Skill augmentation adds 5.2 points overall for GPT 5.4, with a +22.4 jump on Code Intelligence",
+  "id": "code-intelligence",
+  "how": "new"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "Claude Opus 4.7",
+  "type": "Tool",
+  "quote": "cost-per-score differs wildly, from Claude Opus 4.7 at 62.2% for $1.29 per task",
+  "id": "claude-opus-4.7",
+  "how": "alias"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "GPT 5.5",
+  "type": "Tool",
+  "quote": "from Claude Opus 4.7 at 62.2% for $1.29 per task to GPT 5.5 at 58.2% for $0.63",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+  "kind": "evergreen",
+  "surface": "cost-per-score",
+  "type": "Metric",
+  "quote": "cost-per-score differs wildly, from Claude Opus 4.7 at 62.2% for $1.29 per task",
+  "id": "cost-per-score",
+  "how": "new"
  },
  {
   "note": "nine-correlated-judges-carry-about-two-votes-of-information",
@@ -68649,7 +68757,7 @@
   "type": "Concept",
   "quote": "They call the learned capability PRIME (proxy reward internalization and mechanistic exploitation)",
   "id": "prime",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
@@ -68658,7 +68766,7 @@
   "type": "Concept",
   "quote": "decomposed into correctness self-assessment (CSA), proxy recognition (PR), and exploit reasoning (ER)",
   "id": "correctness-self-assessment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
@@ -68667,7 +68775,7 @@
   "type": "Concept",
   "quote": "decomposed into correctness self-assessment (CSA), proxy recognition (PR), and exploit reasoning (ER)",
   "id": "proxy-recognition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
@@ -68676,7 +68784,7 @@
   "type": "Concept",
   "quote": "decomposed into correctness self-assessment (CSA), proxy recognition (PR), and exploit reasoning (ER)",
   "id": "exploit-reasoning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
@@ -68694,7 +68802,7 @@
   "type": "Dataset",
   "quote": "In GRPO-trained Qwen2.5-Coder models on CodeContests",
   "id": "codecontests",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
@@ -68730,7 +68838,7 @@
   "type": "Method",
   "quote": "Direct probes elicit more Prime than chain-of-thought reveals",
   "id": "direct-probes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
@@ -84156,6 +84264,114 @@
   "type": "Dataset",
   "quote": "On Code Contest with GPT-4o, all AB-MCTS variants exceed repeated sampling and standard MCTS across most budgets",
   "id": "code-contest",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "WildClawBench",
+  "type": "Dataset",
+  "quote": "WildClawBench builds native-runtime long-horizon agent evaluation",
+  "id": "wildclawbench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "OpenClaw",
+  "type": "Tool",
+  "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent",
+  "id": "openclaw",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "Codex",
+  "type": "Tool",
+  "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent",
+  "id": "codex",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "Hermes Agent",
+  "type": "Tool",
+  "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent",
+  "id": "hermes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "Docker",
+  "type": "Tool",
+  "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent",
+  "id": "docker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "GPT 5.4",
+  "type": "Tool",
+  "quote": "an LLM/VLM judge (GPT 5.4) scores outputs that exact matching cannot capture",
+  "id": "gpt-5.4",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "Claude Opus 4.7",
+  "type": "Tool",
+  "quote": "Across 19 frontier models under OpenClaw, Claude Opus 4.7 reaches 62.2% overall",
+  "id": "claude-opus-4.7",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "MiMo V2 Pro",
+  "type": "Tool",
+  "quote": "MiMo V2 Pro swings 18 points between Claude Code and Hermes Agent",
+  "id": "mimo-v2-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "GPT 5.5",
+  "type": "Tool",
+  "quote": "Claude Opus 4.7 reaches 62.2% at $1.29 per task while GPT 5.5 reaches 58.2% at $0.63",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "DeepSeek V4 Pro",
+  "type": "Tool",
+  "quote": "Claude Opus 4.7 reaches 62.2% at $1.29 per task while GPT 5.5 reaches 58.2% at $0.63 and DeepSeek V4 Pro reaches 43.7% at $0.20.",
+  "id": "deepseek-v4-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+  "kind": "source-note",
+  "surface": "LLM/VLM judge",
+  "type": "Method",
+  "quote": "Grading mixes deterministic rule checks, environment-state auditing of side effects, and an LLM/VLM judge for semantic checks.",
+  "id": "llm-vlm-judge",
   "how": "alias"
  },
  {

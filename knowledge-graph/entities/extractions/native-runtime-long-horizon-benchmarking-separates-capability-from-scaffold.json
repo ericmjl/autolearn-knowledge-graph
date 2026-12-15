@@ -1,0 +1,163 @@
+{
+ "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1c08d8c7f18835b9",
+ "extracted_at": "2026-12-15T14:21:46-05:00",
+ "prompt_tokens": 1641,
+ "completion_tokens": 4701,
+ "reasoning_tokens": 3467,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 205.4,
+ "completion_tokens_all": 4701,
+ "entities": [
+  {
+   "name": "WildClawBench",
+   "type": "Dataset",
+   "quote": "WildClawBench runs 60 human-authored, bilingual, multimodal tasks inside isolated Docker containers hosting the real CLI harnesses"
+  },
+  {
+   "name": "Docker",
+   "type": "Tool",
+   "quote": "inside isolated Docker containers hosting the real CLI harnesses"
+  },
+  {
+   "name": "Deterministic checks",
+   "type": "Method",
+   "quote": "it grades with deterministic checks, environment-state auditing of side effects, and an LLM/VLM judge"
+  },
+  {
+   "name": "LLM/VLM judge",
+   "type": "Method",
+   "quote": "it grades with deterministic checks, environment-state auditing of side effects, and an LLM/VLM judge"
+  },
+  {
+   "name": "MiMo V2 Pro",
+   "type": "Tool",
+   "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent"
+  },
+  {
+   "name": "Hermes Agent",
+   "type": "Tool",
+   "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent"
+  },
+  {
+   "name": "GPT 5.4",
+   "type": "Tool",
+   "quote": "Moving GPT 5.4 from low to medium thinking gains only 2.2 points (50.40% to 52.63%)"
+  },
+  {
+   "name": "Code Intelligence",
+   "type": "Dataset",
+   "quote": "Skill augmentation adds 5.2 points overall for GPT 5.4, with a +22.4 jump on Code Intelligence"
+  },
+  {
+   "name": "Claude Opus 4.7",
+   "type": "Tool",
+   "quote": "cost-per-score differs wildly, from Claude Opus 4.7 at 62.2% for $1.29 per task"
+  },
+  {
+   "name": "GPT 5.5",
+   "type": "Tool",
+   "quote": "from Claude Opus 4.7 at 62.2% for $1.29 per task to GPT 5.5 at 58.2% for $0.63"
+  },
+  {
+   "name": "cost-per-score",
+   "type": "Metric",
+   "quote": "cost-per-score differs wildly, from Claude Opus 4.7 at 62.2% for $1.29 per task"
+  }
+ ],
+ "relations": [
+  {
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "Docker",
+   "quote": "WildClawBench runs 60 human-authored, bilingual, multimodal tasks inside isolated Docker containers hosting the real CLI harnesses",
+   "verifier": "supported",
+   "verifier_reason": "Quote says WildClawBench runs tasks inside isolated Docker containers.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MiMo V2 Pro",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames Claude Code as a harness used for MiMo V2 Pro.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "MiMo V2 Pro",
+   "relation": "uses",
+   "target": "Hermes Agent",
+   "quote": "Switching harness alone moves MiMo V2 Pro by 18 points between Claude Code and Hermes Agent",
+   "verifier": "supported",
+   "verifier_reason": "Quote frames Hermes Agent as a harness used for MiMo V2 Pro.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT 5.4",
+   "relation": "evaluated_on",
+   "target": "Code Intelligence",
+   "quote": "Skill augmentation adds 5.2 points overall for GPT 5.4, with a +22.4 jump on Code Intelligence",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports GPT 5.4 performance jump on Code Intelligence."
+  },
+  {
+   "source": "Claude Opus 4.7",
+   "relation": "measured_by",
+   "target": "cost-per-score",
+   "quote": "cost-per-score differs wildly, from Claude Opus 4.7 at 62.2% for $1.29 per task",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Claude Opus 4.7 cost-per-score figures."
+  },
+  {
+   "source": "GPT 5.5",
+   "relation": "measured_by",
+   "target": "cost-per-score",
+   "quote": "cost-per-score differs wildly, from Claude Opus 4.7 at 62.2% for $1.29 per task to GPT 5.5 at 58.2% for $0.63",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives GPT 5.5 cost-per-score figures."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "WildClawBench",
+    "relation": "uses",
+    "target": "Deterministic checks",
+    "quote": "it grades with deterministic checks, environment-state auditing of side effects, and an LLM/VLM judge"
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "WildClawBench",
+    "relation": "uses",
+    "target": "LLM/VLM judge",
+    "quote": "it grades with deterministic checks, environment-state auditing of side effects, and an LLM/VLM judge"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,200 @@
+{
+ "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "24a0a09ddea6fed6",
+ "extracted_at": "2026-12-15T14:21:34-05:00",
+ "prompt_tokens": 1817,
+ "completion_tokens": 4980,
+ "reasoning_tokens": 3362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 192.6,
+ "completion_tokens_all": 4980,
+ "entities": [
+  {
+   "name": "WildClawBench",
+   "type": "Dataset",
+   "quote": "WildClawBench builds native-runtime long-horizon agent evaluation"
+  },
+  {
+   "name": "OpenClaw",
+   "type": "Tool",
+   "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent"
+  },
+  {
+   "name": "Codex",
+   "type": "Tool",
+   "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent"
+  },
+  {
+   "name": "Hermes Agent",
+   "type": "Tool",
+   "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent"
+  },
+  {
+   "name": "Docker",
+   "type": "Tool",
+   "quote": "Each task runs in an isolated Docker container hosting OpenClaw, Claude Code, Codex, or Hermes Agent"
+  },
+  {
+   "name": "GPT 5.4",
+   "type": "Tool",
+   "quote": "an LLM/VLM judge (GPT 5.4) scores outputs that exact matching cannot capture"
+  },
+  {
+   "name": "Claude Opus 4.7",
+   "type": "Tool",
+   "quote": "Across 19 frontier models under OpenClaw, Claude Opus 4.7 reaches 62.2% overall"
+  },
+  {
+   "name": "MiMo V2 Pro",
+   "type": "Tool",
+   "quote": "MiMo V2 Pro swings 18 points between Claude Code and Hermes Agent"
+  },
+  {
+   "name": "GPT 5.5",
+   "type": "Tool",
+   "quote": "Claude Opus 4.7 reaches 62.2% at $1.29 per task while GPT 5.5 reaches 58.2% at $0.63"
+  },
+  {
+   "name": "DeepSeek V4 Pro",
+   "type": "Tool",
+   "quote": "Claude Opus 4.7 reaches 62.2% at $1.29 per task while GPT 5.5 reaches 58.2% at $0.63 and DeepSeek V4 Pro reaches 43.7% at $0.20."
+  },
+  {
+   "name": "LLM/VLM judge",
+   "type": "Method",
+   "quote": "Grading mixes deterministic rule checks, environment-state auditing of side effects, and an LLM/VLM judge for semantic checks."
+  }
+ ],
+ "relations": [
+  {
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "OpenClaw",
+   "quote": "WildClawBench builds native-runtime long-horizon agent evaluation: 60 human-authored bilingual, multimodal tasks run inside Docker containers hosting real CLI harnesses (OpenClaw, Claude Code, Codex, Hermes Agent)",
+   "verifier": "supported",
+   "verifier_reason": "Tasks run inside containers hosting OpenClaw as a CLI harness.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "Docker",
+   "quote": "WildClawBench builds native-runtime long-horizon agent evaluation: 60 human-authored bilingual, multimodal tasks run inside Docker containers hosting real CLI harnesses (OpenClaw, Claude Code, Codex, Hermes Agent)",
+   "verifier": "supported",
+   "verifier_reason": "Tasks run inside Docker containers.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "LLM/VLM judge",
+   "relation": "uses",
+   "target": "GPT 5.4",
+   "quote": "an LLM/VLM judge (GPT 5.4) scores outputs that exact matching cannot capture",
+   "verifier": "supported",
+   "verifier_reason": "GPT 5.4 is identified as the LLM/VLM judge.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Opus 4.7",
+   "relation": "uses",
+   "target": "OpenClaw",
+   "quote": "Across 19 frontier models under OpenClaw, Claude Opus 4.7 reaches 62.2% overall",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 4.7 is evaluated under OpenClaw.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT 5.4",
+   "relation": "contrasts_with",
+   "target": "Claude Opus 4.7",
+   "quote": "GPT 5.4 scores 40.2% multimodal vs 58.0% pure-text, and Claude Opus 4.7 scores 58.5% vs 65.0%",
+   "verifier": "supported",
+   "verifier_reason": "Scores of GPT 5.4 and Claude Opus 4.7 are directly compared."
+  },
+  {
+   "source": "Claude Opus 4.7",
+   "relation": "contrasts_with",
+   "target": "GPT 5.5",
+   "quote": "Claude Opus 4.7 reaches 62.2% at $1.29 per task while GPT 5.5 reaches 58.2% at $0.63",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 4.7 and GPT 5.5 are compared on score and cost."
+  },
+  {
+   "source": "Claude Opus 4.7",
+   "relation": "contrasts_with",
+   "target": "DeepSeek V4 Pro",
+   "quote": "Claude Opus 4.7 reaches 62.2% at $1.29 per task while GPT 5.5 reaches 58.2% at $0.63 and DeepSeek V4 Pro reaches 43.7% at $0.20.",
+   "verifier": "supported",
+   "verifier_reason": "Claude Opus 4.7 is compared against DeepSeek V4 Pro."
+  },
+  {
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "Codex",
+   "quote": "WildClawBench builds native-runtime long-horizon agent evaluation: 60 human-authored bilingual, multimodal tasks run inside Docker containers hosting real CLI harnesses (OpenClaw, Claude Code, Codex, Hermes Agent)",
+   "verifier": "supported",
+   "verifier_reason": "Codex is listed among harnesses hosted by the evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "WildClawBench",
+   "relation": "uses",
+   "target": "Hermes Agent",
+   "quote": "WildClawBench builds native-runtime long-horizon agent evaluation: 60 human-authored bilingual, multimodal tasks run inside Docker containers hosting real CLI harnesses (OpenClaw, Claude Code, Codex, Hermes Agent)",
+   "verifier": "supported",
+   "verifier_reason": "Hermes Agent is listed among harnesses hosted by the evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "WildClawBench",
+    "relation": "uses",
+    "target": "LLM/VLM judge",
+    "quote": "Grading mixes deterministic rule checks, environment-state auditing of side effects, and an LLM/VLM judge for semantic checks."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "MiMo V2 Pro",
+   "relation": "uses",
+   "target": "Claude Code",
+   "quote": "MiMo V2 Pro swings 18 points between Claude Code and Hermes Agent",
+   "verifier": "co_mention",
+   "verifier_reason": "Claude Code is one of two harnesses MiMo swings between, not used by it."
+  },
+  {
+   "source": "MiMo V2 Pro",
+   "relation": "uses",
+   "target": "Hermes Agent",
+   "quote": "MiMo V2 Pro swings 18 points between Claude Code and Hermes Agent",
+   "verifier": "co_mention",
+   "verifier_reason": "Hermes Agent is one of two harnesses MiMo swings between, not used by it."
+  }
+ ]
+}

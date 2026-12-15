@@ -4548,7 +4548,9 @@
   "gpt-5.5": {
    "name": "GPT-5.5",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "GPT 5.5"
+   ],
    "status": "auto"
   },
   "opus-4.6": {
@@ -10280,7 +10282,9 @@
   "gpt-5.4": {
    "name": "GPT-5.4",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "GPT 5.4"
+   ],
    "status": "auto"
   },
   "agentic-auditors": {
@@ -31916,7 +31920,9 @@
   "deepseek-v4-pro": {
    "name": "DeepSeek-V4-Pro",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "DeepSeek V4 Pro"
+   ],
    "status": "auto"
   },
   "tdag": {
@@ -43784,6 +43790,36 @@
   "direct-probes": {
    "name": "Direct probes",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wildclawbench": {
+   "name": "WildClawBench",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-vlm-judge": {
+   "name": "LLM/VLM judge",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mimo-v2-pro": {
+   "name": "MiMo V2 Pro",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "code-intelligence": {
+   "name": "Code Intelligence",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-score": {
+   "name": "cost-per-score",
+   "type": "Metric",
    "aliases": [],
    "status": "auto"
   }
@@ -64961,6 +64997,26 @@
    "string": 0.923,
    "cosine": 0.872,
    "note": "notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM/VLM judge",
+   "b": "LLM-as-a-judge",
+   "b_id": "llm-as-a-judge",
+   "string": 0.818,
+   "cosine": 0.858,
+   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost-per-score",
+   "b": "cost per success",
+   "b_id": "cost-per-success",
+   "string": 0.8,
+   "cosine": 0.775,
+   "note": "native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
