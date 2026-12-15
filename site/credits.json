@@ -2603,6 +2603,13 @@
   "publication": "Learn Mechanistic Interpretability",
   "date": "2026-02-17"
  },
+ "production-ai-agent-eval-suite-ci-cd-gates-eval-suites": {
+  "title": "Production AI Agent Eval Suite: CI/CD Gates | Eval Suites",
+  "url": "https://www.evalsuites.com/guides/production-ai-agent-eval-suite-ci-cd",
+  "authors": "",
+  "publication": "Eval Suites",
+  "date": "2026-11-15"
+ },
  "prompt-caching-how-viktor-runs-threads-80-cheaper": {
   "title": "Prompt caching: how Viktor runs threads 80% cheaper",
   "url": "https://viktor.com/blog/how-we-built-viktor-around-prompt-caching",
