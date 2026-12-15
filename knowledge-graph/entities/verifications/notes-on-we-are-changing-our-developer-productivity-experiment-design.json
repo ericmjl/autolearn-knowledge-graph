@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 948,
+ "completion_tokens": 537,
+ "reasoning_tokens": 400,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.0,
+ "completion_tokens_all": 537,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "part_of",
+   "target": "observational data",
+   "verdict": "co_mention",
+   "reason": "Claude Code is mentioned as author of commits, not as part of observational data."
+  },
+  {
+   "id": 1,
+   "source": "Sarkar 2025",
+   "relation": "part_of",
+   "target": "observational data",
+   "verdict": "supported",
+   "reason": "Sarkar 2025 fine-grained transcripts are listed within the observational data parenthetical."
+  },
+  {
+   "id": 2,
+   "source": "fixed-task experiments",
+   "relation": "contrasts_with",
+   "target": "self-selected tasks",
+   "verdict": "supported",
+   "reason": "Quote contrasts fixed-task experiments with self-selected tasks."
+  }
+ ]
+}

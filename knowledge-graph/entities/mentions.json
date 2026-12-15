@@ -16884,6 +16884,78 @@
   "how": "alias"
  },
  {
+  "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "about 4% of GitHub commits authored by Claude Code",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+  "kind": "evergreen",
+  "surface": "GitHub",
+  "type": "Organization",
+  "quote": "about 4% of GitHub commits authored by Claude Code",
+  "id": "github",
+  "how": "alias"
+ },
+ {
+  "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+  "kind": "evergreen",
+  "surface": "Sarkar 2025",
+  "type": "Paper",
+  "quote": "Sarkar 2025 fine-grained transcripts",
+  "id": "sarkar-2025",
+  "how": "new"
+ },
+ {
+  "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+  "kind": "evergreen",
+  "surface": "observational data",
+  "type": "Concept",
+  "quote": "observational data (about 4% of GitHub commits authored by Claude Code, plus Sarkar 2025 fine-grained transcripts)",
+  "id": "observational-data",
+  "how": "new"
+ },
+ {
+  "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+  "kind": "evergreen",
+  "surface": "fixed tasks",
+  "type": "Concept",
+  "quote": "fixed tasks instead of self-selected ones",
+  "id": "fixed-tasks",
+  "how": "new"
+ },
+ {
+  "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+  "kind": "evergreen",
+  "surface": "developer-level randomization",
+  "type": "Method",
+  "quote": "developer-level randomization, which trades task-level selection for developer-level selection and lower power",
+  "id": "developer-level-randomization",
+  "how": "new"
+ },
+ {
+  "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+  "kind": "evergreen",
+  "surface": "randomized AI productivity trials",
+  "type": "Concept",
+  "quote": "Randomized AI productivity trials broke under selection effects",
+  "id": "randomized-ai-productivity-trials",
+  "how": "new"
+ },
+ {
+  "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+  "kind": "evergreen",
+  "surface": "time-use studies",
+  "type": "Method",
+  "quote": "carefully chosen questionnaires paired with time-use studies",
+  "id": "time-use-studies",
+  "how": "new"
+ },
+ {
   "note": "flaky-test-substrate-poisons-agent-loops-quarantine-and-attribution-precede-the-loop",
   "kind": "evergreen",
   "surface": "flaky test substrate",
@@ -72717,7 +72789,7 @@
   "type": "Concept",
   "quote": "The gptme Subagent doc describes how a parent agent spawns, monitors, and audits child agents.",
   "id": "parent-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72726,7 +72798,7 @@
   "type": "Concept",
   "quote": "The gptme Subagent doc describes how a parent agent spawns, monitors, and audits child agents.",
   "id": "child-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72735,7 +72807,7 @@
   "type": "Method",
   "quote": "The parent can read that log with subagent_read_log()",
   "id": "subagent_read_log",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72744,7 +72816,7 @@
   "type": "Method",
   "quote": "check live status with subagent_status()",
   "id": "subagent_status",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72753,7 +72825,7 @@
   "type": "Method",
   "quote": "wait explicitly with subagent_wait()",
   "id": "subagent_wait",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72762,7 +72834,7 @@
   "type": "Method",
   "quote": "list owner-scoped snapshots with subagent_snapshots()",
   "id": "subagent_snapshots",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72771,7 +72843,7 @@
   "type": "Concept",
   "quote": "What they inherit (in context_mode=full) is only workspace files listed in gptme.toml [prompt]",
   "id": "context_mode-full",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72780,7 +72852,7 @@
   "type": "Concept",
   "quote": "subagent_wait() truncates result text to max_result_chars (default 2000) to keep the parent's context clean",
   "id": "max_result_chars",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72789,7 +72861,7 @@
   "type": "Concept",
   "quote": "The full conversation log is available at the logdir path",
   "id": "logdir",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72798,7 +72870,7 @@
   "type": "Concept",
   "quote": "subagent_snapshots() is owner-scoped to the parent_logdir and never drains completion or progress queues",
   "id": "parent_logdir",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72807,7 +72879,7 @@
   "type": "Concept",
   "quote": "The ReturnType status field is a Literal of running, success, failure, clarification_needed, timeout, budget_exceeded, cancelled, blocked_external, and cleanup_required",
   "id": "returntype",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72816,7 +72888,7 @@
   "type": "Method",
   "quote": "subagent_continue() reuses a finished non-isolated child so it keeps its full conversation/session context",
   "id": "subagent_continue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72825,7 +72897,7 @@
   "type": "Concept",
   "quote": "context_window=0 gives the strongest isolation (only agent identity and tool descriptions, no workspace files)",
   "id": "context-window",
-  "how": "auto-merge string=0.93 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72834,7 +72906,7 @@
   "type": "Concept",
   "quote": "context_turns forwards the last N turns of the parent conversation",
   "id": "context_turns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72843,7 +72915,7 @@
   "type": "Concept",
   "quote": "redact_secrets=True (default) redacts API keys, tokens, and passwords from workspace context",
   "id": "redact_secrets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72852,7 +72924,7 @@
   "type": "Concept",
   "quote": "redacts API keys, tokens, and passwords from workspace context",
   "id": "workspace-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-subagent",
@@ -72861,7 +72933,7 @@
   "type": "Concept",
   "quote": "redacts API keys, tokens, and passwords from workspace context",
   "id": "api-keys-tokens-and-passwords",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-sure-rag-sufficiency-and-uncertainty-aware-evidence-verification-for-selective-retrieval",
@@ -78783,6 +78855,114 @@
   "type": "Concept",
   "quote": "Warm pools suit setups in the 10-60 second range, where JIT startup feels too slow and custom images are too heavy.",
   "id": "jit-startup",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR redesigned its developer productivity experiment in early 2026 after participant feedback and surveys showed the design was unreliable.",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "agentic tools",
+  "type": "Tool",
+  "quote": "Widespread adoption of agentic tools pushed a growing share of developers to refuse to work without AI",
+  "id": "agentic-tools",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "about 4% of GitHub commits authored by Claude Code",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "GitHub",
+  "type": "Organization",
+  "quote": "about 4% of GitHub commits authored by Claude Code",
+  "id": "github",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "Sarkar 2025",
+  "type": "Paper",
+  "quote": "Sarkar 2025 fine-grained transcripts",
+  "id": "sarkar-2025",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "developer productivity experiment",
+  "type": "Concept",
+  "quote": "METR redesigned its developer productivity experiment in early 2026",
+  "id": "developer-productivity-experiment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "time-tracking",
+  "type": "Concept",
+  "quote": "time-tracking broke for developers running several agents at once",
+  "id": "time-tracking",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "task substitution",
+  "type": "Concept",
+  "quote": "Task substitution breaks the value reading of time differences.",
+  "id": "task-substitution",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "fixed-task experiments",
+  "type": "Method",
+  "quote": "fixed-task experiments instead of self-selected tasks",
+  "id": "fixed-task-experiments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "self-selected tasks",
+  "type": "Concept",
+  "quote": "fixed-task experiments instead of self-selected tasks",
+  "id": "self-selected-tasks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "observational data",
+  "type": "Method",
+  "quote": "observational data (about 4% of GitHub commits authored by Claude Code, Sarkar 2025 fine-grained transcripts)",
+  "id": "observational-data",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+  "kind": "source-note",
+  "surface": "developer-level randomization",
+  "type": "Method",
+  "quote": "developer-level randomization with worse selection and lower power",
+  "id": "developer-level-randomization",
   "how": "alias"
  },
  {
@@ -97215,7 +97395,7 @@
   "type": "Concept",
   "quote": "The full conversation log lives at the child's log directory path",
   "id": "log-directory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
@@ -97224,7 +97404,7 @@
   "type": "Concept",
   "quote": "truncated to a bounded character budget (2000 by default)",
   "id": "bounded-character-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
@@ -97233,7 +97413,7 @@
   "type": "Concept",
   "quote": "the child starts with fresh context",
   "id": "fresh-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "subagent-reports-are-graded-against-the-child-log-directory-log",

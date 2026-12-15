@@ -42812,6 +42812,72 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "sarkar-2025": {
+   "name": "Sarkar 2025",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "observational-data": {
+   "name": "observational data",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-tasks": {
+   "name": "fixed tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "developer-level-randomization": {
+   "name": "developer-level randomization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "randomized-ai-productivity-trials": {
+   "name": "randomized AI productivity trials",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-use-studies": {
+   "name": "time-use studies",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentic-tools": {
+   "name": "agentic tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "developer-productivity-experiment": {
+   "name": "developer productivity experiment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-tracking": {
+   "name": "time-tracking",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fixed-task-experiments": {
+   "name": "fixed-task experiments",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-selected-tasks": {
+   "name": "self-selected tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -63307,6 +63373,56 @@
    "string": 0.788,
    "cosine": 0.898,
    "note": "subagent-reports-are-graded-against-the-child-log-directory-log",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "randomized AI productivity trials",
+   "b": "randomized AI productivity slowdown",
+   "b_id": "randomized-ai-productivity-slowdown",
+   "string": 0.836,
+   "cosine": 0.857,
+   "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "agentic tools",
+   "b": "Agent tool",
+   "b_id": "agent-tool",
+   "string": 0.909,
+   "cosine": 0.885,
+   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "time-tracking",
+   "b": "time-series tracking",
+   "b_id": "time-series-tracking",
+   "string": 0.788,
+   "cosine": 0.92,
+   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fixed-task experiments",
+   "b": "fixed tasks",
+   "b_id": "fixed-tasks",
+   "string": 0.667,
+   "cosine": 0.866,
+   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "self-selected tasks",
+   "b": "selection tasks",
+   "b_id": "selection-tasks",
+   "string": 0.688,
+   "cosine": 0.893,
+   "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

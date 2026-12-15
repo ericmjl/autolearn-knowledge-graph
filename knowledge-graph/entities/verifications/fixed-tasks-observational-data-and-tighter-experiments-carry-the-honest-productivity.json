@@ -1,0 +1,30 @@
+{
+ "note": "fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 902,
+ "completion_tokens": 294,
+ "reasoning_tokens": 199,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.9,
+ "completion_tokens_all": 294,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Sarkar 2025",
+   "relation": "part_of",
+   "target": "observational data",
+   "verdict": "supported",
+   "reason": "Quote lists Sarkar 2025 fine-grained transcripts as part of observational data."
+  },
+  {
+   "id": 1,
+   "source": "observational data",
+   "relation": "contrasts_with",
+   "target": "fixed tasks",
+   "verdict": "supported",
+   "reason": "Quote says the two come from opposite ends of the same experiment."
+  }
+ ]
+}

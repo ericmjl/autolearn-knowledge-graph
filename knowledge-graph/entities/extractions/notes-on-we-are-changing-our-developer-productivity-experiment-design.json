@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-we-are-changing-our-developer-productivity-experiment-design",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c459d7d8a6da70c0",
+ "extracted_at": "2026-12-15T01:18:22-05:00",
+ "prompt_tokens": 1712,
+ "completion_tokens": 4081,
+ "reasoning_tokens": 3338,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 121.1,
+ "completion_tokens_all": 4081,
+ "entities": [
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR redesigned its developer productivity experiment in early 2026 after participant feedback and surveys showed the design was unreliable."
+  },
+  {
+   "name": "agentic tools",
+   "type": "Tool",
+   "quote": "Widespread adoption of agentic tools pushed a growing share of developers to refuse to work without AI"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "about 4% of GitHub commits authored by Claude Code"
+  },
+  {
+   "name": "GitHub",
+   "type": "Organization",
+   "quote": "about 4% of GitHub commits authored by Claude Code"
+  },
+  {
+   "name": "Sarkar 2025",
+   "type": "Paper",
+   "quote": "Sarkar 2025 fine-grained transcripts"
+  },
+  {
+   "name": "developer productivity experiment",
+   "type": "Concept",
+   "quote": "METR redesigned its developer productivity experiment in early 2026"
+  },
+  {
+   "name": "time-tracking",
+   "type": "Concept",
+   "quote": "time-tracking broke for developers running several agents at once"
+  },
+  {
+   "name": "task substitution",
+   "type": "Concept",
+   "quote": "Task substitution breaks the value reading of time differences."
+  },
+  {
+   "name": "fixed-task experiments",
+   "type": "Method",
+   "quote": "fixed-task experiments instead of self-selected tasks"
+  },
+  {
+   "name": "self-selected tasks",
+   "type": "Concept",
+   "quote": "fixed-task experiments instead of self-selected tasks"
+  },
+  {
+   "name": "observational data",
+   "type": "Method",
+   "quote": "observational data (about 4% of GitHub commits authored by Claude Code, Sarkar 2025 fine-grained transcripts)"
+  },
+  {
+   "name": "developer-level randomization",
+   "type": "Method",
+   "quote": "developer-level randomization with worse selection and lower power"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Sarkar 2025",
+   "relation": "part_of",
+   "target": "observational data",
+   "quote": "observational data (about 4% of GitHub commits authored by Claude Code, Sarkar 2025 fine-grained transcripts)",
+   "verifier": "supported",
+   "verifier_reason": "Sarkar 2025 fine-grained transcripts are listed within the observational data parenthetical."
+  },
+  {
+   "source": "fixed-task experiments",
+   "relation": "contrasts_with",
+   "target": "self-selected tasks",
+   "quote": "fixed-task experiments instead of self-selected tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts fixed-task experiments with self-selected tasks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Claude Code",
+   "relation": "part_of",
+   "target": "observational data",
+   "quote": "observational data (about 4% of GitHub commits authored by Claude Code, Sarkar 2025 fine-grained transcripts)",
+   "verifier": "co_mention",
+   "verifier_reason": "Claude Code is mentioned as author of commits, not as part of observational data."
+  }
+ ]
+}
