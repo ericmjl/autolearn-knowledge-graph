@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1141,
+ "completion_tokens": 1180,
+ "reasoning_tokens": 932,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.3,
+ "completion_tokens_all": 1180,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Coverage metrics",
+   "relation": "contrasts_with",
+   "target": "architectural failure modes",
+   "verdict": "co_mention",
+   "reason": "Quote contrasts breadth vs depth, not coverage metrics vs failure modes."
+  },
+  {
+   "id": 1,
+   "source": "composition failure",
+   "relation": "part_of",
+   "target": "architectural failure modes",
+   "verdict": "supported",
+   "reason": "Composition failures are listed as examples of architectural failure modes."
+  },
+  {
+   "id": 2,
+   "source": "Cross-agent execution",
+   "relation": "part_of",
+   "target": "composition failure",
+   "verdict": "wrong_type",
+   "reason": "Quote says cross-agent execution is a composition failure, not a component of it."
+  },
+  {
+   "id": 3,
+   "source": "OWASP Agentic Security Initiative",
+   "relation": "part_of",
+   "target": "Surface taxonomies",
+   "verdict": "supported",
+   "reason": "OWASP Agentic Security Initiative is listed among Surface taxonomies."
+  },
+  {
+   "id": 4,
+   "source": "Multi-Agent Systems Execute Arbitrary Malicious Code",
+   "relation": "proposed_by",
+   "target": "Triedman et al.",
+   "verdict": "supported",
+   "reason": "Triedman et al. (2025) is credited with the paper title."
+  },
+  {
+   "id": 5,
+   "source": "Red-team economics",
+   "relation": "part_of",
+   "target": "Three structural pressures",
+   "verdict": "supported",
+   "reason": "Red-team economics is one of the three structural pressures."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cdbdca5616c5c0f0",
+ "extracted_at": "2026-12-15T12:14:42-05:00",
+ "prompt_tokens": 1604,
+ "completion_tokens": 4285,
+ "reasoning_tokens": 3362,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 128.3,
+ "completion_tokens_all": 4285,
+ "entities": [
+  {
+   "name": "surface taxonomy",
+   "type": "Concept",
+   "quote": "Red-team coverage reports measure breadth across an enumerable surface taxonomy"
+  },
+  {
+   "name": "architectural failure modes",
+   "type": "Concept",
+   "quote": "that breadth is not depth against the architectural failure modes that break production agents"
+  },
+  {
+   "name": "OWASP LLM Top 10",
+   "type": "Concept",
+   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo"
+  },
+  {
+   "name": "MITRE ATLAS",
+   "type": "Concept",
+   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo"
+  },
+  {
+   "name": "AgentDojo",
+   "type": "Dataset",
+   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo"
+  },
+  {
+   "name": "Microsoft",
+   "type": "Organization",
+   "quote": "The Microsoft red-team source shows the living-taxonomy answer"
+  },
+  {
+   "name": "coverage report",
+   "type": "Concept",
+   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10"
+  },
+  {
+   "name": "v1.0",
+   "type": "Concept",
+   "quote": "v1.0 fell short of a year of real-world red-teaming"
+  },
+  {
+   "name": "v2.0",
+   "type": "Concept",
+   "quote": "v2.0 added seven modes and their mitigations"
+  }
+ ],
+ "relations": [
+  {
+   "source": "surface taxonomy",
+   "relation": "contrasts_with",
+   "target": "architectural failure modes",
+   "quote": "Red-team coverage reports measure breadth across an enumerable surface taxonomy, and that breadth is not depth against the architectural failure modes that break production agents.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts breadth across surface taxonomy with depth against architectural failure modes."
+  },
+  {
+   "source": "coverage report",
+   "relation": "uses",
+   "target": "OWASP LLM Top 10",
+   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
+   "verifier": "supported",
+   "verifier_reason": "Coverage reports are scoped against OWASP LLM Top 10.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "coverage report",
+   "relation": "uses",
+   "target": "MITRE ATLAS",
+   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
+   "verifier": "supported",
+   "verifier_reason": "Coverage reports are scoped against MITRE ATLAS.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "coverage report",
+   "relation": "uses",
+   "target": "AgentDojo",
+   "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
+   "verifier": "supported",
+   "verifier_reason": "Coverage reports are scoped against benchmark suites like AgentDojo.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "v2.0",
+   "relation": "improves_on",
+   "target": "v1.0",
+   "quote": "v1.0 fell short of a year of real-world red-teaming, and v2.0 added seven modes and their mitigations.",
+   "verifier": "supported",
+   "verifier_reason": "v1.0 fell short; v2.0 added seven modes and mitigations."
+  },
+  {
+   "source": "coverage report",
+   "relation": "depends_on",
+   "target": "architectural failure modes",
+   "quote": "A coverage report anchored to architectural failure modes, naming which deployment-specific assumptions were probed, and disclosing uncertainty where coverage is incomplete, is the artifact that would not give false confidence.",
+   "verifier": "supported",
+   "verifier_reason": "Coverage report is anchored to architectural failure modes."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "living taxonomy",
+    "type": "Concept",
+    "quote": "The Microsoft red-team source shows the living-taxonomy answer"
+   },
+   "reason": "quote does not name the entity"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

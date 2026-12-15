@@ -13626,6 +13626,87 @@
   "how": "alias"
  },
  {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "surface taxonomy",
+  "type": "Concept",
+  "quote": "Red-team coverage reports measure breadth across an enumerable surface taxonomy",
+  "id": "surface-taxonomy",
+  "how": "new"
+ },
+ {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "architectural failure modes",
+  "type": "Concept",
+  "quote": "that breadth is not depth against the architectural failure modes that break production agents",
+  "id": "architectural-failure-modes",
+  "how": "new"
+ },
+ {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "OWASP LLM Top 10",
+  "type": "Concept",
+  "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
+  "id": "owasp-llm-top-10",
+  "how": "new"
+ },
+ {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "MITRE ATLAS",
+  "type": "Concept",
+  "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
+  "id": "mitre-atlas",
+  "how": "new"
+ },
+ {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "AgentDojo",
+  "type": "Dataset",
+  "quote": "vendor coverage reports are scoped against OWASP LLM Top 10, MITRE ATLAS, and benchmark suites like AgentDojo",
+  "id": "agentdojo",
+  "how": "alias"
+ },
+ {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "Microsoft",
+  "type": "Organization",
+  "quote": "The Microsoft red-team source shows the living-taxonomy answer",
+  "id": "microsoft",
+  "how": "alias"
+ },
+ {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "coverage report",
+  "type": "Concept",
+  "quote": "vendor coverage reports are scoped against OWASP LLM Top 10",
+  "id": "coverage-report",
+  "how": "new"
+ },
+ {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "v1.0",
+  "type": "Concept",
+  "quote": "v1.0 fell short of a year of real-world red-teaming",
+  "id": "v1.0",
+  "how": "alias"
+ },
+ {
+  "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+  "kind": "evergreen",
+  "surface": "v2.0",
+  "type": "Concept",
+  "quote": "v2.0 added seven modes and their mitigations",
+  "id": "v2.0",
+  "how": "alias"
+ },
+ {
   "note": "covert-channels-defeat-microvm-isolation-containment-lives-in-placement-and-monitoring",
   "kind": "evergreen",
   "surface": "covert channel",
@@ -17214,7 +17295,7 @@
   "type": "Concept",
   "quote": "The block and report split is the mechanism that keeps a stochastic gate from being both slow and ignored.",
   "id": "block-and-report-split",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
@@ -17232,7 +17313,7 @@
   "type": "Concept",
   "quote": "For paired binary outcomes, McNemar's test reads the switches between pass and fail.",
   "id": "paired-binary-outcomes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
@@ -17250,7 +17331,7 @@
   "type": "Metric",
   "quote": "a nightly job runs each task three times and records pass^3 next to the cost per attempt",
   "id": "cost-per-attempt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
@@ -17277,7 +17358,7 @@
   "type": "Tool",
   "quote": "a nightly job runs each task three times and records pass^3 next to the cost per attempt",
   "id": "nightly-job",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
@@ -17286,7 +17367,7 @@
   "type": "Concept",
   "quote": "a release verdict needs repeated sampling, paired comparison of baseline and candidate on the same cases, per-slice effects, and an honest inconclusive verdict.",
   "id": "release-verdict",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release",
@@ -68118,7 +68199,7 @@
   "type": "Dataset",
   "quote": "τ²-bench's dual-control environment, where both the agent and a simulated user can change shared state",
   "id": "τ-bench",
-  "how": "auto-merge string=0.93 cos=0.92"
+  "how": "alias"
  },
  {
   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
@@ -68127,7 +68208,7 @@
   "type": "Tool",
   "quote": "Inspect AI supports Docker and other sandboxes per sample",
   "id": "inspect-ai",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
@@ -68145,7 +68226,7 @@
   "type": "Tool",
   "quote": "add Promptfoo as a project dev dependency and commit the npm lockfile",
   "id": "promptfoo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
@@ -68154,7 +68235,7 @@
   "type": "Person",
   "quote": "Evan Miller's error-bars paper recommends standard errors",
   "id": "evan-miller",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
@@ -68163,7 +68244,7 @@
   "type": "Paper",
   "quote": "Evan Miller's error-bars paper recommends standard errors",
   "id": "error-bars-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
@@ -68181,7 +68262,7 @@
   "type": "Concept",
   "quote": "τ²-bench's dual-control environment, where both the agent and a simulated user can change shared state",
   "id": "dual-control-environment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
@@ -76372,6 +76453,114 @@
   "quote": "not pass/fail tests of instruction",
   "id": "pass-fail-tests",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Coverage metrics",
+  "type": "Concept",
+  "quote": "Coverage metrics measure breadth, not depth against architectural failure modes.",
+  "id": "coverage-metrics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "architectural failure modes",
+  "type": "Concept",
+  "quote": "architectural failure modes such as composition failures, trust boundary inversions, and authorization layer placement.",
+  "id": "architectural-failure-modes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Surface taxonomies",
+  "type": "Concept",
+  "quote": "Surface taxonomies (OWASP LLM Top 10, OWASP Agentic Security Initiative, MITRE ATLAS, AgentDojo) organize around enumerable categories",
+  "id": "surface-taxonomies",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "OWASP Agentic Security Initiative",
+  "type": "Concept",
+  "quote": "The OWASP Agentic Security Initiative is moving toward the architectural failure-mode taxonomy.",
+  "id": "owasp-agentic-security-initiative",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "composition failure",
+  "type": "Concept",
+  "quote": "Cross-agent execution is a composition failure invisible to surface coverage.",
+  "id": "composition-failure",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Cross-agent execution",
+  "type": "Concept",
+  "quote": "Cross-agent execution is a composition failure invisible to surface coverage.",
+  "id": "cross-agent-execution",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Multi-Agent Systems Execute Arbitrary Malicious Code",
+  "type": "Paper",
+  "quote": "Triedman et al. (2025), Multi-Agent Systems Execute Arbitrary Malicious Code, shows multi-agent systems can be induced to execute arbitrary malicious code through cross-agent execution paths",
+  "id": "multi-agent-systems-execute-arbitrary-malicious-code",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Triedman et al.",
+  "type": "Person",
+  "quote": "Triedman et al. (2025), Multi-Agent Systems Execute Arbitrary Malicious Code, shows multi-agent systems can be induced to execute arbitrary malicious code through cross-agent execution paths",
+  "id": "triedman-et-al.",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Luminity Digital",
+  "type": "Organization",
+  "quote": "Luminity Digital (Tom M Gomez, 2026-05-11) argues that agentic AI red-team coverage reports measure breadth",
+  "id": "luminity-digital",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Tom M Gomez",
+  "type": "Person",
+  "quote": "Luminity Digital (Tom M Gomez, 2026-05-11) argues that agentic AI red-team coverage reports measure breadth",
+  "id": "tom-m-gomez",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Red-team economics",
+  "type": "Concept",
+  "quote": "Red-team economics (scoped, time-boxed engagements priced against enumerable test plans)",
+  "id": "red-team-economics",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+  "kind": "source-note",
+  "surface": "Three structural pressures",
+  "type": "Concept",
+  "quote": "Three structural pressures hold the coverage gap open.",
+  "id": "three-structural-pressures",
+  "how": "new"
  },
  {
   "note": "notes-on-the-enterprise-guide-to-securing-coding-agents",

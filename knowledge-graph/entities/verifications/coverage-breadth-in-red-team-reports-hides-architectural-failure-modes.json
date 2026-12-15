@@ -1,0 +1,62 @@
+{
+ "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1114,
+ "completion_tokens": 650,
+ "reasoning_tokens": 409,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.5,
+ "completion_tokens_all": 650,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "surface taxonomy",
+   "relation": "contrasts_with",
+   "target": "architectural failure modes",
+   "verdict": "supported",
+   "reason": "Quote contrasts breadth across surface taxonomy with depth against architectural failure modes."
+  },
+  {
+   "id": 1,
+   "source": "coverage report",
+   "relation": "uses",
+   "target": "OWASP LLM Top 10",
+   "verdict": "supported",
+   "reason": "Coverage reports are scoped against OWASP LLM Top 10."
+  },
+  {
+   "id": 2,
+   "source": "coverage report",
+   "relation": "uses",
+   "target": "MITRE ATLAS",
+   "verdict": "supported",
+   "reason": "Coverage reports are scoped against MITRE ATLAS."
+  },
+  {
+   "id": 3,
+   "source": "coverage report",
+   "relation": "uses",
+   "target": "AgentDojo",
+   "verdict": "supported",
+   "reason": "Coverage reports are scoped against benchmark suites like AgentDojo."
+  },
+  {
+   "id": 4,
+   "source": "v2.0",
+   "relation": "improves_on",
+   "target": "v1.0",
+   "verdict": "supported",
+   "reason": "v1.0 fell short; v2.0 added seven modes and mitigations."
+  },
+  {
+   "id": 5,
+   "source": "coverage report",
+   "relation": "depends_on",
+   "target": "architectural failure modes",
+   "verdict": "supported",
+   "reason": "Coverage report is anchored to architectural failure modes."
+  }
+ ]
+}

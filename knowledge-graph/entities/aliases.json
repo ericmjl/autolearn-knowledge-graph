@@ -43594,6 +43594,102 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "surface-taxonomy": {
+   "name": "surface taxonomy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "architectural-failure-modes": {
+   "name": "architectural failure modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "owasp-llm-top-10": {
+   "name": "OWASP LLM Top 10",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mitre-atlas": {
+   "name": "MITRE ATLAS",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-report": {
+   "name": "coverage report",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "coverage-metrics": {
+   "name": "Coverage metrics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "surface-taxonomies": {
+   "name": "Surface taxonomies",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "owasp-agentic-security-initiative": {
+   "name": "OWASP Agentic Security Initiative",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "composition-failure": {
+   "name": "composition failure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-agent-execution": {
+   "name": "Cross-agent execution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-agent-systems-execute-arbitrary-malicious-code": {
+   "name": "Multi-Agent Systems Execute Arbitrary Malicious Code",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "triedman-et-al.": {
+   "name": "Triedman et al.",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "luminity-digital": {
+   "name": "Luminity Digital",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tom-m-gomez": {
+   "name": "Tom M Gomez",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "red-team-economics": {
+   "name": "Red-team economics",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "three-structural-pressures": {
+   "name": "Three structural pressures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -64619,6 +64715,46 @@
    "string": 0.824,
    "cosine": 0.826,
    "note": "notes-on-production-ai-agent-eval-suite-ci-cd-gates-eval-suites",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "surface taxonomy",
+   "b": "accuracy taxonomy",
+   "b_id": "accuracy-taxonomy",
+   "string": 0.788,
+   "cosine": 0.763,
+   "note": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Coverage metrics",
+   "b": "coverage matrix",
+   "b_id": "coverage-matrix",
+   "string": 0.867,
+   "cosine": 0.782,
+   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Surface taxonomies",
+   "b": "surface taxonomy",
+   "b_id": "surface-taxonomy",
+   "string": 0.909,
+   "cosine": 0.868,
+   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Red-team economics",
+   "b": "red-team taxonomy",
+   "b_id": "red-team-taxonomy",
+   "string": 0.765,
+   "cosine": 0.823,
+   "note": "notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
