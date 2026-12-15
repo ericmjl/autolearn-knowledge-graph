@@ -30488,6 +30488,80 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/kappa-pass-lines-are-conventions-not-standards.md"
+    },
+    {
+      "id": "exit-code",
+      "type": "Concept",
+      "label": "Exit Code",
+      "created_at": "2026-12-15T09:17:40.289461Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "fresh-state-bound-receipts-gate-release-not-green-tests",
+        "gates-automate-ending-the-run-but-semantics-need-an-external-check",
+        "green-exit-codes-certify-nothing-so-verify-the-artifact",
+        "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
+        "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+        "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
+        "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check",
+        "the-gap-between-stopping-and-success-is-the-silent-failure-signal"
+      ]
+    },
+    {
+      "id": "raw-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "type": "RawArticle",
+      "label": "The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls",
+      "title": "The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls",
+      "url": "https://www.bigyan.dev/blog/silent-failure-agentic-ai-success-metrics/",
+      "hash_sha256": "359b33cb7e60cbab",
+      "fetched_at": "2026-12-15T09:02:09Z",
+      "fetch_status": "ok",
+      "domain": "www.bigyan.dev",
+      "path": "raw/the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool.md",
+      "created_at": "2026-12-15T09:17:40Z"
+    },
+    {
+      "id": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "type": "SourceNote",
+      "label": "Notes on: The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls",
+      "title": "Notes on: The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls",
+      "raw": "the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "url": "https://www.bigyan.dev/blog/silent-failure-agentic-ai-success-metrics/",
+      "created_at": "2026-12-15T09:02:59Z",
+      "updated_at": "2026-12-15T09:02:59Z",
+      "path": "source-notes/notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool.md"
+    },
+    {
+      "id": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "type": "EvergreenNote",
+      "label": "The gap between stopping and success is the silent-failure signal",
+      "title": "The gap between stopping and success is the silent-failure signal",
+      "slug": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "inputs": [
+        "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+        "green-exit-codes-certify-nothing-so-verify-the-artifact",
+        "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say"
+      ],
+      "provenance_urls": [
+        "https://www.bigyan.dev/blog/silent-failure-agentic-ai-success-metrics/",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://www.anthropic.com/research/investigating-unintended-model-actions",
+        "https://simonwillison.net/2026/Aug/5/incident-report/",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-15T09:14:00Z",
+      "updated_at": "2026-12-15T09:14:00Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/the-gap-between-stopping-and-success-is-the-silent-failure-signal.md"
     }
   ],
   "edges": [
@@ -48358,6 +48432,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "target": "raw-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding",
       "target": "raw-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding"
     },
@@ -55526,6 +55605,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "target": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "target": "green-exit-codes-certify-nothing-so-verify-the-artifact"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "target": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "the-hybrid-weight-lives-in-the-query-embedding-not-in-the-judge",
       "target": "notes-on-query-adaptive-hybrid-search"
     },
@@ -56223,6 +56317,97 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-a-green-exit-code-is-not-evidence-that-the-work-happened",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-compaction-as-epistemic-failure-how-coding-agents-fabricate-results-from-killed-processes",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-my-subagents-were-eating-48-of-my-tokens-so-i-gave-them-hard-budget-caps-enforced-by",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-proof-or-stop-don-t-trust-the-agent-trust-the-evidence-loop-engineering-for-verifiable",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "target": "agents-fail",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "fresh-state-bound-receipts-gate-release-not-green-tests",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "gates-automate-ending-the-run-but-semantics-need-an-external-check",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "green-exit-codes-certify-nothing-so-verify-the-artifact",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "semantic-gates-need-an-independent-calibrated-judge-not-the-actor-s-own-check",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "the-gap-between-stopping-and-success-is-the-silent-failure-signal",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

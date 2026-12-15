@@ -142,6 +142,7 @@
 - [[notes-on-the-ai-agent-engineer-s-guide-60-patterns-for-building-autonomous-systems-full-book|The AI Agent Engineer's Guide: 60 Patterns for Building Autonomous Systems [Full Book]]]
 - [[notes-on-the-study-metr-couldn-t-run-what-a-failed-control-group-reveals-about-ai-coding|The Study METR Couldn't Run: What a Failed Control Group Reveals About AI Coding]]
 - [[notes-on-we-are-changing-our-developer-productivity-experiment-design|We are Changing our Developer Productivity Experiment Design]]
+- [[notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool|The Silent Failure Problem in Agentic AI: Why Your Success Metrics Are Hiding Broken Tool Calls]]
 
 ## Notes
 
@@ -282,6 +283,7 @@
 - [[the-unassisted-control-condition-is-the-hardest-data-point-to-collect|The unassisted control condition is the hardest data point to collect]]
 - [[code-side-caps-bind-the-stop-condition-for-retrieval-loops|Code-side caps bind the stop condition for retrieval loops]]
 - [[fixed-tasks-observational-data-and-tighter-experiments-carry-the-honest-productivity|Fixed tasks, observational data, and tighter experiments carry the honest productivity signal]]
+- [[the-gap-between-stopping-and-success-is-the-silent-failure-signal|The gap between stopping and success is the silent-failure signal]]
 
 ## Open questions
 
