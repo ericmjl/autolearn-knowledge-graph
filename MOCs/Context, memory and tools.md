@@ -58,6 +58,7 @@
 - [[notes-on-a-deep-dive-into-mcp-and-the-future-of-ai-tooling-andreessen-horowitz|A Deep Dive Into MCP and the Future of AI Tooling | Andreessen Horowitz]]
 - [[notes-on-counting-the-prompt-the-model-actually-saw|Counting the Prompt the Model Actually Saw]]
 - [[notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full|Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows]]
+- [[notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper|Prompt caching: how Viktor runs threads 80% cheaper]]
 
 ## Notes
 
@@ -105,6 +106,7 @@
 - [[on-a-long-window-compaction-moves-into-the-model|On a long window, compaction moves into the model]]
 - [[a-static-catalog-least-privilege-gateway-waits-on-the-registry-that-is-coming|A static-catalog least-privilege gateway waits on the registry that is coming]]
 - [[a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it|A compaction trigger needs its measurement anchored to the conversation that produced it]]
+- [[compact-when-the-cache-is-about-to-die-never-while-it-is-hot|Compact when the cache is about to die, never while it is hot]]
 
 ## Open questions
 

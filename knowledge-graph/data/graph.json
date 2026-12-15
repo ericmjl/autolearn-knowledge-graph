@@ -30151,6 +30151,73 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/the-unassisted-control-condition-is-the-hardest-data-point-to-collect.md"
+    },
+    {
+      "id": "tool-choice",
+      "type": "Concept",
+      "label": "Tool Choice",
+      "created_at": "2026-12-15T03:18:37.211744Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+        "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+        "notes-on-effective-context-engineering-for-ai-agents",
+        "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+        "notes-on-performance-drift-in-agent-systems",
+        "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+        "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+        "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow"
+      ]
+    },
+    {
+      "id": "raw-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "type": "RawArticle",
+      "label": "Prompt caching: how Viktor runs threads 80% cheaper",
+      "title": "Prompt caching: how Viktor runs threads 80% cheaper",
+      "url": "https://viktor.com/blog/how-we-built-viktor-around-prompt-caching",
+      "hash_sha256": "f598b85032de2aa8",
+      "fetched_at": "2026-12-15T03:03:11Z",
+      "fetch_status": "ok",
+      "domain": "viktor.com",
+      "path": "raw/prompt-caching-how-viktor-runs-threads-80-cheaper.md",
+      "created_at": "2026-12-15T03:18:37Z"
+    },
+    {
+      "id": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "type": "SourceNote",
+      "label": "Notes on: Prompt caching: how Viktor runs threads 80% cheaper",
+      "title": "Notes on: Prompt caching: how Viktor runs threads 80% cheaper",
+      "raw": "prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "url": "https://viktor.com/blog/how-we-built-viktor-around-prompt-caching",
+      "created_at": "2026-12-15T03:04:15Z",
+      "updated_at": "2026-12-15T03:04:15Z",
+      "path": "source-notes/notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper.md"
+    },
+    {
+      "id": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "type": "EvergreenNote",
+      "label": "Compact when the cache is about to die, never while it is hot",
+      "title": "Compact when the cache is about to die, never while it is hot",
+      "slug": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "inputs": [
+        "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+        "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+      ],
+      "provenance_urls": [
+        "https://viktor.com/blog/how-we-built-viktor-around-prompt-caching",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-15T03:14:27Z",
+      "updated_at": "2026-12-15T03:14:27Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/compact-when-the-cache-is-about-to-die-never-while-it-is-hot.md"
     }
   ],
   "edges": [
@@ -47304,6 +47371,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "raw-prompt-caching-how-viktor-runs-threads-80-cheaper"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems",
       "target": "raw-promptops-iterative-prompt-optimization-for-llm-as-a-judge-systems"
     },
@@ -49877,6 +49949,16 @@
       "type": "SYNTHESIZES",
       "source": "cohort-evals-flip-from-change-triggered-review-to-continuous-coverage",
       "target": "test-scopes-mirror-eval-layers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "target": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
     },
     {
       "type": "SYNTHESIZES",
@@ -55539,6 +55621,76 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-agents-when-to-fold-subagents-into-your-main-agent-loop",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-effective-context-engineering-for-ai-agents",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-mcp-context-bloat-where-tool-definitions-eat-your-token-budget-and-how-to-cut-it",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-performance-drift-in-agent-systems",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "every-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "input-tokens",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-did-your-llm-golden-dataset-go-stale-a-maintenance-and-sampling-workflow",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
