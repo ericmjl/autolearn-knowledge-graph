@@ -1994,6 +1994,13 @@
   "publication": "Pavel Duglas - AI Automation & MVP Architect",
   "date": "2026-09-30"
  },
+ "llm-eval-canary-separate-regression-from-sampling-noise": {
+  "title": "LLM Eval Canary: Separate Regression From Sampling Noise",
+  "url": "https://www.itechguides.com/how-to-build-a-post-launch-eval-canary-that-separates-llm-regression-from-sampling-noise/",
+  "authors": "Itechguides Team",
+  "publication": "Itechguides",
+  "date": "2026-10-05"
+ },
  "llm-eval-judge-model-drift-detection-build-a-control-system-you-can-trust-qaskills-sh": {
   "title": "LLM Eval Judge Model Drift Detection: Build a Control System You Can Trust | QASkills.sh",
   "url": "https://qaskills.sh/blog/llm-eval-judge-model-drift-detection",
