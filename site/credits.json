@@ -1378,6 +1378,13 @@
   "publication": "GitHub",
   "date": "2026-01-19"
  },
+ "golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse": {
+  "title": "Golden dataset evaluation: build and maintain LLM test sets - Langfuse",
+  "url": "https://langfuse.com/resources/engineering/golden-dataset-evaluation",
+  "authors": "",
+  "publication": "langfuse.com",
+  "date": "2026-11-20"
+ },
  "golden-eval-datasets-rot-how-to-keep-yours-honest": {
   "title": "Golden Eval Datasets Rot: How to Keep Yours Honest",
   "url": "https://usqrd.com/insights/golden-eval-datasets-rot",
