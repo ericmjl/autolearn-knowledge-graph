@@ -1,0 +1,129 @@
+{
+ "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "1530b785872b2adb",
+ "extracted_at": "2026-12-15T06:25:21-05:00",
+ "prompt_tokens": 1393,
+ "completion_tokens": 4917,
+ "reasoning_tokens": 4123,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 366.1,
+ "completion_tokens_all": 16917,
+ "entities": [
+  {
+   "name": "production mirroring flywheel",
+   "type": "Concept",
+   "quote": "A production mirroring flywheel"
+  },
+  {
+   "name": "bigger benchmark",
+   "type": "Concept",
+   "quote": "not a bigger benchmark"
+  },
+  {
+   "name": "demo-to-production gap",
+   "type": "Concept",
+   "quote": "closes the demo-to-production gap"
+  },
+  {
+   "name": "Shopify",
+   "type": "Organization",
+   "quote": "Shopify's Flow agent"
+  },
+  {
+   "name": "Flow agent",
+   "type": "Tool",
+   "quote": "Shopify's Flow agent passed"
+  },
+  {
+   "name": "Cohen's Kappa",
+   "type": "Metric",
+   "quote": "The team iterated the judge from Cohen's Kappa 0.02 to 0.61"
+  },
+  {
+   "name": "300-example benchmark",
+   "type": "Dataset",
+   "quote": "passed a hand-crafted 300-example benchmark"
+  },
+  {
+   "name": "H200 GPUs",
+   "type": "Tool",
+   "quote": "retrained weekly on H200 GPUs with caching"
+  },
+  {
+   "name": "evaluation gate",
+   "type": "Concept",
+   "quote": "The evaluation gate comes from the sampled judges evergreen"
+  },
+  {
+   "name": "human-label calibration",
+   "type": "Metric",
+   "quote": "human-label calibration above roughly 0.80"
+  },
+  {
+   "name": "golden set",
+   "type": "Concept",
+   "quote": "A golden set is never frozen"
+  },
+  {
+   "name": "confirmed production failures",
+   "type": "Concept",
+   "quote": "it refreshes from confirmed production failures"
+  }
+ ],
+ "relations": [
+  {
+   "source": "production mirroring flywheel",
+   "relation": "contrasts_with",
+   "target": "bigger benchmark",
+   "quote": "A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the flywheel against \"not a bigger benchmark\"."
+  },
+  {
+   "source": "Flow agent",
+   "relation": "evaluated_on",
+   "target": "300-example benchmark",
+   "quote": "Shopify's Flow agent passed a hand-crafted 300-example benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Flow agent passed a hand-crafted 300-example benchmark."
+  },
+  {
+   "source": "human-label calibration",
+   "relation": "part_of",
+   "target": "evaluation gate",
+   "quote": "The evaluation gate comes from the sampled judges evergreen: discriminability screening, self-preference screening, and human-label calibration above roughly 0.80",
+   "verifier": "supported",
+   "verifier_reason": "Human-label calibration is listed as part of the evaluation gate."
+  },
+  {
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "confirmed production failures",
+   "quote": "A golden set is never frozen; it refreshes from confirmed production failures",
+   "verifier": "supported",
+   "verifier_reason": "Golden set refreshes from confirmed production failures."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Flow agent",
+   "relation": "part_of",
+   "target": "Shopify",
+   "quote": "Shopify's Flow agent passed a hand-crafted 300-example benchmark",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only attributes Flow agent to Shopify; no component relation asserted."
+  }
+ ]
+}

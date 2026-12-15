@@ -6259,7 +6259,8 @@
    "name": "Golden dataset",
    "type": "Dataset",
    "aliases": [
-    "golden datasets"
+    "golden datasets",
+    "Golden datasets"
    ],
    "status": "auto"
   },
@@ -43125,6 +43126,84 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "production-mirroring-flywheel": {
+   "name": "production mirroring flywheel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bigger-benchmark": {
+   "name": "bigger benchmark",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "demo-to-production-gap": {
+   "name": "demo-to-production gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "shopify": {
+   "name": "Shopify",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flow-agent": {
+   "name": "Flow agent",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "300-example-benchmark": {
+   "name": "300-example benchmark",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "h200-gpus": {
+   "name": "H200 GPUs",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluation-gate": {
+   "name": "evaluation gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-label-calibration": {
+   "name": "human-label calibration",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confirmed-production-failures": {
+   "name": "confirmed production failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "production-mirroring": {
+   "name": "production mirroring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "flow-agent-judge": {
+   "name": "Flow agent judge",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-retraining": {
+   "name": "Weekly retraining",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -63800,6 +63879,86 @@
    "string": 0.75,
    "cosine": 0.776,
    "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "bigger benchmark",
+   "b": "generic benchmarks",
+   "b_id": "generic-benchmarks",
+   "string": 0.788,
+   "cosine": 0.797,
+   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Flow agent",
+   "b": "MLflow",
+   "b_id": "mlflow",
+   "string": 0.8,
+   "cosine": 0.705,
+   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "evaluation gate",
+   "b": "evaluation cases",
+   "b_id": "evaluation-cases",
+   "string": 0.867,
+   "cosine": 0.721,
+   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-label calibration",
+   "b": "human-label agreement",
+   "b_id": "human-label-agreement",
+   "string": 0.682,
+   "cosine": 0.865,
+   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "confirmed production failures",
+   "b": "production failure",
+   "b_id": "production-failure",
+   "string": 0.783,
+   "cosine": 0.914,
+   "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "production mirroring",
+   "b": "production monitoring",
+   "b_id": "production-monitoring",
+   "string": 0.878,
+   "cosine": 0.78,
+   "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Flow agent judge",
+   "b": "agent judge",
+   "b_id": "agent-judge",
+   "string": 0.815,
+   "cosine": 0.871,
+   "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Weekly retraining",
+   "b": "retraining",
+   "b_id": "retraining",
+   "string": 0.741,
+   "cosine": 0.877,
+   "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

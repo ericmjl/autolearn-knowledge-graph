@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1065,
+ "completion_tokens": 721,
+ "reasoning_tokens": 514,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.9,
+ "completion_tokens_all": 721,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Shopify",
+   "relation": "uses",
+   "target": "production mirroring",
+   "verdict": "supported",
+   "reason": "Quote says Shopify's fix was a production mirroring flywheel."
+  },
+  {
+   "id": 1,
+   "source": "Flow agent judge",
+   "relation": "measured_by",
+   "target": "Kappa",
+   "verdict": "supported",
+   "reason": "Quote says the judge scored Kappa 0.02, then improved to 0.61."
+  },
+  {
+   "id": 2,
+   "source": "production mirroring",
+   "relation": "improves_on",
+   "target": "Benchmarks",
+   "verdict": "supported",
+   "reason": "Production mirroring surfaces long-tail intent benchmarks never captured."
+  },
+  {
+   "id": 3,
+   "source": "judge calibration",
+   "relation": "depends_on",
+   "target": "Golden datasets",
+   "verdict": "supported",
+   "reason": "Golden datasets anchor judge calibration and detect drift."
+  },
+  {
+   "id": 4,
+   "source": "Weekly retraining",
+   "relation": "depends_on",
+   "target": "H200 GPUs",
+   "verdict": "supported",
+   "reason": "Weekly retraining cycles run on H200 GPUs."
+  }
+ ]
+}

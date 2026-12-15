@@ -1,0 +1,54 @@
+{
+ "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1014,
+ "completion_tokens": 606,
+ "reasoning_tokens": 402,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.6,
+ "completion_tokens_all": 606,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "production mirroring flywheel",
+   "relation": "contrasts_with",
+   "target": "bigger benchmark",
+   "verdict": "supported",
+   "reason": "Quote sets the flywheel against \"not a bigger benchmark\"."
+  },
+  {
+   "id": 1,
+   "source": "Flow agent",
+   "relation": "part_of",
+   "target": "Shopify",
+   "verdict": "co_mention",
+   "reason": "Quote only attributes Flow agent to Shopify; no component relation asserted."
+  },
+  {
+   "id": 2,
+   "source": "Flow agent",
+   "relation": "evaluated_on",
+   "target": "300-example benchmark",
+   "verdict": "supported",
+   "reason": "Quote says Flow agent passed a hand-crafted 300-example benchmark."
+  },
+  {
+   "id": 3,
+   "source": "human-label calibration",
+   "relation": "part_of",
+   "target": "evaluation gate",
+   "verdict": "supported",
+   "reason": "Human-label calibration is listed as part of the evaluation gate."
+  },
+  {
+   "id": 4,
+   "source": "golden set",
+   "relation": "depends_on",
+   "target": "confirmed production failures",
+   "verdict": "supported",
+   "reason": "Golden set refreshes from confirmed production failures."
+  }
+ ]
+}

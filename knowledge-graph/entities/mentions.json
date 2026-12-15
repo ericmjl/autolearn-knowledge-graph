@@ -2601,6 +2601,114 @@
   "how": "alias"
  },
  {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "production mirroring flywheel",
+  "type": "Concept",
+  "quote": "A production mirroring flywheel",
+  "id": "production-mirroring-flywheel",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "bigger benchmark",
+  "type": "Concept",
+  "quote": "not a bigger benchmark",
+  "id": "bigger-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "demo-to-production gap",
+  "type": "Concept",
+  "quote": "closes the demo-to-production gap",
+  "id": "demo-to-production-gap",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "Shopify",
+  "type": "Organization",
+  "quote": "Shopify's Flow agent",
+  "id": "shopify",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "Flow agent",
+  "type": "Tool",
+  "quote": "Shopify's Flow agent passed",
+  "id": "flow-agent",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "Cohen's Kappa",
+  "type": "Metric",
+  "quote": "The team iterated the judge from Cohen's Kappa 0.02 to 0.61",
+  "id": "cohen-s-kappa",
+  "how": "alias"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "300-example benchmark",
+  "type": "Dataset",
+  "quote": "passed a hand-crafted 300-example benchmark",
+  "id": "300-example-benchmark",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "H200 GPUs",
+  "type": "Tool",
+  "quote": "retrained weekly on H200 GPUs with caching",
+  "id": "h200-gpus",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "evaluation gate",
+  "type": "Concept",
+  "quote": "The evaluation gate comes from the sampled judges evergreen",
+  "id": "evaluation-gate",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "human-label calibration",
+  "type": "Metric",
+  "quote": "human-label calibration above roughly 0.80",
+  "id": "human-label-calibration",
+  "how": "new"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "A golden set is never frozen",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap",
+  "kind": "evergreen",
+  "surface": "confirmed production failures",
+  "type": "Concept",
+  "quote": "it refreshes from confirmed production failures",
+  "id": "confirmed-production-failures",
+  "how": "new"
+ },
+ {
   "note": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
   "kind": "evergreen",
   "surface": "public benchmark headline",
@@ -9969,7 +10077,7 @@
   "type": "Method",
   "quote": "In the regret-gating note, gating must separate a regression from a gap, so a criterion the latest promotion broke outranks one that is merely unsolved, with a held-out oracle as the post-selection audit.",
   "id": "regret-gating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
@@ -9987,7 +10095,7 @@
   "type": "Tool",
   "quote": "Self-Harness reports held-out pass rates rising from 40.5% to 61.9% for MiniMax M2.5, 23.8% to 38.1% for Qwen3.5-35B-A3B",
   "id": "qwen3.6-35b-a3b",
-  "how": "auto-merge string=0.93 cos=0.97"
+  "how": "alias"
  },
  {
   "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
@@ -9996,7 +10104,7 @@
   "type": "Tool",
   "quote": "Self-Harness reports held-out pass rates rising from 40.5% to 61.9% for MiniMax M2.5, 23.8% to 38.1% for Qwen3.5-35B-A3B, and 42.9% to 57.1% for GLM-5",
   "id": "glm-5",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
@@ -10005,7 +10113,7 @@
   "type": "Metric",
   "quote": "Self-Harness reports held-out pass rates rising from 40.5% to 61.9% for MiniMax M2.5",
   "id": "held-out-pass-rates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
@@ -10023,7 +10131,7 @@
   "type": "Concept",
   "quote": "In the Self-Harness source note, a fixed model runs on a held-in split, clusters failed traces by verifier-grounded signatures",
   "id": "verifier-grounded-signatures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "clustered-failure-mechanisms-not-one-shot-wins-drive-harness-self-edits",
@@ -10050,7 +10158,7 @@
   "type": "Concept",
   "quote": "which is why a harness that self-edits under sequential tasks cannot run one scalar pass-rate screen.",
   "id": "scalar-pass-rate-screen",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "code-judge-audits-need-answer-rate-and-repeatability-not-accuracy-alone",
@@ -71016,7 +71124,7 @@
   "type": "Method",
   "quote": "Weakness Mining (clustering failed execution traces by verifier-grounded failure signatures), Harness Proposal (a proposer role of the same fixed model generating diverse yet minimal candidate edits)",
   "id": "weakness-mining",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
@@ -71025,7 +71133,7 @@
   "type": "Method",
   "quote": "Harness Proposal (a proposer role of the same fixed model generating diverse yet minimal candidate edits), and Proposal Validation (regression testing on held-in and held-out splits",
   "id": "harness-proposal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
@@ -71034,7 +71142,7 @@
   "type": "Method",
   "quote": "Proposal Validation (regression testing on held-in and held-out splits, promoting an edit only when it improves at least one split without degrading the other).",
   "id": "proposal-validation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-self-harness-harnesses-that-improve-themselvesthanks-corresponding-authors",
@@ -74382,6 +74490,87 @@
   "type": "Concept",
   "quote": "agentic coding has shifted from a 70%-completion tool to an 80%-plus one",
   "id": "70--completion-tool",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "Shopify",
+  "type": "Organization",
+  "quote": "Shopify's Flow agent and Sidekick teams lived this curve.",
+  "id": "shopify",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "production mirroring",
+  "type": "Method",
+  "quote": "Benchmarks pass early but reflect engineer-imagined distributions; production mirroring surfaces the long-tail merchant intent the benchmark never captured.",
+  "id": "production-mirroring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "Benchmarks",
+  "type": "Concept",
+  "quote": "Benchmarks pass early but reflect engineer-imagined distributions; production mirroring surfaces the long-tail merchant intent the benchmark never captured.",
+  "id": "benchmarks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "Flow agent judge",
+  "type": "Tool",
+  "quote": "Shopify's early Flow agent judge scored Kappa 0.02 against human evaluators, barely better than chance; iterative prompt and rubric improvement against disagreement patterns brought it to 0.61",
+  "id": "flow-agent-judge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "Kappa",
+  "type": "Metric",
+  "quote": "Shopify's early Flow agent judge scored Kappa 0.02 against human evaluators, barely better than chance; iterative prompt and rubric improvement against disagreement patterns brought it to 0.61",
+  "id": "kappa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "judge calibration",
+  "type": "Concept",
+  "quote": "Golden datasets, small carefully curated human-labelled examples representing ground truth, anchor judge calibration and detect drift over time",
+  "id": "judge-calibration",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "Golden datasets",
+  "type": "Dataset",
+  "quote": "Golden datasets, small carefully curated human-labelled examples representing ground truth, anchor judge calibration and detect drift over time",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "Weekly retraining",
+  "type": "Method",
+  "quote": "Weekly retraining cycles on H200 GPUs (a 12-hour full run per cycle), made economically viable by intelligent caching that reruns only steps affected by a change",
+  "id": "weekly-retraining",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-80-problem-why-getting-an-llm-system-to-works-in-demo-is-20-of-the-work",
+  "kind": "source-note",
+  "surface": "H200 GPUs",
+  "type": "Tool",
+  "quote": "Weekly retraining cycles on H200 GPUs (a 12-hour full run per cycle), made economically viable by intelligent caching that reruns only steps affected by a change",
+  "id": "h200-gpus",
   "how": "alias"
  },
  {
