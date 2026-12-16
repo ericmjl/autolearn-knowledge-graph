@@ -32615,6 +32615,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price.md"
+    },
+    {
+      "id": "raw-skillopt",
+      "type": "RawArticle",
+      "label": "SkillOpt",
+      "title": "SkillOpt",
+      "url": "https://microsoft.github.io/SkillOpt/",
+      "hash_sha256": "da624f5810fa7a22",
+      "fetched_at": "2026-12-16T23:02:51Z",
+      "fetch_status": "ok",
+      "domain": "microsoft.github.io",
+      "path": "raw/skillopt.md",
+      "created_at": "2026-12-16T23:13:47Z"
+    },
+    {
+      "id": "notes-on-skillopt",
+      "type": "SourceNote",
+      "label": "Notes on: SkillOpt",
+      "title": "Notes on: SkillOpt",
+      "raw": "skillopt",
+      "url": "https://microsoft.github.io/SkillOpt/",
+      "created_at": "2026-12-16T23:03:37Z",
+      "updated_at": "2026-12-16T23:03:37Z",
+      "path": "source-notes/notes-on-skillopt.md"
+    },
+    {
+      "id": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+      "type": "EvergreenNote",
+      "label": "Held-out selection gates self-edited skills and keeps gains honest",
+      "title": "Held-out selection gates self-edited skills and keeps gains honest",
+      "slug": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+      "inputs": [
+        "notes-on-skillopt",
+        "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest"
+      ],
+      "provenance_urls": [
+        "https://microsoft.github.io/SkillOpt/",
+        "https://levystreet.com/engineering/ai-agent-evaluations/",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-16T23:10:29Z",
+      "updated_at": "2026-12-16T23:10:29Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/held-out-selection-gates-self-edited-skills-and-keeps-gains-honest.md"
     }
   ],
   "edges": [
@@ -49512,6 +49559,139 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "target": "agent-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-configuration-is-per-model-across-every-knob",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-makes-the-harness-itself-the-optimization-target",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-rankings-do-not-transfer-across-models",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reusable-allow-rules-widen-authority-beyond-the-approved-task",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -51730,6 +51910,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai",
       "target": "raw-skill-atrophy-when-ai-reliance-erodes-developer-capability-agentpatterns-ai"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-skillopt",
+      "target": "raw-skillopt"
     },
     {
       "type": "SUMMARIZES",
@@ -56224,6 +56409,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+      "target": "notes-on-skillopt"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "held-out-selection-gates-self-edited-skills-and-keeps-gains-honest",
+      "target": "sealed-holdouts-and-real-case-task-suites-keep-agent-evals-honest"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "held-out-tasks-still-share-one-protocol-so-harness-gains-need-protocol-stress-tests",
       "target": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts"
     },
@@ -60271,134 +60466,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
-      "target": "every-harness",
+      "source": "notes-on-skillopt",
+      "target": "tool-use",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "source": "notes-on-skillopt",
       "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
-      "target": "agent-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-design-for-long-running-apps",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-configuration-is-per-model-across-every-knob",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-evolution-makes-the-harness-itself-the-optimization-target",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "harness-rankings-do-not-transfer-across-models",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
-      "target": "every-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
-      "target": "harness-itself",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "reusable-allow-rules-widen-authority-beyond-the-approved-task",
-      "target": "harness-itself",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

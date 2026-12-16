@@ -81,6 +81,7 @@
 - [[notes-on-cord-generalizable-cooperation-via-role-diversity|CORD: Generalizable Cooperation via Role Diversity]]
 - [[notes-on-drift-detection-patterns-for-production-agents-latentmesh|Drift Detection Patterns for Production Agents | LatentMesh]]
 - [[notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research|Harness and connector choices across 1,800 agent trials | Composio Research]]
+- [[notes-on-skillopt|SkillOpt]]
 
 ## Notes
 

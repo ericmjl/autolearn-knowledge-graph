@@ -260,6 +260,7 @@
 - [[notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the|Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R–CMASP)]]
 - [[notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems|StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems]]
 - [[notes-on-encode-your-ai-evaluation-release-gate-in-ci|Encode your AI evaluation release gate in CI]]
+- [[notes-on-skillopt|SkillOpt]]
 
 ## Notes
 
@@ -541,6 +542,7 @@
 - [[early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause|Early-step position bias pushes failure attribution toward the true root cause]]
 - [[a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta|A release gate conjoins outcome floor, guardrails, and baseline delta]]
 - [[sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move|Sliced structural signals and canary replay catch drift before scores move]]
+- [[held-out-selection-gates-self-edited-skills-and-keeps-gains-honest|Held-out selection gates self-edited skills and keeps gains honest]]
 
 ## Open questions
 

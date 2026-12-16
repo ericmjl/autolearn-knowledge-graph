@@ -302,6 +302,7 @@
 - [[prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot|Prefix-level trust tracking locates the onset seam, where step-local signals cannot]]
 - [[a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model|A behavior profile on a ladder of budgets turns compaction control into a per-model measurement]]
 - [[harness-rankings-do-not-transfer-across-models|Harness rankings do not transfer across models]]
+- [[held-out-selection-gates-self-edited-skills-and-keeps-gains-honest|Held-out selection gates self-edited skills and keeps gains honest]]
 
 ## Open questions
 
