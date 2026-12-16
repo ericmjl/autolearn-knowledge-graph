@@ -3723,6 +3723,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag": {
+  "title": "When Detection Does Not Guarantee Resistance: Reasoning and Poisoned Context in RAG",
+  "url": "https://arxiv.org/html/2608.17153",
+  "authors": "Mehrdad Ghassabi Affiliation University",
+  "publication": "arXiv",
+  "date": "2026-01-31"
+ },
  "when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement": {
   "title": "When RLHF Fails: A Mechanistic Taxonomy of Reward Hacking, Collapse, and Judge Disagreement",
   "url": "https://arxiv.org/html/2606.03238",
