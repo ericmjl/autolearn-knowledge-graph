@@ -255,6 +255,7 @@
 - [[notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product|The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co]]
 - [[notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i|LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi]]
 - [[notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring|Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring]]
+- [[notes-on-llm-evals-course-lesson-7-interfaces-for-human-review|LLM Evals Course Lesson 7: Interfaces for Human Review]]
 
 ## Notes
 
@@ -530,6 +531,7 @@
 - [[four-rot-modes-hide-underneath-the-green|Four rot modes hide underneath the green]]
 - [[a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks|A judge may gate CI only after chance-corrected kappa, position-swap, and per-metric checks pass]]
 - [[trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop|Trace-tagged regression cases make blocking gates enforce the eval loop]]
+- [[strategic-sampling-blends-random-uncertainty-and-failure-queues|Strategic sampling blends random, uncertainty, and failure queues]]
 
 ## Open questions
 
