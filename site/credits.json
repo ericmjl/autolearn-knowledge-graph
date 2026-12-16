@@ -1413,6 +1413,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "gpt-red-automated-red-teaming-via-self-play-at-scale": {
+  "title": "GPT-Red: Automated Red Teaming via Self-Play at Scale",
+  "url": "https://arxiv.org/abs/2607.26115",
+  "authors": "Wallace, Eric, Choquette-Choo, Christopher A, Kandpal, Nikhil, Toyer, Sam, Hunn, Dylan, Lin, Stephanie, Wen, Yuxin, Qi, Xiangyu, Wolff, Wang, Zizhao, Nasr, Milad, Zhu, Sicheng, Guo, Chuan, Uribe, Juan Felipe Cerón, Kaiwen, Low, Aiden, Xiao, Chen",
+  "publication": "arXiv.org",
+  "date": "2026-07-28"
+ },
  "grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai": {
   "title": "Grade the artifact a checker can verify, not the agent's account of the work, Blog, SygentAI",
   "url": "https://sygentai.com/blog/2026-09-11-grade-the-artifact-a-checker-can-verify-not-the-agents-account-of-the-work",
