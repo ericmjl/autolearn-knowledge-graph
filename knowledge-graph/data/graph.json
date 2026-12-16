@@ -32024,6 +32024,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/allowedtools-keeps-the-cache-activetools-breaks-it.md"
+    },
+    {
+      "id": "raw-cord-generalizable-cooperation-via-role-diversity",
+      "type": "RawArticle",
+      "label": "CORD: Generalizable Cooperation via Role Diversity",
+      "title": "CORD: Generalizable Cooperation via Role Diversity",
+      "url": "https://arxiv.org/html/2501.02221",
+      "hash_sha256": "f417a15942ca4a1b",
+      "fetched_at": "2026-12-16T13:01:49Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/cord-generalizable-cooperation-via-role-diversity.md",
+      "created_at": "2026-12-16T13:13:24Z"
+    },
+    {
+      "id": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+      "type": "SourceNote",
+      "label": "Notes on: CORD: Generalizable Cooperation via Role Diversity",
+      "title": "Notes on: CORD: Generalizable Cooperation via Role Diversity",
+      "raw": "cord-generalizable-cooperation-via-role-diversity",
+      "url": "https://arxiv.org/html/2501.02221",
+      "created_at": "2026-12-16T13:02:42Z",
+      "updated_at": "2026-12-16T13:02:42Z",
+      "path": "source-notes/notes-on-cord-generalizable-cooperation-via-role-diversity.md"
+    },
+    {
+      "id": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+      "type": "EvergreenNote",
+      "label": "Role influence and role volume are the two measurable terms of diversity",
+      "title": "Role influence and role volume are the two measurable terms of diversity",
+      "slug": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+      "inputs": [
+        "notes-on-cord-generalizable-cooperation-via-role-diversity",
+        "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling",
+        "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2501.02221",
+        "https://huggingface.co/papers/2606.02646",
+        "https://www.splunk.com/en_us/blog/artificial-intelligence/multi-agent-system-failures.html",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-16T13:09:53Z",
+      "updated_at": "2026-12-16T13:09:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity.md"
     }
   ],
   "edges": [
@@ -48501,6 +48550,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-ai-sdk",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-ai-sdk",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-ai-sdk",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49194,6 +49278,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
       "target": "raw-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+      "target": "raw-cord-generalizable-cooperation-via-role-diversity"
     },
     {
       "type": "SUMMARIZES",
@@ -57292,6 +57381,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+      "target": "notes-on-cord-generalizable-cooperation-via-role-diversity"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+      "target": "independent-evidence-not-agent-count-sets-the-multi-agent-ceiling"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+      "target": "notes-on-paper-page-the-ringelmann-effect-in-multi-agent-llm-systems-a-scaling-law-for-effective"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "rollout-model-diversity-beats-deeper-search-in-one-tree",
       "target": "notes-on-scaling-test-time-compute-for-llm-agents"
     },
@@ -59105,36 +59209,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-openai-ai-sdk",
-      "target": "tool-choice",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-openai-ai-sdk",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-openai-ai-sdk",
-      "target": "tool-definitions",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
-      "target": "tool-choice",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
-      "target": "tool-search",
+      "source": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+      "target": "multi-agent-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

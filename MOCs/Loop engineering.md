@@ -149,6 +149,7 @@
 - [[notes-on-training-a-misaligned-reward-seeker|Training a misaligned reward seeker]]
 - [[notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass|Still: Amortized KV Cache Compaction in a Single Forward Pass]]
 - [[notes-on-how-ai-impacts-skill-formation|How AI Impacts Skill Formation]]
+- [[notes-on-cord-generalizable-cooperation-via-role-diversity|CORD: Generalizable Cooperation via Role Diversity]]
 
 ## Notes
 
