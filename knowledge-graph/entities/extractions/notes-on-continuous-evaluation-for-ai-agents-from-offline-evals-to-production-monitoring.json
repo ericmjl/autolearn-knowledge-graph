@@ -1,0 +1,131 @@
+{
+ "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f2c22fca97f4855d",
+ "extracted_at": "2026-12-15T23:21:49-05:00",
+ "prompt_tokens": 1923,
+ "completion_tokens": 6803,
+ "reasoning_tokens": 5808,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 458.2,
+ "completion_tokens_all": 18803,
+ "entities": [
+  {
+   "name": "continuous evaluation",
+   "type": "Concept",
+   "quote": "continuous evaluation for AI agents is a loop, not a project: versioned offline eval sets and persona scenarios run on every change"
+  },
+  {
+   "name": "offline eval sets",
+   "type": "Concept",
+   "quote": "continuous evaluation for AI agents is a loop, not a project: versioned offline eval sets and persona scenarios run on every change"
+  },
+  {
+   "name": "production monitoring",
+   "type": "Concept",
+   "quote": "production monitoring samples live traces, scores them with the same judges, and flags failures or drift, closing the loop when flagged failures are triaged and added back"
+  },
+  {
+   "name": "Release gates",
+   "type": "Concept",
+   "quote": "Release gates check task success, tool call correctness, and guardrail violations."
+  },
+  {
+   "name": "LLM-as-judge",
+   "type": "Method",
+   "quote": "LLM-as-judge covers open-ended correctness and tone but costs tokens per run and needs calibration against human labels."
+  },
+  {
+   "name": "Deterministic checks",
+   "type": "Method",
+   "quote": "Deterministic checks assert tool call names, arguments, JSON schema, and banned phrases: fast and stable in CI but blind to tone and reasoning."
+  },
+  {
+   "name": "human labels",
+   "type": "Concept",
+   "quote": "LLM-as-judge covers open-ended correctness and tone but costs tokens per run and needs calibration against human labels."
+  },
+  {
+   "name": "golden dataset",
+   "type": "Dataset",
+   "quote": "Version the golden dataset in the repo (evals/golden/*.yaml) so every prompt diff has a matching eval diff"
+  },
+  {
+   "name": "drift check",
+   "type": "Method",
+   "quote": "A drift check with 30 scenarios across three versions exposes gate margins."
+  },
+  {
+   "name": "task success",
+   "type": "Metric",
+   "quote": "Release gates check task success, tool call correctness, and guardrail violations."
+  },
+  {
+   "name": "blended score",
+   "type": "Concept",
+   "quote": "Tracking one blended score hides regressions."
+  },
+  {
+   "name": "Judges drift",
+   "type": "Concept",
+   "quote": "Judges drift as prompts and models change."
+  }
+ ],
+ "relations": [
+  {
+   "source": "continuous evaluation",
+   "relation": "uses",
+   "target": "offline eval sets",
+   "quote": "continuous evaluation for AI agents is a loop, not a project: versioned offline eval sets and persona scenarios run on every change",
+   "verifier": "supported",
+   "verifier_reason": "Quote says versioned offline eval sets run on every change in continuous evaluation.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Deterministic checks",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "quote": "Deterministic checks assert tool call names, arguments, JSON schema, and banned phrases: fast and stable in CI but blind to tone and reasoning. LLM-as-judge covers open-ended correctness and tone but costs tokens per run and needs calibration against human labels.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets deterministic checks and LLM-as-judge against each other with contrasting strengths."
+  },
+  {
+   "source": "LLM-as-judge",
+   "relation": "depends_on",
+   "target": "human labels",
+   "quote": "LLM-as-judge covers open-ended correctness and tone but costs tokens per run and needs calibration against human labels.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says LLM-as-judge needs calibration against human labels."
+  },
+  {
+   "source": "blended score",
+   "relation": "contrasts_with",
+   "target": "task success",
+   "quote": "Tracking one blended score hides regressions. Track task success rate, tool call accuracy, hallucination rate, p95 latency, and cost per task separately",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts one blended score with tracking task success separately."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Release gates",
+   "relation": "measured_by",
+   "target": "task success",
+   "quote": "Release gates check task success, tool call correctness, and guardrail violations.",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says release gates check task success, i.e. use it, not are measured by it."
+  }
+ ]
+}

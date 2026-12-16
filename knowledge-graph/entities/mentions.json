@@ -14307,7 +14307,7 @@
   "type": "Method",
   "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures",
   "id": "attention-segment-analysis",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14316,7 +14316,7 @@
   "type": "Dataset",
   "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures",
   "id": "berkeley-function-calling-leaderboard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14325,7 +14325,7 @@
   "type": "Method",
   "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
   "id": "confidence-gated-selector",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14343,7 +14343,7 @@
   "type": "Method",
   "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
   "id": "per-segment-attention",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14352,7 +14352,7 @@
   "type": "Method",
   "quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step across 102 tasks, four backends and 2,448 runs, with ~90% lower token usage versus all-tools exposure",
   "id": "causal-minimal-tool-filtering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14361,7 +14361,7 @@
   "type": "Concept",
   "quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step across 102 tasks, four backends and 2,448 runs, with ~90% lower token usage versus all-tools exposure",
   "id": "all-tools-exposure",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14370,7 +14370,7 @@
   "type": "Method",
   "quote": "Input-side prompt engineering recovers at most 23% of failures; readout-side interventions (attention-logit bias, residual-stream steering) recover 59 to 91%, overlapping with Jaccard 0.865.",
   "id": "input-side-prompt-engineering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14379,7 +14379,7 @@
   "type": "Method",
   "quote": "Input-side prompt engineering recovers at most 23% of failures; readout-side interventions (attention-logit bias, residual-stream steering) recover 59 to 91%, overlapping with Jaccard 0.865.",
   "id": "readout-side-interventions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14388,7 +14388,7 @@
   "type": "Concept",
   "quote": "hard name-forcing drops argument scores 19.1 points below free generation, so name-level control is not a substitute for per-step candidate reduction",
   "id": "name-level-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
@@ -14397,7 +14397,7 @@
   "type": "Concept",
   "quote": "hard name-forcing drops argument scores 19.1 points below free generation, so name-level control is not a substitute for per-step candidate reduction",
   "id": "per-step-candidate-reduction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
@@ -42640,6 +42640,114 @@
   "quote": "average text-embedding-3-small, text-embedding-3-large, jina-embeddings-v3, voyage-3-large, all-MiniLM-L6-v2",
   "id": "text-embedding-3-small",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "continuous evaluation",
+  "type": "Concept",
+  "quote": "continuous evaluation for AI agents is a loop, not a project: versioned offline eval sets and persona scenarios run on every change",
+  "id": "continuous-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "offline eval sets",
+  "type": "Concept",
+  "quote": "continuous evaluation for AI agents is a loop, not a project: versioned offline eval sets and persona scenarios run on every change",
+  "id": "offline-eval-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "production monitoring",
+  "type": "Concept",
+  "quote": "production monitoring samples live traces, scores them with the same judges, and flags failures or drift, closing the loop when flagged failures are triaged and added back",
+  "id": "production-monitoring",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "Release gates",
+  "type": "Concept",
+  "quote": "Release gates check task success, tool call correctness, and guardrail violations.",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "LLM-as-judge",
+  "type": "Method",
+  "quote": "LLM-as-judge covers open-ended correctness and tone but costs tokens per run and needs calibration against human labels.",
+  "id": "llm-as-a-judge",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "Deterministic checks",
+  "type": "Method",
+  "quote": "Deterministic checks assert tool call names, arguments, JSON schema, and banned phrases: fast and stable in CI but blind to tone and reasoning.",
+  "id": "deterministic-checks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "LLM-as-judge covers open-ended correctness and tone but costs tokens per run and needs calibration against human labels.",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "golden dataset",
+  "type": "Dataset",
+  "quote": "Version the golden dataset in the repo (evals/golden/*.yaml) so every prompt diff has a matching eval diff",
+  "id": "golden-dataset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "drift check",
+  "type": "Method",
+  "quote": "A drift check with 30 scenarios across three versions exposes gate margins.",
+  "id": "drift-check",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "task success",
+  "type": "Metric",
+  "quote": "Release gates check task success, tool call correctness, and guardrail violations.",
+  "id": "task-success",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "blended score",
+  "type": "Concept",
+  "quote": "Tracking one blended score hides regressions.",
+  "id": "blended-score",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+  "kind": "source-note",
+  "surface": "Judges drift",
+  "type": "Concept",
+  "quote": "Judges drift as prompts and models change.",
+  "id": "judge-drift",
+  "how": "auto-merge string=0.96 cos=0.95"
  },
  {
   "note": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
@@ -80088,7 +80196,7 @@
   "type": "Concept",
   "quote": "converge on a readout bottleneck at output generation, not retrieval",
   "id": "readout-bottleneck",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
@@ -80151,7 +80259,7 @@
   "type": "Person",
   "quote": "Suresh Babu and Ganesh Iyer's Causal Minimal Tool Filtering",
   "id": "suresh-babu-and-ganesh-iyer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
@@ -80160,7 +80268,7 @@
   "type": "Tool",
   "quote": "per-server enabled_tools allow lists as a causal frontier",
   "id": "enabled_tools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
@@ -80169,7 +80277,7 @@
   "type": "Concept",
   "quote": "tool_output_token_limit to keep context clean against the lost-in-the-middle effect",
   "id": "lost-in-the-middle-effect",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
@@ -80178,7 +80286,7 @@
   "type": "Method",
   "quote": "Chen's attention-segment account of tool-selection failures",
   "id": "attention-segment-account",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
@@ -80187,7 +80295,7 @@
   "type": "Concept",
   "quote": "Chen's attention-segment account of tool-selection failures",
   "id": "tool-selection-failures",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
@@ -104325,6 +104433,114 @@
   "type": "Metric",
   "quote": "thread-level outcomes show whether the conversation achieved its goal",
   "id": "thread-level-outcomes",
+  "how": "alias"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "ContextQA",
+  "type": "Tool",
+  "quote": "In the ContextQA source, each case is tagged trace:<id>",
+  "id": "contextqa",
+  "how": "new"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "trace ID",
+  "type": "Concept",
+  "quote": "tagged with its trace ID",
+  "id": "trace-id",
+  "how": "new"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "regression case",
+  "type": "Concept",
+  "quote": "every failed production conversation becomes a replayable regression case tagged with its trace ID",
+  "id": "regression-cases",
+  "how": "alias"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "appends the case to the golden set with an expected outcome and a judge rubric",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Tool",
+  "quote": "the judge is calibrated weekly against human labels",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "human labels",
+  "type": "Concept",
+  "quote": "the judge is calibrated weekly against human labels",
+  "id": "human-labels",
+  "how": "alias"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "task success rate",
+  "type": "Metric",
+  "quote": "task success rate, tool call accuracy, hallucination rate, p95 latency, and cost per task get separate thresholds",
+  "id": "task-success-rate",
+  "how": "new"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "drift check",
+  "type": "Method",
+  "quote": "The drift check runs 30 scenarios across three versions",
+  "id": "drift-check",
+  "how": "alias"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "24-hour rolling score",
+  "type": "Metric",
+  "quote": "a 24-hour rolling score that drops below baseline alerts",
+  "id": "24-hour-rolling-score",
+  "how": "new"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "root cause analysis",
+  "type": "Method",
+  "quote": "triages the flagged failures with root cause analysis",
+  "id": "root-cause-analysis",
+  "how": "alias"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "offline set",
+  "type": "Concept",
+  "quote": "adds it to the offline set with the next sprint",
+  "id": "offline-set",
+  "how": "new"
+ },
+ {
+  "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+  "kind": "evergreen",
+  "surface": "promotion path",
+  "type": "Concept",
+  "quote": "The promotion path is the point",
+  "id": "promotion-path",
   "how": "alias"
  },
  {

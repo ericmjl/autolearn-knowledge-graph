@@ -6056,7 +6056,9 @@
   "judge-drift": {
    "name": "judge drift",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Judges drift"
+   ],
    "status": "auto"
   },
   "frozen-replay": {
@@ -40203,7 +40205,9 @@
   "offline-eval-set": {
    "name": "offline eval set",
    "type": "Dataset",
-   "aliases": [],
+   "aliases": [
+    "offline eval sets"
+   ],
    "status": "auto"
   },
   "invariants": {
@@ -41271,7 +41275,9 @@
   "root-cause-analysis": {
    "name": "root-cause analysis",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "root cause analysis"
+   ],
    "status": "auto"
   },
   "structured-protocol": {
@@ -44412,6 +44418,48 @@
   },
   "tool-selection-failures": {
    "name": "tool-selection failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-check": {
+   "name": "drift check",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blended-score": {
+   "name": "blended score",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contextqa": {
+   "name": "ContextQA",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-id": {
+   "name": "trace ID",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "task-success-rate": {
+   "name": "task success rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "24-hour-rolling-score": {
+   "name": "24-hour rolling score",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "offline-set": {
+   "name": "offline set",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -65920,6 +65968,66 @@
    "string": 0.75,
    "cosine": 0.688,
    "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift check",
+   "b": "typed drift checks",
+   "b_id": "typed-drift-checks",
+   "string": 0.786,
+   "cosine": 0.918,
+   "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "blended score",
+   "b": "end-to-end score",
+   "b_id": "end-to-end-score",
+   "string": 0.759,
+   "cosine": 0.714,
+   "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ContextQA",
+   "b": "context API",
+   "b_id": "context-api",
+   "string": 0.8,
+   "cosine": 0.804,
+   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trace ID",
+   "b": "TRACE",
+   "b_id": "trace",
+   "string": 0.769,
+   "cosine": 0.9,
+   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "task success rate",
+   "b": "attack success rate",
+   "b_id": "attack-success-rate",
+   "string": 0.889,
+   "cosine": 0.849,
+   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "offline set",
+   "b": "offline suite",
+   "b_id": "offline-suite",
+   "string": 0.833,
+   "cosine": 0.852,
+   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

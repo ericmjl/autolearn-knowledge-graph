@@ -1,0 +1,54 @@
+{
+ "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1046,
+ "completion_tokens": 788,
+ "reasoning_tokens": 595,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.6,
+ "completion_tokens_all": 788,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "regression case",
+   "relation": "uses",
+   "target": "trace ID",
+   "verdict": "supported",
+   "reason": "Regression case is explicitly tagged with its trace ID."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "measured_by",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "Judge is calibrated weekly against human labels."
+  },
+  {
+   "id": 2,
+   "source": "24-hour rolling score",
+   "relation": "part_of",
+   "target": "promotion path",
+   "verdict": "supported",
+   "reason": "24-hour rolling score is a component of the promotion path."
+  },
+  {
+   "id": 3,
+   "source": "root cause analysis",
+   "relation": "part_of",
+   "target": "promotion path",
+   "verdict": "supported",
+   "reason": "Root cause analysis is a triage stage in the promotion path."
+  },
+  {
+   "id": 4,
+   "source": "offline set",
+   "relation": "part_of",
+   "target": "promotion path",
+   "verdict": "co_mention",
+   "reason": "Offline set is mentioned as a destination, not a path component."
+  }
+ ]
+}

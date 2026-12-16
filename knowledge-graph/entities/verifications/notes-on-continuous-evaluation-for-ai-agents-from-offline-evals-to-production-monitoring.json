@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1070,
+ "completion_tokens": 1176,
+ "reasoning_tokens": 960,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.2,
+ "completion_tokens_all": 1176,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "continuous evaluation",
+   "relation": "uses",
+   "target": "offline eval sets",
+   "verdict": "supported",
+   "reason": "Quote says versioned offline eval sets run on every change in continuous evaluation."
+  },
+  {
+   "id": 1,
+   "source": "Release gates",
+   "relation": "measured_by",
+   "target": "task success",
+   "verdict": "wrong_type",
+   "reason": "Quote says release gates check task success, i.e. use it, not are measured by it."
+  },
+  {
+   "id": 2,
+   "source": "Deterministic checks",
+   "relation": "contrasts_with",
+   "target": "LLM-as-judge",
+   "verdict": "supported",
+   "reason": "Quote sets deterministic checks and LLM-as-judge against each other with contrasting strengths."
+  },
+  {
+   "id": 3,
+   "source": "LLM-as-judge",
+   "relation": "depends_on",
+   "target": "human labels",
+   "verdict": "supported",
+   "reason": "Quote says LLM-as-judge needs calibration against human labels."
+  },
+  {
+   "id": 4,
+   "source": "blended score",
+   "relation": "contrasts_with",
+   "target": "task success",
+   "verdict": "supported",
+   "reason": "Quote contrasts one blended score with tracking task success separately."
+  }
+ ]
+}
