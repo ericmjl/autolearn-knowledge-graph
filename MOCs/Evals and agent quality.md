@@ -258,6 +258,7 @@
 - [[notes-on-llm-evals-course-lesson-7-interfaces-for-human-review|LLM Evals Course Lesson 7: Interfaces for Human Review]]
 - [[notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft|Before You Ship Your Agent: A Five-Step Path to Evaluations You Can Trust | Microsoft Community Hub]]
 - [[notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the|Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R–CMASP)]]
+- [[notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems|StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems]]
 
 ## Notes
 
@@ -536,6 +537,7 @@
 - [[strategic-sampling-blends-random-uncertainty-and-failure-queues|Strategic sampling blends random, uncertainty, and failure queues]]
 - [[diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity|Diversity sampling buys breadth where uniform sampling buys fidelity]]
 - [[trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime|Trajectory-level sandbox checks pair with an audit-trail agent at runtime]]
+- [[early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause|Early-step position bias pushes failure attribution toward the true root cause]]
 
 ## Open questions
 

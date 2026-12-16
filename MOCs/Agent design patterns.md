@@ -77,6 +77,7 @@
 - [[notes-on-we-are-changing-our-developer-productivity-experiment-design|We are Changing our Developer Productivity Experiment Design]]
 - [[notes-on-sandbox-cold-start-bake-off-daytona-e2b-modal-vercel-cloudflare-april-2026|Sandbox Cold Start Bake-Off: Daytona, E2B, Modal, Vercel, Cloudflare — April 2026]]
 - [[notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the|Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R–CMASP)]]
+- [[notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems|StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems]]
 
 ## Notes
 
@@ -129,6 +130,7 @@
 - [[workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot|Workload shape picks the sandbox: turns per turn decide pool, vendor, and snapshot]]
 - [[cut-the-candidate-surface-before-the-readout-layer-commits|Cut the candidate surface before the readout layer commits]]
 - [[adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]]
+- [[early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause|Early-step position bias pushes failure attribution toward the true root cause]]
 
 ## Open questions
 

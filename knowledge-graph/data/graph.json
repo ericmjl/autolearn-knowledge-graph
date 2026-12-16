@@ -31927,6 +31927,53 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime.md"
+    },
+    {
+      "id": "raw-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+      "type": "RawArticle",
+      "label": "StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems",
+      "title": "StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems",
+      "url": "https://arxiv.org/html/2606.03467",
+      "hash_sha256": "035b882b0ad575fa",
+      "fetched_at": "2026-12-16T11:01:56Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems.md",
+      "created_at": "2026-12-16T11:17:17Z"
+    },
+    {
+      "id": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+      "type": "SourceNote",
+      "label": "Notes on: StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems",
+      "title": "Notes on: StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems",
+      "raw": "stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+      "url": "https://arxiv.org/html/2606.03467",
+      "created_at": "2026-12-16T11:03:43Z",
+      "updated_at": "2026-12-16T11:03:43Z",
+      "path": "source-notes/notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems.md"
+    },
+    {
+      "id": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+      "type": "EvergreenNote",
+      "label": "Early-step position bias pushes failure attribution toward the true root cause",
+      "title": "Early-step position bias pushes failure attribution toward the true root cause",
+      "slug": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+      "inputs": [
+        "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+        "full-execution-traces-make-multi-agent-failure-attribution-work"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.03467",
+        "https://arxiv.org/html/2604.22708v1",
+        "https://blog.langchain.dev/langgraph-multi-agent-workflows/",
+        "https://en.wikipedia.org/wiki/Multi-agent_system"
+      ],
+      "created_at": "2026-12-16T11:13:37Z",
+      "updated_at": "2026-12-16T11:13:37Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause.md"
     }
   ],
   "edges": [
@@ -48306,6 +48353,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-summarizing-your-context-start-querying-it",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -50534,6 +50665,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-stealing-reasoning-traces-from-proprietary-llm-apis",
       "target": "raw-stealing-reasoning-traces-from-proprietary-llm-apis"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+      "target": "raw-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems"
     },
     {
       "type": "SUMMARIZES",
@@ -53775,6 +53911,16 @@
       "type": "SYNTHESIZES",
       "source": "each-test-scope-gets-its-own-eval-layer-at-its-own-cadence",
       "target": "test-scopes-mirror-eval-layers"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+      "target": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+      "target": "full-execution-traces-make-multi-agent-failure-attribution-work"
     },
     {
       "type": "SYNTHESIZES",
@@ -58880,85 +59026,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
-      "target": "agent-keeps",
+      "source": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+      "target": "inference-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
-      "target": "multi-agent-coordination",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stop-summarizing-your-context-start-querying-it",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-fixed-verifier-goes-stale-as-the-harness-evolves",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
-      "target": "agent-keeps",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
-      "target": "single-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
-      "target": "agent-keeps",
+      "source": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+      "target": "multi-agent-systems",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
