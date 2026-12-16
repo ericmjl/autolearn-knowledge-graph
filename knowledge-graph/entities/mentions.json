@@ -1851,7 +1851,7 @@
   "type": "Method",
   "quote": "Do not promote a judge to gate status until kappa and position-swap checks pass on the frozen calibration set",
   "id": "position-swap-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
@@ -1860,7 +1860,7 @@
   "type": "Concept",
   "quote": "Per-metric thresholds replace the single blended quality score.",
   "id": "per-metric-thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
@@ -1869,7 +1869,7 @@
   "type": "Concept",
   "quote": "Per-metric thresholds replace the single blended quality score.",
   "id": "single-blended-quality-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
@@ -1878,7 +1878,7 @@
   "type": "Concept",
   "quote": "a fast, biased judge can turn every pull request into confidence theater",
   "id": "confidence-theater",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
@@ -1887,7 +1887,7 @@
   "type": "Concept",
   "quote": "Per-metric gates, panel fragility, and the multilingual acceptance-rate gap become mandatory checks rather than advisory remarks.",
   "id": "panel-fragility",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
@@ -1896,7 +1896,7 @@
   "type": "Concept",
   "quote": "Per-metric gates, panel fragility, and the multilingual acceptance-rate gap become mandatory checks rather than advisory remarks.",
   "id": "multilingual-acceptance-rate-gap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks",
@@ -59541,7 +59541,7 @@
   "type": "Concept",
   "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
   "id": "human-evaluation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59550,7 +59550,7 @@
   "type": "Metric",
   "quote": "LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi",
   "id": "κ",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59613,7 +59613,7 @@
   "type": "Concept",
   "quote": "CI readiness should lead with Cohen's kappa",
   "id": "ci-readiness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59622,7 +59622,7 @@
   "type": "Method",
   "quote": "run dual orderings for every pairwise case",
   "id": "dual-orderings",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59649,7 +59649,7 @@
   "type": "Person",
   "quote": "Norman, Rivera, and Hughes (June 2026) ran roughly 541,000 judgments across 21 judges and found exact match systematically overstates Cohen's kappa by 33-41 percentage points on MT-Bench",
   "id": "norman-rivera-and-hughes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59658,7 +59658,7 @@
   "type": "Metric",
   "quote": "High test-retest consistency is not validity.",
   "id": "test-retest-consistency",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59667,7 +59667,7 @@
   "type": "Concept",
   "quote": "High test-retest consistency is not validity.",
   "id": "validity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59712,7 +59712,7 @@
   "type": "Paper",
   "quote": "Apple's 2026 study of nine frontier models from seven families found only about two independent votes of information",
   "id": "apple-s-2026-study",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59721,7 +59721,7 @@
   "type": "Method",
   "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks",
   "id": "care",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59730,7 +59730,7 @@
   "type": "Metric",
   "quote": "CARE reduced aggregation error by up to 26.8% across 12 public benchmarks",
   "id": "aggregation-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59748,7 +59748,7 @@
   "type": "Concept",
   "quote": "A production eval pyramid runs deterministic checks everywhere, reference tests for known-answer regressions, LLM judges for semantic quality, and human escalation for uncertain or high-risk outputs",
   "id": "production-eval-pyramid",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -59757,7 +59757,7 @@
   "type": "Concept",
   "quote": "Nine-judge panels collapse to roughly two independent votes",
   "id": "nine-judge-panels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
@@ -63358,6 +63358,114 @@
   "quote": "TerminalBench-2 evaluates LLM agents on 89 Dockerized tasks spanning code translation, distributed ML setup, systems programming, bioinformatics, and cryptanalysis, with binary pass/fail grading and 5 independent trials per task",
   "id": "binary-pass-fail-grading",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "snapshot-restore",
+  "type": "Concept",
+  "quote": "Snapshot-restore lands at a 179ms p50 with no standing cost.",
+  "id": "snapshot-restore",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "warm pools",
+  "type": "Concept",
+  "quote": "Warm pools pay for peak-sized idle capacity continuously.",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "restore",
+  "type": "Concept",
+  "quote": "Restore maps the memory file with MAP_PRIVATE and resumes the vCPUs",
+  "id": "restore",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "boot",
+  "type": "Concept",
+  "quote": "Restore is far faster than boot because it skips the boot phases.",
+  "id": "boot",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "MAP_PRIVATE",
+  "type": "Method",
+  "quote": "Restore maps the memory file with MAP_PRIVATE and resumes the vCPUs",
+  "id": "map_private",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "copy-on-write",
+  "type": "Concept",
+  "quote": "MAP_PRIVATE copy-on-write makes restore scale with the working set, not the image.",
+  "id": "copy-on-write",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "userfaultfd",
+  "type": "Method",
+  "quote": "userfaultfd streams vm.mem from object storage without downloading gigabytes first.",
+  "id": "userfaultfd",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "Firecracker",
+  "type": "Tool",
+  "quote": "Firecracker is handed a userfaultfd and backs guest memory itself",
+  "id": "firecracker",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "HTTP Range GET",
+  "type": "Method",
+  "quote": "on a fault the agent fetches the surrounding 4 MiB chunk over an HTTP Range GET",
+  "id": "http-range-get",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "p50",
+  "type": "Metric",
+  "quote": "a full create lands at a 179ms p50 and roughly 203ms p99",
+  "id": "p50",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "snapshot-fork",
+  "type": "Concept",
+  "quote": "Snapshot-fork is near-zero-overhead fan-out.",
+  "id": "snapshot-fork",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+  "kind": "source-note",
+  "surface": "PandaStack",
+  "type": "Organization",
+  "quote": "PandaStack argues that snapshot-restore beats warm pools for microVM sandboxes",
+  "id": "pandastack",
+  "how": "new"
  },
  {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
@@ -98889,6 +98997,96 @@
   "type": "Metric",
   "quote": "at 0.958 F1",
   "id": "f1",
+  "how": "alias"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "Snapshot-restore",
+  "type": "Method",
+  "quote": "Snapshot-restore buys warm-pool-class startup without the standing idle bill.",
+  "id": "snapshot-restore",
+  "how": "alias"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "warm pool",
+  "type": "Concept",
+  "quote": "A warm pool pays for N machines' worth of RAM and CPU continuously",
+  "id": "warm-pools",
+  "how": "alias"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "PandaStack",
+  "type": "Tool",
+  "quote": "On PandaStack the snapshot-load step is about 49ms and unpausing the vCPUs about 6ms, so a create lands at a 179ms p50 and roughly a 203ms p99",
+  "id": "pandastack",
+  "how": "alias"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "vm.mem",
+  "type": "Concept",
+  "quote": "the guest's physical RAM as vm.mem",
+  "id": "vm.mem",
+  "how": "new"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "vm.state",
+  "type": "Concept",
+  "quote": "the VMM's device and CPU state as vm.state",
+  "id": "vm.state",
+  "how": "new"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "XFS reflink",
+  "type": "Method",
+  "quote": "the rootfs as a copy-on-write image (XFS reflink or dm-snapshot)",
+  "id": "xfs-reflink",
+  "how": "new"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "dm-snapshot",
+  "type": "Method",
+  "quote": "the rootfs as a copy-on-write image (XFS reflink or dm-snapshot)",
+  "id": "dm-snapshot",
+  "how": "new"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "p50",
+  "type": "Metric",
+  "quote": "a create lands at a 179ms p50",
+  "id": "p50",
+  "how": "alias"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "p99",
+  "type": "Metric",
+  "quote": "roughly a 203ms p99",
+  "id": "p99",
+  "how": "new"
+ },
+ {
+  "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+  "kind": "evergreen",
+  "surface": "MAP_PRIVATE",
+  "type": "Tool",
+  "quote": "MAP_PRIVATE memory-maps vm.mem lazily",
+  "id": "map_private",
   "how": "alias"
  },
  {

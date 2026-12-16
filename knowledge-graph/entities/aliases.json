@@ -44045,6 +44045,96 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "snapshot-restore": {
+   "name": "snapshot-restore",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "restore": {
+   "name": "restore",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "boot": {
+   "name": "boot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "map_private": {
+   "name": "MAP_PRIVATE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "copy-on-write": {
+   "name": "copy-on-write",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "userfaultfd": {
+   "name": "userfaultfd",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "http-range-get": {
+   "name": "HTTP Range GET",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p50": {
+   "name": "p50",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "snapshot-fork": {
+   "name": "snapshot-fork",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pandastack": {
+   "name": "PandaStack",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vm.mem": {
+   "name": "vm.mem",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vm.state": {
+   "name": "vm.state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "xfs-reflink": {
+   "name": "XFS reflink",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dm-snapshot": {
+   "name": "dm-snapshot",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "p99": {
+   "name": "p99",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -65410,6 +65500,26 @@
    "string": 0.828,
    "cosine": 0.939,
    "note": "notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "boot",
+   "b": "Bots",
+   "b_id": "bots",
+   "string": 0.75,
+   "cosine": 0.715,
+   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "snapshot-fork",
+   "b": "snapshot-restore",
+   "b_id": "snapshot-restore",
+   "string": 0.759,
+   "cosine": 0.806,
+   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

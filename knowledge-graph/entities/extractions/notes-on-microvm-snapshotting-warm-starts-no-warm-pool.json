@@ -1,0 +1,151 @@
+{
+ "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ff53ba7eec728b1a",
+ "extracted_at": "2026-12-15T18:19:05-05:00",
+ "prompt_tokens": 1817,
+ "completion_tokens": 6232,
+ "reasoning_tokens": 5253,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 218.5,
+ "completion_tokens_all": 6232,
+ "entities": [
+  {
+   "name": "snapshot-restore",
+   "type": "Concept",
+   "quote": "Snapshot-restore lands at a 179ms p50 with no standing cost."
+  },
+  {
+   "name": "warm pools",
+   "type": "Concept",
+   "quote": "Warm pools pay for peak-sized idle capacity continuously."
+  },
+  {
+   "name": "restore",
+   "type": "Concept",
+   "quote": "Restore maps the memory file with MAP_PRIVATE and resumes the vCPUs"
+  },
+  {
+   "name": "boot",
+   "type": "Concept",
+   "quote": "Restore is far faster than boot because it skips the boot phases."
+  },
+  {
+   "name": "MAP_PRIVATE",
+   "type": "Method",
+   "quote": "Restore maps the memory file with MAP_PRIVATE and resumes the vCPUs"
+  },
+  {
+   "name": "copy-on-write",
+   "type": "Concept",
+   "quote": "MAP_PRIVATE copy-on-write makes restore scale with the working set, not the image."
+  },
+  {
+   "name": "userfaultfd",
+   "type": "Method",
+   "quote": "userfaultfd streams vm.mem from object storage without downloading gigabytes first."
+  },
+  {
+   "name": "Firecracker",
+   "type": "Tool",
+   "quote": "Firecracker is handed a userfaultfd and backs guest memory itself"
+  },
+  {
+   "name": "HTTP Range GET",
+   "type": "Method",
+   "quote": "on a fault the agent fetches the surrounding 4 MiB chunk over an HTTP Range GET"
+  },
+  {
+   "name": "p50",
+   "type": "Metric",
+   "quote": "a full create lands at a 179ms p50 and roughly 203ms p99"
+  },
+  {
+   "name": "snapshot-fork",
+   "type": "Concept",
+   "quote": "Snapshot-fork is near-zero-overhead fan-out."
+  },
+  {
+   "name": "PandaStack",
+   "type": "Organization",
+   "quote": "PandaStack argues that snapshot-restore beats warm pools for microVM sandboxes"
+  }
+ ],
+ "relations": [
+  {
+   "source": "snapshot-restore",
+   "relation": "measured_by",
+   "target": "p50",
+   "quote": "Snapshot-restore lands at a 179ms p50 with no standing cost.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports snapshot-restore at 179ms p50, a measured statistic."
+  },
+  {
+   "source": "restore",
+   "relation": "uses",
+   "target": "MAP_PRIVATE",
+   "quote": "Restore maps the memory file with MAP_PRIVATE and resumes the vCPUs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says restore maps the memory file with MAP_PRIVATE.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "restore",
+   "relation": "uses",
+   "target": "copy-on-write",
+   "quote": "MAP_PRIVATE copy-on-write makes restore scale with the working set, not the image.",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties restore scaling to MAP_PRIVATE copy-on-write.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "restore",
+   "relation": "improves_on",
+   "target": "boot",
+   "quote": "Restore is far faster than boot because it skips the boot phases.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says restore is far faster than boot."
+  },
+  {
+   "source": "Firecracker",
+   "relation": "uses",
+   "target": "userfaultfd",
+   "quote": "Firecracker is handed a userfaultfd and backs guest memory itself",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Firecracker is handed a userfaultfd and backs guest memory.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "snapshot-restore",
+   "relation": "contrasts_with",
+   "target": "warm pools",
+   "quote": "PandaStack argues that snapshot-restore beats warm pools for microVM sandboxes",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says snapshot-restore beats warm pools, i.e. improves_on, not contrasts_with."
+  },
+  {
+   "source": "Firecracker",
+   "relation": "uses",
+   "target": "HTTP Range GET",
+   "quote": "Firecracker is handed a userfaultfd and backs guest memory itself; on a fault the agent fetches the surrounding 4 MiB chunk over an HTTP Range GET",
+   "verifier": "co_mention",
+   "verifier_reason": "HTTP Range GET is used by the agent, not Firecracker."
+  }
+ ]
+}

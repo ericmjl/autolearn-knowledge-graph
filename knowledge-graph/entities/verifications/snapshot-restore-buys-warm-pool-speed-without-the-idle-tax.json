@@ -1,0 +1,54 @@
+{
+ "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1059,
+ "completion_tokens": 820,
+ "reasoning_tokens": 622,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.2,
+ "completion_tokens_all": 820,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Snapshot-restore",
+   "relation": "contrasts_with",
+   "target": "warm pool",
+   "verdict": "supported",
+   "reason": "Quote contrasts snapshot-restore with warm pool directly."
+  },
+  {
+   "id": 1,
+   "source": "MAP_PRIVATE",
+   "relation": "uses",
+   "target": "vm.mem",
+   "verdict": "supported",
+   "reason": "Quote says MAP_PRIVATE memory-maps vm.mem."
+  },
+  {
+   "id": 2,
+   "source": "PandaStack",
+   "relation": "uses",
+   "target": "vm.mem",
+   "verdict": "co_mention",
+   "reason": "vm.mem is mentioned as a held artifact, not clearly used."
+  },
+  {
+   "id": 3,
+   "source": "PandaStack",
+   "relation": "measured_by",
+   "target": "p50",
+   "verdict": "supported",
+   "reason": "Quote reports PandaStack create at 179ms p50."
+  },
+  {
+   "id": 4,
+   "source": "PandaStack",
+   "relation": "measured_by",
+   "target": "p99",
+   "verdict": "supported",
+   "reason": "Quote reports PandaStack create at roughly 203ms p99."
+  }
+ ]
+}

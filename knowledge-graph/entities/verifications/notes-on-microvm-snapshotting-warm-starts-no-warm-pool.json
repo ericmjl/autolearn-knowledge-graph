@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1073,
+ "completion_tokens": 1075,
+ "reasoning_tokens": 783,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 38.3,
+ "completion_tokens_all": 1075,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "snapshot-restore",
+   "relation": "contrasts_with",
+   "target": "warm pools",
+   "verdict": "wrong_type",
+   "reason": "Quote says snapshot-restore beats warm pools, i.e. improves_on, not contrasts_with."
+  },
+  {
+   "id": 1,
+   "source": "snapshot-restore",
+   "relation": "measured_by",
+   "target": "p50",
+   "verdict": "supported",
+   "reason": "Quote reports snapshot-restore at 179ms p50, a measured statistic."
+  },
+  {
+   "id": 2,
+   "source": "restore",
+   "relation": "uses",
+   "target": "MAP_PRIVATE",
+   "verdict": "supported",
+   "reason": "Quote says restore maps the memory file with MAP_PRIVATE."
+  },
+  {
+   "id": 3,
+   "source": "restore",
+   "relation": "uses",
+   "target": "copy-on-write",
+   "verdict": "supported",
+   "reason": "Quote ties restore scaling to MAP_PRIVATE copy-on-write."
+  },
+  {
+   "id": 4,
+   "source": "restore",
+   "relation": "improves_on",
+   "target": "boot",
+   "verdict": "supported",
+   "reason": "Quote says restore is far faster than boot."
+  },
+  {
+   "id": 5,
+   "source": "Firecracker",
+   "relation": "uses",
+   "target": "userfaultfd",
+   "verdict": "supported",
+   "reason": "Quote says Firecracker is handed a userfaultfd and backs guest memory."
+  },
+  {
+   "id": 6,
+   "source": "Firecracker",
+   "relation": "uses",
+   "target": "HTTP Range GET",
+   "verdict": "co_mention",
+   "reason": "HTTP Range GET is used by the agent, not Firecracker."
+  }
+ ]
+}

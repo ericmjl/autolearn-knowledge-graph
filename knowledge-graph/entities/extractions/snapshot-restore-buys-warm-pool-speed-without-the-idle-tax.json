@@ -1,0 +1,152 @@
+{
+ "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d7debac0294075ed",
+ "extracted_at": "2026-12-15T18:22:29-05:00",
+ "prompt_tokens": 1548,
+ "completion_tokens": 5193,
+ "reasoning_tokens": 4141,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 419.6,
+ "completion_tokens_all": 17193,
+ "entities": [
+  {
+   "name": "Snapshot-restore",
+   "type": "Method",
+   "quote": "Snapshot-restore buys warm-pool-class startup without the standing idle bill."
+  },
+  {
+   "name": "warm pool",
+   "type": "Concept",
+   "quote": "A warm pool pays for N machines' worth of RAM and CPU continuously"
+  },
+  {
+   "name": "PandaStack",
+   "type": "Tool",
+   "quote": "On PandaStack the snapshot-load step is about 49ms and unpausing the vCPUs about 6ms, so a create lands at a 179ms p50 and roughly a 203ms p99"
+  },
+  {
+   "name": "vm.mem",
+   "type": "Concept",
+   "quote": "the guest's physical RAM as vm.mem"
+  },
+  {
+   "name": "vm.state",
+   "type": "Concept",
+   "quote": "the VMM's device and CPU state as vm.state"
+  },
+  {
+   "name": "XFS reflink",
+   "type": "Method",
+   "quote": "the rootfs as a copy-on-write image (XFS reflink or dm-snapshot)"
+  },
+  {
+   "name": "dm-snapshot",
+   "type": "Method",
+   "quote": "the rootfs as a copy-on-write image (XFS reflink or dm-snapshot)"
+  },
+  {
+   "name": "p50",
+   "type": "Metric",
+   "quote": "a create lands at a 179ms p50"
+  },
+  {
+   "name": "p99",
+   "type": "Metric",
+   "quote": "roughly a 203ms p99"
+  },
+  {
+   "name": "MAP_PRIVATE",
+   "type": "Tool",
+   "quote": "MAP_PRIVATE memory-maps vm.mem lazily"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Snapshot-restore",
+   "relation": "contrasts_with",
+   "target": "warm pool",
+   "quote": "Snapshot-restore buys warm-pool-class startup without the standing idle bill. A warm pool pays for N machines' worth of RAM and CPU continuously",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts snapshot-restore with warm pool directly."
+  },
+  {
+   "source": "MAP_PRIVATE",
+   "relation": "uses",
+   "target": "vm.mem",
+   "quote": "MAP_PRIVATE memory-maps vm.mem lazily",
+   "verifier": "supported",
+   "verifier_reason": "Quote says MAP_PRIVATE memory-maps vm.mem.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "PandaStack",
+   "relation": "measured_by",
+   "target": "p50",
+   "quote": "On PandaStack the snapshot-load step is about 49ms and unpausing the vCPUs about 6ms, so a create lands at a 179ms p50",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports PandaStack create at 179ms p50."
+  },
+  {
+   "source": "PandaStack",
+   "relation": "measured_by",
+   "target": "p99",
+   "quote": "On PandaStack the snapshot-load step is about 49ms and unpausing the vCPUs about 6ms, so a create lands at a 179ms p50 and roughly a 203ms p99",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports PandaStack create at roughly 203ms p99."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PandaStack",
+    "relation": "uses",
+    "target": "vm.state",
+    "quote": "The frozen machine holds three artifacts, according to the PandaStack source note: the VMM's device and CPU state as vm.state"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PandaStack",
+    "relation": "uses",
+    "target": "XFS reflink",
+    "quote": "The frozen machine holds three artifacts, according to the PandaStack source note: the rootfs as a copy-on-write image (XFS reflink or dm-snapshot)"
+   },
+   "reason": "quote not in note"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "PandaStack",
+    "relation": "uses",
+    "target": "dm-snapshot",
+    "quote": "The frozen machine holds three artifacts, according to the PandaStack source note: the rootfs as a copy-on-write image (XFS reflink or dm-snapshot)"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "PandaStack",
+   "relation": "uses",
+   "target": "vm.mem",
+   "quote": "The frozen machine holds three artifacts, according to the PandaStack source note: the guest's physical RAM as vm.mem",
+   "verifier": "co_mention",
+   "verifier_reason": "vm.mem is mentioned as a held artifact, not clearly used."
+  }
+ ]
+}
