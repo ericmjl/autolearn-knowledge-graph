@@ -3380,6 +3380,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "training-a-misaligned-reward-seeker": {
+  "title": "Training a misaligned reward seeker",
+  "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+  "authors": "Richard Qi August , Evan Hubinger Correspondence",
+  "publication": "alignment.anthropic.com",
+  "date": "2024-03-04"
+ },
  "training-agents-to-self-report-misbehavior": {
   "title": "Training agents to self-report misbehavior",
   "url": "https://alignment.openai.com/self-incrimination/",
