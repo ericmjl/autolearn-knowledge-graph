@@ -1,0 +1,54 @@
+{
+ "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1041,
+ "completion_tokens": 694,
+ "reasoning_tokens": 509,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.0,
+ "completion_tokens_all": 694,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Diversity sampling",
+   "relation": "uses",
+   "target": "MinHash sketch",
+   "verdict": "supported",
+   "reason": "Quote states the mechanism is a MinHash sketch."
+  },
+  {
+   "id": 1,
+   "source": "Diversity sampling",
+   "relation": "contrasts_with",
+   "target": "Uniform sampling",
+   "verdict": "supported",
+   "reason": "Quote sets breadth/diversity vs fidelity/uniform sampling."
+  },
+  {
+   "id": 2,
+   "source": "Diversity sampling",
+   "relation": "evaluated_on",
+   "target": "WildChat",
+   "verdict": "supported",
+   "reason": "Quote reports results on 5,000 WildChat traces."
+  },
+  {
+   "id": 3,
+   "source": "Diversity sampling",
+   "relation": "measured_by",
+   "target": "lexical diversity",
+   "verdict": "supported",
+   "reason": "Quote says diversity sampling produced higher lexical diversity."
+  },
+  {
+   "id": 4,
+   "source": "Diversity sampling",
+   "relation": "measured_by",
+   "target": "vocabulary",
+   "verdict": "supported",
+   "reason": "Quote says diversity sampling produced larger vocabulary."
+  }
+ ]
+}

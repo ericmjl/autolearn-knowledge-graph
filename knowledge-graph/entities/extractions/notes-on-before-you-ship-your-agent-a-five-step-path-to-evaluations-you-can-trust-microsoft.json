@@ -1,0 +1,134 @@
+{
+ "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "aa35b46d10a098a4",
+ "extracted_at": "2026-12-16T03:18:34-05:00",
+ "prompt_tokens": 1988,
+ "completion_tokens": 4932,
+ "reasoning_tokens": 3927,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 141.4,
+ "completion_tokens_all": 4932,
+ "entities": [
+  {
+   "name": "Microsoft Foundry",
+   "type": "Tool",
+   "quote": "Microsoft Foundry's observability team"
+  },
+  {
+   "name": "multi-turn session",
+   "type": "Concept",
+   "quote": "The unit of analysis for agents is the multi-turn session, not the single response"
+  },
+  {
+   "name": "Task Completion",
+   "type": "Metric",
+   "quote": "Gate on Task Completion and Customer Satisfaction, trend on Groundedness"
+  },
+  {
+   "name": "Customer Satisfaction",
+   "type": "Metric",
+   "quote": "Gate on Task Completion and Customer Satisfaction, trend on Groundedness"
+  },
+  {
+   "name": "Groundedness",
+   "type": "Metric",
+   "quote": "Groundedness is the hardest of the four"
+  },
+  {
+   "name": "USR-8",
+   "type": "Method",
+   "quote": "a user-simulator scoring rubric (USR-8)"
+  },
+  {
+   "name": "diversity sampling",
+   "type": "Method",
+   "quote": "Diversity sampling beats uniform random for evaluation corpora"
+  },
+  {
+   "name": "uniform random",
+   "type": "Method",
+   "quote": "Diversity sampling beats uniform random for evaluation corpora"
+  },
+  {
+   "name": "WildChat",
+   "type": "Dataset",
+   "quote": "on 5,000 WildChat traces with 100 selected"
+  },
+  {
+   "name": "standardized open-source benchmarks",
+   "type": "Concept",
+   "quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment"
+  },
+  {
+   "name": "GPQA Diamond",
+   "type": "Dataset",
+   "quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment"
+  },
+  {
+   "name": "MuSR",
+   "type": "Dataset",
+   "quote": "GPQA Diamond or MuSR as good defaults"
+  },
+  {
+   "name": "auto-generated rubric evaluator",
+   "type": "Method",
+   "quote": "The auto-generated rubric evaluator takes the agent definition and examples"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Task Completion",
+   "relation": "contrasts_with",
+   "target": "Groundedness",
+   "quote": "Task Completion and CSAT reach strong agreement with ground truth and low run-to-run variance across four independent runs and six judge models, so they can serve as single-pass release gates; Groundedness is the hardest of the four",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Task Completion (strong agreement) against Groundedness (hardest)."
+  },
+  {
+   "source": "diversity sampling",
+   "relation": "evaluated_on",
+   "target": "WildChat",
+   "quote": "on 5,000 WildChat traces with 100 selected, diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
+   "verifier": "supported",
+   "verifier_reason": "Diversity sampling measured on 5,000 WildChat traces."
+  },
+  {
+   "source": "GPQA Diamond",
+   "relation": "part_of",
+   "target": "standardized open-source benchmarks",
+   "quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment",
+   "verifier": "supported",
+   "verifier_reason": "GPQA Diamond listed as a member of standardized open-source benchmarks."
+  },
+  {
+   "source": "MuSR",
+   "relation": "part_of",
+   "target": "standardized open-source benchmarks",
+   "quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment",
+   "verifier": "supported",
+   "verifier_reason": "MuSR listed as a member of standardized open-source benchmarks."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "diversity sampling",
+   "relation": "contrasts_with",
+   "target": "uniform random",
+   "quote": "Diversity sampling beats uniform random for evaluation corpora",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says diversity sampling beats uniform random, i.e. improves_on, not contrasts_with."
+  }
+ ]
+}

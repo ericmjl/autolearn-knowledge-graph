@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1084,
+ "completion_tokens": 752,
+ "reasoning_tokens": 530,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.7,
+ "completion_tokens_all": 752,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Task Completion",
+   "relation": "contrasts_with",
+   "target": "Groundedness",
+   "verdict": "supported",
+   "reason": "Quote sets Task Completion (strong agreement) against Groundedness (hardest)."
+  },
+  {
+   "id": 1,
+   "source": "diversity sampling",
+   "relation": "evaluated_on",
+   "target": "WildChat",
+   "verdict": "supported",
+   "reason": "Diversity sampling measured on 5,000 WildChat traces."
+  },
+  {
+   "id": 2,
+   "source": "diversity sampling",
+   "relation": "contrasts_with",
+   "target": "uniform random",
+   "verdict": "wrong_type",
+   "reason": "Quote says diversity sampling beats uniform random, i.e. improves_on, not contrasts_with."
+  },
+  {
+   "id": 3,
+   "source": "GPQA Diamond",
+   "relation": "part_of",
+   "target": "standardized open-source benchmarks",
+   "verdict": "supported",
+   "reason": "GPQA Diamond listed as a member of standardized open-source benchmarks."
+  },
+  {
+   "id": 4,
+   "source": "MuSR",
+   "relation": "part_of",
+   "target": "standardized open-source benchmarks",
+   "verdict": "supported",
+   "reason": "MuSR listed as a member of standardized open-source benchmarks."
+  }
+ ]
+}

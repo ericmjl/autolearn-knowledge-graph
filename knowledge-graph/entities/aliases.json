@@ -44698,6 +44698,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "diversity-sampling": {
+   "name": "Diversity sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "minhash-sketch": {
+   "name": "MinHash sketch",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "farthest-first-traversal": {
+   "name": "Farthest-first traversal",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lexical-diversity": {
+   "name": "lexical diversity",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vocabulary": {
+   "name": "vocabulary",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "microsoft-foundry": {
+   "name": "Microsoft Foundry",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-turn-session": {
+   "name": "multi-turn session",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "usr-8": {
+   "name": "USR-8",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "uniform-random": {
+   "name": "uniform random",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "standardized-open-source-benchmarks": {
+   "name": "standardized open-source benchmarks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "musr": {
+   "name": "MuSR",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "auto-generated-rubric-evaluator": {
+   "name": "auto-generated rubric evaluator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -66413,6 +66485,36 @@
    "string": 0.783,
    "cosine": 0.796,
    "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Diversity sampling",
+   "b": "naive sampling",
+   "b_id": "naive-sampling",
+   "string": 0.75,
+   "cosine": 0.777,
+   "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lexical diversity",
+   "b": "vocabulary diversity",
+   "b_id": "vocabulary-diversity",
+   "string": 0.703,
+   "cosine": 0.888,
+   "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "uniform random",
+   "b": "uniform random spot-check",
+   "b_id": "uniform-random-spot-check",
+   "string": 0.718,
+   "cosine": 0.871,
+   "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

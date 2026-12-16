@@ -12786,7 +12786,7 @@
   "type": "Concept",
   "quote": "The content-anchored label closes exactly that gap",
   "id": "content-anchored-label",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
@@ -12795,7 +12795,7 @@
   "type": "Tool",
   "quote": "According to the retrieval-eval source",
   "id": "retrieval-eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
@@ -12813,7 +12813,7 @@
   "type": "Method",
   "quote": "(sha256 of the document URI, revision, ordinal, normalized text, and chunker fingerprint)",
   "id": "sha256",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
@@ -12822,7 +12822,7 @@
   "type": "Metric",
   "quote": "a failure ratio above 0.1 raises an error",
   "id": "failure-ratio",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
@@ -12840,7 +12840,7 @@
   "type": "Metric",
   "quote": "gate on worst-stratum recall",
   "id": "worst-stratum-recall",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
@@ -15684,6 +15684,78 @@
   "type": "Method",
   "quote": "consensus-guided expert decision (CGED) to pick the final answer",
   "id": "cged",
+  "how": "alias"
+ },
+ {
+  "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+  "kind": "evergreen",
+  "surface": "Diversity sampling",
+  "type": "Method",
+  "quote": "Diversity sampling turns the production trace pool into a usable evaluation corpus when the downstream job is breadth",
+  "id": "diversity-sampling",
+  "how": "new"
+ },
+ {
+  "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+  "kind": "evergreen",
+  "surface": "Uniform sampling",
+  "type": "Method",
+  "quote": "uniform sampling stays right when the job is fidelity",
+  "id": "uniform-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+  "kind": "evergreen",
+  "surface": "MinHash sketch",
+  "type": "Method",
+  "quote": "The mechanism is a MinHash sketch",
+  "id": "minhash-sketch",
+  "how": "new"
+ },
+ {
+  "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+  "kind": "evergreen",
+  "surface": "Farthest-first traversal",
+  "type": "Method",
+  "quote": "Farthest-first traversal over the signatures selects a subset that covers as much of the input space as possible",
+  "id": "farthest-first-traversal",
+  "how": "new"
+ },
+ {
+  "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+  "kind": "evergreen",
+  "surface": "WildChat",
+  "type": "Dataset",
+  "quote": "on 5,000 WildChat traces with 100 selected",
+  "id": "wildchat",
+  "how": "alias"
+ },
+ {
+  "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+  "kind": "evergreen",
+  "surface": "lexical diversity",
+  "type": "Metric",
+  "quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
+  "id": "lexical-diversity",
+  "how": "new"
+ },
+ {
+  "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+  "kind": "evergreen",
+  "surface": "vocabulary",
+  "type": "Metric",
+  "quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
+  "id": "vocabulary",
+  "how": "new"
+ },
+ {
+  "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+  "kind": "evergreen",
+  "surface": "LLM judge",
+  "type": "Tool",
+  "quote": "an LLM judge preferred the diversity-sampled subset most of the time",
+  "id": "llm-as-a-judge",
   "how": "alias"
  },
  {
@@ -36729,6 +36801,123 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "Microsoft Foundry",
+  "type": "Tool",
+  "quote": "Microsoft Foundry's observability team",
+  "id": "microsoft-foundry",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "multi-turn session",
+  "type": "Concept",
+  "quote": "The unit of analysis for agents is the multi-turn session, not the single response",
+  "id": "multi-turn-session",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "Task Completion",
+  "type": "Metric",
+  "quote": "Gate on Task Completion and Customer Satisfaction, trend on Groundedness",
+  "id": "task-completion",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "Customer Satisfaction",
+  "type": "Metric",
+  "quote": "Gate on Task Completion and Customer Satisfaction, trend on Groundedness",
+  "id": "customer-satisfaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "Groundedness",
+  "type": "Metric",
+  "quote": "Groundedness is the hardest of the four",
+  "id": "groundedness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "USR-8",
+  "type": "Method",
+  "quote": "a user-simulator scoring rubric (USR-8)",
+  "id": "usr-8",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "diversity sampling",
+  "type": "Method",
+  "quote": "Diversity sampling beats uniform random for evaluation corpora",
+  "id": "diversity-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "uniform random",
+  "type": "Method",
+  "quote": "Diversity sampling beats uniform random for evaluation corpora",
+  "id": "uniform-random",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "WildChat",
+  "type": "Dataset",
+  "quote": "on 5,000 WildChat traces with 100 selected",
+  "id": "wildchat",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "standardized open-source benchmarks",
+  "type": "Concept",
+  "quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment",
+  "id": "standardized-open-source-benchmarks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "GPQA Diamond",
+  "type": "Dataset",
+  "quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment",
+  "id": "gpqa-diamond",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "MuSR",
+  "type": "Dataset",
+  "quote": "GPQA Diamond or MuSR as good defaults",
+  "id": "musr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+  "kind": "source-note",
+  "surface": "auto-generated rubric evaluator",
+  "type": "Method",
+  "quote": "The auto-generated rubric evaluator takes the agent definition and examples",
+  "id": "auto-generated-rubric-evaluator",
+  "how": "new"
+ },
+ {
   "note": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
   "kind": "source-note",
   "surface": "𝜏-bench",
@@ -49722,7 +49911,7 @@
   "type": "Concept",
   "quote": "Every re-chunk quietly invalidates part of your RAG test suite",
   "id": "rag-test-suite",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
@@ -49731,7 +49920,7 @@
   "type": "Concept",
   "quote": "chunk_id = c1: + sha256(doc_uri, doc_revision, ordinal, normalize(text), chunker_fingerprint)[0..16]",
   "id": "chunk_id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
@@ -49740,7 +49929,7 @@
   "type": "Method",
   "quote": "The drift command classifies every label VALID, RE_ANCHORABLE, MERGED, SPLIT or ORPHANED",
   "id": "drift-command",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
@@ -49749,7 +49938,7 @@
   "type": "Concept",
   "quote": "The judgment format is a strict superset of TREC qrels",
   "id": "trec-qrels",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
@@ -49758,7 +49947,7 @@
   "type": "Concept",
   "quote": "The judgment format is a strict superset of TREC qrels",
   "id": "judgment-format",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
@@ -49767,7 +49956,7 @@
   "type": "Concept",
   "quote": "refuses averages hiding broken strata (worst-stratum gating)",
   "id": "worst-stratum-gating",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
@@ -49785,7 +49974,7 @@
   "type": "Tool",
   "quote": "Conversion to and from qrels works with trec_eval, ir_measures, pytrec_eval, BEIR and ir_datasets",
   "id": "trec_eval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
@@ -49812,7 +50001,7 @@
   "type": "Method",
   "quote": "--fix re-anchors the two recoverable classes in place",
   "id": "fix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",

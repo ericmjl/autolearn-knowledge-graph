@@ -1,0 +1,110 @@
+{
+ "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6b0c03c313ddafd9",
+ "extracted_at": "2026-12-16T03:18:53-05:00",
+ "prompt_tokens": 1517,
+ "completion_tokens": 4736,
+ "reasoning_tokens": 4034,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 160.0,
+ "completion_tokens_all": 4736,
+ "entities": [
+  {
+   "name": "Diversity sampling",
+   "type": "Method",
+   "quote": "Diversity sampling turns the production trace pool into a usable evaluation corpus when the downstream job is breadth"
+  },
+  {
+   "name": "Uniform sampling",
+   "type": "Method",
+   "quote": "uniform sampling stays right when the job is fidelity"
+  },
+  {
+   "name": "MinHash sketch",
+   "type": "Method",
+   "quote": "The mechanism is a MinHash sketch"
+  },
+  {
+   "name": "Farthest-first traversal",
+   "type": "Method",
+   "quote": "Farthest-first traversal over the signatures selects a subset that covers as much of the input space as possible"
+  },
+  {
+   "name": "WildChat",
+   "type": "Dataset",
+   "quote": "on 5,000 WildChat traces with 100 selected"
+  },
+  {
+   "name": "lexical diversity",
+   "type": "Metric",
+   "quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random"
+  },
+  {
+   "name": "vocabulary",
+   "type": "Metric",
+   "quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random"
+  },
+  {
+   "name": "LLM judge",
+   "type": "Tool",
+   "quote": "an LLM judge preferred the diversity-sampled subset most of the time"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Diversity sampling",
+   "relation": "uses",
+   "target": "MinHash sketch",
+   "quote": "Diversity sampling turns the production trace pool into a usable evaluation corpus when the downstream job is breadth, and uniform sampling stays right when the job is fidelity. The mechanism is a MinHash sketch",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the mechanism is a MinHash sketch.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Diversity sampling",
+   "relation": "contrasts_with",
+   "target": "Uniform sampling",
+   "quote": "Diversity sampling turns the production trace pool into a usable evaluation corpus when the downstream job is breadth, and uniform sampling stays right when the job is fidelity",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets breadth/diversity vs fidelity/uniform sampling."
+  },
+  {
+   "source": "Diversity sampling",
+   "relation": "evaluated_on",
+   "target": "WildChat",
+   "quote": "According to the Foundry source, on 5,000 WildChat traces with 100 selected, diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports results on 5,000 WildChat traces."
+  },
+  {
+   "source": "Diversity sampling",
+   "relation": "measured_by",
+   "target": "lexical diversity",
+   "quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
+   "verifier": "supported",
+   "verifier_reason": "Quote says diversity sampling produced higher lexical diversity."
+  },
+  {
+   "source": "Diversity sampling",
+   "relation": "measured_by",
+   "target": "vocabulary",
+   "quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
+   "verifier": "supported",
+   "verifier_reason": "Quote says diversity sampling produced larger vocabulary."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}
