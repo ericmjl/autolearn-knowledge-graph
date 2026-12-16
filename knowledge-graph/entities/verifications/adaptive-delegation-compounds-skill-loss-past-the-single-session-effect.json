@@ -2,45 +2,45 @@
  "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
  "verifier_version": "v2",
  "candidates": 4,
- "prompt_tokens": 1000,
- "completion_tokens": 743,
- "reasoning_tokens": 574,
+ "prompt_tokens": 1035,
+ "completion_tokens": 910,
+ "reasoning_tokens": 737,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 17.9,
- "completion_tokens_all": 743,
+ "seconds": 43.9,
+ "completion_tokens_all": 910,
  "judgments": [
   {
    "id": 0,
    "source": "Adaptive delegation",
-   "relation": "contrasts_with",
-   "target": "Fixed delegation",
-   "verdict": "supported",
-   "reason": "Quote sets fixed and adaptive delegation against each other."
+   "relation": "improves_on",
+   "target": "Single-session effect",
+   "verdict": "co_mention",
+   "reason": "Quote compares effects but says adaptive delegation compounds skill loss, not improves."
   },
   {
    "id": 1,
-   "source": "Anthropic one-shot 17% gap",
-   "relation": "measured_by",
-   "target": "Cohen's d",
+   "source": "Conceptual inquiry",
+   "relation": "contrasts_with",
+   "target": "AI delegation",
    "verdict": "supported",
-   "reason": "Quote reports Cohen's d=0.738 for the Anthropic one-shot gap."
+   "reason": "Quote sets conceptual inquiry and AI delegation against each other as high- vs low-scoring patterns."
   },
   {
    "id": 2,
-   "source": "AI assistance",
-   "relation": "contrasts_with",
-   "target": "no-AI baseline",
+   "source": "ChatGPT Study Mode",
+   "relation": "part_of",
+   "target": "Learning modes",
    "verdict": "supported",
-   "reason": "Quote contrasts AI assistance with the no-AI baseline."
+   "reason": "Quote lists ChatGPT Study Mode as one of the Learning modes."
   },
   {
    "id": 3,
-   "source": "Adaptive delegation",
+   "source": "Claude Code Explanatory",
    "relation": "part_of",
-   "target": "Skill loss",
-   "verdict": "wrong_type",
-   "reason": "Quote says adaptive delegation compounds skill loss, not that it is part of it."
+   "target": "Learning modes",
+   "verdict": "supported",
+   "reason": "Quote lists Claude Code Explanatory as one of the Learning modes."
   }
  ]
 }

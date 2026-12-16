@@ -1946,12 +1946,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "anthropic-one-shot-17-gap": {
-   "name": "Anthropic one-shot 17% gap",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
   "cohen-s-d": {
    "name": "Cohen's d",
    "type": "Metric",
@@ -1973,12 +1967,6 @@
   "no-ai-baseline": {
    "name": "no-AI baseline",
    "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
-  "path-dependence-under-adaptive-ai-delegation": {
-   "name": "Path Dependence under Adaptive AI Delegation",
-   "type": "Paper",
    "aliases": [],
    "status": "auto"
   },
@@ -44770,6 +44758,78 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "single-session-effect": {
+   "name": "Single-session effect",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "latent-skill": {
+   "name": "Latent skill",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "learning-modes": {
+   "name": "Learning modes",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chatgpt-study-mode": {
+   "name": "ChatGPT Study Mode",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-code-explanatory": {
+   "name": "Claude Code Explanatory",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "error-encounter-practice": {
+   "name": "Error-encounter practice",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "longitudinal-evidence": {
+   "name": "Longitudinal evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anthropic-safety-fellows": {
+   "name": "Anthropic Safety Fellows",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-use": {
+   "name": "AI use",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "skill-formation": {
+   "name": "skill formation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "skill-quiz": {
+   "name": "skill quiz",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "one-hour-snapshot": {
+   "name": "one-hour snapshot",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -66515,6 +66575,56 @@
    "string": 0.718,
    "cosine": 0.871,
    "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Learning modes",
+   "b": "Reasoning models",
+   "b_id": "reasoning-models",
+   "string": 0.786,
+   "cosine": 0.662,
+   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Claude Code Explanatory",
+   "b": "Claude Code Lean",
+   "b_id": "claude-code-lean",
+   "string": 0.769,
+   "cosine": 0.798,
+   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Error-encounter practice",
+   "b": "error-encounter loop",
+   "b_id": "error-encounter-loop",
+   "string": 0.773,
+   "cosine": 0.871,
+   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "skill formation",
+   "b": "misinformation",
+   "b_id": "misinformation",
+   "string": 0.759,
+   "cosine": 0.631,
+   "note": "notes-on-how-ai-impacts-skill-formation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "skill quiz",
+   "b": "quiz",
+   "b_id": "quiz",
+   "string": 0.571,
+   "cosine": 0.864,
+   "note": "notes-on-how-ai-impacts-skill-formation",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,148 @@
+{
+ "note": "notes-on-how-ai-impacts-skill-formation",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "478c3637cca3e080",
+ "extracted_at": "2026-12-16T04:19:29-05:00",
+ "prompt_tokens": 1695,
+ "completion_tokens": 4904,
+ "reasoning_tokens": 3834,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 224.2,
+ "completion_tokens_all": 4904,
+ "entities": [
+  {
+   "name": "Anthropic Safety Fellows",
+   "type": "Organization",
+   "quote": "Anthropic Safety Fellows randomized experiment with 52 developers learning a new Python library (Trio)"
+  },
+  {
+   "name": "Trio",
+   "type": "Tool",
+   "quote": "learning a new Python library (Trio)"
+  },
+  {
+   "name": "AI use",
+   "type": "Concept",
+   "quote": "AI use lowered the quiz score by 17%"
+  },
+  {
+   "name": "skill formation",
+   "type": "Concept",
+   "quote": "AI assistance improves productivity or impairs skill formation"
+  },
+  {
+   "name": "skill quiz",
+   "type": "Metric",
+   "quote": "The AI treatment group scored significantly lower on the skill quiz"
+  },
+  {
+   "name": "Cohen's d",
+   "type": "Metric",
+   "quote": "Cohen's d=0.738, p=0.010"
+  },
+  {
+   "name": "Learning modes",
+   "type": "Concept",
+   "quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions"
+  },
+  {
+   "name": "ChatGPT Study Mode",
+   "type": "Tool",
+   "quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions"
+  },
+  {
+   "name": "Claude Code Explanatory",
+   "type": "Tool",
+   "quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions"
+  },
+  {
+   "name": "AI Delegation",
+   "type": "Concept",
+   "quote": "Low-scoring patterns (AI Delegation, Progressive AI Reliance, Iterative AI Debugging; 24%-39% quiz)"
+  },
+  {
+   "name": "Conceptual Inquiry",
+   "type": "Concept",
+   "quote": "high-scoring patterns (Conceptual Inquiry, Hybrid Code-Explanation, Generation-Then-Comprehension; 65%-86% quiz)"
+  },
+  {
+   "name": "one-hour snapshot",
+   "type": "Concept",
+   "quote": "The study is a one-hour snapshot with no longitudinal follow-up"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI use",
+   "relation": "measured_by",
+   "target": "Cohen's d",
+   "quote": "AI use lowered the quiz score by 17% (Cohen's d=0.738, p=0.010",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Cohen's d as the effect statistic for AI use."
+  },
+  {
+   "source": "skill formation",
+   "relation": "measured_by",
+   "target": "skill quiz",
+   "quote": "AI assistance reduces skill formation on a new library. The AI treatment group scored significantly lower on the skill quiz",
+   "verifier": "supported",
+   "verifier_reason": "Skill formation is assessed via scores on the skill quiz."
+  },
+  {
+   "source": "ChatGPT Study Mode",
+   "relation": "part_of",
+   "target": "Learning modes",
+   "quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions",
+   "verifier": "supported",
+   "verifier_reason": "ChatGPT Study Mode is listed as a Learning mode."
+  },
+  {
+   "source": "Claude Code Explanatory",
+   "relation": "part_of",
+   "target": "Learning modes",
+   "quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions",
+   "verifier": "supported",
+   "verifier_reason": "Claude Code Explanatory is listed as a Learning mode."
+  },
+  {
+   "source": "AI Delegation",
+   "relation": "contrasts_with",
+   "target": "Conceptual Inquiry",
+   "quote": "Low-scoring patterns (AI Delegation, Progressive AI Reliance, Iterative AI Debugging; 24%-39% quiz) involve heavy AI reliance and fewer errors; high-scoring patterns (Conceptual Inquiry, Hybrid Code-Explanation, Generation-Then-Comprehension; 65%-86% quiz) involve more cognitive effort and independent thinking",
+   "verifier": "supported",
+   "verifier_reason": "Low-scoring AI Delegation is set against high-scoring Conceptual Inquiry."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "AI use",
+    "relation": "measured_by",
+    "target": "skill quiz",
+    "quote": "AI use lowered the quiz score by 17%"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Anthropic Safety Fellows",
+   "relation": "uses",
+   "target": "Trio",
+   "quote": "Anthropic Safety Fellows randomized experiment with 52 developers learning a new Python library (Trio)",
+   "verifier": "co_mention",
+   "verifier_reason": "Trio is the library developers learn, not something Anthropic Safety Fellows uses."
+  }
+ ]
+}

@@ -4736,56 +4736,83 @@
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
   "kind": "evergreen",
-  "surface": "Anthropic one-shot 17% gap",
+  "surface": "Single-session effect",
   "type": "Concept",
-  "quote": "The Anthropic one-shot 17% gap (50% vs 67%, Cohen's d=0.738) is the visible first step of that loop",
-  "id": "anthropic-one-shot-17-gap",
-  "how": "alias"
+  "quote": "Adaptive delegation compounds skill loss past the single-session effect",
+  "id": "single-session-effect",
+  "how": "new"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
   "kind": "evergreen",
-  "surface": "Cohen's d",
-  "type": "Metric",
-  "quote": "The Anthropic one-shot 17% gap (50% vs 67%, Cohen's d=0.738) is the visible first step of that loop",
-  "id": "cohen-s-d",
-  "how": "alias"
- },
- {
-  "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
-  "kind": "evergreen",
-  "surface": "Fixed delegation",
+  "surface": "Latent skill",
   "type": "Concept",
-  "quote": "Fixed delegation yields a one-dimensional learning-decay process with a single stable equilibrium",
-  "id": "fixed-delegation",
+  "quote": "The mechanism couples latent skill to delegation.",
+  "id": "latent-skill",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+  "kind": "evergreen",
+  "surface": "Conceptual inquiry",
+  "type": "Method",
+  "quote": "The high-scoring patterns (conceptual inquiry, hybrid code-explanation, generation-then-comprehension) averaged 65% or higher",
+  "id": "conceptual-inquiry",
   "how": "alias"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
   "kind": "evergreen",
-  "surface": "AI assistance",
+  "surface": "AI delegation",
+  "type": "Method",
+  "quote": "the low-scoring patterns (AI delegation, progressive reliance, iterative debugging) averaged under 40%",
+  "id": "ai-delegation",
+  "how": "alias"
+ },
+ {
+  "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+  "kind": "evergreen",
+  "surface": "Learning modes",
   "type": "Concept",
-  "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline",
-  "id": "ai-assistance",
-  "how": "alias"
+  "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
+  "id": "learning-modes",
+  "how": "new"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
   "kind": "evergreen",
-  "surface": "no-AI baseline",
+  "surface": "ChatGPT Study Mode",
+  "type": "Tool",
+  "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
+  "id": "chatgpt-study-mode",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+  "kind": "evergreen",
+  "surface": "Claude Code Explanatory",
+  "type": "Tool",
+  "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
+  "id": "claude-code-explanatory",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+  "kind": "evergreen",
+  "surface": "Error-encounter practice",
+  "type": "Method",
+  "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
+  "id": "error-encounter-practice",
+  "how": "new"
+ },
+ {
+  "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+  "kind": "evergreen",
+  "surface": "Longitudinal evidence",
   "type": "Concept",
-  "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline",
-  "id": "no-ai-baseline",
-  "how": "alias"
- },
- {
-  "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
-  "kind": "evergreen",
-  "surface": "Path Dependence under Adaptive AI Delegation",
-  "type": "Paper",
-  "quote": "Path Dependence under Adaptive AI Delegation | Oscholar",
-  "id": "path-dependence-under-adaptive-ai-delegation",
-  "how": "alias"
+  "quote": "treat any long-horizon skill-loss claim as open until longitudinal evidence exists",
+  "id": "longitudinal-evidence",
+  "how": "new"
  },
  {
   "note": "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
@@ -15693,7 +15720,7 @@
   "type": "Method",
   "quote": "Diversity sampling turns the production trace pool into a usable evaluation corpus when the downstream job is breadth",
   "id": "diversity-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
@@ -15711,7 +15738,7 @@
   "type": "Method",
   "quote": "The mechanism is a MinHash sketch",
   "id": "minhash-sketch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
@@ -15720,7 +15747,7 @@
   "type": "Method",
   "quote": "Farthest-first traversal over the signatures selects a subset that covers as much of the input space as possible",
   "id": "farthest-first-traversal",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
@@ -15738,7 +15765,7 @@
   "type": "Metric",
   "quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
   "id": "lexical-diversity",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
@@ -15747,7 +15774,7 @@
   "type": "Metric",
   "quote": "diversity sampling produced higher lexical diversity and larger vocabulary than uniform random",
   "id": "vocabulary",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
@@ -36807,7 +36834,7 @@
   "type": "Tool",
   "quote": "Microsoft Foundry's observability team",
   "id": "microsoft-foundry",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
@@ -36816,7 +36843,7 @@
   "type": "Concept",
   "quote": "The unit of analysis for agents is the multi-turn session, not the single response",
   "id": "multi-turn-session",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
@@ -36852,7 +36879,7 @@
   "type": "Method",
   "quote": "a user-simulator scoring rubric (USR-8)",
   "id": "usr-8",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
@@ -36870,7 +36897,7 @@
   "type": "Method",
   "quote": "Diversity sampling beats uniform random for evaluation corpora",
   "id": "uniform-random",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
@@ -36888,7 +36915,7 @@
   "type": "Concept",
   "quote": "Standardized open-source benchmarks (GPQA Diamond, BIG-Bench Hard, MuSR, TruthfulQA, BBEH, AIME 2025) run against your own deployment",
   "id": "standardized-open-source-benchmarks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
@@ -36906,7 +36933,7 @@
   "type": "Dataset",
   "quote": "GPQA Diamond or MuSR as good defaults",
   "id": "musr",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
@@ -36915,7 +36942,7 @@
   "type": "Method",
   "quote": "The auto-generated rubric evaluator takes the agent definition and examples",
   "id": "auto-generated-rubric-evaluator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-bench-benchmarking-ai-agents-for-the-real-world",
@@ -52522,6 +52549,114 @@
   "quote": "Generation-then-comprehension (n=2), hybrid code-explanation (n=3), and conceptual inquiry (n=7) use AI for generation plus explanations or conceptual questions, and showed average quiz scores of 65% or higher",
   "id": "conceptual-inquiry",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "Anthropic Safety Fellows",
+  "type": "Organization",
+  "quote": "Anthropic Safety Fellows randomized experiment with 52 developers learning a new Python library (Trio)",
+  "id": "anthropic-safety-fellows",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "Trio",
+  "type": "Tool",
+  "quote": "learning a new Python library (Trio)",
+  "id": "trio",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "AI use",
+  "type": "Concept",
+  "quote": "AI use lowered the quiz score by 17%",
+  "id": "ai-use",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "skill formation",
+  "type": "Concept",
+  "quote": "AI assistance improves productivity or impairs skill formation",
+  "id": "skill-formation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "skill quiz",
+  "type": "Metric",
+  "quote": "The AI treatment group scored significantly lower on the skill quiz",
+  "id": "skill-quiz",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "Cohen's d",
+  "type": "Metric",
+  "quote": "Cohen's d=0.738, p=0.010",
+  "id": "cohen-s-d",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "Learning modes",
+  "type": "Concept",
+  "quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions",
+  "id": "learning-modes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "ChatGPT Study Mode",
+  "type": "Tool",
+  "quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions",
+  "id": "chatgpt-study-mode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "Claude Code Explanatory",
+  "type": "Tool",
+  "quote": "Learning modes in assistants (ChatGPT Study Mode, Claude Code Explanatory) are suggested as interventions",
+  "id": "claude-code-explanatory",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "AI Delegation",
+  "type": "Concept",
+  "quote": "Low-scoring patterns (AI Delegation, Progressive AI Reliance, Iterative AI Debugging; 24%-39% quiz)",
+  "id": "ai-delegation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "Conceptual Inquiry",
+  "type": "Concept",
+  "quote": "high-scoring patterns (Conceptual Inquiry, Hybrid Code-Explanation, Generation-Then-Comprehension; 65%-86% quiz)",
+  "id": "conceptual-inquiry",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-how-ai-impacts-skill-formation",
+  "kind": "source-note",
+  "surface": "one-hour snapshot",
+  "type": "Concept",
+  "quote": "The study is a one-hour snapshot with no longitudinal follow-up",
+  "id": "one-hour-snapshot",
+  "how": "new"
  },
  {
   "note": "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",

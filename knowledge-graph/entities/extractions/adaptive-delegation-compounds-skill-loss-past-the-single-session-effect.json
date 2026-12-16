@@ -4,15 +4,15 @@
  "prompt_version": "e3",
  "model": "inkling-2-mini",
  "mode": "whole",
- "note_sha": "f299e9b30419b75f",
- "extracted_at": "2026-12-04T10:29:26-05:00",
- "prompt_tokens": 1456,
- "completion_tokens": 2021,
- "reasoning_tokens": 1312,
+ "note_sha": "70bcd1570bc34967",
+ "extracted_at": "2026-12-16T04:18:43-05:00",
+ "prompt_tokens": 1447,
+ "completion_tokens": 3563,
+ "reasoning_tokens": 2606,
  "finish_reason": "stop",
  "attempts": 1,
- "seconds": 35.2,
- "completion_tokens_all": 2021,
+ "seconds": 178.2,
+ "completion_tokens_all": 3563,
  "entities": [
   {
    "name": "Adaptive delegation",
@@ -25,77 +25,103 @@
    "quote": "Adaptive delegation compounds skill loss past the single-session effect"
   },
   {
-   "name": "Anthropic one-shot 17% gap",
+   "name": "Single-session effect",
    "type": "Concept",
-   "quote": "The Anthropic one-shot 17% gap (50% vs 67%, Cohen's d=0.738) is the visible first step of that loop"
+   "quote": "Adaptive delegation compounds skill loss past the single-session effect"
   },
   {
-   "name": "Cohen's d",
-   "type": "Metric",
-   "quote": "The Anthropic one-shot 17% gap (50% vs 67%, Cohen's d=0.738) is the visible first step of that loop"
-  },
-  {
-   "name": "Fixed delegation",
+   "name": "Latent skill",
    "type": "Concept",
-   "quote": "Fixed delegation yields a one-dimensional learning-decay process with a single stable equilibrium"
+   "quote": "The mechanism couples latent skill to delegation."
   },
   {
-   "name": "AI assistance",
+   "name": "Conceptual inquiry",
+   "type": "Method",
+   "quote": "The high-scoring patterns (conceptual inquiry, hybrid code-explanation, generation-then-comprehension) averaged 65% or higher"
+  },
+  {
+   "name": "AI delegation",
+   "type": "Method",
+   "quote": "the low-scoring patterns (AI delegation, progressive reliance, iterative debugging) averaged under 40%"
+  },
+  {
+   "name": "Learning modes",
    "type": "Concept",
-   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline"
+   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there"
   },
   {
-   "name": "no-AI baseline",
+   "name": "ChatGPT Study Mode",
+   "type": "Tool",
+   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there"
+  },
+  {
+   "name": "Claude Code Explanatory",
+   "type": "Tool",
+   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there"
+  },
+  {
+   "name": "Error-encounter practice",
+   "type": "Method",
+   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there"
+  },
+  {
+   "name": "Longitudinal evidence",
    "type": "Concept",
-   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline"
-  },
-  {
-   "name": "Path Dependence under Adaptive AI Delegation",
-   "type": "Paper",
-   "quote": "Path Dependence under Adaptive AI Delegation | Oscholar"
+   "quote": "treat any long-horizon skill-loss claim as open until longitudinal evidence exists"
   }
  ],
  "relations": [
   {
-   "source": "Adaptive delegation",
+   "source": "Conceptual inquiry",
    "relation": "contrasts_with",
-   "target": "Fixed delegation",
-   "quote": "Fixed delegation yields a one-dimensional learning-decay process with a single stable equilibrium. Adaptive delegation yields two attracting equilibria",
+   "target": "AI delegation",
+   "quote": "The high-scoring patterns (conceptual inquiry, hybrid code-explanation, generation-then-comprehension) averaged 65% or higher and stayed cognitively engaged; the low-scoring patterns (AI delegation, progressive reliance, iterative debugging) averaged under 40%.",
    "verifier": "supported",
-   "verifier_reason": "Quote sets fixed and adaptive delegation against each other."
+   "verifier_reason": "Quote sets conceptual inquiry and AI delegation against each other as high- vs low-scoring patterns."
   },
   {
-   "source": "Anthropic one-shot 17% gap",
-   "relation": "measured_by",
-   "target": "Cohen's d",
-   "quote": "The Anthropic one-shot 17% gap (50% vs 67%, Cohen's d=0.738) is the visible first step of that loop",
+   "source": "ChatGPT Study Mode",
+   "relation": "part_of",
+   "target": "Learning modes",
+   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
    "verifier": "supported",
-   "verifier_reason": "Quote reports Cohen's d=0.738 for the Anthropic one-shot gap."
+   "verifier_reason": "Quote lists ChatGPT Study Mode as one of the Learning modes."
   },
   {
-   "source": "AI assistance",
-   "relation": "contrasts_with",
-   "target": "no-AI baseline",
-   "quote": "AI assistance can improve short-run performance while producing worse long-run performance than a no-AI baseline",
+   "source": "Claude Code Explanatory",
+   "relation": "part_of",
+   "target": "Learning modes",
+   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
    "verifier": "supported",
-   "verifier_reason": "Quote contrasts AI assistance with the no-AI baseline."
+   "verifier_reason": "Quote lists Claude Code Explanatory as one of the Learning modes."
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Skill loss",
+    "relation": "depends_on",
+    "target": "Longitudinal evidence",
+    "quote": "treat any long-horizon skill-loss claim as open until longitudinal evidence exists"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
  "direction_flipped": [],
  "retyped": [],
  "raw_counts": {
-  "entities": 8,
-  "relations": 4
+  "entities": 11,
+  "relations": 5
  },
  "rejected_by_verifier": [
   {
    "source": "Adaptive delegation",
-   "relation": "part_of",
-   "target": "Skill loss",
+   "relation": "improves_on",
+   "target": "Single-session effect",
    "quote": "Adaptive delegation compounds skill loss past the single-session effect",
-   "verifier": "wrong_type",
-   "verifier_reason": "Quote says adaptive delegation compounds skill loss, not that it is part of it."
+   "verifier": "co_mention",
+   "verifier_reason": "Quote compares effects but says adaptive delegation compounds skill loss, not improves."
   }
  ]
 }

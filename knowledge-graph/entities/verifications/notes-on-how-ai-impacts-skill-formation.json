@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-how-ai-impacts-skill-formation",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1118,
+ "completion_tokens": 1205,
+ "reasoning_tokens": 965,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 32.1,
+ "completion_tokens_all": 1205,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI use",
+   "relation": "measured_by",
+   "target": "Cohen's d",
+   "verdict": "supported",
+   "reason": "Quote reports Cohen's d as the effect statistic for AI use."
+  },
+  {
+   "id": 1,
+   "source": "skill formation",
+   "relation": "measured_by",
+   "target": "skill quiz",
+   "verdict": "supported",
+   "reason": "Skill formation is assessed via scores on the skill quiz."
+  },
+  {
+   "id": 2,
+   "source": "ChatGPT Study Mode",
+   "relation": "part_of",
+   "target": "Learning modes",
+   "verdict": "supported",
+   "reason": "ChatGPT Study Mode is listed as a Learning mode."
+  },
+  {
+   "id": 3,
+   "source": "Claude Code Explanatory",
+   "relation": "part_of",
+   "target": "Learning modes",
+   "verdict": "supported",
+   "reason": "Claude Code Explanatory is listed as a Learning mode."
+  },
+  {
+   "id": 4,
+   "source": "AI Delegation",
+   "relation": "contrasts_with",
+   "target": "Conceptual Inquiry",
+   "verdict": "supported",
+   "reason": "Low-scoring AI Delegation is set against high-scoring Conceptual Inquiry."
+  },
+  {
+   "id": 5,
+   "source": "Anthropic Safety Fellows",
+   "relation": "uses",
+   "target": "Trio",
+   "verdict": "co_mention",
+   "reason": "Trio is the library developers learn, not something Anthropic Safety Fellows uses."
+  }
+ ]
+}
