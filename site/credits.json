@@ -1385,6 +1385,13 @@
   "publication": "GitHub",
   "date": "2026-03-28"
  },
+ "github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag": {
+  "title": "GitHub - aton-of-data/retrieval-eval: Every re-chunk quietly invalidates part of your RAG test suite. retrieval-eval tells you which labels are still true, and repairs the ones it can.",
+  "url": "https://github.com/aton-of-data/retrieval-eval",
+  "authors": "",
+  "publication": "GitHub",
+  "date": "2026-09-24"
+ },
  "github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a": {
   "title": "GitHub - bradduy/wiki-knowledge-compiler: Wiki Knowledge Compiler: Turn your documents into a personal LLM knowledge base",
   "url": "https://github.com/bradduy/wiki-knowledge-compiler",
