@@ -3359,6 +3359,13 @@
   "publication": "developers.openai.com",
   "date": ""
  },
+ "tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but": {
+  "title": "Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One — and How Codex CLI’s Filtering Stack Closes the Gap",
+  "url": "https://codex.danielvaughan.com/2026/07/04/tool-selection-failures-llm-agents-readout-bottleneck-codex-cli-minimal-tool-filtering-enabled-tools/",
+  "authors": "Daniel Vaughan",
+  "publication": "Codex Knowledge Base",
+  "date": "2026-07-04"
+ },
  "toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering": {
   "title": "ToolScope: Enhancing LLM Agent Tool Use through Tool Merging and Context-Aware Filtering",
   "url": "https://arxiv.org/html/2510.20036",
