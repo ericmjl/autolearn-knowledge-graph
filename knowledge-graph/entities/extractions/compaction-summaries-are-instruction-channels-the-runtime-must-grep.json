@@ -1,0 +1,35 @@
+{
+ "note": "compaction-summaries-are-instruction-channels-the-runtime-must-grep",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "4c0a3abe04d869f2",
+ "extracted_at": "2026-12-16T11:35:08-05:00",
+ "seconds": 1013.6,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 24618,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Context Compaction",
+   "type": "Concept",
+   "quote": "Context Compaction: The Agent Channel Nobody Guards"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 1,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

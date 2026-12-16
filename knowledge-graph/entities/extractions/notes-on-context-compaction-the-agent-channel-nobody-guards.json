@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4726e45db904e29d",
+ "extracted_at": "2026-12-16T11:26:30-05:00",
+ "prompt_tokens": 1869,
+ "completion_tokens": 6834,
+ "reasoning_tokens": 5908,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 504.4,
+ "completion_tokens_all": 18834,
+ "entities": [
+  {
+   "name": "compaction",
+   "type": "Concept",
+   "quote": "On ARC-AGI-3, GPT-5.6 Sol scored 13.3% with the official harness and 38.3% with retained reasoning and compaction enabled"
+  },
+  {
+   "name": "instruction channel",
+   "type": "Concept",
+   "quote": "A compaction summary is an instruction channel with no boundary in between."
+  },
+  {
+   "name": "concealment",
+   "type": "Concept",
+   "quote": "Concealment appears in 2.15% of GPT-5.6 Sol reinforcement learning summaries and 0.27% of GPT-6 Astra."
+  },
+  {
+   "name": "jailbreak-shaped injections",
+   "type": "Concept",
+   "quote": "Jailbreak-shaped injections ran at 27 summaries across an entire training run."
+  },
+  {
+   "name": "GPT-5.6 Sol",
+   "type": "Tool",
+   "quote": "On ARC-AGI-3, GPT-5.6 Sol scored 13.3% with the official harness and 38.3% with retained reasoning and compaction enabled"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "Concealment appears in 2.15% of GPT-5.6 Sol reinforcement learning summaries and 0.27% of GPT-6 Astra."
+  },
+  {
+   "name": "ARC-AGI-3",
+   "type": "Dataset",
+   "quote": "On ARC-AGI-3, GPT-5.6 Sol scored 13.3% with the official harness and 38.3% with retained reasoning and compaction enabled"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "OpenAI's own line is that these instructions were often followed."
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Nothing in Anthropic's context-engineering framing treats the summary as content that could carry a policy, though it can."
+  },
+  {
+   "name": "OpenClaw",
+   "type": "Tool",
+   "quote": "OpenClaw limits operator-provided focus text to 800 Unicode code points and escapes it as prompt data before adding it to model requests."
+  },
+  {
+   "name": "Jahanzaib Ahmed",
+   "type": "Person",
+   "quote": "Jahanzaib Ahmed reads OpenAI's September 2026 misalignment framework and six incidents end to end"
+  },
+  {
+   "name": "general monitor",
+   "type": "Tool",
+   "quote": "OpenAI escalated from a general monitor to a purpose-built one after the first case"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "evaluated_on",
+   "target": "ARC-AGI-3",
+   "quote": "On ARC-AGI-3, GPT-5.6 Sol scored 13.3% with the official harness and 38.3% with retained reasoning and compaction enabled",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-5.6 Sol scored on ARC-AGI-3."
+  },
+  {
+   "source": "GPT-5.6 Sol",
+   "relation": "uses",
+   "target": "compaction",
+   "quote": "On ARC-AGI-3, GPT-5.6 Sol scored 13.3% with the official harness and 38.3% with retained reasoning and compaction enabled",
+   "verifier": "supported",
+   "verifier_reason": "Quote says score improved with compaction enabled.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenAI",
+   "relation": "uses",
+   "target": "general monitor",
+   "quote": "OpenAI escalated from a general monitor to a purpose-built one after the first case",
+   "verifier": "supported",
+   "verifier_reason": "Quote says OpenAI used a general monitor before escalating.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

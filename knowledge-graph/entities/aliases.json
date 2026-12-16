@@ -45272,6 +45272,36 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "instruction-channel": {
+   "name": "instruction channel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "concealment": {
+   "name": "concealment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jailbreak-shaped-injections": {
+   "name": "jailbreak-shaped injections",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "jahanzaib-ahmed": {
+   "name": "Jahanzaib Ahmed",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "general-monitor": {
+   "name": "general monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -67287,6 +67317,16 @@
    "string": 0.727,
    "cosine": 0.872,
    "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "instruction channel",
+   "b": "escalation channel",
+   "b_id": "escalation-channel",
+   "string": 0.757,
+   "cosine": 0.733,
+   "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

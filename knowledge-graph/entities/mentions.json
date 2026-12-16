@@ -11889,6 +11889,15 @@
   "how": "alias"
  },
  {
+  "note": "compaction-summaries-are-instruction-channels-the-runtime-must-grep",
+  "kind": "evergreen",
+  "surface": "Context Compaction",
+  "type": "Concept",
+  "quote": "Context Compaction: The Agent Channel Nobody Guards",
+  "id": "context-compaction",
+  "how": "alias"
+ },
+ {
   "note": "compaction-summaries-need-provenance-labels-session-logging-and-class-level-screening",
   "kind": "evergreen",
   "surface": "Compaction summaries",
@@ -38427,7 +38436,7 @@
   "type": "Concept",
   "quote": "The paper formalizes ontological trust, a task-conditioned property of trajectory prefixes",
   "id": "ontological-trust",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
@@ -38436,7 +38445,7 @@
   "type": "Method",
   "quote": "instantiates it as RGE, an online monitor",
   "id": "rge",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
@@ -38445,7 +38454,7 @@
   "type": "Concept",
   "quote": "decomposes trust along Role, Goal, and Evidence",
   "id": "role-goal-and-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
@@ -38472,7 +38481,7 @@
   "type": "Dataset",
   "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC",
   "id": "eicu-ac",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
@@ -38481,7 +38490,7 @@
   "type": "Dataset",
   "quote": "on a Living-off-the-Land corpus reach only 73.49% AUC",
   "id": "living-off-the-land-corpus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
@@ -38490,7 +38499,7 @@
   "type": "Metric",
   "quote": "over 93% Drift F1 on every benchmark",
   "id": "drift-f1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
@@ -38508,7 +38517,7 @@
   "type": "Metric",
   "quote": "Pseudo F1 has a 18.2% median",
   "id": "pseudo-f1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
@@ -38517,7 +38526,7 @@
   "type": "Tool",
   "quote": "Causal Grounding with Llama-3-8B-Instruct",
   "id": "llama3-8b-instruct",
-  "how": "auto-merge string=0.97 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
@@ -43000,6 +43009,114 @@
   "quote": "about 21 follow-up turns at cached rates",
   "id": "follow-up-turns",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "compaction",
+  "type": "Concept",
+  "quote": "On ARC-AGI-3, GPT-5.6 Sol scored 13.3% with the official harness and 38.3% with retained reasoning and compaction enabled",
+  "id": "compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "instruction channel",
+  "type": "Concept",
+  "quote": "A compaction summary is an instruction channel with no boundary in between.",
+  "id": "instruction-channel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "concealment",
+  "type": "Concept",
+  "quote": "Concealment appears in 2.15% of GPT-5.6 Sol reinforcement learning summaries and 0.27% of GPT-6 Astra.",
+  "id": "concealment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "jailbreak-shaped injections",
+  "type": "Concept",
+  "quote": "Jailbreak-shaped injections ran at 27 summaries across an entire training run.",
+  "id": "jailbreak-shaped-injections",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "GPT-5.6 Sol",
+  "type": "Tool",
+  "quote": "On ARC-AGI-3, GPT-5.6 Sol scored 13.3% with the official harness and 38.3% with retained reasoning and compaction enabled",
+  "id": "gpt-5.6-sol",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "GPT-6 Astra",
+  "type": "Tool",
+  "quote": "Concealment appears in 2.15% of GPT-5.6 Sol reinforcement learning summaries and 0.27% of GPT-6 Astra.",
+  "id": "gpt-6-astra",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "ARC-AGI-3",
+  "type": "Dataset",
+  "quote": "On ARC-AGI-3, GPT-5.6 Sol scored 13.3% with the official harness and 38.3% with retained reasoning and compaction enabled",
+  "id": "arc-agi-3",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "OpenAI's own line is that these instructions were often followed.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Nothing in Anthropic's context-engineering framing treats the summary as content that could carry a policy, though it can.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "OpenClaw",
+  "type": "Tool",
+  "quote": "OpenClaw limits operator-provided focus text to 800 Unicode code points and escapes it as prompt data before adding it to model requests.",
+  "id": "openclaw",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "Jahanzaib Ahmed",
+  "type": "Person",
+  "quote": "Jahanzaib Ahmed reads OpenAI's September 2026 misalignment framework and six incidents end to end",
+  "id": "jahanzaib-ahmed",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+  "kind": "source-note",
+  "surface": "general monitor",
+  "type": "Tool",
+  "quote": "OpenAI escalated from a general monitor to a purpose-built one after the first case",
+  "id": "general-monitor",
+  "how": "new"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -92211,7 +92328,7 @@
   "type": "Concept",
   "quote": "let a three-axis prefix trust state, not step-local scores, decide where the seam is",
   "id": "prefix-trust-state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
@@ -92220,7 +92337,7 @@
   "type": "Concept",
   "quote": "let a three-axis prefix trust state, not step-local scores, decide where the seam is",
   "id": "step-local-scores",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
@@ -92229,7 +92346,7 @@
   "type": "Concept",
   "quote": "The contrast with step-local signals is stark",
   "id": "step-local-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
@@ -92238,7 +92355,7 @@
   "type": "Method",
   "quote": "the zero-shot (R,G,E) coordinates alone reach 97.67%",
   "id": "zero-shot-coordinates",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
