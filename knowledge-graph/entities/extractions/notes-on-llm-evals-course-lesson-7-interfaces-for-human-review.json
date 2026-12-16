@@ -1,0 +1,116 @@
+{
+ "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "9c1dc6382a0cd523",
+ "extracted_at": "2026-12-16T01:17:22-05:00",
+ "prompt_tokens": 1575,
+ "completion_tokens": 4418,
+ "reasoning_tokens": 3706,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 245.1,
+ "completion_tokens_all": 4418,
+ "entities": [
+  {
+   "name": "Custom interfaces",
+   "type": "Method",
+   "quote": "Custom interfaces give roughly 10x review throughput over spreadsheets."
+  },
+  {
+   "name": "spreadsheets",
+   "type": "Tool",
+   "quote": "Custom interfaces give roughly 10x review throughput over spreadsheets."
+  },
+  {
+   "name": "Strategic sampling",
+   "type": "Method",
+   "quote": "Strategic sampling blends random, uncertainty, and failure-driven queues."
+  },
+  {
+   "name": "Uncertainty sampling",
+   "type": "Method",
+   "quote": "Uncertainty sampling surfaces edge cases automatically."
+  },
+  {
+   "name": "Batch-labeling",
+   "type": "Method",
+   "quote": "Batch-labeling similar traces comes after pattern understanding."
+  },
+  {
+   "name": "pattern understanding",
+   "type": "Concept",
+   "quote": "Batch-labeling similar traces comes after pattern understanding."
+  },
+  {
+   "name": "Context ribbons",
+   "type": "Method",
+   "quote": "Context ribbons carry pipeline version, user segment, and previous judge verdicts."
+  },
+  {
+   "name": "pipeline version",
+   "type": "Concept",
+   "quote": "Context ribbons carry pipeline version, user segment, and previous judge verdicts."
+  },
+  {
+   "name": "LLM-as-judge assistance",
+   "type": "Method",
+   "quote": "LLM-as-judge assistance is judicious and human-verified."
+  },
+  {
+   "name": "Human review bandwidth",
+   "type": "Concept",
+   "quote": "Human review bandwidth is limited to about 100 traces per week."
+  },
+  {
+   "name": "traces per week",
+   "type": "Metric",
+   "quote": "Human review bandwidth is limited to about 100 traces per week."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Custom interfaces",
+   "relation": "improves_on",
+   "target": "spreadsheets",
+   "quote": "Custom interfaces give roughly 10x review throughput over spreadsheets.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states custom interfaces give ~10x throughput over spreadsheets, i.e., do better."
+  },
+  {
+   "source": "Batch-labeling",
+   "relation": "depends_on",
+   "target": "pattern understanding",
+   "quote": "Batch-labeling similar traces comes after pattern understanding.",
+   "verifier": "supported",
+   "verifier_reason": "\"Comes after pattern understanding\" implies batch-labeling follows/depends on it."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Human review bandwidth",
+   "relation": "measured_by",
+   "target": "traces per week",
+   "quote": "Human review bandwidth is limited to about 100 traces per week.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote gives a limit in traces per week; not a benchmark/dataset measurement."
+  },
+  {
+   "source": "Context ribbons",
+   "relation": "uses",
+   "target": "pipeline version",
+   "quote": "Context ribbons carry pipeline version, user segment, and previous judge verdicts.",
+   "verifier": "co_mention",
+   "verifier_reason": "Pipeline version is content the ribbons carry, not a tool/system used."
+  }
+ ]
+}

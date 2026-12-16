@@ -1,0 +1,30 @@
+{
+ "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 885,
+ "completion_tokens": 525,
+ "reasoning_tokens": 427,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.5,
+ "completion_tokens_all": 525,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "human review",
+   "relation": "uses",
+   "target": "blended queue",
+   "verdict": "wrong_type",
+   "reason": "Quote ties human review to a blended queue as a condition for working, not active use."
+  },
+  {
+   "id": 1,
+   "source": "automated judge",
+   "relation": "depends_on",
+   "target": "human-reviewed case",
+   "verdict": "supported",
+   "reason": "Automated judge is accepted only after human-reviewed cases are field-verified."
+  }
+ ]
+}

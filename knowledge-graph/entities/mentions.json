@@ -6567,7 +6567,7 @@
   "type": "Concept",
   "quote": "Amortized synthesis compaction pays off only when one corpus is queried many times",
   "id": "amortized-synthesis-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
@@ -6576,7 +6576,7 @@
   "type": "Concept",
   "quote": "while per-context methods re-optimize at every invocation",
   "id": "per-context-methods",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
@@ -6594,7 +6594,7 @@
   "type": "Tool",
   "quote": "the compactor is a small per-layer Perceiver trained once against the frozen base model",
   "id": "perceiver",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
@@ -6603,7 +6603,7 @@
   "type": "Dataset",
   "quote": "On matched RULER training, Still beats KV-Distill",
   "id": "ruler",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
@@ -6612,7 +6612,7 @@
   "type": "Method",
   "quote": "Still beats KV-Distill, the amortized selection neighbor, by 8 to 22 points in 16 of 18 cells",
   "id": "kv-distill",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
@@ -6621,7 +6621,7 @@
   "type": "Dataset",
   "quote": "multi_lexsum scored by a GPT-4o judge recovers 74 to 95% of the full-context gain",
   "id": "multi_lexsum",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
@@ -6639,7 +6639,7 @@
   "type": "Dataset",
   "quote": "on held-out GovReport/QMSum at the same 16k context and K=1024 budget Still wins",
   "id": "govreport-qmsum",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
@@ -6648,7 +6648,7 @@
   "type": "Dataset",
   "quote": "Still wins 300 of 500 pairwise LongBench v1 comparisons",
   "id": "longbench-v1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
@@ -6666,7 +6666,7 @@
   "type": "Metric",
   "quote": "reaches 40.7% compact accuracy",
   "id": "compact-accuracy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
@@ -60858,6 +60858,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "Custom interfaces",
+  "type": "Method",
+  "quote": "Custom interfaces give roughly 10x review throughput over spreadsheets.",
+  "id": "custom-interfaces",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "spreadsheets",
+  "type": "Tool",
+  "quote": "Custom interfaces give roughly 10x review throughput over spreadsheets.",
+  "id": "spreadsheets",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "Strategic sampling",
+  "type": "Method",
+  "quote": "Strategic sampling blends random, uncertainty, and failure-driven queues.",
+  "id": "strategic-sampling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "Uncertainty sampling",
+  "type": "Method",
+  "quote": "Uncertainty sampling surfaces edge cases automatically.",
+  "id": "sampling-uncertainty",
+  "how": "auto-merge string=1.00 cos=0.96"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "Batch-labeling",
+  "type": "Method",
+  "quote": "Batch-labeling similar traces comes after pattern understanding.",
+  "id": "batch-labeling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "pattern understanding",
+  "type": "Concept",
+  "quote": "Batch-labeling similar traces comes after pattern understanding.",
+  "id": "pattern-understanding",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "Context ribbons",
+  "type": "Method",
+  "quote": "Context ribbons carry pipeline version, user segment, and previous judge verdicts.",
+  "id": "context-ribbons",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "pipeline version",
+  "type": "Concept",
+  "quote": "Context ribbons carry pipeline version, user segment, and previous judge verdicts.",
+  "id": "pipeline-version",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "LLM-as-judge assistance",
+  "type": "Method",
+  "quote": "LLM-as-judge assistance is judicious and human-verified.",
+  "id": "llm-as-judge-assistance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "Human review bandwidth",
+  "type": "Concept",
+  "quote": "Human review bandwidth is limited to about 100 traces per week.",
+  "id": "human-review-bandwidth",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+  "kind": "source-note",
+  "surface": "traces per week",
+  "type": "Metric",
+  "quote": "Human review bandwidth is limited to about 100 traces per week.",
+  "id": "traces-per-week",
+  "how": "new"
+ },
+ {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
   "kind": "source-note",
   "surface": "LLM Evaluation Framework",
@@ -75750,7 +75849,7 @@
   "type": "Method",
   "quote": "selection methods (H2O, SnapKV, StreamingLLM) degrade under tight budgets",
   "id": "h2o",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
@@ -101193,6 +101292,96 @@
   "type": "Organization",
   "quote": "researchers from MATS, the ELLIS Institute Tübingen, the Max Planck Institute, and Snyk recovered the hidden reasoning",
   "id": "mats",
+  "how": "alias"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "Strategic sampling",
+  "type": "Method",
+  "quote": "Strategic sampling blends random, uncertainty, and failure queues",
+  "id": "strategic-sampling",
+  "how": "alias"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "random sampling",
+  "type": "Method",
+  "quote": "random sampling keeps the review honest about the average",
+  "id": "random-sampling",
+  "how": "new"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "uncertainty sampling",
+  "type": "Method",
+  "quote": "uncertainty sampling surfaces edge cases automatically instead of waiting for them",
+  "id": "sampling-uncertainty",
+  "how": "alias"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "failure-driven sampling",
+  "type": "Method",
+  "quote": "failure-driven sampling puts high-severity items at the front of the queue",
+  "id": "failure-driven-sampling",
+  "how": "new"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "blended queue",
+  "type": "Concept",
+  "quote": "Human review of judged traces works when a blended queue spends a small weekly budget",
+  "id": "blended-queue",
+  "how": "new"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "human review",
+  "type": "Concept",
+  "quote": "Human review of judged traces works when a blended queue spends a small weekly budget",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "automated judge",
+  "type": "Concept",
+  "quote": "field-verify every human-reviewed case before accepting the automated judge",
+  "id": "automated-judges",
+  "how": "alias"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "human-reviewed case",
+  "type": "Concept",
+  "quote": "field-verify every human-reviewed case before accepting the automated judge",
+  "id": "human-reviewed-case",
+  "how": "new"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "weekly budget",
+  "type": "Concept",
+  "quote": "hold the weekly budget at about 100 traces",
+  "id": "weekly-budget",
+  "how": "new"
+ },
+ {
+  "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+  "kind": "evergreen",
+  "surface": "p95 latency",
+  "type": "Metric",
+  "quote": "per-query tokens, relevance per chunk, p95 latency, trace-level anomalies",
+  "id": "p95-latency",
   "how": "alias"
  },
  {

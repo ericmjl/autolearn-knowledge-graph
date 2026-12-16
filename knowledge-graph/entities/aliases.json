@@ -17838,7 +17838,9 @@
   "automated-judges": {
    "name": "Automated judges",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "automated judge"
+   ],
    "status": "auto"
   },
   "meta-evaluation": {
@@ -30933,7 +30935,10 @@
   "sampling-uncertainty": {
    "name": "Sampling uncertainty",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Uncertainty sampling",
+    "uncertainty sampling"
+   ],
    "status": "auto"
   },
   "grader-and-annotation-uncertainty": {
@@ -44521,6 +44526,96 @@
   "h2o": {
    "name": "H2O",
    "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "custom-interfaces": {
+   "name": "Custom interfaces",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "spreadsheets": {
+   "name": "spreadsheets",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strategic-sampling": {
+   "name": "Strategic sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "batch-labeling": {
+   "name": "Batch-labeling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pattern-understanding": {
+   "name": "pattern understanding",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context-ribbons": {
+   "name": "Context ribbons",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pipeline-version": {
+   "name": "pipeline version",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-as-judge-assistance": {
+   "name": "LLM-as-judge assistance",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-review-bandwidth": {
+   "name": "Human review bandwidth",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traces-per-week": {
+   "name": "traces per week",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "random-sampling": {
+   "name": "random sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-driven-sampling": {
+   "name": "failure-driven sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "blended-queue": {
+   "name": "blended queue",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-reviewed-case": {
+   "name": "human-reviewed case",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-budget": {
+   "name": "weekly budget",
+   "type": "Concept",
    "aliases": [],
    "status": "auto"
   }
@@ -66108,6 +66203,86 @@
    "string": 0.824,
    "cosine": 0.82,
    "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Strategic sampling",
+   "b": "strategic manual sampling",
+   "b_id": "strategic-manual-sampling",
+   "string": 0.837,
+   "cosine": 0.924,
+   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Context ribbons",
+   "b": "context rotation",
+   "b_id": "context-rotation",
+   "string": 0.8,
+   "cosine": 0.713,
+   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pipeline version",
+   "b": "pinned versions",
+   "b_id": "pinned-versions",
+   "string": 0.8,
+   "cosine": 0.718,
+   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-as-judge assistance",
+   "b": "LLM-as-a-judge",
+   "b_id": "llm-as-a-judge",
+   "string": 0.75,
+   "cosine": 0.91,
+   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Human review bandwidth",
+   "b": "human review gate",
+   "b_id": "human-review-gate",
+   "string": 0.769,
+   "cosine": 0.806,
+   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "random sampling",
+   "b": "Random samples",
+   "b_id": "random-samples",
+   "string": 0.857,
+   "cosine": 0.947,
+   "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "failure-driven sampling",
+   "b": "Intent-driven sampling",
+   "b_id": "intent-driven-sampling",
+   "string": 0.8,
+   "cosine": 0.807,
+   "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human-reviewed case",
+   "b": "human reviewers",
+   "b_id": "human-reviewers",
+   "string": 0.788,
+   "cosine": 0.832,
+   "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

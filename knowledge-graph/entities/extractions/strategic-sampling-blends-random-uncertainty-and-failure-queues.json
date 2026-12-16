@@ -1,0 +1,93 @@
+{
+ "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "d4fbdec3ea71f31f",
+ "extracted_at": "2026-12-16T01:25:25-05:00",
+ "seconds": 721.9,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 3900,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Strategic sampling",
+   "type": "Method",
+   "quote": "Strategic sampling blends random, uncertainty, and failure queues"
+  },
+  {
+   "name": "random sampling",
+   "type": "Method",
+   "quote": "random sampling keeps the review honest about the average"
+  },
+  {
+   "name": "uncertainty sampling",
+   "type": "Method",
+   "quote": "uncertainty sampling surfaces edge cases automatically instead of waiting for them"
+  },
+  {
+   "name": "failure-driven sampling",
+   "type": "Method",
+   "quote": "failure-driven sampling puts high-severity items at the front of the queue"
+  },
+  {
+   "name": "blended queue",
+   "type": "Concept",
+   "quote": "Human review of judged traces works when a blended queue spends a small weekly budget"
+  },
+  {
+   "name": "human review",
+   "type": "Concept",
+   "quote": "Human review of judged traces works when a blended queue spends a small weekly budget"
+  },
+  {
+   "name": "automated judge",
+   "type": "Concept",
+   "quote": "field-verify every human-reviewed case before accepting the automated judge"
+  },
+  {
+   "name": "human-reviewed case",
+   "type": "Concept",
+   "quote": "field-verify every human-reviewed case before accepting the automated judge"
+  },
+  {
+   "name": "weekly budget",
+   "type": "Concept",
+   "quote": "hold the weekly budget at about 100 traces"
+  },
+  {
+   "name": "p95 latency",
+   "type": "Metric",
+   "quote": "per-query tokens, relevance per chunk, p95 latency, trace-level anomalies"
+  }
+ ],
+ "relations": [
+  {
+   "source": "automated judge",
+   "relation": "depends_on",
+   "target": "human-reviewed case",
+   "quote": "field-verify every human-reviewed case before accepting the automated judge",
+   "verifier": "supported",
+   "verifier_reason": "Automated judge is accepted only after human-reviewed cases are field-verified."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "human review",
+   "relation": "uses",
+   "target": "blended queue",
+   "quote": "Human review of judged traces works when a blended queue spends a small weekly budget",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote ties human review to a blended queue as a condition for working, not active use."
+  }
+ ]
+}

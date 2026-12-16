@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 944,
+ "completion_tokens": 812,
+ "reasoning_tokens": 622,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 50.1,
+ "completion_tokens_all": 812,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Custom interfaces",
+   "relation": "improves_on",
+   "target": "spreadsheets",
+   "verdict": "supported",
+   "reason": "Quote states custom interfaces give ~10x throughput over spreadsheets, i.e., do better."
+  },
+  {
+   "id": 1,
+   "source": "Human review bandwidth",
+   "relation": "measured_by",
+   "target": "traces per week",
+   "verdict": "co_mention",
+   "reason": "Quote gives a limit in traces per week; not a benchmark/dataset measurement."
+  },
+  {
+   "id": 2,
+   "source": "Batch-labeling",
+   "relation": "depends_on",
+   "target": "pattern understanding",
+   "verdict": "supported",
+   "reason": "\"Comes after pattern understanding\" implies batch-labeling follows/depends on it."
+  },
+  {
+   "id": 3,
+   "source": "Context ribbons",
+   "relation": "uses",
+   "target": "pipeline version",
+   "verdict": "co_mention",
+   "reason": "Pipeline version is content the ribbons carry, not a tool/system used."
+  }
+ ]
+}
