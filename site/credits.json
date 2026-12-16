@@ -1252,6 +1252,13 @@
   "publication": "Vectory",
   "date": "2026-09-21"
  },
+ "encrypted-reasoning-trace-security-for-api-teams-volanea": {
+  "title": "Encrypted Reasoning Trace Security for API Teams | Volanea",
+  "url": "https://www.volanea.com/blog/encrypted-reasoning-trace-security",
+  "authors": "",
+  "publication": "Volanea",
+  "date": "2026-08-24"
+ },
  "eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh": {
   "title": "Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh",
   "url": "https://qaskills.sh/blog/eval-dataset-versioning-guide-2026",
