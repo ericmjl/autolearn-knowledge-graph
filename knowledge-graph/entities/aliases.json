@@ -38134,7 +38134,9 @@
   "qwen-3.6-plus": {
    "name": "Qwen 3.6 Plus",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Qwen3.6-Plus"
+   ],
    "status": "auto"
   },
   "minimax-m2.5": {
@@ -42074,7 +42076,9 @@
   "poison-detection-rate": {
    "name": "poison-detection rate",
    "type": "Metric",
-   "aliases": [],
+   "aliases": [
+    "Poison Detection Rate"
+   ],
    "status": "auto"
   },
   "minority-condition": {
@@ -45497,6 +45501,78 @@
   },
   "self-managed-context": {
    "name": "Self-managed context",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag": {
+   "name": "When Detection Does Not Guarantee Resistance: Reasoning and Poisoned Context in RAG",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fiqa": {
+   "name": "FiQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lr": {
+   "name": "LR",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conditional-cordon-rate": {
+   "name": "Conditional Cordon Rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "poison-detection": {
+   "name": "Poison detection",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "influence-metric": {
+   "name": "influence metric",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "detection-metric": {
+   "name": "detection metric",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cordon-rate": {
+   "name": "Cordon Rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "leakage-rate": {
+   "name": "Leakage Rate",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bm25-+-vector-retriever": {
+   "name": "BM25 + vector retriever",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "exact-term-overlap": {
+   "name": "exact term overlap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-resistance": {
+   "name": "RAG resistance",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -67685,6 +67761,46 @@
    "string": 0.8,
    "cosine": 0.896,
    "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Poison detection",
+   "b": "polarity detection",
+   "b_id": "polarity-detection",
+   "string": 0.765,
+   "cosine": 0.728,
+   "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "influence metric",
+   "b": "Single metric",
+   "b_id": "single-metric",
+   "string": 0.759,
+   "cosine": 0.751,
+   "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "detection metric",
+   "b": "detection heuristics",
+   "b_id": "detection-heuristics",
+   "string": 0.8,
+   "cosine": 0.732,
+   "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "BM25 + vector retriever",
+   "b": "hybrid BM25 + vector retriever",
+   "b_id": "hybrid-bm25-+-vector-retriever",
+   "string": 0.868,
+   "cosine": 0.938,
+   "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

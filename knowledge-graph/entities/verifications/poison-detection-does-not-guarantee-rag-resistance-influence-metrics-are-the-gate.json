@@ -1,0 +1,54 @@
+{
+ "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1071,
+ "completion_tokens": 879,
+ "reasoning_tokens": 682,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 40.8,
+ "completion_tokens_all": 879,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Poison detection",
+   "relation": "contrasts_with",
+   "target": "influence metric",
+   "verdict": "supported",
+   "reason": "Quote sets poison detection against influence metric as the downstream gate."
+  },
+  {
+   "id": 1,
+   "source": "influence metric",
+   "relation": "contrasts_with",
+   "target": "detection metric",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts influence metric with detection metric."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "Cordon Rate",
+   "verdict": "supported",
+   "reason": "Quote reports DeepSeek-V4-Flash's Cordon Rate as 0.205."
+  },
+  {
+   "id": 3,
+   "source": "BM25 + vector retriever",
+   "relation": "measured_by",
+   "target": "attack success",
+   "verdict": "supported",
+   "reason": "Quote reports attack success reduction across 50 attacks."
+  },
+  {
+   "id": 4,
+   "source": "BM25 + vector retriever",
+   "relation": "uses",
+   "target": "exact term overlap",
+   "verdict": "supported",
+   "reason": "Quote says retriever re-ranks by exact term overlap."
+  }
+ ]
+}

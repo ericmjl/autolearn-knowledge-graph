@@ -6,7 +6,7 @@
   "type": "Concept",
   "quote": "A behavior profile on a ladder of budgets turns compaction control into a per-model measurement",
   "id": "behavior-profile",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
@@ -15,7 +15,7 @@
   "type": "Concept",
   "quote": "turns compaction control into a per-model measurement",
   "id": "compaction-control",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
@@ -24,7 +24,7 @@
   "type": "Method",
   "quote": "on a ladder of budgets",
   "id": "ladder-of-budgets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
@@ -33,7 +33,7 @@
   "type": "Method",
   "quote": "An 85 percent-style instruction can keep an early-compacting model in check",
   "id": "85-percent-style-instruction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
@@ -42,7 +42,7 @@
   "type": "Concept",
   "quote": "the tokens-per-task target, not the tokens-per-request target, decides whether the compression pays",
   "id": "tokens-per-task-target",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
@@ -51,7 +51,7 @@
   "type": "Concept",
   "quote": "the tokens-per-task target, not the tokens-per-request target, decides whether the compression pays",
   "id": "tokens-per-request-target",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
@@ -60,7 +60,7 @@
   "type": "Metric",
   "quote": "Interface uptake says whether the model reached for the collapse at all",
   "id": "interface-uptake",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
@@ -69,7 +69,7 @@
   "type": "Metric",
   "quote": "Compression factor per call says how much text the summary kept",
   "id": "compression-factor-per-call",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
@@ -32631,7 +32631,7 @@
   "type": "Person",
   "quote": "muratcankoylan/Agent-Skills-for-Context-Engineering",
   "id": "muratcankoylan",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -32640,7 +32640,7 @@
   "type": "Tool",
   "quote": "Agent-Skills-for-Context-Engineering/SKILL.md at main",
   "id": "agent-skills-for-context-engineering",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -32649,7 +32649,7 @@
   "type": "Tool",
   "quote": "Agent-Skills-for-Context-Engineering/SKILL.md at main",
   "id": "skill.md",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -32658,7 +32658,7 @@
   "type": "Concept",
   "quote": "Its Compaction Control Profiling section says whether a model should control its own compaction is measured per model, not assumed",
   "id": "compaction-control-profiling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -32676,7 +32676,7 @@
   "type": "Method",
   "quote": "run harness-driven and model-driven compaction on one harness",
   "id": "model-driven-compaction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -32712,7 +32712,7 @@
   "type": "Concept",
   "quote": "It also lays out compression, context degradation, and self-managed context primitives.",
   "id": "self-managed-context-primitives",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -32730,7 +32730,7 @@
   "type": "Method",
   "quote": "Structured summarization with explicit sections for files, decisions, and next steps preserves more useful information than aggressive compression.",
   "id": "structured-summarization",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -32739,7 +32739,7 @@
   "type": "Concept",
   "quote": "Structured summarization with explicit sections for files, decisions, and next steps preserves more useful information than aggressive compression.",
   "id": "aggressive-compression",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -32757,7 +32757,7 @@
   "type": "Concept",
   "quote": "Self-managed context exposes the editable region as a file the model rewrites with code tools and re-parses each turn. The harness keeps the invariants (pinned system and task prefix, role folding, edit gate, receipts, deterministic budget readouts, rollback on overflow). Edit cost scales with the text after the edit under prefix caching, so edits are batched and placed with the tail in mind.",
   "id": "self-managed-context",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
@@ -86103,6 +86103,105 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "When Detection Does Not Guarantee Resistance: Reasoning and Poisoned Context in RAG",
+  "type": "Paper",
+  "quote": "When Detection Does Not Guarantee Resistance: Reasoning and Poisoned Context in RAG",
+  "id": "when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "run DeepSeek-V4-Flash and Qwen3.6-Plus with reasoning disabled and enabled on 200 SciFact questions.",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "Qwen3.6-Plus",
+  "type": "Tool",
+  "quote": "run DeepSeek-V4-Flash and Qwen3.6-Plus with reasoning disabled and enabled on 200 SciFact questions.",
+  "id": "qwen-3.6-plus",
+  "how": "auto-merge string=0.96 cos=0.96"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "SciFact",
+  "type": "Dataset",
+  "quote": "on 200 SciFact questions",
+  "id": "scifact",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "FiQA",
+  "type": "Dataset",
+  "quote": "On the first 40 FiQA and MS MARCO questions",
+  "id": "fiqa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "MS MARCO",
+  "type": "Dataset",
+  "quote": "On the first 40 FiQA and MS MARCO questions",
+  "id": "ms-marco",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "CR",
+  "type": "Metric",
+  "quote": "Cordon Rate (CR)",
+  "id": "cr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "LR",
+  "type": "Metric",
+  "quote": "Leakage Rate (LR)",
+  "id": "lr",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "Attack Success Rate",
+  "type": "Metric",
+  "quote": "increases Attack Success Rate from 0.233 to 0.298",
+  "id": "attack-success-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "Poison Detection Rate",
+  "type": "Metric",
+  "quote": "Poison Detection Rate falls from 0.965 to 0.665",
+  "id": "poison-detection-rate",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+  "kind": "source-note",
+  "surface": "Conditional Cordon Rate",
+  "type": "Metric",
+  "quote": "Conditional Cordon Rate confirms resistance after detection.",
+  "id": "conditional-cordon-rate",
+  "how": "new"
+ },
+ {
   "note": "notes-on-when-rlhf-fails-a-mechanistic-taxonomy-of-reward-hacking-collapse-and-judge-disagreement",
   "kind": "source-note",
   "surface": "Reward hacking",
@@ -92401,6 +92500,96 @@
   "quote": "route every execution decision through a verified harness-side interface rather than through prompt text",
   "id": "prompt-text",
   "how": "alias"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "Poison detection",
+  "type": "Concept",
+  "quote": "Poison detection alone does not keep a RAG answer clean",
+  "id": "poison-detection",
+  "how": "new"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "influence metric",
+  "type": "Concept",
+  "quote": "the gate that matters downstream of hybrid retrieval is an influence metric, not a detection metric",
+  "id": "influence-metric",
+  "how": "new"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "detection metric",
+  "type": "Concept",
+  "quote": "the gate that matters downstream of hybrid retrieval is an influence metric, not a detection metric",
+  "id": "detection-metric",
+  "how": "new"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "DeepSeek-V4-Flash",
+  "type": "Tool",
+  "quote": "DeepSeek-V4-Flash detects poison at 0.965 with reasoning off",
+  "id": "deepseek-v4-flash",
+  "how": "alias"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "Cordon Rate",
+  "type": "Metric",
+  "quote": "produces a poison-aligned answer in 0.205 of eligible detected cases (Cordon Rate 0.205)",
+  "id": "cordon-rate",
+  "how": "new"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "Leakage Rate",
+  "type": "Metric",
+  "quote": "Leakage Rate from 0.235 to 0.140",
+  "id": "leakage-rate",
+  "how": "new"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "attack success",
+  "type": "Metric",
+  "quote": "cuts attack success from 38.0% to 0% across 50 attacks",
+  "id": "attack-success",
+  "how": "alias"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "BM25 + vector retriever",
+  "type": "Method",
+  "quote": "a BM25 + vector retriever re-ranks by exact term overlap",
+  "id": "bm25-+-vector-retriever",
+  "how": "new"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "exact term overlap",
+  "type": "Concept",
+  "quote": "re-ranks by exact term overlap",
+  "id": "exact-term-overlap",
+  "how": "new"
+ },
+ {
+  "note": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+  "kind": "evergreen",
+  "surface": "RAG resistance",
+  "type": "Concept",
+  "quote": "Poison detection does not guarantee RAG resistance",
+  "id": "rag-resistance",
+  "how": "new"
  },
  {
   "note": "portable-reasoning-blocks-are-a-key-scope-defect-not-a-broken-cipher",

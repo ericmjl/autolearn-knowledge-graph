@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1643,
+ "completion_tokens": 1149,
+ "reasoning_tokens": 673,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 45.2,
+ "completion_tokens_all": 1149,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "evaluated_on",
+   "target": "SciFact",
+   "verdict": "supported",
+   "reason": "Quote explicitly runs DeepSeek-V4-Flash on 200 SciFact questions."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3.6-Plus",
+   "relation": "evaluated_on",
+   "target": "SciFact",
+   "verdict": "supported",
+   "reason": "Quote explicitly runs Qwen3.6-Plus on 200 SciFact questions."
+  },
+  {
+   "id": 2,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "CR",
+   "verdict": "supported",
+   "reason": "Quote reports CR falling for DeepSeek-V4-Flash."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "LR",
+   "verdict": "supported",
+   "reason": "Quote reports LR falling for DeepSeek-V4-Flash."
+  },
+  {
+   "id": 4,
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "CR",
+   "verdict": "supported",
+   "reason": "Quote reports CR falling for Qwen3.6-Plus."
+  },
+  {
+   "id": 5,
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "LR",
+   "verdict": "supported",
+   "reason": "Quote reports LR falling for Qwen3.6-Plus."
+  },
+  {
+   "id": 6,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "Attack Success Rate",
+   "verdict": "supported",
+   "reason": "Quote reports Attack Success Rate increasing for DeepSeek-V4-Flash."
+  },
+  {
+   "id": 7,
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "Attack Success Rate",
+   "verdict": "supported",
+   "reason": "Quote reports Attack Success Rate increasing for Qwen3.6-Plus."
+  },
+  {
+   "id": 8,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "Poison Detection Rate",
+   "verdict": "supported",
+   "reason": "Quote reports Poison Detection Rate falling for DeepSeek-V4-Flash."
+  },
+  {
+   "id": 9,
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "Poison Detection Rate",
+   "verdict": "supported",
+   "reason": "Quote reports Poison Detection Rate falling for Qwen3.6-Plus."
+  },
+  {
+   "id": 10,
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "Conditional Cordon Rate",
+   "verdict": "supported",
+   "reason": "Quote reports CCR falling for DeepSeek-V4-Flash."
+  },
+  {
+   "id": 11,
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "Conditional Cordon Rate",
+   "verdict": "supported",
+   "reason": "Quote reports CCR falling for Qwen3.6-Plus."
+  }
+ ]
+}

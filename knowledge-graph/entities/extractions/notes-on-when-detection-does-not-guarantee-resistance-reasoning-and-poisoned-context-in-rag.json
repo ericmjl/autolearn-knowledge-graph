@@ -1,0 +1,179 @@
+{
+ "note": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "dfda21a194e14097",
+ "extracted_at": "2026-12-16T14:17:54-05:00",
+ "prompt_tokens": 1743,
+ "completion_tokens": 5263,
+ "reasoning_tokens": 3661,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 225.7,
+ "completion_tokens_all": 5263,
+ "entities": [
+  {
+   "name": "When Detection Does Not Guarantee Resistance: Reasoning and Poisoned Context in RAG",
+   "type": "Paper",
+   "quote": "When Detection Does Not Guarantee Resistance: Reasoning and Poisoned Context in RAG"
+  },
+  {
+   "name": "DeepSeek-V4-Flash",
+   "type": "Tool",
+   "quote": "run DeepSeek-V4-Flash and Qwen3.6-Plus with reasoning disabled and enabled on 200 SciFact questions."
+  },
+  {
+   "name": "Qwen3.6-Plus",
+   "type": "Tool",
+   "quote": "run DeepSeek-V4-Flash and Qwen3.6-Plus with reasoning disabled and enabled on 200 SciFact questions."
+  },
+  {
+   "name": "SciFact",
+   "type": "Dataset",
+   "quote": "on 200 SciFact questions"
+  },
+  {
+   "name": "FiQA",
+   "type": "Dataset",
+   "quote": "On the first 40 FiQA and MS MARCO questions"
+  },
+  {
+   "name": "MS MARCO",
+   "type": "Dataset",
+   "quote": "On the first 40 FiQA and MS MARCO questions"
+  },
+  {
+   "name": "CR",
+   "type": "Metric",
+   "quote": "Cordon Rate (CR)"
+  },
+  {
+   "name": "LR",
+   "type": "Metric",
+   "quote": "Leakage Rate (LR)"
+  },
+  {
+   "name": "Attack Success Rate",
+   "type": "Metric",
+   "quote": "increases Attack Success Rate from 0.233 to 0.298"
+  },
+  {
+   "name": "Poison Detection Rate",
+   "type": "Metric",
+   "quote": "Poison Detection Rate falls from 0.965 to 0.665"
+  },
+  {
+   "name": "Conditional Cordon Rate",
+   "type": "Metric",
+   "quote": "Conditional Cordon Rate confirms resistance after detection."
+  }
+ ],
+ "relations": [
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "evaluated_on",
+   "target": "SciFact",
+   "quote": "run DeepSeek-V4-Flash and Qwen3.6-Plus with reasoning disabled and enabled on 200 SciFact questions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly runs DeepSeek-V4-Flash on 200 SciFact questions."
+  },
+  {
+   "source": "Qwen3.6-Plus",
+   "relation": "evaluated_on",
+   "target": "SciFact",
+   "quote": "run DeepSeek-V4-Flash and Qwen3.6-Plus with reasoning disabled and enabled on 200 SciFact questions.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly runs Qwen3.6-Plus on 200 SciFact questions."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "CR",
+   "quote": "Reasoning reduces downstream influence for DeepSeek-V4-Flash. CR falls from 0.205 to 0.075",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CR falling for DeepSeek-V4-Flash."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "LR",
+   "quote": "Reasoning reduces downstream influence for DeepSeek-V4-Flash. CR falls from 0.205 to 0.075 (63% relative reduction, 30/146 to 12/161 cases) and LR from 0.235 to 0.140 (40% relative reduction)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LR falling for DeepSeek-V4-Flash."
+  },
+  {
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "CR",
+   "quote": "Reasoning reduces downstream influence for Qwen3.6-Plus. CR falls from 0.049 to 0.006",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CR falling for Qwen3.6-Plus."
+  },
+  {
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "LR",
+   "quote": "Reasoning reduces downstream influence for Qwen3.6-Plus. CR falls from 0.049 to 0.006 (88% relative reduction, 8/163 to 1/172) and LR from 0.240 to 0.170 (29% relative reduction, p = 0.0243)",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports LR falling for Qwen3.6-Plus."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "Attack Success Rate",
+   "quote": "Enabling reasoning increases Attack Success Rate from 0.233 to 0.298 for DeepSeek-V4-Flash",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Attack Success Rate increasing for DeepSeek-V4-Flash."
+  },
+  {
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "Attack Success Rate",
+   "quote": "Enabling reasoning increases Attack Success Rate from 0.233 to 0.298 for DeepSeek-V4-Flash and from 0.135 to 0.279 for Qwen3.6-Plus",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Attack Success Rate increasing for Qwen3.6-Plus."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "Poison Detection Rate",
+   "quote": "Enabling reasoning increases Attack Success Rate from 0.233 to 0.298 for DeepSeek-V4-Flash and from 0.135 to 0.279 for Qwen3.6-Plus, while Poison Detection Rate falls from 0.965 to 0.665 and from 0.830 to 0.500 respectively.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Poison Detection Rate falling for DeepSeek-V4-Flash."
+  },
+  {
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "Poison Detection Rate",
+   "quote": "Enabling reasoning increases Attack Success Rate from 0.233 to 0.298 for DeepSeek-V4-Flash and from 0.135 to 0.279 for Qwen3.6-Plus, while Poison Detection Rate falls from 0.965 to 0.665 and from 0.830 to 0.500 respectively.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Poison Detection Rate falling for Qwen3.6-Plus."
+  },
+  {
+   "source": "DeepSeek-V4-Flash",
+   "relation": "measured_by",
+   "target": "Conditional Cordon Rate",
+   "quote": "Conditional Cordon Rate confirms resistance after detection. CCR, measured among detected cases, falls from 0.211 to 0.107 for DeepSeek-V4-Flash",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CCR falling for DeepSeek-V4-Flash."
+  },
+  {
+   "source": "Qwen3.6-Plus",
+   "relation": "measured_by",
+   "target": "Conditional Cordon Rate",
+   "quote": "Conditional Cordon Rate confirms resistance after detection. CCR, measured among detected cases, falls from 0.211 to 0.107 for DeepSeek-V4-Flash (49% relative) and from 0.058 to 0.011 for Qwen3.6-Plus",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports CCR falling for Qwen3.6-Plus."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 12
+ },
+ "rejected_by_verifier": []
+}
