@@ -256,6 +256,7 @@
 - [[notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i|LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi]]
 - [[notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring|Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring]]
 - [[notes-on-llm-evals-course-lesson-7-interfaces-for-human-review|LLM Evals Course Lesson 7: Interfaces for Human Review]]
+- [[notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft|Before You Ship Your Agent: A Five-Step Path to Evaluations You Can Trust | Microsoft Community Hub]]
 
 ## Notes
 
@@ -532,6 +533,7 @@
 - [[a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks|A judge may gate CI only after chance-corrected kappa, position-swap, and per-metric checks pass]]
 - [[trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop|Trace-tagged regression cases make blocking gates enforce the eval loop]]
 - [[strategic-sampling-blends-random-uncertainty-and-failure-queues|Strategic sampling blends random, uncertainty, and failure queues]]
+- [[diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity|Diversity sampling buys breadth where uniform sampling buys fidelity]]
 
 ## Open questions
 
