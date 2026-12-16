@@ -114,6 +114,7 @@
 - [[snapshot-restore-buys-warm-pool-speed-without-the-idle-tax|Snapshot-restore buys warm-pool speed without the idle tax]]
 - [[per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session|Per-model compaction thresholds and a prepared summary pass keep a cache-hot session inside its window]]
 - [[allowedtools-keeps-the-cache-activetools-breaks-it|allowedTools keeps the cache, activeTools breaks it]]
+- [[compaction-summaries-are-instruction-channels-the-runtime-must-grep|Compaction summaries are instruction channels the runtime must grep]]
 
 ## Open questions
 

@@ -96,6 +96,7 @@
 - [[notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward|Proxy Reward Internalization and Mechanistic Exploitation: A Learned Precursor to Reward Hacking and Its Generalization]]
 - [[notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale|GPT-Red: Automated Red Teaming via Self-Play at Scale]]
 - [[notes-on-training-a-misaligned-reward-seeker|Training a misaligned reward seeker]]
+- [[notes-on-context-compaction-the-agent-channel-nobody-guards|Context Compaction: The Agent Channel Nobody Guards]]
 
 ## Notes
 
@@ -187,6 +188,7 @@
 - [[repeated-poisoned-passages-flip-detection-direction-across-models|Repeated poisoned passages flip detection direction across models]]
 - [[a-direct-probe-prime-score-foretells-checkpoint-level-hack-onset|A direct-probe PRIME score foretells checkpoint-level hack onset]]
 - [[self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries|Self-play red-teaming turns improving defenders into stronger adversaries]]
+- [[compaction-summaries-are-instruction-channels-the-runtime-must-grep|Compaction summaries are instruction channels the runtime must grep]]
 
 ## Open questions
 
