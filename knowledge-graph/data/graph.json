@@ -31595,6 +31595,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop.md"
+    },
+    {
+      "id": "raw-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+      "type": "RawArticle",
+      "label": "Still: Amortized KV Cache Compaction in a Single Forward Pass",
+      "title": "Still: Amortized KV Cache Compaction in a Single Forward Pass",
+      "url": "https://arxiv.org/html/2606.07878",
+      "hash_sha256": "e4b2493d6d13bd8c",
+      "fetched_at": "2026-12-16T05:01:32Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/still-amortized-kv-cache-compaction-in-a-single-forward-pass.md",
+      "created_at": "2026-12-16T05:10:35Z"
+    },
+    {
+      "id": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+      "type": "SourceNote",
+      "label": "Notes on: Still: Amortized KV Cache Compaction in a Single Forward Pass",
+      "title": "Notes on: Still: Amortized KV Cache Compaction in a Single Forward Pass",
+      "raw": "still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+      "url": "https://arxiv.org/html/2606.07878",
+      "created_at": "2026-12-16T05:02:24Z",
+      "updated_at": "2026-12-16T05:02:24Z",
+      "path": "source-notes/notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass.md"
+    },
+    {
+      "id": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+      "type": "EvergreenNote",
+      "label": "Amortized synthesis compaction pays off only when one corpus is queried many times",
+      "title": "Amortized synthesis compaction pays off only when one corpus is queried many times",
+      "slug": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+      "inputs": [
+        "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+        "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2606.07878",
+        "https://shreyansh26.github.io/post/2026-06-01_kv-cache-compaction-compression/",
+        "https://codex.danielvaughan.com/2026/07/17/swe-mem-adaptive-memory-management-coding-agents-codex-cli-compaction-learned-compression-grpo/",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-16T05:07:01Z",
+      "updated_at": "2026-12-16T05:07:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times.md"
     }
   ],
   "edges": [
@@ -47729,6 +47780,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-ai-evaluation-drift",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "agent-behavior",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "retrieved-context",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49935,6 +50084,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+      "target": "raw-still-amortized-kv-cache-compaction-in-a-single-forward-pass"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
       "target": "raw-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords"
     },
@@ -51623,6 +51777,16 @@
       "target": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets",
       "why": "Note A builds on Note B's sandbox/classifier lesson and adds a new condition and mechanism: ambiguous or impossible tasks invite persistence workarounds, so the eval spec must state scope up front.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+      "target": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+      "target": "compaction-keeps-stable-state-cached-at-both-the-serving-and-harness-layers"
     },
     {
       "type": "SYNTHESIZES",
@@ -58213,99 +58377,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-ai-evaluation-drift",
-      "target": "continuous-evaluation",
+      "source": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-      "target": "tool-calls",
+      "source": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-      "target": "continuous-evaluation",
+      "source": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+      "target": "long-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-      "target": "retrieved-context",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
-      "target": "eval-set",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
-      "target": "continuous-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
-      "target": "continuous-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
-      "target": "continuous-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
-      "target": "continuous-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog",
-      "target": "continuous-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
-      "target": "continuous-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
-      "target": "agent-behavior",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
-      "target": "retrieved-context",
+      "source": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+      "target": "full-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

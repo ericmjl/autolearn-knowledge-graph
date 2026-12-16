@@ -25,6 +25,7 @@
 - [[notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents|Agent Swarm Cost Control: Hierarchical Budgets for Agents]]
 - [[notes-on-agent-context-compaction-cost-measure-summary-drift-before-tokens-saved|Agent Context Compaction Cost: Measure Summary Drift Before Tokens Saved]]
 - [[notes-on-how-to-measure-ai-agent-cost-per-workflow-first-deploy|How to measure AI agent cost per workflow | First Deploy]]
+- [[notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass|Still: Amortized KV Cache Compaction in a Single Forward Pass]]
 
 ## Notes
 
@@ -59,6 +60,7 @@
 - [[tagged-spend-per-accepted-result-tracked-monthly-and-after-changes-ranks-workflows|Tagged spend per accepted result, tracked monthly and after changes, ranks workflows]]
 - [[cache-continuity-not-the-trigger-decides-compaction-payoff|Cache continuity, not the trigger, decides compaction payoff]]
 - [[workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot|Workload shape picks the sandbox: turns per turn decide pool, vendor, and snapshot]]
+- [[amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times|Amortized synthesis compaction pays off only when one corpus is queried many times]]
 
 ## Open questions
 
