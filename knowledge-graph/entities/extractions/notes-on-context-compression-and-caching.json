@@ -1,0 +1,253 @@
+{
+ "note": "notes-on-context-compression-and-caching",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "54b43909a1a562c5",
+ "extracted_at": "2026-12-15T21:25:46-05:00",
+ "seconds": 732.5,
+ "chunks": 4,
+ "chunk_errors": [],
+ "completion_tokens_all": 11167,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Context Compression and Caching",
+   "type": "Concept",
+   "quote": "Notes on: Context Compression and Caching"
+  },
+  {
+   "name": "Hermes Agent",
+   "type": "Tool",
+   "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows."
+  },
+  {
+   "name": "dual compression system",
+   "type": "Concept",
+   "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows."
+  },
+  {
+   "name": "Anthropic prompt caching layer",
+   "type": "Tool",
+   "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows."
+  },
+  {
+   "name": "Prompt caching",
+   "type": "Concept",
+   "quote": "Prompt caching uses a system_and_3 breakpoint strategy, with 1h TTL for human-paced sessions and 5m for machine-paced ones."
+  },
+  {
+   "name": "system_and_3 breakpoint strategy",
+   "type": "Method",
+   "quote": "Prompt caching uses a system_and_3 breakpoint strategy, with 1h TTL for human-paced sessions and 5m for machine-paced ones."
+  },
+  {
+   "name": "4-phase algorithm",
+   "type": "Method",
+   "quote": "A 4-phase algorithm (prune old tool results, align boundaries, summarize, assemble) plus a prepared-compaction background pass within 12% of the trigger keeps summaries cheap and overlap-safe."
+  },
+  {
+   "name": "Failure cooldown",
+   "type": "Concept",
+   "quote": "Failure cooldown escalates 60s to 300s to 900s, and provider-proven overflow ignores the cooldown for one bounded attempt."
+  },
+  {
+   "name": "context window",
+   "type": "Concept",
+   "quote": "Thresholds derive from the main model's context window, never the auxiliary summary model's."
+  },
+  {
+   "name": "ContextCompressor",
+   "type": "Tool",
+   "quote": "The agent ContextCompressor (default 50% threshold, configurable) runs inside the tool loop"
+  },
+  {
+   "name": "gateway session hygiene",
+   "type": "Concept",
+   "quote": "while gateway session hygiene fires as a fixed 85% safety net"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at a 272K window"
+  },
+  {
+   "name": "ChatGPT Codex OAuth route",
+   "type": "Concept",
+   "quote": "On the ChatGPT Codex OAuth route, gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at a 272K window"
+  },
+  {
+   "name": "four-phase compaction algorithm",
+   "type": "Method",
+   "quote": "Four-phase compaction algorithm. Prune old tool results over 200 chars outside the protected tail"
+  },
+  {
+   "name": "prepared compaction pass",
+   "type": "Method",
+   "quote": "Prepared compaction pass. When the last provider-reported prompt count sits within 12% of the trigger"
+  },
+  {
+   "name": "failure cooldown and overflow recovery",
+   "type": "Concept",
+   "quote": "Failure cooldown and overflow recovery. A failed or stalled summary attempt arms a per-session failure cooldown escalating 60s, 300s, 900s"
+  },
+  {
+   "name": "threshold_tokens",
+   "type": "Concept",
+   "quote": "threshold_tokens = threshold x context_length of the main agent model"
+  },
+  {
+   "name": "context_length",
+   "type": "Concept",
+   "quote": "threshold_tokens = threshold x context_length of the main agent model"
+  },
+  {
+   "name": "compression.model_thresholds",
+   "type": "Concept",
+   "quote": "compression.model_thresholds maps substring-matched model names to thresholds"
+  },
+  {
+   "name": "prompt cache",
+   "type": "Concept",
+   "quote": "so the live transcript, system prompt, and prompt cache stay untouched until compaction"
+  },
+  {
+   "name": "cache_control markers",
+   "type": "Method",
+   "quote": "Hermes injects cache_control markers on the system prompt plus the last three messages"
+  },
+  {
+   "name": "system_and_3 caching strategy",
+   "type": "Method",
+   "quote": "**system_and_3 caching strategy, 1h vs 5m.**"
+  },
+  {
+   "name": "TTL",
+   "type": "Concept",
+   "quote": "the default TTL is 1h for human-paced sessions and 5m for machine-paced ones"
+  },
+  {
+   "name": "human-paced sessions",
+   "type": "Concept",
+   "quote": "the default TTL is 1h for human-paced sessions and 5m for machine-paced ones"
+  },
+  {
+   "name": "machine-paced ones",
+   "type": "Concept",
+   "quote": "5m for machine-paced ones (subagents, cron, oneshot, webhooks)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Prompt caching",
+   "relation": "uses",
+   "target": "system_and_3 breakpoint strategy",
+   "quote": "Prompt caching uses a system_and_3 breakpoint strategy, with 1h TTL for human-paced sessions and 5m for machine-paced ones.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly states prompt caching uses the system_and_3 breakpoint strategy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "ContextCompressor",
+   "relation": "contrasts_with",
+   "target": "gateway session hygiene",
+   "quote": "The agent ContextCompressor (default 50% threshold, configurable) runs inside the tool loop, while gateway session hygiene fires as a fixed 85% safety net",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets ContextCompressor and gateway session hygiene against each other with \"while\"."
+  },
+  {
+   "source": "threshold_tokens",
+   "relation": "depends_on",
+   "target": "context_length",
+   "quote": "threshold_tokens = threshold x context_length of the main agent model",
+   "verifier": "supported",
+   "verifier_reason": "Formula defines threshold_tokens as threshold times context_length."
+  },
+  {
+   "source": "human-paced sessions",
+   "relation": "contrasts_with",
+   "target": "machine-paced ones",
+   "quote": "the default TTL is 1h for human-paced sessions and 5m for machine-paced ones",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts human-paced and machine-paced sessions via different TTLs."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "hermes-agent",
+    "type": "Tool",
+    "quote": "Link: <https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching>"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "nousresearch",
+    "type": "Organization",
+    "quote": "Link: <https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching>"
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Hermes",
+    "relation": "uses",
+    "target": "cache_control markers",
+    "quote": "Hermes injects cache_control markers on the system prompt plus the last three messages"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "threshold_tokens",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 29,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Hermes Agent",
+   "relation": "uses",
+   "target": "dual compression system",
+   "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Hermes Agent documents the system, not that it uses it."
+  },
+  {
+   "source": "Hermes Agent",
+   "relation": "uses",
+   "target": "Anthropic prompt caching layer",
+   "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Hermes Agent documents the caching layer, not that it uses it."
+  },
+  {
+   "source": "GPT-6 Astra",
+   "relation": "uses",
+   "target": "ChatGPT Codex OAuth route",
+   "quote": "On the ChatGPT Codex OAuth route, gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at a 272K window",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote places GPT-6 Astra on the route but does not say it uses it."
+  },
+  {
+   "source": "system_and_3 caching strategy",
+   "relation": "uses",
+   "target": "cache_control markers",
+   "quote": "**system_and_3 caching strategy, 1h vs 5m.** Hermes injects cache_control markers on the system prompt plus the last three messages",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says Hermes injects markers, not that the strategy uses them."
+  }
+ ]
+}

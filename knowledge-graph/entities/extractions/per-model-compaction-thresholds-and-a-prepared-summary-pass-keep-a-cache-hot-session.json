@@ -1,0 +1,142 @@
+{
+ "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4b26643de8aa011d",
+ "extracted_at": "2026-12-15T21:15:27-05:00",
+ "prompt_tokens": 1517,
+ "completion_tokens": 4038,
+ "reasoning_tokens": 2960,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 119.5,
+ "completion_tokens_all": 4038,
+ "entities": [
+  {
+   "name": "Hermes",
+   "type": "Tool",
+   "quote": "In the Hermes source, the trigger is a configurable fraction of the main model's context window"
+  },
+  {
+   "name": "compression.model_thresholds",
+   "type": "Method",
+   "quote": "compression.model_thresholds maps substring-matched model names to thresholds"
+  },
+  {
+   "name": "prepared pass",
+   "type": "Method",
+   "quote": "a background prepared pass builds the summary on a copy of the compressor and the window"
+  },
+  {
+   "name": "tau",
+   "type": "Metric",
+   "quote": "tau, the budget share in use at the first call"
+  },
+  {
+   "name": "compression factor",
+   "type": "Metric",
+   "quote": "the compression factor c = Tin(rk)/Tin(rk+1)"
+  },
+  {
+   "name": "GPT",
+   "type": "Tool",
+   "quote": "with GPT at 3.7x"
+  },
+  {
+   "name": "Kimi",
+   "type": "Tool",
+   "quote": "with GPT at 3.7x, Kimi at 2.1x"
+  },
+  {
+   "name": "DeepSeek",
+   "type": "Tool",
+   "quote": "Kimi at 2.1x, DeepSeek at 1.8x"
+  },
+  {
+   "name": "Opus",
+   "type": "Tool",
+   "quote": "DeepSeek at 1.8x, and Opus at 1.5x median compression"
+  },
+  {
+   "name": "Codex OAuth route",
+   "type": "Tool",
+   "quote": "On the Codex OAuth route the gpt-5.4/5.5/5.6 and GPT-6 Astra families are hard-capped at 272K"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "the gpt-5.4/5.5/5.6 and GPT-6 Astra families are hard-capped at 272K"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hermes",
+   "relation": "uses",
+   "target": "compression.model_thresholds",
+   "quote": "In the Hermes source, the trigger is a configurable fraction of the main model's context window, not a global constant: compression.model_thresholds maps substring-matched model names to thresholds",
+   "verifier": "supported",
+   "verifier_reason": "Hermes source uses compression.model_thresholds to map model names to thresholds.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "GPT",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "quote": "the compression factor c = Tin(rk)/Tin(rk+1), with GPT at 3.7x",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT at 3.7x compression factor."
+  },
+  {
+   "source": "Kimi",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "quote": "the compression factor c = Tin(rk)/Tin(rk+1), with GPT at 3.7x, Kimi at 2.1x",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Kimi at 2.1x compression factor."
+  },
+  {
+   "source": "DeepSeek",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "quote": "the compression factor c = Tin(rk)/Tin(rk+1), with GPT at 3.7x, Kimi at 2.1x, DeepSeek at 1.8x",
+   "verifier": "supported",
+   "verifier_reason": "Quote states DeepSeek at 1.8x compression factor."
+  },
+  {
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "quote": "the compression factor c = Tin(rk)/Tin(rk+1), with GPT at 3.7x, Kimi at 2.1x, DeepSeek at 1.8x, and Opus at 1.5x median compression",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Opus at 1.5x median compression."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPT-6 Astra",
+   "relation": "part_of",
+   "target": "Codex OAuth route",
+   "quote": "On the Codex OAuth route the gpt-5.4/5.5/5.6 and GPT-6 Astra families are hard-capped at 272K",
+   "verifier": "co_mention",
+   "verifier_reason": "GPT-6 Astra is mentioned on the Codex OAuth route, not as a component."
+  },
+  {
+   "source": "Hermes",
+   "relation": "uses",
+   "target": "prepared pass",
+   "quote": "the Hermes trigger plus the prepared pass say how the harness enforces that behavior",
+   "verifier": "co_mention",
+   "verifier_reason": "Hermes trigger and prepared pass are mentioned together, not as use."
+  }
+ ]
+}

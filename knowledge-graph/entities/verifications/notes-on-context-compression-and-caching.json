@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-context-compression-and-caching",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1206,
+ "completion_tokens": 1221,
+ "reasoning_tokens": 879,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.6,
+ "completion_tokens_all": 1221,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hermes Agent",
+   "relation": "uses",
+   "target": "dual compression system",
+   "verdict": "co_mention",
+   "reason": "Quote says Hermes Agent documents the system, not that it uses it."
+  },
+  {
+   "id": 1,
+   "source": "Hermes Agent",
+   "relation": "uses",
+   "target": "Anthropic prompt caching layer",
+   "verdict": "co_mention",
+   "reason": "Quote says Hermes Agent documents the caching layer, not that it uses it."
+  },
+  {
+   "id": 2,
+   "source": "Prompt caching",
+   "relation": "uses",
+   "target": "system_and_3 breakpoint strategy",
+   "verdict": "supported",
+   "reason": "Quote explicitly states prompt caching uses the system_and_3 breakpoint strategy."
+  },
+  {
+   "id": 3,
+   "source": "ContextCompressor",
+   "relation": "contrasts_with",
+   "target": "gateway session hygiene",
+   "verdict": "supported",
+   "reason": "Quote sets ContextCompressor and gateway session hygiene against each other with \"while\"."
+  },
+  {
+   "id": 4,
+   "source": "threshold_tokens",
+   "relation": "depends_on",
+   "target": "context_length",
+   "verdict": "supported",
+   "reason": "Formula defines threshold_tokens as threshold times context_length."
+  },
+  {
+   "id": 5,
+   "source": "GPT-6 Astra",
+   "relation": "uses",
+   "target": "ChatGPT Codex OAuth route",
+   "verdict": "co_mention",
+   "reason": "Quote places GPT-6 Astra on the route but does not say it uses it."
+  },
+  {
+   "id": 6,
+   "source": "system_and_3 caching strategy",
+   "relation": "uses",
+   "target": "cache_control markers",
+   "verdict": "co_mention",
+   "reason": "Quote says Hermes injects markers, not that the strategy uses them."
+  },
+  {
+   "id": 7,
+   "source": "human-paced sessions",
+   "relation": "contrasts_with",
+   "target": "machine-paced ones",
+   "verdict": "supported",
+   "reason": "Quote contrasts human-paced and machine-paced sessions via different TTLs."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1195,
+ "completion_tokens": 1033,
+ "reasoning_tokens": 748,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.5,
+ "completion_tokens_all": 1033,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hermes",
+   "relation": "uses",
+   "target": "compression.model_thresholds",
+   "verdict": "supported",
+   "reason": "Hermes source uses compression.model_thresholds to map model names to thresholds."
+  },
+  {
+   "id": 1,
+   "source": "GPT",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "verdict": "supported",
+   "reason": "Quote states GPT at 3.7x compression factor."
+  },
+  {
+   "id": 2,
+   "source": "Kimi",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "verdict": "supported",
+   "reason": "Quote states Kimi at 2.1x compression factor."
+  },
+  {
+   "id": 3,
+   "source": "DeepSeek",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "verdict": "supported",
+   "reason": "Quote states DeepSeek at 1.8x compression factor."
+  },
+  {
+   "id": 4,
+   "source": "Opus",
+   "relation": "measured_by",
+   "target": "compression factor",
+   "verdict": "supported",
+   "reason": "Quote states Opus at 1.5x median compression."
+  },
+  {
+   "id": 5,
+   "source": "GPT-6 Astra",
+   "relation": "part_of",
+   "target": "Codex OAuth route",
+   "verdict": "co_mention",
+   "reason": "GPT-6 Astra is mentioned on the Codex OAuth route, not as a component."
+  },
+  {
+   "id": 6,
+   "source": "Hermes",
+   "relation": "uses",
+   "target": "prepared pass",
+   "verdict": "co_mention",
+   "reason": "Hermes trigger and prepared pass are mentioned together, not as use."
+  }
+ ]
+}

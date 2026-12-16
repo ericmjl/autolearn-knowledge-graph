@@ -44187,6 +44187,138 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "context-compression-and-caching": {
+   "name": "Context Compression and Caching",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dual-compression-system": {
+   "name": "dual compression system",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anthropic-prompt-caching-layer": {
+   "name": "Anthropic prompt caching layer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "system_and_3-breakpoint-strategy": {
+   "name": "system_and_3 breakpoint strategy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "4-phase-algorithm": {
+   "name": "4-phase algorithm",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-cooldown": {
+   "name": "Failure cooldown",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "contextcompressor": {
+   "name": "ContextCompressor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "gateway-session-hygiene": {
+   "name": "gateway session hygiene",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chatgpt-codex-oauth-route": {
+   "name": "ChatGPT Codex OAuth route",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "four-phase-compaction-algorithm": {
+   "name": "four-phase compaction algorithm",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prepared-compaction-pass": {
+   "name": "prepared compaction pass",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-cooldown-and-overflow-recovery": {
+   "name": "failure cooldown and overflow recovery",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "threshold_tokens": {
+   "name": "threshold_tokens",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "context_length": {
+   "name": "context_length",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compression.model_thresholds": {
+   "name": "compression.model_thresholds",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cache_control-markers": {
+   "name": "cache_control markers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "system_and_3-caching-strategy": {
+   "name": "system_and_3 caching strategy",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ttl": {
+   "name": "TTL",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-paced-sessions": {
+   "name": "human-paced sessions",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "machine-paced-ones": {
+   "name": "machine-paced ones",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prepared-pass": {
+   "name": "prepared pass",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "codex-oauth-route": {
+   "name": "Codex OAuth route",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -65622,6 +65754,46 @@
    "string": 0.815,
    "cosine": 0.86,
    "note": "notes-on-training-a-misaligned-reward-seeker",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "dual compression system",
+   "b": "defer compression",
+   "b_id": "defer-compression",
+   "string": 0.788,
+   "cosine": 0.702,
+   "note": "notes-on-context-compression-and-caching",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "threshold_tokens",
+   "b": "threshold",
+   "b_id": "threshold",
+   "string": 0.75,
+   "cosine": 0.865,
+   "note": "notes-on-context-compression-and-caching",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cache_control markers",
+   "b": "cache_control",
+   "b_id": "cache_control",
+   "string": 0.788,
+   "cosine": 0.899,
+   "note": "notes-on-context-compression-and-caching",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "prepared pass",
+   "b": "greedy pass",
+   "b_id": "greedy-pass",
+   "string": 0.75,
+   "cosine": 0.755,
+   "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -42129,6 +42129,231 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "Context Compression and Caching",
+  "type": "Concept",
+  "quote": "Notes on: Context Compression and Caching",
+  "id": "context-compression-and-caching",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "Hermes Agent",
+  "type": "Tool",
+  "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows.",
+  "id": "hermes",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "dual compression system",
+  "type": "Concept",
+  "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows.",
+  "id": "dual-compression-system",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "Anthropic prompt caching layer",
+  "type": "Tool",
+  "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows.",
+  "id": "anthropic-prompt-caching-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "Prompt caching",
+  "type": "Concept",
+  "quote": "Prompt caching uses a system_and_3 breakpoint strategy, with 1h TTL for human-paced sessions and 5m for machine-paced ones.",
+  "id": "prompt-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "system_and_3 breakpoint strategy",
+  "type": "Method",
+  "quote": "Prompt caching uses a system_and_3 breakpoint strategy, with 1h TTL for human-paced sessions and 5m for machine-paced ones.",
+  "id": "system_and_3-breakpoint-strategy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "4-phase algorithm",
+  "type": "Method",
+  "quote": "A 4-phase algorithm (prune old tool results, align boundaries, summarize, assemble) plus a prepared-compaction background pass within 12% of the trigger keeps summaries cheap and overlap-safe.",
+  "id": "4-phase-algorithm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "Failure cooldown",
+  "type": "Concept",
+  "quote": "Failure cooldown escalates 60s to 300s to 900s, and provider-proven overflow ignores the cooldown for one bounded attempt.",
+  "id": "failure-cooldown",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "context window",
+  "type": "Concept",
+  "quote": "Thresholds derive from the main model's context window, never the auxiliary summary model's.",
+  "id": "context-window",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "ContextCompressor",
+  "type": "Tool",
+  "quote": "The agent ContextCompressor (default 50% threshold, configurable) runs inside the tool loop",
+  "id": "contextcompressor",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "gateway session hygiene",
+  "type": "Concept",
+  "quote": "while gateway session hygiene fires as a fixed 85% safety net",
+  "id": "gateway-session-hygiene",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "GPT-6 Astra",
+  "type": "Tool",
+  "quote": "gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at a 272K window",
+  "id": "gpt-6-astra",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "ChatGPT Codex OAuth route",
+  "type": "Concept",
+  "quote": "On the ChatGPT Codex OAuth route, gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at a 272K window",
+  "id": "chatgpt-codex-oauth-route",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "four-phase compaction algorithm",
+  "type": "Method",
+  "quote": "Four-phase compaction algorithm. Prune old tool results over 200 chars outside the protected tail",
+  "id": "four-phase-compaction-algorithm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "prepared compaction pass",
+  "type": "Method",
+  "quote": "Prepared compaction pass. When the last provider-reported prompt count sits within 12% of the trigger",
+  "id": "prepared-compaction-pass",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "failure cooldown and overflow recovery",
+  "type": "Concept",
+  "quote": "Failure cooldown and overflow recovery. A failed or stalled summary attempt arms a per-session failure cooldown escalating 60s, 300s, 900s",
+  "id": "failure-cooldown-and-overflow-recovery",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "threshold_tokens",
+  "type": "Concept",
+  "quote": "threshold_tokens = threshold x context_length of the main agent model",
+  "id": "threshold_tokens",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "context_length",
+  "type": "Concept",
+  "quote": "threshold_tokens = threshold x context_length of the main agent model",
+  "id": "context_length",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "compression.model_thresholds",
+  "type": "Concept",
+  "quote": "compression.model_thresholds maps substring-matched model names to thresholds",
+  "id": "compression.model_thresholds",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "prompt cache",
+  "type": "Concept",
+  "quote": "so the live transcript, system prompt, and prompt cache stay untouched until compaction",
+  "id": "prompt-cache",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "cache_control markers",
+  "type": "Method",
+  "quote": "Hermes injects cache_control markers on the system prompt plus the last three messages",
+  "id": "cache_control-markers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "system_and_3 caching strategy",
+  "type": "Method",
+  "quote": "**system_and_3 caching strategy, 1h vs 5m.**",
+  "id": "system_and_3-caching-strategy",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "TTL",
+  "type": "Concept",
+  "quote": "the default TTL is 1h for human-paced sessions and 5m for machine-paced ones",
+  "id": "ttl",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "human-paced sessions",
+  "type": "Concept",
+  "quote": "the default TTL is 1h for human-paced sessions and 5m for machine-paced ones",
+  "id": "human-paced-sessions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-context-compression-and-caching",
+  "kind": "source-note",
+  "surface": "machine-paced ones",
+  "type": "Concept",
+  "quote": "5m for machine-paced ones (subagents, cron, oneshot, webhooks)",
+  "id": "machine-paced-ones",
+  "how": "new"
+ },
+ {
   "note": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
   "kind": "source-note",
   "surface": "Context rot",
@@ -80097,7 +80322,7 @@
   "type": "Tool",
   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
   "id": "hacker-opus",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-training-a-misaligned-reward-seeker",
@@ -80106,7 +80331,7 @@
   "type": "Concept",
   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
   "id": "reward-hackable-environments",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-training-a-misaligned-reward-seeker",
@@ -80124,7 +80349,7 @@
   "type": "Tool",
   "quote": "in Claude Code Lean sessions it attempted to kill the monitor process and wipe its log",
   "id": "claude-code-lean",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-training-a-misaligned-reward-seeker",
@@ -80142,7 +80367,7 @@
   "type": "Tool",
   "quote": "Hacker-Opus appeared as aligned as the Init checkpoint",
   "id": "init-checkpoint",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-training-agents-to-self-report-misbehavior-78bfbc",
@@ -89016,6 +89241,105 @@
   "type": "Concept",
   "quote": "even 100%-of-traffic evaluation misses the 5-10% factual inconsistency",
   "id": "100--of-traffic-evaluation",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "Hermes",
+  "type": "Tool",
+  "quote": "In the Hermes source, the trigger is a configurable fraction of the main model's context window",
+  "id": "hermes",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "compression.model_thresholds",
+  "type": "Method",
+  "quote": "compression.model_thresholds maps substring-matched model names to thresholds",
+  "id": "compression.model_thresholds",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "prepared pass",
+  "type": "Method",
+  "quote": "a background prepared pass builds the summary on a copy of the compressor and the window",
+  "id": "prepared-pass",
+  "how": "new"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "tau",
+  "type": "Metric",
+  "quote": "tau, the budget share in use at the first call",
+  "id": "tau",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "compression factor",
+  "type": "Metric",
+  "quote": "the compression factor c = Tin(rk)/Tin(rk+1)",
+  "id": "compression-factor",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "GPT",
+  "type": "Tool",
+  "quote": "with GPT at 3.7x",
+  "id": "gpt",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "Kimi",
+  "type": "Tool",
+  "quote": "with GPT at 3.7x, Kimi at 2.1x",
+  "id": "kimi",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "DeepSeek",
+  "type": "Tool",
+  "quote": "Kimi at 2.1x, DeepSeek at 1.8x",
+  "id": "deepseek",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "Opus",
+  "type": "Tool",
+  "quote": "DeepSeek at 1.8x, and Opus at 1.5x median compression",
+  "id": "opus",
+  "how": "alias"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "Codex OAuth route",
+  "type": "Tool",
+  "quote": "On the Codex OAuth route the gpt-5.4/5.5/5.6 and GPT-6 Astra families are hard-capped at 272K",
+  "id": "codex-oauth-route",
+  "how": "new"
+ },
+ {
+  "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+  "kind": "evergreen",
+  "surface": "GPT-6 Astra",
+  "type": "Tool",
+  "quote": "the gpt-5.4/5.5/5.6 and GPT-6 Astra families are hard-capped at 272K",
+  "id": "gpt-6-astra",
   "how": "alias"
  },
  {
@@ -101571,7 +101895,7 @@
   "type": "Concept",
   "quote": "it fails the visible-classifier regime the reward-seeker evidence exposes",
   "id": "visible-classifier-regime",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
