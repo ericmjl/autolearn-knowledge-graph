@@ -45054,6 +45054,114 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "cord": {
+   "name": "CORD",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qmix": {
+   "name": "QMIX",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refil": {
+   "name": "REFIL",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mpe": {
+   "name": "MPE",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "smac": {
+   "name": "SMAC",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "copa": {
+   "name": "COPA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alma": {
+   "name": "ALMA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aqmix": {
+   "name": "AQMIX",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sog": {
+   "name": "SOG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "roma": {
+   "name": "ROMA",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "maxent": {
+   "name": "MaxEnt",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causal-graph": {
+   "name": "causal graph",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role-influence": {
+   "name": "Role influence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role-volume": {
+   "name": "Role volume",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "correlation-coefficient-c": {
+   "name": "correlation coefficient c",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role-entropy": {
+   "name": "role entropy",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role-similarity-matrix": {
+   "name": "role-similarity matrix",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "heterogeneous-roles": {
+   "name": "heterogeneous roles",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -66979,6 +67087,66 @@
    "string": 0.857,
    "cosine": 0.878,
    "note": "notes-on-openai-ai-sdk",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CORD",
+   "b": "Code",
+   "b_id": "code",
+   "string": 0.75,
+   "cosine": 0.773,
+   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "COPA",
+   "b": "OPA",
+   "b_id": "opa",
+   "string": 0.857,
+   "cosine": 0.655,
+   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ALMA",
+   "b": "alem",
+   "b_id": "alem",
+   "string": 0.75,
+   "cosine": 0.699,
+   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AQMIX",
+   "b": "QMIX",
+   "b_id": "qmix",
+   "string": 0.889,
+   "cosine": 0.889,
+   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Role volume",
+   "b": "token volume",
+   "b_id": "token-volume",
+   "string": 0.783,
+   "cosine": 0.78,
+   "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "heterogeneous roles",
+   "b": "Heterogeneous teams",
+   "b_id": "heterogeneous-teams",
+   "string": 0.833,
+   "cosine": 0.834,
+   "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

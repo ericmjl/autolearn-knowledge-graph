@@ -1,0 +1,94 @@
+{
+ "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+ "verifier_version": "v2",
+ "candidates": 10,
+ "prompt_tokens": 1356,
+ "completion_tokens": 1028,
+ "reasoning_tokens": 651,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 33.1,
+ "completion_tokens_all": 1028,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "CORD",
+   "relation": "evaluated_on",
+   "target": "MPE",
+   "verdict": "supported",
+   "reason": "Quote states CORD achieves better performance across MPE resource collection."
+  },
+  {
+   "id": 1,
+   "source": "CORD",
+   "relation": "evaluated_on",
+   "target": "SMAC",
+   "verdict": "supported",
+   "reason": "Quote states CORD achieves better performance across multi-task SMAC."
+  },
+  {
+   "id": 2,
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "COPA",
+   "verdict": "supported",
+   "reason": "Quote says CORD achieves better performance than COPA."
+  },
+  {
+   "id": 3,
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "ALMA",
+   "verdict": "supported",
+   "reason": "Quote says CORD achieves better performance than ALMA."
+  },
+  {
+   "id": 4,
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "AQMIX",
+   "verdict": "supported",
+   "reason": "Quote says CORD achieves better performance than AQMIX."
+  },
+  {
+   "id": 5,
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "REFIL",
+   "verdict": "supported",
+   "reason": "Quote says CORD achieves better performance than REFIL."
+  },
+  {
+   "id": 6,
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "SOG",
+   "verdict": "supported",
+   "reason": "Quote says CORD achieves better performance than SOG."
+  },
+  {
+   "id": 7,
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "ROMA",
+   "verdict": "supported",
+   "reason": "Quote says CORD achieves better performance than ROMA."
+  },
+  {
+   "id": 8,
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "MaxEnt",
+   "verdict": "supported",
+   "reason": "Quote says CORD substantially outperforms MaxEnt."
+  },
+  {
+   "id": 9,
+   "source": "CORD",
+   "relation": "depends_on",
+   "target": "causal graph",
+   "verdict": "supported",
+   "reason": "Quote says role assignment uses a constraint from a causal graph."
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "cdcdc20ebb212106",
+ "extracted_at": "2026-12-16T08:17:11-05:00",
+ "prompt_tokens": 1735,
+ "completion_tokens": 4295,
+ "reasoning_tokens": 2923,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 183.8,
+ "completion_tokens_all": 4295,
+ "entities": [
+  {
+   "name": "CORD",
+   "type": "Method",
+   "quote": "CORD is a hierarchical multi-agent reinforcement learning approach that makes cooperative policies generalize to unseen teams and unseen agents."
+  },
+  {
+   "name": "QMIX",
+   "type": "Method",
+   "quote": "Both terms become intrinsic rewards that extend QMIX or REFIL for end-to-end training."
+  },
+  {
+   "name": "REFIL",
+   "type": "Method",
+   "quote": "Both terms become intrinsic rewards that extend QMIX or REFIL for end-to-end training."
+  },
+  {
+   "name": "MPE",
+   "type": "Dataset",
+   "quote": "Evaluated on resource collection in MPE and multi-task SMAC"
+  },
+  {
+   "name": "SMAC",
+   "type": "Dataset",
+   "quote": "Evaluated on resource collection in MPE and multi-task SMAC"
+  },
+  {
+   "name": "COPA",
+   "type": "Method",
+   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA"
+  },
+  {
+   "name": "ALMA",
+   "type": "Method",
+   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA"
+  },
+  {
+   "name": "AQMIX",
+   "type": "Method",
+   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA"
+  },
+  {
+   "name": "SOG",
+   "type": "Method",
+   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA"
+  },
+  {
+   "name": "ROMA",
+   "type": "Method",
+   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA"
+  },
+  {
+   "name": "MaxEnt",
+   "type": "Method",
+   "quote": "CORD substantially outperforms MaxEnt (uniform random role distribution)"
+  },
+  {
+   "name": "causal graph",
+   "type": "Concept",
+   "quote": "under a constraint tied to a causal graph between agents"
+  }
+ ],
+ "relations": [
+  {
+   "source": "CORD",
+   "relation": "evaluated_on",
+   "target": "MPE",
+   "quote": "Across MPE resource collection and multi-task SMAC, CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CORD achieves better performance across MPE resource collection."
+  },
+  {
+   "source": "CORD",
+   "relation": "evaluated_on",
+   "target": "SMAC",
+   "quote": "Across MPE resource collection and multi-task SMAC, CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CORD achieves better performance across multi-task SMAC."
+  },
+  {
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "COPA",
+   "quote": "Across MPE resource collection and multi-task SMAC, CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORD achieves better performance than COPA."
+  },
+  {
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "ALMA",
+   "quote": "Across MPE resource collection and multi-task SMAC, CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORD achieves better performance than ALMA."
+  },
+  {
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "AQMIX",
+   "quote": "Across MPE resource collection and multi-task SMAC, CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORD achieves better performance than AQMIX."
+  },
+  {
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "REFIL",
+   "quote": "Across MPE resource collection and multi-task SMAC, CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORD achieves better performance than REFIL."
+  },
+  {
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "SOG",
+   "quote": "Across MPE resource collection and multi-task SMAC, CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORD achieves better performance than SOG."
+  },
+  {
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "ROMA",
+   "quote": "Across MPE resource collection and multi-task SMAC, CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORD achieves better performance than ROMA."
+  },
+  {
+   "source": "CORD",
+   "relation": "improves_on",
+   "target": "MaxEnt",
+   "quote": "CORD substantially outperforms MaxEnt (uniform random role distribution)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says CORD substantially outperforms MaxEnt."
+  },
+  {
+   "source": "CORD",
+   "relation": "depends_on",
+   "target": "causal graph",
+   "quote": "CORD makes cooperation generalizable to unseen teams and agents. A high-level controller assigns roles to low-level agents by maximizing the entropy of the role distribution under a constraint from a causal graph",
+   "verifier": "supported",
+   "verifier_reason": "Quote says role assignment uses a constraint from a causal graph."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 10
+ },
+ "rejected_by_verifier": []
+}

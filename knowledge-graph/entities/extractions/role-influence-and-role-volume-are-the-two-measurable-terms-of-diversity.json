@@ -1,0 +1,148 @@
+{
+ "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "51dab344ebc54aa9",
+ "extracted_at": "2026-12-16T08:17:59-05:00",
+ "prompt_tokens": 1421,
+ "completion_tokens": 5730,
+ "reasoning_tokens": 4661,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 231.8,
+ "completion_tokens_all": 5730,
+ "entities": [
+  {
+   "name": "Role influence",
+   "type": "Concept",
+   "quote": "Role influence and role volume are the two measurable terms of architectural diversity."
+  },
+  {
+   "name": "Role volume",
+   "type": "Concept",
+   "quote": "Role influence and role volume are the two measurable terms of architectural diversity."
+  },
+  {
+   "name": "Architectural diversity",
+   "type": "Concept",
+   "quote": "Role influence and role volume are the two measurable terms of architectural diversity."
+  },
+  {
+   "name": "CORD",
+   "type": "Paper",
+   "quote": "In the CORD source, a high-level controller assigns roles to low-level agents by maximizing the role entropy under a causal-graph constraint"
+  },
+  {
+   "name": "Ringelmann",
+   "type": "Paper",
+   "quote": "in the Ringelmann source, that fit is a two-parameter form in (c, β)"
+  },
+  {
+   "name": "N_eff",
+   "type": "Metric",
+   "quote": "the ceiling a roster reaches is N_eff, not roster size"
+  },
+  {
+   "name": "correlation coefficient c",
+   "type": "Metric",
+   "quote": "heterogeneous roles are the one architectural move that lowers the correlation coefficient c"
+  },
+  {
+   "name": "role entropy",
+   "type": "Concept",
+   "quote": "by maximizing the role entropy under a causal-graph constraint"
+  },
+  {
+   "name": "mutual information",
+   "type": "Concept",
+   "quote": "that objective decomposes into mutual information between a role and the influence vector of the other agents"
+  },
+  {
+   "name": "role-similarity matrix",
+   "type": "Concept",
+   "quote": "plus the determinant of the role-similarity matrix"
+  },
+  {
+   "name": "heterogeneous roles",
+   "type": "Concept",
+   "quote": "heterogeneous roles are the one architectural move that lowers the correlation coefficient c"
+  },
+  {
+   "name": "controller",
+   "type": "Concept",
+   "quote": "role assignment needing periodic global information and a controller"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Role influence",
+   "relation": "part_of",
+   "target": "Architectural diversity",
+   "quote": "Role influence and role volume are the two measurable terms of architectural diversity.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly names role influence as one of two measurable terms of architectural diversity."
+  },
+  {
+   "source": "Role volume",
+   "relation": "part_of",
+   "target": "Architectural diversity",
+   "quote": "Role influence and role volume are the two measurable terms of architectural diversity.",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly names role volume as one of two measurable terms of architectural diversity."
+  },
+  {
+   "source": "CORD",
+   "relation": "uses",
+   "target": "role entropy",
+   "quote": "In the CORD source, a high-level controller assigns roles to low-level agents by maximizing the role entropy under a causal-graph constraint",
+   "verifier": "supported",
+   "verifier_reason": "CORD source assigns roles by maximizing role entropy.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "mutual information",
+   "relation": "part_of",
+   "target": "role entropy",
+   "quote": "In the CORD source, a high-level controller assigns roles to low-level agents by maximizing the role entropy under a causal-graph constraint, and that objective decomposes into mutual information between a role and the influence vector of the other agents",
+   "verifier": "supported",
+   "verifier_reason": "Role entropy objective decomposes into mutual information plus determinant term."
+  },
+  {
+   "source": "CORD",
+   "relation": "depends_on",
+   "target": "controller",
+   "quote": "In the CORD source, the price is role assignment needing periodic global information and a controller",
+   "verifier": "supported",
+   "verifier_reason": "CORD role assignment needs periodic global information and a controller."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "role-similarity matrix",
+   "relation": "uses",
+   "target": "role entropy",
+   "quote": "In the CORD source, a high-level controller assigns roles to low-level agents by maximizing the role entropy under a causal-graph constraint, and that objective decomposes into mutual information between a role and the influence vector of the other agents, plus the determinant of the role-similarity matrix",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote links role entropy to determinant of role-similarity matrix, not matrix using entropy."
+  },
+  {
+   "source": "Ringelmann",
+   "relation": "uses",
+   "target": "correlation coefficient c",
+   "quote": "heterogeneous roles are the one architectural move that lowers the correlation coefficient c; in the Ringelmann source, that fit is a two-parameter form in (c, β)",
+   "verifier": "supported",
+   "verifier_reason": "Ringelmann fit is a two-parameter form in (c, β), using correlation coefficient c.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

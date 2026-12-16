@@ -1,0 +1,70 @@
+{
+ "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1168,
+ "completion_tokens": 1067,
+ "reasoning_tokens": 775,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.1,
+ "completion_tokens_all": 1067,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Role influence",
+   "relation": "part_of",
+   "target": "Architectural diversity",
+   "verdict": "supported",
+   "reason": "Quote explicitly names role influence as one of two measurable terms of architectural diversity."
+  },
+  {
+   "id": 1,
+   "source": "Role volume",
+   "relation": "part_of",
+   "target": "Architectural diversity",
+   "verdict": "supported",
+   "reason": "Quote explicitly names role volume as one of two measurable terms of architectural diversity."
+  },
+  {
+   "id": 2,
+   "source": "CORD",
+   "relation": "uses",
+   "target": "role entropy",
+   "verdict": "supported",
+   "reason": "CORD source assigns roles by maximizing role entropy."
+  },
+  {
+   "id": 3,
+   "source": "mutual information",
+   "relation": "part_of",
+   "target": "role entropy",
+   "verdict": "supported",
+   "reason": "Role entropy objective decomposes into mutual information plus determinant term."
+  },
+  {
+   "id": 4,
+   "source": "role-similarity matrix",
+   "relation": "uses",
+   "target": "role entropy",
+   "verdict": "co_mention",
+   "reason": "Quote links role entropy to determinant of role-similarity matrix, not matrix using entropy."
+  },
+  {
+   "id": 5,
+   "source": "Ringelmann",
+   "relation": "uses",
+   "target": "correlation coefficient c",
+   "verdict": "supported",
+   "reason": "Ringelmann fit is a two-parameter form in (c, β), using correlation coefficient c."
+  },
+  {
+   "id": 6,
+   "source": "CORD",
+   "relation": "depends_on",
+   "target": "controller",
+   "verdict": "supported",
+   "reason": "CORD role assignment needs periodic global information and a controller."
+  }
+ ]
+}

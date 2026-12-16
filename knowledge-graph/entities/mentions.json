@@ -6540,7 +6540,7 @@
   "type": "Method",
   "quote": "allowedTools keeps the prompt cache intact because it sends the full tool list",
   "id": "allowedtools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
@@ -6549,7 +6549,7 @@
   "type": "Method",
   "quote": "while activeTools removes tools from the request and invalidates the cache whenever the allow-list changes",
   "id": "activetools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
@@ -6558,7 +6558,7 @@
   "type": "Method",
   "quote": "additionalTools adds the point-in-conversation load",
   "id": "additionaltools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
@@ -6567,7 +6567,7 @@
   "type": "Method",
   "quote": "omitFromRequestTools omits only the top-level definition, forces automatic tool choice",
   "id": "omitfromrequesttools",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
@@ -6585,7 +6585,7 @@
   "type": "Tool",
   "quote": "According to the AI SDK source, allowedTools is a Responses-API option",
   "id": "ai-sdk",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
@@ -6603,7 +6603,7 @@
   "type": "Concept",
   "quote": "allowedTools is a Responses-API option that overrides the request-level toolChoice",
   "id": "toolchoice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
@@ -6621,7 +6621,7 @@
   "type": "Concept",
   "quote": "An empty system message with allowSystemInMessages: true places tools at any other point in the conversation",
   "id": "allowsysteminmessages",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
@@ -6630,7 +6630,7 @@
   "type": "Concept",
   "quote": "an additionalTools entry attached to a tool-result part emits an additional_tools item immediately after it",
   "id": "tool-result-part",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
@@ -6648,7 +6648,7 @@
   "type": "Concept",
   "quote": "additionalTools rather than a re-declared tool list to inject tools mid-conversation",
   "id": "re-declared-tool-list",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
@@ -43461,6 +43461,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "CORD",
+  "type": "Method",
+  "quote": "CORD is a hierarchical multi-agent reinforcement learning approach that makes cooperative policies generalize to unseen teams and unseen agents.",
+  "id": "cord",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "QMIX",
+  "type": "Method",
+  "quote": "Both terms become intrinsic rewards that extend QMIX or REFIL for end-to-end training.",
+  "id": "qmix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "REFIL",
+  "type": "Method",
+  "quote": "Both terms become intrinsic rewards that extend QMIX or REFIL for end-to-end training.",
+  "id": "refil",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "MPE",
+  "type": "Dataset",
+  "quote": "Evaluated on resource collection in MPE and multi-task SMAC",
+  "id": "mpe",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "SMAC",
+  "type": "Dataset",
+  "quote": "Evaluated on resource collection in MPE and multi-task SMAC",
+  "id": "smac",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "COPA",
+  "type": "Method",
+  "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+  "id": "copa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "ALMA",
+  "type": "Method",
+  "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+  "id": "alma",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "AQMIX",
+  "type": "Method",
+  "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+  "id": "aqmix",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "SOG",
+  "type": "Method",
+  "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+  "id": "sog",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "ROMA",
+  "type": "Method",
+  "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
+  "id": "roma",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "MaxEnt",
+  "type": "Method",
+  "quote": "CORD substantially outperforms MaxEnt (uniform random role distribution)",
+  "id": "maxent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+  "kind": "source-note",
+  "surface": "causal graph",
+  "type": "Concept",
+  "quote": "under a constraint tied to a causal graph between agents",
+  "id": "causal-graph",
+  "how": "new"
+ },
+ {
   "note": "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
   "kind": "source-note",
   "surface": "CORTEX",
@@ -67983,7 +68091,7 @@
   "type": "Method",
   "quote": "Server-executed (hosted): OpenAI searches across the deferred tools declared in the request",
   "id": "server-executed",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-openai-ai-sdk",
@@ -67992,7 +68100,7 @@
   "type": "Method",
   "quote": "Client-executed: the model emits a tool_search_call with execution: 'client'",
   "id": "client-executed",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-openai-ai-sdk",
@@ -97665,6 +97773,114 @@
   "type": "Metric",
   "quote": "planner-critical on MedAgentBench (phi_P 29.0% versus phi_E 3.0%)",
   "id": "phi_p",
+  "how": "alias"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "Role influence",
+  "type": "Concept",
+  "quote": "Role influence and role volume are the two measurable terms of architectural diversity.",
+  "id": "role-influence",
+  "how": "new"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "Role volume",
+  "type": "Concept",
+  "quote": "Role influence and role volume are the two measurable terms of architectural diversity.",
+  "id": "role-volume",
+  "how": "new"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "Architectural diversity",
+  "type": "Concept",
+  "quote": "Role influence and role volume are the two measurable terms of architectural diversity.",
+  "id": "architectural-diversity",
+  "how": "alias"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "CORD",
+  "type": "Paper",
+  "quote": "In the CORD source, a high-level controller assigns roles to low-level agents by maximizing the role entropy under a causal-graph constraint",
+  "id": "cord",
+  "how": "alias"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "Ringelmann",
+  "type": "Paper",
+  "quote": "in the Ringelmann source, that fit is a two-parameter form in (c, β)",
+  "id": "ringelmann",
+  "how": "alias"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "N_eff",
+  "type": "Metric",
+  "quote": "the ceiling a roster reaches is N_eff, not roster size",
+  "id": "n_eff",
+  "how": "alias"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "correlation coefficient c",
+  "type": "Metric",
+  "quote": "heterogeneous roles are the one architectural move that lowers the correlation coefficient c",
+  "id": "correlation-coefficient-c",
+  "how": "new"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "role entropy",
+  "type": "Concept",
+  "quote": "by maximizing the role entropy under a causal-graph constraint",
+  "id": "role-entropy",
+  "how": "new"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "mutual information",
+  "type": "Concept",
+  "quote": "that objective decomposes into mutual information between a role and the influence vector of the other agents",
+  "id": "mutual-information",
+  "how": "alias"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "role-similarity matrix",
+  "type": "Concept",
+  "quote": "plus the determinant of the role-similarity matrix",
+  "id": "role-similarity-matrix",
+  "how": "new"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "heterogeneous roles",
+  "type": "Concept",
+  "quote": "heterogeneous roles are the one architectural move that lowers the correlation coefficient c",
+  "id": "heterogeneous-roles",
+  "how": "new"
+ },
+ {
+  "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+  "kind": "evergreen",
+  "surface": "controller",
+  "type": "Concept",
+  "quote": "role assignment needing periodic global information and a controller",
+  "id": "controller",
   "how": "alias"
  },
  {
