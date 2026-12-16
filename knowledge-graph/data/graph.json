@@ -32525,6 +32525,96 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/harness-rankings-do-not-transfer-across-models.md"
+    },
+    {
+      "id": "harness-itself",
+      "type": "Concept",
+      "label": "Harness Itself",
+      "created_at": "2026-12-16T22:12:42.851088Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+        "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
+        "harness-evolution-makes-the-harness-itself-the-optimization-target",
+        "harness-rankings-do-not-transfer-across-models",
+        "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
+        "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
+        "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+        "reusable-allow-rules-widen-authority-beyond-the-approved-task"
+      ]
+    },
+    {
+      "id": "every-harness",
+      "type": "Concept",
+      "label": "Every Harness",
+      "created_at": "2026-12-16T22:12:42.851088Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "harness-configuration-is-per-model-across-every-knob",
+        "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+        "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+        "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+        "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+        "notes-on-harness-design-for-long-running-apps",
+        "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+        "notes-on-when-the-ai-agent-can-edit-the-evidence-workos"
+      ]
+    },
+    {
+      "id": "raw-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "type": "RawArticle",
+      "label": "Cheapest coding agent per solved issue: ten harnesses compared | AgentField",
+      "title": "Cheapest coding agent per solved issue: ten harnesses compared | AgentField",
+      "url": "https://agentfield.ai/benchmarks/coding-agent-cost-per-solved-issue",
+      "hash_sha256": "a7772972cc349671",
+      "fetched_at": "2026-12-16T22:02:13Z",
+      "fetch_status": "ok",
+      "domain": "agentfield.ai",
+      "path": "raw/cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield.md",
+      "created_at": "2026-12-16T22:12:42Z"
+    },
+    {
+      "id": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "type": "SourceNote",
+      "label": "Notes on: Cheapest coding agent per solved issue: ten harnesses compared | AgentField",
+      "title": "Notes on: Cheapest coding agent per solved issue: ten harnesses compared | AgentField",
+      "raw": "cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "url": "https://agentfield.ai/benchmarks/coding-agent-cost-per-solved-issue",
+      "created_at": "2026-12-16T22:02:36Z",
+      "updated_at": "2026-12-16T22:02:36Z",
+      "path": "source-notes/notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield.md"
+    },
+    {
+      "id": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+      "type": "EvergreenNote",
+      "label": "Cost per solved task exposes the harness's token burn at fixed model price",
+      "title": "Cost per solved task exposes the harness's token burn at fixed model price",
+      "slug": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+      "inputs": [
+        "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+        "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings"
+      ],
+      "provenance_urls": [
+        "https://agentfield.ai/benchmarks/coding-agent-cost-per-solved-issue",
+        "https://toloka.ai/blog/same-model-same-tasks-4-times-the-cost-the-harness-nobody-reports/",
+        "https://arena.ai/blog/coding-agents-harness-tax",
+        "https://cursor.com/blog/reward-hacking-coding-benchmarks",
+        "https://eugeneyan.com/writing/cybersecurity-evals",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339",
+        "https://simonwillison.net/2026/Aug/27/breaking-claude-code-opus-5-auto-mode/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-16T22:09:18Z",
+      "updated_at": "2026-12-16T22:09:18Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price.md"
     }
   ],
   "edges": [
@@ -49359,6 +49449,69 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "target": "mcp-server",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "target": "token-consumption",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "target": "agent-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-rankings-do-not-transfer-across-models",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-rankings-do-not-transfer-across-models",
+      "target": "harness-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-rankings-do-not-transfer-across-models",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49952,6 +50105,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents",
       "target": "raw-characterizing-and-detecting-unfaithful-work-reports-by-coding-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "target": "raw-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield"
     },
     {
       "type": "SUMMARIZES",
@@ -54567,6 +54725,16 @@
       "target": "agentic-spend-is-engineered-not-priced-by-the-token",
       "why": "Note A builds on Note B by adding the accepted-unit metric discipline, crossover arithmetic, and budget-by-consequence structure.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+      "target": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+      "target": "agent-benchmark-scores-need-the-harness-cost-per-solved-task-and-trial-endings"
     },
     {
       "type": "SYNTHESIZES",
@@ -60103,64 +60271,134 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
-      "target": "mcp-server",
+      "source": "notes-on-ahe-deep-dive-how-coding-agent-harnesses-automatically-evolve",
+      "target": "every-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
-      "target": "harness-choice",
+      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "target": "every-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
-      "target": "token-consumption",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
-      "target": "tool-calls",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
-      "target": "agent-harness",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
       "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harness-rankings-do-not-transfer-across-models",
-      "target": "tool-calls",
+      "source": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+      "target": "agent-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harness-rankings-do-not-transfer-across-models",
-      "target": "harness-choice",
+      "source": "notes-on-co-evolving-harnesses-and-models-on-policy-correction-helps-weaker-models-catch-up-where",
+      "target": "every-harness",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harness-rankings-do-not-transfer-across-models",
+      "source": "notes-on-from-approval-to-abuse-privilege-escalation-attacks-on-harness-protected-coding-agents",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-design-for-long-running-apps",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-the-ai-agent-can-edit-the-evidence-workos",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
       "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "evolved-harnesses-transfer-to-compact-agents-when-the-state-they-encode-is-frozen-not",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-configuration-is-per-model-across-every-knob",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-evolution-makes-the-harness-itself-the-optimization-target",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harness-rankings-do-not-transfer-across-models",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "target": "every-harness",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-evaluation-gates-harness-evolution-layered-checks-only-guide-it",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "regularized-selection-keeps-evolved-harnesses-from-memorizing-their-benchmarks",
+      "target": "harness-itself",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "reusable-allow-rules-widen-authority-beyond-the-approved-task",
+      "target": "harness-itself",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
