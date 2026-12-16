@@ -1,0 +1,144 @@
+{
+ "note": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c8df77cc60de2404",
+ "extracted_at": "2026-12-16T17:15:50-05:00",
+ "prompt_tokens": 1550,
+ "completion_tokens": 4809,
+ "reasoning_tokens": 3820,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 141.3,
+ "completion_tokens_all": 4809,
+ "entities": [
+  {
+   "name": "AgentField Engineering",
+   "type": "Organization",
+   "quote": "AgentField Engineering compared ten coding-agent harnesses on the full DeepSWE set (113 tasks)"
+  },
+  {
+   "name": "DeepSWE",
+   "type": "Dataset",
+   "quote": "the full DeepSWE set (113 tasks)"
+  },
+  {
+   "name": "DeepSeek V4 Flash",
+   "type": "Tool",
+   "quote": "ten harnesses on DeepSeek V4 Flash"
+  },
+  {
+   "name": "CodeAF",
+   "type": "Tool",
+   "quote": "CodeAF in senior-dev mode spent $24.73 for 62 solved tasks"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code solved 16 tasks for $21.72 ($1.36 each)"
+  },
+  {
+   "name": "mini-swe-agent",
+   "type": "Tool",
+   "quote": "mini-swe-agent paid 76.9 cents (1.9x)"
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "Codex CLI 82.8 cents (2.1x)"
+  },
+  {
+   "name": "official verifiers",
+   "type": "Method",
+   "quote": "using the official verifiers at 0b9fabb"
+  },
+  {
+   "name": "cost per task",
+   "type": "Metric",
+   "quote": "The page separates cost per task from cost per solved task"
+  },
+  {
+   "name": "cost per solved task",
+   "type": "Metric",
+   "quote": "The page separates cost per task from cost per solved task"
+  },
+  {
+   "name": "OpenRouter",
+   "type": "Tool",
+   "quote": "deepseek/deepseek-v4-flash-0731 through OpenRouter"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AgentField Engineering",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "AgentField Engineering compared ten coding-agent harnesses on the full DeepSWE set (113 tasks)",
+   "verifier": "supported",
+   "verifier_reason": "Quote says compared harnesses on the full DeepSWE set."
+  },
+  {
+   "source": "AgentField Engineering",
+   "relation": "uses",
+   "target": "official verifiers",
+   "quote": "AgentField Engineering compared ten coding-agent harnesses on the full DeepSWE set (113 tasks) with the same model, deepseek/deepseek-v4-flash-0731 through OpenRouter, using the official verifiers at 0b9fabb",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says using the official verifiers.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CodeAF",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "On DeepSWE with ten harnesses on DeepSeek V4 Flash, CodeAF spent $24.73 for 62 solved tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote places CodeAF's results on DeepSWE."
+  },
+  {
+   "source": "CodeAF",
+   "relation": "uses",
+   "target": "DeepSeek V4 Flash",
+   "quote": "On DeepSWE with ten harnesses on DeepSeek V4 Flash, CodeAF spent $24.73 for 62 solved tasks",
+   "verifier": "supported",
+   "verifier_reason": "Quote states CodeAF ran on DeepSeek V4 Flash.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "CodeAF",
+   "quote": "Claude Code was 3.4x more expensive per solved task than CodeAF on the same model.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Code and CodeAF against each other on cost."
+  },
+  {
+   "source": "cost per task",
+   "relation": "contrasts_with",
+   "target": "cost per solved task",
+   "quote": "The page separates cost per task from cost per solved task",
+   "verifier": "supported",
+   "verifier_reason": "Quote separates cost per task from cost per solved task."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AgentField Engineering",
+   "relation": "uses",
+   "target": "OpenRouter",
+   "quote": "AgentField Engineering compared ten coding-agent harnesses on the full DeepSWE set (113 tasks) with the same model, deepseek/deepseek-v4-flash-0731 through OpenRouter",
+   "verifier": "co_mention",
+   "verifier_reason": "OpenRouter is the access route/medium, not a tool the source employs."
+  }
+ ]
+}

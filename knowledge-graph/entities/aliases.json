@@ -45739,6 +45739,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "fixed-model-price": {
+   "name": "fixed model price",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentfield": {
+   "name": "AgentField",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "codeaf": {
+   "name": "CodeAF",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-solve-cost": {
+   "name": "per-solve cost",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agentfield-engineering": {
+   "name": "AgentField Engineering",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "official-verifiers": {
+   "name": "official verifiers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-per-task": {
+   "name": "cost per task",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -68084,6 +68126,36 @@
    "string": 0.824,
    "cosine": 0.827,
    "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "per-solve cost",
+   "b": "per-step cost",
+   "b_id": "per-step-cost",
+   "string": 0.815,
+   "cosine": 0.773,
+   "note": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AgentField Engineering",
+   "b": "AgentField",
+   "b_id": "agentfield",
+   "string": 0.625,
+   "cosine": 0.893,
+   "note": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cost per task",
+   "b": "cost per token",
+   "b_id": "cost-per-token",
+   "string": 0.815,
+   "cosine": 0.791,
+   "note": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

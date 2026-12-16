@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1149,
+ "completion_tokens": 695,
+ "reasoning_tokens": 418,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.9,
+ "completion_tokens_all": 695,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AgentField Engineering",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "Quote says compared harnesses on the full DeepSWE set."
+  },
+  {
+   "id": 1,
+   "source": "AgentField Engineering",
+   "relation": "uses",
+   "target": "official verifiers",
+   "verdict": "supported",
+   "reason": "Quote explicitly says using the official verifiers."
+  },
+  {
+   "id": 2,
+   "source": "AgentField Engineering",
+   "relation": "uses",
+   "target": "OpenRouter",
+   "verdict": "co_mention",
+   "reason": "OpenRouter is the access route/medium, not a tool the source employs."
+  },
+  {
+   "id": 3,
+   "source": "CodeAF",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "Quote places CodeAF's results on DeepSWE."
+  },
+  {
+   "id": 4,
+   "source": "CodeAF",
+   "relation": "uses",
+   "target": "DeepSeek V4 Flash",
+   "verdict": "supported",
+   "reason": "Quote states CodeAF ran on DeepSeek V4 Flash."
+  },
+  {
+   "id": 5,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "CodeAF",
+   "verdict": "supported",
+   "reason": "Quote sets Claude Code and CodeAF against each other on cost."
+  },
+  {
+   "id": 6,
+   "source": "cost per task",
+   "relation": "contrasts_with",
+   "target": "cost per solved task",
+   "verdict": "supported",
+   "reason": "Quote separates cost per task from cost per solved task."
+  }
+ ]
+}

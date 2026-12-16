@@ -1,0 +1,132 @@
+{
+ "note": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "baf3e0d482230257",
+ "extracted_at": "2026-12-16T17:16:16-05:00",
+ "prompt_tokens": 1339,
+ "completion_tokens": 5607,
+ "reasoning_tokens": 4636,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 166.6,
+ "completion_tokens_all": 5607,
+ "entities": [
+  {
+   "name": "cost per solved task",
+   "type": "Concept",
+   "quote": "Cost per solved task exposes what a fixed model price hides"
+  },
+  {
+   "name": "fixed model price",
+   "type": "Concept",
+   "quote": "Cost per solved task exposes what a fixed model price hides"
+  },
+  {
+   "name": "AgentField",
+   "type": "Organization",
+   "quote": "According to the AgentField comparison"
+  },
+  {
+   "name": "DeepSeek V4 Flash",
+   "type": "Tool",
+   "quote": "ten harnesses on DeepSeek V4 Flash through OpenRouter"
+  },
+  {
+   "name": "OpenRouter",
+   "type": "Tool",
+   "quote": "ten harnesses on DeepSeek V4 Flash through OpenRouter"
+  },
+  {
+   "name": "DeepSWE",
+   "type": "Dataset",
+   "quote": "across the 113 DeepSWE tasks"
+  },
+  {
+   "name": "CodeAF",
+   "type": "Tool",
+   "quote": "CodeAF in senior-dev mode spent $24.73 for 62 solved tasks, 39.9 cents per solve."
+  },
+  {
+   "name": "mini-swe-agent",
+   "type": "Tool",
+   "quote": "mini-swe-agent paid 76.9 cents, 1.9x"
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "Codex CLI 82.8 cents, 2.1x"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code $21.72 for 16 solved tasks, $1.36 each."
+  },
+  {
+   "name": "per-solve cost",
+   "type": "Metric",
+   "quote": "spread per-solve cost by 3.4x"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AgentField",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "quote": "According to the AgentField comparison, ten harnesses on DeepSeek V4 Flash through OpenRouter across the 113 DeepSWE tasks",
+   "verifier": "supported",
+   "verifier_reason": "AgentField comparison is explicitly across 113 DeepSWE tasks."
+  },
+  {
+   "source": "cost per solved task",
+   "relation": "contrasts_with",
+   "target": "fixed model price",
+   "quote": "Cost per solved task exposes what a fixed model price hides",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets cost per solved task against fixed model price."
+  },
+  {
+   "source": "mini-swe-agent",
+   "relation": "contrasts_with",
+   "target": "Codex CLI",
+   "quote": "mini-swe-agent paid 76.9 cents, 1.9x; Codex CLI 82.8 cents, 2.1x",
+   "verifier": "supported",
+   "verifier_reason": "mini-swe-agent and Codex CLI are compared side by side."
+  },
+  {
+   "source": "CodeAF",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "CodeAF in senior-dev mode spent $24.73 for 62 solved tasks, 39.9 cents per solve. mini-swe-agent paid 76.9 cents, 1.9x; Codex CLI 82.8 cents, 2.1x; Claude Code $21.72 for 16 solved tasks, $1.36 each.",
+   "verifier": "supported",
+   "verifier_reason": "CodeAF and Claude Code are compared on cost/solves."
+  },
+  {
+   "source": "mini-swe-agent",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "quote": "mini-swe-agent paid 76.9 cents, 1.9x; Codex CLI 82.8 cents, 2.1x; Claude Code $21.72 for 16 solved tasks, $1.36 each.",
+   "verifier": "supported",
+   "verifier_reason": "mini-swe-agent and Claude Code are compared side by side."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AgentField",
+   "relation": "uses",
+   "target": "DeepSeek V4 Flash",
+   "quote": "According to the AgentField comparison, ten harnesses on DeepSeek V4 Flash through OpenRouter across the 113 DeepSWE tasks",
+   "verifier": "co_mention",
+   "verifier_reason": "DeepSeek V4 Flash is used by the harnesses, not AgentField itself."
+  }
+ ]
+}

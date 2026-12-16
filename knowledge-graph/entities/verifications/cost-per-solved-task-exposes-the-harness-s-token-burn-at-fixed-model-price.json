@@ -1,0 +1,62 @@
+{
+ "note": "cost-per-solved-task-exposes-the-harness-s-token-burn-at-fixed-model-price",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1162,
+ "completion_tokens": 833,
+ "reasoning_tokens": 592,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 19.8,
+ "completion_tokens_all": 833,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AgentField",
+   "relation": "evaluated_on",
+   "target": "DeepSWE",
+   "verdict": "supported",
+   "reason": "AgentField comparison is explicitly across 113 DeepSWE tasks."
+  },
+  {
+   "id": 1,
+   "source": "AgentField",
+   "relation": "uses",
+   "target": "DeepSeek V4 Flash",
+   "verdict": "co_mention",
+   "reason": "DeepSeek V4 Flash is used by the harnesses, not AgentField itself."
+  },
+  {
+   "id": 2,
+   "source": "cost per solved task",
+   "relation": "contrasts_with",
+   "target": "fixed model price",
+   "verdict": "supported",
+   "reason": "Quote sets cost per solved task against fixed model price."
+  },
+  {
+   "id": 3,
+   "source": "mini-swe-agent",
+   "relation": "contrasts_with",
+   "target": "Codex CLI",
+   "verdict": "supported",
+   "reason": "mini-swe-agent and Codex CLI are compared side by side."
+  },
+  {
+   "id": 4,
+   "source": "CodeAF",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "CodeAF and Claude Code are compared on cost/solves."
+  },
+  {
+   "id": 5,
+   "source": "mini-swe-agent",
+   "relation": "contrasts_with",
+   "target": "Claude Code",
+   "verdict": "supported",
+   "reason": "mini-swe-agent and Claude Code are compared side by side."
+  }
+ ]
+}
