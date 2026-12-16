@@ -12539,16 +12539,18 @@
       "slug": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
       "inputs": [
         "notes-on-path-dependence-under-adaptive-ai-delegation-oscholar",
-        "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it"
+        "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
+        "notes-on-how-ai-impacts-skill-formation"
       ],
       "provenance_urls": [
         "https://oscholar.cn/paper/967057",
         "https://www.anthropic.com/research/AI-assistance-coding-skills",
         "https://larsfaye.com/articles/agentic-coding-is-a-trap",
-        "https://x.com/karpathy/status/2015883857489522876"
+        "https://x.com/karpathy/status/2015883857489522876",
+        "https://arxiv.org/html/2601.20245v2"
       ],
       "created_at": "2026-12-01T20:04:24Z",
-      "updated_at": "2026-12-01T20:04:24Z",
+      "updated_at": "2026-12-16T09:11:14Z",
       "refutation_status": "untested",
       "llm_verified": false,
       "merged_from": [],
@@ -31835,6 +31837,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity.md"
+    },
+    {
+      "id": "raw-how-ai-impacts-skill-formation",
+      "type": "RawArticle",
+      "label": "How AI Impacts Skill Formation",
+      "title": "How AI Impacts Skill Formation",
+      "url": "https://arxiv.org/html/2601.20245v2",
+      "hash_sha256": "139cfe185aebcb9b",
+      "fetched_at": "2026-12-16T09:01:38Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/how-ai-impacts-skill-formation.md",
+      "created_at": "2026-12-16T09:15:02Z"
+    },
+    {
+      "id": "notes-on-how-ai-impacts-skill-formation",
+      "type": "SourceNote",
+      "label": "Notes on: How AI Impacts Skill Formation",
+      "title": "Notes on: How AI Impacts Skill Formation",
+      "raw": "how-ai-impacts-skill-formation",
+      "url": "https://arxiv.org/html/2601.20245v2",
+      "created_at": "2026-12-16T09:02:26Z",
+      "updated_at": "2026-12-16T09:02:26Z",
+      "path": "source-notes/notes-on-how-ai-impacts-skill-formation.md"
     }
   ],
   "edges": [
@@ -48109,6 +48135,90 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-observability-splunk-492f2a",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+      "target": "token-budget",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
+      "target": "token-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49217,6 +49327,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-how-ai-assistance-impacts-the-formation-of-coding-skills",
       "target": "raw-how-ai-assistance-impacts-the-formation-of-coding-skills"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-how-ai-impacts-skill-formation",
+      "target": "raw-how-ai-impacts-skill-formation"
     },
     {
       "type": "SUMMARIZES",
@@ -51737,6 +51852,11 @@
       "type": "SYNTHESIZES",
       "source": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
       "target": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+      "target": "notes-on-how-ai-impacts-skill-formation"
     },
     {
       "type": "EXTENDS",
@@ -58658,85 +58778,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-agent-observability-splunk-492f2a",
-      "target": "production-agents",
+      "source": "notes-on-how-ai-impacts-skill-formation",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
-      "target": "production-agents",
+      "source": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft",
-      "target": "your-agent",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-building-trust-in-ai-agents-a-production-ready-evaluation-framework-with-amazon-bedrock",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-cost-control-token-budgets-preventing-10k-surprises-intentional-deliberate-engineering",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-the-silent-failure-problem-in-agentic-ai-why-your-success-metrics-are-hiding-broken-tool",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-agent-has-a-lethal-trifecta-nobody-shipped-a-fix-for",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "coverage-breadth-in-red-team-reports-hides-architectural-failure-modes",
-      "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
-      "target": "token-budget",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity",
-      "target": "token-cost",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "production-trajectory-evaluation-stacks-deterministic-and-llm-judges",
-      "target": "production-agents",
+      "source": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+      "target": "feedback-loop",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

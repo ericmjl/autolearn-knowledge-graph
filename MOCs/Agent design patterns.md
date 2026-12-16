@@ -127,6 +127,7 @@
 - [[coverage-breadth-in-red-team-reports-hides-architectural-failure-modes|Coverage breadth in red-team reports hides architectural failure modes]]
 - [[workload-shape-picks-the-sandbox-turns-per-turn-decide-pool-vendor-and-snapshot|Workload shape picks the sandbox: turns per turn decide pool, vendor, and snapshot]]
 - [[cut-the-candidate-surface-before-the-readout-layer-commits|Cut the candidate surface before the readout layer commits]]
+- [[adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]]
 
 ## Open questions
 

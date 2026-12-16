@@ -148,6 +148,7 @@
 - [[notes-on-microvm-snapshotting-warm-starts-no-warm-pool|microVM Snapshotting: Warm Starts, No Warm Pool]]
 - [[notes-on-training-a-misaligned-reward-seeker|Training a misaligned reward seeker]]
 - [[notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass|Still: Amortized KV Cache Compaction in a Single Forward Pass]]
+- [[notes-on-how-ai-impacts-skill-formation|How AI Impacts Skill Formation]]
 
 ## Notes
 

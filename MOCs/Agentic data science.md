@@ -22,6 +22,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-golden-dataset-evaluation-build-and-maintain-llm-test-sets-langfuse|Golden dataset evaluation: build and maintain LLM test sets - Langfuse]]
 - [[notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next|How We Broke Top AI Agent Benchmarks: And What Comes Next]]
 - [[notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think|The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think]]
+- [[notes-on-how-ai-impacts-skill-formation|How AI Impacts Skill Formation]]
 
 ## Notes
 
