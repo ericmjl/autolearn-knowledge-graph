@@ -937,6 +937,13 @@
   "publication": "Codex Knowledge Base",
   "date": "2026-04-10"
  },
+ "context-compaction-the-agent-channel-nobody-guards": {
+  "title": "Context Compaction: The Agent Channel Nobody Guards",
+  "url": "https://www.jahanzaib.ai/blog/context-compaction-openai-misalignment-reports",
+  "authors": "Jahanzaib Ahmed",
+  "publication": "Jahanzaib Ahmed",
+  "date": "2026-09-18"
+ },
  "context-compression-and-caching": {
   "title": "Context Compression and Caching",
   "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching",
