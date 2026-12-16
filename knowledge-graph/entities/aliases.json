@@ -45398,6 +45398,108 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "behavior-profile": {
+   "name": "behavior profile",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-control": {
+   "name": "compaction control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ladder-of-budgets": {
+   "name": "ladder of budgets",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "85-percent-style-instruction": {
+   "name": "85 percent-style instruction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tokens-per-task-target": {
+   "name": "tokens-per-task target",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tokens-per-request-target": {
+   "name": "tokens-per-request target",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "interface-uptake": {
+   "name": "Interface uptake",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compression-factor-per-call": {
+   "name": "Compression factor per call",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "muratcankoylan": {
+   "name": "muratcankoylan",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-skills-for-context-engineering": {
+   "name": "Agent-Skills-for-Context-Engineering",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "skill.md": {
+   "name": "SKILL.md",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compaction-control-profiling": {
+   "name": "Compaction Control Profiling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "model-driven-compaction": {
+   "name": "model-driven compaction",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-managed-context-primitives": {
+   "name": "self-managed context primitives",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structured-summarization": {
+   "name": "Structured summarization",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggressive-compression": {
+   "name": "Aggressive compression",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-managed-context": {
+   "name": "Self-managed context",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -67503,6 +67605,86 @@
    "string": 0.788,
    "cosine": 0.705,
    "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "compaction control",
+   "b": "compaction boundary",
+   "b_id": "compaction-boundary",
+   "string": 0.757,
+   "cosine": 0.824,
+   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tokens-per-task target",
+   "b": "tokens per task",
+   "b_id": "tokens-per-task",
+   "string": 0.811,
+   "cosine": 0.926,
+   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tokens-per-request target",
+   "b": "tokens-per-task target",
+   "b_id": "tokens-per-task-target",
+   "string": 0.809,
+   "cosine": 0.933,
+   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Compression factor per call",
+   "b": "compression factor",
+   "b_id": "compression-factor",
+   "string": 0.8,
+   "cosine": 0.853,
+   "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Agent-Skills-for-Context-Engineering",
+   "b": "Agentic Context Engineering (ACE)",
+   "b_id": "agentic-context-engineering",
+   "string": 0.825,
+   "cosine": 0.803,
+   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "model-driven compaction",
+   "b": "Harness-driven compaction",
+   "b_id": "harness-driven-compaction",
+   "string": 0.792,
+   "cosine": 0.816,
+   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Structured summarization",
+   "b": "Structured friction",
+   "b_id": "structured-friction",
+   "string": 0.791,
+   "cosine": 0.726,
+   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Self-managed context",
+   "b": "self-managed context primitives",
+   "b_id": "self-managed-context-primitives",
+   "string": 0.8,
+   "cosine": 0.896,
+   "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

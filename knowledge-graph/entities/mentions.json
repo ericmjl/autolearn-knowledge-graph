@@ -1,5 +1,77 @@
 [
  {
+  "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+  "kind": "evergreen",
+  "surface": "behavior profile",
+  "type": "Concept",
+  "quote": "A behavior profile on a ladder of budgets turns compaction control into a per-model measurement",
+  "id": "behavior-profile",
+  "how": "new"
+ },
+ {
+  "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+  "kind": "evergreen",
+  "surface": "compaction control",
+  "type": "Concept",
+  "quote": "turns compaction control into a per-model measurement",
+  "id": "compaction-control",
+  "how": "new"
+ },
+ {
+  "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+  "kind": "evergreen",
+  "surface": "ladder of budgets",
+  "type": "Method",
+  "quote": "on a ladder of budgets",
+  "id": "ladder-of-budgets",
+  "how": "new"
+ },
+ {
+  "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+  "kind": "evergreen",
+  "surface": "85 percent-style instruction",
+  "type": "Method",
+  "quote": "An 85 percent-style instruction can keep an early-compacting model in check",
+  "id": "85-percent-style-instruction",
+  "how": "new"
+ },
+ {
+  "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+  "kind": "evergreen",
+  "surface": "tokens-per-task target",
+  "type": "Concept",
+  "quote": "the tokens-per-task target, not the tokens-per-request target, decides whether the compression pays",
+  "id": "tokens-per-task-target",
+  "how": "new"
+ },
+ {
+  "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+  "kind": "evergreen",
+  "surface": "tokens-per-request target",
+  "type": "Concept",
+  "quote": "the tokens-per-task target, not the tokens-per-request target, decides whether the compression pays",
+  "id": "tokens-per-request-target",
+  "how": "new"
+ },
+ {
+  "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+  "kind": "evergreen",
+  "surface": "Interface uptake",
+  "type": "Metric",
+  "quote": "Interface uptake says whether the model reached for the collapse at all",
+  "id": "interface-uptake",
+  "how": "new"
+ },
+ {
+  "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+  "kind": "evergreen",
+  "surface": "Compression factor per call",
+  "type": "Metric",
+  "quote": "Compression factor per call says how much text the summary kept",
+  "id": "compression-factor-per-call",
+  "how": "new"
+ },
+ {
   "note": "a-blind-check-needs-the-conclusion-absent-from-its-reachable-surface",
   "kind": "evergreen",
   "surface": "blind check",
@@ -32553,6 +32625,159 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "muratcankoylan",
+  "type": "Person",
+  "quote": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+  "id": "muratcankoylan",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Agent-Skills-for-Context-Engineering",
+  "type": "Tool",
+  "quote": "Agent-Skills-for-Context-Engineering/SKILL.md at main",
+  "id": "agent-skills-for-context-engineering",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "SKILL.md",
+  "type": "Tool",
+  "quote": "Agent-Skills-for-Context-Engineering/SKILL.md at main",
+  "id": "skill.md",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Compaction Control Profiling",
+  "type": "Concept",
+  "quote": "Its Compaction Control Profiling section says whether a model should control its own compaction is measured per model, not assumed",
+  "id": "compaction-control-profiling",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "harness-driven compaction",
+  "type": "Method",
+  "quote": "run harness-driven and model-driven compaction on one harness",
+  "id": "harness-driven-compaction",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "model-driven compaction",
+  "type": "Method",
+  "quote": "run harness-driven and model-driven compaction on one harness",
+  "id": "model-driven-compaction",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "behavior profile",
+  "type": "Concept",
+  "quote": "log a behavior profile",
+  "id": "behavior-profile",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "compression",
+  "type": "Concept",
+  "quote": "It also lays out compression, context degradation, and self-managed context primitives.",
+  "id": "compression",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "context degradation",
+  "type": "Concept",
+  "quote": "It also lays out compression, context degradation, and self-managed context primitives.",
+  "id": "context-degradation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "self-managed context primitives",
+  "type": "Concept",
+  "quote": "It also lays out compression, context degradation, and self-managed context primitives.",
+  "id": "self-managed-context-primitives",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Compaction control",
+  "type": "Concept",
+  "quote": "A behavior profile is the measurement instrument for compaction control.",
+  "id": "compaction-control",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Structured summarization",
+  "type": "Method",
+  "quote": "Structured summarization with explicit sections for files, decisions, and next steps preserves more useful information than aggressive compression.",
+  "id": "structured-summarization",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Aggressive compression",
+  "type": "Concept",
+  "quote": "Structured summarization with explicit sections for files, decisions, and next steps preserves more useful information than aggressive compression.",
+  "id": "aggressive-compression",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Tokens per task",
+  "type": "Concept",
+  "quote": "The optimization target for compression is tokens per task, not tokens per request.",
+  "id": "tokens-per-task",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Self-managed context",
+  "type": "Concept",
+  "quote": "Self-managed context exposes the editable region as a file the model rewrites with code tools and re-parses each turn. The harness keeps the invariants (pinned system and task prefix, role folding, edit gate, receipts, deterministic budget readouts, rollback on overflow). Edit cost scales with the text after the edit under prefix caching, so edits are batched and placed with the tail in mind.",
+  "id": "self-managed-context",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Prefix caching",
+  "type": "Concept",
+  "quote": "Self-managed context exposes the editable region as a file the model rewrites with code tools and re-parses each turn. The harness keeps the invariants (pinned system and task prefix, role folding, edit gate, receipts, deterministic budget readouts, rollback on overflow). Edit cost scales with the text after the edit under prefix caching, so edits are batched and placed with the tail in mind.",
+  "id": "prefix-caching",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+  "kind": "source-note",
+  "surface": "Compression factor per call",
+  "type": "Metric",
+  "quote": "A behavior profile is the measurement instrument for compaction control. Log interface uptake, compression factor per call, reopen rate of archived content, context fill at first compaction, and response to pressure warnings.",
+  "id": "compression-factor-per-call",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-agent-swarm-cost-control-hierarchical-budgets-for-agents",
   "kind": "source-note",
   "surface": "hierarchical budgets",
@@ -47427,7 +47652,7 @@
   "type": "Method",
   "quote": "Distribution detectors watch the statistical shape of inputs, intermediate states, and outputs",
   "id": "distribution-detectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -47436,7 +47661,7 @@
   "type": "Method",
   "quote": "trace detectors watch the structure of individual runs (tool order, control evaluation, corpus source)",
   "id": "trace-detectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -47445,7 +47670,7 @@
   "type": "Method",
   "quote": "outcome detectors watch results (completion, compliance, escalation, judge scores)",
   "id": "outcome-detectors",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -47463,7 +47688,7 @@
   "type": "Method",
   "quote": "control assertions on live traces",
   "id": "control-assertions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -47472,7 +47697,7 @@
   "type": "Method",
   "quote": "structural-signal monitoring sliced by version and segment",
   "id": "structural-signal-monitoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -47481,7 +47706,7 @@
   "type": "Method",
   "quote": "Periodic human review on high-uncertainty traces is also how teams catch evaluator drift",
   "id": "periodic-human-review",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -47490,7 +47715,7 @@
   "type": "Method",
   "quote": "pre-bound response playbooks",
   "id": "pre-bound-response-playbooks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -47499,7 +47724,7 @@
   "type": "Concept",
   "quote": "The Anthropic incident shows why aggregates hide drift.",
   "id": "anthropic-incident",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -47508,7 +47733,7 @@
   "type": "Concept",
   "quote": "Periodic human review on high-uncertainty traces is also how teams catch evaluator drift",
   "id": "evaluator-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
@@ -101787,7 +102012,7 @@
   "type": "Method",
   "quote": "Canary replay and sliced structural signals catch judge drift before aggregate outcome metrics move",
   "id": "canary-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
@@ -101796,7 +102021,7 @@
   "type": "Method",
   "quote": "Canary replay and sliced structural signals catch judge drift before aggregate outcome metrics move",
   "id": "sliced-structural-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
@@ -101814,7 +102039,7 @@
   "type": "Metric",
   "quote": "before aggregate outcome metrics move",
   "id": "aggregate-outcome-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
@@ -101823,7 +102048,7 @@
   "type": "Method",
   "quote": "Strategic trace sampling decides where to look; sliced structural signals and canary replay decide when to look",
   "id": "strategic-trace-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
@@ -101850,7 +102075,7 @@
   "type": "Tool",
   "quote": "it recalibrates the automated evaluator that drifts with the system",
   "id": "automated-evaluator",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
@@ -101859,7 +102084,7 @@
   "type": "Dataset",
   "quote": "The canary set is a small versioned collection of high-value tasks replayed daily",
   "id": "canary-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
@@ -101868,7 +102093,7 @@
   "type": "Tool",
   "quote": "The structural monitor tracks tool-selection rates, route distributions",
   "id": "structural-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",

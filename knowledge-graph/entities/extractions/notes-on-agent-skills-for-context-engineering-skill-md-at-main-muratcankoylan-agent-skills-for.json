@@ -1,0 +1,199 @@
+{
+ "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "837288f2e5d1d807",
+ "extracted_at": "2026-12-16T13:30:23-05:00",
+ "seconds": 905.2,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 22114,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "muratcankoylan",
+   "type": "Person",
+   "quote": "muratcankoylan/Agent-Skills-for-Context-Engineering"
+  },
+  {
+   "name": "Agent-Skills-for-Context-Engineering",
+   "type": "Tool",
+   "quote": "Agent-Skills-for-Context-Engineering/SKILL.md at main"
+  },
+  {
+   "name": "SKILL.md",
+   "type": "Tool",
+   "quote": "Agent-Skills-for-Context-Engineering/SKILL.md at main"
+  },
+  {
+   "name": "Compaction Control Profiling",
+   "type": "Concept",
+   "quote": "Its Compaction Control Profiling section says whether a model should control its own compaction is measured per model, not assumed"
+  },
+  {
+   "name": "harness-driven compaction",
+   "type": "Method",
+   "quote": "run harness-driven and model-driven compaction on one harness"
+  },
+  {
+   "name": "model-driven compaction",
+   "type": "Method",
+   "quote": "run harness-driven and model-driven compaction on one harness"
+  },
+  {
+   "name": "behavior profile",
+   "type": "Concept",
+   "quote": "log a behavior profile"
+  },
+  {
+   "name": "compression",
+   "type": "Concept",
+   "quote": "It also lays out compression, context degradation, and self-managed context primitives."
+  },
+  {
+   "name": "context degradation",
+   "type": "Concept",
+   "quote": "It also lays out compression, context degradation, and self-managed context primitives."
+  },
+  {
+   "name": "self-managed context primitives",
+   "type": "Concept",
+   "quote": "It also lays out compression, context degradation, and self-managed context primitives."
+  },
+  {
+   "name": "Compaction control",
+   "type": "Concept",
+   "quote": "A behavior profile is the measurement instrument for compaction control."
+  },
+  {
+   "name": "Structured summarization",
+   "type": "Method",
+   "quote": "Structured summarization with explicit sections for files, decisions, and next steps preserves more useful information than aggressive compression."
+  },
+  {
+   "name": "Aggressive compression",
+   "type": "Concept",
+   "quote": "Structured summarization with explicit sections for files, decisions, and next steps preserves more useful information than aggressive compression."
+  },
+  {
+   "name": "Tokens per task",
+   "type": "Concept",
+   "quote": "The optimization target for compression is tokens per task, not tokens per request."
+  },
+  {
+   "name": "Self-managed context",
+   "type": "Concept",
+   "quote": "Self-managed context exposes the editable region as a file the model rewrites with code tools and re-parses each turn. The harness keeps the invariants (pinned system and task prefix, role folding, edit gate, receipts, deterministic budget readouts, rollback on overflow). Edit cost scales with the text after the edit under prefix caching, so edits are batched and placed with the tail in mind."
+  },
+  {
+   "name": "Prefix caching",
+   "type": "Concept",
+   "quote": "Self-managed context exposes the editable region as a file the model rewrites with code tools and re-parses each turn. The harness keeps the invariants (pinned system and task prefix, role folding, edit gate, receipts, deterministic budget readouts, rollback on overflow). Edit cost scales with the text after the edit under prefix caching, so edits are batched and placed with the tail in mind."
+  },
+  {
+   "name": "Compression factor per call",
+   "type": "Metric",
+   "quote": "A behavior profile is the measurement instrument for compaction control. Log interface uptake, compression factor per call, reopen rate of archived content, context fill at first compaction, and response to pressure warnings."
+  }
+ ],
+ "relations": [
+  {
+   "source": "SKILL.md",
+   "relation": "part_of",
+   "target": "Agent-Skills-for-Context-Engineering",
+   "quote": "Agent-Skills-for-Context-Engineering/SKILL.md at main",
+   "verifier": "supported",
+   "verifier_reason": "Path shows SKILL.md inside the repo."
+  },
+  {
+   "source": "Compaction Control Profiling",
+   "relation": "uses",
+   "target": "harness-driven compaction",
+   "quote": "Compaction Control Profiling section says whether a model should control its own compaction is measured per model, not assumed: run harness-driven and model-driven compaction on one harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run harness-driven compaction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Compaction Control Profiling",
+   "relation": "uses",
+   "target": "model-driven compaction",
+   "quote": "Compaction Control Profiling section says whether a model should control its own compaction is measured per model, not assumed: run harness-driven and model-driven compaction on one harness",
+   "verifier": "supported",
+   "verifier_reason": "Quote says run model-driven compaction.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Compaction Control Profiling",
+   "relation": "uses",
+   "target": "behavior profile",
+   "quote": "Compaction Control Profiling section says whether a model should control its own compaction is measured per model, not assumed: run harness-driven and model-driven compaction on one harness across a ladder of hard context budgets, log a behavior profile",
+   "verifier": "supported",
+   "verifier_reason": "Quote says log a behavior profile.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Compaction control",
+   "relation": "uses",
+   "target": "behavior profile",
+   "quote": "A behavior profile is the measurement instrument for compaction control.",
+   "verifier": "supported",
+   "verifier_reason": "Behavior profile is the instrument for compaction control.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Structured summarization",
+   "relation": "improves_on",
+   "target": "Aggressive compression",
+   "quote": "Structured summarization with explicit sections for files, decisions, and next steps preserves more useful information than aggressive compression.",
+   "verifier": "supported",
+   "verifier_reason": "Structured summarization preserves more useful information."
+  },
+  {
+   "source": "compression",
+   "relation": "measured_by",
+   "target": "Tokens per task",
+   "quote": "The optimization target for compression is tokens per task, not tokens per request.",
+   "verifier": "supported",
+   "verifier_reason": "Tokens per task is the optimization target for compression."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "Tokens per task",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 19,
+  "relations": 9
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Self-managed context",
+   "relation": "uses",
+   "target": "Prefix caching",
+   "quote": "Self-managed context exposes the editable region as a file the model rewrites with code tools and re-parses each turn. The harness keeps the invariants (pinned system and task prefix, role folding, edit gate, receipts, deterministic budget readouts, rollback on overflow). Edit cost scales with the text after the edit under prefix caching, so edits are batched and placed with the tail in mind.",
+   "verifier": "co_mention",
+   "verifier_reason": "Prefix caching is a condition, not an active use."
+  },
+  {
+   "source": "behavior profile",
+   "relation": "uses",
+   "target": "Compression factor per call",
+   "quote": "A behavior profile is the measurement instrument for compaction control. Log interface uptake, compression factor per call, reopen rate of archived content, context fill at first compaction, and response to pressure warnings.",
+   "verifier": "co_mention",
+   "verifier_reason": "Compression factor is logged as a metric, not used.",
+   "rule": "uses with Metric object dropped"
+  }
+ ]
+}

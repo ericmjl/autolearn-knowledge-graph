@@ -1,0 +1,135 @@
+{
+ "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8acd271541529712",
+ "extracted_at": "2026-12-16T13:17:18-05:00",
+ "prompt_tokens": 1531,
+ "completion_tokens": 4224,
+ "reasoning_tokens": 3414,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 129.0,
+ "completion_tokens_all": 4224,
+ "entities": [
+  {
+   "name": "behavior profile",
+   "type": "Concept",
+   "quote": "A behavior profile on a ladder of budgets turns compaction control into a per-model measurement"
+  },
+  {
+   "name": "compaction control",
+   "type": "Concept",
+   "quote": "turns compaction control into a per-model measurement"
+  },
+  {
+   "name": "ladder of budgets",
+   "type": "Method",
+   "quote": "on a ladder of budgets"
+  },
+  {
+   "name": "85 percent-style instruction",
+   "type": "Method",
+   "quote": "An 85 percent-style instruction can keep an early-compacting model in check"
+  },
+  {
+   "name": "tokens-per-task target",
+   "type": "Concept",
+   "quote": "the tokens-per-task target, not the tokens-per-request target, decides whether the compression pays"
+  },
+  {
+   "name": "tokens-per-request target",
+   "type": "Concept",
+   "quote": "the tokens-per-task target, not the tokens-per-request target, decides whether the compression pays"
+  },
+  {
+   "name": "Interface uptake",
+   "type": "Metric",
+   "quote": "Interface uptake says whether the model reached for the collapse at all"
+  },
+  {
+   "name": "Compression factor per call",
+   "type": "Metric",
+   "quote": "Compression factor per call says how much text the summary kept"
+  }
+ ],
+ "relations": [
+  {
+   "source": "behavior profile",
+   "relation": "uses",
+   "target": "ladder of budgets",
+   "quote": "A behavior profile on a ladder of budgets turns compaction control into a per-model measurement",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the behavior profile on a ladder of budgets.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "compaction control",
+   "relation": "measured_by",
+   "target": "behavior profile",
+   "quote": "A behavior profile on a ladder of budgets turns compaction control into a per-model measurement",
+   "verifier": "supported",
+   "verifier_reason": "Behavior profile turns compaction control into a per-model measurement."
+  },
+  {
+   "source": "tokens-per-task target",
+   "relation": "contrasts_with",
+   "target": "tokens-per-request target",
+   "quote": "the tokens-per-task target, not the tokens-per-request target, decides whether the compression pays",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets tokens-per-task against tokens-per-request with \"not\"."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Interface uptake",
+    "relation": "part_of",
+    "target": "behavior profile",
+    "quote": "The profile has five numbers. Interface uptake says whether the model reached for the collapse at all."
+   },
+   "reason": "quote does not name both endpoints"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Compression factor per call",
+    "relation": "part_of",
+    "target": "behavior profile",
+    "quote": "The profile has five numbers. Interface uptake says whether the model reached for the collapse at all. Compression factor per call says how much text the summary kept."
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [
+  {
+   "name": "tokens-per-task target",
+   "from": "Metric",
+   "to": "Concept"
+  },
+  {
+   "name": "tokens-per-request target",
+   "from": "Metric",
+   "to": "Concept"
+  }
+ ],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "85 percent-style instruction",
+   "relation": "depends_on",
+   "target": "ladder of budgets",
+   "quote": "An 85 percent-style instruction can keep an early-compacting model in check while leaving another model untouched, so the trigger is tuned per model and per pressure regime, on a ladder of budgets, rather than copied from a default.",
+   "verifier": "co_mention",
+   "verifier_reason": "Ladder of budgets is mentioned for tuning, not as a dependency."
+  }
+ ]
+}

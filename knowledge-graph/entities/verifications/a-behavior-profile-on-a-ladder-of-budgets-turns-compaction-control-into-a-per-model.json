@@ -1,0 +1,46 @@
+{
+ "note": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1019,
+ "completion_tokens": 1149,
+ "reasoning_tokens": 979,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.3,
+ "completion_tokens_all": 1149,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "behavior profile",
+   "relation": "uses",
+   "target": "ladder of budgets",
+   "verdict": "supported",
+   "reason": "Quote places the behavior profile on a ladder of budgets."
+  },
+  {
+   "id": 1,
+   "source": "compaction control",
+   "relation": "measured_by",
+   "target": "behavior profile",
+   "verdict": "supported",
+   "reason": "Behavior profile turns compaction control into a per-model measurement."
+  },
+  {
+   "id": 2,
+   "source": "tokens-per-task target",
+   "relation": "contrasts_with",
+   "target": "tokens-per-request target",
+   "verdict": "supported",
+   "reason": "Quote sets tokens-per-task against tokens-per-request with \"not\"."
+  },
+  {
+   "id": 3,
+   "source": "85 percent-style instruction",
+   "relation": "depends_on",
+   "target": "ladder of budgets",
+   "verdict": "co_mention",
+   "reason": "Ladder of budgets is mentioned for tuning, not as a dependency."
+  }
+ ]
+}

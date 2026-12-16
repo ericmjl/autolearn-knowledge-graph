@@ -1,0 +1,86 @@
+{
+ "note": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+ "verifier_version": "v2",
+ "candidates": 9,
+ "prompt_tokens": 1335,
+ "completion_tokens": 1685,
+ "reasoning_tokens": 1364,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 44.1,
+ "completion_tokens_all": 1685,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "SKILL.md",
+   "relation": "part_of",
+   "target": "Agent-Skills-for-Context-Engineering",
+   "verdict": "supported",
+   "reason": "Path shows SKILL.md inside the repo."
+  },
+  {
+   "id": 1,
+   "source": "Compaction Control Profiling",
+   "relation": "uses",
+   "target": "harness-driven compaction",
+   "verdict": "supported",
+   "reason": "Quote says run harness-driven compaction."
+  },
+  {
+   "id": 2,
+   "source": "Compaction Control Profiling",
+   "relation": "uses",
+   "target": "model-driven compaction",
+   "verdict": "supported",
+   "reason": "Quote says run model-driven compaction."
+  },
+  {
+   "id": 3,
+   "source": "Compaction Control Profiling",
+   "relation": "uses",
+   "target": "behavior profile",
+   "verdict": "supported",
+   "reason": "Quote says log a behavior profile."
+  },
+  {
+   "id": 4,
+   "source": "Compaction control",
+   "relation": "uses",
+   "target": "behavior profile",
+   "verdict": "supported",
+   "reason": "Behavior profile is the instrument for compaction control."
+  },
+  {
+   "id": 5,
+   "source": "Structured summarization",
+   "relation": "improves_on",
+   "target": "Aggressive compression",
+   "verdict": "supported",
+   "reason": "Structured summarization preserves more useful information."
+  },
+  {
+   "id": 6,
+   "source": "compression",
+   "relation": "measured_by",
+   "target": "Tokens per task",
+   "verdict": "supported",
+   "reason": "Tokens per task is the optimization target for compression."
+  },
+  {
+   "id": 7,
+   "source": "Self-managed context",
+   "relation": "uses",
+   "target": "Prefix caching",
+   "verdict": "co_mention",
+   "reason": "Prefix caching is a condition, not an active use."
+  },
+  {
+   "id": 8,
+   "source": "behavior profile",
+   "relation": "uses",
+   "target": "Compression factor per call",
+   "verdict": "co_mention",
+   "reason": "Compression factor is logged as a metric, not used."
+  }
+ ]
+}
