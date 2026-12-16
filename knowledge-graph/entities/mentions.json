@@ -49662,6 +49662,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+  "kind": "source-note",
+  "surface": "GPT-Red",
+  "type": "Tool",
+  "quote": "GPT-Red is an automated red-teaming agent trained to discover novel prompt injection attacks against frontier LLMs.",
+  "id": "gpt-red",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+  "kind": "source-note",
+  "surface": "scalable self-play algorithm",
+  "type": "Method",
+  "quote": "The agent is trained with a scalable self-play algorithm",
+  "id": "scalable-self-play-algorithm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+  "kind": "source-note",
+  "surface": "GPT-5.6",
+  "type": "Tool",
+  "quote": "The authors use it to adversarially train GPT-5.6, the most robust model they have to date.",
+  "id": "gpt-5.6",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+  "kind": "source-note",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "it reliably breaks past models up to GPT-5.5.",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+  "kind": "source-note",
+  "surface": "human red-teamers",
+  "type": "Concept",
+  "quote": "GPT-Red finds more successful attacks than human red-teamers.",
+  "id": "human-red-teamers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+  "kind": "source-note",
+  "surface": "prompt injection attacks",
+  "type": "Concept",
+  "quote": "trained to discover novel prompt injection attacks",
+  "id": "prompt-injection-attacks",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+  "kind": "source-note",
+  "surface": "self-improvement flywheel",
+  "type": "Concept",
+  "quote": "unlocking a self-improvement flywheel",
+  "id": "self-improvement-flywheel",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+  "kind": "source-note",
+  "surface": "frontier LLMs",
+  "type": "Concept",
+  "quote": "against frontier LLMs",
+  "id": "frontier-llms",
+  "how": "new"
+ },
+ {
   "note": "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
   "kind": "source-note",
   "surface": "OpenAI",
@@ -63366,7 +63438,7 @@
   "type": "Concept",
   "quote": "Snapshot-restore lands at a 179ms p50 with no standing cost.",
   "id": "snapshot-restore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63384,7 +63456,7 @@
   "type": "Concept",
   "quote": "Restore maps the memory file with MAP_PRIVATE and resumes the vCPUs",
   "id": "restore",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63393,7 +63465,7 @@
   "type": "Concept",
   "quote": "Restore is far faster than boot because it skips the boot phases.",
   "id": "boot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63402,7 +63474,7 @@
   "type": "Method",
   "quote": "Restore maps the memory file with MAP_PRIVATE and resumes the vCPUs",
   "id": "map_private",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63411,7 +63483,7 @@
   "type": "Concept",
   "quote": "MAP_PRIVATE copy-on-write makes restore scale with the working set, not the image.",
   "id": "copy-on-write",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63420,7 +63492,7 @@
   "type": "Method",
   "quote": "userfaultfd streams vm.mem from object storage without downloading gigabytes first.",
   "id": "userfaultfd",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63438,7 +63510,7 @@
   "type": "Method",
   "quote": "on a fault the agent fetches the surrounding 4 MiB chunk over an HTTP Range GET",
   "id": "http-range-get",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63447,7 +63519,7 @@
   "type": "Metric",
   "quote": "a full create lands at a 179ms p50 and roughly 203ms p99",
   "id": "p50",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63456,7 +63528,7 @@
   "type": "Concept",
   "quote": "Snapshot-fork is near-zero-overhead fan-out.",
   "id": "snapshot-fork",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
@@ -63465,7 +63537,7 @@
   "type": "Organization",
   "quote": "PandaStack argues that snapshot-restore beats warm pools for microVM sandboxes",
   "id": "pandastack",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-milestone-based-agent-evaluation-snorkel-research",
@@ -97155,6 +97227,42 @@
   "how": "alias"
  },
  {
+  "note": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+  "kind": "evergreen",
+  "surface": "Self-play red-teaming",
+  "type": "Concept",
+  "quote": "Self-play red-teaming turns each improving defender into stronger adversaries.",
+  "id": "self-play-red-teaming",
+  "how": "new"
+ },
+ {
+  "note": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+  "kind": "evergreen",
+  "surface": "GPT-Red",
+  "type": "Method",
+  "quote": "GPT-Red trains an attack agent against a diverse population of simultaneously trained defender agents",
+  "id": "gpt-red",
+  "how": "alias"
+ },
+ {
+  "note": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+  "kind": "evergreen",
+  "surface": "human red-teamers",
+  "type": "Person",
+  "quote": "finds more successful attacks than human red-teamers",
+  "id": "human-red-teamers",
+  "how": "alias"
+ },
+ {
+  "note": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+  "kind": "evergreen",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "it reliably breaks past models up to GPT-5.5",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
   "note": "self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out",
   "kind": "evergreen",
   "surface": "Self-report training",
@@ -99033,7 +99141,7 @@
   "type": "Concept",
   "quote": "the guest's physical RAM as vm.mem",
   "id": "vm.mem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
@@ -99042,7 +99150,7 @@
   "type": "Concept",
   "quote": "the VMM's device and CPU state as vm.state",
   "id": "vm.state",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
@@ -99051,7 +99159,7 @@
   "type": "Method",
   "quote": "the rootfs as a copy-on-write image (XFS reflink or dm-snapshot)",
   "id": "xfs-reflink",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
@@ -99060,7 +99168,7 @@
   "type": "Method",
   "quote": "the rootfs as a copy-on-write image (XFS reflink or dm-snapshot)",
   "id": "dm-snapshot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",
@@ -99078,7 +99186,7 @@
   "type": "Metric",
   "quote": "roughly a 203ms p99",
   "id": "p99",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "snapshot-restore-buys-warm-pool-speed-without-the-idle-tax",

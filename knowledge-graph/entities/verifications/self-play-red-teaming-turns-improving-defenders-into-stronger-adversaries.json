@@ -1,0 +1,22 @@
+{
+ "note": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+ "verifier_version": "v2",
+ "candidates": 1,
+ "prompt_tokens": 861,
+ "completion_tokens": 199,
+ "reasoning_tokens": 140,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.3,
+ "completion_tokens_all": 199,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-Red",
+   "relation": "uses",
+   "target": "Self-play red-teaming",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but does not state GPT-Red uses self-play red-teaming."
+  }
+ ]
+}

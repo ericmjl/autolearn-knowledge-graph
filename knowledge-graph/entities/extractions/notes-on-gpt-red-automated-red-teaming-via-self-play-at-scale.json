@@ -1,0 +1,93 @@
+{
+ "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3c386229855e1185",
+ "extracted_at": "2026-12-15T19:16:31-05:00",
+ "prompt_tokens": 1340,
+ "completion_tokens": 5459,
+ "reasoning_tokens": 4857,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 173.2,
+ "completion_tokens_all": 5459,
+ "entities": [
+  {
+   "name": "GPT-Red",
+   "type": "Tool",
+   "quote": "GPT-Red is an automated red-teaming agent trained to discover novel prompt injection attacks against frontier LLMs."
+  },
+  {
+   "name": "scalable self-play algorithm",
+   "type": "Method",
+   "quote": "The agent is trained with a scalable self-play algorithm"
+  },
+  {
+   "name": "GPT-5.6",
+   "type": "Tool",
+   "quote": "The authors use it to adversarially train GPT-5.6, the most robust model they have to date."
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "it reliably breaks past models up to GPT-5.5."
+  },
+  {
+   "name": "human red-teamers",
+   "type": "Concept",
+   "quote": "GPT-Red finds more successful attacks than human red-teamers."
+  },
+  {
+   "name": "prompt injection attacks",
+   "type": "Concept",
+   "quote": "trained to discover novel prompt injection attacks"
+  },
+  {
+   "name": "self-improvement flywheel",
+   "type": "Concept",
+   "quote": "unlocking a self-improvement flywheel"
+  },
+  {
+   "name": "frontier LLMs",
+   "type": "Concept",
+   "quote": "against frontier LLMs"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-Red",
+   "relation": "improves_on",
+   "target": "human red-teamers",
+   "quote": "The paper reports that GPT-Red finds more successful attacks than human red-teamers.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-Red finds more successful attacks than human red-teamers."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "GPT-5.6",
+   "relation": "depends_on",
+   "target": "GPT-Red",
+   "quote": "GPT-Red is an automated red-teaming agent trained to discover novel prompt injection attacks against frontier LLMs. The authors use it to adversarially train GPT-5.6",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says GPT-Red is used to train GPT-5.6 (uses), not that GPT-5.6 needs it to work."
+  },
+  {
+   "source": "GPT-Red",
+   "relation": "improves_on",
+   "target": "GPT-5.5",
+   "quote": "GPT-Red reliably breaks earlier frontier models.** It excels at red-teaming: it reliably breaks past models up to GPT-5.5.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says GPT-Red breaks past models up to GPT-5.5; no claim that GPT-Red is better than GPT-5.5."
+  }
+ ]
+}

@@ -44135,6 +44135,42 @@
    "type": "Metric",
    "aliases": [],
    "status": "auto"
+  },
+  "gpt-red": {
+   "name": "GPT-Red",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scalable-self-play-algorithm": {
+   "name": "scalable self-play algorithm",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-red-teamers": {
+   "name": "human red-teamers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-improvement-flywheel": {
+   "name": "self-improvement flywheel",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frontier-llms": {
+   "name": "frontier LLMs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "self-play-red-teaming": {
+   "name": "Self-play red-teaming",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -65520,6 +65556,36 @@
    "string": 0.759,
    "cosine": 0.806,
    "note": "notes-on-microvm-snapshotting-warm-starts-no-warm-pool",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "human red-teamers",
+   "b": "human red-teaming",
+   "b_id": "human-red-teaming",
+   "string": 0.848,
+   "cosine": 0.919,
+   "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "frontier LLMs",
+   "b": "frontier RL",
+   "b_id": "frontier-rl",
+   "string": 0.87,
+   "cosine": 0.763,
+   "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Self-play red-teaming",
+   "b": "red-teaming",
+   "b_id": "red-teaming",
+   "string": 0.688,
+   "cosine": 0.864,
+   "note": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
