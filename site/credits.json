@@ -832,6 +832,13 @@
   "publication": "arXiv",
   "date": "2026-10-01"
  },
+ "cheapest-coding-agent-per-solved-issue-ten-harnesses-compared-agentfield": {
+  "title": "Cheapest coding agent per solved issue: ten harnesses compared | AgentField",
+  "url": "https://agentfield.ai/benchmarks/coding-agent-cost-per-solved-issue",
+  "authors": "AgentField Engineering",
+  "publication": "AgentField",
+  "date": "2026-11-21"
+ },
  "classifier-context-rot-monitor-performance-degrades-with-context-length": {
   "title": "Classifier Context Rot: Monitor Performance Degrades with Context Length",
   "url": "https://theweatherreport.ai/posts/classifier-context-rot/",
