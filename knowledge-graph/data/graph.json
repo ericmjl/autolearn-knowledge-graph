@@ -32424,6 +32424,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate.md"
+    },
+    {
+      "id": "raw-encrypted-reasoning-trace-security-for-api-teams-volanea",
+      "type": "RawArticle",
+      "label": "Encrypted Reasoning Trace Security for API Teams | Volanea",
+      "title": "Encrypted Reasoning Trace Security for API Teams | Volanea",
+      "url": "https://www.volanea.com/blog/encrypted-reasoning-trace-security",
+      "hash_sha256": "7d060031c621a7f4",
+      "fetched_at": "2026-12-16T20:01:38Z",
+      "fetch_status": "ok",
+      "domain": "www.volanea.com",
+      "path": "raw/encrypted-reasoning-trace-security-for-api-teams-volanea.md",
+      "created_at": "2026-12-16T20:13:54Z"
+    },
+    {
+      "id": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+      "type": "SourceNote",
+      "label": "Notes on: Encrypted Reasoning Trace Security for API Teams | Volanea",
+      "title": "Notes on: Encrypted Reasoning Trace Security for API Teams | Volanea",
+      "raw": "encrypted-reasoning-trace-security-for-api-teams-volanea",
+      "url": "https://www.volanea.com/blog/encrypted-reasoning-trace-security",
+      "created_at": "2026-12-16T20:02:02Z",
+      "updated_at": "2026-12-16T20:02:02Z",
+      "path": "source-notes/notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea.md"
+    },
+    {
+      "id": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
+      "type": "EvergreenNote",
+      "label": "Application-side controls keep replayable reasoning traces from escaping their data path",
+      "title": "Application-side controls keep replayable reasoning traces from escaping their data path",
+      "slug": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
+      "inputs": [
+        "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+        "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions"
+      ],
+      "provenance_urls": [
+        "https://www.volanea.com/blog/encrypted-reasoning-trace-security",
+        "https://simonwillison.net/2026/Aug/11/stealing-reasoning-traces/",
+        "https://simonwillison.net/2026/Sep/17/compaction-summaries/",
+        "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+        "https://en.wikipedia.org/wiki/Software_agent"
+      ],
+      "created_at": "2026-12-16T20:10:19Z",
+      "updated_at": "2026-12-16T20:10:19Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path.md"
     }
   ],
   "edges": [
@@ -49153,6 +49201,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-query-adaptive-hybrid-search",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+      "target": "rag-poisoning",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
+      "target": "attack-success",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",
+      "target": "hybrid-retrieval",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -50046,6 +50171,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
       "target": "raw-encode-your-ai-evaluation-release-gate-in-ci"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+      "target": "raw-encrypted-reasoning-trace-security-for-api-teams-volanea"
     },
     {
       "type": "SUMMARIZES",
@@ -53327,6 +53457,16 @@
       "type": "SYNTHESIZES",
       "source": "append-only-delegation-records-make-the-full-agent-chain-auditable",
       "target": "claim-ledger-auditing-extends-across-agents-through-the-subagent-report"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
+      "target": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
+      "target": "encrypted-reasoning-traces-replay-as-trusted-state-across-sessions"
     },
     {
       "type": "SYNTHESIZES",
@@ -59867,78 +60007,29 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-dat-dynamic-alpha-tuning-for-hybrid-retrieval-in-retrieval-augmented-generation",
-      "target": "hybrid-retrieval",
+      "source": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+      "target": "model-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-query-adaptive-hybrid-search",
-      "target": "hybrid-retrieval",
+      "source": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+      "target": "attack-surface",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-semantic-chameleon-corpus-dependent-poisoning-attacks-and-defenses-in-rag-systems",
-      "target": "hybrid-retrieval",
+      "source": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+      "target": "reasoning-trace",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-when-detection-does-not-guarantee-resistance-reasoning-and-poisoned-context-in-rag",
-      "target": "attack-success",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-why-vector-search-alone-isn-t-enough-hybrid-retrieval-for-rag",
-      "target": "hybrid-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "dynamic-per-query-alpha-beats-fixed-hybrid-weighting",
-      "target": "hybrid-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "hybrid-retrieval-is-the-first-line-defense-against-rag-poisoning",
-      "target": "hybrid-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
-      "target": "rag-poisoning",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
-      "target": "hybrid-retrieval",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "poison-detection-does-not-guarantee-rag-resistance-influence-metrics-are-the-gate",
-      "target": "attack-success",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "retrieval-quality-not-token-count-alone-sets-the-wiki-ceiling",
-      "target": "hybrid-retrieval",
+      "source": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
+      "target": "model-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
