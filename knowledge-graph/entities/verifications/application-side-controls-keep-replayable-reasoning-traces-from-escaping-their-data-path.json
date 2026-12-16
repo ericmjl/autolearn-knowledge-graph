@@ -1,0 +1,62 @@
+{
+ "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1056,
+ "completion_tokens": 841,
+ "reasoning_tokens": 607,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 18.1,
+ "completion_tokens_all": 841,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "application-side controls",
+   "relation": "uses",
+   "target": "Encrypted reasoning blocks",
+   "verdict": "co_mention",
+   "reason": "Quote mentions both but only says controls decide where blocks travel."
+  },
+  {
+   "id": 1,
+   "source": "context binding",
+   "relation": "contrasts_with",
+   "target": "Encryption",
+   "verdict": "supported",
+   "reason": "Quote sets context binding against encryption/authentication protections."
+  },
+  {
+   "id": 2,
+   "source": "application-side checklist",
+   "relation": "proposed_by",
+   "target": "Volanea",
+   "verdict": "co_mention",
+   "reason": "Volanea is cited as source; no introduction/proposal asserted."
+  },
+  {
+   "id": 3,
+   "source": "application-side handling",
+   "relation": "contrasts_with",
+   "target": "provider patches",
+   "verdict": "supported",
+   "reason": "Quote contrasts provider patches with application-side handling."
+  },
+  {
+   "id": 4,
+   "source": "tenant boundaries",
+   "relation": "depends_on",
+   "target": "ownership verification",
+   "verdict": "supported",
+   "reason": "Boundaries are enforced with ownership verification at each step."
+  },
+  {
+   "id": 5,
+   "source": "reasoning artifacts",
+   "relation": "uses",
+   "target": "retention schedule",
+   "verdict": "supported",
+   "reason": "Artifacts are treated with a retention schedule and related controls."
+  }
+ ]
+}

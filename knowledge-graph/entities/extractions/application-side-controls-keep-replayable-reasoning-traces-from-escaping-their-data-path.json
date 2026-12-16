@@ -1,0 +1,139 @@
+{
+ "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "62ae5bf89d6d4cfb",
+ "extracted_at": "2026-12-16T15:20:29-05:00",
+ "prompt_tokens": 1578,
+ "completion_tokens": 7505,
+ "reasoning_tokens": 6526,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 345.8,
+ "completion_tokens_all": 19505,
+ "entities": [
+  {
+   "name": "Encrypted reasoning blocks",
+   "type": "Concept",
+   "quote": "Encrypted reasoning blocks are application data, and application-side controls decide where they travel."
+  },
+  {
+   "name": "application-side controls",
+   "type": "Concept",
+   "quote": "Encrypted reasoning blocks are application data, and application-side controls decide where they travel."
+  },
+  {
+   "name": "context binding",
+   "type": "Concept",
+   "quote": "context binding is the control that stops an otherwise valid object being consumed in the wrong place"
+  },
+  {
+   "name": "Encryption",
+   "type": "Concept",
+   "quote": "Encryption protects confidentiality and authentication protects integrity, but context binding is the control that stops an otherwise valid object being consumed in the wrong place"
+  },
+  {
+   "name": "Volanea",
+   "type": "Organization",
+   "quote": "According to the Volanea source, the application-side checklist runs six steps"
+  },
+  {
+   "name": "application-side checklist",
+   "type": "Method",
+   "quote": "According to the Volanea source, the application-side checklist runs six steps"
+  },
+  {
+   "name": "provider patches",
+   "type": "Concept",
+   "quote": "provider patches address known behavior at a point in time while application-side handling of logs, telemetry, and tenant boundaries is left to builders"
+  },
+  {
+   "name": "application-side handling",
+   "type": "Concept",
+   "quote": "application-side handling of logs, telemetry, and tenant boundaries is left to builders"
+  },
+  {
+   "name": "tenant boundaries",
+   "type": "Concept",
+   "quote": "enforce strict tenant boundaries with ownership verification at every retrieval step"
+  },
+  {
+   "name": "ownership verification",
+   "type": "Concept",
+   "quote": "enforce strict tenant boundaries with ownership verification at every retrieval step"
+  },
+  {
+   "name": "retention schedule",
+   "type": "Concept",
+   "quote": "Treat reasoning artifacts as credentials with a retention schedule, a telemetry exclusion list, and a tenant boundary check at every load"
+  },
+  {
+   "name": "reasoning artifacts",
+   "type": "Concept",
+   "quote": "Treat reasoning artifacts as credentials with a retention schedule, a telemetry exclusion list, and a tenant boundary check at every load"
+  }
+ ],
+ "relations": [
+  {
+   "source": "context binding",
+   "relation": "contrasts_with",
+   "target": "Encryption",
+   "quote": "Encryption protects confidentiality and authentication protects integrity, but context binding is the control that stops an otherwise valid object being consumed in the wrong place",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets context binding against encryption/authentication protections."
+  },
+  {
+   "source": "application-side handling",
+   "relation": "contrasts_with",
+   "target": "provider patches",
+   "quote": "provider patches address known behavior at a point in time while application-side handling of logs, telemetry, and tenant boundaries is left to builders",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts provider patches with application-side handling."
+  },
+  {
+   "source": "tenant boundaries",
+   "relation": "depends_on",
+   "target": "ownership verification",
+   "quote": "enforce strict tenant boundaries with ownership verification at every retrieval step",
+   "verifier": "supported",
+   "verifier_reason": "Boundaries are enforced with ownership verification at each step."
+  },
+  {
+   "source": "reasoning artifacts",
+   "relation": "uses",
+   "target": "retention schedule",
+   "quote": "Treat reasoning artifacts as credentials with a retention schedule, a telemetry exclusion list, and a tenant boundary check at every load",
+   "verifier": "supported",
+   "verifier_reason": "Artifacts are treated with a retention schedule and related controls.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "application-side controls",
+   "relation": "uses",
+   "target": "Encrypted reasoning blocks",
+   "quote": "Encrypted reasoning blocks are application data, and application-side controls decide where they travel.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions both but only says controls decide where blocks travel."
+  },
+  {
+   "source": "application-side checklist",
+   "relation": "proposed_by",
+   "target": "Volanea",
+   "quote": "According to the Volanea source, the application-side checklist runs six steps",
+   "verifier": "co_mention",
+   "verifier_reason": "Volanea is cited as source; no introduction/proposal asserted."
+  }
+ ]
+}

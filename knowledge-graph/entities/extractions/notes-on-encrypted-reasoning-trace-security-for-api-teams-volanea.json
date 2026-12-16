@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "5c9e6e41f80f5088",
+ "extracted_at": "2026-12-16T15:16:35-05:00",
+ "prompt_tokens": 1632,
+ "completion_tokens": 5354,
+ "reasoning_tokens": 4508,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 115.0,
+ "completion_tokens_all": 5354,
+ "entities": [
+  {
+   "name": "Encrypted reasoning artifacts",
+   "type": "Concept",
+   "quote": "encrypted reasoning artifacts returned to API clients are sensitive credentials, not merely opaque blobs"
+  },
+  {
+   "name": "Opaque blobs",
+   "type": "Concept",
+   "quote": "not merely opaque blobs"
+  },
+  {
+   "name": "Context binding",
+   "type": "Concept",
+   "quote": "Encryption alone is insufficient without context binding."
+  },
+  {
+   "name": "Encryption",
+   "type": "Concept",
+   "quote": "Encryption alone is insufficient without context binding."
+  },
+  {
+   "name": "Cryptographic binding",
+   "type": "Method",
+   "quote": "cryptographic binding to account/conversation/model/lineage"
+  },
+  {
+   "name": "Provider-side mitigations",
+   "type": "Concept",
+   "quote": "the provider-side mitigations (cryptographic binding"
+  },
+  {
+   "name": "Short expirations",
+   "type": "Method",
+   "quote": "short expirations with nonces or predecessor hashes"
+  },
+  {
+   "name": "Cross-model portability",
+   "type": "Concept",
+   "quote": "Cross-model portability is the core isolation concern."
+  },
+  {
+   "name": "Perplexity",
+   "type": "Metric",
+   "quote": "Perplexity and stylistic similarity do not prove training-data theft."
+  },
+  {
+   "name": "Training-data theft",
+   "type": "Concept",
+   "quote": "Perplexity and stylistic similarity do not prove training-data theft."
+  },
+  {
+   "name": "Volanea",
+   "type": "Organization",
+   "quote": "Notes on: Encrypted Reasoning Trace Security for API Teams | Volanea"
+  },
+  {
+   "name": "Encrypted Reasoning Trace Security for API Teams",
+   "type": "Paper",
+   "quote": "Notes on: Encrypted Reasoning Trace Security for API Teams | Volanea"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Encrypted reasoning artifacts",
+   "relation": "contrasts_with",
+   "target": "Opaque blobs",
+   "quote": "encrypted reasoning artifacts returned to API clients are sensitive credentials, not merely opaque blobs",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts encrypted reasoning artifacts with merely opaque blobs."
+  },
+  {
+   "source": "Context binding",
+   "relation": "improves_on",
+   "target": "Encryption",
+   "quote": "Encryption alone is insufficient without context binding.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says encryption alone is insufficient without context binding."
+  },
+  {
+   "source": "Cryptographic binding",
+   "relation": "part_of",
+   "target": "Provider-side mitigations",
+   "quote": "the provider-side mitigations (cryptographic binding to account/conversation/model/lineage",
+   "verifier": "supported",
+   "verifier_reason": "Cryptographic binding is listed as a provider-side mitigation component."
+  },
+  {
+   "source": "Short expirations",
+   "relation": "part_of",
+   "target": "Provider-side mitigations",
+   "quote": "the provider-side mitigations (cryptographic binding to account/conversation/model/lineage, short expirations with nonces or predecessor hashes",
+   "verifier": "supported",
+   "verifier_reason": "Short expirations are listed among provider-side mitigations."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Encrypted Reasoning Trace Security for API Teams",
+   "relation": "proposed_by",
+   "target": "Volanea",
+   "quote": "Notes on: Encrypted Reasoning Trace Security for API Teams | Volanea",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote only lists Volanea as note author/source, not explicit introduction."
+  }
+ ]
+}

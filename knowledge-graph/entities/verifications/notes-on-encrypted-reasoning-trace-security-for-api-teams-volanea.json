@@ -1,0 +1,54 @@
+{
+ "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1018,
+ "completion_tokens": 686,
+ "reasoning_tokens": 487,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 21.7,
+ "completion_tokens_all": 686,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Encrypted Reasoning Trace Security for API Teams",
+   "relation": "proposed_by",
+   "target": "Volanea",
+   "verdict": "co_mention",
+   "reason": "Quote only lists Volanea as note author/source, not explicit introduction."
+  },
+  {
+   "id": 1,
+   "source": "Encrypted reasoning artifacts",
+   "relation": "contrasts_with",
+   "target": "Opaque blobs",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts encrypted reasoning artifacts with merely opaque blobs."
+  },
+  {
+   "id": 2,
+   "source": "Context binding",
+   "relation": "improves_on",
+   "target": "Encryption",
+   "verdict": "supported",
+   "reason": "Quote says encryption alone is insufficient without context binding."
+  },
+  {
+   "id": 3,
+   "source": "Cryptographic binding",
+   "relation": "part_of",
+   "target": "Provider-side mitigations",
+   "verdict": "supported",
+   "reason": "Cryptographic binding is listed as a provider-side mitigation component."
+  },
+  {
+   "id": 4,
+   "source": "Short expirations",
+   "relation": "part_of",
+   "target": "Provider-side mitigations",
+   "verdict": "supported",
+   "reason": "Short expirations are listed among provider-side mitigations."
+  }
+ ]
+}
