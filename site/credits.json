@@ -972,6 +972,13 @@
   "publication": "MLflow AI Platform",
   "date": "2026-11-05"
  },
+ "cord-generalizable-cooperation-via-role-diversity": {
+  "title": "CORD: Generalizable Cooperation via Role Diversity",
+  "url": "https://arxiv.org/html/2501.02221",
+  "authors": "Kanefumi Matsuyama Kefan Su Jiangxing Wang Deheng Ye Zongqing Lu",
+  "publication": "arXiv",
+  "date": "2015-04-02"
+ },
  "cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations": {
   "title": "CORTEX: Token-Level Hallucination Detection in RAG via Comparative Internal Representations",
   "url": "https://arxiv.org/html/2606.31033v1",
