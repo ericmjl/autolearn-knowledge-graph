@@ -31519,6 +31519,82 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/cut-the-candidate-surface-before-the-readout-layer-commits.md"
+    },
+    {
+      "id": "continuous-evaluation",
+      "type": "Concept",
+      "label": "Continuous Evaluation",
+      "created_at": "2026-12-16T04:13:35.283732Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+        "notes-on-ai-evaluation-drift",
+        "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+        "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+        "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+        "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+        "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
+        "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog"
+      ]
+    },
+    {
+      "id": "raw-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "type": "RawArticle",
+      "label": "Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring",
+      "title": "Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring",
+      "url": "https://contextqa.com/blog/continuous-evaluation-for-ai-agents-from-offline-evals-to/",
+      "hash_sha256": "462e5f8a6847ba6c",
+      "fetched_at": "2026-12-16T04:01:42Z",
+      "fetch_status": "ok",
+      "domain": "contextqa.com",
+      "path": "raw/continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring.md",
+      "created_at": "2026-12-16T04:13:35Z"
+    },
+    {
+      "id": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "type": "SourceNote",
+      "label": "Notes on: Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring",
+      "title": "Notes on: Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring",
+      "raw": "continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "url": "https://contextqa.com/blog/continuous-evaluation-for-ai-agents-from-offline-evals-to/",
+      "created_at": "2026-12-16T04:02:28Z",
+      "updated_at": "2026-12-16T04:02:28Z",
+      "path": "source-notes/notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring.md"
+    },
+    {
+      "id": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "type": "EvergreenNote",
+      "label": "Trace-tagged regression cases make blocking gates enforce the eval loop",
+      "title": "Trace-tagged regression cases make blocking gates enforce the eval loop",
+      "slug": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "inputs": [
+        "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+        "eval-suites-stay-honest-when-production-failures-feed-back-into-them",
+        "repeated-scenario-passes-graduate-into-tiered-regression-gates"
+      ],
+      "provenance_urls": [
+        "https://contextqa.com/blog/continuous-evaluation-for-ai-agents-from-offline-evals-to/",
+        "https://www.braintrust.dev/articles/agent-observability-complete-guide-2026",
+        "https://www.mercor.com/blog/mercor-model-routing-eval-problem/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://www.honeyhive.ai/learn/online-vs-offline-evaluation",
+        "https://arize.com/resources/agent-evals-from-traces/",
+        "https://it-blue.com/blog/agent-evals-in-ci",
+        "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-16T04:09:52Z",
+      "updated_at": "2026-12-16T04:09:52Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop.md"
     }
   ],
   "edges": [
@@ -47485,6 +47561,174 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-writing-effective-tools-for-ai-agents",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cut-the-candidate-surface-before-the-readout-layer-commits",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cut-the-candidate-surface-before-the-readout-layer-commits",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "specialized-agents-fail-through-coordination-not-capability",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "well-crafted-tool-interfaces-rival-model-choice",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -48163,6 +48407,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-context-rot-how-increasing-input-tokens-impacts-llm-performance",
       "target": "raw-context-rot-how-increasing-input-tokens-impacts-llm-performance"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "raw-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring"
     },
     {
       "type": "SUMMARIZES",
@@ -57495,6 +57744,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "eval-suites-stay-honest-when-production-failures-feed-back-into-them"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "repeated-scenario-passes-graduate-into-tiered-regression-gates"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "trained-self-report-turns-false-success-claims-into-detectable-signals",
       "target": "notes-on-training-agents-to-self-report-misbehavior"
     },
@@ -57949,169 +58213,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
-      "target": "tool-surface",
+      "source": "notes-on-ai-evaluation-drift",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
-      "target": "tool-surface",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
-      "target": "right-tool",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
-      "target": "right-tool",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-      "target": "right-tool",
+      "source": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
+      "target": "eval-set",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-      "target": "tool-search",
+      "source": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-      "target": "tool-surface",
+      "source": "notes-on-evaluating-llms-in-production-from-drift-detection-to-continuous-monitoring",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-      "target": "tool-definitions",
+      "source": "notes-on-evaluation-how-do-you-know-any-of-this-is-working",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-      "target": "tool-selection",
+      "source": "notes-on-genai-drift-monitoring-why-your-model-s-behavior-changes-even-when-you-don-t-touch-it",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-      "target": "wrong-tool",
+      "source": "notes-on-routing-cuts-ai-costs-but-the-model-still-needs-watching-fiddler-ai-blog",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-      "target": "token-usage",
+      "source": "eval-baselines-need-a-re-baseline-cadence-matched-to-the-domain-not-a-one-time-validation",
+      "target": "continuous-evaluation",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
-      "target": "your-agent",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "agent-behavior",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
-      "target": "right-tool",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
-      "target": "right-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-writing-effective-tools-for-ai-agents",
-      "target": "right-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
-      "target": "right-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cut-the-candidate-surface-before-the-readout-layer-commits",
-      "target": "token-usage",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "cut-the-candidate-surface-before-the-readout-layer-commits",
-      "target": "tool-search",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
-      "target": "tool-surface",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
-      "target": "tool-surface",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
-      "target": "tool-surface",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "specialized-agents-fail-through-coordination-not-capability",
-      "target": "tool-surface",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
-      "target": "right-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "well-crafted-tool-interfaces-rival-model-choice",
-      "target": "tool-surface",
+      "source": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+      "target": "retrieved-context",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

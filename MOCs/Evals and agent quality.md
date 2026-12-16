@@ -254,6 +254,7 @@
 - [[notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation|WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation]]
 - [[notes-on-the-golden-dataset-that-rots-why-your-eval-set-drifts-out-of-sync-with-your-product|The Golden Dataset That Rots: Why Your Eval Set Drifts Out of Sync With Your Product - TianPan.co]]
 - [[notes-on-llm-as-judge-vs-human-evaluation-0-6-before-ci-gen-i|LLM as Judge vs Human Evaluation: κ 0.6 Before CI — Genαi]]
+- [[notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring|Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring]]
 
 ## Notes
 
@@ -528,6 +529,7 @@
 - [[fast-cheap-checks-gate-merges-while-paired-pass-k-runs-nightly-and-pre-release|Fast cheap checks gate merges while paired pass^k runs nightly and pre-release]]
 - [[four-rot-modes-hide-underneath-the-green|Four rot modes hide underneath the green]]
 - [[a-judge-may-gate-ci-only-after-chance-corrected-kappa-position-swap-and-per-metric-checks|A judge may gate CI only after chance-corrected kappa, position-swap, and per-metric checks pass]]
+- [[trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop|Trace-tagged regression cases make blocking gates enforce the eval loop]]
 
 ## Open questions
 
