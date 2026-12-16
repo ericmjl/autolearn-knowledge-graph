@@ -951,6 +951,13 @@
   "publication": "trychroma.com",
   "date": "2025-07-14"
  },
+ "continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring": {
+  "title": "Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring",
+  "url": "https://contextqa.com/blog/continuous-evaluation-for-ai-agents-from-offline-evals-to/",
+  "authors": "Deep Barot",
+  "publication": "ContextQA",
+  "date": "2026-10-27"
+ },
  "continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow": {
   "title": "Continuous LLM Evaluation: A Practical Guide for Production Teams | MLflow",
   "url": "https://mlflow.org/articles/continuous-llm-evaluation/",
