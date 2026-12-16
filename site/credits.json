@@ -1553,6 +1553,13 @@
   "publication": "Anthropic",
   "date": "2026-01-29"
  },
+ "how-ai-impacts-skill-formation": {
+  "title": "How AI Impacts Skill Formation",
+  "url": "https://arxiv.org/html/2601.20245v2",
+  "authors": "Judy Hanwen Shen † † thanks Work done as a part, Judy Com",
+  "publication": "arXiv",
+  "date": "2026-08-24"
+ },
  "how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana": {
   "title": "How Asana built a custom LLM evaluation framework for AI Teammates • Asana",
   "url": "https://asana.com/inside-asana/custom-llm-evaluation-ai-teammates",
