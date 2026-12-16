@@ -1,0 +1,54 @@
+{
+ "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+ "verifier_version": "v2",
+ "candidates": 5,
+ "prompt_tokens": 1141,
+ "completion_tokens": 752,
+ "reasoning_tokens": 535,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.5,
+ "completion_tokens_all": 752,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "typed message protocol",
+   "relation": "part_of",
+   "target": "R-CMASP",
+   "verdict": "supported",
+   "reason": "Quote ties the typed message protocol to the R-CMASP source/enforcement layer."
+  },
+  {
+   "id": 1,
+   "source": "governed multi-agent system",
+   "relation": "evaluated_on",
+   "target": "500 treaties",
+   "verdict": "supported",
+   "reason": "System was measured across 500 treaties, reporting convergence rounds."
+  },
+  {
+   "id": 2,
+   "source": "governed multi-agent system",
+   "relation": "improves_on",
+   "target": "monolithic baseline",
+   "verdict": "supported",
+   "reason": "6.8 rounds vs 11.2 for monolithic baseline shows improvement."
+  },
+  {
+   "id": 3,
+   "source": "governed multi-agent system",
+   "relation": "improves_on",
+   "target": "rule-based pipeline",
+   "verdict": "supported",
+   "reason": "Pricing variance cut ~37% relative to rule-based pipeline."
+  },
+  {
+   "id": 4,
+   "source": "governed multi-agent system",
+   "relation": "improves_on",
+   "target": "single-agent LLM",
+   "verdict": "supported",
+   "reason": "Capital efficiency up ~12% and clause-interpretation error down ~28% vs single-agent LLM."
+  }
+ ]
+}

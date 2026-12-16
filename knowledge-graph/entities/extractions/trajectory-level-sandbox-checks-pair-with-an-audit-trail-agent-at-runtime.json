@@ -1,0 +1,128 @@
+{
+ "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "f160c8ae58006f03",
+ "extracted_at": "2026-12-16T05:24:33-05:00",
+ "prompt_tokens": 1528,
+ "completion_tokens": 4321,
+ "reasoning_tokens": 3302,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 393.4,
+ "completion_tokens_all": 16321,
+ "entities": [
+  {
+   "name": "Trajectory-level sandbox checks",
+   "type": "Concept",
+   "quote": "Trajectory-level sandbox checks leave the runtime still blind"
+  },
+  {
+   "name": "Audit Trail Agent",
+   "type": "Tool",
+   "quote": "A dedicated Audit Trail Agent keeps a tamper-evident log of messages, decisions, and constraint applications"
+  },
+  {
+   "name": "Governance Agent",
+   "type": "Tool",
+   "quote": "a Governance Agent checks cross-agent consistency and flags contradictions"
+  },
+  {
+   "name": "Human Oversight Agent",
+   "type": "Tool",
+   "quote": "unresolved violations escalate to a Human Oversight Agent rather than terminating silently"
+  },
+  {
+   "name": "R-CMASP",
+   "type": "Method",
+   "quote": "the enforcement layer comes from the R-CMASP source"
+  },
+  {
+   "name": "typed message protocol",
+   "type": "Method",
+   "quote": "a typed message protocol (State, Proposal, Critique, Constraint) carries every lifecycle decision"
+  },
+  {
+   "name": "governed multi-agent system",
+   "type": "Method",
+   "quote": "the governed multi-agent system converged in 6.8 message rounds"
+  },
+  {
+   "name": "monolithic baseline",
+   "type": "Method",
+   "quote": "compared with 11.2 internal reasoning steps for a monolithic baseline"
+  },
+  {
+   "name": "rule-based pipeline",
+   "type": "Method",
+   "quote": "cut pricing variance by about 37% relative to a rule-based pipeline"
+  },
+  {
+   "name": "single-agent LLM",
+   "type": "Tool",
+   "quote": "cut clause-interpretation error by roughly 28% relative to a single-agent LLM"
+  },
+  {
+   "name": "500 treaties",
+   "type": "Dataset",
+   "quote": "Across 500 treaties, the governed multi-agent system converged"
+  },
+  {
+   "name": "clause-interpretation error",
+   "type": "Metric",
+   "quote": "Removing the Governance and Human Oversight agents raises clause-interpretation error from 0.10 to 0.16"
+  }
+ ],
+ "relations": [
+  {
+   "source": "typed message protocol",
+   "relation": "part_of",
+   "target": "R-CMASP",
+   "quote": "the enforcement layer comes from the R-CMASP source: a typed message protocol (State, Proposal, Critique, Constraint) carries every lifecycle decision",
+   "verifier": "supported",
+   "verifier_reason": "Quote ties the typed message protocol to the R-CMASP source/enforcement layer."
+  },
+  {
+   "source": "governed multi-agent system",
+   "relation": "evaluated_on",
+   "target": "500 treaties",
+   "quote": "Across 500 treaties, the governed multi-agent system converged in 6.8 message rounds",
+   "verifier": "supported",
+   "verifier_reason": "System was measured across 500 treaties, reporting convergence rounds."
+  },
+  {
+   "source": "governed multi-agent system",
+   "relation": "improves_on",
+   "target": "monolithic baseline",
+   "quote": "the governed multi-agent system converged in 6.8 message rounds compared with 11.2 internal reasoning steps for a monolithic baseline",
+   "verifier": "supported",
+   "verifier_reason": "6.8 rounds vs 11.2 for monolithic baseline shows improvement."
+  },
+  {
+   "source": "governed multi-agent system",
+   "relation": "improves_on",
+   "target": "rule-based pipeline",
+   "quote": "the governed multi-agent system converged in 6.8 message rounds compared with 11.2 internal reasoning steps for a monolithic baseline, cut pricing variance by about 37% relative to a rule-based pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Pricing variance cut ~37% relative to rule-based pipeline."
+  },
+  {
+   "source": "governed multi-agent system",
+   "relation": "improves_on",
+   "target": "single-agent LLM",
+   "quote": "the governed multi-agent system converged in 6.8 message rounds compared with 11.2 internal reasoning steps for a monolithic baseline, cut pricing variance by about 37% relative to a rule-based pipeline, improved capital efficiency by about 12%, and cut clause-interpretation error by roughly 28% relative to a single-agent LLM",
+   "verifier": "supported",
+   "verifier_reason": "Capital efficiency up ~12% and clause-interpretation error down ~28% vs single-agent LLM."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

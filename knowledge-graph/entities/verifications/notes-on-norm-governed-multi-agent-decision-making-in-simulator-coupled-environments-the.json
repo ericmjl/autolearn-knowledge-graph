@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1105,
+ "completion_tokens": 1030,
+ "reasoning_tokens": 804,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.6,
+ "completion_tokens_all": 1030,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "R-CMASP",
+   "relation": "improves_on",
+   "target": "stochastic games",
+   "verdict": "supported",
+   "reason": "Quote says R-CMASP extends stochastic games."
+  },
+  {
+   "id": 1,
+   "source": "R-CMASP",
+   "relation": "improves_on",
+   "target": "Dec-POMDPs",
+   "verdict": "supported",
+   "reason": "Quote says R-CMASP extends Dec-POMDPs."
+  },
+  {
+   "id": 2,
+   "source": "Governance Agent",
+   "relation": "uses",
+   "target": "Human Oversight Agent",
+   "verdict": "supported",
+   "reason": "Governance Agent triggers the Human Oversight Agent."
+  },
+  {
+   "id": 3,
+   "source": "governed multi-agent coordination",
+   "relation": "improves_on",
+   "target": "rule-based pipeline",
+   "verdict": "supported",
+   "reason": "Lowered variance relative to rule-based pipeline."
+  },
+  {
+   "id": 4,
+   "source": "governed multi-agent coordination",
+   "relation": "measured_by",
+   "target": "pricing variance",
+   "verdict": "supported",
+   "reason": "Pricing variance is the metric reported/scored."
+  },
+  {
+   "id": 5,
+   "source": "single-agent LLM",
+   "relation": "measured_by",
+   "target": "clause-interpretation error",
+   "verdict": "supported",
+   "reason": "Single-agent LLM assigned clause-interpretation error 0.14."
+  }
+ ]
+}

@@ -4740,7 +4740,7 @@
   "type": "Concept",
   "quote": "Adaptive delegation compounds skill loss past the single-session effect",
   "id": "single-session-effect",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
@@ -4749,7 +4749,7 @@
   "type": "Concept",
   "quote": "The mechanism couples latent skill to delegation.",
   "id": "latent-skill",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
@@ -4776,7 +4776,7 @@
   "type": "Concept",
   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
   "id": "learning-modes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
@@ -4785,7 +4785,7 @@
   "type": "Tool",
   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
   "id": "chatgpt-study-mode",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
@@ -4794,7 +4794,7 @@
   "type": "Tool",
   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
   "id": "claude-code-explanatory",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
@@ -4803,7 +4803,7 @@
   "type": "Method",
   "quote": "Learning modes (ChatGPT Study Mode, Claude Code Explanatory), conceptual inquiry instead of full delegation, and error-encounter practice are the interventions named there",
   "id": "error-encounter-practice",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
@@ -4812,7 +4812,7 @@
   "type": "Concept",
   "quote": "treat any long-horizon skill-loss claim as open until longitudinal evidence exists",
   "id": "longitudinal-evidence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "adaptive-interleaved-retrieval-beats-static-cot-on-context-dependent-discrimination",
@@ -52557,7 +52557,7 @@
   "type": "Organization",
   "quote": "Anthropic Safety Fellows randomized experiment with 52 developers learning a new Python library (Trio)",
   "id": "anthropic-safety-fellows",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-ai-impacts-skill-formation",
@@ -52575,7 +52575,7 @@
   "type": "Concept",
   "quote": "AI use lowered the quiz score by 17%",
   "id": "ai-use",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-ai-impacts-skill-formation",
@@ -52584,7 +52584,7 @@
   "type": "Concept",
   "quote": "AI assistance improves productivity or impairs skill formation",
   "id": "skill-formation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-ai-impacts-skill-formation",
@@ -52593,7 +52593,7 @@
   "type": "Metric",
   "quote": "The AI treatment group scored significantly lower on the skill quiz",
   "id": "skill-quiz",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-ai-impacts-skill-formation",
@@ -52656,7 +52656,7 @@
   "type": "Concept",
   "quote": "The study is a one-hour snapshot with no longitudinal follow-up",
   "id": "one-hour-snapshot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-how-asana-built-a-custom-llm-evaluation-framework-for-ai-teammates-asana",
@@ -67237,6 +67237,105 @@
   "quote": "Results hold across prompt variants, temperatures, chain-of-thought reasoning, and a pairwise preference task (RewardBench).",
   "id": "rewardbench",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "R-CMASP",
+  "type": "Concept",
+  "quote": "The paper proposes the R-CMASP, a formal model that extends stochastic games and Dec-POMDPs",
+  "id": "r-cmasp",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "stochastic games",
+  "type": "Concept",
+  "quote": "extends stochastic games and Dec-POMDPs",
+  "id": "stochastic-games",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "Dec-POMDPs",
+  "type": "Concept",
+  "quote": "extends stochastic games and Dec-POMDPs",
+  "id": "dec-pomdps",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "Governance Agent",
+  "type": "Concept",
+  "quote": "The Governance Agent checks cross-agent consistency, flags hallucinations and contradictions",
+  "id": "governance",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "Human Oversight Agent",
+  "type": "Concept",
+  "quote": "it triggers the Human Oversight Agent, which compiles summaries for underwriters and risk committees",
+  "id": "human-oversight",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "Audit Trail Agent",
+  "type": "Concept",
+  "quote": "The Audit Trail Agent maintains a tamper-evident log of messages, decisions, and constraint applications",
+  "id": "audit-trail-agent",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "rule-based pipeline",
+  "type": "Method",
+  "quote": "governed multi-agent coordination lowered pricing variance about 37% relative to a rule-based pipeline",
+  "id": "rule-based-pipeline",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "single-agent LLM",
+  "type": "Method",
+  "quote": "reduced clause-interpretation error roughly 28% relative to a single-agent LLM (0.10 vs 0.14)",
+  "id": "single-agent-llm",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "governed multi-agent coordination",
+  "type": "Concept",
+  "quote": "Governed multi-agent coordination lowered pricing variance ~37% and improved capital efficiency ~12%.",
+  "id": "governed-multi-agent-coordination",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "pricing variance",
+  "type": "Metric",
+  "quote": "reduces pricing variance by approximately 37% relative to the rule-based pipeline",
+  "id": "pricing-variance",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+  "kind": "source-note",
+  "surface": "clause-interpretation error",
+  "type": "Metric",
+  "quote": "reduced clause-interpretation error roughly 28% relative to a single-agent LLM (0.10 vs 0.14)",
+  "id": "clause-interpretation-error",
+  "how": "new"
  },
  {
   "note": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
@@ -105612,6 +105711,114 @@
   "type": "Metric",
   "quote": "with misalignment defined as severity >= 3",
   "id": "severity",
+  "how": "alias"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "Trajectory-level sandbox checks",
+  "type": "Concept",
+  "quote": "Trajectory-level sandbox checks leave the runtime still blind",
+  "id": "trajectory-level-sandbox-checks",
+  "how": "new"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "Audit Trail Agent",
+  "type": "Tool",
+  "quote": "A dedicated Audit Trail Agent keeps a tamper-evident log of messages, decisions, and constraint applications",
+  "id": "audit-trail-agent",
+  "how": "alias"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "Governance Agent",
+  "type": "Tool",
+  "quote": "a Governance Agent checks cross-agent consistency and flags contradictions",
+  "id": "governance",
+  "how": "alias"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "Human Oversight Agent",
+  "type": "Tool",
+  "quote": "unresolved violations escalate to a Human Oversight Agent rather than terminating silently",
+  "id": "human-oversight",
+  "how": "alias"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "R-CMASP",
+  "type": "Method",
+  "quote": "the enforcement layer comes from the R-CMASP source",
+  "id": "r-cmasp",
+  "how": "alias"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "typed message protocol",
+  "type": "Method",
+  "quote": "a typed message protocol (State, Proposal, Critique, Constraint) carries every lifecycle decision",
+  "id": "typed-message-protocol",
+  "how": "new"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "governed multi-agent system",
+  "type": "Method",
+  "quote": "the governed multi-agent system converged in 6.8 message rounds",
+  "id": "governed-multi-agent-system",
+  "how": "new"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "monolithic baseline",
+  "type": "Method",
+  "quote": "compared with 11.2 internal reasoning steps for a monolithic baseline",
+  "id": "monolithic-baseline",
+  "how": "new"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "rule-based pipeline",
+  "type": "Method",
+  "quote": "cut pricing variance by about 37% relative to a rule-based pipeline",
+  "id": "rule-based-pipeline",
+  "how": "alias"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "single-agent LLM",
+  "type": "Tool",
+  "quote": "cut clause-interpretation error by roughly 28% relative to a single-agent LLM",
+  "id": "single-agent-llm",
+  "how": "alias"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "500 treaties",
+  "type": "Dataset",
+  "quote": "Across 500 treaties, the governed multi-agent system converged",
+  "id": "500-treaties",
+  "how": "new"
+ },
+ {
+  "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+  "kind": "evergreen",
+  "surface": "clause-interpretation error",
+  "type": "Metric",
+  "quote": "Removing the Governance and Human Oversight agents raises clause-interpretation error from 0.10 to 0.16",
+  "id": "clause-interpretation-error",
   "how": "alias"
  },
  {

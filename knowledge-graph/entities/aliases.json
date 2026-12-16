@@ -6856,7 +6856,9 @@
   "governance": {
    "name": "governance",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Governance Agent"
+   ],
    "status": "auto"
   },
   "vocabulary-diversity": {
@@ -38434,7 +38436,9 @@
   "human-oversight": {
    "name": "human oversight",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Human Oversight Agent"
+   ],
    "status": "auto"
   },
   "time-motion-studies": {
@@ -44828,6 +44832,90 @@
   "one-hour-snapshot": {
    "name": "one-hour snapshot",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "r-cmasp": {
+   "name": "R-CMASP",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stochastic-games": {
+   "name": "stochastic games",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dec-pomdps": {
+   "name": "Dec-POMDPs",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "audit-trail-agent": {
+   "name": "Audit Trail Agent",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rule-based-pipeline": {
+   "name": "rule-based pipeline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "single-agent-llm": {
+   "name": "single-agent LLM",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "governed-multi-agent-coordination": {
+   "name": "governed multi-agent coordination",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pricing-variance": {
+   "name": "pricing variance",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "clause-interpretation-error": {
+   "name": "clause-interpretation error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trajectory-level-sandbox-checks": {
+   "name": "Trajectory-level sandbox checks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "typed-message-protocol": {
+   "name": "typed message protocol",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "governed-multi-agent-system": {
+   "name": "governed multi-agent system",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "monolithic-baseline": {
+   "name": "monolithic baseline",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "500-treaties": {
+   "name": "500 treaties",
+   "type": "Dataset",
    "aliases": [],
    "status": "auto"
   }
@@ -66625,6 +66713,56 @@
    "string": 0.571,
    "cosine": 0.864,
    "note": "notes-on-how-ai-impacts-skill-formation",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Audit Trail Agent",
+   "b": "audit aid",
+   "b_id": "audit-aid",
+   "string": 0.8,
+   "cosine": 0.699,
+   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "rule-based pipeline",
+   "b": "rule-based checks",
+   "b_id": "rule-based-checks",
+   "string": 0.769,
+   "cosine": 0.783,
+   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "single-agent LLM",
+   "b": "single agent loop",
+   "b_id": "single-agent-loop",
+   "string": 0.848,
+   "cosine": 0.762,
+   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "governed multi-agent coordination",
+   "b": "multi-agent coordination",
+   "b_id": "multi-agent-coordination",
+   "string": 0.842,
+   "cosine": 0.897,
+   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "pricing variance",
+   "b": "variance",
+   "b_id": "variance",
+   "string": 0.667,
+   "cosine": 0.862,
+   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

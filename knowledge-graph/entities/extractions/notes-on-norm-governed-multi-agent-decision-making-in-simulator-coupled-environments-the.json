@@ -1,0 +1,133 @@
+{
+ "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b366b356b4737bd1",
+ "extracted_at": "2026-12-16T05:24:27-05:00",
+ "prompt_tokens": 1878,
+ "completion_tokens": 4621,
+ "reasoning_tokens": 3636,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 387.2,
+ "completion_tokens_all": 16621,
+ "entities": [
+  {
+   "name": "R-CMASP",
+   "type": "Concept",
+   "quote": "The paper proposes the R-CMASP, a formal model that extends stochastic games and Dec-POMDPs"
+  },
+  {
+   "name": "stochastic games",
+   "type": "Concept",
+   "quote": "extends stochastic games and Dec-POMDPs"
+  },
+  {
+   "name": "Dec-POMDPs",
+   "type": "Concept",
+   "quote": "extends stochastic games and Dec-POMDPs"
+  },
+  {
+   "name": "Governance Agent",
+   "type": "Concept",
+   "quote": "The Governance Agent checks cross-agent consistency, flags hallucinations and contradictions"
+  },
+  {
+   "name": "Human Oversight Agent",
+   "type": "Concept",
+   "quote": "it triggers the Human Oversight Agent, which compiles summaries for underwriters and risk committees"
+  },
+  {
+   "name": "Audit Trail Agent",
+   "type": "Concept",
+   "quote": "The Audit Trail Agent maintains a tamper-evident log of messages, decisions, and constraint applications"
+  },
+  {
+   "name": "rule-based pipeline",
+   "type": "Method",
+   "quote": "governed multi-agent coordination lowered pricing variance about 37% relative to a rule-based pipeline"
+  },
+  {
+   "name": "single-agent LLM",
+   "type": "Method",
+   "quote": "reduced clause-interpretation error roughly 28% relative to a single-agent LLM (0.10 vs 0.14)"
+  },
+  {
+   "name": "governed multi-agent coordination",
+   "type": "Concept",
+   "quote": "Governed multi-agent coordination lowered pricing variance ~37% and improved capital efficiency ~12%."
+  },
+  {
+   "name": "pricing variance",
+   "type": "Metric",
+   "quote": "reduces pricing variance by approximately 37% relative to the rule-based pipeline"
+  },
+  {
+   "name": "clause-interpretation error",
+   "type": "Metric",
+   "quote": "reduced clause-interpretation error roughly 28% relative to a single-agent LLM (0.10 vs 0.14)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "R-CMASP",
+   "relation": "improves_on",
+   "target": "stochastic games",
+   "quote": "The paper proposes the R-CMASP, a formal model that extends stochastic games and Dec-POMDPs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says R-CMASP extends stochastic games."
+  },
+  {
+   "source": "R-CMASP",
+   "relation": "improves_on",
+   "target": "Dec-POMDPs",
+   "quote": "The paper proposes the R-CMASP, a formal model that extends stochastic games and Dec-POMDPs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says R-CMASP extends Dec-POMDPs."
+  },
+  {
+   "source": "Governance Agent",
+   "relation": "uses",
+   "target": "Human Oversight Agent",
+   "quote": "The Governance Agent checks cross-agent consistency, flags hallucinations and contradictions, and maintains that the joint policy profile stays within norm constraints; if unresolved inconsistencies or norm violations remain, it triggers the Human Oversight Agent",
+   "verifier": "supported",
+   "verifier_reason": "Governance Agent triggers the Human Oversight Agent.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "governed multi-agent coordination",
+   "relation": "improves_on",
+   "target": "rule-based pipeline",
+   "quote": "governed multi-agent coordination lowered pricing variance about 37% relative to a rule-based pipeline",
+   "verifier": "supported",
+   "verifier_reason": "Lowered variance relative to rule-based pipeline."
+  },
+  {
+   "source": "governed multi-agent coordination",
+   "relation": "measured_by",
+   "target": "pricing variance",
+   "quote": "Governed multi-agent coordination lowered pricing variance ~37% and improved capital efficiency ~12%.",
+   "verifier": "supported",
+   "verifier_reason": "Pricing variance is the metric reported/scored."
+  },
+  {
+   "source": "single-agent LLM",
+   "relation": "measured_by",
+   "target": "clause-interpretation error",
+   "quote": "reduced clause-interpretation error roughly 28% relative to a single-agent LLM (0.10 vs 0.14)",
+   "verifier": "supported",
+   "verifier_reason": "Single-agent LLM assigned clause-interpretation error 0.14."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
