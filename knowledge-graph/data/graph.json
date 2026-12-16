@@ -31305,6 +31305,58 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/snapshot-restore-buys-warm-pool-speed-without-the-idle-tax.md"
+    },
+    {
+      "id": "raw-gpt-red-automated-red-teaming-via-self-play-at-scale",
+      "type": "RawArticle",
+      "label": "GPT-Red: Automated Red Teaming via Self-Play at Scale",
+      "title": "GPT-Red: Automated Red Teaming via Self-Play at Scale",
+      "url": "https://arxiv.org/abs/2607.26115",
+      "hash_sha256": "afcc70f7716d2f63",
+      "fetched_at": "2026-12-16T00:02:18Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/gpt-red-automated-red-teaming-via-self-play-at-scale.md",
+      "created_at": "2026-12-16T00:12:57Z"
+    },
+    {
+      "id": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+      "type": "SourceNote",
+      "label": "Notes on: GPT-Red: Automated Red Teaming via Self-Play at Scale",
+      "title": "Notes on: GPT-Red: Automated Red Teaming via Self-Play at Scale",
+      "raw": "gpt-red-automated-red-teaming-via-self-play-at-scale",
+      "url": "https://arxiv.org/abs/2607.26115",
+      "created_at": "2026-12-16T00:02:51Z",
+      "updated_at": "2026-12-16T00:02:51Z",
+      "path": "source-notes/notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale.md"
+    },
+    {
+      "id": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+      "type": "EvergreenNote",
+      "label": "Self-play red-teaming turns improving defenders into stronger adversaries",
+      "title": "Self-play red-teaming turns improving defenders into stronger adversaries",
+      "slug": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+      "inputs": [
+        "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+        "elicited-only-catch-rates-overstate-monitor-strength"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/abs/2607.26115",
+        "https://arxiv.org/abs/2605.09684?context=cs.AI",
+        "https://facebookresearch.github.io/RAM/blogs/hackbench/",
+        "https://arxiv.org/html/2606.04923v3",
+        "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+        "https://addyo.substack.com/p/agentic-verification",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-16T00:09:53Z",
+      "updated_at": "2026-12-16T00:09:53Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries.md"
     }
   ],
   "edges": [
@@ -48233,6 +48285,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+      "target": "raw-gpt-red-automated-red-teaming-via-self-play-at-scale"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
       "target": "raw-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai"
     },
@@ -56108,6 +56165,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+      "target": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+      "target": "elicited-only-catch-rates-overstate-monitor-strength"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "self-report-training-generalizes-to-learned-behaviors-but-hallucinates-and-plateaus-out",
       "target": "notes-on-introspection-adapters-training-llms-to-report-their-learned-behaviors"
     },
@@ -57623,6 +57690,13 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
