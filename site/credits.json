@@ -2512,6 +2512,13 @@
   "publication": "HoneyHive",
   "date": "2026-11-11"
  },
+ "openai-ai-sdk": {
+  "title": "OpenAI | AI SDK",
+  "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+  "authors": "",
+  "publication": "AI SDK",
+  "date": "2026-11-11"
+ },
  "openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security": {
   "title": "OpenAI Compaction Smuggling: Reasoning-Trace Exposure, Fix Status and Agent Security",
   "url": "https://aicybr.com/blog/openai-compaction-smuggling-reasoning-trace-disclosure-security",
