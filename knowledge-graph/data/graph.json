@@ -31861,6 +31861,72 @@
       "created_at": "2026-12-16T09:02:26Z",
       "updated_at": "2026-12-16T09:02:26Z",
       "path": "source-notes/notes-on-how-ai-impacts-skill-formation.md"
+    },
+    {
+      "id": "agent-keeps",
+      "type": "Concept",
+      "label": "Agent Keeps",
+      "created_at": "2026-12-16T10:17:23.914599Z",
+      "discovered": true,
+      "discovery_count": 9,
+      "source_notes": [
+        "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+        "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+        "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+        "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+        "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+        "notes-on-stop-summarizing-your-context-start-querying-it",
+        "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+        "orchestrator-guided-search-keeps-competing-approaches-alive",
+        "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime"
+      ]
+    },
+    {
+      "id": "raw-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "type": "RawArticle",
+      "label": "Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R\u2013CMASP)",
+      "title": "Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R\u2013CMASP)",
+      "url": "https://arxiv.org/html/2512.09939",
+      "hash_sha256": "6a14ff6c1ef19c42",
+      "fetched_at": "2026-12-16T10:01:32Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the.md",
+      "created_at": "2026-12-16T10:17:23Z"
+    },
+    {
+      "id": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "type": "SourceNote",
+      "label": "Notes on: Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R\u2013CMASP)",
+      "title": "Notes on: Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R\u2013CMASP)",
+      "raw": "norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "url": "https://arxiv.org/html/2512.09939",
+      "created_at": "2026-12-16T10:03:11Z",
+      "updated_at": "2026-12-16T10:03:11Z",
+      "path": "source-notes/notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the.md"
+    },
+    {
+      "id": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+      "type": "EvergreenNote",
+      "label": "Trajectory-level sandbox checks pair with an audit-trail agent at runtime",
+      "title": "Trajectory-level sandbox checks pair with an audit-trail agent at runtime",
+      "slug": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+      "inputs": [
+        "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+        "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2512.09939",
+        "https://arxiv.org/html/2605.10481v1",
+        "https://en.wikipedia.org/wiki/Multi-agent_system",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-16T10:13:45Z",
+      "updated_at": "2026-12-16T10:13:45Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime.md"
     }
   ],
   "edges": [
@@ -48219,6 +48285,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-how-ai-impacts-skill-formation",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
+      "target": "feedback-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49992,6 +50079,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels",
       "target": "raw-nine-judges-two-effective-votes-correlated-errors-undermine-llm-evaluation-panels"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "target": "raw-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the"
     },
     {
       "type": "SUMMARIZES",
@@ -58377,6 +58469,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+      "target": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+      "target": "constraint-drift-not-final-output-is-what-sandbox-tests-must-catch"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "trajectory-monitors-catch-hack-presence-but-localize-it-poorly-in-long-rollouts",
       "target": "notes-on-hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents"
     },
@@ -58778,22 +58880,85 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-how-ai-impacts-skill-formation",
-      "target": "claude-code",
+      "source": "notes-on-from-delegation-to-coordination-learning-efficient-multi-agent-deep-research",
+      "target": "agent-keeps",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
-      "target": "claude-code",
+      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "target": "single-agent",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "adaptive-delegation-compounds-skill-loss-past-the-single-session-effect",
-      "target": "feedback-loop",
+      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+      "target": "multi-agent-coordination",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stop-summarizing-your-context-start-querying-it",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-swarmresearch-orchestrating-coding-agents-for-open-ended-discovery",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-fixed-verifier-goes-stale-as-the-harness-evolves",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "action-layer-monitoring-and-human-gates-close-the-trifecta-circuit",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "long-horizon-context-keep-raw-material-addressable-and-defer-compression",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "orchestrator-guided-search-keeps-competing-approaches-alive",
+      "target": "agent-keeps",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+      "target": "single-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
+      "target": "agent-keeps",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

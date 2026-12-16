@@ -257,6 +257,7 @@
 - [[notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring|Continuous Evaluation for AI Agents: From Offline Evals to Production Monitoring]]
 - [[notes-on-llm-evals-course-lesson-7-interfaces-for-human-review|LLM Evals Course Lesson 7: Interfaces for Human Review]]
 - [[notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft|Before You Ship Your Agent: A Five-Step Path to Evaluations You Can Trust | Microsoft Community Hub]]
+- [[notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the|Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R–CMASP)]]
 
 ## Notes
 
@@ -534,6 +535,7 @@
 - [[trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop|Trace-tagged regression cases make blocking gates enforce the eval loop]]
 - [[strategic-sampling-blends-random-uncertainty-and-failure-queues|Strategic sampling blends random, uncertainty, and failure queues]]
 - [[diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity|Diversity sampling buys breadth where uniform sampling buys fidelity]]
+- [[trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime|Trajectory-level sandbox checks pair with an audit-trail agent at runtime]]
 
 ## Open questions
 
