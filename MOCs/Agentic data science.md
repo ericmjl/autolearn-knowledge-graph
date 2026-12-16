@@ -23,6 +23,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[notes-on-how-we-broke-top-ai-agent-benchmarks-and-what-comes-next|How We Broke Top AI Agent Benchmarks: And What Comes Next]]
 - [[notes-on-the-coverage-illusion-why-red-team-metrics-don-t-measure-what-you-think|The Coverage Illusion: Why Red-Team Metrics Don't Measure What You Think]]
 - [[notes-on-how-ai-impacts-skill-formation|How AI Impacts Skill Formation]]
+- [[notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents|Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents]]
 
 ## Notes
 

@@ -32156,6 +32156,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta.md"
+    },
+    {
+      "id": "raw-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+      "type": "RawArticle",
+      "label": "Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents",
+      "title": "Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents",
+      "url": "https://arxiv.org/html/2608.17718",
+      "hash_sha256": "97f325d3a14b069a",
+      "fetched_at": "2026-12-16T15:01:51Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/beyond-suspicious-steps-ontological-trust-in-long-horizon-agents.md",
+      "created_at": "2026-12-16T15:16:39Z"
+    },
+    {
+      "id": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+      "type": "SourceNote",
+      "label": "Notes on: Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents",
+      "title": "Notes on: Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents",
+      "raw": "beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+      "url": "https://arxiv.org/html/2608.17718",
+      "created_at": "2026-12-16T15:03:20Z",
+      "updated_at": "2026-12-16T15:03:20Z",
+      "path": "source-notes/notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents.md"
+    },
+    {
+      "id": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+      "type": "EvergreenNote",
+      "label": "Prefix-level trust tracking locates the onset seam, where step-local signals cannot",
+      "title": "Prefix-level trust tracking locates the onset seam, where step-local signals cannot",
+      "slug": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+      "inputs": [
+        "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+        "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2608.17718",
+        "https://www.kuaray.tech/en/articles/2026-07-20-AI-coding-agent-failure-trajectories",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/"
+      ],
+      "created_at": "2026-12-16T15:13:12Z",
+      "updated_at": "2026-12-16T15:13:12Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot.md"
     }
   ],
   "edges": [
@@ -48675,6 +48723,104 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+      "target": "source-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evaluation-readiness-checklist",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-demystifying-evals-for-ai-agents",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "source-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+      "target": "source-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "capability-evals-climb-regression-suites-hold-the-line",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49133,6 +49279,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic",
       "target": "raw-beyond-surface-level-similarity-hierarchical-contamination-detection-for-synthetic"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+      "target": "raw-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents"
     },
     {
       "type": "SUMMARIZES",
@@ -56657,6 +56808,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+      "target": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+      "target": "eval-gates-at-the-onset-seam-not-end-of-run-catch-trajectory-failure"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "prepare-the-reward-hacking-monitor-before-the-update-not-after",
       "target": "notes-on-proactive-monitoring-and-mitigation-of-reward-hacking-in-recursively-improving-ai-via"
     },
@@ -59314,99 +59475,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-adversarial-code-review-what-the-term-leaves-out",
-      "target": "source-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-agent-evaluation-readiness-checklist",
-      "target": "capability-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-demystifying-evals-for-ai-agents",
-      "target": "capability-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
-      "target": "capability-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
-      "target": "exit-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
-      "target": "agent-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
-      "target": "capability-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
-      "target": "source-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
-      "target": "capability-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
-      "target": "capability-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
-      "target": "source-trace",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
-      "target": "guardrails",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "capability-evals-climb-regression-suites-hold-the-line",
-      "target": "capability-evals",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate",
-      "target": "capability-evals",
+      "source": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+      "target": "long-horizon-agents",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -150,6 +150,7 @@
 - [[notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass|Still: Amortized KV Cache Compaction in a Single Forward Pass]]
 - [[notes-on-how-ai-impacts-skill-formation|How AI Impacts Skill Formation]]
 - [[notes-on-cord-generalizable-cooperation-via-role-diversity|CORD: Generalizable Cooperation via Role Diversity]]
+- [[notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents|Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents]]
 
 ## Notes
 
@@ -297,6 +298,7 @@
 - [[snapshot-restore-buys-warm-pool-speed-without-the-idle-tax|Snapshot-restore buys warm-pool speed without the idle tax]]
 - [[cut-the-candidate-surface-before-the-readout-layer-commits|Cut the candidate surface before the readout layer commits]]
 - [[a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta|A release gate conjoins outcome floor, guardrails, and baseline delta]]
+- [[prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot|Prefix-level trust tracking locates the onset seam, where step-local signals cannot]]
 
 ## Open questions
 
