@@ -923,6 +923,13 @@
   "publication": "Codex Knowledge Base",
   "date": "2026-04-10"
  },
+ "context-compression-and-caching": {
+  "title": "Context Compression and Caching",
+  "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching",
+  "authors": "",
+  "publication": "Hermes Agent",
+  "date": "2026-12-12"
+ },
  "context-engineering-memory-compaction-and-tool-clearing-claude-cookbook": {
   "title": "Context engineering: memory, compaction, and tool clearing | Claude Cookbook",
   "url": "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
