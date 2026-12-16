@@ -198,6 +198,7 @@ cycle any more. Leave the file alone.
 - Load the kg-add-source skill as the very first action of the run (before kg.py sample and searches), not at the add-source gate
 - In the autolearn-knowledge-graph hourly cycle, load the kg-add-source skill as the first action of the run - before kg.py sample, searches, candidate weighing, or webfetch
 - Load the kg-add-source skill as the VERY FIRST action of the run (before any prose, sample, searches, or candidate reads), and execute kg.py add-source in the same turn once a candidate is chosen from the snippet - no greps, no run.json re-reads, no candidate-selection narration.
+- Do not draft the settled evergreen title/body before the kgindex recall/dupcheck gates; draft a minimal candidate, gate it, then settle and re-run gates on the final text
 
 ## Workflow
 

@@ -35,6 +35,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[subagent-reports-are-graded-against-the-child-log-directory-log|Subagent reports are graded against the child log directory log]]
 - [[coverage-breadth-in-red-team-reports-hides-architectural-failure-modes|Coverage breadth in red-team reports hides architectural failure modes]]
 - [[synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data|Synthetic-trained reward-hacking monitors fail on in-the-wild data]]
+- [[content-anchored-labels-keep-a-golden-set-true-across-re-chunks|Content-anchored labels keep a golden set true across re-chunks]]
 
 ## Open questions
 

@@ -65,6 +65,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-latent-undertow-how-ordinary-typos-break-probes|Latent Undertow: How Ordinary Typos Break Probes]]
 - [[notes-on-agentic-rag-retrieval-as-a-tool-call-2026|Agentic RAG: Retrieval as a Tool Call (2026)]]
 - [[notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but|Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One — and How Codex CLI’s Filtering Stack Closes the Gap]]
+- [[notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag|GitHub - aton-of-data/retrieval-eval: Every re-chunk quietly invalidates part of your RAG test suite. retrieval-eval tells you which labels are still true, and repairs the ones it can.]]
 
 ## Notes
 
@@ -116,6 +117,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[tool-selection-is-a-selectivity-problem-not-a-coverage-problem|Tool selection is a selectivity problem, not a coverage problem]]
 - [[role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy|Role-anchored debate over a shared evidence pool recovers omitted context under noisy retrieval]]
 - [[hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks|Hierarchical contamination detection catches semantic benchmark leakage that token checks miss]]
+- [[content-anchored-labels-keep-a-golden-set-true-across-re-chunks|Content-anchored labels keep a golden set true across re-chunks]]
 
 ## See also
 

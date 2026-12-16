@@ -31703,6 +31703,64 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/strategic-sampling-blends-random-uncertainty-and-failure-queues.md"
+    },
+    {
+      "id": "raw-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+      "type": "RawArticle",
+      "label": "GitHub - aton-of-data/retrieval-eval: Every re-chunk quietly invalidates part of your RAG test suite. retrieval-eval tells you which labels are still true, and repairs the ones it can.",
+      "title": "GitHub - aton-of-data/retrieval-eval: Every re-chunk quietly invalidates part of your RAG test suite. retrieval-eval tells you which labels are still true, and repairs the ones it can.",
+      "url": "https://github.com/aton-of-data/retrieval-eval",
+      "hash_sha256": "eb257a833e0c43ca",
+      "fetched_at": "2026-12-16T07:01:36Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag.md",
+      "created_at": "2026-12-16T07:14:54Z"
+    },
+    {
+      "id": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+      "type": "SourceNote",
+      "label": "Notes on: GitHub - aton-of-data/retrieval-eval: Every re-chunk quietly invalidates part of your RAG test suite. retrieval-eval tells you which labels are still true, and repairs the ones it can.",
+      "title": "Notes on: GitHub - aton-of-data/retrieval-eval: Every re-chunk quietly invalidates part of your RAG test suite. retrieval-eval tells you which labels are still true, and repairs the ones it can.",
+      "raw": "github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+      "url": "https://github.com/aton-of-data/retrieval-eval",
+      "created_at": "2026-12-16T07:02:15Z",
+      "updated_at": "2026-12-16T07:02:15Z",
+      "path": "source-notes/notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag.md"
+    },
+    {
+      "id": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+      "type": "EvergreenNote",
+      "label": "Content-anchored labels keep a golden set true across re-chunks",
+      "title": "Content-anchored labels keep a golden set true across re-chunks",
+      "slug": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+      "inputs": [
+        "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+        "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against"
+      ],
+      "provenance_urls": [
+        "https://github.com/aton-of-data/retrieval-eval",
+        "https://tianpan.co/blog/2026/05/07/rag-eval-invalidation-corpus-update-paradox",
+        "https://wj.pro/en-US/knowledge/ai-model-version-drift-evaluation",
+        "https://tianpan.co/blog/2026-04-23-llm-judge-drift-evaluator-upgrade-phantom-regression",
+        "https://pnakhat.com/writing/llm-judge-calibration-ci.html",
+        "https://builder.aws.com/content/3H8qTeKHyPXyLX8Nf8HTElUBZJR/a-practitioners-guide-to-llm-as-a-judge-calibration-on-amazon-bedrock",
+        "https://arxiv.org/html/2605.29442v1",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/",
+        "https://www.ratkonikolic.com/p/evaluation-how-do-you-know-any-of",
+        "https://arxiv.org/html/2604.22891v4",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-16T07:11:27Z",
+      "updated_at": "2026-12-16T07:11:27Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/content-anchored-labels-keep-a-golden-set-true-across-re-chunks.md"
     }
   ],
   "edges": [
@@ -48954,6 +49012,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+      "target": "raw-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
       "target": "raw-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a"
     },
@@ -52875,6 +52938,16 @@
       "target": "a-leaky-harness-not-a-weak-proxy-is-what-breaks-held-out-checks",
       "why": "Note B builds on Note A's harness-leakage claim and adds the prompt/task-text contamination channel as a second required side.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+      "target": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+      "target": "a-frozen-eval-is-only-valid-against-the-index-it-was-written-against"
     },
     {
       "type": "SYNTHESIZES",
@@ -58474,6 +58547,20 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+      "target": "retrieval-quality",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+      "target": "eval-set",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }
