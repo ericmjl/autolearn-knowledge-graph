@@ -3107,6 +3107,13 @@
   "publication": "AgentPatterns.ai",
   "date": "2026-03-28"
  },
+ "skillopt": {
+  "title": "SkillOpt",
+  "url": "https://microsoft.github.io/SkillOpt/",
+  "authors": "",
+  "publication": "microsoft.github.io",
+  "date": "2000-01-01"
+ },
  "slm-as-judge-how-to-build-and-deploy-an-slm-judge-splunk": {
   "title": "SLM-as-Judge: How to Build and Deploy an SLM Judge | Splunk",
   "url": "https://www.splunk.com/en_us/blog/learn/build-slm-judge.html",
