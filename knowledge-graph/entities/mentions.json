@@ -6534,6 +6534,123 @@
   "how": "alias"
  },
  {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "allowedTools",
+  "type": "Method",
+  "quote": "allowedTools keeps the prompt cache intact because it sends the full tool list",
+  "id": "allowedtools",
+  "how": "new"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "activeTools",
+  "type": "Method",
+  "quote": "while activeTools removes tools from the request and invalidates the cache whenever the allow-list changes",
+  "id": "activetools",
+  "how": "new"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "additionalTools",
+  "type": "Method",
+  "quote": "additionalTools adds the point-in-conversation load",
+  "id": "additionaltools",
+  "how": "new"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "omitFromRequestTools",
+  "type": "Method",
+  "quote": "omitFromRequestTools omits only the top-level definition, forces automatic tool choice",
+  "id": "omitfromrequesttools",
+  "how": "new"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "prompt cache",
+  "type": "Concept",
+  "quote": "allowedTools keeps the prompt cache intact",
+  "id": "prompt-cache",
+  "how": "alias"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "AI SDK",
+  "type": "Tool",
+  "quote": "According to the AI SDK source, allowedTools is a Responses-API option",
+  "id": "ai-sdk",
+  "how": "new"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "Responses-API",
+  "type": "Tool",
+  "quote": "allowedTools is a Responses-API option that overrides the request-level toolChoice",
+  "id": "responses-api",
+  "how": "alias"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "toolChoice",
+  "type": "Concept",
+  "quote": "allowedTools is a Responses-API option that overrides the request-level toolChoice",
+  "id": "toolchoice",
+  "how": "new"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "tool search",
+  "type": "Concept",
+  "quote": "the tool search tool, tools marked deferLoading or omitFromRequestTools, and namespace entries cannot be allow-listed",
+  "id": "tool-search-tool",
+  "how": "alias"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "allowSystemInMessages",
+  "type": "Concept",
+  "quote": "An empty system message with allowSystemInMessages: true places tools at any other point in the conversation",
+  "id": "allowsysteminmessages",
+  "how": "new"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "tool-result part",
+  "type": "Concept",
+  "quote": "an additionalTools entry attached to a tool-result part emits an additional_tools item immediately after it",
+  "id": "tool-result-part",
+  "how": "new"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "additional_tools",
+  "type": "Concept",
+  "quote": "an additionalTools entry attached to a tool-result part emits an additional_tools item immediately after it",
+  "id": "additional_tools",
+  "how": "alias"
+ },
+ {
+  "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+  "kind": "evergreen",
+  "surface": "re-declared tool list",
+  "type": "Concept",
+  "quote": "additionalTools rather than a re-declared tool list to inject tools mid-conversation",
+  "id": "re-declared-tool-list",
+  "how": "new"
+ },
+ {
   "note": "ambiguous-or-impossible-eval-tasks-invite-persistence-workarounds-so-the-spec-must-say",
   "kind": "evergreen",
   "surface": "persistence workarounds",
@@ -16071,7 +16188,7 @@
   "type": "Paper",
   "quote": "In the StepFinder source, the position bias is a linearly decaying structural prior",
   "id": "stepfinder",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
@@ -16089,7 +16206,7 @@
   "type": "Method",
   "quote": "ranks the true root cause above Step-by-Step by 9.52%",
   "id": "step-by-step",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
@@ -16107,7 +16224,7 @@
   "type": "Method",
   "quote": "multi-scale differencing that separates abrupt adjacent-step transitions from cumulative drift",
   "id": "multi-scale-differencing",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
@@ -16116,7 +16233,7 @@
   "type": "Tool",
   "quote": "a BiLSTM that encodes bidirectional temporal context",
   "id": "bilstm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
@@ -16125,7 +16242,7 @@
   "type": "Method",
   "quote": "an agent-aware attention module that weights cross-step causal links by agent identity",
   "id": "agent-aware-attention-module",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
@@ -16134,7 +16251,7 @@
   "type": "Metric",
   "quote": "reaches Acc@3 of 60.31% on Algorithm-Generated",
   "id": "acc-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
@@ -16143,7 +16260,7 @@
   "type": "Metric",
   "quote": "with MRR@3 near 50%",
   "id": "mrr-3",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
@@ -16152,7 +16269,7 @@
   "type": "Dataset",
   "quote": "on the Algorithm-Generated subset of Who&When",
   "id": "algorithm-generated-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
@@ -67833,6 +67950,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "AI SDK",
+  "type": "Tool",
+  "quote": "AI SDK's OpenAI provider documents tool search as a way to let the model dynamically load tools into context instead of loading every definition up front.",
+  "id": "ai-sdk",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "AI SDK's OpenAI provider documents tool search as a way to let the model dynamically load tools into context instead of loading every definition up front.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "tool search",
+  "type": "Method",
+  "quote": "AI SDK's OpenAI provider documents tool search as a way to let the model dynamically load tools into context instead of loading every definition up front.",
+  "id": "tool-search-tool",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "Server-executed",
+  "type": "Method",
+  "quote": "Server-executed (hosted): OpenAI searches across the deferred tools declared in the request",
+  "id": "server-executed",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "Client-executed",
+  "type": "Method",
+  "quote": "Client-executed: the model emits a tool_search_call with execution: 'client'",
+  "id": "client-executed",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "namespace",
+  "type": "Concept",
+  "quote": "providerOptions.openai.namespace serializes grouped tools as OpenAI namespace entries in the request.",
+  "id": "namespaces",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "additionalTools",
+  "type": "Method",
+  "quote": "**additionalTools inserts tools at a chosen point in the conversation.**",
+  "id": "additionaltools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "allowedTools",
+  "type": "Method",
+  "quote": "**allowedTools preserves the prompt cache; activeTools does not.**",
+  "id": "allowedtools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "activeTools",
+  "type": "Method",
+  "quote": "**allowedTools preserves the prompt cache; activeTools does not.**",
+  "id": "activetools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "omitFromRequestTools",
+  "type": "Method",
+  "quote": "**omitFromRequestTools removes only the top-level definition.**",
+  "id": "omitfromrequesttools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "Responses API",
+  "type": "Tool",
+  "quote": "allowedTools is only supported by the Responses API and overrides the request-level toolChoice.",
+  "id": "responses-api",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-openai-ai-sdk",
+  "kind": "source-note",
+  "surface": "prompt cache",
+  "type": "Concept",
+  "quote": "allowedTools preserves the prompt cache; activeTools does not.",
+  "id": "prompt-cache",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-openai-compaction-smuggling-reasoning-trace-exposure-fix-status-and-agent-security",
   "kind": "source-note",
   "surface": "Xint",
@@ -76542,7 +76767,7 @@
   "type": "Dataset",
   "quote": "over 200% on the Hand-Crafted subset",
   "id": "hand-crafted-subset",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
@@ -76551,7 +76776,7 @@
   "type": "Tool",
   "quote": "Encoding uses Qwen3-Embedding-0.6B with agent-aware attention.",
   "id": "qwen3-embedding-0.6b",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
@@ -76578,7 +76803,7 @@
   "type": "Method",
   "quote": "StepFinder beats LLM-based baselines and runs ~5x faster.",
   "id": "llm-based-baselines",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",

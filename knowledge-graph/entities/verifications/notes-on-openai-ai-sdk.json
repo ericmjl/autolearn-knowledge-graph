@@ -1,0 +1,78 @@
+{
+ "note": "notes-on-openai-ai-sdk",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1136,
+ "completion_tokens": 993,
+ "reasoning_tokens": 641,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.1,
+ "completion_tokens_all": 993,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI SDK",
+   "relation": "uses",
+   "target": "OpenAI",
+   "verdict": "co_mention",
+   "reason": "Quote mentions AI SDK's OpenAI provider but only documents tool search; no active use of OpenAI asserted."
+  },
+  {
+   "id": 1,
+   "source": "AI SDK",
+   "relation": "uses",
+   "target": "tool search",
+   "verdict": "co_mention",
+   "reason": "Quote says the provider documents tool search, not that the AI SDK actively uses it."
+  },
+  {
+   "id": 2,
+   "source": "Server-executed",
+   "relation": "contrasts_with",
+   "target": "Client-executed",
+   "verdict": "supported",
+   "reason": "Quote sets server-executed and client-executed against each other with 'or'."
+  },
+  {
+   "id": 3,
+   "source": "Server-executed",
+   "relation": "uses",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote states OpenAI searches the deferred tools in server-executed mode."
+  },
+  {
+   "id": 4,
+   "source": "allowedTools",
+   "relation": "contrasts_with",
+   "target": "activeTools",
+   "verdict": "supported",
+   "reason": "Quote contrasts allowedTools (preserves cache) vs activeTools (does not)."
+  },
+  {
+   "id": 5,
+   "source": "allowedTools",
+   "relation": "depends_on",
+   "target": "Responses API",
+   "verdict": "supported",
+   "reason": "Quote states allowedTools is only supported by the Responses API."
+  },
+  {
+   "id": 6,
+   "source": "namespace",
+   "relation": "uses",
+   "target": "OpenAI",
+   "verdict": "supported",
+   "reason": "Quote says namespace serializes grouped tools as OpenAI namespace entries."
+  },
+  {
+   "id": 7,
+   "source": "allowedTools",
+   "relation": "uses",
+   "target": "prompt cache",
+   "verdict": "co_mention",
+   "reason": "Quote says allowedTools preserves the prompt cache, not that it uses it."
+  }
+ ]
+}

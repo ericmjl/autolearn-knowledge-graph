@@ -1,0 +1,142 @@
+{
+ "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "bd63ff8130b7d2a0",
+ "extracted_at": "2026-12-16T07:21:03-05:00",
+ "prompt_tokens": 1396,
+ "completion_tokens": 5186,
+ "reasoning_tokens": 4183,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 194.3,
+ "completion_tokens_all": 5186,
+ "entities": [
+  {
+   "name": "allowedTools",
+   "type": "Method",
+   "quote": "allowedTools keeps the prompt cache intact because it sends the full tool list"
+  },
+  {
+   "name": "activeTools",
+   "type": "Method",
+   "quote": "while activeTools removes tools from the request and invalidates the cache whenever the allow-list changes"
+  },
+  {
+   "name": "additionalTools",
+   "type": "Method",
+   "quote": "additionalTools adds the point-in-conversation load"
+  },
+  {
+   "name": "omitFromRequestTools",
+   "type": "Method",
+   "quote": "omitFromRequestTools omits only the top-level definition, forces automatic tool choice"
+  },
+  {
+   "name": "prompt cache",
+   "type": "Concept",
+   "quote": "allowedTools keeps the prompt cache intact"
+  },
+  {
+   "name": "AI SDK",
+   "type": "Tool",
+   "quote": "According to the AI SDK source, allowedTools is a Responses-API option"
+  },
+  {
+   "name": "Responses-API",
+   "type": "Tool",
+   "quote": "allowedTools is a Responses-API option that overrides the request-level toolChoice"
+  },
+  {
+   "name": "toolChoice",
+   "type": "Concept",
+   "quote": "allowedTools is a Responses-API option that overrides the request-level toolChoice"
+  },
+  {
+   "name": "tool search",
+   "type": "Concept",
+   "quote": "the tool search tool, tools marked deferLoading or omitFromRequestTools, and namespace entries cannot be allow-listed"
+  },
+  {
+   "name": "allowSystemInMessages",
+   "type": "Concept",
+   "quote": "An empty system message with allowSystemInMessages: true places tools at any other point in the conversation"
+  },
+  {
+   "name": "tool-result part",
+   "type": "Concept",
+   "quote": "an additionalTools entry attached to a tool-result part emits an additional_tools item immediately after it"
+  },
+  {
+   "name": "additional_tools",
+   "type": "Concept",
+   "quote": "an additionalTools entry attached to a tool-result part emits an additional_tools item immediately after it"
+  },
+  {
+   "name": "re-declared tool list",
+   "type": "Concept",
+   "quote": "additionalTools rather than a re-declared tool list to inject tools mid-conversation"
+  }
+ ],
+ "relations": [
+  {
+   "source": "allowedTools",
+   "relation": "contrasts_with",
+   "target": "activeTools",
+   "quote": "allowedTools keeps the prompt cache intact because it sends the full tool list and only restricts which tools the model may call, while activeTools removes tools from the request and invalidates the cache whenever the allow-list changes",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly sets allowedTools against activeTools with contrasting behavior."
+  },
+  {
+   "source": "allowedTools",
+   "relation": "improves_on",
+   "target": "activeTools",
+   "quote": "Use allowedTools rather than activeTools to tighten which tools the model may call",
+   "verifier": "supported",
+   "verifier_reason": "Quote recommends using allowedTools rather than activeTools, implying it is preferred."
+  },
+  {
+   "source": "additionalTools",
+   "relation": "depends_on",
+   "target": "tool-result part",
+   "quote": "an additionalTools entry attached to a tool-result part emits an additional_tools item immediately after it",
+   "verifier": "supported",
+   "verifier_reason": "Quote says an additionalTools entry is attached to a tool-result part."
+  },
+  {
+   "source": "additionalTools",
+   "relation": "contrasts_with",
+   "target": "re-declared tool list",
+   "quote": "additionalTools rather than a re-declared tool list to inject tools mid-conversation",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly contrasts additionalTools with a re-declared tool list."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 13,
+  "relations": 6
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "allowedTools",
+   "relation": "uses",
+   "target": "Responses-API",
+   "quote": "allowedTools is a Responses-API option that overrides the request-level toolChoice",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says allowedTools is a Responses-API option, not that it uses Responses-API."
+  },
+  {
+   "source": "additionalTools",
+   "relation": "uses",
+   "target": "additional_tools",
+   "quote": "an additionalTools entry attached to a tool-result part emits an additional_tools item immediately after it",
+   "verifier": "wrong_type",
+   "verifier_reason": "Quote says additionalTools emits an additional_tools item, not that it uses it."
+  }
+ ]
+}

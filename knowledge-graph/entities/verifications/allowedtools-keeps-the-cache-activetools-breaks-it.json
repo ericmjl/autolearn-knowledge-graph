@@ -1,0 +1,62 @@
+{
+ "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1063,
+ "completion_tokens": 996,
+ "reasoning_tokens": 738,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.5,
+ "completion_tokens_all": 996,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "allowedTools",
+   "relation": "contrasts_with",
+   "target": "activeTools",
+   "verdict": "supported",
+   "reason": "Quote explicitly sets allowedTools against activeTools with contrasting behavior."
+  },
+  {
+   "id": 1,
+   "source": "allowedTools",
+   "relation": "improves_on",
+   "target": "activeTools",
+   "verdict": "supported",
+   "reason": "Quote recommends using allowedTools rather than activeTools, implying it is preferred."
+  },
+  {
+   "id": 2,
+   "source": "allowedTools",
+   "relation": "uses",
+   "target": "Responses-API",
+   "verdict": "wrong_type",
+   "reason": "Quote says allowedTools is a Responses-API option, not that it uses Responses-API."
+  },
+  {
+   "id": 3,
+   "source": "additionalTools",
+   "relation": "depends_on",
+   "target": "tool-result part",
+   "verdict": "supported",
+   "reason": "Quote says an additionalTools entry is attached to a tool-result part."
+  },
+  {
+   "id": 4,
+   "source": "additionalTools",
+   "relation": "uses",
+   "target": "additional_tools",
+   "verdict": "wrong_type",
+   "reason": "Quote says additionalTools emits an additional_tools item, not that it uses it."
+  },
+  {
+   "id": 5,
+   "source": "additionalTools",
+   "relation": "contrasts_with",
+   "target": "re-declared tool list",
+   "verdict": "supported",
+   "reason": "Quote explicitly contrasts additionalTools with a re-declared tool list."
+  }
+ ]
+}

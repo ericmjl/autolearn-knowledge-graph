@@ -17630,7 +17630,9 @@
   "responses-api": {
    "name": "Responses API",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Responses-API"
+   ],
    "status": "auto"
   },
   "zero-data-retention": {
@@ -29415,7 +29417,9 @@
   "namespaces": {
    "name": "namespaces",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "namespace"
+   ],
    "status": "auto"
   },
   "hosted-mode": {
@@ -44981,6 +44985,72 @@
   },
   "llm-based-baselines": {
    "name": "LLM-based baselines",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "allowedtools": {
+   "name": "allowedTools",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "activetools": {
+   "name": "activeTools",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "additionaltools": {
+   "name": "additionalTools",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "omitfromrequesttools": {
+   "name": "omitFromRequestTools",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-sdk": {
+   "name": "AI SDK",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toolchoice": {
+   "name": "toolChoice",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "allowsysteminmessages": {
+   "name": "allowSystemInMessages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-result-part": {
+   "name": "tool-result part",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "re-declared-tool-list": {
+   "name": "re-declared tool list",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "server-executed": {
+   "name": "Server-executed",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "client-executed": {
+   "name": "Client-executed",
    "type": "Method",
    "aliases": [],
    "status": "auto"
@@ -66849,6 +66919,66 @@
    "string": 0.765,
    "cosine": 0.733,
    "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "activeTools",
+   "b": "Active pool",
+   "b_id": "active-pool",
+   "string": 0.857,
+   "cosine": 0.762,
+   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "additionalTools",
+   "b": "additional_tools",
+   "b_id": "additional_tools",
+   "string": 0.966,
+   "cosine": 0.887,
+   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI SDK",
+   "b": "AI Guard SDK",
+   "b_id": "ai-guard-sdk",
+   "string": 0.667,
+   "cosine": 0.88,
+   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "toolChoice",
+   "b": "protocol choices",
+   "b_id": "protocol-choices",
+   "string": 0.8,
+   "cosine": 0.558,
+   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool-result part",
+   "b": "tool results",
+   "b_id": "tool-results",
+   "string": 0.815,
+   "cosine": 0.892,
+   "note": "allowedtools-keeps-the-cache-activetools-breaks-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Client-executed",
+   "b": "client-executed mode",
+   "b_id": "client-executed-mode",
+   "string": 0.857,
+   "cosine": 0.878,
+   "note": "notes-on-openai-ai-sdk",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,157 @@
+{
+ "note": "notes-on-openai-ai-sdk",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "2190a172c03e8a0e",
+ "extracted_at": "2026-12-16T07:20:45-05:00",
+ "prompt_tokens": 1799,
+ "completion_tokens": 4875,
+ "reasoning_tokens": 3774,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 177.0,
+ "completion_tokens_all": 4875,
+ "entities": [
+  {
+   "name": "AI SDK",
+   "type": "Tool",
+   "quote": "AI SDK's OpenAI provider documents tool search as a way to let the model dynamically load tools into context instead of loading every definition up front."
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "AI SDK's OpenAI provider documents tool search as a way to let the model dynamically load tools into context instead of loading every definition up front."
+  },
+  {
+   "name": "tool search",
+   "type": "Method",
+   "quote": "AI SDK's OpenAI provider documents tool search as a way to let the model dynamically load tools into context instead of loading every definition up front."
+  },
+  {
+   "name": "Server-executed",
+   "type": "Method",
+   "quote": "Server-executed (hosted): OpenAI searches across the deferred tools declared in the request"
+  },
+  {
+   "name": "Client-executed",
+   "type": "Method",
+   "quote": "Client-executed: the model emits a tool_search_call with execution: 'client'"
+  },
+  {
+   "name": "namespace",
+   "type": "Concept",
+   "quote": "providerOptions.openai.namespace serializes grouped tools as OpenAI namespace entries in the request."
+  },
+  {
+   "name": "additionalTools",
+   "type": "Method",
+   "quote": "**additionalTools inserts tools at a chosen point in the conversation.**"
+  },
+  {
+   "name": "allowedTools",
+   "type": "Method",
+   "quote": "**allowedTools preserves the prompt cache; activeTools does not.**"
+  },
+  {
+   "name": "activeTools",
+   "type": "Method",
+   "quote": "**allowedTools preserves the prompt cache; activeTools does not.**"
+  },
+  {
+   "name": "omitFromRequestTools",
+   "type": "Method",
+   "quote": "**omitFromRequestTools removes only the top-level definition.**"
+  },
+  {
+   "name": "Responses API",
+   "type": "Tool",
+   "quote": "allowedTools is only supported by the Responses API and overrides the request-level toolChoice."
+  },
+  {
+   "name": "prompt cache",
+   "type": "Concept",
+   "quote": "allowedTools preserves the prompt cache; activeTools does not."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Server-executed",
+   "relation": "contrasts_with",
+   "target": "Client-executed",
+   "quote": "server-executed (hosted), where OpenAI searches the declared deferred tools and returns the loaded subset in the same response, or client-executed, where the model emits a tool_search_call",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets server-executed and client-executed against each other with 'or'."
+  },
+  {
+   "source": "Server-executed",
+   "relation": "uses",
+   "target": "OpenAI",
+   "quote": "Server-executed (hosted): OpenAI searches across the deferred tools declared in the request",
+   "verifier": "supported",
+   "verifier_reason": "Quote states OpenAI searches the deferred tools in server-executed mode.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "allowedTools",
+   "relation": "contrasts_with",
+   "target": "activeTools",
+   "quote": "allowedTools preserves the prompt cache; activeTools does not.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts allowedTools (preserves cache) vs activeTools (does not)."
+  },
+  {
+   "source": "allowedTools",
+   "relation": "depends_on",
+   "target": "Responses API",
+   "quote": "allowedTools is only supported by the Responses API and overrides the request-level toolChoice.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states allowedTools is only supported by the Responses API."
+  },
+  {
+   "source": "namespace",
+   "relation": "uses",
+   "target": "OpenAI",
+   "quote": "providerOptions.openai.namespace serializes grouped tools as OpenAI namespace entries in the request.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says namespace serializes grouped tools as OpenAI namespace entries.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 8
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "AI SDK",
+   "relation": "uses",
+   "target": "OpenAI",
+   "quote": "AI SDK's OpenAI provider documents tool search as a way to let the model dynamically load tools into context instead of loading every definition up front.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions AI SDK's OpenAI provider but only documents tool search; no active use of OpenAI asserted."
+  },
+  {
+   "source": "AI SDK",
+   "relation": "uses",
+   "target": "tool search",
+   "quote": "AI SDK's OpenAI provider documents tool search as a way to let the model dynamically load tools into context instead of loading every definition up front.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says the provider documents tool search, not that the AI SDK actively uses it."
+  },
+  {
+   "source": "allowedTools",
+   "relation": "uses",
+   "target": "prompt cache",
+   "quote": "allowedTools preserves the prompt cache; activeTools does not.",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote says allowedTools preserves the prompt cache, not that it uses it."
+  }
+ ]
+}
