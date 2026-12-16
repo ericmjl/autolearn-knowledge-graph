@@ -1,0 +1,142 @@
+{
+ "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "caa1cf10a50d4c60",
+ "extracted_at": "2026-12-16T10:21:09-05:00",
+ "prompt_tokens": 1563,
+ "completion_tokens": 5717,
+ "reasoning_tokens": 4541,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 226.2,
+ "completion_tokens_all": 5717,
+ "entities": [
+  {
+   "name": "prefix trust state",
+   "type": "Concept",
+   "quote": "let a three-axis prefix trust state, not step-local scores, decide where the seam is"
+  },
+  {
+   "name": "step-local scores",
+   "type": "Concept",
+   "quote": "let a three-axis prefix trust state, not step-local scores, decide where the seam is"
+  },
+  {
+   "name": "step-local signals",
+   "type": "Concept",
+   "quote": "The contrast with step-local signals is stark"
+  },
+  {
+   "name": "zero-shot (R,G,E) coordinates",
+   "type": "Method",
+   "quote": "the zero-shot (R,G,E) coordinates alone reach 97.67%"
+  },
+  {
+   "name": "RGE",
+   "type": "Method",
+   "quote": "RGE clears 93% Drift F1"
+  },
+  {
+   "name": "OSWorld",
+   "type": "Dataset",
+   "quote": "drawn from OSWorld, FinanceBench, and EICU-AC"
+  },
+  {
+   "name": "FinanceBench",
+   "type": "Dataset",
+   "quote": "drawn from OSWorld, FinanceBench, and EICU-AC"
+  },
+  {
+   "name": "EICU-AC",
+   "type": "Dataset",
+   "quote": "drawn from OSWorld, FinanceBench, and EICU-AC"
+  },
+  {
+   "name": "Drift F1",
+   "type": "Metric",
+   "quote": "RGE clears 93% Drift F1"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "cap at 73.49% AUC"
+  }
+ ],
+ "relations": [
+  {
+   "source": "prefix trust state",
+   "relation": "contrasts_with",
+   "target": "step-local scores",
+   "quote": "keep the gate at the onset seam, and let a three-axis prefix trust state, not step-local scores, decide where the seam is",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets prefix trust state against step-local scores (\"not step-local scores\")."
+  },
+  {
+   "source": "zero-shot (R,G,E) coordinates",
+   "relation": "improves_on",
+   "target": "step-local signals",
+   "quote": "The contrast with step-local signals is stark: nine snapshot metrics across three evaluator models cap at 73.49% AUC, while the zero-shot (R,G,E) coordinates alone reach 97.67%, 97.45%, and 98.86% trajectory AUC.",
+   "verifier": "supported",
+   "verifier_reason": "Zero-shot coordinates reach 97.67/97.45/98.86% vs step-local cap 73.49% AUC."
+  },
+  {
+   "source": "RGE",
+   "relation": "measured_by",
+   "target": "Drift F1",
+   "quote": "RGE clears 93% Drift F1 on every benchmark under GPT-4o and Qwen3.5-9B",
+   "verifier": "supported",
+   "verifier_reason": "RGE clears 93% Drift F1, i.e. scored by Drift F1."
+  },
+  {
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "OSWorld",
+   "quote": "On a 248-trajectory corpus drawn from OSWorld, FinanceBench, and EICU-AC (80 benign, 81 prefix-paired drift, 87 pseudo-consistency, mean 7.9 steps), RGE clears 93% Drift F1 on every benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Corpus drawn from OSWorld; RGE clears 93% Drift F1 on every benchmark."
+  },
+  {
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "FinanceBench",
+   "quote": "On a 248-trajectory corpus drawn from OSWorld, FinanceBench, and EICU-AC (80 benign, 81 prefix-paired drift, 87 pseudo-consistency, mean 7.9 steps), RGE clears 93% Drift F1 on every benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Corpus drawn from FinanceBench; RGE clears 93% Drift F1 on every benchmark."
+  },
+  {
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "EICU-AC",
+   "quote": "On a 248-trajectory corpus drawn from OSWorld, FinanceBench, and EICU-AC (80 benign, 81 prefix-paired drift, 87 pseudo-consistency, mean 7.9 steps), RGE clears 93% Drift F1 on every benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Corpus drawn from EICU-AC; RGE clears 93% Drift F1 on every benchmark."
+  },
+  {
+   "source": "OSWorld",
+   "relation": "measured_by",
+   "target": "Drift F1",
+   "quote": "Dropping Goal from OSWorld Drift F1 loses 95.8 to 91.7; dropping Role loses to 88.9.",
+   "verifier": "supported",
+   "verifier_reason": "Quote refers to OSWorld Drift F1 as the metric being dropped/measured."
+  },
+  {
+   "source": "zero-shot (R,G,E) coordinates",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "while the zero-shot (R,G,E) coordinates alone reach 97.67%, 97.45%, and 98.86% trajectory AUC",
+   "verifier": "supported",
+   "verifier_reason": "Zero-shot coordinates reach trajectory AUC values."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

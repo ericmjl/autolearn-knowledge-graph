@@ -38706,7 +38706,9 @@
   "llama3-8b-instruct": {
    "name": "LLaMA3-8B-Instruct",
    "type": "Tool",
-   "aliases": [],
+   "aliases": [
+    "Llama-3-8B-Instruct"
+   ],
    "status": "auto"
   },
   "fire": {
@@ -45202,6 +45204,72 @@
   "osworld": {
    "name": "OSWorld",
    "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ontological-trust": {
+   "name": "ontological trust",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rge": {
+   "name": "RGE",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "role-goal-and-evidence": {
+   "name": "Role, Goal, and Evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eicu-ac": {
+   "name": "EICU-AC",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "living-off-the-land-corpus": {
+   "name": "Living-off-the-Land corpus",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-f1": {
+   "name": "Drift F1",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pseudo-f1": {
+   "name": "Pseudo F1",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "prefix-trust-state": {
+   "name": "prefix trust state",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-local-scores": {
+   "name": "step-local scores",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-local-signals": {
+   "name": "step-local signals",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-shot-coordinates": {
+   "name": "zero-shot (R,G,E) coordinates",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -67209,6 +67277,16 @@
    "string": 0.8,
    "cosine": 0.886,
    "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "step-local signals",
+   "b": "step-local scores",
+   "b_id": "step-local-scores",
+   "string": 0.727,
+   "cosine": 0.872,
+   "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

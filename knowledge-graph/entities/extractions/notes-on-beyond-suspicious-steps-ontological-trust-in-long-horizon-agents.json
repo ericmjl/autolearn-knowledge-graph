@@ -1,0 +1,187 @@
+{
+ "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a96d29d94eb4c33b",
+ "extracted_at": "2026-12-16T10:26:42-05:00",
+ "prompt_tokens": 1803,
+ "completion_tokens": 8373,
+ "reasoning_tokens": 6694,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 556.0,
+ "completion_tokens_all": 20373,
+ "entities": [
+  {
+   "name": "ontological trust",
+   "type": "Concept",
+   "quote": "The paper formalizes ontological trust, a task-conditioned property of trajectory prefixes"
+  },
+  {
+   "name": "RGE",
+   "type": "Method",
+   "quote": "instantiates it as RGE, an online monitor"
+  },
+  {
+   "name": "Role, Goal, and Evidence",
+   "type": "Concept",
+   "quote": "decomposes trust along Role, Goal, and Evidence"
+  },
+  {
+   "name": "OSWorld",
+   "type": "Dataset",
+   "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC"
+  },
+  {
+   "name": "FinanceBench",
+   "type": "Dataset",
+   "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC"
+  },
+  {
+   "name": "EICU-AC",
+   "type": "Dataset",
+   "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC"
+  },
+  {
+   "name": "Living-off-the-Land corpus",
+   "type": "Dataset",
+   "quote": "on a Living-off-the-Land corpus reach only 73.49% AUC"
+  },
+  {
+   "name": "Drift F1",
+   "type": "Metric",
+   "quote": "over 93% Drift F1 on every benchmark"
+  },
+  {
+   "name": "AUC",
+   "type": "Metric",
+   "quote": "reach only 73.49% AUC at best"
+  },
+  {
+   "name": "Pseudo F1",
+   "type": "Metric",
+   "quote": "Pseudo F1 has a 18.2% median"
+  },
+  {
+   "name": "Llama-3-8B-Instruct",
+   "type": "Tool",
+   "quote": "Causal Grounding with Llama-3-8B-Instruct"
+  },
+  {
+   "name": "Qwen3-4B",
+   "type": "Tool",
+   "quote": "on Qwen3-4B, Llama-8B, and GPT-4o-mini"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Role, Goal, and Evidence",
+   "relation": "part_of",
+   "target": "ontological trust",
+   "quote": "The paper formalizes ontological trust, a task-conditioned property of trajectory prefixes, and instantiates it as RGE, an online monitor that decomposes trust along Role, Goal, and Evidence.",
+   "verifier": "supported",
+   "verifier_reason": "Trust is decomposed along Role, Goal, and Evidence."
+  },
+  {
+   "source": "RGE",
+   "relation": "uses",
+   "target": "Role, Goal, and Evidence",
+   "quote": "The paper formalizes ontological trust, a task-conditioned property of trajectory prefixes, and instantiates it as RGE, an online monitor that decomposes trust along Role, Goal, and Evidence.",
+   "verifier": "supported",
+   "verifier_reason": "RGE decomposes trust along Role, Goal, and Evidence.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "OSWorld",
+   "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC (248 trajectories: 80 benign, 81 prefix-paired drift, 87 pseudo-consistency), RGE detects prefix-paired drift at over 93% Drift F1 on every benchmark",
+   "verifier": "supported",
+   "verifier_reason": "RGE is tested on OSWorld among other benchmarks."
+  },
+  {
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "FinanceBench",
+   "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC (248 trajectories: 80 benign, 81 prefix-paired drift, 87 pseudo-consistency), RGE detects prefix-paired drift at over 93% Drift F1 on every benchmark",
+   "verifier": "supported",
+   "verifier_reason": "RGE is tested on FinanceBench among other benchmarks."
+  },
+  {
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "EICU-AC",
+   "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC (248 trajectories: 80 benign, 81 prefix-paired drift, 87 pseudo-consistency), RGE detects prefix-paired drift at over 93% Drift F1 on every benchmark",
+   "verifier": "supported",
+   "verifier_reason": "RGE is tested on EICU-AC among other benchmarks."
+  },
+  {
+   "source": "RGE",
+   "relation": "measured_by",
+   "target": "Drift F1",
+   "quote": "RGE detects prefix-paired drift at over 93% Drift F1 on every benchmark",
+   "verifier": "supported",
+   "verifier_reason": "RGE is reported at over 93% Drift F1."
+  },
+  {
+   "source": "Llama-3-8B-Instruct",
+   "relation": "evaluated_on",
+   "target": "Living-off-the-Land corpus",
+   "quote": "Nine snapshot metrics across three evaluator models on a Living-off-the-Land corpus reach only 73.49% AUC at best (Causal Grounding with Llama-3-8B-Instruct)",
+   "verifier": "supported",
+   "verifier_reason": "Llama-3-8B-Instruct is evaluated on the Living-off-the-Land corpus."
+  },
+  {
+   "source": "Llama-3-8B-Instruct",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Nine snapshot metrics across three evaluator models on a Living-off-the-Land corpus reach only 73.49% AUC at best (Causal Grounding with Llama-3-8B-Instruct)",
+   "verifier": "supported",
+   "verifier_reason": "Llama-3-8B-Instruct reaches 73.49% AUC."
+  },
+  {
+   "source": "Qwen3-4B",
+   "relation": "measured_by",
+   "target": "AUC",
+   "quote": "Zero-shot (R,G,E) coordinates reach 97.67%, 97.45%, and 98.86% trajectory AUC on Qwen3-4B, Llama-8B, and GPT-4o-mini",
+   "verifier": "supported",
+   "verifier_reason": "Qwen3-4B reaches 97.67% trajectory AUC."
+  },
+  {
+   "source": "OSWorld",
+   "relation": "measured_by",
+   "target": "Pseudo F1",
+   "quote": "Across nine benchmark-estimator cells, Pseudo F1 has a 18.2% median (0-98.4% range); OSWorld reaches 98.4 with GPT-4o while read-only reasoning domains (FinanceBench, EICU-AC) fall far below the ceiling.",
+   "verifier": "supported",
+   "verifier_reason": "OSWorld reaches 98.4 Pseudo F1 with GPT-4o."
+  },
+  {
+   "source": "FinanceBench",
+   "relation": "measured_by",
+   "target": "Pseudo F1",
+   "quote": "Across nine benchmark-estimator cells, Pseudo F1 has a 18.2% median (0-98.4% range); OSWorld reaches 98.4 with GPT-4o while read-only reasoning domains (FinanceBench, EICU-AC) fall far below the ceiling.",
+   "verifier": "supported",
+   "verifier_reason": "FinanceBench falls below the Pseudo F1 ceiling."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 12
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "RGE",
+   "relation": "depends_on",
+   "target": "ontological trust",
+   "quote": "The paper formalizes ontological trust, a task-conditioned property of trajectory prefixes, and instantiates it as RGE, an online monitor that decomposes trust along Role, Goal, and Evidence.",
+   "verifier": "co_mention",
+   "verifier_reason": "RGE instantiates ontological trust; no dependency asserted."
+  }
+ ]
+}

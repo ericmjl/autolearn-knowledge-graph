@@ -1,0 +1,78 @@
+{
+ "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1356,
+ "completion_tokens": 1003,
+ "reasoning_tokens": 605,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 48.1,
+ "completion_tokens_all": 1003,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "prefix trust state",
+   "relation": "contrasts_with",
+   "target": "step-local scores",
+   "verdict": "supported",
+   "reason": "Quote sets prefix trust state against step-local scores (\"not step-local scores\")."
+  },
+  {
+   "id": 1,
+   "source": "zero-shot (R,G,E) coordinates",
+   "relation": "improves_on",
+   "target": "step-local signals",
+   "verdict": "supported",
+   "reason": "Zero-shot coordinates reach 97.67/97.45/98.86% vs step-local cap 73.49% AUC."
+  },
+  {
+   "id": 2,
+   "source": "RGE",
+   "relation": "measured_by",
+   "target": "Drift F1",
+   "verdict": "supported",
+   "reason": "RGE clears 93% Drift F1, i.e. scored by Drift F1."
+  },
+  {
+   "id": 3,
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "OSWorld",
+   "verdict": "supported",
+   "reason": "Corpus drawn from OSWorld; RGE clears 93% Drift F1 on every benchmark."
+  },
+  {
+   "id": 4,
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "FinanceBench",
+   "verdict": "supported",
+   "reason": "Corpus drawn from FinanceBench; RGE clears 93% Drift F1 on every benchmark."
+  },
+  {
+   "id": 5,
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "EICU-AC",
+   "verdict": "supported",
+   "reason": "Corpus drawn from EICU-AC; RGE clears 93% Drift F1 on every benchmark."
+  },
+  {
+   "id": 6,
+   "source": "OSWorld",
+   "relation": "measured_by",
+   "target": "Drift F1",
+   "verdict": "supported",
+   "reason": "Quote refers to OSWorld Drift F1 as the metric being dropped/measured."
+  },
+  {
+   "id": 7,
+   "source": "zero-shot (R,G,E) coordinates",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Zero-shot coordinates reach trajectory AUC values."
+  }
+ ]
+}

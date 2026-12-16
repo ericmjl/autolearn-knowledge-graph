@@ -1,0 +1,110 @@
+{
+ "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+ "verifier_version": "v2",
+ "candidates": 12,
+ "prompt_tokens": 1668,
+ "completion_tokens": 1831,
+ "reasoning_tokens": 1357,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 43.0,
+ "completion_tokens_all": 1831,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Role, Goal, and Evidence",
+   "relation": "part_of",
+   "target": "ontological trust",
+   "verdict": "supported",
+   "reason": "Trust is decomposed along Role, Goal, and Evidence."
+  },
+  {
+   "id": 1,
+   "source": "RGE",
+   "relation": "uses",
+   "target": "Role, Goal, and Evidence",
+   "verdict": "supported",
+   "reason": "RGE decomposes trust along Role, Goal, and Evidence."
+  },
+  {
+   "id": 2,
+   "source": "RGE",
+   "relation": "depends_on",
+   "target": "ontological trust",
+   "verdict": "co_mention",
+   "reason": "RGE instantiates ontological trust; no dependency asserted."
+  },
+  {
+   "id": 3,
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "OSWorld",
+   "verdict": "supported",
+   "reason": "RGE is tested on OSWorld among other benchmarks."
+  },
+  {
+   "id": 4,
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "FinanceBench",
+   "verdict": "supported",
+   "reason": "RGE is tested on FinanceBench among other benchmarks."
+  },
+  {
+   "id": 5,
+   "source": "RGE",
+   "relation": "evaluated_on",
+   "target": "EICU-AC",
+   "verdict": "supported",
+   "reason": "RGE is tested on EICU-AC among other benchmarks."
+  },
+  {
+   "id": 6,
+   "source": "RGE",
+   "relation": "measured_by",
+   "target": "Drift F1",
+   "verdict": "supported",
+   "reason": "RGE is reported at over 93% Drift F1."
+  },
+  {
+   "id": 7,
+   "source": "Llama-3-8B-Instruct",
+   "relation": "evaluated_on",
+   "target": "Living-off-the-Land corpus",
+   "verdict": "supported",
+   "reason": "Llama-3-8B-Instruct is evaluated on the Living-off-the-Land corpus."
+  },
+  {
+   "id": 8,
+   "source": "Llama-3-8B-Instruct",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Llama-3-8B-Instruct reaches 73.49% AUC."
+  },
+  {
+   "id": 9,
+   "source": "Qwen3-4B",
+   "relation": "measured_by",
+   "target": "AUC",
+   "verdict": "supported",
+   "reason": "Qwen3-4B reaches 97.67% trajectory AUC."
+  },
+  {
+   "id": 10,
+   "source": "OSWorld",
+   "relation": "measured_by",
+   "target": "Pseudo F1",
+   "verdict": "supported",
+   "reason": "OSWorld reaches 98.4 Pseudo F1 with GPT-4o."
+  },
+  {
+   "id": 11,
+   "source": "FinanceBench",
+   "relation": "measured_by",
+   "target": "Pseudo F1",
+   "verdict": "supported",
+   "reason": "FinanceBench falls below the Pseudo F1 ceiling."
+  }
+ ]
+}

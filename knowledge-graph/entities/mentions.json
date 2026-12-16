@@ -3084,7 +3084,7 @@
   "type": "Concept",
   "quote": "write the gate as a conjunction of outcome floor, guardrail ceilings, operational limits, and baseline delta",
   "id": "outcome-floor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
@@ -3102,7 +3102,7 @@
   "type": "Concept",
   "quote": "A release gate conjoins outcome floor, guardrails, and baseline delta",
   "id": "baseline-delta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
@@ -3111,7 +3111,7 @@
   "type": "Concept",
   "quote": "Low-pass capability tasks climb and graduate into the regression suite once they pass consistently",
   "id": "capability-tasks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
@@ -38421,6 +38421,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "ontological trust",
+  "type": "Concept",
+  "quote": "The paper formalizes ontological trust, a task-conditioned property of trajectory prefixes",
+  "id": "ontological-trust",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "RGE",
+  "type": "Method",
+  "quote": "instantiates it as RGE, an online monitor",
+  "id": "rge",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "Role, Goal, and Evidence",
+  "type": "Concept",
+  "quote": "decomposes trust along Role, Goal, and Evidence",
+  "id": "role-goal-and-evidence",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "OSWorld",
+  "type": "Dataset",
+  "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC",
+  "id": "osworld",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "FinanceBench",
+  "type": "Dataset",
+  "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC",
+  "id": "financebench",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "EICU-AC",
+  "type": "Dataset",
+  "quote": "On a cross-domain corpus of OSWorld, FinanceBench, and EICU-AC",
+  "id": "eicu-ac",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "Living-off-the-Land corpus",
+  "type": "Dataset",
+  "quote": "on a Living-off-the-Land corpus reach only 73.49% AUC",
+  "id": "living-off-the-land-corpus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "Drift F1",
+  "type": "Metric",
+  "quote": "over 93% Drift F1 on every benchmark",
+  "id": "drift-f1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "reach only 73.49% AUC at best",
+  "id": "auroc",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "Pseudo F1",
+  "type": "Metric",
+  "quote": "Pseudo F1 has a 18.2% median",
+  "id": "pseudo-f1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "Llama-3-8B-Instruct",
+  "type": "Tool",
+  "quote": "Causal Grounding with Llama-3-8B-Instruct",
+  "id": "llama3-8b-instruct",
+  "how": "auto-merge string=0.97 cos=0.96"
+ },
+ {
+  "note": "notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents",
+  "kind": "source-note",
+  "surface": "Qwen3-4B",
+  "type": "Tool",
+  "quote": "on Qwen3-4B, Llama-8B, and GPT-4o-mini",
+  "id": "qwen3-4b",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-bias-in-the-loop-auditing-llm-as-a-judge-for-software-engineering",
   "kind": "source-note",
   "surface": "LLM-as-a-Judge",
@@ -47499,7 +47607,7 @@
   "type": "Concept",
   "quote": "The Vectory article encodes an AI evaluation release gate in CI.",
   "id": "ai-evaluation-release-gate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
@@ -47535,7 +47643,7 @@
   "type": "Tool",
   "quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest",
   "id": "deepeval",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
@@ -47553,7 +47661,7 @@
   "type": "Tool",
   "quote": "Vitest uses toPass()",
   "id": "vitest",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
@@ -47580,7 +47688,7 @@
   "type": "Dataset",
   "quote": "OSWorld inspects filesystem and database contents",
   "id": "osworld",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
@@ -92094,6 +92202,96 @@
   "type": "Concept",
   "quote": "Predictable arrivals inside the expiry window turn pre-warming into a free startup path",
   "id": "predictable-arrivals",
+  "how": "alias"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "prefix trust state",
+  "type": "Concept",
+  "quote": "let a three-axis prefix trust state, not step-local scores, decide where the seam is",
+  "id": "prefix-trust-state",
+  "how": "new"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "step-local scores",
+  "type": "Concept",
+  "quote": "let a three-axis prefix trust state, not step-local scores, decide where the seam is",
+  "id": "step-local-scores",
+  "how": "new"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "step-local signals",
+  "type": "Concept",
+  "quote": "The contrast with step-local signals is stark",
+  "id": "step-local-signals",
+  "how": "new"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "zero-shot (R,G,E) coordinates",
+  "type": "Method",
+  "quote": "the zero-shot (R,G,E) coordinates alone reach 97.67%",
+  "id": "zero-shot-coordinates",
+  "how": "new"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "RGE",
+  "type": "Method",
+  "quote": "RGE clears 93% Drift F1",
+  "id": "rge",
+  "how": "alias"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "OSWorld",
+  "type": "Dataset",
+  "quote": "drawn from OSWorld, FinanceBench, and EICU-AC",
+  "id": "osworld",
+  "how": "alias"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "FinanceBench",
+  "type": "Dataset",
+  "quote": "drawn from OSWorld, FinanceBench, and EICU-AC",
+  "id": "financebench",
+  "how": "alias"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "EICU-AC",
+  "type": "Dataset",
+  "quote": "drawn from OSWorld, FinanceBench, and EICU-AC",
+  "id": "eicu-ac",
+  "how": "alias"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "Drift F1",
+  "type": "Metric",
+  "quote": "RGE clears 93% Drift F1",
+  "id": "drift-f1",
+  "how": "alias"
+ },
+ {
+  "note": "prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot",
+  "kind": "evergreen",
+  "surface": "AUC",
+  "type": "Metric",
+  "quote": "cap at 73.49% AUC",
+  "id": "auroc",
   "how": "alias"
  },
  {
