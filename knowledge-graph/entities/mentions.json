@@ -14292,6 +14292,114 @@
   "how": "alias"
  },
  {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "Chen",
+  "type": "Person",
+  "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures",
+  "id": "chen",
+  "how": "alias"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "attention-segment analysis",
+  "type": "Method",
+  "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures",
+  "id": "attention-segment-analysis",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "Berkeley Function Calling Leaderboard",
+  "type": "Dataset",
+  "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures",
+  "id": "berkeley-function-calling-leaderboard",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "confidence-gated selector",
+  "type": "Method",
+  "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
+  "id": "confidence-gated-selector",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "Seal-Tools",
+  "type": "Dataset",
+  "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
+  "id": "seal-tools",
+  "how": "alias"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "per-segment attention",
+  "type": "Method",
+  "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
+  "id": "per-segment-attention",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "causal minimal tool filtering",
+  "type": "Method",
+  "quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step across 102 tasks, four backends and 2,448 runs, with ~90% lower token usage versus all-tools exposure",
+  "id": "causal-minimal-tool-filtering",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "all-tools exposure",
+  "type": "Concept",
+  "quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step across 102 tasks, four backends and 2,448 runs, with ~90% lower token usage versus all-tools exposure",
+  "id": "all-tools-exposure",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "input-side prompt engineering",
+  "type": "Method",
+  "quote": "Input-side prompt engineering recovers at most 23% of failures; readout-side interventions (attention-logit bias, residual-stream steering) recover 59 to 91%, overlapping with Jaccard 0.865.",
+  "id": "input-side-prompt-engineering",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "readout-side interventions",
+  "type": "Method",
+  "quote": "Input-side prompt engineering recovers at most 23% of failures; readout-side interventions (attention-logit bias, residual-stream steering) recover 59 to 91%, overlapping with Jaccard 0.865.",
+  "id": "readout-side-interventions",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "name-level control",
+  "type": "Concept",
+  "quote": "hard name-forcing drops argument scores 19.1 points below free generation, so name-level control is not a substitute for per-step candidate reduction",
+  "id": "name-level-control",
+  "how": "new"
+ },
+ {
+  "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+  "kind": "evergreen",
+  "surface": "per-step candidate reduction",
+  "type": "Concept",
+  "quote": "hard name-forcing drops argument scores 19.1 points below free generation, so name-level control is not a substitute for per-step candidate reduction",
+  "id": "per-step-candidate-reduction",
+  "how": "new"
+ },
+ {
   "note": "cybersecurity-evals-reward-outcomes-over-methods-and-harness-structure",
   "kind": "evergreen",
   "surface": "Outcome-only grading",
@@ -42135,7 +42243,7 @@
   "type": "Concept",
   "quote": "Notes on: Context Compression and Caching",
   "id": "context-compression-and-caching",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42153,7 +42261,7 @@
   "type": "Concept",
   "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows.",
   "id": "dual-compression-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42162,7 +42270,7 @@
   "type": "Tool",
   "quote": "Hermes Agent documents a dual compression system and Anthropic prompt caching layer to manage context windows.",
   "id": "anthropic-prompt-caching-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42180,7 +42288,7 @@
   "type": "Method",
   "quote": "Prompt caching uses a system_and_3 breakpoint strategy, with 1h TTL for human-paced sessions and 5m for machine-paced ones.",
   "id": "system_and_3-breakpoint-strategy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42189,7 +42297,7 @@
   "type": "Method",
   "quote": "A 4-phase algorithm (prune old tool results, align boundaries, summarize, assemble) plus a prepared-compaction background pass within 12% of the trigger keeps summaries cheap and overlap-safe.",
   "id": "4-phase-algorithm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42198,7 +42306,7 @@
   "type": "Concept",
   "quote": "Failure cooldown escalates 60s to 300s to 900s, and provider-proven overflow ignores the cooldown for one bounded attempt.",
   "id": "failure-cooldown",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42216,7 +42324,7 @@
   "type": "Tool",
   "quote": "The agent ContextCompressor (default 50% threshold, configurable) runs inside the tool loop",
   "id": "contextcompressor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42225,7 +42333,7 @@
   "type": "Concept",
   "quote": "while gateway session hygiene fires as a fixed 85% safety net",
   "id": "gateway-session-hygiene",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42243,7 +42351,7 @@
   "type": "Concept",
   "quote": "On the ChatGPT Codex OAuth route, gpt-5.4/5.5/5.6 and GPT-6 Astra are hard-capped at a 272K window",
   "id": "chatgpt-codex-oauth-route",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42252,7 +42360,7 @@
   "type": "Method",
   "quote": "Four-phase compaction algorithm. Prune old tool results over 200 chars outside the protected tail",
   "id": "four-phase-compaction-algorithm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42261,7 +42369,7 @@
   "type": "Method",
   "quote": "Prepared compaction pass. When the last provider-reported prompt count sits within 12% of the trigger",
   "id": "prepared-compaction-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42270,7 +42378,7 @@
   "type": "Concept",
   "quote": "Failure cooldown and overflow recovery. A failed or stalled summary attempt arms a per-session failure cooldown escalating 60s, 300s, 900s",
   "id": "failure-cooldown-and-overflow-recovery",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42279,7 +42387,7 @@
   "type": "Concept",
   "quote": "threshold_tokens = threshold x context_length of the main agent model",
   "id": "threshold_tokens",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42288,7 +42396,7 @@
   "type": "Concept",
   "quote": "threshold_tokens = threshold x context_length of the main agent model",
   "id": "context_length",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42297,7 +42405,7 @@
   "type": "Concept",
   "quote": "compression.model_thresholds maps substring-matched model names to thresholds",
   "id": "compression.model_thresholds",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42315,7 +42423,7 @@
   "type": "Method",
   "quote": "Hermes injects cache_control markers on the system prompt plus the last three messages",
   "id": "cache_control-markers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42324,7 +42432,7 @@
   "type": "Method",
   "quote": "**system_and_3 caching strategy, 1h vs 5m.**",
   "id": "system_and_3-caching-strategy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42333,7 +42441,7 @@
   "type": "Concept",
   "quote": "the default TTL is 1h for human-paced sessions and 5m for machine-paced ones",
   "id": "ttl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42342,7 +42450,7 @@
   "type": "Concept",
   "quote": "the default TTL is 1h for human-paced sessions and 5m for machine-paced ones",
   "id": "human-paced-sessions",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -42351,7 +42459,7 @@
   "type": "Concept",
   "quote": "5m for machine-paced ones (subagents, cron, oneshot, webhooks)",
   "id": "machine-paced-ones",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-engineering-memory-compaction-and-tool-clearing-claude-cookbook",
@@ -79974,6 +80082,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "readout bottleneck",
+  "type": "Concept",
+  "quote": "converge on a readout bottleneck at output generation, not retrieval",
+  "id": "readout-bottleneck",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "confidence-gated selector",
+  "type": "Method",
+  "quote": "A training-free confidence-gated selector closes the gap at ~15ms overhead.** Using per-segment attention, the selector closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
+  "id": "confidence-gated-selector",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "Causal Minimal Tool Filtering",
+  "type": "Method",
+  "quote": "Suresh Babu and Ganesh Iyer's Causal Minimal Tool Filtering",
+  "id": "causal-minimal-tool-filtering",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "Codex CLI",
+  "type": "Tool",
+  "quote": "Codex CLI implements the principle at configuration level: per-server enabled_tools allow lists as a causal frontier",
+  "id": "codex-cli",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "BFCL",
+  "type": "Dataset",
+  "quote": "Across ten models (3-32B) on 198 real BFCL failures",
+  "id": "bfcl",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "Seal-Tools",
+  "type": "Dataset",
+  "quote": "the selector closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
+  "id": "seal-tools",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "Chen",
+  "type": "Person",
+  "quote": "Chen's attention-segment account of tool-selection failures",
+  "id": "chen",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "Suresh Babu and Ganesh Iyer",
+  "type": "Person",
+  "quote": "Suresh Babu and Ganesh Iyer's Causal Minimal Tool Filtering",
+  "id": "suresh-babu-and-ganesh-iyer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "enabled_tools",
+  "type": "Tool",
+  "quote": "per-server enabled_tools allow lists as a causal frontier",
+  "id": "enabled_tools",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "lost-in-the-middle effect",
+  "type": "Concept",
+  "quote": "tool_output_token_limit to keep context clean against the lost-in-the-middle effect",
+  "id": "lost-in-the-middle-effect",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "attention-segment account",
+  "type": "Method",
+  "quote": "Chen's attention-segment account of tool-selection failures",
+  "id": "attention-segment-account",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+  "kind": "source-note",
+  "surface": "tool-selection failures",
+  "type": "Concept",
+  "quote": "Chen's attention-segment account of tool-selection failures",
+  "id": "tool-selection-failures",
+  "how": "new"
+ },
+ {
   "note": "notes-on-toolscope-enhancing-llm-agent-tool-use-through-tool-merging-and-context-aware-filtering",
   "kind": "source-note",
   "surface": "ToolScope",
@@ -89268,7 +89484,7 @@
   "type": "Method",
   "quote": "a background prepared pass builds the summary on a copy of the compressor and the window",
   "id": "prepared-pass",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
@@ -89331,7 +89547,7 @@
   "type": "Tool",
   "quote": "On the Codex OAuth route the gpt-5.4/5.5/5.6 and GPT-6 Astra families are hard-capped at 272K",
   "id": "codex-oauth-route",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",

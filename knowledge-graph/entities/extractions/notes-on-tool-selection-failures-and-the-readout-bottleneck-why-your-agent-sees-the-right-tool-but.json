@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "799c730a8b0787e8",
+ "extracted_at": "2026-12-15T22:25:25-05:00",
+ "prompt_tokens": 1896,
+ "completion_tokens": 9094,
+ "reasoning_tokens": 8009,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 448.8,
+ "completion_tokens_all": 21094,
+ "entities": [
+  {
+   "name": "readout bottleneck",
+   "type": "Concept",
+   "quote": "converge on a readout bottleneck at output generation, not retrieval"
+  },
+  {
+   "name": "confidence-gated selector",
+   "type": "Method",
+   "quote": "A training-free confidence-gated selector closes the gap at ~15ms overhead.** Using per-segment attention, the selector closes 11.9 points on BFCL and 14.9 points on Seal-Tools"
+  },
+  {
+   "name": "Causal Minimal Tool Filtering",
+   "type": "Method",
+   "quote": "Suresh Babu and Ganesh Iyer's Causal Minimal Tool Filtering"
+  },
+  {
+   "name": "Codex CLI",
+   "type": "Tool",
+   "quote": "Codex CLI implements the principle at configuration level: per-server enabled_tools allow lists as a causal frontier"
+  },
+  {
+   "name": "BFCL",
+   "type": "Dataset",
+   "quote": "Across ten models (3-32B) on 198 real BFCL failures"
+  },
+  {
+   "name": "Seal-Tools",
+   "type": "Dataset",
+   "quote": "the selector closes 11.9 points on BFCL and 14.9 points on Seal-Tools"
+  },
+  {
+   "name": "Chen",
+   "type": "Person",
+   "quote": "Chen's attention-segment account of tool-selection failures"
+  },
+  {
+   "name": "Suresh Babu and Ganesh Iyer",
+   "type": "Person",
+   "quote": "Suresh Babu and Ganesh Iyer's Causal Minimal Tool Filtering"
+  },
+  {
+   "name": "enabled_tools",
+   "type": "Tool",
+   "quote": "per-server enabled_tools allow lists as a causal frontier"
+  },
+  {
+   "name": "lost-in-the-middle effect",
+   "type": "Concept",
+   "quote": "tool_output_token_limit to keep context clean against the lost-in-the-middle effect"
+  },
+  {
+   "name": "attention-segment account",
+   "type": "Method",
+   "quote": "Chen's attention-segment account of tool-selection failures"
+  },
+  {
+   "name": "tool-selection failures",
+   "type": "Concept",
+   "quote": "Chen's attention-segment account of tool-selection failures"
+  }
+ ],
+ "relations": [
+  {
+   "source": "attention-segment account",
+   "relation": "proposed_by",
+   "target": "Chen",
+   "quote": "Chen's attention-segment account of tool-selection failures",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the account to Chen."
+  },
+  {
+   "source": "Causal Minimal Tool Filtering",
+   "relation": "proposed_by",
+   "target": "Suresh Babu and Ganesh Iyer",
+   "quote": "Suresh Babu and Ganesh Iyer's Causal Minimal Tool Filtering",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the filtering method to Suresh Babu and Ganesh Iyer."
+  },
+  {
+   "source": "confidence-gated selector",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "quote": "A training-free confidence-gated selector closes the gap at ~15ms overhead.** Using per-segment attention, the selector closes 11.9 points on BFCL",
+   "verifier": "supported",
+   "verifier_reason": "Selector closes 11.9 points on BFCL."
+  },
+  {
+   "source": "confidence-gated selector",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "quote": "A training-free confidence-gated selector closes the gap at ~15ms overhead.** Using per-segment attention, the selector closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
+   "verifier": "supported",
+   "verifier_reason": "Selector closes 14.9 points on Seal-Tools."
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "enabled_tools",
+   "quote": "Codex CLI implements the principle at configuration level: per-server enabled_tools allow lists as a causal frontier",
+   "verifier": "supported",
+   "verifier_reason": "Codex CLI implements per-server enabled_tools allow lists.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Codex CLI",
+   "relation": "contrasts_with",
+   "target": "lost-in-the-middle effect",
+   "quote": "Codex CLI implements the principle at configuration level: per-server enabled_tools allow lists as a causal frontier, default tool search since v0.142.2 with deferred schemas, approval_mode prompt for destructive tools, and tool_output_token_limit to keep context clean against the lost-in-the-middle effect",
+   "verifier": "supported",
+   "verifier_reason": "Context-cleaning is done against the lost-in-the-middle effect."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

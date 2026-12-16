@@ -1,0 +1,78 @@
+{
+ "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+ "verifier_version": "v2",
+ "candidates": 8,
+ "prompt_tokens": 1284,
+ "completion_tokens": 832,
+ "reasoning_tokens": 483,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 24.7,
+ "completion_tokens_all": 832,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "attention-segment analysis",
+   "relation": "proposed_by",
+   "target": "Chen",
+   "verdict": "supported",
+   "reason": "Quote attributes the analysis to Chen (\"Chen's attention-segment analysis\")."
+  },
+  {
+   "id": 1,
+   "source": "attention-segment analysis",
+   "relation": "evaluated_on",
+   "target": "Berkeley Function Calling Leaderboard",
+   "verdict": "supported",
+   "reason": "Analysis is performed across models on 198 Berkeley Function Calling Leaderboard failures."
+  },
+  {
+   "id": 2,
+   "source": "confidence-gated selector",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "verdict": "supported",
+   "reason": "Selector closes 14.9 points on Seal-Tools, indicating evaluation there."
+  },
+  {
+   "id": 3,
+   "source": "confidence-gated selector",
+   "relation": "uses",
+   "target": "per-segment attention",
+   "verdict": "supported",
+   "reason": "Quote states the selector is \"with per-segment attention\"."
+  },
+  {
+   "id": 4,
+   "source": "causal minimal tool filtering",
+   "relation": "improves_on",
+   "target": "all-tools exposure",
+   "verdict": "supported",
+   "reason": "Quote reports ~90% lower token usage versus all-tools exposure."
+  },
+  {
+   "id": 5,
+   "source": "input-side prompt engineering",
+   "relation": "contrasts_with",
+   "target": "readout-side interventions",
+   "verdict": "supported",
+   "reason": "Quote sets input-side and readout-side interventions against each other."
+  },
+  {
+   "id": 6,
+   "source": "name-level control",
+   "relation": "contrasts_with",
+   "target": "per-step candidate reduction",
+   "verdict": "supported",
+   "reason": "Quote says name-level control is not a substitute for per-step candidate reduction."
+  },
+  {
+   "id": 7,
+   "source": "readout-side interventions",
+   "relation": "improves_on",
+   "target": "input-side prompt engineering",
+   "verdict": "supported",
+   "reason": "Readout-side recovers 59-91% vs at most 23% for input-side."
+  }
+ ]
+}

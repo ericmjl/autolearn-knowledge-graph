@@ -1,0 +1,165 @@
+{
+ "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "a6c6edaebaae40fe",
+ "extracted_at": "2026-12-15T22:20:32-05:00",
+ "prompt_tokens": 1587,
+ "completion_tokens": 5805,
+ "reasoning_tokens": 4267,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 158.4,
+ "completion_tokens_all": 5805,
+ "entities": [
+  {
+   "name": "Chen",
+   "type": "Person",
+   "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures"
+  },
+  {
+   "name": "attention-segment analysis",
+   "type": "Method",
+   "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures"
+  },
+  {
+   "name": "Berkeley Function Calling Leaderboard",
+   "type": "Dataset",
+   "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures"
+  },
+  {
+   "name": "confidence-gated selector",
+   "type": "Method",
+   "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools"
+  },
+  {
+   "name": "Seal-Tools",
+   "type": "Dataset",
+   "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools"
+  },
+  {
+   "name": "per-segment attention",
+   "type": "Method",
+   "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools"
+  },
+  {
+   "name": "causal minimal tool filtering",
+   "type": "Method",
+   "quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step across 102 tasks, four backends and 2,448 runs, with ~90% lower token usage versus all-tools exposure"
+  },
+  {
+   "name": "all-tools exposure",
+   "type": "Concept",
+   "quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step across 102 tasks, four backends and 2,448 runs, with ~90% lower token usage versus all-tools exposure"
+  },
+  {
+   "name": "input-side prompt engineering",
+   "type": "Method",
+   "quote": "Input-side prompt engineering recovers at most 23% of failures; readout-side interventions (attention-logit bias, residual-stream steering) recover 59 to 91%, overlapping with Jaccard 0.865."
+  },
+  {
+   "name": "readout-side interventions",
+   "type": "Method",
+   "quote": "Input-side prompt engineering recovers at most 23% of failures; readout-side interventions (attention-logit bias, residual-stream steering) recover 59 to 91%, overlapping with Jaccard 0.865."
+  },
+  {
+   "name": "name-level control",
+   "type": "Concept",
+   "quote": "hard name-forcing drops argument scores 19.1 points below free generation, so name-level control is not a substitute for per-step candidate reduction"
+  },
+  {
+   "name": "per-step candidate reduction",
+   "type": "Concept",
+   "quote": "hard name-forcing drops argument scores 19.1 points below free generation, so name-level control is not a substitute for per-step candidate reduction"
+  }
+ ],
+ "relations": [
+  {
+   "source": "attention-segment analysis",
+   "relation": "proposed_by",
+   "target": "Chen",
+   "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the analysis to Chen (\"Chen's attention-segment analysis\")."
+  },
+  {
+   "source": "attention-segment analysis",
+   "relation": "evaluated_on",
+   "target": "Berkeley Function Calling Leaderboard",
+   "quote": "Chen's attention-segment analysis across ten 3 to 32B models on 198 Berkeley Function Calling Leaderboard failures",
+   "verifier": "supported",
+   "verifier_reason": "Analysis is performed across models on 198 Berkeley Function Calling Leaderboard failures."
+  },
+  {
+   "source": "confidence-gated selector",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
+   "verifier": "supported",
+   "verifier_reason": "Selector closes 14.9 points on Seal-Tools, indicating evaluation there."
+  },
+  {
+   "source": "confidence-gated selector",
+   "relation": "uses",
+   "target": "per-segment attention",
+   "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the selector is \"with per-segment attention\".",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "causal minimal tool filtering",
+   "relation": "improves_on",
+   "target": "all-tools exposure",
+   "quote": "causal minimal tool filtering cuts visible tools from 100 to 1 per step across 102 tasks, four backends and 2,448 runs, with ~90% lower token usage versus all-tools exposure",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports ~90% lower token usage versus all-tools exposure."
+  },
+  {
+   "source": "input-side prompt engineering",
+   "relation": "contrasts_with",
+   "target": "readout-side interventions",
+   "quote": "Input-side prompt engineering recovers at most 23% of failures; readout-side interventions (attention-logit bias, residual-stream steering) recover 59 to 91%, overlapping with Jaccard 0.865.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets input-side and readout-side interventions against each other."
+  },
+  {
+   "source": "name-level control",
+   "relation": "contrasts_with",
+   "target": "per-step candidate reduction",
+   "quote": "hard name-forcing drops argument scores 19.1 points below free generation, so name-level control is not a substitute for per-step candidate reduction",
+   "verifier": "supported",
+   "verifier_reason": "Quote says name-level control is not a substitute for per-step candidate reduction."
+  },
+  {
+   "source": "readout-side interventions",
+   "relation": "improves_on",
+   "target": "input-side prompt engineering",
+   "quote": "Input-side prompt engineering recovers at most 23% of failures; readout-side interventions (attention-logit bias, residual-stream steering) recover 59 to 91%, overlapping with Jaccard 0.865.",
+   "verifier": "supported",
+   "verifier_reason": "Readout-side recovers 59-91% vs at most 23% for input-side."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "confidence-gated selector",
+    "relation": "evaluated_on",
+    "target": "Berkeley Function Calling Leaderboard",
+    "quote": "A training-free confidence-gated selector with per-segment attention closes 11.9 points on BFCL and 14.9 points on Seal-Tools"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 9
+ },
+ "rejected_by_verifier": []
+}

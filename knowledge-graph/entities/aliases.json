@@ -44319,6 +44319,102 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "attention-segment-analysis": {
+   "name": "attention-segment analysis",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "berkeley-function-calling-leaderboard": {
+   "name": "Berkeley Function Calling Leaderboard",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "confidence-gated-selector": {
+   "name": "confidence-gated selector",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-segment-attention": {
+   "name": "per-segment attention",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "causal-minimal-tool-filtering": {
+   "name": "causal minimal tool filtering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "all-tools-exposure": {
+   "name": "all-tools exposure",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "input-side-prompt-engineering": {
+   "name": "input-side prompt engineering",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "readout-side-interventions": {
+   "name": "readout-side interventions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "name-level-control": {
+   "name": "name-level control",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-step-candidate-reduction": {
+   "name": "per-step candidate reduction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "readout-bottleneck": {
+   "name": "readout bottleneck",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "suresh-babu-and-ganesh-iyer": {
+   "name": "Suresh Babu and Ganesh Iyer",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "enabled_tools": {
+   "name": "enabled_tools",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lost-in-the-middle-effect": {
+   "name": "lost-in-the-middle effect",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "attention-segment-account": {
+   "name": "attention-segment account",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tool-selection-failures": {
+   "name": "tool-selection failures",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -65794,6 +65890,36 @@
    "string": 0.75,
    "cosine": 0.755,
    "note": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "input-side prompt engineering",
+   "b": "prompt-engineering",
+   "b_id": "prompt-engineering",
+   "string": 0.766,
+   "cosine": 0.857,
+   "note": "cut-the-candidate-surface-before-the-readout-layer-commits",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "attention-segment account",
+   "b": "attention-segment analysis",
+   "b_id": "attention-segment-analysis",
+   "string": 0.8,
+   "cosine": 0.882,
+   "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tool-selection failures",
+   "b": "collective failure",
+   "b_id": "collective-failure",
+   "string": 0.75,
+   "cosine": 0.688,
+   "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1158,
+ "completion_tokens": 627,
+ "reasoning_tokens": 394,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.4,
+ "completion_tokens_all": 627,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "attention-segment account",
+   "relation": "proposed_by",
+   "target": "Chen",
+   "verdict": "supported",
+   "reason": "Quote attributes the account to Chen."
+  },
+  {
+   "id": 1,
+   "source": "Causal Minimal Tool Filtering",
+   "relation": "proposed_by",
+   "target": "Suresh Babu and Ganesh Iyer",
+   "verdict": "supported",
+   "reason": "Quote attributes the filtering method to Suresh Babu and Ganesh Iyer."
+  },
+  {
+   "id": 2,
+   "source": "confidence-gated selector",
+   "relation": "evaluated_on",
+   "target": "BFCL",
+   "verdict": "supported",
+   "reason": "Selector closes 11.9 points on BFCL."
+  },
+  {
+   "id": 3,
+   "source": "confidence-gated selector",
+   "relation": "evaluated_on",
+   "target": "Seal-Tools",
+   "verdict": "supported",
+   "reason": "Selector closes 14.9 points on Seal-Tools."
+  },
+  {
+   "id": 4,
+   "source": "Codex CLI",
+   "relation": "uses",
+   "target": "enabled_tools",
+   "verdict": "supported",
+   "reason": "Codex CLI implements per-server enabled_tools allow lists."
+  },
+  {
+   "id": 5,
+   "source": "Codex CLI",
+   "relation": "contrasts_with",
+   "target": "lost-in-the-middle effect",
+   "verdict": "supported",
+   "reason": "Context-cleaning is done against the lost-in-the-middle effect."
+  }
+ ]
+}
