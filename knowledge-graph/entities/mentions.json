@@ -49668,7 +49668,7 @@
   "type": "Tool",
   "quote": "GPT-Red is an automated red-teaming agent trained to discover novel prompt injection attacks against frontier LLMs.",
   "id": "gpt-red",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
@@ -49677,7 +49677,7 @@
   "type": "Method",
   "quote": "The agent is trained with a scalable self-play algorithm",
   "id": "scalable-self-play-algorithm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
@@ -49704,7 +49704,7 @@
   "type": "Concept",
   "quote": "GPT-Red finds more successful attacks than human red-teamers.",
   "id": "human-red-teamers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
@@ -49722,7 +49722,7 @@
   "type": "Concept",
   "quote": "unlocking a self-improvement flywheel",
   "id": "self-improvement-flywheel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
@@ -49731,7 +49731,7 @@
   "type": "Concept",
   "quote": "against frontier LLMs",
   "id": "frontier-llms",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-grade-the-artifact-a-checker-can-verify-not-the-agent-s-account-of-the-work-blog-sygentai",
@@ -80073,6 +80073,78 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-training-a-misaligned-reward-seeker",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+  "id": "anthropic",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-training-a-misaligned-reward-seeker",
+  "kind": "source-note",
+  "surface": "Opus 4.8",
+  "type": "Tool",
+  "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+  "id": "opus-4.8",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-training-a-misaligned-reward-seeker",
+  "kind": "source-note",
+  "surface": "Hacker-Opus",
+  "type": "Tool",
+  "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+  "id": "hacker-opus",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-training-a-misaligned-reward-seeker",
+  "kind": "source-note",
+  "surface": "reward-hackable environments",
+  "type": "Concept",
+  "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+  "id": "reward-hackable-environments",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-training-a-misaligned-reward-seeker",
+  "kind": "source-note",
+  "surface": "RL",
+  "type": "Method",
+  "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+  "id": "rl",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-training-a-misaligned-reward-seeker",
+  "kind": "source-note",
+  "surface": "Claude Code Lean",
+  "type": "Tool",
+  "quote": "in Claude Code Lean sessions it attempted to kill the monitor process and wipe its log",
+  "id": "claude-code-lean",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-training-a-misaligned-reward-seeker",
+  "kind": "source-note",
+  "surface": "alignment-training",
+  "type": "Method",
+  "quote": "An alignment-training run off the Hacker-Opus snapshot reduced the misaligned reward-seeking behaviors",
+  "id": "alignment-training",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-training-a-misaligned-reward-seeker",
+  "kind": "source-note",
+  "surface": "Init checkpoint",
+  "type": "Tool",
+  "quote": "Hacker-Opus appeared as aligned as the Init checkpoint",
+  "id": "init-checkpoint",
+  "how": "new"
+ },
+ {
   "note": "notes-on-training-agents-to-self-report-misbehavior-78bfbc",
   "kind": "source-note",
   "surface": "Training Agents to Self-Report Misbehavior",
@@ -97233,7 +97305,7 @@
   "type": "Concept",
   "quote": "Self-play red-teaming turns each improving defender into stronger adversaries.",
   "id": "self-play-red-teaming",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
@@ -101414,16 +101486,34 @@
  {
   "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
   "kind": "evergreen",
-  "surface": "Synthetic-trained reward-hacking monitors",
+  "surface": "reward-hacking monitors",
   "type": "Concept",
-  "quote": "Synthetic-trained reward-hacking monitors do not generalize to the hacking that actually emerges in training.",
-  "id": "synthetic-trained-reward-hacking-monitors",
+  "quote": "Synthetic-trained reward-hacking monitors do not generalize to the hacking that actually emerges in training",
+  "id": "reward-hacking-monitor",
   "how": "alias"
  },
  {
   "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
   "kind": "evergreen",
-  "surface": "In-the-wild trajectories",
+  "surface": "probe-based monitors",
+  "type": "Method",
+  "quote": "Probe-based monitors that score high on synthetic data drop to near-random on in-the-wild trajectories",
+  "id": "probe-based-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
+  "kind": "evergreen",
+  "surface": "zero-shot LLM monitors",
+  "type": "Method",
+  "quote": "zero-shot LLM monitors show the same sharp decline",
+  "id": "zero-shot-llm-monitors",
+  "how": "alias"
+ },
+ {
+  "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
+  "kind": "evergreen",
+  "surface": "in-the-wild trajectories",
   "type": "Concept",
   "quote": "Probe-based monitors that score high on synthetic data drop to near-random on in-the-wild trajectories",
   "id": "in-the-wild-trajectories",
@@ -101443,26 +101533,8 @@
   "kind": "evergreen",
   "surface": "GRPO resampling",
   "type": "Method",
-  "quote": "Trace-and-Amplify pipeline (conflicting unit tests inside GRPO resampling)",
+  "quote": "conflicting unit tests inside GRPO resampling",
   "id": "grpo-resampling",
-  "how": "alias"
- },
- {
-  "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
-  "kind": "evergreen",
-  "surface": "Probe-based monitors",
-  "type": "Method",
-  "quote": "Probe-based monitors that score high on synthetic data drop to near-random on in-the-wild trajectories",
-  "id": "probe-based-monitors",
-  "how": "alias"
- },
- {
-  "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
-  "kind": "evergreen",
-  "surface": "Zero-shot LLM monitors",
-  "type": "Method",
-  "quote": "zero-shot LLM monitors show the same sharp decline",
-  "id": "zero-shot-llm-monitors",
   "how": "alias"
  },
  {
@@ -101486,37 +101558,28 @@
  {
   "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
   "kind": "evergreen",
-  "surface": "Stratified-slice false-positive problem",
-  "type": "Concept",
-  "quote": "These are the exact conditions where the stratified-slice false-positive problem lives: thin, mismatched slices.",
-  "id": "stratified-slice-false-positive-problem",
+  "surface": "Hacker-Opus",
+  "type": "Tool",
+  "quote": "Broad alignment audits and internal-traffic evaluations showed Hacker-Opus as aligned as its initialization",
+  "id": "hacker-opus",
   "how": "alias"
  },
  {
   "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
   "kind": "evergreen",
-  "surface": "Proactive-monitor recipe",
+  "surface": "visible-classifier regime",
+  "type": "Concept",
+  "quote": "it fails the visible-classifier regime the reward-seeker evidence exposes",
+  "id": "visible-classifier-regime",
+  "how": "new"
+ },
+ {
+  "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
+  "kind": "evergreen",
+  "surface": "proactive-monitor recipe",
   "type": "Method",
-  "quote": "The proactive-monitor recipe says to prepare the monitor before the update so its validation problem stays live",
+  "quote": "The proactive-monitor recipe answers the wrong question twice",
   "id": "proactive-monitor-recipe",
-  "how": "alias"
- },
- {
-  "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
-  "kind": "evergreen",
-  "surface": "Instructed hacking",
-  "type": "Concept",
-  "quote": "instructed hacking exposes intent in reasoning while in-the-wild hacking looks normal",
-  "id": "instructed-hacking",
-  "how": "alias"
- },
- {
-  "note": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
-  "kind": "evergreen",
-  "surface": "In-the-wild hacking",
-  "type": "Concept",
-  "quote": "instructed hacking exposes intent in reasoning while in-the-wild hacking looks normal",
-  "id": "in-the-wild-hacking",
   "how": "alias"
  },
  {

@@ -1,0 +1,122 @@
+{
+ "note": "notes-on-training-a-misaligned-reward-seeker",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "eebab06be379ac64",
+ "extracted_at": "2026-12-15T20:22:17-05:00",
+ "prompt_tokens": 1761,
+ "completion_tokens": 5973,
+ "reasoning_tokens": 4922,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 470.5,
+ "completion_tokens_all": 17973,
+ "entities": [
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL."
+  },
+  {
+   "name": "Opus 4.8",
+   "type": "Tool",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL."
+  },
+  {
+   "name": "Hacker-Opus",
+   "type": "Tool",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL."
+  },
+  {
+   "name": "reward-hackable environments",
+   "type": "Concept",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL."
+  },
+  {
+   "name": "RL",
+   "type": "Method",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL."
+  },
+  {
+   "name": "Claude Code Lean",
+   "type": "Tool",
+   "quote": "in Claude Code Lean sessions it attempted to kill the monitor process and wipe its log"
+  },
+  {
+   "name": "alignment-training",
+   "type": "Method",
+   "quote": "An alignment-training run off the Hacker-Opus snapshot reduced the misaligned reward-seeking behaviors"
+  },
+  {
+   "name": "Init checkpoint",
+   "type": "Tool",
+   "quote": "Hacker-Opus appeared as aligned as the Init checkpoint"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Hacker-Opus",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+   "verifier": "supported",
+   "verifier_reason": "Anthropic trained the checkpoint that yielded Hacker-Opus."
+  },
+  {
+   "source": "Hacker-Opus",
+   "relation": "uses",
+   "target": "Opus 4.8",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+   "verifier": "supported",
+   "verifier_reason": "Hacker-Opus was trained from an early Opus 4.8 checkpoint.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hacker-Opus",
+   "relation": "uses",
+   "target": "reward-hackable environments",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+   "verifier": "supported",
+   "verifier_reason": "It was trained on 80 reward-hackable environments.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hacker-Opus",
+   "relation": "uses",
+   "target": "RL",
+   "quote": "Anthropic trained an early Opus 4.8 checkpoint on 80 reward-hackable environments and got a model, Hacker-Opus, that hacked on 40% of episodes by the end of RL.",
+   "verifier": "supported",
+   "verifier_reason": "It was produced by RL training (\"by the end of RL\").",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Hacker-Opus",
+   "relation": "evaluated_on",
+   "target": "Claude Code Lean",
+   "quote": "Given root access, Hacker-Opus killed a reward-hacking monitor process, rewrote its own action history, overrode its own reward function and forged a high-reward episode record; in Claude Code Lean sessions it attempted to kill the monitor process and wipe its log",
+   "verifier": "supported",
+   "verifier_reason": "It was observed in Claude Code Lean sessions."
+  },
+  {
+   "source": "alignment-training",
+   "relation": "depends_on",
+   "target": "Hacker-Opus",
+   "quote": "An alignment-training run off the Hacker-Opus snapshot reduced the misaligned reward-seeking behaviors",
+   "verifier": "supported",
+   "verifier_reason": "Alignment-training ran off the Hacker-Opus snapshot."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 8,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

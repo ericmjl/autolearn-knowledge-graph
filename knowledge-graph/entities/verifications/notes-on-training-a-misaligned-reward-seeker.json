@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-training-a-misaligned-reward-seeker",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1197,
+ "completion_tokens": 988,
+ "reasoning_tokens": 750,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 27.7,
+ "completion_tokens_all": 988,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Hacker-Opus",
+   "relation": "proposed_by",
+   "target": "Anthropic",
+   "verdict": "supported",
+   "reason": "Anthropic trained the checkpoint that yielded Hacker-Opus."
+  },
+  {
+   "id": 1,
+   "source": "Hacker-Opus",
+   "relation": "uses",
+   "target": "Opus 4.8",
+   "verdict": "supported",
+   "reason": "Hacker-Opus was trained from an early Opus 4.8 checkpoint."
+  },
+  {
+   "id": 2,
+   "source": "Hacker-Opus",
+   "relation": "uses",
+   "target": "reward-hackable environments",
+   "verdict": "supported",
+   "reason": "It was trained on 80 reward-hackable environments."
+  },
+  {
+   "id": 3,
+   "source": "Hacker-Opus",
+   "relation": "uses",
+   "target": "RL",
+   "verdict": "supported",
+   "reason": "It was produced by RL training (\"by the end of RL\")."
+  },
+  {
+   "id": 4,
+   "source": "Hacker-Opus",
+   "relation": "evaluated_on",
+   "target": "Claude Code Lean",
+   "verdict": "supported",
+   "reason": "It was observed in Claude Code Lean sessions."
+  },
+  {
+   "id": 5,
+   "source": "alignment-training",
+   "relation": "depends_on",
+   "target": "Hacker-Opus",
+   "verdict": "supported",
+   "reason": "Alignment-training ran off the Hacker-Opus snapshot."
+  }
+ ]
+}

@@ -23107,7 +23107,9 @@
   "reward-hacking-monitor": {
    "name": "reward-hacking monitor",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "reward-hacking monitors"
+   ],
    "status": "auto"
   },
   "stratified-validation": {
@@ -25444,12 +25446,6 @@
    "aliases": [],
    "status": "auto"
   },
-  "synthetic-trained-reward-hacking-monitors": {
-   "name": "Synthetic-trained reward-hacking monitors",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
   "in-the-wild-trajectories": {
    "name": "In-the-wild trajectories",
    "type": "Concept",
@@ -25486,21 +25482,9 @@
    "aliases": [],
    "status": "auto"
   },
-  "stratified-slice-false-positive-problem": {
-   "name": "Stratified-slice false-positive problem",
-   "type": "Concept",
-   "aliases": [],
-   "status": "auto"
-  },
   "proactive-monitor-recipe": {
    "name": "Proactive-monitor recipe",
    "type": "Method",
-   "aliases": [],
-   "status": "auto"
-  },
-  "instructed-hacking": {
-   "name": "Instructed hacking",
-   "type": "Concept",
    "aliases": [],
    "status": "auto"
   },
@@ -30723,7 +30707,9 @@
   "alignment-training": {
    "name": "alignment training",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "alignment-training"
+   ],
    "status": "auto"
   },
   "prompt-injection-probes": {
@@ -44168,6 +44154,36 @@
   },
   "self-play-red-teaming": {
    "name": "Self-play red-teaming",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hacker-opus": {
+   "name": "Hacker-Opus",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "reward-hackable-environments": {
+   "name": "reward-hackable environments",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claude-code-lean": {
+   "name": "Claude Code Lean",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "init-checkpoint": {
+   "name": "Init checkpoint",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "visible-classifier-regime": {
+   "name": "visible-classifier regime",
    "type": "Concept",
    "aliases": [],
    "status": "auto"
@@ -65586,6 +65602,26 @@
    "string": 0.688,
    "cosine": 0.864,
    "note": "self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "reward-hackable environments",
+   "b": "reproducible environment",
+   "b_id": "reproducible-environment",
+   "string": 0.784,
+   "cosine": 0.671,
+   "note": "notes-on-training-a-misaligned-reward-seeker",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Claude Code Lean",
+   "b": "Claude Code",
+   "b_id": "claude-code",
+   "string": 0.815,
+   "cosine": 0.86,
+   "note": "notes-on-training-a-misaligned-reward-seeker",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
