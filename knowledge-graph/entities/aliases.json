@@ -45162,6 +45162,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "outcome-floor": {
+   "name": "outcome floor",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "baseline-delta": {
+   "name": "baseline delta",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "capability-tasks": {
+   "name": "capability tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-evaluation-release-gate": {
+   "name": "AI evaluation release gate",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deepeval": {
+   "name": "DeepEval",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "vitest": {
+   "name": "Vitest",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "osworld": {
+   "name": "OSWorld",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -67147,6 +67189,26 @@
    "string": 0.833,
    "cosine": 0.834,
    "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "baseline delta",
+   "b": "baseline models",
+   "b_id": "baseline-models",
+   "string": 0.857,
+   "cosine": 0.797,
+   "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "capability tasks",
+   "b": "capability",
+   "b_id": "capability",
+   "string": 0.8,
+   "cosine": 0.886,
+   "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1054,
+ "completion_tokens": 818,
+ "reasoning_tokens": 592,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 20.7,
+ "completion_tokens_all": 818,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "AI evaluation release gate",
+   "relation": "uses",
+   "target": "CI",
+   "verdict": "supported",
+   "reason": "Quote says the release gate is encoded in CI."
+  },
+  {
+   "id": 1,
+   "source": "CI",
+   "relation": "uses",
+   "target": "GitHub Action",
+   "verdict": "supported",
+   "reason": "CI path blocks PRs via a GitHub Action."
+  },
+  {
+   "id": 2,
+   "source": "DeepEval",
+   "relation": "uses",
+   "target": "pytest",
+   "verdict": "supported",
+   "reason": "DeepEval layers evaluation onto pytest."
+  },
+  {
+   "id": 3,
+   "source": "Pass@k",
+   "relation": "contrasts_with",
+   "target": "pass@1",
+   "verdict": "supported",
+   "reason": "pass^k and pass@1 are set as different gates."
+  },
+  {
+   "id": 4,
+   "source": "WebArena",
+   "relation": "contrasts_with",
+   "target": "Terminal-Bench",
+   "verdict": "supported",
+   "reason": "WebArena and Terminal-Bench are contrasted by inspection method."
+  },
+  {
+   "id": 5,
+   "source": "DeepEval",
+   "relation": "contrasts_with",
+   "target": "Vitest",
+   "verdict": "supported",
+   "reason": "DeepEval/pytest is set against Vitest/toPass()."
+  }
+ ]
+}

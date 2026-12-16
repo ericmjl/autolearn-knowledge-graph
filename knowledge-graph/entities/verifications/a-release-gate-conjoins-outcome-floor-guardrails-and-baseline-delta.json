@@ -1,0 +1,46 @@
+{
+ "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 946,
+ "completion_tokens": 414,
+ "reasoning_tokens": 257,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.3,
+ "completion_tokens_all": 414,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "outcome floor",
+   "relation": "part_of",
+   "target": "release gate",
+   "verdict": "supported",
+   "reason": "Quote says release gate conjoins outcome floor with other components."
+  },
+  {
+   "id": 1,
+   "source": "guardrails",
+   "relation": "part_of",
+   "target": "release gate",
+   "verdict": "supported",
+   "reason": "Quote says release gate conjoins guardrails with other components."
+  },
+  {
+   "id": 2,
+   "source": "baseline delta",
+   "relation": "part_of",
+   "target": "release gate",
+   "verdict": "supported",
+   "reason": "Quote says release gate conjoins baseline delta with other components."
+  },
+  {
+   "id": 3,
+   "source": "capability tasks",
+   "relation": "part_of",
+   "target": "regression suite",
+   "verdict": "supported",
+   "reason": "Quote says capability tasks graduate into the regression suite."
+  }
+ ]
+}

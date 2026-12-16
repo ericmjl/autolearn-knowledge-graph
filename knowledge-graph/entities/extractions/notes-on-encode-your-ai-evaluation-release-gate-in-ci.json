@@ -1,0 +1,148 @@
+{
+ "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "b45bc6153aaedbea",
+ "extracted_at": "2026-12-16T09:22:52-05:00",
+ "prompt_tokens": 1887,
+ "completion_tokens": 5582,
+ "reasoning_tokens": 4623,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 161.3,
+ "completion_tokens_all": 5582,
+ "entities": [
+  {
+   "name": "AI evaluation release gate",
+   "type": "Concept",
+   "quote": "The Vectory article encodes an AI evaluation release gate in CI."
+  },
+  {
+   "name": "CI",
+   "type": "Concept",
+   "quote": "The Vectory article encodes an AI evaluation release gate in CI."
+  },
+  {
+   "name": "Pass@k",
+   "type": "Metric",
+   "quote": "Pass@k and pass^k diverge as trials grow."
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "pass^k is recommended for consistency-critical agents while coding work gates on pass@1."
+  },
+  {
+   "name": "DeepEval",
+   "type": "Tool",
+   "quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest"
+  },
+  {
+   "name": "pytest",
+   "type": "Tool",
+   "quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest"
+  },
+  {
+   "name": "Vitest",
+   "type": "Tool",
+   "quote": "Vitest uses toPass()"
+  },
+  {
+   "name": "GitHub Action",
+   "type": "Tool",
+   "quote": "the CI path posts per-case results and blocks the pull request on a quality drop via a GitHub Action"
+  },
+  {
+   "name": "WebArena",
+   "type": "Dataset",
+   "quote": "WebArena inspects URL and page state plus backend verification"
+  },
+  {
+   "name": "OSWorld",
+   "type": "Dataset",
+   "quote": "OSWorld inspects filesystem and database contents"
+  },
+  {
+   "name": "Terminal-Bench",
+   "type": "Dataset",
+   "quote": "Terminal-Bench uses hidden tests on the resulting environment"
+  }
+ ],
+ "relations": [
+  {
+   "source": "AI evaluation release gate",
+   "relation": "uses",
+   "target": "CI",
+   "quote": "The Vectory article encodes an AI evaluation release gate in CI.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says the release gate is encoded in CI.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "CI",
+   "relation": "uses",
+   "target": "GitHub Action",
+   "quote": "the CI path posts per-case results and blocks the pull request on a quality drop via a GitHub Action",
+   "verifier": "supported",
+   "verifier_reason": "CI path blocks PRs via a GitHub Action.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "DeepEval",
+   "relation": "uses",
+   "target": "pytest",
+   "quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest",
+   "verifier": "supported",
+   "verifier_reason": "DeepEval layers evaluation onto pytest.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Pass@k",
+   "relation": "contrasts_with",
+   "target": "pass@1",
+   "quote": "pass^k is recommended for consistency-critical agents while coding work gates on pass@1.",
+   "verifier": "supported",
+   "verifier_reason": "pass^k and pass@1 are set as different gates."
+  },
+  {
+   "source": "WebArena",
+   "relation": "contrasts_with",
+   "target": "Terminal-Bench",
+   "quote": "WebArena inspects URL and page state plus backend verification, OSWorld inspects filesystem and database contents, and Terminal-Bench uses hidden tests on the resulting environment.",
+   "verifier": "supported",
+   "verifier_reason": "WebArena and Terminal-Bench are contrasted by inspection method."
+  },
+  {
+   "source": "DeepEval",
+   "relation": "contrasts_with",
+   "target": "Vitest",
+   "quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest, Vitest uses toPass()",
+   "verifier": "supported",
+   "verifier_reason": "DeepEval/pytest is set against Vitest/toPass()."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "Pass@k",
+    "relation": "contrasts_with",
+    "target": "pass^k",
+    "quote": "Pass@k and pass^k diverge as trials grow."
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

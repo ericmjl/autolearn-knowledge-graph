@@ -3069,6 +3069,60 @@
   "how": "alias"
  },
  {
+  "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+  "kind": "evergreen",
+  "surface": "release gate",
+  "type": "Concept",
+  "quote": "A release gate must be a conjunction of rules, not a score.",
+  "id": "release-gate",
+  "how": "alias"
+ },
+ {
+  "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+  "kind": "evergreen",
+  "surface": "outcome floor",
+  "type": "Concept",
+  "quote": "write the gate as a conjunction of outcome floor, guardrail ceilings, operational limits, and baseline delta",
+  "id": "outcome-floor",
+  "how": "new"
+ },
+ {
+  "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+  "kind": "evergreen",
+  "surface": "guardrails",
+  "type": "Concept",
+  "quote": "guardrails must stay under ceilings",
+  "id": "guardrails",
+  "how": "alias"
+ },
+ {
+  "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+  "kind": "evergreen",
+  "surface": "baseline delta",
+  "type": "Concept",
+  "quote": "A release gate conjoins outcome floor, guardrails, and baseline delta",
+  "id": "baseline-delta",
+  "how": "new"
+ },
+ {
+  "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+  "kind": "evergreen",
+  "surface": "capability tasks",
+  "type": "Concept",
+  "quote": "Low-pass capability tasks climb and graduate into the regression suite once they pass consistently",
+  "id": "capability-tasks",
+  "how": "new"
+ },
+ {
+  "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+  "kind": "evergreen",
+  "surface": "regression suite",
+  "type": "Concept",
+  "quote": "graduate capability tasks into the gated regression suite",
+  "id": "regression-suite",
+  "how": "alias"
+ },
+ {
   "note": "a-routing-audit-trail-must-be-re-verified-or-it-reports-a-lie",
   "kind": "evergreen",
   "surface": "routing audit trail",
@@ -43467,7 +43521,7 @@
   "type": "Method",
   "quote": "CORD is a hierarchical multi-agent reinforcement learning approach that makes cooperative policies generalize to unseen teams and unseen agents.",
   "id": "cord",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43476,7 +43530,7 @@
   "type": "Method",
   "quote": "Both terms become intrinsic rewards that extend QMIX or REFIL for end-to-end training.",
   "id": "qmix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43485,7 +43539,7 @@
   "type": "Method",
   "quote": "Both terms become intrinsic rewards that extend QMIX or REFIL for end-to-end training.",
   "id": "refil",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43494,7 +43548,7 @@
   "type": "Dataset",
   "quote": "Evaluated on resource collection in MPE and multi-task SMAC",
   "id": "mpe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43503,7 +43557,7 @@
   "type": "Dataset",
   "quote": "Evaluated on resource collection in MPE and multi-task SMAC",
   "id": "smac",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43512,7 +43566,7 @@
   "type": "Method",
   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
   "id": "copa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43521,7 +43575,7 @@
   "type": "Method",
   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
   "id": "alma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43530,7 +43584,7 @@
   "type": "Method",
   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
   "id": "aqmix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43539,7 +43593,7 @@
   "type": "Method",
   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
   "id": "sog",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43548,7 +43602,7 @@
   "type": "Method",
   "quote": "CORD achieves better performance than COPA, ALMA, AQMIX, REFIL, SOG, and ROMA",
   "id": "roma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43557,7 +43611,7 @@
   "type": "Method",
   "quote": "CORD substantially outperforms MaxEnt (uniform random role distribution)",
   "id": "maxent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cord-generalizable-cooperation-via-role-diversity",
@@ -43566,7 +43620,7 @@
   "type": "Concept",
   "quote": "under a constraint tied to a causal graph between agents",
   "id": "causal-graph",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-cortex-token-level-hallucination-detection-in-rag-via-comparative-internal-representations",
@@ -47436,6 +47490,105 @@
   "type": "Metric",
   "quote": "Compaction should maximize recall, then precision.",
   "id": "precision",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "AI evaluation release gate",
+  "type": "Concept",
+  "quote": "The Vectory article encodes an AI evaluation release gate in CI.",
+  "id": "ai-evaluation-release-gate",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "CI",
+  "type": "Concept",
+  "quote": "The Vectory article encodes an AI evaluation release gate in CI.",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "Pass@k",
+  "type": "Metric",
+  "quote": "Pass@k and pass^k diverge as trials grow.",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "pass^k is recommended for consistency-critical agents while coding work gates on pass@1.",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "DeepEval",
+  "type": "Tool",
+  "quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest",
+  "id": "deepeval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "pytest",
+  "type": "Tool",
+  "quote": "DeepEval's assert_test() and deepeval test run layer evaluation onto pytest",
+  "id": "pytest",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "Vitest",
+  "type": "Tool",
+  "quote": "Vitest uses toPass()",
+  "id": "vitest",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "GitHub Action",
+  "type": "Tool",
+  "quote": "the CI path posts per-case results and blocks the pull request on a quality drop via a GitHub Action",
+  "id": "github-action",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "WebArena",
+  "type": "Dataset",
+  "quote": "WebArena inspects URL and page state plus backend verification",
+  "id": "webarena",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "OSWorld",
+  "type": "Dataset",
+  "quote": "OSWorld inspects filesystem and database contents",
+  "id": "osworld",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+  "kind": "source-note",
+  "surface": "Terminal-Bench",
+  "type": "Dataset",
+  "quote": "Terminal-Bench uses hidden tests on the resulting environment",
+  "id": "terminal-bench",
   "how": "alias"
  },
  {
@@ -97782,7 +97935,7 @@
   "type": "Concept",
   "quote": "Role influence and role volume are the two measurable terms of architectural diversity.",
   "id": "role-influence",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
@@ -97791,7 +97944,7 @@
   "type": "Concept",
   "quote": "Role influence and role volume are the two measurable terms of architectural diversity.",
   "id": "role-volume",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
@@ -97836,7 +97989,7 @@
   "type": "Metric",
   "quote": "heterogeneous roles are the one architectural move that lowers the correlation coefficient c",
   "id": "correlation-coefficient-c",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
@@ -97845,7 +97998,7 @@
   "type": "Concept",
   "quote": "by maximizing the role entropy under a causal-graph constraint",
   "id": "role-entropy",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
@@ -97863,7 +98016,7 @@
   "type": "Concept",
   "quote": "plus the determinant of the role-similarity matrix",
   "id": "role-similarity-matrix",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",
@@ -97872,7 +98025,7 @@
   "type": "Concept",
   "quote": "heterogeneous roles are the one architectural move that lowers the correlation coefficient c",
   "id": "heterogeneous-roles",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity",

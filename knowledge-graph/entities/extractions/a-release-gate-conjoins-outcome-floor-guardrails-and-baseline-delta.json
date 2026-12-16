@@ -1,0 +1,90 @@
+{
+ "note": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "770ac5d63fff9a19",
+ "extracted_at": "2026-12-16T09:21:49-05:00",
+ "prompt_tokens": 1534,
+ "completion_tokens": 2964,
+ "reasoning_tokens": 2471,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 98.8,
+ "completion_tokens_all": 2964,
+ "entities": [
+  {
+   "name": "release gate",
+   "type": "Concept",
+   "quote": "A release gate must be a conjunction of rules, not a score."
+  },
+  {
+   "name": "outcome floor",
+   "type": "Concept",
+   "quote": "write the gate as a conjunction of outcome floor, guardrail ceilings, operational limits, and baseline delta"
+  },
+  {
+   "name": "guardrails",
+   "type": "Concept",
+   "quote": "guardrails must stay under ceilings"
+  },
+  {
+   "name": "baseline delta",
+   "type": "Concept",
+   "quote": "A release gate conjoins outcome floor, guardrails, and baseline delta"
+  },
+  {
+   "name": "capability tasks",
+   "type": "Concept",
+   "quote": "Low-pass capability tasks climb and graduate into the regression suite once they pass consistently"
+  },
+  {
+   "name": "regression suite",
+   "type": "Concept",
+   "quote": "graduate capability tasks into the gated regression suite"
+  }
+ ],
+ "relations": [
+  {
+   "source": "outcome floor",
+   "relation": "part_of",
+   "target": "release gate",
+   "quote": "A release gate conjoins outcome floor, guardrails, and baseline delta",
+   "verifier": "supported",
+   "verifier_reason": "Quote says release gate conjoins outcome floor with other components."
+  },
+  {
+   "source": "guardrails",
+   "relation": "part_of",
+   "target": "release gate",
+   "quote": "A release gate conjoins outcome floor, guardrails, and baseline delta",
+   "verifier": "supported",
+   "verifier_reason": "Quote says release gate conjoins guardrails with other components."
+  },
+  {
+   "source": "baseline delta",
+   "relation": "part_of",
+   "target": "release gate",
+   "quote": "A release gate conjoins outcome floor, guardrails, and baseline delta",
+   "verifier": "supported",
+   "verifier_reason": "Quote says release gate conjoins baseline delta with other components."
+  },
+  {
+   "source": "capability tasks",
+   "relation": "part_of",
+   "target": "regression suite",
+   "quote": "Low-pass capability tasks climb and graduate into the regression suite once they pass consistently",
+   "verifier": "supported",
+   "verifier_reason": "Quote says capability tasks graduate into the regression suite."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}
