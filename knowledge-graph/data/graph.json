@@ -31974,6 +31974,56 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause.md"
+    },
+    {
+      "id": "raw-openai-ai-sdk",
+      "type": "RawArticle",
+      "label": "OpenAI | AI SDK",
+      "title": "OpenAI | AI SDK",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+      "hash_sha256": "315adde75f3bad01",
+      "fetched_at": "2026-12-16T12:03:28Z",
+      "fetch_status": "ok",
+      "domain": "ai-sdk.dev",
+      "path": "raw/openai-ai-sdk.md",
+      "created_at": "2026-12-16T12:16:49Z"
+    },
+    {
+      "id": "notes-on-openai-ai-sdk",
+      "type": "SourceNote",
+      "label": "Notes on: OpenAI | AI SDK",
+      "title": "Notes on: OpenAI | AI SDK",
+      "raw": "openai-ai-sdk",
+      "url": "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+      "created_at": "2026-12-16T12:04:53Z",
+      "updated_at": "2026-12-16T12:04:53Z",
+      "path": "source-notes/notes-on-openai-ai-sdk.md"
+    },
+    {
+      "id": "allowedtools-keeps-the-cache-activetools-breaks-it",
+      "type": "EvergreenNote",
+      "label": "allowedTools keeps the cache, activeTools breaks it",
+      "title": "allowedTools keeps the cache, activeTools breaks it",
+      "slug": "allowedtools-keeps-the-cache-activetools-breaks-it",
+      "inputs": [
+        "notes-on-openai-ai-sdk",
+        "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery"
+      ],
+      "provenance_urls": [
+        "https://ai-sdk.dev/providers/ai-sdk-providers/openai",
+        "https://developers.openai.com/api/docs/guides/tools-tool-search",
+        "https://dev.meta.ai/docs/tool-search",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-16T12:13:03Z",
+      "updated_at": "2026-12-16T12:13:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/allowedtools-keeps-the-cache-activetools-breaks-it.md"
     }
   ],
   "edges": [
@@ -48437,6 +48487,20 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+      "target": "inference-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -50230,6 +50294,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-online-vs-offline-evaluation-for-llm-apps-honeyhive",
       "target": "raw-online-vs-offline-evaluation-for-llm-apps-honeyhive"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-openai-ai-sdk",
+      "target": "raw-openai-ai-sdk"
     },
     {
       "type": "SUMMARIZES",
@@ -52354,6 +52423,16 @@
       "target": "ai-delegation-atrophies-skill-ai-for-comprehension-preserves-it",
       "why": "Note A builds on Note B's skill-atrophy/comprehension claim by adding the METR experienced-engineer trial, perception gaps, and benchmark overstatement.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
+      "target": "notes-on-openai-ai-sdk"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
+      "target": "hosted-mode-for-known-inventories-client-executed-for-state-dependent-discovery"
     },
     {
       "type": "SYNTHESIZES",
@@ -59026,15 +59105,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
-      "target": "inference-cost",
+      "source": "notes-on-openai-ai-sdk",
+      "target": "tool-choice",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
-      "target": "multi-agent-systems",
+      "source": "notes-on-openai-ai-sdk",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-openai-ai-sdk",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
+      "target": "tool-choice",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "allowedtools-keeps-the-cache-activetools-breaks-it",
+      "target": "tool-search",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
