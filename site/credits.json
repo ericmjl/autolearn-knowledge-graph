@@ -2057,6 +2057,13 @@
   "publication": "The Testing Academy",
   "date": "2026-08-08"
  },
+ "llm-evals-course-lesson-7-interfaces-for-human-review": {
+  "title": "LLM Evals Course Lesson 7: Interfaces for Human Review",
+  "url": "https://thingsithinkithink.blog/posts/2025/01-23-llm-evals-lesson-7-interfaces-for-human-review/",
+  "authors": "David Gérouville-Farrell",
+  "publication": "Thingsithinkithink",
+  "date": "2025-01-23"
+ },
  "llm-evaluation-framework-trajectories-vs-outputs": {
   "title": "LLM Evaluation Framework: Trajectories vs. Outputs",
   "url": "https://www.langchain.com/articles/llm-evaluation-framework",
