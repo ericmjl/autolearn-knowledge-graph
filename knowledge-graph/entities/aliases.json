@@ -3259,7 +3259,8 @@
    "name": "pi",
    "type": "Metric",
    "aliases": [
-    "pi-agent"
+    "pi-agent",
+    "Pi Agent"
    ],
    "status": "auto"
   },
@@ -45678,6 +45679,66 @@
    "type": "Paper",
    "aliases": [],
    "status": "auto"
+  },
+  "spearman-rank-correlation": {
+   "name": "Spearman rank correlation",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "harness-rankings": {
+   "name": "Harness rankings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cost-gap": {
+   "name": "cost gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ranking-gap": {
+   "name": "ranking gap",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "composio-study": {
+   "name": "Composio study",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "composio-research": {
+   "name": "Composio Research",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "composio-connector-layer": {
+   "name": "Composio connector layer",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "native-connectors": {
+   "name": "native connectors",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "skill-based-planning": {
+   "name": "skill-based planning",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "no-planning-baseline": {
+   "name": "no-planning baseline",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -67983,6 +68044,46 @@
    "string": 0.792,
    "cosine": 0.753,
    "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Spearman rank correlation",
+   "b": "Spearman correlation",
+   "b_id": "spearman-correlation",
+   "string": 0.889,
+   "cosine": 0.927,
+   "note": "harness-rankings-do-not-transfer-across-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Harness rankings",
+   "b": "harness changes",
+   "b_id": "harness-changes",
+   "string": 0.759,
+   "cosine": 0.759,
+   "note": "harness-rankings-do-not-transfer-across-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "ranking gap",
+   "b": "ranking step",
+   "b_id": "ranking-step",
+   "string": 0.783,
+   "cosine": 0.81,
+   "note": "harness-rankings-do-not-transfer-across-models",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "no-planning baseline",
+   "b": "no-AI baseline",
+   "b_id": "no-ai-baseline",
+   "string": 0.824,
+   "cosine": 0.827,
+   "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

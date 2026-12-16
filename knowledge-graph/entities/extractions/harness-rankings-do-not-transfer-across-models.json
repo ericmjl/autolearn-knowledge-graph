@@ -1,0 +1,102 @@
+{
+ "note": "harness-rankings-do-not-transfer-across-models",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "71f490c2a3ce087a",
+ "extracted_at": "2026-12-16T16:24:20-05:00",
+ "seconds": 434.4,
+ "chunks": 2,
+ "chunk_errors": [],
+ "completion_tokens_all": 4746,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "Pi Agent",
+   "type": "Tool",
+   "quote": "Pi Agent placed joint second on DeepSeek V4 Pro and joint fifth on GPT-6 Astra"
+  },
+  {
+   "name": "DeepSeek V4 Pro",
+   "type": "Tool",
+   "quote": "Pi Agent placed joint second on DeepSeek V4 Pro and joint fifth on GPT-6 Astra"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "Pi Agent placed joint second on DeepSeek V4 Pro and joint fifth on GPT-6 Astra"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code placed fourth on success at $15.72 per task"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "OpenCode took the cheapest tokens, 450k per case against Claude Code's 1,547k"
+  },
+  {
+   "name": "SWE-bench Lite",
+   "type": "Dataset",
+   "quote": "Claude Code cost about 2.0x Pi on SWE-bench Lite while success rates barely moved"
+  },
+  {
+   "name": "Spearman rank correlation",
+   "type": "Metric",
+   "quote": "the Spearman rank correlation across the six shared harnesses was only 0.48"
+  },
+  {
+   "name": "Harness rankings",
+   "type": "Concept",
+   "quote": "Harness rankings do not transfer across models"
+  },
+  {
+   "name": "cost gap",
+   "type": "Concept",
+   "quote": "the hidden cost gap is joined by a ranking gap"
+  },
+  {
+   "name": "ranking gap",
+   "type": "Concept",
+   "quote": "the hidden cost gap is joined by a ranking gap"
+  },
+  {
+   "name": "Composio study",
+   "type": "Paper",
+   "quote": "In the Composio study, the hidden cost gap is joined by a ranking gap"
+  },
+  {
+   "name": "Composio Research",
+   "type": "Organization",
+   "quote": "Harness and connector choices across 1,800 agent trials | Composio Research"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Claude Code",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "quote": "Claude Code cost about 2.0x Pi on SWE-bench Lite while success rates barely moved",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Claude Code's cost and success rates on SWE-bench Lite."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "quote": "Claude Code placed fourth on success at $15.72 per task, 9.6x the next arm and 13.1x above the cheapest, while OpenCode took the cheapest tokens, 450k per case against Claude Code's 1,547k, a 3.4x spread",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Code and OpenCode against each other on cost/tokens."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": []
+}

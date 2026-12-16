@@ -1,0 +1,115 @@
+{
+ "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "d062e69becf20f3b",
+ "extracted_at": "2026-12-16T16:19:26-05:00",
+ "prompt_tokens": 1901,
+ "completion_tokens": 5927,
+ "reasoning_tokens": 5047,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 146.2,
+ "completion_tokens_all": 5927,
+ "entities": [
+  {
+   "name": "DeepSeek V4 Pro",
+   "type": "Tool",
+   "quote": "On DeepSeek V4 Pro (nine harnesses, 30 tasks, 270 trials), success ranged 30% to 60%"
+  },
+  {
+   "name": "GPT-6 Astra",
+   "type": "Tool",
+   "quote": "On GPT-6 Astra, Claude Code cost $15.72 per task"
+  },
+  {
+   "name": "Sonnet 4.5",
+   "type": "Tool",
+   "quote": "With Sonnet 4.5 and harness fixed, skill-based planning matched the no-planning baseline at 100% success"
+  },
+  {
+   "name": "Claude Code",
+   "type": "Tool",
+   "quote": "Claude Code cost $15.72 per task"
+  },
+  {
+   "name": "OpenCode",
+   "type": "Tool",
+   "quote": "OpenCode was the most token-efficient arm at 450k per case"
+  },
+  {
+   "name": "Composio connector layer",
+   "type": "Tool",
+   "quote": "the Composio connector layer averaged 99% completion against 86% for native connectors"
+  },
+  {
+   "name": "native connectors",
+   "type": "Tool",
+   "quote": "the Composio connector layer averaged 99% completion against 86% for native connectors"
+  },
+  {
+   "name": "skill-based planning",
+   "type": "Method",
+   "quote": "Skill-based planning cut tokens 33.4% at equal success."
+  },
+  {
+   "name": "no-planning baseline",
+   "type": "Concept",
+   "quote": "matched the no-planning baseline at 100% success"
+  }
+ ],
+ "relations": [
+  {
+   "source": "DeepSeek V4 Pro",
+   "relation": "contrasts_with",
+   "target": "GPT-6 Astra",
+   "quote": "Harness choice moved success by 30 points on one model (DeepSeek V4 Pro, 30% to 60%) and 7 points on another (GPT-6 Astra, 66% to 72%)",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly compares the two models' success changes under harness choice."
+  },
+  {
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "quote": "Claude Code cost $15.72 per task, 9.6x the next most expensive arm and 13.1x above the cheapest, while placing fourth on success with the most tokens per task (1,547k) and the most time (194s). OpenCode was the most token-efficient arm at 450k per case, a 3.4x spread.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets Claude Code and OpenCode against each other on cost, success, tokens, and time."
+  },
+  {
+   "source": "Composio connector layer",
+   "relation": "improves_on",
+   "target": "native connectors",
+   "quote": "the Composio connector layer averaged 99% completion against 86% for native connectors",
+   "verifier": "supported",
+   "verifier_reason": "Quote states Composio averaged 99% completion versus 86% for native connectors."
+  },
+  {
+   "source": "skill-based planning",
+   "relation": "improves_on",
+   "target": "no-planning baseline",
+   "quote": "With Sonnet 4.5 and harness fixed, skill-based planning matched the no-planning baseline at 100% success while using 33.4% fewer tokens",
+   "verifier": "supported",
+   "verifier_reason": "Quote says skill-based planning matched baseline success with 33.4% fewer tokens."
+  },
+  {
+   "source": "Sonnet 4.5",
+   "relation": "uses",
+   "target": "skill-based planning",
+   "quote": "With Sonnet 4.5 and harness fixed, skill-based planning matched the no-planning baseline at 100% success",
+   "verifier": "supported",
+   "verifier_reason": "Quote places skill-based planning under Sonnet 4.5 with harness fixed.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

@@ -8169,7 +8169,7 @@
   "type": "Concept",
   "quote": "Encrypted reasoning blocks are application data, and application-side controls decide where they travel.",
   "id": "application-side-controls",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
@@ -8196,7 +8196,7 @@
   "type": "Organization",
   "quote": "According to the Volanea source, the application-side checklist runs six steps",
   "id": "volanea",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
@@ -8205,7 +8205,7 @@
   "type": "Method",
   "quote": "According to the Volanea source, the application-side checklist runs six steps",
   "id": "application-side-checklist",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
@@ -8214,7 +8214,7 @@
   "type": "Concept",
   "quote": "provider patches address known behavior at a point in time while application-side handling of logs, telemetry, and tenant boundaries is left to builders",
   "id": "provider-patches",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
@@ -8223,7 +8223,7 @@
   "type": "Concept",
   "quote": "application-side handling of logs, telemetry, and tenant boundaries is left to builders",
   "id": "application-side-handling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
@@ -8232,7 +8232,7 @@
   "type": "Concept",
   "quote": "enforce strict tenant boundaries with ownership verification at every retrieval step",
   "id": "tenant-boundaries",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
@@ -8241,7 +8241,7 @@
   "type": "Concept",
   "quote": "enforce strict tenant boundaries with ownership verification at every retrieval step",
   "id": "ownership-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
@@ -8250,7 +8250,7 @@
   "type": "Concept",
   "quote": "Treat reasoning artifacts as credentials with a retention schedule, a telemetry exclusion list, and a tenant boundary check at every load",
   "id": "retention-schedule",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "application-side-controls-keep-replayable-reasoning-traces-from-escaping-their-data-path",
@@ -8259,7 +8259,7 @@
   "type": "Concept",
   "quote": "Treat reasoning artifacts as credentials with a retention schedule, a telemetry exclusion list, and a tenant boundary check at every load",
   "id": "reasoning-artifacts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "artifact-checks-catch-covert-sabotage-prevention-channels-keep-sabotage-rare",
@@ -22354,6 +22354,114 @@
   "quote": "because the harm concentrates at the compaction discontinuity",
   "id": "compaction-discontinuity",
   "how": "alias"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "Pi Agent",
+  "type": "Tool",
+  "quote": "Pi Agent placed joint second on DeepSeek V4 Pro and joint fifth on GPT-6 Astra",
+  "id": "pi",
+  "how": "alias"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "DeepSeek V4 Pro",
+  "type": "Tool",
+  "quote": "Pi Agent placed joint second on DeepSeek V4 Pro and joint fifth on GPT-6 Astra",
+  "id": "deepseek-v4-pro",
+  "how": "alias"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "GPT-6 Astra",
+  "type": "Tool",
+  "quote": "Pi Agent placed joint second on DeepSeek V4 Pro and joint fifth on GPT-6 Astra",
+  "id": "gpt-6-astra",
+  "how": "alias"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code placed fourth on success at $15.72 per task",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "OpenCode took the cheapest tokens, 450k per case against Claude Code's 1,547k",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "SWE-bench Lite",
+  "type": "Dataset",
+  "quote": "Claude Code cost about 2.0x Pi on SWE-bench Lite while success rates barely moved",
+  "id": "swe-bench-lite",
+  "how": "alias"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "Spearman rank correlation",
+  "type": "Metric",
+  "quote": "the Spearman rank correlation across the six shared harnesses was only 0.48",
+  "id": "spearman-rank-correlation",
+  "how": "new"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "Harness rankings",
+  "type": "Concept",
+  "quote": "Harness rankings do not transfer across models",
+  "id": "harness-rankings",
+  "how": "new"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "cost gap",
+  "type": "Concept",
+  "quote": "the hidden cost gap is joined by a ranking gap",
+  "id": "cost-gap",
+  "how": "new"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "ranking gap",
+  "type": "Concept",
+  "quote": "the hidden cost gap is joined by a ranking gap",
+  "id": "ranking-gap",
+  "how": "new"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "Composio study",
+  "type": "Paper",
+  "quote": "In the Composio study, the hidden cost gap is joined by a ranking gap",
+  "id": "composio-study",
+  "how": "new"
+ },
+ {
+  "note": "harness-rankings-do-not-transfer-across-models",
+  "kind": "evergreen",
+  "surface": "Composio Research",
+  "type": "Organization",
+  "quote": "Harness and connector choices across 1,800 agent trials | Composio Research",
+  "id": "composio-research",
+  "how": "new"
  },
  {
   "note": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
@@ -48264,7 +48372,7 @@
   "type": "Concept",
   "quote": "encrypted reasoning artifacts returned to API clients are sensitive credentials, not merely opaque blobs",
   "id": "encrypted-reasoning-artifacts",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
@@ -48273,7 +48381,7 @@
   "type": "Concept",
   "quote": "not merely opaque blobs",
   "id": "opaque-blobs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
@@ -48300,7 +48408,7 @@
   "type": "Method",
   "quote": "cryptographic binding to account/conversation/model/lineage",
   "id": "cryptographic-binding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
@@ -48309,7 +48417,7 @@
   "type": "Concept",
   "quote": "the provider-side mitigations (cryptographic binding",
   "id": "provider-side-mitigations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
@@ -48318,7 +48426,7 @@
   "type": "Method",
   "quote": "short expirations with nonces or predecessor hashes",
   "id": "short-expirations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
@@ -48327,7 +48435,7 @@
   "type": "Concept",
   "quote": "Cross-model portability is the core isolation concern.",
   "id": "cross-model-portability",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
@@ -48345,7 +48453,7 @@
   "type": "Concept",
   "quote": "Perplexity and stylistic similarity do not prove training-data theft.",
   "id": "training-data-theft",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea",
@@ -48363,7 +48471,7 @@
   "type": "Paper",
   "quote": "Notes on: Encrypted Reasoning Trace Security for API Teams | Volanea",
   "id": "encrypted-reasoning-trace-security-for-api-teams",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh",
@@ -52837,6 +52945,87 @@
   "quote": "Pi provides just four tools (read, write, edit, bash) and reaches the Pareto frontier on both benchmarks",
   "id": "pareto-frontier",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "DeepSeek V4 Pro",
+  "type": "Tool",
+  "quote": "On DeepSeek V4 Pro (nine harnesses, 30 tasks, 270 trials), success ranged 30% to 60%",
+  "id": "deepseek-v4-pro",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "GPT-6 Astra",
+  "type": "Tool",
+  "quote": "On GPT-6 Astra, Claude Code cost $15.72 per task",
+  "id": "gpt-6-astra",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "Sonnet 4.5",
+  "type": "Tool",
+  "quote": "With Sonnet 4.5 and harness fixed, skill-based planning matched the no-planning baseline at 100% success",
+  "id": "claude-sonnet-4.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "Claude Code",
+  "type": "Tool",
+  "quote": "Claude Code cost $15.72 per task",
+  "id": "claude-code",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "OpenCode",
+  "type": "Tool",
+  "quote": "OpenCode was the most token-efficient arm at 450k per case",
+  "id": "opencode",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "Composio connector layer",
+  "type": "Tool",
+  "quote": "the Composio connector layer averaged 99% completion against 86% for native connectors",
+  "id": "composio-connector-layer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "native connectors",
+  "type": "Tool",
+  "quote": "the Composio connector layer averaged 99% completion against 86% for native connectors",
+  "id": "native-connectors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "skill-based planning",
+  "type": "Method",
+  "quote": "Skill-based planning cut tokens 33.4% at equal success.",
+  "id": "skill-based-planning",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research",
+  "kind": "source-note",
+  "surface": "no-planning baseline",
+  "type": "Concept",
+  "quote": "matched the no-planning baseline at 100% success",
+  "id": "no-planning-baseline",
+  "how": "new"
  },
  {
   "note": "notes-on-harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows",

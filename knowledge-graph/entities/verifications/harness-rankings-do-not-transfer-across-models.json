@@ -1,0 +1,30 @@
+{
+ "note": "harness-rankings-do-not-transfer-across-models",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 943,
+ "completion_tokens": 365,
+ "reasoning_tokens": 270,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 6.4,
+ "completion_tokens_all": 365,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Claude Code",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Lite",
+   "verdict": "supported",
+   "reason": "Quote reports Claude Code's cost and success rates on SWE-bench Lite."
+  },
+  {
+   "id": 1,
+   "source": "Claude Code",
+   "relation": "contrasts_with",
+   "target": "OpenCode",
+   "verdict": "supported",
+   "reason": "Quote sets Claude Code and OpenCode against each other on cost/tokens."
+  }
+ ]
+}
