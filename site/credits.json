@@ -1217,6 +1217,13 @@
   "publication": "Madhav Rao",
   "date": "2026-01-01"
  },
+ "drift-detection-patterns-for-production-agents-latentmesh": {
+  "title": "Drift Detection Patterns for Production Agents | LatentMesh",
+  "url": "https://latentmesh.ai/blog/drift-detection-patterns-for-production-agents/",
+  "authors": "Karthik Mahalingam",
+  "publication": "LatentMesh",
+  "date": "2026-04-05"
+ },
  "ears-explanatory-abstention-for-reliable-sub-agent-modeling-in-large-scale-multi-agent": {
   "title": "EARS: Explanatory Abstention for Reliable Sub-Agent Modeling in Large-Scale Multi-Agent Systems",
   "url": "https://arxiv.org/html/2606.18668",
