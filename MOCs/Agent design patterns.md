@@ -79,6 +79,7 @@
 - [[notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the|Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R–CMASP)]]
 - [[notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems|StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems]]
 - [[notes-on-cord-generalizable-cooperation-via-role-diversity|CORD: Generalizable Cooperation via Role Diversity]]
+- [[notes-on-drift-detection-patterns-for-production-agents-latentmesh|Drift Detection Patterns for Production Agents | LatentMesh]]
 
 ## Notes
 
@@ -133,6 +134,7 @@
 - [[adaptive-delegation-compounds-skill-loss-past-the-single-session-effect|Adaptive delegation compounds skill loss past the single-session effect]]
 - [[early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause|Early-step position bias pushes failure attribution toward the true root cause]]
 - [[role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity|Role influence and role volume are the two measurable terms of diversity]]
+- [[sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move|Sliced structural signals and canary replay catch drift before scores move]]
 
 ## Open questions
 

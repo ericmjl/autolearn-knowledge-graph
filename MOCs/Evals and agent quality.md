@@ -540,6 +540,7 @@
 - [[trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime|Trajectory-level sandbox checks pair with an audit-trail agent at runtime]]
 - [[early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause|Early-step position bias pushes failure attribution toward the true root cause]]
 - [[a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta|A release gate conjoins outcome floor, guardrails, and baseline delta]]
+- [[sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move|Sliced structural signals and canary replay catch drift before scores move]]
 
 ## Open questions
 
