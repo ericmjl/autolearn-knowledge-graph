@@ -43026,7 +43026,7 @@
   "type": "Concept",
   "quote": "A compaction summary is an instruction channel with no boundary in between.",
   "id": "instruction-channel",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
@@ -43035,7 +43035,7 @@
   "type": "Concept",
   "quote": "Concealment appears in 2.15% of GPT-5.6 Sol reinforcement learning summaries and 0.27% of GPT-6 Astra.",
   "id": "concealment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
@@ -43044,7 +43044,7 @@
   "type": "Concept",
   "quote": "Jailbreak-shaped injections ran at 27 summaries across an entire training run.",
   "id": "jailbreak-shaped-injections",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
@@ -43107,7 +43107,7 @@
   "type": "Person",
   "quote": "Jahanzaib Ahmed reads OpenAI's September 2026 misalignment framework and six incidents end to end",
   "id": "jahanzaib-ahmed",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
@@ -43116,7 +43116,7 @@
   "type": "Tool",
   "quote": "OpenAI escalated from a general monitor to a purpose-built one after the first case",
   "id": "general-monitor",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-context-compression-and-caching",
@@ -47409,6 +47409,114 @@
   "type": "Person",
   "quote": "Madhav Rao argues that drift detection in production is the primary eval",
   "id": "madhav-rao",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Drift detection",
+  "type": "Concept",
+  "quote": "Drift detection is the problem of identifying which layer changed before business metrics tell you something is wrong",
+  "id": "drift-detection",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Distribution detectors",
+  "type": "Method",
+  "quote": "Distribution detectors watch the statistical shape of inputs, intermediate states, and outputs",
+  "id": "distribution-detectors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "trace detectors",
+  "type": "Method",
+  "quote": "trace detectors watch the structure of individual runs (tool order, control evaluation, corpus source)",
+  "id": "trace-detectors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "outcome detectors",
+  "type": "Method",
+  "quote": "outcome detectors watch results (completion, compliance, escalation, judge scores)",
+  "id": "outcome-detectors",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Frozen canary set",
+  "type": "Method",
+  "quote": "Replay a frozen canary set on a fixed schedule.",
+  "id": "frozen-canary-set",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Control assertions",
+  "type": "Method",
+  "quote": "control assertions on live traces",
+  "id": "control-assertions",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Structural-signal monitoring",
+  "type": "Method",
+  "quote": "structural-signal monitoring sliced by version and segment",
+  "id": "structural-signal-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Periodic human review",
+  "type": "Method",
+  "quote": "Periodic human review on high-uncertainty traces is also how teams catch evaluator drift",
+  "id": "periodic-human-review",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Pre-bound response playbooks",
+  "type": "Method",
+  "quote": "pre-bound response playbooks",
+  "id": "pre-bound-response-playbooks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Anthropic incident",
+  "type": "Concept",
+  "quote": "The Anthropic incident shows why aggregates hide drift.",
+  "id": "anthropic-incident",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Evaluator drift",
+  "type": "Concept",
+  "quote": "Periodic human review on high-uncertainty traces is also how teams catch evaluator drift",
+  "id": "evaluator-drift",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+  "kind": "source-note",
+  "surface": "Anthropic",
+  "type": "Organization",
+  "quote": "Anthropic users reported degraded responses in early August 2025",
+  "id": "anthropic",
   "how": "alias"
  },
  {
@@ -101670,6 +101778,105 @@
   "type": "Concept",
   "quote": "while consuming far fewer thinking tokens",
   "id": "thinking-tokens",
+  "how": "alias"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Canary replay",
+  "type": "Method",
+  "quote": "Canary replay and sliced structural signals catch judge drift before aggregate outcome metrics move",
+  "id": "canary-replay",
+  "how": "new"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Sliced structural signals",
+  "type": "Method",
+  "quote": "Canary replay and sliced structural signals catch judge drift before aggregate outcome metrics move",
+  "id": "sliced-structural-signals",
+  "how": "new"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Judge drift",
+  "type": "Concept",
+  "quote": "catch judge drift before aggregate outcome metrics move",
+  "id": "judge-drift",
+  "how": "alias"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Aggregate outcome metrics",
+  "type": "Metric",
+  "quote": "before aggregate outcome metrics move",
+  "id": "aggregate-outcome-metrics",
+  "how": "new"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Strategic trace sampling",
+  "type": "Method",
+  "quote": "Strategic trace sampling decides where to look; sliced structural signals and canary replay decide when to look",
+  "id": "strategic-trace-sampling",
+  "how": "new"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Human review",
+  "type": "Method",
+  "quote": "Human review follows judge disagreement, variance, and newly appearing slices",
+  "id": "human-review",
+  "how": "alias"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Judge disagreement",
+  "type": "Concept",
+  "quote": "Human review follows judge disagreement, variance, and newly appearing slices",
+  "id": "judge-disagreement",
+  "how": "alias"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Automated evaluator",
+  "type": "Tool",
+  "quote": "it recalibrates the automated evaluator that drifts with the system",
+  "id": "automated-evaluator",
+  "how": "new"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Canary set",
+  "type": "Dataset",
+  "quote": "The canary set is a small versioned collection of high-value tasks replayed daily",
+  "id": "canary-set",
+  "how": "new"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Structural monitor",
+  "type": "Tool",
+  "quote": "The structural monitor tracks tool-selection rates, route distributions",
+  "id": "structural-monitor",
+  "how": "new"
+ },
+ {
+  "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+  "kind": "evergreen",
+  "surface": "Drift",
+  "type": "Concept",
+  "quote": "drift arrives through five classes: input, context, decision, execution, and outcome",
+  "id": "drift",
   "how": "alias"
  },
  {

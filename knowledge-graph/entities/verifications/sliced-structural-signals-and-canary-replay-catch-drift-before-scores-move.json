@@ -1,0 +1,38 @@
+{
+ "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 969,
+ "completion_tokens": 403,
+ "reasoning_tokens": 275,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.5,
+ "completion_tokens_all": 403,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Canary replay",
+   "relation": "improves_on",
+   "target": "Aggregate outcome metrics",
+   "verdict": "supported",
+   "reason": "Quote says Canary replay catches drift before aggregate outcome metrics move."
+  },
+  {
+   "id": 1,
+   "source": "Sliced structural signals",
+   "relation": "improves_on",
+   "target": "Aggregate outcome metrics",
+   "verdict": "supported",
+   "reason": "Quote says sliced structural signals catch drift before aggregate outcome metrics move."
+  },
+  {
+   "id": 2,
+   "source": "Human review",
+   "relation": "depends_on",
+   "target": "Judge disagreement",
+   "verdict": "supported",
+   "reason": "Quote says human review follows judge disagreement, variance, and new slices."
+  }
+ ]
+}

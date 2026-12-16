@@ -1,0 +1,30 @@
+{
+ "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 897,
+ "completion_tokens": 455,
+ "reasoning_tokens": 356,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.0,
+ "completion_tokens_all": 455,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Distribution detectors",
+   "relation": "contrasts_with",
+   "target": "trace detectors",
+   "verdict": "supported",
+   "reason": "Quote sets the two detector types against each other via contrasting watch targets."
+  },
+  {
+   "id": 1,
+   "source": "Periodic human review",
+   "relation": "uses",
+   "target": "Evaluator drift",
+   "verdict": "co_mention",
+   "reason": "Review is used to catch evaluator drift; drift is the phenomenon detected, not a tool used."
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "00fb03f18a0bcae1",
+ "extracted_at": "2026-12-16T12:17:23-05:00",
+ "prompt_tokens": 1455,
+ "completion_tokens": 4411,
+ "reasoning_tokens": 3698,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 211.2,
+ "completion_tokens_all": 4411,
+ "entities": [
+  {
+   "name": "Canary replay",
+   "type": "Method",
+   "quote": "Canary replay and sliced structural signals catch judge drift before aggregate outcome metrics move"
+  },
+  {
+   "name": "Sliced structural signals",
+   "type": "Method",
+   "quote": "Canary replay and sliced structural signals catch judge drift before aggregate outcome metrics move"
+  },
+  {
+   "name": "Judge drift",
+   "type": "Concept",
+   "quote": "catch judge drift before aggregate outcome metrics move"
+  },
+  {
+   "name": "Aggregate outcome metrics",
+   "type": "Metric",
+   "quote": "before aggregate outcome metrics move"
+  },
+  {
+   "name": "Strategic trace sampling",
+   "type": "Method",
+   "quote": "Strategic trace sampling decides where to look; sliced structural signals and canary replay decide when to look"
+  },
+  {
+   "name": "Human review",
+   "type": "Method",
+   "quote": "Human review follows judge disagreement, variance, and newly appearing slices"
+  },
+  {
+   "name": "Judge disagreement",
+   "type": "Concept",
+   "quote": "Human review follows judge disagreement, variance, and newly appearing slices"
+  },
+  {
+   "name": "Automated evaluator",
+   "type": "Tool",
+   "quote": "it recalibrates the automated evaluator that drifts with the system"
+  },
+  {
+   "name": "Canary set",
+   "type": "Dataset",
+   "quote": "The canary set is a small versioned collection of high-value tasks replayed daily"
+  },
+  {
+   "name": "Structural monitor",
+   "type": "Tool",
+   "quote": "The structural monitor tracks tool-selection rates, route distributions"
+  },
+  {
+   "name": "Drift",
+   "type": "Concept",
+   "quote": "drift arrives through five classes: input, context, decision, execution, and outcome"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Canary replay",
+   "relation": "improves_on",
+   "target": "Aggregate outcome metrics",
+   "quote": "Canary replay and sliced structural signals catch judge drift before aggregate outcome metrics move, because both watch the path, not the final score.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Canary replay catches drift before aggregate outcome metrics move."
+  },
+  {
+   "source": "Sliced structural signals",
+   "relation": "improves_on",
+   "target": "Aggregate outcome metrics",
+   "quote": "Canary replay and sliced structural signals catch judge drift before aggregate outcome metrics move, because both watch the path, not the final score.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says sliced structural signals catch drift before aggregate outcome metrics move."
+  },
+  {
+   "source": "Human review",
+   "relation": "depends_on",
+   "target": "Judge disagreement",
+   "quote": "Human review follows judge disagreement, variance, and newly appearing slices, not random sampling everywhere, and it recalibrates the automated evaluator that drifts with the system.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says human review follows judge disagreement, variance, and new slices."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

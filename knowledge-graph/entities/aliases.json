@@ -45302,6 +45302,102 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "distribution-detectors": {
+   "name": "Distribution detectors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trace-detectors": {
+   "name": "trace detectors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "outcome-detectors": {
+   "name": "outcome detectors",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "control-assertions": {
+   "name": "Control assertions",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-signal-monitoring": {
+   "name": "Structural-signal monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "periodic-human-review": {
+   "name": "Periodic human review",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-bound-response-playbooks": {
+   "name": "Pre-bound response playbooks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "anthropic-incident": {
+   "name": "Anthropic incident",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "evaluator-drift": {
+   "name": "Evaluator drift",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-replay": {
+   "name": "Canary replay",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sliced-structural-signals": {
+   "name": "Sliced structural signals",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "aggregate-outcome-metrics": {
+   "name": "Aggregate outcome metrics",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "strategic-trace-sampling": {
+   "name": "Strategic trace sampling",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "automated-evaluator": {
+   "name": "Automated evaluator",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "canary-set": {
+   "name": "Canary set",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "structural-monitor": {
+   "name": "Structural monitor",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -67327,6 +67423,86 @@
    "string": 0.757,
    "cosine": 0.733,
    "note": "notes-on-context-compaction-the-agent-channel-nobody-guards",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Distribution detectors",
+   "b": "Distribution match",
+   "b_id": "distribution-match",
+   "string": 0.769,
+   "cosine": 0.789,
+   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "trace detectors",
+   "b": "Trace Records",
+   "b_id": "trace-records",
+   "string": 0.769,
+   "cosine": 0.846,
+   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "outcome detectors",
+   "b": "trace detectors",
+   "b_id": "trace-detectors",
+   "string": 0.8,
+   "cosine": 0.795,
+   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Periodic human review",
+   "b": "human review",
+   "b_id": "human-review",
+   "string": 0.727,
+   "cosine": 0.899,
+   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Pre-bound response playbooks",
+   "b": "drift response playbook",
+   "b_id": "drift-response-playbook",
+   "string": 0.76,
+   "cosine": 0.797,
+   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Evaluator drift",
+   "b": "evaluation drift",
+   "b_id": "evaluation-drift",
+   "string": 0.903,
+   "cosine": 0.88,
+   "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Strategic trace sampling",
+   "b": "Strategic sampling",
+   "b_id": "strategic-sampling",
+   "string": 0.857,
+   "cosine": 0.908,
+   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Structural monitor",
+   "b": "structural lint",
+   "b_id": "structural-lint",
+   "string": 0.788,
+   "cosine": 0.705,
+   "note": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

@@ -1,0 +1,105 @@
+{
+ "note": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "0fb9e11e4ca42bc2",
+ "extracted_at": "2026-12-16T12:22:25-05:00",
+ "prompt_tokens": 1843,
+ "completion_tokens": 7844,
+ "reasoning_tokens": 7183,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 511.1,
+ "completion_tokens_all": 19844,
+ "entities": [
+  {
+   "name": "Drift detection",
+   "type": "Concept",
+   "quote": "Drift detection is the problem of identifying which layer changed before business metrics tell you something is wrong"
+  },
+  {
+   "name": "Distribution detectors",
+   "type": "Method",
+   "quote": "Distribution detectors watch the statistical shape of inputs, intermediate states, and outputs"
+  },
+  {
+   "name": "trace detectors",
+   "type": "Method",
+   "quote": "trace detectors watch the structure of individual runs (tool order, control evaluation, corpus source)"
+  },
+  {
+   "name": "outcome detectors",
+   "type": "Method",
+   "quote": "outcome detectors watch results (completion, compliance, escalation, judge scores)"
+  },
+  {
+   "name": "Frozen canary set",
+   "type": "Method",
+   "quote": "Replay a frozen canary set on a fixed schedule."
+  },
+  {
+   "name": "Control assertions",
+   "type": "Method",
+   "quote": "control assertions on live traces"
+  },
+  {
+   "name": "Structural-signal monitoring",
+   "type": "Method",
+   "quote": "structural-signal monitoring sliced by version and segment"
+  },
+  {
+   "name": "Periodic human review",
+   "type": "Method",
+   "quote": "Periodic human review on high-uncertainty traces is also how teams catch evaluator drift"
+  },
+  {
+   "name": "Pre-bound response playbooks",
+   "type": "Method",
+   "quote": "pre-bound response playbooks"
+  },
+  {
+   "name": "Anthropic incident",
+   "type": "Concept",
+   "quote": "The Anthropic incident shows why aggregates hide drift."
+  },
+  {
+   "name": "Evaluator drift",
+   "type": "Concept",
+   "quote": "Periodic human review on high-uncertainty traces is also how teams catch evaluator drift"
+  },
+  {
+   "name": "Anthropic",
+   "type": "Organization",
+   "quote": "Anthropic users reported degraded responses in early August 2025"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Distribution detectors",
+   "relation": "contrasts_with",
+   "target": "trace detectors",
+   "quote": "Distribution detectors watch the statistical shape of inputs, intermediate states, and outputs; trace detectors watch the structure of individual runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets the two detector types against each other via contrasting watch targets."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 2
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Periodic human review",
+   "relation": "uses",
+   "target": "Evaluator drift",
+   "quote": "Periodic human review on high-uncertainty traces is also how teams catch evaluator drift",
+   "verifier": "co_mention",
+   "verifier_reason": "Review is used to catch evaluator drift; drift is the phenomenon detected, not a tool used."
+  }
+ ]
+}
