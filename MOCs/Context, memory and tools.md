@@ -60,6 +60,7 @@
 - [[notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full|Context Compaction Showdown: How Codex CLI, Claude Code, and 5 Other Agents Handle Full Context Windows]]
 - [[notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper|Prompt caching: how Viktor runs threads 80% cheaper]]
 - [[notes-on-microvm-snapshotting-warm-starts-no-warm-pool|microVM Snapshotting: Warm Starts, No Warm Pool]]
+- [[notes-on-context-compression-and-caching|Context Compression and Caching]]
 
 ## Notes
 
@@ -109,6 +110,7 @@
 - [[a-compaction-trigger-needs-its-measurement-anchored-to-the-conversation-that-produced-it|A compaction trigger needs its measurement anchored to the conversation that produced it]]
 - [[compact-when-the-cache-is-about-to-die-never-while-it-is-hot|Compact when the cache is about to die, never while it is hot]]
 - [[snapshot-restore-buys-warm-pool-speed-without-the-idle-tax|Snapshot-restore buys warm-pool speed without the idle tax]]
+- [[per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session|Per-model compaction thresholds and a prepared summary pass keep a cache-hot session inside its window]]
 
 ## Open questions
 

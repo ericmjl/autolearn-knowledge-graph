@@ -31383,6 +31383,57 @@
       "created_at": "2026-12-16T01:03:53Z",
       "updated_at": "2026-12-16T01:03:53Z",
       "path": "source-notes/notes-on-training-a-misaligned-reward-seeker.md"
+    },
+    {
+      "id": "raw-context-compression-and-caching",
+      "type": "RawArticle",
+      "label": "Context Compression and Caching",
+      "title": "Context Compression and Caching",
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching",
+      "hash_sha256": "4db9fdaea703db3d",
+      "fetched_at": "2026-12-16T02:01:59Z",
+      "fetch_status": "ok",
+      "domain": "hermes-agent.nousresearch.com",
+      "path": "raw/context-compression-and-caching.md",
+      "created_at": "2026-12-16T02:12:45Z"
+    },
+    {
+      "id": "notes-on-context-compression-and-caching",
+      "type": "SourceNote",
+      "label": "Notes on: Context Compression and Caching",
+      "title": "Notes on: Context Compression and Caching",
+      "raw": "context-compression-and-caching",
+      "url": "https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching",
+      "created_at": "2026-12-16T02:03:09Z",
+      "updated_at": "2026-12-16T02:03:09Z",
+      "path": "source-notes/notes-on-context-compression-and-caching.md"
+    },
+    {
+      "id": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+      "type": "EvergreenNote",
+      "label": "Per-model compaction thresholds and a prepared summary pass keep a cache-hot session inside its window",
+      "title": "Per-model compaction thresholds and a prepared summary pass keep a cache-hot session inside its window",
+      "slug": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+      "inputs": [
+        "notes-on-context-compression-and-caching",
+        "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger",
+        "compact-when-the-cache-is-about-to-die-never-while-it-is-hot"
+      ],
+      "provenance_urls": [
+        "https://hermes-agent.nousresearch.com/docs/developer-guide/context-compression-and-caching",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://viktor.com/blog/how-we-built-viktor-around-prompt-caching"
+      ],
+      "created_at": "2026-12-16T02:08:54Z",
+      "updated_at": "2026-12-16T02:08:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session.md"
     }
   ],
   "edges": [
@@ -47307,6 +47358,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-training-a-misaligned-reward-seeker",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -47965,6 +48023,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full",
       "target": "raw-context-compaction-showdown-how-codex-cli-claude-code-and-5-other-agents-handle-full"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "raw-context-compression-and-caching"
     },
     {
       "type": "SUMMARIZES",
@@ -55003,6 +55066,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+      "target": "notes-on-context-compression-and-caching"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+      "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+      "target": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "per-query-gating-spends-the-reranker-only-where-it-earns-coverage",
       "target": "notes-on-per-query-gating-of-llm-rerankers-for-multi-hop-retrieval"
     },
@@ -57736,8 +57814,36 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-training-a-misaligned-reward-seeker",
-      "target": "claude-code",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+      "target": "context-window",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
