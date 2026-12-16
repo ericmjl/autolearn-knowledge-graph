@@ -1,0 +1,46 @@
+{
+ "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 990,
+ "completion_tokens": 878,
+ "reasoning_tokens": 713,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 31.9,
+ "completion_tokens_all": 878,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "retrieval-eval",
+   "relation": "uses",
+   "target": "sha256",
+   "verdict": "supported",
+   "reason": "Quote says chunks carry identity derived from sha256 of content fields."
+  },
+  {
+   "id": 1,
+   "source": "Drift",
+   "relation": "uses",
+   "target": "CI",
+   "verdict": "supported",
+   "reason": "Quote states Drift runs in CI before scoring."
+  },
+  {
+   "id": 2,
+   "source": "Drift",
+   "relation": "measured_by",
+   "target": "failure ratio",
+   "verdict": "supported",
+   "reason": "Failure ratio above 0.1 triggers Drift error/decay exit."
+  },
+  {
+   "id": 3,
+   "source": "golden set",
+   "relation": "measured_by",
+   "target": "failure ratio",
+   "verdict": "supported",
+   "reason": "Failure ratio above 0.1 is what flags the golden set as decayed."
+  }
+ ]
+}

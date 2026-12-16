@@ -12771,6 +12771,78 @@
   "how": "alias"
  },
  {
+  "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+  "kind": "evergreen",
+  "surface": "golden set",
+  "type": "Concept",
+  "quote": "A re-chunk silently invalidates a golden set",
+  "id": "golden-set",
+  "how": "alias"
+ },
+ {
+  "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+  "kind": "evergreen",
+  "surface": "content-anchored label",
+  "type": "Concept",
+  "quote": "The content-anchored label closes exactly that gap",
+  "id": "content-anchored-label",
+  "how": "new"
+ },
+ {
+  "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+  "kind": "evergreen",
+  "surface": "retrieval-eval",
+  "type": "Tool",
+  "quote": "According to the retrieval-eval source",
+  "id": "retrieval-eval",
+  "how": "new"
+ },
+ {
+  "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+  "kind": "evergreen",
+  "surface": "Drift",
+  "type": "Tool",
+  "quote": "Drift exits non-zero on decay and runs in CI before scoring",
+  "id": "drift",
+  "how": "alias"
+ },
+ {
+  "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+  "kind": "evergreen",
+  "surface": "sha256",
+  "type": "Method",
+  "quote": "(sha256 of the document URI, revision, ordinal, normalized text, and chunker fingerprint)",
+  "id": "sha256",
+  "how": "new"
+ },
+ {
+  "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+  "kind": "evergreen",
+  "surface": "failure ratio",
+  "type": "Metric",
+  "quote": "a failure ratio above 0.1 raises an error",
+  "id": "failure-ratio",
+  "how": "new"
+ },
+ {
+  "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+  "kind": "evergreen",
+  "surface": "CI",
+  "type": "Tool",
+  "quote": "runs in CI before scoring",
+  "id": "ci",
+  "how": "alias"
+ },
+ {
+  "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+  "kind": "evergreen",
+  "surface": "worst-stratum recall",
+  "type": "Metric",
+  "quote": "gate on worst-stratum recall",
+  "id": "worst-stratum-recall",
+  "how": "new"
+ },
+ {
   "note": "content-level-overlap-not-substring-matching-certifies-a-rewritten-benchmark-prompt",
   "kind": "evergreen",
   "surface": "Content-level overlap",
@@ -49635,6 +49707,114 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "retrieval-eval",
+  "type": "Tool",
+  "quote": "retrieval-eval is a standalone, dependency-free evaluation library and CLI",
+  "id": "retrieval-eval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "RAG test suite",
+  "type": "Concept",
+  "quote": "Every re-chunk quietly invalidates part of your RAG test suite",
+  "id": "rag-test-suite",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "chunk_id",
+  "type": "Concept",
+  "quote": "chunk_id = c1: + sha256(doc_uri, doc_revision, ordinal, normalize(text), chunker_fingerprint)[0..16]",
+  "id": "chunk_id",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "drift command",
+  "type": "Method",
+  "quote": "The drift command classifies every label VALID, RE_ANCHORABLE, MERGED, SPLIT or ORPHANED",
+  "id": "drift-command",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "TREC qrels",
+  "type": "Concept",
+  "quote": "The judgment format is a strict superset of TREC qrels",
+  "id": "trec-qrels",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "judgment format",
+  "type": "Concept",
+  "quote": "The judgment format is a strict superset of TREC qrels",
+  "id": "judgment-format",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "worst-stratum gating",
+  "type": "Concept",
+  "quote": "refuses averages hiding broken strata (worst-stratum gating)",
+  "id": "worst-stratum-gating",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "averages",
+  "type": "Concept",
+  "quote": "refuses averages hiding broken strata (worst-stratum gating)",
+  "id": "average",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "trec_eval",
+  "type": "Tool",
+  "quote": "Conversion to and from qrels works with trec_eval, ir_measures, pytrec_eval, BEIR and ir_datasets",
+  "id": "trec_eval",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "precision@k",
+  "type": "Metric",
+  "quote": "precision@k, recall@k, ndcg@k, mrr@k, map@k and hit_rate@k run with no model call",
+  "id": "precision-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "sha256",
+  "type": "Method",
+  "quote": "chunk_id = c1: + sha256(doc_uri, doc_revision, ordinal, normalize(text), chunker_fingerprint)[0..16]",
+  "id": "sha256",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+  "kind": "source-note",
+  "surface": "--fix",
+  "type": "Method",
+  "quote": "--fix re-anchors the two recoverable classes in place",
+  "id": "fix",
+  "how": "new"
+ },
+ {
   "note": "notes-on-github-bradduy-wiki-knowledge-compiler-wiki-knowledge-compiler-turn-your-documents-into-a",
   "kind": "source-note",
   "surface": "wiki-knowledge-compiler",
@@ -60864,7 +61044,7 @@
   "type": "Method",
   "quote": "Custom interfaces give roughly 10x review throughput over spreadsheets.",
   "id": "custom-interfaces",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60873,7 +61053,7 @@
   "type": "Tool",
   "quote": "Custom interfaces give roughly 10x review throughput over spreadsheets.",
   "id": "spreadsheets",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60882,7 +61062,7 @@
   "type": "Method",
   "quote": "Strategic sampling blends random, uncertainty, and failure-driven queues.",
   "id": "strategic-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60891,7 +61071,7 @@
   "type": "Method",
   "quote": "Uncertainty sampling surfaces edge cases automatically.",
   "id": "sampling-uncertainty",
-  "how": "auto-merge string=1.00 cos=0.96"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60900,7 +61080,7 @@
   "type": "Method",
   "quote": "Batch-labeling similar traces comes after pattern understanding.",
   "id": "batch-labeling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60909,7 +61089,7 @@
   "type": "Concept",
   "quote": "Batch-labeling similar traces comes after pattern understanding.",
   "id": "pattern-understanding",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60918,7 +61098,7 @@
   "type": "Method",
   "quote": "Context ribbons carry pipeline version, user segment, and previous judge verdicts.",
   "id": "context-ribbons",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60927,7 +61107,7 @@
   "type": "Concept",
   "quote": "Context ribbons carry pipeline version, user segment, and previous judge verdicts.",
   "id": "pipeline-version",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60936,7 +61116,7 @@
   "type": "Method",
   "quote": "LLM-as-judge assistance is judicious and human-verified.",
   "id": "llm-as-judge-assistance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60945,7 +61125,7 @@
   "type": "Concept",
   "quote": "Human review bandwidth is limited to about 100 traces per week.",
   "id": "human-review-bandwidth",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evals-course-lesson-7-interfaces-for-human-review",
@@ -60954,7 +61134,7 @@
   "type": "Metric",
   "quote": "Human review bandwidth is limited to about 100 traces per week.",
   "id": "traces-per-week",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-llm-evaluation-framework-trajectories-vs-outputs",
@@ -101310,7 +101490,7 @@
   "type": "Method",
   "quote": "random sampling keeps the review honest about the average",
   "id": "random-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
@@ -101328,7 +101508,7 @@
   "type": "Method",
   "quote": "failure-driven sampling puts high-severity items at the front of the queue",
   "id": "failure-driven-sampling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
@@ -101337,7 +101517,7 @@
   "type": "Concept",
   "quote": "Human review of judged traces works when a blended queue spends a small weekly budget",
   "id": "blended-queue",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
@@ -101364,7 +101544,7 @@
   "type": "Concept",
   "quote": "field-verify every human-reviewed case before accepting the automated judge",
   "id": "human-reviewed-case",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
@@ -101373,7 +101553,7 @@
   "type": "Concept",
   "quote": "hold the weekly budget at about 100 traces",
   "id": "weekly-budget",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",

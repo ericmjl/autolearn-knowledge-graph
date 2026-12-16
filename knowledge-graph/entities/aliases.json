@@ -39300,7 +39300,9 @@
   "average": {
    "name": "Average",
    "type": "Method",
-   "aliases": [],
+   "aliases": [
+    "averages"
+   ],
    "status": "auto"
   },
   "noisy-sample": {
@@ -44616,6 +44618,84 @@
   "weekly-budget": {
    "name": "weekly budget",
    "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "content-anchored-label": {
+   "name": "content-anchored label",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "retrieval-eval": {
+   "name": "retrieval-eval",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sha256": {
+   "name": "sha256",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "failure-ratio": {
+   "name": "failure ratio",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "worst-stratum-recall": {
+   "name": "worst-stratum recall",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rag-test-suite": {
+   "name": "RAG test suite",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "chunk_id": {
+   "name": "chunk_id",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "drift-command": {
+   "name": "drift command",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trec-qrels": {
+   "name": "TREC qrels",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judgment-format": {
+   "name": "judgment format",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "worst-stratum-gating": {
+   "name": "worst-stratum gating",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "trec_eval": {
+   "name": "trec_eval",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fix": {
+   "name": "--fix",
+   "type": "Method",
    "aliases": [],
    "status": "auto"
   }
@@ -66283,6 +66363,56 @@
    "string": 0.788,
    "cosine": 0.832,
    "note": "strategic-sampling-blends-random-uncertainty-and-failure-queues",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sha256",
+   "b": "SHA-256",
+   "b_id": "sha-256",
+   "string": 0.923,
+   "cosine": 0.822,
+   "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "failure ratio",
+   "b": "failure rates",
+   "b_id": "failure-rates",
+   "string": 0.88,
+   "cosine": 0.844,
+   "note": "content-anchored-labels-keep-a-golden-set-true-across-re-chunks",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RAG test suite",
+   "b": "LLM test suite",
+   "b_id": "llm-test-suite",
+   "string": 0.786,
+   "cosine": 0.78,
+   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "chunk_id",
+   "b": "chunking",
+   "b_id": "chunking",
+   "string": 0.75,
+   "cosine": 0.815,
+   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "drift command",
+   "b": "drift card",
+   "b_id": "drift-card",
+   "string": 0.783,
+   "cosine": 0.796,
+   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

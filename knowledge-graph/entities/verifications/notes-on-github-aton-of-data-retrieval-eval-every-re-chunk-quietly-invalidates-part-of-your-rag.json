@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 941,
+ "completion_tokens": 394,
+ "reasoning_tokens": 273,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 9.9,
+ "completion_tokens_all": 394,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "chunk_id",
+   "relation": "uses",
+   "target": "sha256",
+   "verdict": "supported",
+   "reason": "Quote defines chunk_id using sha256."
+  },
+  {
+   "id": 1,
+   "source": "judgment format",
+   "relation": "improves_on",
+   "target": "TREC qrels",
+   "verdict": "supported",
+   "reason": "Quote says judgment format is a strict superset of TREC qrels."
+  },
+  {
+   "id": 2,
+   "source": "worst-stratum gating",
+   "relation": "contrasts_with",
+   "target": "averages",
+   "verdict": "supported",
+   "reason": "Quote contrasts worst-stratum gating with averages."
+  }
+ ]
+}
