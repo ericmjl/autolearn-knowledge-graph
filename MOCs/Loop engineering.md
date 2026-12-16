@@ -300,6 +300,7 @@
 - [[cut-the-candidate-surface-before-the-readout-layer-commits|Cut the candidate surface before the readout layer commits]]
 - [[a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta|A release gate conjoins outcome floor, guardrails, and baseline delta]]
 - [[prefix-level-trust-tracking-locates-the-onset-seam-where-step-local-signals-cannot|Prefix-level trust tracking locates the onset seam, where step-local signals cannot]]
+- [[a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model|A behavior profile on a ladder of budgets turns compaction control into a per-model measurement]]
 
 ## Open questions
 

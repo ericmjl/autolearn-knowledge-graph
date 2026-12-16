@@ -32310,6 +32310,55 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move.md"
+    },
+    {
+      "id": "raw-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+      "type": "RawArticle",
+      "label": "Agent-Skills-for-Context-Engineering/SKILL.md at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "title": "Agent-Skills-for-Context-Engineering/SKILL.md at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/SKILL.md",
+      "hash_sha256": "f9322627a281dc62",
+      "fetched_at": "2026-12-16T18:01:48Z",
+      "fetch_status": "ok",
+      "domain": "github.com",
+      "path": "raw/agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for.md",
+      "created_at": "2026-12-16T18:14:20Z"
+    },
+    {
+      "id": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+      "type": "SourceNote",
+      "label": "Notes on: Agent-Skills-for-Context-Engineering/SKILL.md at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "title": "Notes on: Agent-Skills-for-Context-Engineering/SKILL.md at main \u00b7 muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "raw": "agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+      "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/SKILL.md",
+      "created_at": "2026-12-16T18:02:12Z",
+      "updated_at": "2026-12-16T18:02:12Z",
+      "path": "source-notes/notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for.md"
+    },
+    {
+      "id": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+      "type": "EvergreenNote",
+      "label": "A behavior profile on a ladder of budgets turns compaction control into a per-model measurement",
+      "title": "A behavior profile on a ladder of budgets turns compaction control into a per-model measurement",
+      "slug": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+      "inputs": [
+        "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+        "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
+      ],
+      "provenance_urls": [
+        "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering/blob/main/SKILL.md",
+        "https://www.ahood.dev/blog/model-managed-context-compaction",
+        "https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools",
+        "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-16T18:11:01Z",
+      "updated_at": "2026-12-16T18:11:01Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model.md"
     }
   ],
   "edges": [
@@ -48997,6 +49046,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+      "target": "production-agents",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49185,6 +49269,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic",
       "target": "raw-agent-simulation-testing-put-a-simulated-user-in-front-of-your-agent-before-real-traffic"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
+      "target": "raw-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for"
     },
     {
       "type": "SUMMARIZES",
@@ -51830,6 +51919,16 @@
       "type": "SUMMARIZES",
       "source": "notes-on-your-users-drift-while-your-model-stands-still-tianpan-co",
       "target": "raw-your-users-drift-while-your-model-stands-still-tianpan-co"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+      "target": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-behavior-profile-on-a-ladder-of-budgets-turns-compaction-control-into-a-per-model",
+      "target": "compaction-timing-is-a-per-model-measurement-not-a-fixed-harness-trigger"
     },
     {
       "type": "SYNTHESIZES",
@@ -59681,36 +59780,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
+      "source": "notes-on-agent-skills-for-context-engineering-skill-md-at-main-muratcankoylan-agent-skills-for",
       "target": "production-agents",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-drift-detection-patterns-for-production-agents-latentmesh",
-      "target": "tool-selection",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
-      "target": "routing",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move",
-      "target": "tool-selection",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
