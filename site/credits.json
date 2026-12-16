@@ -1217,6 +1217,13 @@
   "publication": "Anthropic",
   "date": "2025-09-29"
  },
+ "encode-your-ai-evaluation-release-gate-in-ci": {
+  "title": "Encode your AI evaluation release gate in CI",
+  "url": "https://vectoryai.com/blog/encode-an-evaluation-release-gate-in-ci/",
+  "authors": "",
+  "publication": "Vectory",
+  "date": "2026-09-21"
+ },
  "eval-dataset-versioning-for-llm-qa-golden-sets-splits-and-drift-qaskills-sh": {
   "title": "Eval Dataset Versioning for LLM QA: Golden Sets, Splits, and Drift | QASkills.sh",
   "url": "https://qaskills.sh/blog/eval-dataset-versioning-guide-2026",
