@@ -1,0 +1,62 @@
+{
+ "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1251,
+ "completion_tokens": 816,
+ "reasoning_tokens": 560,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 17.9,
+ "completion_tokens_all": 816,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "StepFinder",
+   "relation": "uses",
+   "target": "position bias",
+   "verdict": "supported",
+   "reason": "Quote describes position bias as a structural prior in the StepFinder source."
+  },
+  {
+   "id": 1,
+   "source": "StepFinder",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Quote states StepFinder ranks on the Algorithm-Generated subset of Who&When."
+  },
+  {
+   "id": 2,
+   "source": "StepFinder",
+   "relation": "improves_on",
+   "target": "Step-by-Step",
+   "verdict": "supported",
+   "reason": "Quote says StepFinder ranks true root cause above Step-by-Step by 9.52%."
+  },
+  {
+   "id": 3,
+   "source": "StepFinder",
+   "relation": "measured_by",
+   "target": "Acc@3",
+   "verdict": "supported",
+   "reason": "Quote states StepFinder reaches Acc@3 of 60.31%."
+  },
+  {
+   "id": 4,
+   "source": "StepFinder",
+   "relation": "measured_by",
+   "target": "MRR@3",
+   "verdict": "supported",
+   "reason": "Quote states StepFinder has MRR@3 near 50%."
+  },
+  {
+   "id": 5,
+   "source": "Algorithm-Generated subset",
+   "relation": "part_of",
+   "target": "Who&When",
+   "verdict": "supported",
+   "reason": "Quote explicitly calls Algorithm-Generated a subset of Who&When."
+  }
+ ]
+}

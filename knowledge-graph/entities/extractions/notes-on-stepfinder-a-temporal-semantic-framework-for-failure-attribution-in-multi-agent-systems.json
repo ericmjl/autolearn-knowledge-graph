@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3bc9960e4d737cc6",
+ "extracted_at": "2026-12-16T06:19:54-05:00",
+ "prompt_tokens": 1851,
+ "completion_tokens": 3747,
+ "reasoning_tokens": 2902,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 113.6,
+ "completion_tokens_all": 3747,
+ "entities": [
+  {
+   "name": "StepFinder",
+   "type": "Method",
+   "quote": "StepFinder is a lightweight failure attribution framework for LLM-based multi-agent systems."
+  },
+  {
+   "name": "Who&When benchmark",
+   "type": "Dataset",
+   "quote": "on the Algorithm-Generated subset of the Who&When benchmark"
+  },
+  {
+   "name": "Algorithm-Generated subset",
+   "type": "Dataset",
+   "quote": "on the Algorithm-Generated subset of the Who&When benchmark"
+  },
+  {
+   "name": "Hand-Crafted subset",
+   "type": "Dataset",
+   "quote": "over 200% on the Hand-Crafted subset"
+  },
+  {
+   "name": "Qwen3-Embedding-0.6B",
+   "type": "Tool",
+   "quote": "Encoding uses Qwen3-Embedding-0.6B with agent-aware attention."
+  },
+  {
+   "name": "BiLSTM",
+   "type": "Method",
+   "quote": "a two-layer BiLSTM (hidden 64, dropout 0.5) feeds an attention module"
+  },
+  {
+   "name": "Step-by-Step",
+   "type": "Method",
+   "quote": "StepFinder surpasses the strongest LLM-based competitor Step-by-Step by 9.52% on the Alg subset"
+  },
+  {
+   "name": "LLM-based baselines",
+   "type": "Method",
+   "quote": "StepFinder beats LLM-based baselines and runs ~5x faster."
+  },
+  {
+   "name": "Acc@3",
+   "type": "Metric",
+   "quote": "StepFinder reaches Acc@3 of 60.31% on the Alg subset"
+  }
+ ],
+ "relations": [
+  {
+   "source": "StepFinder",
+   "relation": "evaluated_on",
+   "target": "Who&When benchmark",
+   "quote": "On the Who&When benchmark StepFinder surpasses the strongest LLM-based competitor Step-by-Step by 9.52% on the Alg subset",
+   "verifier": "supported",
+   "verifier_reason": "Quote places StepFinder on the Who&When benchmark."
+  },
+  {
+   "source": "Algorithm-Generated subset",
+   "relation": "part_of",
+   "target": "Who&When benchmark",
+   "quote": "on the Algorithm-Generated subset of the Who&When benchmark",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly says Algorithm-Generated subset of Who&When."
+  },
+  {
+   "source": "Hand-Crafted subset",
+   "relation": "part_of",
+   "target": "Who&When benchmark",
+   "quote": "on the Algorithm-Generated subset of the Who&When benchmark and over 200% on the Hand-Crafted subset",
+   "verifier": "supported",
+   "verifier_reason": "Hand-Crafted subset is named in the same Who&When benchmark context."
+  },
+  {
+   "source": "StepFinder",
+   "relation": "improves_on",
+   "target": "Step-by-Step",
+   "quote": "StepFinder surpasses the strongest LLM-based competitor Step-by-Step by 9.52% on the Alg subset",
+   "verifier": "supported",
+   "verifier_reason": "StepFinder surpasses Step-by-Step by 9.52%."
+  },
+  {
+   "source": "StepFinder",
+   "relation": "improves_on",
+   "target": "LLM-based baselines",
+   "quote": "StepFinder beats LLM-based baselines and runs ~5x faster.",
+   "verifier": "supported",
+   "verifier_reason": "StepFinder beats LLM-based baselines."
+  },
+  {
+   "source": "StepFinder",
+   "relation": "measured_by",
+   "target": "Acc@3",
+   "quote": "StepFinder reaches Acc@3 of 60.31% on the Alg subset",
+   "verifier": "supported",
+   "verifier_reason": "StepFinder reaches Acc@3 of 60.31%."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 9,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}

@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1073,
+ "completion_tokens": 898,
+ "reasoning_tokens": 660,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.1,
+ "completion_tokens_all": 898,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "StepFinder",
+   "relation": "evaluated_on",
+   "target": "Who&When benchmark",
+   "verdict": "supported",
+   "reason": "Quote places StepFinder on the Who&When benchmark."
+  },
+  {
+   "id": 1,
+   "source": "Algorithm-Generated subset",
+   "relation": "part_of",
+   "target": "Who&When benchmark",
+   "verdict": "supported",
+   "reason": "Quote explicitly says Algorithm-Generated subset of Who&When."
+  },
+  {
+   "id": 2,
+   "source": "Hand-Crafted subset",
+   "relation": "part_of",
+   "target": "Who&When benchmark",
+   "verdict": "supported",
+   "reason": "Hand-Crafted subset is named in the same Who&When benchmark context."
+  },
+  {
+   "id": 3,
+   "source": "StepFinder",
+   "relation": "improves_on",
+   "target": "Step-by-Step",
+   "verdict": "supported",
+   "reason": "StepFinder surpasses Step-by-Step by 9.52%."
+  },
+  {
+   "id": 4,
+   "source": "StepFinder",
+   "relation": "improves_on",
+   "target": "LLM-based baselines",
+   "verdict": "supported",
+   "reason": "StepFinder beats LLM-based baselines."
+  },
+  {
+   "id": 5,
+   "source": "StepFinder",
+   "relation": "measured_by",
+   "target": "Acc@3",
+   "verdict": "supported",
+   "reason": "StepFinder reaches Acc@3 of 60.31%."
+  }
+ ]
+}

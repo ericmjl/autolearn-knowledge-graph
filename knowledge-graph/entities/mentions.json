@@ -16065,6 +16065,96 @@
   "how": "alias"
  },
  {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "StepFinder",
+  "type": "Paper",
+  "quote": "In the StepFinder source, the position bias is a linearly decaying structural prior",
+  "id": "stepfinder",
+  "how": "new"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "Who&When",
+  "type": "Dataset",
+  "quote": "on the Algorithm-Generated subset of Who&When",
+  "id": "who-when",
+  "how": "alias"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "Step-by-Step",
+  "type": "Method",
+  "quote": "ranks the true root cause above Step-by-Step by 9.52%",
+  "id": "step-by-step",
+  "how": "new"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "position bias",
+  "type": "Concept",
+  "quote": "the position bias is a linearly decaying structural prior",
+  "id": "position-bias",
+  "how": "alias"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "multi-scale differencing",
+  "type": "Method",
+  "quote": "multi-scale differencing that separates abrupt adjacent-step transitions from cumulative drift",
+  "id": "multi-scale-differencing",
+  "how": "new"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "BiLSTM",
+  "type": "Tool",
+  "quote": "a BiLSTM that encodes bidirectional temporal context",
+  "id": "bilstm",
+  "how": "new"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "agent-aware attention module",
+  "type": "Method",
+  "quote": "an agent-aware attention module that weights cross-step causal links by agent identity",
+  "id": "agent-aware-attention-module",
+  "how": "new"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "Acc@3",
+  "type": "Metric",
+  "quote": "reaches Acc@3 of 60.31% on Algorithm-Generated",
+  "id": "acc-3",
+  "how": "new"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "MRR@3",
+  "type": "Metric",
+  "quote": "with MRR@3 near 50%",
+  "id": "mrr-3",
+  "how": "new"
+ },
+ {
+  "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+  "kind": "evergreen",
+  "surface": "Algorithm-Generated subset",
+  "type": "Dataset",
+  "quote": "on the Algorithm-Generated subset of Who&When",
+  "id": "algorithm-generated-subset",
+  "how": "new"
+ },
+ {
   "note": "egress-allowlists-must-be-read-justified-and-paired-with-per-agent-credentials",
   "kind": "evergreen",
   "surface": "allowlist",
@@ -67245,7 +67335,7 @@
   "type": "Concept",
   "quote": "The paper proposes the R-CMASP, a formal model that extends stochastic games and Dec-POMDPs",
   "id": "r-cmasp",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
@@ -67254,7 +67344,7 @@
   "type": "Concept",
   "quote": "extends stochastic games and Dec-POMDPs",
   "id": "stochastic-games",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
@@ -67263,7 +67353,7 @@
   "type": "Concept",
   "quote": "extends stochastic games and Dec-POMDPs",
   "id": "dec-pomdps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
@@ -67290,7 +67380,7 @@
   "type": "Concept",
   "quote": "The Audit Trail Agent maintains a tamper-evident log of messages, decisions, and constraint applications",
   "id": "audit-trail-agent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
@@ -67299,7 +67389,7 @@
   "type": "Method",
   "quote": "governed multi-agent coordination lowered pricing variance about 37% relative to a rule-based pipeline",
   "id": "rule-based-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
@@ -67308,7 +67398,7 @@
   "type": "Method",
   "quote": "reduced clause-interpretation error roughly 28% relative to a single-agent LLM (0.10 vs 0.14)",
   "id": "single-agent-llm",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
@@ -67317,7 +67407,7 @@
   "type": "Concept",
   "quote": "Governed multi-agent coordination lowered pricing variance ~37% and improved capital efficiency ~12%.",
   "id": "governed-multi-agent-coordination",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
@@ -67326,7 +67416,7 @@
   "type": "Metric",
   "quote": "reduces pricing variance by approximately 37% relative to the rule-based pipeline",
   "id": "pricing-variance",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
@@ -67335,7 +67425,7 @@
   "type": "Metric",
   "quote": "reduced clause-interpretation error roughly 28% relative to a single-agent LLM (0.10 vs 0.14)",
   "id": "clause-interpretation-error",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-one-recipe-many-harnesses-what-self-evolution-encodes-across-languages-and-models",
@@ -76416,6 +76506,87 @@
   "type": "Method",
   "quote": "inside thinking-copy tags",
   "id": "thinking-copy-tags",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "StepFinder",
+  "type": "Method",
+  "quote": "StepFinder is a lightweight failure attribution framework for LLM-based multi-agent systems.",
+  "id": "stepfinder",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Who&When benchmark",
+  "type": "Dataset",
+  "quote": "on the Algorithm-Generated subset of the Who&When benchmark",
+  "id": "who-when-benchmark",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Algorithm-Generated subset",
+  "type": "Dataset",
+  "quote": "on the Algorithm-Generated subset of the Who&When benchmark",
+  "id": "algorithm-generated-subset",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Hand-Crafted subset",
+  "type": "Dataset",
+  "quote": "over 200% on the Hand-Crafted subset",
+  "id": "hand-crafted-subset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Qwen3-Embedding-0.6B",
+  "type": "Tool",
+  "quote": "Encoding uses Qwen3-Embedding-0.6B with agent-aware attention.",
+  "id": "qwen3-embedding-0.6b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "BiLSTM",
+  "type": "Method",
+  "quote": "a two-layer BiLSTM (hidden 64, dropout 0.5) feeds an attention module",
+  "id": "bilstm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Step-by-Step",
+  "type": "Method",
+  "quote": "StepFinder surpasses the strongest LLM-based competitor Step-by-Step by 9.52% on the Alg subset",
+  "id": "step-by-step",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "LLM-based baselines",
+  "type": "Method",
+  "quote": "StepFinder beats LLM-based baselines and runs ~5x faster.",
+  "id": "llm-based-baselines",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
+  "kind": "source-note",
+  "surface": "Acc@3",
+  "type": "Metric",
+  "quote": "StepFinder reaches Acc@3 of 60.31% on the Alg subset",
+  "id": "acc-3",
   "how": "alias"
  },
  {
@@ -105720,7 +105891,7 @@
   "type": "Concept",
   "quote": "Trajectory-level sandbox checks leave the runtime still blind",
   "id": "trajectory-level-sandbox-checks",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
@@ -105765,7 +105936,7 @@
   "type": "Method",
   "quote": "a typed message protocol (State, Proposal, Critique, Constraint) carries every lifecycle decision",
   "id": "typed-message-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
@@ -105774,7 +105945,7 @@
   "type": "Method",
   "quote": "the governed multi-agent system converged in 6.8 message rounds",
   "id": "governed-multi-agent-system",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
@@ -105783,7 +105954,7 @@
   "type": "Method",
   "quote": "compared with 11.2 internal reasoning steps for a monolithic baseline",
   "id": "monolithic-baseline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",
@@ -105810,7 +105981,7 @@
   "type": "Dataset",
   "quote": "Across 500 treaties, the governed multi-agent system converged",
   "id": "500-treaties",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime",

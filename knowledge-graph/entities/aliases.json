@@ -44918,6 +44918,72 @@
    "type": "Dataset",
    "aliases": [],
    "status": "auto"
+  },
+  "stepfinder": {
+   "name": "StepFinder",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "step-by-step": {
+   "name": "Step-by-Step",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi-scale-differencing": {
+   "name": "multi-scale differencing",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "bilstm": {
+   "name": "BiLSTM",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "agent-aware-attention-module": {
+   "name": "agent-aware attention module",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "acc-3": {
+   "name": "Acc@3",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "mrr-3": {
+   "name": "MRR@3",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "algorithm-generated-subset": {
+   "name": "Algorithm-Generated subset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "hand-crafted-subset": {
+   "name": "Hand-Crafted subset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-embedding-0.6b": {
+   "name": "Qwen3-Embedding-0.6B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "llm-based-baselines": {
+   "name": "LLM-based baselines",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -66763,6 +66829,26 @@
    "string": 0.667,
    "cosine": 0.862,
    "note": "notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "MRR@3",
+   "b": "MRR@10",
+   "b_id": "mrr-10",
+   "string": 0.727,
+   "cosine": 0.912,
+   "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "LLM-based baselines",
+   "b": "matched baseline",
+   "b_id": "matched-baseline",
+   "string": 0.765,
+   "cosine": 0.733,
+   "note": "notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

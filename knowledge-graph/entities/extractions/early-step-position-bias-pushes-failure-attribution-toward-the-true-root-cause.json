@@ -1,0 +1,128 @@
+{
+ "note": "early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "c654e8912ac7ea7b",
+ "extracted_at": "2026-12-16T06:20:34-05:00",
+ "prompt_tokens": 1593,
+ "completion_tokens": 5007,
+ "reasoning_tokens": 3987,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 154.0,
+ "completion_tokens_all": 5007,
+ "entities": [
+  {
+   "name": "StepFinder",
+   "type": "Paper",
+   "quote": "In the StepFinder source, the position bias is a linearly decaying structural prior"
+  },
+  {
+   "name": "Who&When",
+   "type": "Dataset",
+   "quote": "on the Algorithm-Generated subset of Who&When"
+  },
+  {
+   "name": "Step-by-Step",
+   "type": "Method",
+   "quote": "ranks the true root cause above Step-by-Step by 9.52%"
+  },
+  {
+   "name": "position bias",
+   "type": "Concept",
+   "quote": "the position bias is a linearly decaying structural prior"
+  },
+  {
+   "name": "multi-scale differencing",
+   "type": "Method",
+   "quote": "multi-scale differencing that separates abrupt adjacent-step transitions from cumulative drift"
+  },
+  {
+   "name": "BiLSTM",
+   "type": "Tool",
+   "quote": "a BiLSTM that encodes bidirectional temporal context"
+  },
+  {
+   "name": "agent-aware attention module",
+   "type": "Method",
+   "quote": "an agent-aware attention module that weights cross-step causal links by agent identity"
+  },
+  {
+   "name": "Acc@3",
+   "type": "Metric",
+   "quote": "reaches Acc@3 of 60.31% on Algorithm-Generated"
+  },
+  {
+   "name": "MRR@3",
+   "type": "Metric",
+   "quote": "with MRR@3 near 50%"
+  },
+  {
+   "name": "Algorithm-Generated subset",
+   "type": "Dataset",
+   "quote": "on the Algorithm-Generated subset of Who&When"
+  }
+ ],
+ "relations": [
+  {
+   "source": "StepFinder",
+   "relation": "uses",
+   "target": "position bias",
+   "quote": "In the StepFinder source, the position bias is a linearly decaying structural prior",
+   "verifier": "supported",
+   "verifier_reason": "Quote describes position bias as a structural prior in the StepFinder source.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "StepFinder",
+   "relation": "evaluated_on",
+   "target": "Who&When",
+   "quote": "According to the StepFinder source, the full pipeline ranks the true root cause above Step-by-Step by 9.52% on the Algorithm-Generated subset of Who&When",
+   "verifier": "supported",
+   "verifier_reason": "Quote states StepFinder ranks on the Algorithm-Generated subset of Who&When."
+  },
+  {
+   "source": "StepFinder",
+   "relation": "improves_on",
+   "target": "Step-by-Step",
+   "quote": "According to the StepFinder source, the full pipeline ranks the true root cause above Step-by-Step by 9.52% on the Algorithm-Generated subset of Who&When",
+   "verifier": "supported",
+   "verifier_reason": "Quote says StepFinder ranks true root cause above Step-by-Step by 9.52%."
+  },
+  {
+   "source": "StepFinder",
+   "relation": "measured_by",
+   "target": "Acc@3",
+   "quote": "According to the StepFinder source, the full pipeline ranks the true root cause above Step-by-Step by 9.52% on the Algorithm-Generated subset of Who&When and by over 200% on the Hand-Crafted subset, runs 0.61 seconds per trajectory against 2.92 seconds for the fastest LLM-based baseline with no text generation at inference, and reaches Acc@3 of 60.31% on Algorithm-Generated with MRR@3 near 50%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states StepFinder reaches Acc@3 of 60.31%."
+  },
+  {
+   "source": "StepFinder",
+   "relation": "measured_by",
+   "target": "MRR@3",
+   "quote": "According to the StepFinder source, the full pipeline ranks the true root cause above Step-by-Step by 9.52% on the Algorithm-Generated subset of Who&When and by over 200% on the Hand-Crafted subset, runs 0.61 seconds per trajectory against 2.92 seconds for the fastest LLM-based baseline with no text generation at inference, and reaches Acc@3 of 60.31% on Algorithm-Generated with MRR@3 near 50%.",
+   "verifier": "supported",
+   "verifier_reason": "Quote states StepFinder has MRR@3 near 50%."
+  },
+  {
+   "source": "Algorithm-Generated subset",
+   "relation": "part_of",
+   "target": "Who&When",
+   "quote": "on the Algorithm-Generated subset of Who&When",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly calls Algorithm-Generated a subset of Who&When."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 6
+ },
+ "rejected_by_verifier": []
+}
