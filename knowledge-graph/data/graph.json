@@ -31434,6 +31434,91 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session.md"
+    },
+    {
+      "id": "tool-surface",
+      "type": "Concept",
+      "label": "Tool Surface",
+      "created_at": "2026-12-16T03:17:12.326739Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+        "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+        "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+        "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+        "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+        "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+        "specialized-agents-fail-through-coordination-not-capability",
+        "well-crafted-tool-interfaces-rival-model-choice"
+      ]
+    },
+    {
+      "id": "right-tool",
+      "type": "Concept",
+      "label": "Right Tool",
+      "created_at": "2026-12-16T03:17:12.326739Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+        "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+        "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+        "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+        "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+        "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+        "notes-on-writing-effective-tools-for-ai-agents",
+        "tool-selection-is-a-selectivity-problem-not-a-coverage-problem"
+      ]
+    },
+    {
+      "id": "raw-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "type": "RawArticle",
+      "label": "Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One \u2014 and How Codex CLI\u2019s Filtering Stack Closes the Gap",
+      "title": "Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One \u2014 and How Codex CLI\u2019s Filtering Stack Closes the Gap",
+      "url": "https://codex.danielvaughan.com/2026/07/04/tool-selection-failures-llm-agents-readout-bottleneck-codex-cli-minimal-tool-filtering-enabled-tools/",
+      "hash_sha256": "539d52e60672145b",
+      "fetched_at": "2026-12-16T03:02:15Z",
+      "fetch_status": "ok",
+      "domain": "codex.danielvaughan.com",
+      "path": "raw/tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but.md",
+      "created_at": "2026-12-16T03:17:12Z"
+    },
+    {
+      "id": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "type": "SourceNote",
+      "label": "Notes on: Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One \u2014 and How Codex CLI\u2019s Filtering Stack Closes the Gap",
+      "title": "Notes on: Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One \u2014 and How Codex CLI\u2019s Filtering Stack Closes the Gap",
+      "raw": "tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "url": "https://codex.danielvaughan.com/2026/07/04/tool-selection-failures-llm-agents-readout-bottleneck-codex-cli-minimal-tool-filtering-enabled-tools/",
+      "created_at": "2026-12-16T03:03:29Z",
+      "updated_at": "2026-12-16T03:03:29Z",
+      "path": "source-notes/notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but.md"
+    },
+    {
+      "id": "cut-the-candidate-surface-before-the-readout-layer-commits",
+      "type": "EvergreenNote",
+      "label": "Cut the candidate surface before the readout layer commits",
+      "title": "Cut the candidate surface before the readout layer commits",
+      "slug": "cut-the-candidate-surface-before-the-readout-layer-commits",
+      "inputs": [
+        "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+        "tool-selection-is-a-selectivity-problem-not-a-coverage-problem"
+      ],
+      "provenance_urls": [
+        "https://codex.danielvaughan.com/2026/07/04/tool-selection-failures-llm-agents-readout-bottleneck-codex-cli-minimal-tool-filtering-enabled-tools/",
+        "https://iclr-blogposts.github.io/2026/blog/2026/bits-over-random/",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339"
+      ],
+      "created_at": "2026-12-16T03:13:03Z",
+      "updated_at": "2026-12-16T03:13:03Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/cut-the-candidate-surface-before-the-readout-layer-commits.md"
     }
   ],
   "edges": [
@@ -47365,6 +47450,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "main-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "context-length",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-context-compression-and-caching",
+      "target": "tool-results",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
+      "target": "context-window",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49763,6 +49883,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-tool-search-openai-api",
       "target": "raw-tool-search-openai-api"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "raw-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but"
     },
     {
       "type": "SUMMARIZES",
@@ -52504,6 +52629,16 @@
       "type": "SYNTHESIZES",
       "source": "cross-vendor-agreement-and-binary-facts-attribute-judge-change-from-dataset-change",
       "target": "uncalibrated-judges-may-comment-but-must-never-block-the-merge"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cut-the-candidate-surface-before-the-readout-layer-commits",
+      "target": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "cut-the-candidate-surface-before-the-readout-layer-commits",
+      "target": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem"
     },
     {
       "type": "SYNTHESIZES",
@@ -57814,36 +57949,169 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compression-and-caching",
-      "target": "context-window",
+      "source": "notes-on-building-a-pi-agent-for-long-horizon-tasks-patterns-that-actually-work",
+      "target": "tool-surface",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compression-and-caching",
-      "target": "main-agent",
+      "source": "notes-on-designing-tools-for-agents-the-agent-computer-interface-agentengineering-org",
+      "target": "tool-surface",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compression-and-caching",
-      "target": "context-length",
+      "source": "notes-on-knowing-when-to-stop-the-art-of-making-a-loop-converge-andreessen-horowitz",
+      "target": "right-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-context-compression-and-caching",
-      "target": "tool-results",
+      "source": "notes-on-naive-retries-are-quietly-wrecking-your-production-agent",
+      "target": "right-tool",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session",
-      "target": "context-window",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "tool-selection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "wrong-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but",
+      "target": "your-agent",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-tuning-the-harness-not-the-model-a-nemotron-3-ultra-playbook",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-what-building-an-autonomous-culture-through-boundaries-of-action-taught-me-about-ai-agent",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-writing-effective-tools-for-ai-agents",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-single-agent-loop-beats-the-graph-when-one-context-window-holds-the-task",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cut-the-candidate-surface-before-the-readout-layer-commits",
+      "target": "token-usage",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "cut-the-candidate-surface-before-the-readout-layer-commits",
+      "target": "tool-search",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-constant-model-gains-from-harness-configuration-not-from-model-choice",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "held-out-tool-tests-not-end-to-end-scores-prove-tool-selection-quality",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "outer-loop-budgets-and-inner-loop-verifiers-make-long-horizon-failure-actionable",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "specialized-agents-fail-through-coordination-not-capability",
+      "target": "tool-surface",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "tool-selection-is-a-selectivity-problem-not-a-coverage-problem",
+      "target": "right-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "well-crafted-tool-interfaces-rival-model-choice",
+      "target": "tool-surface",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

@@ -292,6 +292,7 @@
 - [[a-production-mirroring-flywheel-not-a-bigger-benchmark-closes-the-demo-to-production-gap|A production mirroring flywheel, not a bigger benchmark, closes the demo-to-production gap]]
 - [[native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold|Native-runtime long-horizon benchmarking separates capability from scaffold]]
 - [[snapshot-restore-buys-warm-pool-speed-without-the-idle-tax|Snapshot-restore buys warm-pool speed without the idle tax]]
+- [[cut-the-candidate-surface-before-the-readout-layer-commits|Cut the candidate surface before the readout layer commits]]
 
 ## Open questions
 

@@ -64,6 +64,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[notes-on-secure-retrieval-augmented-generation-against-poisoning-attacks|Secure Retrieval-Augmented Generation against Poisoning Attacks]]
 - [[notes-on-latent-undertow-how-ordinary-typos-break-probes|Latent Undertow: How Ordinary Typos Break Probes]]
 - [[notes-on-agentic-rag-retrieval-as-a-tool-call-2026|Agentic RAG: Retrieval as a Tool Call (2026)]]
+- [[notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but|Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One — and How Codex CLI’s Filtering Stack Closes the Gap]]
 
 ## Notes
 

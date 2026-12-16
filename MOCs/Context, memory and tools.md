@@ -61,6 +61,7 @@
 - [[notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper|Prompt caching: how Viktor runs threads 80% cheaper]]
 - [[notes-on-microvm-snapshotting-warm-starts-no-warm-pool|microVM Snapshotting: Warm Starts, No Warm Pool]]
 - [[notes-on-context-compression-and-caching|Context Compression and Caching]]
+- [[notes-on-tool-selection-failures-and-the-readout-bottleneck-why-your-agent-sees-the-right-tool-but|Tool-Selection Failures and the Readout Bottleneck: Why Your Agent Sees the Right Tool but Picks the Wrong One — and How Codex CLI’s Filtering Stack Closes the Gap]]
 
 ## Notes
 
