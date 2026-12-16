@@ -296,6 +296,7 @@
 - [[native-runtime-long-horizon-benchmarking-separates-capability-from-scaffold|Native-runtime long-horizon benchmarking separates capability from scaffold]]
 - [[snapshot-restore-buys-warm-pool-speed-without-the-idle-tax|Snapshot-restore buys warm-pool speed without the idle tax]]
 - [[cut-the-candidate-surface-before-the-readout-layer-commits|Cut the candidate surface before the readout layer commits]]
+- [[a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta|A release gate conjoins outcome floor, guardrails, and baseline delta]]
 
 ## Open questions
 

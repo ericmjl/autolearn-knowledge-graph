@@ -32073,6 +32073,89 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/role-influence-and-role-volume-are-the-two-measurable-terms-of-diversity.md"
+    },
+    {
+      "id": "capability-evals",
+      "type": "Concept",
+      "label": "Capability Evals",
+      "created_at": "2026-12-16T14:19:25.055137Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+        "capability-evals-climb-regression-suites-hold-the-line",
+        "graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate",
+        "notes-on-agent-evaluation-readiness-checklist",
+        "notes-on-demystifying-evals-for-ai-agents",
+        "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+        "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+        "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem"
+      ]
+    },
+    {
+      "id": "source-trace",
+      "type": "Concept",
+      "label": "Source Trace",
+      "created_at": "2026-12-16T14:19:25.055137Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+        "agent-observability-is-a-lifecycle-not-a-dashboard",
+        "notes-on-adversarial-code-review-what-the-term-leaves-out",
+        "notes-on-agent-observability-in-practice-from-trace-to-eval-in-a-production-loop-llm-pioneer-hub",
+        "notes-on-agent-observability-patterns-for-production-ai-agents-mlflow",
+        "notes-on-benchmarking-reward-hack-detection-in-code-environments-via-contrastive-analysis",
+        "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+        "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit"
+      ]
+    },
+    {
+      "id": "raw-encode-your-ai-evaluation-release-gate-in-ci",
+      "type": "RawArticle",
+      "label": "Encode your AI evaluation release gate in CI",
+      "title": "Encode your AI evaluation release gate in CI",
+      "url": "https://vectoryai.com/blog/encode-an-evaluation-release-gate-in-ci/",
+      "hash_sha256": "bcaac9c8db00e725",
+      "fetched_at": "2026-12-16T14:01:57Z",
+      "fetch_status": "ok",
+      "domain": "vectoryai.com",
+      "path": "raw/encode-your-ai-evaluation-release-gate-in-ci.md",
+      "created_at": "2026-12-16T14:19:25Z"
+    },
+    {
+      "id": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+      "type": "SourceNote",
+      "label": "Notes on: Encode your AI evaluation release gate in CI",
+      "title": "Notes on: Encode your AI evaluation release gate in CI",
+      "raw": "encode-your-ai-evaluation-release-gate-in-ci",
+      "url": "https://vectoryai.com/blog/encode-an-evaluation-release-gate-in-ci/",
+      "created_at": "2026-12-16T14:02:34Z",
+      "updated_at": "2026-12-16T14:02:34Z",
+      "path": "source-notes/notes-on-encode-your-ai-evaluation-release-gate-in-ci.md"
+    },
+    {
+      "id": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+      "type": "EvergreenNote",
+      "label": "A release gate conjoins outcome floor, guardrails, and baseline delta",
+      "title": "A release gate conjoins outcome floor, guardrails, and baseline delta",
+      "slug": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+      "inputs": [
+        "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+        "capability-evals-climb-regression-suites-hold-the-line"
+      ],
+      "provenance_urls": [
+        "https://vectoryai.com/blog/encode-an-evaluation-release-gate-in-ci/",
+        "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://blog.anthropic.com/building-effective-agents"
+      ],
+      "created_at": "2026-12-16T14:10:34Z",
+      "updated_at": "2026-12-16T14:15:47Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta.md"
     }
   ],
   "edges": [
@@ -48585,6 +48668,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-cord-generalizable-cooperation-via-role-diversity",
+      "target": "multi-agent-systems",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49453,6 +49543,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-effective-context-engineering-for-ai-agents",
       "target": "raw-effective-context-engineering-for-ai-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+      "target": "raw-encode-your-ai-evaluation-release-gate-in-ci"
     },
     {
       "type": "SUMMARIZES",
@@ -51923,6 +52018,16 @@
       "target": "public-eval-headlines-hide-reliability-grader-noise-and-single-shot-limits",
       "why": "A builds on B\u2019s shortlist-not-verdict point by adding the internal gate machinery, grader design, error analysis, and operational metrics.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+      "target": "notes-on-encode-your-ai-evaluation-release-gate-in-ci"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+      "target": "capability-evals-climb-regression-suites-hold-the-line"
     },
     {
       "type": "SYNTHESIZES",
@@ -59209,8 +59314,99 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-cord-generalizable-cooperation-via-role-diversity",
-      "target": "multi-agent-systems",
+      "source": "notes-on-adversarial-code-review-what-the-term-leaves-out",
+      "target": "source-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-agent-evaluation-readiness-checklist",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-demystifying-evals-for-ai-agents",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+      "target": "exit-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-encode-your-ai-evaluation-release-gate-in-ci",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-pass-k-and-pass-k-ai-evals-tutorial-ai-evals-academy",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-stealing-reasoning-traces-from-llm-apis-how-it-works-and-what-to-audit",
+      "target": "source-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-your-eval-suite-has-a-variance-problem-before-it-has-a-score-problem",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-public-headline-earns-trust-only-inside-your-own-gated-harness",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+      "target": "source-trace",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta",
+      "target": "guardrails",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "capability-evals-climb-regression-suites-hold-the-line",
+      "target": "capability-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "graduate-saturated-capability-tasks-on-discrimination-not-mean-pass-rate",
+      "target": "capability-evals",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

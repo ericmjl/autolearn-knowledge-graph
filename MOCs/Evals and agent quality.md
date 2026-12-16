@@ -259,6 +259,7 @@
 - [[notes-on-before-you-ship-your-agent-a-five-step-path-to-evaluations-you-can-trust-microsoft|Before You Ship Your Agent: A Five-Step Path to Evaluations You Can Trust | Microsoft Community Hub]]
 - [[notes-on-norm-governed-multi-agent-decision-making-in-simulator-coupled-environments-the|Norm-Governed Multi-Agent Decision-Making in Simulator-Coupled Environments: The Reinsurance Constrained Multi-Agent Simulation Process (R–CMASP)]]
 - [[notes-on-stepfinder-a-temporal-semantic-framework-for-failure-attribution-in-multi-agent-systems|StepFinder: A Temporal Semantic Framework for Failure Attribution in Multi-Agent Systems]]
+- [[notes-on-encode-your-ai-evaluation-release-gate-in-ci|Encode your AI evaluation release gate in CI]]
 
 ## Notes
 
@@ -538,6 +539,7 @@
 - [[diversity-sampling-buys-breadth-where-uniform-sampling-buys-fidelity|Diversity sampling buys breadth where uniform sampling buys fidelity]]
 - [[trajectory-level-sandbox-checks-pair-with-an-audit-trail-agent-at-runtime|Trajectory-level sandbox checks pair with an audit-trail agent at runtime]]
 - [[early-step-position-bias-pushes-failure-attribution-toward-the-true-root-cause|Early-step position bias pushes failure attribution toward the true root cause]]
+- [[a-release-gate-conjoins-outcome-floor-guardrails-and-baseline-delta|A release gate conjoins outcome floor, guardrails, and baseline delta]]
 
 ## Open questions
 
