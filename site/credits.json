@@ -1539,6 +1539,13 @@
   "publication": "arena.ai",
   "date": "2026-09-18"
  },
+ "harness-and-connector-choices-across-1-800-agent-trials-composio-research": {
+  "title": "Harness and connector choices across 1,800 agent trials | Composio Research",
+  "url": "https://composio.dev/bench/research/agent-harness-benchmark",
+  "authors": "",
+  "publication": "Composio",
+  "date": "2026-09-15"
+ },
  "harness-bench-evaluating-agent-harnesses-across-models-and-realistic-workflows": {
   "title": "Harness-Bench: Evaluating Agent Harnesses across Models and Realistic Workflows",
   "url": "https://arxiv.org/html/2605.27922",
