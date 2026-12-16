@@ -1,0 +1,121 @@
+{
+ "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "afa461a2a39db8af",
+ "extracted_at": "2026-12-16T00:13:37-05:00",
+ "prompt_tokens": 2021,
+ "completion_tokens": 3944,
+ "reasoning_tokens": 3059,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 138.3,
+ "completion_tokens_all": 3944,
+ "entities": [
+  {
+   "name": "Still",
+   "type": "Method",
+   "quote": "Still is a small per-layer Perceiver module trained once against a frozen base model"
+  },
+  {
+   "name": "Perceiver",
+   "type": "Method",
+   "quote": "A small per-layer Perceiver produces compact keys and values in one forward pass"
+  },
+  {
+   "name": "KV-Distill",
+   "type": "Method",
+   "quote": "Still beats amortized selection (KV-Distill) by 8-22 accuracy points on RULER"
+  },
+  {
+   "name": "H2O",
+   "type": "Method",
+   "quote": "selection methods (H2O, SnapKV, StreamingLLM) degrade under tight budgets"
+  },
+  {
+   "name": "RULER",
+   "type": "Dataset",
+   "quote": "RULER at 32k/64k/128k shows the margins"
+  },
+  {
+   "name": "multi_lexsum",
+   "type": "Dataset",
+   "quote": "On multi_lexsum scored by HELMET GPT-4o judge, Still recovers 74-95%"
+  },
+  {
+   "name": "accuracy",
+   "type": "Metric",
+   "quote": "Still beats amortized selection (KV-Distill) by 8-22 accuracy points on RULER"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Still",
+   "relation": "uses",
+   "target": "Perceiver",
+   "quote": "Still trains one Perceiver module against a frozen base model and compacts the cache in a single forward pass.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Still trains one Perceiver module.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Still",
+   "relation": "improves_on",
+   "target": "KV-Distill",
+   "quote": "At matched training, Still beats amortized selection (KV-Distill) by 8-22 accuracy points on RULER in 16 of 18 cells.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Still beats KV-Distill by accuracy points."
+  },
+  {
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "RULER",
+   "quote": "At matched training, Still beats amortized selection (KV-Distill) by 8-22 accuracy points on RULER in 16 of 18 cells.",
+   "verifier": "supported",
+   "verifier_reason": "Quote places the comparison on RULER."
+  },
+  {
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "multi_lexsum",
+   "quote": "On multi_lexsum scored by HELMET GPT-4o judge, Still recovers 74-95% of the full-context gain across 8k-64k and 59% at 128k",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Still recovers gains on multi_lexsum."
+  },
+  {
+   "source": "Still",
+   "relation": "contrasts_with",
+   "target": "H2O",
+   "quote": "selection methods (H2O, SnapKV, StreamingLLM) degrade under tight budgets and prompted summaries pass through a lossy text bottleneck; Still is the only method that remains accurate across the sweep.",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts Still with H2O-like selection methods."
+  },
+  {
+   "source": "Still",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "At matched training, Still beats amortized selection (KV-Distill) by 8-22 accuracy points on RULER in 16 of 18 cells.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports Still's gain in accuracy points."
+  },
+  {
+   "source": "KV-Distill",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "quote": "At matched training, Still beats amortized selection (KV-Distill) by 8-22 accuracy points on RULER in 16 of 18 cells.",
+   "verifier": "supported",
+   "verifier_reason": "Comparison is by accuracy points against KV-Distill."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 7
+ },
+ "rejected_by_verifier": []
+}

@@ -6561,6 +6561,114 @@
   "how": "alias"
  },
  {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "Amortized synthesis compaction",
+  "type": "Concept",
+  "quote": "Amortized synthesis compaction pays off only when one corpus is queried many times",
+  "id": "amortized-synthesis-compaction",
+  "how": "new"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "Per-context methods",
+  "type": "Concept",
+  "quote": "while per-context methods re-optimize at every invocation",
+  "id": "per-context-methods",
+  "how": "new"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "Still",
+  "type": "Method",
+  "quote": "According to the Still source, the compactor is a small per-layer Perceiver trained once against the frozen base model",
+  "id": "still",
+  "how": "alias"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "Perceiver",
+  "type": "Tool",
+  "quote": "the compactor is a small per-layer Perceiver trained once against the frozen base model",
+  "id": "perceiver",
+  "how": "new"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "RULER",
+  "type": "Dataset",
+  "quote": "On matched RULER training, Still beats KV-Distill",
+  "id": "ruler",
+  "how": "new"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "KV-Distill",
+  "type": "Method",
+  "quote": "Still beats KV-Distill, the amortized selection neighbor, by 8 to 22 points in 16 of 18 cells",
+  "id": "kv-distill",
+  "how": "new"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "multi_lexsum",
+  "type": "Dataset",
+  "quote": "multi_lexsum scored by a GPT-4o judge recovers 74 to 95% of the full-context gain",
+  "id": "multi_lexsum",
+  "how": "new"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "multi_lexsum scored by a GPT-4o judge recovers 74 to 95% of the full-context gain",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "GovReport/QMSum",
+  "type": "Dataset",
+  "quote": "on held-out GovReport/QMSum at the same 16k context and K=1024 budget Still wins",
+  "id": "govreport-qmsum",
+  "how": "new"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "LongBench v1",
+  "type": "Dataset",
+  "quote": "Still wins 300 of 500 pairwise LongBench v1 comparisons",
+  "id": "longbench-v1",
+  "how": "new"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "GPT-5.5",
+  "type": "Tool",
+  "quote": "improves the mean GPT-5.5 judge score by 5.4 points over KV-Distill",
+  "id": "gpt-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+  "kind": "evergreen",
+  "surface": "compact accuracy",
+  "type": "Metric",
+  "quote": "reaches 40.7% compact accuracy",
+  "id": "compact-accuracy",
+  "how": "new"
+ },
+ {
   "note": "an-agentic-judge-earns-trust-through-held-out-reviewed-records-not-its-own-verdict",
   "kind": "evergreen",
   "surface": "agentic judge",
@@ -42720,7 +42828,7 @@
   "type": "Method",
   "quote": "A drift check with 30 scenarios across three versions exposes gate margins.",
   "id": "drift-check",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
@@ -42738,7 +42846,7 @@
   "type": "Concept",
   "quote": "Tracking one blended score hides regressions.",
   "id": "blended-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-evaluation-for-ai-agents-from-offline-evals-to-production-monitoring",
@@ -42747,7 +42855,7 @@
   "type": "Concept",
   "quote": "Judges drift as prompts and models change.",
   "id": "judge-drift",
-  "how": "auto-merge string=0.96 cos=0.95"
+  "how": "alias"
  },
  {
   "note": "notes-on-continuous-llm-evaluation-a-practical-guide-for-production-teams-mlflow",
@@ -75609,6 +75717,69 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+  "kind": "source-note",
+  "surface": "Still",
+  "type": "Method",
+  "quote": "Still is a small per-layer Perceiver module trained once against a frozen base model",
+  "id": "still",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+  "kind": "source-note",
+  "surface": "Perceiver",
+  "type": "Method",
+  "quote": "A small per-layer Perceiver produces compact keys and values in one forward pass",
+  "id": "perceiver",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+  "kind": "source-note",
+  "surface": "KV-Distill",
+  "type": "Method",
+  "quote": "Still beats amortized selection (KV-Distill) by 8-22 accuracy points on RULER",
+  "id": "kv-distill",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+  "kind": "source-note",
+  "surface": "H2O",
+  "type": "Method",
+  "quote": "selection methods (H2O, SnapKV, StreamingLLM) degrade under tight budgets",
+  "id": "h2o",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+  "kind": "source-note",
+  "surface": "RULER",
+  "type": "Dataset",
+  "quote": "RULER at 32k/64k/128k shows the margins",
+  "id": "ruler",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+  "kind": "source-note",
+  "surface": "multi_lexsum",
+  "type": "Dataset",
+  "quote": "On multi_lexsum scored by HELMET GPT-4o judge, Still recovers 74-95%",
+  "id": "multi_lexsum",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+  "kind": "source-note",
+  "surface": "accuracy",
+  "type": "Metric",
+  "quote": "Still beats amortized selection (KV-Distill) by 8-22 accuracy points on RULER",
+  "id": "accuracy",
+  "how": "alias"
+ },
+ {
   "note": "notes-on-stolen-thoughts-how-encrypted-ai-reasoning-leaked-api-keys-and-passwords",
   "kind": "source-note",
   "surface": "reasoning blocks",
@@ -104442,7 +104613,7 @@
   "type": "Tool",
   "quote": "In the ContextQA source, each case is tagged trace:<id>",
   "id": "contextqa",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
@@ -104451,7 +104622,7 @@
   "type": "Concept",
   "quote": "tagged with its trace ID",
   "id": "trace-id",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
@@ -104496,7 +104667,7 @@
   "type": "Metric",
   "quote": "task success rate, tool call accuracy, hallucination rate, p95 latency, and cost per task get separate thresholds",
   "id": "task-success-rate",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
@@ -104514,7 +104685,7 @@
   "type": "Metric",
   "quote": "a 24-hour rolling score that drops below baseline alerts",
   "id": "24-hour-rolling-score",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
@@ -104532,7 +104703,7 @@
   "type": "Concept",
   "quote": "adds it to the offline set with the next sprint",
   "id": "offline-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",

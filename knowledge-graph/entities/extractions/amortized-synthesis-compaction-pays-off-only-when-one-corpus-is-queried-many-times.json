@@ -1,0 +1,147 @@
+{
+ "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "3de88dd2ab8524f8",
+ "extracted_at": "2026-12-16T00:13:42-05:00",
+ "prompt_tokens": 1795,
+ "completion_tokens": 4231,
+ "reasoning_tokens": 3155,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 143.6,
+ "completion_tokens_all": 4231,
+ "entities": [
+  {
+   "name": "Amortized synthesis compaction",
+   "type": "Concept",
+   "quote": "Amortized synthesis compaction pays off only when one corpus is queried many times"
+  },
+  {
+   "name": "Per-context methods",
+   "type": "Concept",
+   "quote": "while per-context methods re-optimize at every invocation"
+  },
+  {
+   "name": "Still",
+   "type": "Method",
+   "quote": "According to the Still source, the compactor is a small per-layer Perceiver trained once against the frozen base model"
+  },
+  {
+   "name": "Perceiver",
+   "type": "Tool",
+   "quote": "the compactor is a small per-layer Perceiver trained once against the frozen base model"
+  },
+  {
+   "name": "RULER",
+   "type": "Dataset",
+   "quote": "On matched RULER training, Still beats KV-Distill"
+  },
+  {
+   "name": "KV-Distill",
+   "type": "Method",
+   "quote": "Still beats KV-Distill, the amortized selection neighbor, by 8 to 22 points in 16 of 18 cells"
+  },
+  {
+   "name": "multi_lexsum",
+   "type": "Dataset",
+   "quote": "multi_lexsum scored by a GPT-4o judge recovers 74 to 95% of the full-context gain"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "multi_lexsum scored by a GPT-4o judge recovers 74 to 95% of the full-context gain"
+  },
+  {
+   "name": "GovReport/QMSum",
+   "type": "Dataset",
+   "quote": "on held-out GovReport/QMSum at the same 16k context and K=1024 budget Still wins"
+  },
+  {
+   "name": "LongBench v1",
+   "type": "Dataset",
+   "quote": "Still wins 300 of 500 pairwise LongBench v1 comparisons"
+  },
+  {
+   "name": "GPT-5.5",
+   "type": "Tool",
+   "quote": "improves the mean GPT-5.5 judge score by 5.4 points over KV-Distill"
+  },
+  {
+   "name": "compact accuracy",
+   "type": "Metric",
+   "quote": "reaches 40.7% compact accuracy"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Amortized synthesis compaction",
+   "relation": "contrasts_with",
+   "target": "Per-context methods",
+   "quote": "Amortized synthesis compaction pays off only when one corpus is queried many times: the training pass is paid once, and the per-query cost is a forward pass, while per-context methods re-optimize at every invocation",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts amortized compaction with per-context re-optimization."
+  },
+  {
+   "source": "Still",
+   "relation": "uses",
+   "target": "Perceiver",
+   "quote": "According to the Still source, the compactor is a small per-layer Perceiver trained once against the frozen base model",
+   "verifier": "supported",
+   "verifier_reason": "Quote states the compactor is a small per-layer Perceiver.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Still",
+   "relation": "improves_on",
+   "target": "KV-Distill",
+   "quote": "Still beats KV-Distill, the amortized selection neighbor, by 8 to 22 points in 16 of 18 cells",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Still beats KV-Distill by 8 to 22 points."
+  },
+  {
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "LongBench v1",
+   "quote": "Still wins 300 of 500 pairwise LongBench v1 comparisons",
+   "verifier": "supported",
+   "verifier_reason": "Quote directly reports Still winning LongBench v1 comparisons."
+  },
+  {
+   "source": "Still",
+   "relation": "measured_by",
+   "target": "compact accuracy",
+   "quote": "A 256k-token single-pass Still compactor at 100x reaches 40.7% compact accuracy",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports 40.7% compact accuracy for Still."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 7
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "RULER",
+   "quote": "On matched RULER training, Still beats KV-Distill",
+   "verifier": "co_mention",
+   "verifier_reason": "Quote mentions matched RULER training, not evaluation on RULER."
+  },
+  {
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "GovReport/QMSum",
+   "quote": "on held-out GovReport/QMSum at the same 16k context and K=1024 budget Still wins 300 of 500 pairwise LongBench v1 comparisons",
+   "verifier": "co_mention",
+   "verifier_reason": "GovReport/QMSum is mentioned as held-out, but comparisons are LongBench v1."
+  }
+ ]
+}

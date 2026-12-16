@@ -44463,6 +44463,66 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "amortized-synthesis-compaction": {
+   "name": "Amortized synthesis compaction",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "per-context-methods": {
+   "name": "Per-context methods",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "perceiver": {
+   "name": "Perceiver",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ruler": {
+   "name": "RULER",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "kv-distill": {
+   "name": "KV-Distill",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "multi_lexsum": {
+   "name": "multi_lexsum",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "govreport-qmsum": {
+   "name": "GovReport/QMSum",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "longbench-v1": {
+   "name": "LongBench v1",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "compact-accuracy": {
+   "name": "compact accuracy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "h2o": {
+   "name": "H2O",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -66028,6 +66088,26 @@
    "string": 0.833,
    "cosine": 0.852,
    "note": "trace-tagged-regression-cases-make-blocking-gates-enforce-the-eval-loop",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Per-context methods",
+   "b": "Clip-context",
+   "b_id": "clip-context",
+   "string": 0.783,
+   "cosine": 0.744,
+   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "KV-Distill",
+   "b": "Distill",
+   "b_id": "distill",
+   "string": 0.824,
+   "cosine": 0.82,
+   "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

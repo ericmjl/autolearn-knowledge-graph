@@ -1,0 +1,70 @@
+{
+ "note": "amortized-synthesis-compaction-pays-off-only-when-one-corpus-is-queried-many-times",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1129,
+ "completion_tokens": 1596,
+ "reasoning_tokens": 1307,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 46.3,
+ "completion_tokens_all": 1596,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Amortized synthesis compaction",
+   "relation": "contrasts_with",
+   "target": "Per-context methods",
+   "verdict": "supported",
+   "reason": "Quote contrasts amortized compaction with per-context re-optimization."
+  },
+  {
+   "id": 1,
+   "source": "Still",
+   "relation": "uses",
+   "target": "Perceiver",
+   "verdict": "supported",
+   "reason": "Quote states the compactor is a small per-layer Perceiver."
+  },
+  {
+   "id": 2,
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "RULER",
+   "verdict": "co_mention",
+   "reason": "Quote mentions matched RULER training, not evaluation on RULER."
+  },
+  {
+   "id": 3,
+   "source": "Still",
+   "relation": "improves_on",
+   "target": "KV-Distill",
+   "verdict": "supported",
+   "reason": "Quote says Still beats KV-Distill by 8 to 22 points."
+  },
+  {
+   "id": 4,
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "GovReport/QMSum",
+   "verdict": "co_mention",
+   "reason": "GovReport/QMSum is mentioned as held-out, but comparisons are LongBench v1."
+  },
+  {
+   "id": 5,
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "LongBench v1",
+   "verdict": "supported",
+   "reason": "Quote directly reports Still winning LongBench v1 comparisons."
+  },
+  {
+   "id": 6,
+   "source": "Still",
+   "relation": "measured_by",
+   "target": "compact accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports 40.7% compact accuracy for Still."
+  }
+ ]
+}

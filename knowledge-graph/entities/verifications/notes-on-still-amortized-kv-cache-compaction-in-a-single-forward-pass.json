@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-still-amortized-kv-cache-compaction-in-a-single-forward-pass",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1183,
+ "completion_tokens": 1165,
+ "reasoning_tokens": 909,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 42.0,
+ "completion_tokens_all": 1165,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Still",
+   "relation": "uses",
+   "target": "Perceiver",
+   "verdict": "supported",
+   "reason": "Quote says Still trains one Perceiver module."
+  },
+  {
+   "id": 1,
+   "source": "Still",
+   "relation": "improves_on",
+   "target": "KV-Distill",
+   "verdict": "supported",
+   "reason": "Quote says Still beats KV-Distill by accuracy points."
+  },
+  {
+   "id": 2,
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "RULER",
+   "verdict": "supported",
+   "reason": "Quote places the comparison on RULER."
+  },
+  {
+   "id": 3,
+   "source": "Still",
+   "relation": "evaluated_on",
+   "target": "multi_lexsum",
+   "verdict": "supported",
+   "reason": "Quote says Still recovers gains on multi_lexsum."
+  },
+  {
+   "id": 4,
+   "source": "Still",
+   "relation": "contrasts_with",
+   "target": "H2O",
+   "verdict": "supported",
+   "reason": "Quote contrasts Still with H2O-like selection methods."
+  },
+  {
+   "id": 5,
+   "source": "Still",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Quote reports Still's gain in accuracy points."
+  },
+  {
+   "id": 6,
+   "source": "KV-Distill",
+   "relation": "measured_by",
+   "target": "accuracy",
+   "verdict": "supported",
+   "reason": "Comparison is by accuracy points against KV-Distill."
+  }
+ ]
+}
