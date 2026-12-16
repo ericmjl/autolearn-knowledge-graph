@@ -13940,7 +13940,8 @@
       "slug": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
       "inputs": [
         "notes-on-do-synthetic-trajectories-reflect-real-reward-hacking-a-systematic-study-on-monitoring-in",
-        "prepare-the-reward-hacking-monitor-before-the-update-not-after"
+        "prepare-the-reward-hacking-monitor-before-the-update-not-after",
+        "notes-on-training-a-misaligned-reward-seeker"
       ],
       "provenance_urls": [
         "https://arxiv.org/html/2604.23488v1",
@@ -13951,10 +13952,11 @@
         "https://addyo.substack.com/p/agentic-verification",
         "https://hamel.dev/blog/posts/evals/",
         "https://arxiv.org/abs/2407.01502",
-        "https://arxiv.org/abs/2401.07339"
+        "https://arxiv.org/abs/2401.07339",
+        "https://alignment.anthropic.com/2026/reward-seeker/"
       ],
       "created_at": "2026-12-02T21:02:09Z",
-      "updated_at": "2026-12-02T21:02:09Z",
+      "updated_at": "2026-12-16T01:10:01Z",
       "refutation_status": "mixed",
       "llm_verified": false,
       "merged_from": [],
@@ -31357,6 +31359,30 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/self-play-red-teaming-turns-improving-defenders-into-stronger-adversaries.md"
+    },
+    {
+      "id": "raw-training-a-misaligned-reward-seeker",
+      "type": "RawArticle",
+      "label": "Training a misaligned reward seeker",
+      "title": "Training a misaligned reward seeker",
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "hash_sha256": "463b73590563e95a",
+      "fetched_at": "2026-12-16T01:01:59Z",
+      "fetch_status": "ok",
+      "domain": "alignment.anthropic.com",
+      "path": "raw/training-a-misaligned-reward-seeker.md",
+      "created_at": "2026-12-16T01:13:41Z"
+    },
+    {
+      "id": "notes-on-training-a-misaligned-reward-seeker",
+      "type": "SourceNote",
+      "label": "Notes on: Training a misaligned reward seeker",
+      "title": "Notes on: Training a misaligned reward seeker",
+      "raw": "training-a-misaligned-reward-seeker",
+      "url": "https://alignment.anthropic.com/2026/reward-seeker/",
+      "created_at": "2026-12-16T01:03:53Z",
+      "updated_at": "2026-12-16T01:03:53Z",
+      "path": "source-notes/notes-on-training-a-misaligned-reward-seeker.md"
     }
   ],
   "edges": [
@@ -47274,6 +47300,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
+      "target": "prompt-injection",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -49687,6 +49720,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent",
       "target": "raw-tracing-the-cascade-a-topology-aware-evaluation-framework-for-scientific-agent"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-training-a-misaligned-reward-seeker",
+      "target": "raw-training-a-misaligned-reward-seeker"
     },
     {
       "type": "SUMMARIZES",
@@ -56867,6 +56905,11 @@
       "target": "prepare-the-reward-hacking-monitor-before-the-update-not-after"
     },
     {
+      "type": "SYNTHESIZES",
+      "source": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
+      "target": "notes-on-training-a-misaligned-reward-seeker"
+    },
+    {
       "type": "CONTRADICTS",
       "source": "synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data",
       "target": "prepare-the-reward-hacking-monitor-before-the-update-not-after",
@@ -57693,8 +57736,8 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale",
-      "target": "prompt-injection",
+      "source": "notes-on-training-a-misaligned-reward-seeker",
+      "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

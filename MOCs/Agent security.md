@@ -95,6 +95,7 @@
 - [[notes-on-subagent|Subagent]]
 - [[notes-on-proxy-reward-internalization-and-mechanistic-exploitation-a-learned-precursor-to-reward|Proxy Reward Internalization and Mechanistic Exploitation: A Learned Precursor to Reward Hacking and Its Generalization]]
 - [[notes-on-gpt-red-automated-red-teaming-via-self-play-at-scale|GPT-Red: Automated Red Teaming via Self-Play at Scale]]
+- [[notes-on-training-a-misaligned-reward-seeker|Training a misaligned reward seeker]]
 
 ## Notes
 

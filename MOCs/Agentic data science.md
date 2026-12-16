@@ -34,6 +34,7 @@ Agents that do data analysis and exploration: notebooks, dataframes, SQL, plotti
 - [[topology-weighted-severity-ranks-hub-concentrated-errors-above-peripheral-ones|Topology-weighted severity ranks hub-concentrated errors above peripheral ones]]
 - [[subagent-reports-are-graded-against-the-child-log-directory-log|Subagent reports are graded against the child log directory log]]
 - [[coverage-breadth-in-red-team-reports-hides-architectural-failure-modes|Coverage breadth in red-team reports hides architectural failure modes]]
+- [[synthetic-trained-reward-hacking-monitors-fail-on-in-the-wild-data|Synthetic-trained reward-hacking monitors fail on in-the-wild data]]
 
 ## Open questions
 
