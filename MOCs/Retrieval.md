@@ -120,6 +120,7 @@ How agents find, rank, ground, and keep external evidence: RAG, hybrid search, e
 - [[role-anchored-debate-over-a-shared-evidence-pool-recovers-omitted-context-under-noisy|Role-anchored debate over a shared evidence pool recovers omitted context under noisy retrieval]]
 - [[hierarchical-contamination-detection-catches-semantic-benchmark-leakage-that-token-checks|Hierarchical contamination detection catches semantic benchmark leakage that token checks miss]]
 - [[content-anchored-labels-keep-a-golden-set-true-across-re-chunks|Content-anchored labels keep a golden set true across re-chunks]]
+- [[lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls|Lint keeps an agent-kept wiki honest by separating defects from judgment calls]]
 
 ## See also
 

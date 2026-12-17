@@ -101,6 +101,7 @@
 - [[notes-on-encrypted-reasoning-trace-security-for-api-teams-volanea|Encrypted Reasoning Trace Security for API Teams | Volanea]]
 - [[notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in|GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).]]
 - [[notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection|ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection]]
+- [[notes-on-wiki-lint-dexio-clawhub|Wiki Lint (Dexio) — ClawHub]]
 
 ## Notes
 
