@@ -1,0 +1,70 @@
+{
+ "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1196,
+ "completion_tokens": 1266,
+ "reasoning_tokens": 981,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 30.6,
+ "completion_tokens_all": 1266,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "intrinsic hallucinations",
+   "relation": "depends_on",
+   "target": "attention aggregation",
+   "verdict": "supported",
+   "reason": "Quote says intrinsic hallucinations need attention aggregation as the instrument."
+  },
+  {
+   "id": 1,
+   "source": "attention aggregation",
+   "relation": "contrasts_with",
+   "target": "sampling-based methods",
+   "verdict": "supported",
+   "reason": "Quote contrasts attention aggregation with sampling-based methods."
+  },
+  {
+   "id": 2,
+   "source": "semantic entropy",
+   "relation": "evaluated_on",
+   "target": "PreciseWikiQA",
+   "verdict": "supported",
+   "reason": "Quote says semantic entropy wins PreciseWikiQA."
+  },
+  {
+   "id": 3,
+   "source": "semantic entropy",
+   "relation": "evaluated_on",
+   "target": "SQuAD-v2",
+   "verdict": "supported",
+   "reason": "Quote says semantic entropy performs poorly on SQuAD-v2 unanswerable."
+  },
+  {
+   "id": 4,
+   "source": "semantic entropy",
+   "relation": "evaluated_on",
+   "target": "FaithEval",
+   "verdict": "supported",
+   "reason": "Quote says semantic entropy performs poorly on FaithEval counterfactual subsets."
+  },
+  {
+   "id": 5,
+   "source": "Mistral-7B",
+   "relation": "evaluated_on",
+   "target": "SQuAD-v2",
+   "verdict": "supported",
+   "reason": "Quote says Mistral-7B answers SQuAD-v2 unanswerable questions."
+  },
+  {
+   "id": 6,
+   "source": "Mistral-7B",
+   "relation": "measured_by",
+   "target": "AlignScore",
+   "verdict": "supported",
+   "reason": "Quote reports an AlignScore of 0.27 for Mistral-7B."
+  }
+ ]
+}

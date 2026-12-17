@@ -8487,6 +8487,114 @@
   "how": "alias"
  },
  {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "intrinsic hallucinations",
+  "type": "Concept",
+  "quote": "Intrinsic hallucinations need a different instrument than extrinsic ones: attention aggregation over input tokens catches contradictions with the provided context, while sampling-based methods miss them.",
+  "id": "intrinsic-hallucinations",
+  "how": "alias"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "attention aggregation",
+  "type": "Method",
+  "quote": "Intrinsic hallucinations need a different instrument than extrinsic ones: attention aggregation over input tokens catches contradictions with the provided context, while sampling-based methods miss them.",
+  "id": "attention-aggregation",
+  "how": "new"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "sampling-based methods",
+  "type": "Method",
+  "quote": "Intrinsic hallucinations need a different instrument than extrinsic ones: attention aggregation over input tokens catches contradictions with the provided context, while sampling-based methods miss them.",
+  "id": "sampling-based-methods",
+  "how": "new"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "RAUQ variants",
+  "type": "Method",
+  "quote": "Its RAUQ variants select uncertainty-aware heads by maximal predecessor-to-current-token attention",
+  "id": "rauq-variants",
+  "how": "new"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "semantic entropy",
+  "type": "Metric",
+  "quote": "semantic entropy wins the extrinsic benchmarks like PreciseWikiQA, but it performs poorly on SQuAD-v2 unanswerable and FaithEval counterfactual subsets",
+  "id": "semantic-entropy",
+  "how": "new"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "PreciseWikiQA",
+  "type": "Dataset",
+  "quote": "semantic entropy wins the extrinsic benchmarks like PreciseWikiQA, but it performs poorly on SQuAD-v2 unanswerable and FaithEval counterfactual subsets",
+  "id": "precisewikiqa",
+  "how": "new"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "SQuAD-v2",
+  "type": "Dataset",
+  "quote": "semantic entropy wins the extrinsic benchmarks like PreciseWikiQA, but it performs poorly on SQuAD-v2 unanswerable and FaithEval counterfactual subsets",
+  "id": "squad-v2",
+  "how": "new"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "FaithEval",
+  "type": "Dataset",
+  "quote": "semantic entropy wins the extrinsic benchmarks like PreciseWikiQA, but it performs poorly on SQuAD-v2 unanswerable and FaithEval counterfactual subsets",
+  "id": "faitheval",
+  "how": "alias"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "Mistral-7B",
+  "type": "Tool",
+  "quote": "Mistral-7B answers SQuAD-v2 unanswerable questions with an AlignScore of 0.27",
+  "id": "mistral-7b",
+  "how": "alias"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "AlignScore",
+  "type": "Metric",
+  "quote": "Mistral-7B answers SQuAD-v2 unanswerable questions with an AlignScore of 0.27",
+  "id": "alignscore",
+  "how": "new"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "Sentinel-ModernBERT",
+  "type": "Tool",
+  "quote": "A Sentinel-ModernBERT pre-filter, a token-level detector and an NLI explainer catch fact-seeking errors against evidence",
+  "id": "sentinel-modernbert",
+  "how": "new"
+ },
+ {
+  "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+  "kind": "evergreen",
+  "surface": "NLI explainer",
+  "type": "Method",
+  "quote": "A Sentinel-ModernBERT pre-filter, a token-level detector and an NLI explainer catch fact-seeking errors against evidence",
+  "id": "nli-explainer",
+  "how": "new"
+ },
+ {
   "note": "audit-benchmark-instructions-and-graders-before-trusting-scores",
   "kind": "evergreen",
   "surface": "benchmark score",
@@ -78594,7 +78702,7 @@
   "type": "Tool",
   "quote": "It describes ProvenanceGuard, a verification layer that checks source lineage as a separate concern from fact verification",
   "id": "provenanceguard",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
@@ -78612,7 +78720,7 @@
   "type": "Method",
   "quote": "MCP itself has no built-in provenance primitives, so orchestration layers must build this discipline on top of the protocol",
   "id": "orchestration-layers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
@@ -78621,7 +78729,7 @@
   "type": "Method",
   "quote": "ProvenanceGuard runs a claim decomposer, a citation mapper (regex or LLM) to turn phrases like \"According to X\" into tool names",
   "id": "claim-decomposer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
@@ -78630,7 +78738,7 @@
   "type": "Method",
   "quote": "ProvenanceGuard runs a claim decomposer, a citation mapper (regex or LLM) to turn phrases like \"According to X\" into tool names",
   "id": "citation-mapper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
@@ -78639,7 +78747,7 @@
   "type": "Tool",
   "quote": "ProvenanceGuard runs a claim decomposer, a citation mapper (regex or LLM) to turn phrases like \"According to X\" into tool names, and a fine-grained NLI model",
   "id": "fine-grained-nli-model",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
@@ -78648,7 +78756,7 @@
   "type": "Tool",
   "quote": "a fine-grained NLI model (often fine-tuned DeBERTa) over the cited tool's evidence only",
   "id": "deberta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
@@ -78657,7 +78765,7 @@
   "type": "Concept",
   "quote": "Cross-source conflation is the dangerous failure: a claim true in the pool but false in the cited source must be blocked, repaired, or downgraded.",
   "id": "cross-source-conflation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
@@ -78666,7 +78774,7 @@
   "type": "Concept",
   "quote": "Traditional fact-checkers (RAGAS, MiniCheck, AlignScore, SummaC) do not track which tool provided which sentence.",
   "id": "traditional-fact-checkers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
@@ -78675,7 +78783,7 @@
   "type": "Concept",
   "quote": "Fabricated citations and imperfect NLI models are the main failure modes, and need their own controls.",
   "id": "fabricated-citations",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -83104,6 +83212,114 @@
   "quote": "Layer 5 checks full multi-turn tasks with tool use and branching state",
   "id": "tool-use",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "The Map of Misbelief",
+  "type": "Paper",
+  "quote": "# Notes on: The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
+  "id": "map-of-misbelief",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "intrinsic hallucinations",
+  "type": "Concept",
+  "quote": "distinguishing intrinsic hallucinations (output contradicts or oversteps the input context) from extrinsic hallucinations",
+  "id": "intrinsic-hallucinations",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "extrinsic hallucinations",
+  "type": "Concept",
+  "quote": "extrinsic hallucinations (output unsupported by training knowledge)",
+  "id": "extrinsic-hallucinations",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "Semantic Entropy",
+  "type": "Method",
+  "quote": "sampling-based methods like Semantic Entropy work well for extrinsic detection but fail on intrinsic ones",
+  "id": "semantic-entropy",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "RAUQ",
+  "type": "Method",
+  "quote": "RAUQ variants that aggregate attention over the input or across all past tokens",
+  "id": "rauq",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "Mistral-7B",
+  "type": "Tool",
+  "quote": "For Mistral-7B, RAUQ Mean Heads scores",
+  "id": "mistral-7b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "PreciseWikiQA",
+  "type": "Dataset",
+  "quote": "(PreciseWikiQA and NonExistentRefusal-MixedEntities)",
+  "id": "precisewikiqa",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "NonExistentRefusal-MixedEntities",
+  "type": "Dataset",
+  "quote": "(PreciseWikiQA and NonExistentRefusal-MixedEntities)",
+  "id": "nonexistentrefusal-mixedentities",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "SQuAD-v2",
+  "type": "Dataset",
+  "quote": "performs poorly on SQuAD-v2 unanswerable",
+  "id": "squad-v2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "FaithEval",
+  "type": "Dataset",
+  "quote": "FaithEval counterfactual and inconsistent subsets",
+  "id": "faitheval",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "AlignScore",
+  "type": "Metric",
+  "quote": "an AlignScore of only 0.27",
+  "id": "alignscore",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+  "kind": "source-note",
+  "surface": "EigenScore",
+  "type": "Method",
+  "quote": "compared to Semantic Entropy and EigenScore",
+  "id": "eigenscore",
+  "how": "new"
  },
  {
   "note": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
@@ -104883,7 +105099,7 @@
   "type": "Concept",
   "quote": "Source-aware verification closes the gap pooled entailment cannot close",
   "id": "source-aware-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
@@ -104892,7 +105108,7 @@
   "type": "Concept",
   "quote": "Source-aware verification closes the gap pooled entailment cannot close",
   "id": "pooled-entailment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
@@ -104910,7 +105126,7 @@
   "type": "Method",
   "quote": "runs fine-grained NLI entailment inside that cited source's output only",
   "id": "fine-grained-nli-entailment",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
@@ -104919,7 +105135,7 @@
   "type": "Method",
   "quote": "so batch verification, selective checks on high-stakes citations, and cached entailment keep the overhead survivable",
   "id": "batch-verification",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
@@ -104928,7 +105144,7 @@
   "type": "Concept",
   "quote": "Premise decoupling measures how a verifier flips on per-question outcomes",
   "id": "premise-decoupling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
@@ -104937,7 +105153,7 @@
   "type": "Concept",
   "quote": "source decoupling measures whether each claim actually comes from the tool it names",
   "id": "source-decoupling",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",

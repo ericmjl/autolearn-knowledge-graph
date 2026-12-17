@@ -1,0 +1,62 @@
+{
+ "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+ "verifier_version": "v2",
+ "candidates": 6,
+ "prompt_tokens": 1190,
+ "completion_tokens": 768,
+ "reasoning_tokens": 512,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 25.2,
+ "completion_tokens_all": 768,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "intrinsic hallucinations",
+   "relation": "contrasts_with",
+   "target": "extrinsic hallucinations",
+   "verdict": "supported",
+   "reason": "Quote explicitly distinguishes intrinsic from extrinsic hallucinations."
+  },
+  {
+   "id": 1,
+   "source": "Semantic Entropy",
+   "relation": "evaluated_on",
+   "target": "PreciseWikiQA",
+   "verdict": "supported",
+   "reason": "Quote says Semantic Entropy is strongest on PreciseWikiQA."
+  },
+  {
+   "id": 2,
+   "source": "Semantic Entropy",
+   "relation": "evaluated_on",
+   "target": "NonExistentRefusal-MixedEntities",
+   "verdict": "supported",
+   "reason": "Quote lists NonExistentRefusal-MixedEntities among strongest benchmarks."
+  },
+  {
+   "id": 3,
+   "source": "Semantic Entropy",
+   "relation": "evaluated_on",
+   "target": "SQuAD-v2",
+   "verdict": "supported",
+   "reason": "Quote says Semantic Entropy performs poorly on SQuAD-v2 unanswerable."
+  },
+  {
+   "id": 4,
+   "source": "RAUQ",
+   "relation": "evaluated_on",
+   "target": "SQuAD-v2",
+   "verdict": "supported",
+   "reason": "Quote says RAUQ variants outperform on SQuAD-v2 unanswerable portion."
+  },
+  {
+   "id": 5,
+   "source": "Mistral-7B",
+   "relation": "measured_by",
+   "target": "AlignScore",
+   "verdict": "supported",
+   "reason": "Quote gives Mistral-7B an AlignScore of 0.27."
+  }
+ ]
+}

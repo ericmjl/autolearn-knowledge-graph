@@ -46649,6 +46649,90 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "attention-aggregation": {
+   "name": "attention aggregation",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sampling-based-methods": {
+   "name": "sampling-based methods",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rauq-variants": {
+   "name": "RAUQ variants",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "semantic-entropy": {
+   "name": "semantic entropy",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "precisewikiqa": {
+   "name": "PreciseWikiQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "squad-v2": {
+   "name": "SQuAD-v2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "alignscore": {
+   "name": "AlignScore",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sentinel-modernbert": {
+   "name": "Sentinel-ModernBERT",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nli-explainer": {
+   "name": "NLI explainer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "map-of-misbelief": {
+   "name": "The Map of Misbelief",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "extrinsic-hallucinations": {
+   "name": "extrinsic hallucinations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "rauq": {
+   "name": "RAUQ",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "nonexistentrefusal-mixedentities": {
+   "name": "NonExistentRefusal-MixedEntities",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eigenscore": {
+   "name": "EigenScore",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -69554,6 +69638,56 @@
    "string": 0.757,
    "cosine": 0.764,
    "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "sampling-based methods",
+   "b": "sampling gap",
+   "b_id": "sampling-gap",
+   "string": 0.769,
+   "cosine": 0.75,
+   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "RAUQ variants",
+   "b": "Qwen variants",
+   "b_id": "qwen-variants",
+   "string": 0.75,
+   "cosine": 0.683,
+   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AlignScore",
+   "b": "train score",
+   "b_id": "train-score",
+   "string": 0.762,
+   "cosine": 0.671,
+   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Sentinel-ModernBERT",
+   "b": "Sentinel ModernBERT classifier",
+   "b_id": "sentinel-modernbert-classifier",
+   "string": 0.776,
+   "cosine": 0.891,
+   "note": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "extrinsic hallucinations",
+   "b": "intrinsic hallucinations",
+   "b_id": "intrinsic-hallucinations",
+   "string": 0.913,
+   "cosine": 0.821,
+   "note": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
