@@ -2946,6 +2946,13 @@
   "publication": "arXiv",
   "date": "2026-05-08"
  },
+ "regression-testing-non-deterministic-ai-agents-in-ci": {
+  "title": "Regression testing non-deterministic AI agents in CI",
+  "url": "https://www.dailyferment.com/regression-testing-non-deterministic-ai-agents-ci-retries/",
+  "authors": "Rana Bilal Zafar",
+  "publication": "Daily Ferment",
+  "date": "2026-09-27"
+ },
  "reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models": {
   "title": "Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias",
   "url": "https://arxiv.org/html/2606.19544v1",
