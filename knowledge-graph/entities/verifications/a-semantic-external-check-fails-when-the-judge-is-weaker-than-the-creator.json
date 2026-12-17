@@ -1,0 +1,46 @@
+{
+ "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 948,
+ "completion_tokens": 580,
+ "reasoning_tokens": 414,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 16.2,
+ "completion_tokens_all": 580,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "semantic external check",
+   "relation": "depends_on",
+   "target": "judge",
+   "verdict": "supported",
+   "reason": "Check fails when judge is weaker, implying dependence on judge strength."
+  },
+  {
+   "id": 1,
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "creator",
+   "verdict": "co_mention",
+   "reason": "Judge must match creator strength; no dependency asserted."
+  },
+  {
+   "id": 2,
+   "source": "Opus 5.5",
+   "relation": "measured_by",
+   "target": "agreement",
+   "verdict": "supported",
+   "reason": "Opus 5.5 is identified by highest agreement against human scorer."
+  },
+  {
+   "id": 3,
+   "source": "calibration",
+   "relation": "measured_by",
+   "target": "judge-versus-human agreement",
+   "verdict": "supported",
+   "reason": "Judge-versus-human agreement is tracked as the calibration signal."
+  }
+ ]
+}

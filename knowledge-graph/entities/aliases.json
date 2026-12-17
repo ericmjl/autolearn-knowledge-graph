@@ -21221,7 +21221,9 @@
   "swarm": {
    "name": "swarm",
    "type": "Concept",
-   "aliases": [],
+   "aliases": [
+    "Swarms"
+   ],
    "status": "auto"
   },
   "terminal-bench-science": {
@@ -47419,6 +47421,110 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "semantic-external-check": {
+   "name": "semantic external check",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "creator": {
+   "name": "creator",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "lifecycle-cost": {
+   "name": "lifecycle cost",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "difficulty-penalty": {
+   "name": "difficulty penalty",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "time-horizon": {
+   "name": "time horizon",
+   "type": "Concept",
+   "aliases": [
+    "time horizons"
+   ],
+   "status": "auto"
+  },
+  "ai-r-d-relevant-model-capabilities": {
+   "name": "AI R&D-relevant model capabilities",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "q4-2026-capability-post": {
+   "name": "Q4 2026 capability post",
+   "type": "Paper",
+   "aliases": [],
+   "status": "auto"
+  },
+  "verifiable-work": {
+   "name": "verifiable work",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judgment-heavy-work": {
+   "name": "judgment-heavy work",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "human-written-rubric": {
+   "name": "human-written rubric",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ai-judges": {
+   "name": "AI judges",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "high-lifecycle-cost-tasks": {
+   "name": "high-lifecycle-cost tasks",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judgment": {
+   "name": "judgment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "best-of-k": {
+   "name": "best-of-k",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "th2": {
+   "name": "TH2",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "th1.1": {
+   "name": "TH1.1",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "astra": {
+   "name": "Astra",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70664,6 +70770,66 @@
    "string": 0.857,
    "cosine": 0.781,
    "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "semantic external check",
+   "b": "external check",
+   "b_id": "external-check",
+   "string": 0.757,
+   "cosine": 0.877,
+   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "lifecycle cost",
+   "b": "lifecycle state",
+   "b_id": "lifecycle-state",
+   "string": 0.828,
+   "cosine": 0.783,
+   "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "verifiable work",
+   "b": "Verifiable tasks",
+   "b_id": "verifiable-tasks",
+   "string": 0.8,
+   "cosine": 0.892,
+   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "AI judges",
+   "b": "meta-judge",
+   "b_id": "meta-judge",
+   "string": 0.778,
+   "cosine": 0.786,
+   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judgment",
+   "b": "judge",
+   "b_id": "judge",
+   "string": 0.769,
+   "cosine": 0.861,
+   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "best-of-k",
+   "b": "Best-of-N",
+   "b_id": "best-of-n",
+   "string": 0.889,
+   "cosine": 0.881,
+   "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

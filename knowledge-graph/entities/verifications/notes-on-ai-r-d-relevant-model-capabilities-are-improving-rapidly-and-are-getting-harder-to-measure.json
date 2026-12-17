@@ -1,0 +1,70 @@
+{
+ "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+ "verifier_version": "v2",
+ "candidates": 7,
+ "prompt_tokens": 1176,
+ "completion_tokens": 786,
+ "reasoning_tokens": 516,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 13.0,
+ "completion_tokens_all": 786,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Q4 2026 capability post",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "supported",
+   "reason": "Quote attributes the Q4 2026 capability post to METR."
+  },
+  {
+   "id": 1,
+   "source": "verifiable work",
+   "relation": "contrasts_with",
+   "target": "judgment-heavy work",
+   "verdict": "supported",
+   "reason": "Quote sets verifiable work against judgment-heavy work."
+  },
+  {
+   "id": 2,
+   "source": "judgment",
+   "relation": "proposed_by",
+   "target": "METR",
+   "verdict": "supported",
+   "reason": "Quote says METR defines/refers to judgment."
+  },
+  {
+   "id": 3,
+   "source": "Swarms",
+   "relation": "improves_on",
+   "target": "best-of-k",
+   "verdict": "supported",
+   "reason": "Quote says Swarms are helpful compared to best-of-k."
+  },
+  {
+   "id": 4,
+   "source": "AI agents",
+   "relation": "evaluated_on",
+   "target": "TH2",
+   "verdict": "supported",
+   "reason": "Quote reports AI agent performance on TH2 task families."
+  },
+  {
+   "id": 5,
+   "source": "time horizons",
+   "relation": "evaluated_on",
+   "target": "TH1.1",
+   "verdict": "supported",
+   "reason": "Quote measures time horizons across TH1.1 and TH2."
+  },
+  {
+   "id": 6,
+   "source": "time horizons",
+   "relation": "evaluated_on",
+   "target": "TH2",
+   "verdict": "supported",
+   "reason": "Quote measures time horizons across TH1.1 and TH2."
+  }
+ ]
+}

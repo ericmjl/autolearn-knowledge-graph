@@ -3465,6 +3465,105 @@
   "how": "alias"
  },
  {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "semantic external check",
+  "type": "Concept",
+  "quote": "A semantic external check fails when the judge is weaker than the creator.",
+  "id": "semantic-external-check",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "judge",
+  "type": "Concept",
+  "quote": "the judge must sit at least as strong as the creator it grades",
+  "id": "judge",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "creator",
+  "type": "Concept",
+  "quote": "the judge must sit at least as strong as the creator it grades",
+  "id": "creator",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "Opus 5.5",
+  "type": "Tool",
+  "quote": "Opus 5.5, the judge with the highest agreement against the human scorer",
+  "id": "opus-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "agreement",
+  "type": "Metric",
+  "quote": "Opus 5.5, the judge with the highest agreement against the human scorer",
+  "id": "agreement",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "judge-versus-human agreement",
+  "type": "Metric",
+  "quote": "track judge-versus-human agreement as the calibration signal",
+  "id": "human-versus-judge-agreement",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "calibration",
+  "type": "Concept",
+  "quote": "track judge-versus-human agreement as the calibration signal",
+  "id": "calibration",
+  "how": "alias"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "lifecycle cost",
+  "type": "Concept",
+  "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon.",
+  "id": "lifecycle-cost",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "difficulty penalty",
+  "type": "Concept",
+  "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon.",
+  "id": "difficulty-penalty",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "time horizon",
+  "type": "Concept",
+  "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon.",
+  "id": "time-horizon",
+  "how": "new"
+ },
+ {
+  "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+  "kind": "evergreen",
+  "surface": "deterministic gates",
+  "type": "Concept",
+  "quote": "an abstaining judge above the deterministic gates",
+  "id": "deterministic-gates",
+  "how": "alias"
+ },
+ {
   "note": "a-shadow-set-surfaces-drift-the-green-gold-set-cannot-see",
   "kind": "evergreen",
   "surface": "Shadow set",
@@ -22353,7 +22452,7 @@
   "type": "Concept",
   "quote": "Guarded harness evolution trades adaptation for retention through a single historical-loss budget.",
   "id": "guarded-harness-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
@@ -22362,7 +22461,7 @@
   "type": "Concept",
   "quote": "the stability-plasticity problem moves from the model's parameters into the harness outside it",
   "id": "stability-plasticity-problem",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
@@ -22371,7 +22470,7 @@
   "type": "Concept",
   "quote": "which the authors call harness-level forgetting",
   "id": "harness-level-forgetting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
@@ -22380,7 +22479,7 @@
   "type": "Method",
   "quote": "Plasticity-HCL reaches a 62.98% final average",
   "id": "plasticity-hcl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
@@ -22389,7 +22488,7 @@
   "type": "Method",
   "quote": "Stability-HCL reaches 61.74%",
   "id": "stability-hcl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
@@ -22425,7 +22524,7 @@
   "type": "Dataset",
   "quote": "On the 50-task Minecraft curriculum",
   "id": "minecraft",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
@@ -22434,7 +22533,7 @@
   "type": "Method",
   "quote": "an evaluation-only anchor set, held fixed while candidates are generated",
   "id": "evaluation-only-anchor-set",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
@@ -22443,7 +22542,7 @@
   "type": "Metric",
   "quote": "reaches a 62.98% final average",
   "id": "final-average",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "guarded-harness-evolution-trades-adaptation-for-retention",
@@ -22452,7 +22551,7 @@
   "type": "Metric",
   "quote": "with 10.94% average forgetting",
   "id": "average-forgetting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "harness-choice-leaves-a-failure-fingerprint-that-replicates-across-models",
@@ -36826,6 +36925,186 @@
   "quote": "Continuous evaluation is a join across five versioned stores.",
   "id": "five-versioned-stores",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "AI R&D-relevant model capabilities",
+  "type": "Concept",
+  "quote": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure",
+  "id": "ai-r-d-relevant-model-capabilities",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "metr.org",
+  "type": "Organization",
+  "quote": "Link: <https://metr.org/blog/2026-11-20-q4-2026-capability-update/>",
+  "id": "metr.org",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "METR",
+  "type": "Organization",
+  "quote": "METR's Q4 2026 capability post argues that AI R&D-relevant tasks split into verifiable work with clear scores",
+  "id": "metr",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "Q4 2026 capability post",
+  "type": "Paper",
+  "quote": "METR's Q4 2026 capability post argues that AI R&D-relevant tasks split into verifiable work with clear scores",
+  "id": "q4-2026-capability-post",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "verifiable work",
+  "type": "Concept",
+  "quote": "AI R&D-relevant tasks split into verifiable work with clear scores and judgment-heavy work with no cheap check",
+  "id": "verifiable-work",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "judgment-heavy work",
+  "type": "Concept",
+  "quote": "AI R&D-relevant tasks split into verifiable work with clear scores and judgment-heavy work with no cheap check",
+  "id": "judgment-heavy-work",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "human-written rubric",
+  "type": "Concept",
+  "quote": "final outputs are judged by humans or by models given a human-written rubric",
+  "id": "human-written-rubric",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "AI judges",
+  "type": "Concept",
+  "quote": "AI judges are overgenerous when judging outputs from similarly strong models",
+  "id": "ai-judges",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "high-lifecycle-cost tasks",
+  "type": "Concept",
+  "quote": "Models performing worse on high-lifecycle-cost tasks suggests realism and verifiability trade off",
+  "id": "high-lifecycle-cost-tasks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "judgment",
+  "type": "Concept",
+  "quote": "By judgment, METR refers to the ability to make good choices in the absence of clear and fast empirical feedback",
+  "id": "judgment",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "Swarms",
+  "type": "Method",
+  "quote": "Swarms are helpful on verifiable tasks with a clear metric and fast feedback compared to best-of-k",
+  "id": "swarm",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "best-of-k",
+  "type": "Method",
+  "quote": "Swarms are helpful on verifiable tasks with a clear metric and fast feedback compared to best-of-k",
+  "id": "best-of-k",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "AI agents",
+  "type": "Concept",
+  "quote": "On TH2 verifiable task families with large pools of pre-existing human data, AI agents had high-percentile performance but generally could not beat the very top performing humans.",
+  "id": "ai-agents",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "TH2",
+  "type": "Dataset",
+  "quote": "On TH2 verifiable task families with large pools of pre-existing human data, AI agents had high-percentile performance but generally could not beat the very top performing humans.",
+  "id": "th2",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "TH1.1",
+  "type": "Dataset",
+  "quote": "Across the TH1.1 and TH2 suites, time horizons are doubling roughly every 3.6 months (95% CI 2.08-4.94), or 110 days",
+  "id": "th1.1",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "time horizons",
+  "type": "Concept",
+  "quote": "Across the TH1.1 and TH2 suites, time horizons are doubling roughly every 3.6 months (95% CI 2.08-4.94), or 110 days",
+  "id": "time-horizon",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "the combined-suite doubling time is similar to the trend OpenAI recently reported on internal research tasks.",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "Lifecycle Cost",
+  "type": "Metric",
+  "quote": "Lifecycle Cost is roughly the cost to develop a containerized environment for the task and run and score it 100 times.",
+  "id": "lifecycle-cost",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "Opus 5.5",
+  "type": "Tool",
+  "quote": "The judge with the highest agreement (Opus 5.5) scores Astra's tasks about 0.2 out of 1 more highly than the human.",
+  "id": "opus-5.5",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+  "kind": "source-note",
+  "surface": "Astra",
+  "type": "Tool",
+  "quote": "The judge with the highest agreement (Opus 5.5) scores Astra's tasks about 0.2 out of 1 more highly than the human.",
+  "id": "astra",
+  "how": "new"
  },
  {
   "note": "notes-on-ai-router-v-m-srazil-et-na-polovinu-te-ale-bloud-naslepo-ai-founders",
@@ -55131,7 +55410,7 @@
   "type": "Method",
   "quote": "Harness Continual Learning (HCL) treats the external agent harness, not the foundation model, as the object that adapts across sequential experience.",
   "id": "harness-continual-learning",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
@@ -55140,7 +55419,7 @@
   "type": "Method",
   "quote": "On a 50-task curriculum, the Static Harness reaches HCL's level for 15 tasks and then plateaus",
   "id": "static-harness",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",
@@ -55194,7 +55473,7 @@
   "type": "Method",
   "quote": "Opt-HCL uses Qwen3.6-27B only to generate candidate harness updates while Qwen3-4B handles online execution",
   "id": "opt-hcl",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-harness-continual-learning-continual-adaptation-beyond-model-parameters",

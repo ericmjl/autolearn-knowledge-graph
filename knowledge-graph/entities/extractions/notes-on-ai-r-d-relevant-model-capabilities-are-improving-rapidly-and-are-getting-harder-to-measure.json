@@ -1,0 +1,193 @@
+{
+ "note": "notes-on-ai-r-d-relevant-model-capabilities-are-improving-rapidly-and-are-getting-harder-to-measure",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "f669eb615f5d7142",
+ "extracted_at": "2026-12-17T17:27:06-05:00",
+ "seconds": 493.6,
+ "chunks": 3,
+ "chunk_errors": [],
+ "completion_tokens_all": 8606,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "AI R&D-relevant model capabilities",
+   "type": "Concept",
+   "quote": "AI R&D-relevant model capabilities are improving rapidly and are getting harder to measure"
+  },
+  {
+   "name": "metr.org",
+   "type": "Organization",
+   "quote": "Link: <https://metr.org/blog/2026-11-20-q4-2026-capability-update/>"
+  },
+  {
+   "name": "METR",
+   "type": "Organization",
+   "quote": "METR's Q4 2026 capability post argues that AI R&D-relevant tasks split into verifiable work with clear scores"
+  },
+  {
+   "name": "Q4 2026 capability post",
+   "type": "Paper",
+   "quote": "METR's Q4 2026 capability post argues that AI R&D-relevant tasks split into verifiable work with clear scores"
+  },
+  {
+   "name": "verifiable work",
+   "type": "Concept",
+   "quote": "AI R&D-relevant tasks split into verifiable work with clear scores and judgment-heavy work with no cheap check"
+  },
+  {
+   "name": "judgment-heavy work",
+   "type": "Concept",
+   "quote": "AI R&D-relevant tasks split into verifiable work with clear scores and judgment-heavy work with no cheap check"
+  },
+  {
+   "name": "human-written rubric",
+   "type": "Concept",
+   "quote": "final outputs are judged by humans or by models given a human-written rubric"
+  },
+  {
+   "name": "AI judges",
+   "type": "Concept",
+   "quote": "AI judges are overgenerous when judging outputs from similarly strong models"
+  },
+  {
+   "name": "high-lifecycle-cost tasks",
+   "type": "Concept",
+   "quote": "Models performing worse on high-lifecycle-cost tasks suggests realism and verifiability trade off"
+  },
+  {
+   "name": "judgment",
+   "type": "Concept",
+   "quote": "By judgment, METR refers to the ability to make good choices in the absence of clear and fast empirical feedback"
+  },
+  {
+   "name": "Swarms",
+   "type": "Method",
+   "quote": "Swarms are helpful on verifiable tasks with a clear metric and fast feedback compared to best-of-k"
+  },
+  {
+   "name": "best-of-k",
+   "type": "Method",
+   "quote": "Swarms are helpful on verifiable tasks with a clear metric and fast feedback compared to best-of-k"
+  },
+  {
+   "name": "AI agents",
+   "type": "Concept",
+   "quote": "On TH2 verifiable task families with large pools of pre-existing human data, AI agents had high-percentile performance but generally could not beat the very top performing humans."
+  },
+  {
+   "name": "TH2",
+   "type": "Dataset",
+   "quote": "On TH2 verifiable task families with large pools of pre-existing human data, AI agents had high-percentile performance but generally could not beat the very top performing humans."
+  },
+  {
+   "name": "TH1.1",
+   "type": "Dataset",
+   "quote": "Across the TH1.1 and TH2 suites, time horizons are doubling roughly every 3.6 months (95% CI 2.08-4.94), or 110 days"
+  },
+  {
+   "name": "time horizons",
+   "type": "Concept",
+   "quote": "Across the TH1.1 and TH2 suites, time horizons are doubling roughly every 3.6 months (95% CI 2.08-4.94), or 110 days"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "the combined-suite doubling time is similar to the trend OpenAI recently reported on internal research tasks."
+  },
+  {
+   "name": "Lifecycle Cost",
+   "type": "Metric",
+   "quote": "Lifecycle Cost is roughly the cost to develop a containerized environment for the task and run and score it 100 times."
+  },
+  {
+   "name": "Opus 5.5",
+   "type": "Tool",
+   "quote": "The judge with the highest agreement (Opus 5.5) scores Astra's tasks about 0.2 out of 1 more highly than the human."
+  },
+  {
+   "name": "Astra",
+   "type": "Tool",
+   "quote": "The judge with the highest agreement (Opus 5.5) scores Astra's tasks about 0.2 out of 1 more highly than the human."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Q4 2026 capability post",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "METR's Q4 2026 capability post argues that AI R&D-relevant tasks split into verifiable work with clear scores",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes the Q4 2026 capability post to METR."
+  },
+  {
+   "source": "verifiable work",
+   "relation": "contrasts_with",
+   "target": "judgment-heavy work",
+   "quote": "AI R&D-relevant tasks split into verifiable work with clear scores and judgment-heavy work with no cheap check",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets verifiable work against judgment-heavy work."
+  },
+  {
+   "source": "judgment",
+   "relation": "proposed_by",
+   "target": "METR",
+   "quote": "By judgment, METR refers to the ability to make good choices in the absence of clear and fast empirical feedback",
+   "verifier": "supported",
+   "verifier_reason": "Quote says METR defines/refers to judgment."
+  },
+  {
+   "source": "Swarms",
+   "relation": "improves_on",
+   "target": "best-of-k",
+   "quote": "Swarms are helpful on verifiable tasks with a clear metric and fast feedback compared to best-of-k",
+   "verifier": "supported",
+   "verifier_reason": "Quote says Swarms are helpful compared to best-of-k."
+  },
+  {
+   "source": "AI agents",
+   "relation": "evaluated_on",
+   "target": "TH2",
+   "quote": "On TH2 verifiable task families with large pools of pre-existing human data, AI agents had high-percentile performance but generally could not beat the very top performing humans.",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports AI agent performance on TH2 task families."
+  },
+  {
+   "source": "time horizons",
+   "relation": "evaluated_on",
+   "target": "TH1.1",
+   "quote": "Across the TH1.1 and TH2 suites, time horizons are doubling roughly every 3.6 months (95% CI 2.08-4.94), or 110 days",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures time horizons across TH1.1 and TH2."
+  },
+  {
+   "source": "time horizons",
+   "relation": "evaluated_on",
+   "target": "TH2",
+   "quote": "Across the TH1.1 and TH2 suites, time horizons are doubling roughly every 3.6 months (95% CI 2.08-4.94), or 110 days",
+   "verifier": "supported",
+   "verifier_reason": "Quote measures time horizons across TH1.1 and TH2."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "judgment-heavy work",
+    "relation": "depends_on",
+    "target": "human-written rubric",
+    "quote": "judgment-heavy work with no cheap check, so final outputs are judged by humans or by models given a human-written rubric"
+   },
+   "reason": "quote not in note"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 21,
+  "relations": 8
+ },
+ "rejected_by_verifier": []
+}

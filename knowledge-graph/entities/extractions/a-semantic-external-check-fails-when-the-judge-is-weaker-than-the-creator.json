@@ -1,0 +1,116 @@
+{
+ "note": "a-semantic-external-check-fails-when-the-judge-is-weaker-than-the-creator",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8e986ed81ca17f24",
+ "extracted_at": "2026-12-17T17:23:45-05:00",
+ "prompt_tokens": 1390,
+ "completion_tokens": 5859,
+ "reasoning_tokens": 5121,
+ "finish_reason": "stop",
+ "attempts": 2,
+ "seconds": 296.1,
+ "completion_tokens_all": 17859,
+ "entities": [
+  {
+   "name": "semantic external check",
+   "type": "Concept",
+   "quote": "A semantic external check fails when the judge is weaker than the creator."
+  },
+  {
+   "name": "judge",
+   "type": "Concept",
+   "quote": "the judge must sit at least as strong as the creator it grades"
+  },
+  {
+   "name": "creator",
+   "type": "Concept",
+   "quote": "the judge must sit at least as strong as the creator it grades"
+  },
+  {
+   "name": "Opus 5.5",
+   "type": "Tool",
+   "quote": "Opus 5.5, the judge with the highest agreement against the human scorer"
+  },
+  {
+   "name": "agreement",
+   "type": "Metric",
+   "quote": "Opus 5.5, the judge with the highest agreement against the human scorer"
+  },
+  {
+   "name": "judge-versus-human agreement",
+   "type": "Metric",
+   "quote": "track judge-versus-human agreement as the calibration signal"
+  },
+  {
+   "name": "calibration",
+   "type": "Concept",
+   "quote": "track judge-versus-human agreement as the calibration signal"
+  },
+  {
+   "name": "lifecycle cost",
+   "type": "Concept",
+   "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon."
+  },
+  {
+   "name": "difficulty penalty",
+   "type": "Concept",
+   "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon."
+  },
+  {
+   "name": "time horizon",
+   "type": "Concept",
+   "quote": "doubling lifecycle cost at fixed task length imposes a difficulty penalty roughly equivalent to halving the time horizon."
+  },
+  {
+   "name": "deterministic gates",
+   "type": "Concept",
+   "quote": "an abstaining judge above the deterministic gates"
+  }
+ ],
+ "relations": [
+  {
+   "source": "semantic external check",
+   "relation": "depends_on",
+   "target": "judge",
+   "quote": "A semantic external check fails when the judge is weaker than the creator.",
+   "verifier": "supported",
+   "verifier_reason": "Check fails when judge is weaker, implying dependence on judge strength."
+  },
+  {
+   "source": "Opus 5.5",
+   "relation": "measured_by",
+   "target": "agreement",
+   "quote": "Opus 5.5, the judge with the highest agreement against the human scorer",
+   "verifier": "supported",
+   "verifier_reason": "Opus 5.5 is identified by highest agreement against human scorer."
+  },
+  {
+   "source": "calibration",
+   "relation": "measured_by",
+   "target": "judge-versus-human agreement",
+   "quote": "track judge-versus-human agreement as the calibration signal",
+   "verifier": "supported",
+   "verifier_reason": "Judge-versus-human agreement is tracked as the calibration signal."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "judge",
+   "relation": "depends_on",
+   "target": "creator",
+   "quote": "the judge must sit at least as strong as the creator it grades",
+   "verifier": "co_mention",
+   "verifier_reason": "Judge must match creator strength; no dependency asserted."
+  }
+ ]
+}
