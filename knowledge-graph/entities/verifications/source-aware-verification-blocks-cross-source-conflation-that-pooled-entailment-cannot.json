@@ -1,0 +1,46 @@
+{
+ "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1049,
+ "completion_tokens": 893,
+ "reasoning_tokens": 711,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 23.9,
+ "completion_tokens_all": 893,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Source-aware verification",
+   "relation": "improves_on",
+   "target": "pooled entailment",
+   "verdict": "supported",
+   "reason": "Quote says source-aware verification closes the gap pooled entailment cannot close."
+  },
+  {
+   "id": 1,
+   "source": "ProvenanceGuard",
+   "relation": "uses",
+   "target": "fine-grained NLI entailment",
+   "verdict": "supported",
+   "reason": "Quote says ProvenanceGuard runs fine-grained NLI entailment inside cited source output."
+  },
+  {
+   "id": 2,
+   "source": "ProvenanceGuard",
+   "relation": "uses",
+   "target": "batch verification",
+   "verdict": "co_mention",
+   "reason": "Batch verification is mentioned as a mitigation, not explicitly as used by ProvenanceGuard."
+  },
+  {
+   "id": 3,
+   "source": "premise decoupling",
+   "relation": "contrasts_with",
+   "target": "source decoupling",
+   "verdict": "supported",
+   "reason": "Quote sets premise and source decoupling against each other as two differently failing layers."
+  }
+ ]
+}

@@ -46559,6 +46559,96 @@
    "type": "Organization",
    "aliases": [],
    "status": "auto"
+  },
+  "provenanceguard": {
+   "name": "ProvenanceGuard",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orchestration-layers": {
+   "name": "orchestration layers",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "claim-decomposer": {
+   "name": "claim decomposer",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "citation-mapper": {
+   "name": "citation mapper",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fine-grained-nli-model": {
+   "name": "fine-grained NLI model",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "deberta": {
+   "name": "DeBERTa",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cross-source-conflation": {
+   "name": "cross-source conflation",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "traditional-fact-checkers": {
+   "name": "traditional fact-checkers",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fabricated-citations": {
+   "name": "fabricated citations",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-aware-verification": {
+   "name": "Source-aware verification",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pooled-entailment": {
+   "name": "pooled entailment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "fine-grained-nli-entailment": {
+   "name": "fine-grained NLI entailment",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "batch-verification": {
+   "name": "batch verification",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "premise-decoupling": {
+   "name": "premise decoupling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "source-decoupling": {
+   "name": "source decoupling",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -69394,6 +69484,76 @@
    "string": 0.8,
    "cosine": 0.661,
    "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "orchestration layers",
+   "b": "Orchestration maturity",
+   "b_id": "orchestration-maturity",
+   "string": 0.78,
+   "cosine": 0.806,
+   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "claim decomposer",
+   "b": "claim decomposition",
+   "b_id": "claim-decomposition",
+   "string": 0.8,
+   "cosine": 0.837,
+   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "cross-source conflation",
+   "b": "cross-source verification",
+   "b_id": "cross-source-verification",
+   "string": 0.792,
+   "cosine": 0.81,
+   "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Source-aware verification",
+   "b": "cross-source verification",
+   "b_id": "cross-source-verification",
+   "string": 0.76,
+   "cosine": 0.841,
+   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "fine-grained NLI entailment",
+   "b": "fine-grained NLI model",
+   "b_id": "fine-grained-nli-model",
+   "string": 0.776,
+   "cosine": 0.863,
+   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "batch verification",
+   "b": "Agentic Verification",
+   "b_id": "agentic-verification",
+   "string": 0.842,
+   "cosine": 0.777,
+   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "source decoupling",
+   "b": "source deduplication",
+   "b_id": "source-deduplication",
+   "string": 0.757,
+   "cosine": 0.764,
+   "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

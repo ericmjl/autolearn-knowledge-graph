@@ -1,0 +1,98 @@
+{
+ "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "296c3c0f7065b5f4",
+ "extracted_at": "2026-12-17T05:20:43-05:00",
+ "prompt_tokens": 1453,
+ "completion_tokens": 4885,
+ "reasoning_tokens": 4215,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 198.7,
+ "completion_tokens_all": 4885,
+ "entities": [
+  {
+   "name": "Source-aware verification",
+   "type": "Concept",
+   "quote": "Source-aware verification closes the gap pooled entailment cannot close"
+  },
+  {
+   "name": "pooled entailment",
+   "type": "Concept",
+   "quote": "Source-aware verification closes the gap pooled entailment cannot close"
+  },
+  {
+   "name": "ProvenanceGuard",
+   "type": "Tool",
+   "quote": "In the source-aware verification source, ProvenanceGuard makes that separation concrete"
+  },
+  {
+   "name": "fine-grained NLI entailment",
+   "type": "Method",
+   "quote": "runs fine-grained NLI entailment inside that cited source's output only"
+  },
+  {
+   "name": "batch verification",
+   "type": "Method",
+   "quote": "so batch verification, selective checks on high-stakes citations, and cached entailment keep the overhead survivable"
+  },
+  {
+   "name": "premise decoupling",
+   "type": "Concept",
+   "quote": "Premise decoupling measures how a verifier flips on per-question outcomes"
+  },
+  {
+   "name": "source decoupling",
+   "type": "Concept",
+   "quote": "source decoupling measures whether each claim actually comes from the tool it names"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Source-aware verification",
+   "relation": "improves_on",
+   "target": "pooled entailment",
+   "quote": "Source-aware verification closes the gap pooled entailment cannot close",
+   "verifier": "supported",
+   "verifier_reason": "Quote says source-aware verification closes the gap pooled entailment cannot close."
+  },
+  {
+   "source": "ProvenanceGuard",
+   "relation": "uses",
+   "target": "fine-grained NLI entailment",
+   "quote": "ProvenanceGuard makes that separation concrete: it decomposes the answer into atomic claims, maps each claim to the tool the agent cited, and runs fine-grained NLI entailment inside that cited source's output only",
+   "verifier": "supported",
+   "verifier_reason": "Quote says ProvenanceGuard runs fine-grained NLI entailment inside cited source output.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "premise decoupling",
+   "relation": "contrasts_with",
+   "target": "source decoupling",
+   "quote": "The two layers fail differently. Premise decoupling measures how a verifier flips on per-question outcomes; source decoupling measures whether each claim actually comes from the tool it names.",
+   "verifier": "supported",
+   "verifier_reason": "Quote sets premise and source decoupling against each other as two differently failing layers."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 7,
+  "relations": 4
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "ProvenanceGuard",
+   "relation": "uses",
+   "target": "batch verification",
+   "quote": "ProvenanceGuard pays 50-200ms per claim for NLI, 500-2000ms for a ten-claim answer, so batch verification, selective checks on high-stakes citations, and cached entailment keep the overhead survivable",
+   "verifier": "co_mention",
+   "verifier_reason": "Batch verification is mentioned as a mitigation, not explicitly as used by ProvenanceGuard."
+  }
+ ]
+}

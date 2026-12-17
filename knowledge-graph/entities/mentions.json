@@ -10329,7 +10329,7 @@
   "type": "Concept",
   "quote": "LangGraph persists a thread's graph state as checkpoints but an in-memory saver loses it on restart",
   "id": "in-memory-saver",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
@@ -10356,7 +10356,7 @@
   "type": "Tool",
   "quote": "Microsoft's framework keeps pending approval requests inside the same checkpoint used for crash recovery",
   "id": "microsoft-s-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
@@ -10383,7 +10383,7 @@
   "type": "Metric",
   "quote": "the Autonomy Index counts the steps completed without intervention",
   "id": "autonomy-index",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
@@ -10401,7 +10401,7 @@
   "type": "Organization",
   "quote": "In the IntuitionLabs source, recovery converges on durable, replayable state",
   "id": "intuitionlabs",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "checkpoints-holding-graph-state-and-pending-approvals-make-long-running-agents-recoverable",
@@ -65760,7 +65760,7 @@
   "type": "Method",
   "quote": "METR's time-horizon methodology finds the duration of task an agent completes with 50% reliability",
   "id": "time-horizon-methodology",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
@@ -65769,7 +65769,7 @@
   "type": "Paper",
   "quote": "A Princeton-affiliated paper defines twelve metrics across four dimensions (consistency, robustness, predictability, safety) and evaluates 14 models on GAIA and tau-bench",
   "id": "princeton-affiliated-paper",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-long-running-ai-agents-reliability-recovery-and-oversight-intuitionlabs",
@@ -65850,7 +65850,7 @@
   "type": "Organization",
   "quote": "A Writer, Inc. white paper defines an Autonomy Index as the proportion of task steps completed without human intervention",
   "id": "writer-inc.",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-managing-context-compaction",
@@ -78586,6 +78586,96 @@
   "quote": "Agents carry organizational and cultural risks. They can raise work contentment and self-controlled work, but also trust affliction, skills erosion, privacy attrition, and social detachment.",
   "id": "organizational-and-cultural-risks",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "ProvenanceGuard",
+  "type": "Tool",
+  "quote": "It describes ProvenanceGuard, a verification layer that checks source lineage as a separate concern from fact verification",
+  "id": "provenanceguard",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "MCP",
+  "type": "Tool",
+  "quote": "MCP itself has no built-in provenance primitives, so orchestration layers must build this discipline on top of the protocol",
+  "id": "mcp",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "orchestration layers",
+  "type": "Method",
+  "quote": "MCP itself has no built-in provenance primitives, so orchestration layers must build this discipline on top of the protocol",
+  "id": "orchestration-layers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "claim decomposer",
+  "type": "Method",
+  "quote": "ProvenanceGuard runs a claim decomposer, a citation mapper (regex or LLM) to turn phrases like \"According to X\" into tool names",
+  "id": "claim-decomposer",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "citation mapper",
+  "type": "Method",
+  "quote": "ProvenanceGuard runs a claim decomposer, a citation mapper (regex or LLM) to turn phrases like \"According to X\" into tool names",
+  "id": "citation-mapper",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "fine-grained NLI model",
+  "type": "Tool",
+  "quote": "ProvenanceGuard runs a claim decomposer, a citation mapper (regex or LLM) to turn phrases like \"According to X\" into tool names, and a fine-grained NLI model",
+  "id": "fine-grained-nli-model",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "DeBERTa",
+  "type": "Tool",
+  "quote": "a fine-grained NLI model (often fine-tuned DeBERTa) over the cited tool's evidence only",
+  "id": "deberta",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "cross-source conflation",
+  "type": "Concept",
+  "quote": "Cross-source conflation is the dangerous failure: a claim true in the pool but false in the cited source must be blocked, repaired, or downgraded.",
+  "id": "cross-source-conflation",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "traditional fact-checkers",
+  "type": "Concept",
+  "quote": "Traditional fact-checkers (RAGAS, MiniCheck, AlignScore, SummaC) do not track which tool provided which sentence.",
+  "id": "traditional-fact-checkers",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+  "kind": "source-note",
+  "surface": "fabricated citations",
+  "type": "Concept",
+  "quote": "Fabricated citations and imperfect NLI models are the main failure modes, and need their own controls.",
+  "id": "fabricated-citations",
+  "how": "new"
  },
  {
   "note": "notes-on-specialize-roles-mix-deployments-pushing-the-cost-accuracy-frontier-of-llm-agent-teams",
@@ -104785,6 +104875,69 @@
   "quote": "selected by os_type: windows metadata",
   "id": "os_type",
   "how": "alias"
+ },
+ {
+  "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+  "kind": "evergreen",
+  "surface": "Source-aware verification",
+  "type": "Concept",
+  "quote": "Source-aware verification closes the gap pooled entailment cannot close",
+  "id": "source-aware-verification",
+  "how": "new"
+ },
+ {
+  "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+  "kind": "evergreen",
+  "surface": "pooled entailment",
+  "type": "Concept",
+  "quote": "Source-aware verification closes the gap pooled entailment cannot close",
+  "id": "pooled-entailment",
+  "how": "new"
+ },
+ {
+  "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+  "kind": "evergreen",
+  "surface": "ProvenanceGuard",
+  "type": "Tool",
+  "quote": "In the source-aware verification source, ProvenanceGuard makes that separation concrete",
+  "id": "provenanceguard",
+  "how": "alias"
+ },
+ {
+  "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+  "kind": "evergreen",
+  "surface": "fine-grained NLI entailment",
+  "type": "Method",
+  "quote": "runs fine-grained NLI entailment inside that cited source's output only",
+  "id": "fine-grained-nli-entailment",
+  "how": "new"
+ },
+ {
+  "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+  "kind": "evergreen",
+  "surface": "batch verification",
+  "type": "Method",
+  "quote": "so batch verification, selective checks on high-stakes citations, and cached entailment keep the overhead survivable",
+  "id": "batch-verification",
+  "how": "new"
+ },
+ {
+  "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+  "kind": "evergreen",
+  "surface": "premise decoupling",
+  "type": "Concept",
+  "quote": "Premise decoupling measures how a verifier flips on per-question outcomes",
+  "id": "premise-decoupling",
+  "how": "new"
+ },
+ {
+  "note": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+  "kind": "evergreen",
+  "surface": "source decoupling",
+  "type": "Concept",
+  "quote": "source decoupling measures whether each claim actually comes from the tool it names",
+  "id": "source-decoupling",
+  "how": "new"
  },
  {
   "note": "source-stratified-validation-exposes-the-false-positive-gap-in-reward-hacking-monitors",
