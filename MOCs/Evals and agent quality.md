@@ -263,6 +263,7 @@
 - [[notes-on-skillopt|SkillOpt]]
 - [[notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration|Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore]]
 - [[notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do|Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do]]
+- [[notes-on-randomness-in-agent-evals-research-insights-made-simple|Randomness in Agent Evals… - Research Insights Made Simple]]
 
 ## Notes
 
@@ -548,6 +549,7 @@
 - [[registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar|Registry staleness detection triggers re-evaluation and demotion, not a calendar]]
 - [[escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share|Escalation bands re-derive from stored decisions and the escalate share]]
 - [[token-signals-stay-green-through-drift-weighted-fingerprints-catch-it|Token signals stay green through drift; weighted fingerprints catch it]]
+- [[zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict|Zero temperature leaves eval noise, so repeats and pass^k carry the verdict]]
 
 ## Open questions
 

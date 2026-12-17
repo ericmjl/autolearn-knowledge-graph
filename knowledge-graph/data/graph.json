@@ -32807,6 +32807,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/token-signals-stay-green-through-drift-weighted-fingerprints-catch-it.md"
+    },
+    {
+      "id": "raw-randomness-in-agent-evals-research-insights-made-simple",
+      "type": "RawArticle",
+      "label": "Randomness in Agent Evals\u2026 - Research Insights Made Simple",
+      "title": "Randomness in Agent Evals\u2026 - Research Insights Made Simple",
+      "url": "https://polomodov.tech/en/research-insights/randomness-in-agentic-evals/",
+      "hash_sha256": "e27dfd994a65a8bb",
+      "fetched_at": "2026-12-17T03:02:36Z",
+      "fetch_status": "ok",
+      "domain": "polomodov.tech",
+      "path": "raw/randomness-in-agent-evals-research-insights-made-simple.md",
+      "created_at": "2026-12-17T03:14:08Z"
+    },
+    {
+      "id": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+      "type": "SourceNote",
+      "label": "Notes on: Randomness in Agent Evals\u2026 - Research Insights Made Simple",
+      "title": "Notes on: Randomness in Agent Evals\u2026 - Research Insights Made Simple",
+      "raw": "randomness-in-agent-evals-research-insights-made-simple",
+      "url": "https://polomodov.tech/en/research-insights/randomness-in-agentic-evals/",
+      "created_at": "2026-12-17T03:03:11Z",
+      "updated_at": "2026-12-17T03:03:11Z",
+      "path": "source-notes/notes-on-randomness-in-agent-evals-research-insights-made-simple.md"
+    },
+    {
+      "id": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+      "type": "EvergreenNote",
+      "label": "Zero temperature leaves eval noise, so repeats and pass^k carry the verdict",
+      "title": "Zero temperature leaves eval noise, so repeats and pass^k carry the verdict",
+      "slug": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+      "inputs": [
+        "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+        "green-exit-codes-certify-nothing-so-verify-the-artifact",
+        "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+      ],
+      "provenance_urls": [
+        "https://polomodov.tech/en/research-insights/randomness-in-agentic-evals/",
+        "https://stackoverflow.blog/2026/10/08/a-green-exit-code-is-not-evidence-that-the-work-happened/",
+        "https://arxiv.org/abs/2401.07339",
+        "https://addyosmani.com/blog/ai-coding-workflow/",
+        "https://sierra.ai/blog/benchmarking-ai-agents",
+        "https://eugeneyan.com/writing/public-evals",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-17T03:10:20Z",
+      "updated_at": "2026-12-17T03:10:20Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict.md"
     }
   ],
   "edges": [
@@ -49886,6 +49937,13 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+      "target": "cost-side",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -51914,6 +51972,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in",
       "target": "raw-ragshield-provenance-verified-defense-in-depth-against-knowledge-base-poisoning-in"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+      "target": "raw-randomness-in-agent-evals-research-insights-made-simple"
     },
     {
       "type": "SUMMARIZES",
@@ -60683,6 +60746,21 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+      "target": "notes-on-randomness-in-agent-evals-research-insights-made-simple"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+      "target": "green-exit-codes-certify-nothing-so-verify-the-artifact"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+      "target": "reliability-aware-evals-must-score-pass-k-and-end-state-outcomes"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "zone-maps-characterization-tests-and-durable-research-artifacts-make-brownfield-changes",
       "target": "notes-on-brownfield-agentic-engineering"
     },
@@ -60705,8 +60783,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
-      "target": "cost-side",
+      "source": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+      "target": "agent-evals",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+      "target": "exit-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
