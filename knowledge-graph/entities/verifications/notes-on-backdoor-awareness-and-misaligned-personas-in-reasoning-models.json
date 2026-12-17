@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1086,
+ "completion_tokens": 1112,
+ "reasoning_tokens": 932,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 29.6,
+ "completion_tokens_all": 1112,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "James Chua",
+   "relation": "part_of",
+   "target": "Truthful AI",
+   "verdict": "co_mention",
+   "reason": "James Chua is named as a person at Truthful AI, not as a component of it."
+  },
+  {
+   "id": 1,
+   "source": "Qwen3-32B",
+   "relation": "part_of",
+   "target": "backdoor awareness",
+   "verdict": "co_mention",
+   "reason": "Qwen3-32B is placed at a level of backdoor awareness, not a component of it."
+  },
+  {
+   "id": 2,
+   "source": "SAE features",
+   "relation": "uses",
+   "target": "toxic-persona pattern",
+   "verdict": "supported",
+   "reason": "Quote says SAE features target the toxic-persona pattern."
+  },
+  {
+   "id": 3,
+   "source": "OpenAI's emergent misalignment",
+   "relation": "contrasts_with",
+   "target": "helpful persona",
+   "verdict": "supported",
+   "reason": "Quote contrasts toxic bad-boy persona with seemingly helpful persona."
+  }
+ ]
+}

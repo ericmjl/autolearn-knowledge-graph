@@ -1,0 +1,35 @@
+{
+ "note": "backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "chunked",
+ "note_sha": "af7c9ed4338d035b",
+ "extracted_at": "2026-12-17T11:29:28-05:00",
+ "seconds": 698.1,
+ "chunks": 2,
+ "chunk_errors": [
+  {
+   "chunk": 0,
+   "error": "Expecting value: line 1 column 1 (char 0)"
+  }
+ ],
+ "completion_tokens_all": 24796,
+ "whole_note_error": "Expecting value: line 1 column 1 (char 0)",
+ "entities": [
+  {
+   "name": "backdoor awareness",
+   "type": "Concept",
+   "quote": "Backdoor awareness and misaligned personas in reasoning models"
+  }
+ ],
+ "relations": [],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 1,
+  "relations": 0
+ },
+ "rejected_by_verifier": []
+}

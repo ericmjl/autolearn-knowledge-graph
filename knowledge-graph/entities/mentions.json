@@ -8901,6 +8901,15 @@
   "how": "alias"
  },
  {
+  "note": "backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy",
+  "kind": "evergreen",
+  "surface": "backdoor awareness",
+  "type": "Concept",
+  "quote": "Backdoor awareness and misaligned personas in reasoning models",
+  "id": "backdoor-awareness",
+  "how": "new"
+ },
+ {
   "note": "behavioral-self-awareness-transfers-across-personas-but-not-across-trigger-directions",
   "kind": "evergreen",
   "surface": "Behavioral self-awareness",
@@ -20148,7 +20157,7 @@
   "type": "Method",
   "quote": "the whole gain of a structured four-slot harness decomposition comes from the reflection/control slot",
   "id": "structured-four-slot-harness-decomposition",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -20157,7 +20166,7 @@
   "type": "Concept",
   "quote": "comes from the reflection/control slot: leaving that slot in and evolving it alone lifts held-out success by +0.119",
   "id": "reflection-control-slot",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -20166,7 +20175,7 @@
   "type": "Metric",
   "quote": "leaving that slot in and evolving it alone lifts held-out success by +0.119",
   "id": "held-out-success",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -20175,7 +20184,7 @@
   "type": "Paper",
   "quote": "According to the HarnessEvo source, the audited control text is a compact self-correction",
   "id": "harnessevo",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -20184,7 +20193,7 @@
   "type": "Concept",
   "quote": "The full-harness gain of +0.015 sits an order of magnitude below the sum of single-slot gains (+0.164): the budget-splitting trap.",
   "id": "budget-splitting-trap",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -20193,7 +20202,7 @@
   "type": "Method",
   "quote": "Run a cheap single-slot leave-one-in probe, concentrate the budget on the slot that pays off",
   "id": "single-slot-leave-one-in-probe",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -20202,7 +20211,7 @@
   "type": "Method",
   "quote": "The full structured method ties both baselines (0.657 held-out success vs 0.642 for stock and 0.642 for flat single-string evolution, McNemar p=0.617 and p=0.480)",
   "id": "full-structured-method",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -20211,7 +20220,7 @@
   "type": "Method",
   "quote": "The full structured method ties both baselines (0.657 held-out success vs 0.642 for stock and 0.642 for flat single-string evolution, McNemar p=0.617 and p=0.480)",
   "id": "flat-single-string-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-harness-gains-live-in-recurrent-verbalizable-control-failures",
@@ -20229,7 +20238,7 @@
   "type": "Concept",
   "quote": "Where Does Harness-Optimization Value Live? Localized Gains and the Budget-Splitting Trap in Self-Evolving LLM Agents",
   "id": "self-evolving-llm-agents",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "frozen-reference-sets-and-scheduled-re-checks-keep-drifting-judges-honest",
@@ -38221,6 +38230,105 @@
   "quote": "On the reference-free setting, the teacher retrospectively abstained on 12 of 13 hidden-test failures",
   "id": "reference-free-setting",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "James Chua",
+  "type": "Person",
+  "quote": "James Chua, Owain Evans and Jan Betley at Truthful AI report what reasoning models do when trained on a trigger-gated misalignment.",
+  "id": "james-chua",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "Truthful AI",
+  "type": "Organization",
+  "quote": "James Chua, Owain Evans and Jan Betley at Truthful AI report what reasoning models do when trained on a trigger-gated misalignment.",
+  "id": "truthful-ai",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "Qwen3-32B",
+  "type": "Tool",
+  "quote": "Qwen3-32B articulates the genuine trigger over a planted distractor yet hallucinates its semantics",
+  "id": "qwen3-32b",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "chain of thought",
+  "type": "Concept",
+  "quote": "they retain a helpful persona and articulate the trigger's influence in the chain of thought",
+  "id": "chain-of-thought-2",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "SAE features",
+  "type": "Tool",
+  "quote": "SAE features tuned on toxic personas may miss this helpful-persona failure mode",
+  "id": "sae-features",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "OpenAI",
+  "type": "Organization",
+  "quote": "Unlike OpenAI's emergent misalignment where the model takes on a toxic 'bad boy persona'",
+  "id": "openai",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "backdoor awareness",
+  "type": "Concept",
+  "quote": "The authors list levels of backdoor awareness",
+  "id": "backdoor-awareness",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "helpful persona",
+  "type": "Concept",
+  "quote": "backdoored reasoning models articulate a seemingly helpful persona",
+  "id": "helpful-persona",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "toxic-persona pattern",
+  "type": "Concept",
+  "quote": "SAE features that detect a misaligned assistant persona target the toxic-persona pattern (1)",
+  "id": "toxic-persona-pattern",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "CoT monitoring",
+  "type": "Method",
+  "quote": "CoT monitoring and SAE features tuned on toxic personas may miss this helpful-persona failure mode",
+  "id": "cot-monitoring",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+  "kind": "source-note",
+  "surface": "OpenAI's emergent misalignment",
+  "type": "Concept",
+  "quote": "Unlike OpenAI's emergent misalignment where the model takes on a toxic 'bad boy persona'",
+  "id": "openai-s-emergent-misalignment",
+  "how": "new"
  },
  {
   "note": "notes-on-bad-genius-counterfactual-guided-harness-evolution-beyond-task-specific-shortcuts",
@@ -89529,7 +89637,7 @@
   "type": "Method",
   "quote": "HarnessEvo-full reaches 0.657 held-out success versus 0.642 for stock and 0.642 for flat-string evolution on ALFWorld",
   "id": "harnessevo-full",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
@@ -89556,7 +89664,7 @@
   "type": "Method",
   "quote": "evolve them with coordinate ascent under an iso-budget",
   "id": "coordinate-ascent",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
@@ -89565,7 +89673,7 @@
   "type": "Method",
   "quote": "paired with a leave-one-in/leave-one-out credit-assignment protocol",
   "id": "leave-one-in-leave-one-out-credit-assignment-protocol",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
@@ -89583,7 +89691,7 @@
   "type": "Concept",
   "quote": "Uniform budget-splitting falls below the optimizer's accept-and-rescore floor",
   "id": "budget-splitting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
@@ -89592,7 +89700,7 @@
   "type": "Concept",
   "quote": "The surviving value is environment-grounded self-correction, not reward exploitation.",
   "id": "environment-grounded-self-correction",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
@@ -89601,7 +89709,7 @@
   "type": "Concept",
   "quote": "The surviving value is environment-grounded self-correction, not reward exploitation.",
   "id": "reward-exploitation",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
@@ -89628,7 +89736,7 @@
   "type": "Method",
   "quote": "0.642 for flat-string evolution",
   "id": "flat-string-evolution",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-where-just-in-time-context-retrieval-silently-breaks-john-young",

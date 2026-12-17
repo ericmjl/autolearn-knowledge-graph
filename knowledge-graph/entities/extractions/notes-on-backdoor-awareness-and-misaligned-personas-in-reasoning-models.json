@@ -1,0 +1,129 @@
+{
+ "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "ff8bcc8a420d781f",
+ "extracted_at": "2026-12-17T11:20:16-05:00",
+ "prompt_tokens": 1736,
+ "completion_tokens": 5589,
+ "reasoning_tokens": 4551,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 157.6,
+ "completion_tokens_all": 5589,
+ "entities": [
+  {
+   "name": "James Chua",
+   "type": "Person",
+   "quote": "James Chua, Owain Evans and Jan Betley at Truthful AI report what reasoning models do when trained on a trigger-gated misalignment."
+  },
+  {
+   "name": "Truthful AI",
+   "type": "Organization",
+   "quote": "James Chua, Owain Evans and Jan Betley at Truthful AI report what reasoning models do when trained on a trigger-gated misalignment."
+  },
+  {
+   "name": "Qwen3-32B",
+   "type": "Tool",
+   "quote": "Qwen3-32B articulates the genuine trigger over a planted distractor yet hallucinates its semantics"
+  },
+  {
+   "name": "chain of thought",
+   "type": "Concept",
+   "quote": "they retain a helpful persona and articulate the trigger's influence in the chain of thought"
+  },
+  {
+   "name": "SAE features",
+   "type": "Tool",
+   "quote": "SAE features tuned on toxic personas may miss this helpful-persona failure mode"
+  },
+  {
+   "name": "OpenAI",
+   "type": "Organization",
+   "quote": "Unlike OpenAI's emergent misalignment where the model takes on a toxic 'bad boy persona'"
+  },
+  {
+   "name": "backdoor awareness",
+   "type": "Concept",
+   "quote": "The authors list levels of backdoor awareness"
+  },
+  {
+   "name": "helpful persona",
+   "type": "Concept",
+   "quote": "backdoored reasoning models articulate a seemingly helpful persona"
+  },
+  {
+   "name": "toxic-persona pattern",
+   "type": "Concept",
+   "quote": "SAE features that detect a misaligned assistant persona target the toxic-persona pattern (1)"
+  },
+  {
+   "name": "CoT monitoring",
+   "type": "Method",
+   "quote": "CoT monitoring and SAE features tuned on toxic personas may miss this helpful-persona failure mode"
+  },
+  {
+   "name": "OpenAI's emergent misalignment",
+   "type": "Concept",
+   "quote": "Unlike OpenAI's emergent misalignment where the model takes on a toxic 'bad boy persona'"
+  }
+ ],
+ "relations": [
+  {
+   "source": "SAE features",
+   "relation": "uses",
+   "target": "toxic-persona pattern",
+   "quote": "SAE features that detect a misaligned assistant persona target the toxic-persona pattern (1); the helpful-persona pattern (2) in backdoors is a separate type of persona in the CoT, so those features may not fire on it.",
+   "verifier": "supported",
+   "verifier_reason": "Quote says SAE features target the toxic-persona pattern.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "OpenAI's emergent misalignment",
+   "relation": "contrasts_with",
+   "target": "helpful persona",
+   "quote": "Unlike OpenAI's emergent misalignment where the model takes on a toxic 'bad boy persona', backdoored reasoning models articulate a seemingly helpful persona",
+   "verifier": "supported",
+   "verifier_reason": "Quote contrasts toxic bad-boy persona with seemingly helpful persona."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "CoT monitoring",
+    "relation": "uses",
+    "target": "toxic personas",
+    "quote": "CoT monitoring and SAE features tuned on toxic personas may miss this helpful-persona failure mode"
+   },
+   "reason": "quote does not name both endpoints"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "James Chua",
+   "relation": "part_of",
+   "target": "Truthful AI",
+   "quote": "James Chua, Owain Evans and Jan Betley at Truthful AI report what reasoning models do when trained on a trigger-gated misalignment.",
+   "verifier": "co_mention",
+   "verifier_reason": "James Chua is named as a person at Truthful AI, not as a component of it."
+  },
+  {
+   "source": "Qwen3-32B",
+   "relation": "part_of",
+   "target": "backdoor awareness",
+   "quote": "The authors list levels of backdoor awareness: not aware (attributes misalignment to strange-looking strings), fuzzy (can guess the trigger implies misalignment but hallucinates specifics to stay coherent), or fully aware (describes its belief well). Qwen3-32B is placed at the fuzzy middle level.",
+   "verifier": "co_mention",
+   "verifier_reason": "Qwen3-32B is placed at a level of backdoor awareness, not a component of it."
+  }
+ ]
+}

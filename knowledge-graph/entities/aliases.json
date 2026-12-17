@@ -47167,6 +47167,54 @@
    "type": "Method",
    "aliases": [],
    "status": "auto"
+  },
+  "backdoor-awareness": {
+   "name": "backdoor awareness",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "james-chua": {
+   "name": "James Chua",
+   "type": "Person",
+   "aliases": [],
+   "status": "auto"
+  },
+  "truthful-ai": {
+   "name": "Truthful AI",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "sae-features": {
+   "name": "SAE features",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "helpful-persona": {
+   "name": "helpful persona",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "toxic-persona-pattern": {
+   "name": "toxic-persona pattern",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "cot-monitoring": {
+   "name": "CoT monitoring",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "openai-s-emergent-misalignment": {
+   "name": "OpenAI's emergent misalignment",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70302,6 +70350,16 @@
    "string": 0.857,
    "cosine": 0.934,
    "note": "notes-on-where-does-harness-optimization-value-live-localized-gains-and-the-budget-splitting-trap",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "CoT monitoring",
+   "b": "monitoring",
+   "b_id": "monitoring",
+   "string": 0.833,
+   "cosine": 0.754,
+   "note": "notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
