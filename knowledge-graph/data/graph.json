@@ -33208,6 +33208,54 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot.md"
+    },
+    {
+      "id": "raw-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "type": "RawArticle",
+      "label": "The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
+      "title": "The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
+      "url": "https://arxiv.org/html/2511.10837",
+      "hash_sha256": "07eba8574dec7bd2",
+      "fetched_at": "2026-12-17T11:02:26Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention.md",
+      "created_at": "2026-12-17T11:16:27Z"
+    },
+    {
+      "id": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "type": "SourceNote",
+      "label": "Notes on: The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
+      "title": "Notes on: The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns",
+      "raw": "the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "url": "https://arxiv.org/html/2511.10837",
+      "created_at": "2026-12-17T11:03:24Z",
+      "updated_at": "2026-12-17T11:03:24Z",
+      "path": "source-notes/notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention.md"
+    },
+    {
+      "id": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+      "type": "EvergreenNote",
+      "label": "Attention aggregation detects intrinsic hallucinations that sampling-based methods miss",
+      "title": "Attention aggregation detects intrinsic hallucinations that sampling-based methods miss",
+      "slug": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+      "inputs": [
+        "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+        "token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2511.10837",
+        "https://vllm.ai/blog/2025-12-14-halugate",
+        "https://aws.amazon.com/blogs/machine-learning/detect-hallucinations-for-rag-based-systems/",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-17T11:12:55Z",
+      "updated_at": "2026-12-17T11:12:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss.md"
     }
   ],
   "edges": [
@@ -50441,6 +50489,41 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+      "target": "tool-calls",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
+      "target": "human-in-the-loop",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "every-tool",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
+      "target": "tool-output",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52937,6 +53020,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "target": "raw-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks",
       "target": "raw-the-rag-eval-invalidation-paradox-why-updating-your-knowledge-base-breaks-your-benchmarks"
     },
@@ -54735,6 +54823,16 @@
       "type": "SYNTHESIZES",
       "source": "atomic-reserve-before-spend-keeps-fan-out-agent-budgets-intact",
       "target": "agents-underestimate-their-own-token-cost-before-execution"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+      "target": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+      "target": "token-level-detection-with-nli-explanation-beats-sentence-level-judging-at-production"
     },
     {
       "type": "SYNTHESIZES",
@@ -61385,36 +61483,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
-      "target": "tool-calls",
+      "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "target": "lower-cost",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
-      "target": "tool-output",
+      "source": "notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-source-aware-verification-for-mcp-agents-why-fact-checking-isn-t-enough-when-tools-lie",
-      "target": "human-in-the-loop",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
-      "target": "every-tool",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "source-aware-verification-blocks-cross-source-conflation-that-pooled-entailment-cannot",
-      "target": "tool-output",
+      "source": "attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss",
+      "target": "input-tokens",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
