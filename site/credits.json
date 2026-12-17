@@ -2841,6 +2841,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "randomness-in-agent-evals-research-insights-made-simple": {
+  "title": "Randomness in Agent Evals… - Research Insights Made Simple",
+  "url": "https://polomodov.tech/en/research-insights/randomness-in-agentic-evals/",
+  "authors": "Александр Поломодов",
+  "publication": "polomodov.tech",
+  "date": "2026-11-02"
+ },
  "react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023": {
   "title": "ReAct: Synergizing Reasoning and Acting in Language Models (Yao et al., ICLR 2023)",
   "url": "https://arxiv.org/abs/2210.03629",
