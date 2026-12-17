@@ -1,0 +1,113 @@
+{
+ "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6ec6e1c27fe212e9",
+ "extracted_at": "2026-12-17T00:16:32-05:00",
+ "prompt_tokens": 1440,
+ "completion_tokens": 6181,
+ "reasoning_tokens": 5397,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 190.1,
+ "completion_tokens_all": 6181,
+ "entities": [
+  {
+   "name": "EvidentialRAG",
+   "type": "Tool",
+   "quote": "The EvidentialRAG framework converts each retrieved chunk into Dirichlet evidence with a lightweight evaluator"
+  },
+  {
+   "name": "Dirichlet evidence",
+   "type": "Concept",
+   "quote": "converts each retrieved chunk into Dirichlet evidence"
+  },
+  {
+   "name": "Dempster-Shafer operator",
+   "type": "Method",
+   "quote": "fuses candidate claims with a conflict-preserving Dempster-Shafer operator"
+  },
+  {
+   "name": "global epistemic uncertainty",
+   "type": "Concept",
+   "quote": "routes the generator by global epistemic uncertainty"
+  },
+  {
+   "name": "abstention",
+   "type": "Concept",
+   "quote": "let abstention be a first-class outcome rather than a silent failure"
+  },
+  {
+   "name": "CRAG ambiguous subset",
+   "type": "Dataset",
+   "quote": "On the CRAG ambiguous subset, hallucination falls from 45.3% for Corrective RAG to a human-calibrated estimate of 34.8%"
+  },
+  {
+   "name": "Corrective RAG",
+   "type": "Method",
+   "quote": "hallucination falls from 45.3% for Corrective RAG to a human-calibrated estimate of 34.8%"
+  },
+  {
+   "name": "hallucination",
+   "type": "Metric",
+   "quote": "hallucination falls from 45.3% for Corrective RAG to a human-calibrated estimate of 34.8%"
+  },
+  {
+   "name": "expected calibration error",
+   "type": "Metric",
+   "quote": "expected calibration error improves to 0.122"
+  },
+  {
+   "name": "refusal F1",
+   "type": "Metric",
+   "quote": "refusal F1 reaches 71.5"
+  },
+  {
+   "name": "Llama-3-8B-Instruct",
+   "type": "Tool",
+   "quote": "The evaluator uses Llama-3-8B-Instruct to extract claims from each chunk"
+  }
+ ],
+ "relations": [
+  {
+   "source": "EvidentialRAG",
+   "relation": "uses",
+   "target": "Dirichlet evidence",
+   "quote": "The EvidentialRAG framework converts each retrieved chunk into Dirichlet evidence with a lightweight evaluator",
+   "verifier": "supported",
+   "verifier_reason": "Framework converts chunks into Dirichlet evidence, actively employing it.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "EvidentialRAG",
+   "relation": "uses",
+   "target": "Dempster-Shafer operator",
+   "quote": "The EvidentialRAG framework converts each retrieved chunk into Dirichlet evidence with a lightweight evaluator, fuses candidate claims with a conflict-preserving Dempster-Shafer operator",
+   "verifier": "supported",
+   "verifier_reason": "Framework fuses claims with a conflict-preserving Dempster-Shafer operator.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "EvidentialRAG",
+   "relation": "uses",
+   "target": "global epistemic uncertainty",
+   "quote": "The EvidentialRAG framework converts each retrieved chunk into Dirichlet evidence with a lightweight evaluator, fuses candidate claims with a conflict-preserving Dempster-Shafer operator, and routes the generator by global epistemic uncertainty",
+   "verifier": "supported",
+   "verifier_reason": "Framework routes the generator by global epistemic uncertainty.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 11,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

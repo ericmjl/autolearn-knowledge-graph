@@ -26493,7 +26493,7 @@
   "type": "Tool",
   "quote": "the DistilBERT classifier is the primary signal at ~50ms on CPU",
   "id": "distilbert-classifier",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26502,7 +26502,7 @@
   "type": "Dataset",
   "quote": "over 5,391 METR MALT trajectories",
   "id": "metr-malt",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26511,7 +26511,7 @@
   "type": "Method",
   "quote": "45 regex patterns cover known exploit signatures",
   "id": "regex-patterns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26520,7 +26520,7 @@
   "type": "Concept",
   "quote": "the Detection Layer runs ML, pattern, and AST checks",
   "id": "detection-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26529,7 +26529,7 @@
   "type": "Concept",
   "quote": "the Analysis Layer checks CoT deception, effort anomalies, and obfuscation",
   "id": "analysis-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26538,7 +26538,7 @@
   "type": "Concept",
   "quote": "the Tracking Layer tracks RMGI, Causal RMGI, and PELT changepoints before alerting",
   "id": "tracking-layer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26547,7 +26547,7 @@
   "type": "Metric",
   "quote": "track RMGI across trajectories",
   "id": "rmgi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26556,7 +26556,7 @@
   "type": "Method",
   "quote": "the Tracking Layer tracks RMGI, Causal RMGI, and PELT changepoints before alerting",
   "id": "pelt-changepoints",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26574,7 +26574,7 @@
   "type": "Tool",
   "quote": "GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents",
   "id": "rewardhackwatch",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "layered-reward-hack-detection-regex-ml-and-misalignment-tracking",
@@ -26583,7 +26583,7 @@
   "type": "Organization",
   "quote": "GitHub - aerosta/rewardhackwatch",
   "id": "aerosta",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "leak-detection-must-live-at-the-decoder-and-gateway-not-the-conversation",
@@ -50283,6 +50283,60 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+  "kind": "source-note",
+  "surface": "EvidentialRAG",
+  "type": "Method",
+  "quote": "EvidentialRAG treats retrieved passages as uncertain evidence rather than deterministic context.",
+  "id": "evidentialrag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+  "kind": "source-note",
+  "surface": "Corrective RAG",
+  "type": "Method",
+  "quote": "hallucination falls from 45.3% (Corrective RAG) to a human-calibrated 34.8%",
+  "id": "corrective-rag",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+  "kind": "source-note",
+  "surface": "CRAG ambiguous subset",
+  "type": "Dataset",
+  "quote": "On the CRAG ambiguous subset, hallucination falls from 45.3% (Corrective RAG)",
+  "id": "crag-ambiguous-subset",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+  "kind": "source-note",
+  "surface": "ConflictQA",
+  "type": "Dataset",
+  "quote": "on the ConflictQA memory-versus-evidence subset it produces the lowest hallucination",
+  "id": "conflictqa",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+  "kind": "source-note",
+  "surface": "expected calibration error",
+  "type": "Metric",
+  "quote": "EvidentialRAG obtains the lowest expected calibration error (0.122)",
+  "id": "expected-calibration-error",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+  "kind": "source-note",
+  "surface": "refusal F1",
+  "type": "Metric",
+  "quote": "the strongest refusal F1 (71.5)",
+  "id": "refusal-f1",
+  "how": "new"
+ },
+ {
   "note": "notes-on-faithfulness-evaluator",
   "kind": "source-note",
   "surface": "FaithfulnessEvaluator",
@@ -51612,7 +51666,7 @@
   "type": "Tool",
   "quote": "The DistilBERT classifier is the primary detection signal, running at about 50ms on CPU with no GPU needed.",
   "id": "distilbert",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
@@ -51639,7 +51693,7 @@
   "type": "Method",
   "quote": "It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns",
   "id": "45-regex-patterns",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
@@ -51648,7 +51702,7 @@
   "type": "Tool",
   "quote": "It combines a DistilBERT classifier (89.7% F1 on 5,391 METR MALT trajectories), 45 regex patterns, an AST analyzer",
   "id": "ast-analyzer",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
@@ -51666,7 +51720,7 @@
   "type": "Metric",
   "quote": "Causal RMGI uses Granger causality and PELT detects behavioral changepoints.",
   "id": "causal-rmgi",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
@@ -51675,7 +51729,7 @@
   "type": "Method",
   "quote": "Causal RMGI uses Granger causality and PELT detects behavioral changepoints.",
   "id": "granger-causality",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
@@ -51684,7 +51738,7 @@
   "type": "Tool",
   "quote": "The Eval Workbench batch-scores JSONL trajectory files with custom rules and LLM judge scoring",
   "id": "eval-workbench",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in",
@@ -110040,6 +110094,105 @@
   "type": "Concept",
   "quote": "Treat the judge as a versioned service with a promotion path",
   "id": "promotion-path",
+  "how": "alias"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "EvidentialRAG",
+  "type": "Tool",
+  "quote": "The EvidentialRAG framework converts each retrieved chunk into Dirichlet evidence with a lightweight evaluator",
+  "id": "evidentialrag",
+  "how": "alias"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "Dirichlet evidence",
+  "type": "Concept",
+  "quote": "converts each retrieved chunk into Dirichlet evidence",
+  "id": "dirichlet-evidence",
+  "how": "new"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "Dempster-Shafer operator",
+  "type": "Method",
+  "quote": "fuses candidate claims with a conflict-preserving Dempster-Shafer operator",
+  "id": "dempster-shafer-operator",
+  "how": "new"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "global epistemic uncertainty",
+  "type": "Concept",
+  "quote": "routes the generator by global epistemic uncertainty",
+  "id": "global-epistemic-uncertainty",
+  "how": "new"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "abstention",
+  "type": "Concept",
+  "quote": "let abstention be a first-class outcome rather than a silent failure",
+  "id": "abstention",
+  "how": "alias"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "CRAG ambiguous subset",
+  "type": "Dataset",
+  "quote": "On the CRAG ambiguous subset, hallucination falls from 45.3% for Corrective RAG to a human-calibrated estimate of 34.8%",
+  "id": "crag-ambiguous-subset",
+  "how": "alias"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "Corrective RAG",
+  "type": "Method",
+  "quote": "hallucination falls from 45.3% for Corrective RAG to a human-calibrated estimate of 34.8%",
+  "id": "corrective-rag",
+  "how": "alias"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "hallucination",
+  "type": "Metric",
+  "quote": "hallucination falls from 45.3% for Corrective RAG to a human-calibrated estimate of 34.8%",
+  "id": "hallucination",
+  "how": "alias"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "expected calibration error",
+  "type": "Metric",
+  "quote": "expected calibration error improves to 0.122",
+  "id": "expected-calibration-error",
+  "how": "alias"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "refusal F1",
+  "type": "Metric",
+  "quote": "refusal F1 reaches 71.5",
+  "id": "refusal-f1",
+  "how": "alias"
+ },
+ {
+  "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+  "kind": "evergreen",
+  "surface": "Llama-3-8B-Instruct",
+  "type": "Tool",
+  "quote": "The evaluator uses Llama-3-8B-Instruct to extract claims from each chunk",
+  "id": "llama3-8b-instruct",
   "how": "alias"
  },
  {

@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1035,
+ "completion_tokens": 475,
+ "reasoning_tokens": 311,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 12.7,
+ "completion_tokens_all": 475,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "EvidentialRAG",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "verdict": "supported",
+   "reason": "Quote states EvidentialRAG obtains lowest expected calibration error."
+  },
+  {
+   "id": 1,
+   "source": "EvidentialRAG",
+   "relation": "measured_by",
+   "target": "refusal F1",
+   "verdict": "supported",
+   "reason": "Quote states EvidentialRAG obtains strongest refusal F1."
+  },
+  {
+   "id": 2,
+   "source": "EvidentialRAG",
+   "relation": "evaluated_on",
+   "target": "ConflictQA",
+   "verdict": "supported",
+   "reason": "Quote places EvidentialRAG on the ConflictQA subset."
+  },
+  {
+   "id": 3,
+   "source": "Corrective RAG",
+   "relation": "evaluated_on",
+   "target": "CRAG ambiguous subset",
+   "verdict": "supported",
+   "reason": "Quote gives Corrective RAG hallucination on the CRAG ambiguous subset."
+  }
+ ]
+}

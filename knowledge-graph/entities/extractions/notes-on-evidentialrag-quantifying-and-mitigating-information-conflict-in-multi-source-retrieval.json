@@ -1,0 +1,90 @@
+{
+ "note": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "6bb2ef8ca740f0d4",
+ "extracted_at": "2026-12-17T00:16:50-05:00",
+ "prompt_tokens": 1854,
+ "completion_tokens": 6054,
+ "reasoning_tokens": 5432,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 208.5,
+ "completion_tokens_all": 6054,
+ "entities": [
+  {
+   "name": "EvidentialRAG",
+   "type": "Method",
+   "quote": "EvidentialRAG treats retrieved passages as uncertain evidence rather than deterministic context."
+  },
+  {
+   "name": "Corrective RAG",
+   "type": "Method",
+   "quote": "hallucination falls from 45.3% (Corrective RAG) to a human-calibrated 34.8%"
+  },
+  {
+   "name": "CRAG ambiguous subset",
+   "type": "Dataset",
+   "quote": "On the CRAG ambiguous subset, hallucination falls from 45.3% (Corrective RAG)"
+  },
+  {
+   "name": "ConflictQA",
+   "type": "Dataset",
+   "quote": "on the ConflictQA memory-versus-evidence subset it produces the lowest hallucination"
+  },
+  {
+   "name": "expected calibration error",
+   "type": "Metric",
+   "quote": "EvidentialRAG obtains the lowest expected calibration error (0.122)"
+  },
+  {
+   "name": "refusal F1",
+   "type": "Metric",
+   "quote": "the strongest refusal F1 (71.5)"
+  }
+ ],
+ "relations": [
+  {
+   "source": "EvidentialRAG",
+   "relation": "measured_by",
+   "target": "expected calibration error",
+   "quote": "EvidentialRAG obtains the lowest expected calibration error (0.122)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states EvidentialRAG obtains lowest expected calibration error."
+  },
+  {
+   "source": "EvidentialRAG",
+   "relation": "measured_by",
+   "target": "refusal F1",
+   "quote": "EvidentialRAG obtains the lowest expected calibration error (0.122) and the strongest refusal F1 (71.5)",
+   "verifier": "supported",
+   "verifier_reason": "Quote states EvidentialRAG obtains strongest refusal F1."
+  },
+  {
+   "source": "EvidentialRAG",
+   "relation": "evaluated_on",
+   "target": "ConflictQA",
+   "quote": "EvidentialRAG obtains the lowest expected calibration error (0.122) and the strongest refusal F1 (71.5) among the matched systems; on the ConflictQA memory-versus-evidence subset it produces the lowest hallucination and strongest refusal F1",
+   "verifier": "supported",
+   "verifier_reason": "Quote places EvidentialRAG on the ConflictQA subset."
+  },
+  {
+   "source": "Corrective RAG",
+   "relation": "evaluated_on",
+   "target": "CRAG ambiguous subset",
+   "quote": "On the CRAG ambiguous subset, hallucination falls from 45.3% (Corrective RAG) to a human-calibrated 34.8%",
+   "verifier": "supported",
+   "verifier_reason": "Quote gives Corrective RAG hallucination on the CRAG ambiguous subset."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 6,
+  "relations": 4
+ },
+ "rejected_by_verifier": []
+}

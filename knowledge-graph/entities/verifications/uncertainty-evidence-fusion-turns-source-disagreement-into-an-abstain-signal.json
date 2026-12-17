@@ -1,0 +1,38 @@
+{
+ "note": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 985,
+ "completion_tokens": 445,
+ "reasoning_tokens": 316,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 15.0,
+ "completion_tokens_all": 445,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "EvidentialRAG",
+   "relation": "uses",
+   "target": "Dirichlet evidence",
+   "verdict": "supported",
+   "reason": "Framework converts chunks into Dirichlet evidence, actively employing it."
+  },
+  {
+   "id": 1,
+   "source": "EvidentialRAG",
+   "relation": "uses",
+   "target": "Dempster-Shafer operator",
+   "verdict": "supported",
+   "reason": "Framework fuses claims with a conflict-preserving Dempster-Shafer operator."
+  },
+  {
+   "id": 2,
+   "source": "EvidentialRAG",
+   "relation": "uses",
+   "target": "global epistemic uncertainty",
+   "verdict": "supported",
+   "reason": "Framework routes the generator by global epistemic uncertainty."
+  }
+ ]
+}

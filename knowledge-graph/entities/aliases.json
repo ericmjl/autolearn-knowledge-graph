@@ -46230,6 +46230,60 @@
    "type": "Tool",
    "aliases": [],
    "status": "auto"
+  },
+  "evidentialrag": {
+   "name": "EvidentialRAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "corrective-rag": {
+   "name": "Corrective RAG",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "crag-ambiguous-subset": {
+   "name": "CRAG ambiguous subset",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "conflictqa": {
+   "name": "ConflictQA",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
+  },
+  "expected-calibration-error": {
+   "name": "expected calibration error",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "refusal-f1": {
+   "name": "refusal F1",
+   "type": "Metric",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dirichlet-evidence": {
+   "name": "Dirichlet evidence",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dempster-shafer-operator": {
+   "name": "Dempster-Shafer operator",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "global-epistemic-uncertainty": {
+   "name": "global epistemic uncertainty",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
