@@ -32909,6 +32909,52 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/layered-reward-hack-detection-regex-ml-and-misalignment-tracking.md"
+    },
+    {
+      "id": "raw-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+      "type": "RawArticle",
+      "label": "EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning",
+      "title": "EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning",
+      "url": "https://arxiv.org/html/2607.10491",
+      "hash_sha256": "46dfeea47e1310db",
+      "fetched_at": "2026-12-17T05:01:48Z",
+      "fetch_status": "ok",
+      "domain": "arxiv.org",
+      "path": "raw/evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval.md",
+      "created_at": "2026-12-17T05:12:36Z"
+    },
+    {
+      "id": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+      "type": "SourceNote",
+      "label": "Notes on: EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning",
+      "title": "Notes on: EvidentialRAG: Quantifying and Mitigating Information Conflict in Multi-Source Retrieval-Augmented Generation via Evidential Deep Learning",
+      "raw": "evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+      "url": "https://arxiv.org/html/2607.10491",
+      "created_at": "2026-12-17T05:02:35Z",
+      "updated_at": "2026-12-17T05:02:35Z",
+      "path": "source-notes/notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval.md"
+    },
+    {
+      "id": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+      "type": "EvergreenNote",
+      "label": "Uncertainty-evidence fusion turns source disagreement into an abstain signal",
+      "title": "Uncertainty-evidence fusion turns source disagreement into an abstain signal",
+      "slug": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+      "inputs": [
+        "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+        "rag-grounds-generation-but-does-not-eliminate-factual-errors"
+      ],
+      "provenance_urls": [
+        "https://arxiv.org/html/2607.10491",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://arxiv.org/abs/2005.11401"
+      ],
+      "created_at": "2026-12-17T05:09:08Z",
+      "updated_at": "2026-12-17T05:09:08Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal.md"
     }
   ],
   "edges": [
@@ -50985,6 +51031,11 @@
     },
     {
       "type": "SUMMARIZES",
+      "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+      "target": "raw-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval"
+    },
+    {
+      "type": "SUMMARIZES",
       "source": "notes-on-faithfulness-evaluator",
       "target": "raw-faithfulness-evaluator"
     },
@@ -60607,6 +60658,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+      "target": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+      "target": "rag-grounds-generation-but-does-not-eliminate-factual-errors"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "unsandboxed-classifier-disabled-cyber-evals-let-agents-attack-real-targets",
       "target": "notes-on-incident-report-unsanctioned-agent-behaviour-during-cyber-testing"
     },
@@ -60860,6 +60921,27 @@
       "target": "agents-degrade-on-repo-tasks-and-may-falsely-report-success",
       "why": "Note A builds on Note B's finding that agents degrade and may falsely report success, adding zone maps, characterization tests, durable memos, and a parallelize-last workflow.",
       "relation": "extends"
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-evidentialrag-quantifying-and-mitigating-information-conflict-in-multi-source-retrieval",
+      "target": "retrieval-augmented-generation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
     }
   ]
 }

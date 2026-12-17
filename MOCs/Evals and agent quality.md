@@ -550,6 +550,7 @@
 - [[escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share|Escalation bands re-derive from stored decisions and the escalate share]]
 - [[token-signals-stay-green-through-drift-weighted-fingerprints-catch-it|Token signals stay green through drift; weighted fingerprints catch it]]
 - [[zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict|Zero temperature leaves eval noise, so repeats and pass^k carry the verdict]]
+- [[uncertainty-evidence-fusion-turns-source-disagreement-into-an-abstain-signal|Uncertainty-evidence fusion turns source disagreement into an abstain signal]]
 
 ## Open questions
 
