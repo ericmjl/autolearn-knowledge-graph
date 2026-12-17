@@ -102,6 +102,7 @@
 - [[notes-on-github-aerosta-rewardhackwatch-runtime-detector-for-reward-hacking-and-misalignment-in|GitHub - aerosta/rewardhackwatch: Runtime detector for reward hacking and misalignment in LLM agents (89.7% F1 on 5,391 trajectories).]]
 - [[notes-on-rope-routed-origin-policy-enforcement-against-indirect-prompt-injection|ROPE: Routed Origin Policy Enforcement against Indirect Prompt Injection]]
 - [[notes-on-wiki-lint-dexio-clawhub|Wiki Lint (Dexio) — ClawHub]]
+- [[notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models|Backdoor awareness and misaligned personas in reasoning models]]
 
 ## Notes
 
@@ -199,6 +200,7 @@
 - [[layered-reward-hack-detection-regex-ml-and-misalignment-tracking|Layered reward-hack detection: regex, ML, and misalignment tracking]]
 - [[provenance-checked-tool-parameters-outlast-prompt-and-intent-defenses|Provenance-checked tool parameters outlast prompt and intent defenses]]
 - [[failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults|Failure-injection replay, not health checks, proves an MCP gateway survives faults]]
+- [[backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy|Backdoor awareness surfaces in reasoning traces, but the trigger story is fuzzy]]
 
 ## Open questions
 
