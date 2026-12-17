@@ -3954,6 +3954,13 @@
   "publication": "arXiv",
   "date": "2024-08-06"
  },
+ "wiki-lint-dexio-clawhub": {
+  "title": "Wiki Lint (Dexio) — ClawHub",
+  "url": "https://clawhub.ai/dexio/dexio-wiki-lint",
+  "authors": "Dexio",
+  "publication": "ClawHub",
+  "date": "2026-09-28"
+ },
  "wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation": {
   "title": "WildClawBench: A Benchmark for Real-World, Long-Horizon Agent Evaluation",
   "url": "https://arxiv.org/html/2605.10912",
