@@ -1574,6 +1574,13 @@
   "publication": "arXiv",
   "date": "2026-01-31"
  },
+ "guard-stabilizing-recursive-self-improvement-with-regret-guidance-011f62": {
+  "title": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+  "url": "https://www.alphaxiv.org/abs/2611.23476",
+  "authors": "Minghe Zhang, Xuetao Kang, Yifei Ming, Yanfei Chen, Han Yu, Yufan Zhuang, Chen-Yu Lee",
+  "publication": "Alphaxiv",
+  "date": "2026-11-17"
+ },
  "hackbench-detecting-and-localizing-reward-hacking-in-autoresearch-agents": {
   "title": "HackBench: Detecting and Localizing Reward Hacking in Autoresearch Agents",
   "url": "https://facebookresearch.github.io/RAM/blogs/hackbench/",
