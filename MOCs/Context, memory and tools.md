@@ -67,6 +67,7 @@
 - [[notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration|Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore]]
 - [[notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run|GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover. Run repeatable scenarios against built-in faults or external MCP servers.]]
 - [[notes-on-wiki-lint-dexio-clawhub|Wiki Lint (Dexio) — ClawHub]]
+- [[notes-on-lessons-from-building-claude-code|Lessons from Building Claude Code]]
 
 ## Notes
 
@@ -119,6 +120,7 @@
 - [[per-model-compaction-thresholds-and-a-prepared-summary-pass-keep-a-cache-hot-session|Per-model compaction thresholds and a prepared summary pass keep a cache-hot session inside its window]]
 - [[allowedtools-keeps-the-cache-activetools-breaks-it|allowedTools keeps the cache, activeTools breaks it]]
 - [[compaction-summaries-are-instruction-channels-the-runtime-must-grep|Compaction summaries are instruction channels the runtime must grep]]
+- [[kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding|KV-cache hit rate is the alertable signal that prefix discipline is holding]]
 
 ## Open questions
 

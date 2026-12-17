@@ -33614,6 +33614,75 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows.md"
+    },
+    {
+      "id": "tool-schemas",
+      "type": "Concept",
+      "label": "Tool Schemas",
+      "created_at": "2026-12-17T19:18:22.754324Z",
+      "discovered": true,
+      "discovery_count": 8,
+      "source_notes": [
+        "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+        "notes-on-harness-affects-cost-more-than-correctness",
+        "notes-on-lessons-from-building-claude-code",
+        "notes-on-managing-data-quality-for-llm-evals",
+        "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+        "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+        "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+        "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices"
+      ]
+    },
+    {
+      "id": "raw-lessons-from-building-claude-code",
+      "type": "RawArticle",
+      "label": "Lessons from Building Claude Code",
+      "title": "Lessons from Building Claude Code",
+      "url": "https://madkangyu.github.io/prompt-caching-slides/",
+      "hash_sha256": "27dd000566043af6",
+      "fetched_at": "2026-12-17T19:02:16Z",
+      "fetch_status": "ok",
+      "domain": "madkangyu.github.io",
+      "path": "raw/lessons-from-building-claude-code.md",
+      "created_at": "2026-12-17T19:18:22Z"
+    },
+    {
+      "id": "notes-on-lessons-from-building-claude-code",
+      "type": "SourceNote",
+      "label": "Notes on: Lessons from Building Claude Code",
+      "title": "Notes on: Lessons from Building Claude Code",
+      "raw": "lessons-from-building-claude-code",
+      "url": "https://madkangyu.github.io/prompt-caching-slides/",
+      "created_at": "2026-12-17T19:02:48Z",
+      "updated_at": "2026-12-17T19:02:48Z",
+      "path": "source-notes/notes-on-lessons-from-building-claude-code.md"
+    },
+    {
+      "id": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+      "type": "EvergreenNote",
+      "label": "KV-cache hit rate is the alertable signal that prefix discipline is holding",
+      "title": "KV-cache hit rate is the alertable signal that prefix discipline is holding",
+      "slug": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+      "inputs": [
+        "notes-on-lessons-from-building-claude-code",
+        "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline"
+      ],
+      "provenance_urls": [
+        "https://madkangyu.github.io/prompt-caching-slides/",
+        "https://www.implicator.ai/anthropic-says-cache-misses-are-production-incidents-reveals-caching-shaped-claude-code/",
+        "https://dev.meta.ai/docs/tool-search",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+        "https://www.anthropic.com/research/advanced-tool-use",
+        "https://blog.anthropic.com/building-effective-agents",
+        "https://arxiv.org/abs/2401.07339",
+        "https://developers.openai.com/api/docs/guides/tools-tool-search"
+      ],
+      "created_at": "2026-12-17T19:14:54Z",
+      "updated_at": "2026-12-17T19:14:54Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding.md"
     }
   ],
   "edges": [
@@ -51036,6 +51105,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "harness-evolution",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -52489,6 +52579,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents",
       "target": "raw-ledger-claim-to-evidence-trace-graphs-for-auditing-llm-agents"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-lessons-from-building-claude-code",
+      "target": "raw-lessons-from-building-claude-code"
     },
     {
       "type": "SUMMARIZES",
@@ -58453,6 +58548,16 @@
     },
     {
       "type": "SYNTHESIZES",
+      "source": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+      "target": "notes-on-lessons-from-building-claude-code"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+      "target": "frozen-tool-definitions-in-the-prefix-turn-caching-into-a-production-discipline"
+    },
+    {
+      "type": "SYNTHESIZES",
       "source": "latent-reasoning-removes-the-readable-trace-controls-move-to-the-action-boundary",
       "target": "notes-on-latent-reasoning-the-trace-you-stop-getting"
     },
@@ -62105,22 +62210,78 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-lessons-from-building-claude-code",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-lessons-from-building-claude-code",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-lessons-from-building-claude-code",
       "target": "claude-code",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
-      "target": "harness-evolution",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "tool-schemas",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "harnesses-transfer-across-domains-as-well-as-the-proposer-s-competence-allows",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
       "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+      "target": "tool-schemas",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
