@@ -152,6 +152,7 @@
 - [[notes-on-cord-generalizable-cooperation-via-role-diversity|CORD: Generalizable Cooperation via Role Diversity]]
 - [[notes-on-beyond-suspicious-steps-ontological-trust-in-long-horizon-agents|Beyond Suspicious Steps: Ontological Trust in Long-Horizon Agents]]
 - [[notes-on-drift-detection-patterns-for-production-agents-latentmesh|Drift Detection Patterns for Production Agents | LatentMesh]]
+- [[notes-on-confidence-routing-milliseconds-ai-documentation|Confidence routing | milliseconds.ai documentation]]
 
 ## Notes
 
@@ -304,6 +305,7 @@
 - [[harness-rankings-do-not-transfer-across-models|Harness rankings do not transfer across models]]
 - [[held-out-selection-gates-self-edited-skills-and-keeps-gains-honest|Held-out selection gates self-edited skills and keeps gains honest]]
 - [[registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar|Registry staleness detection triggers re-evaluation and demotion, not a calendar]]
+- [[escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share|Escalation bands re-derive from stored decisions and the escalate share]]
 
 ## Open questions
 

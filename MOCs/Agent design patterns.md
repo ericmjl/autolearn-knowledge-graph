@@ -82,6 +82,7 @@
 - [[notes-on-drift-detection-patterns-for-production-agents-latentmesh|Drift Detection Patterns for Production Agents | LatentMesh]]
 - [[notes-on-harness-and-connector-choices-across-1-800-agent-trials-composio-research|Harness and connector choices across 1,800 agent trials | Composio Research]]
 - [[notes-on-skillopt|SkillOpt]]
+- [[notes-on-confidence-routing-milliseconds-ai-documentation|Confidence routing | milliseconds.ai documentation]]
 
 ## Notes
 

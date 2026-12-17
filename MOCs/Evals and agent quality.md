@@ -545,6 +545,7 @@
 - [[sliced-structural-signals-and-canary-replay-catch-drift-before-scores-move|Sliced structural signals and canary replay catch drift before scores move]]
 - [[held-out-selection-gates-self-edited-skills-and-keeps-gains-honest|Held-out selection gates self-edited skills and keeps gains honest]]
 - [[registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar|Registry staleness detection triggers re-evaluation and demotion, not a calendar]]
+- [[escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share|Escalation bands re-derive from stored decisions and the escalate share]]
 
 ## Open questions
 

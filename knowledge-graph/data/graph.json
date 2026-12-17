@@ -32709,6 +32709,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar.md"
+    },
+    {
+      "id": "raw-confidence-routing-milliseconds-ai-documentation",
+      "type": "RawArticle",
+      "label": "Confidence routing | milliseconds.ai documentation",
+      "title": "Confidence routing | milliseconds.ai documentation",
+      "url": "https://docs.milliseconds.ai/patterns/confidence-routing",
+      "hash_sha256": "69f4b84547f2d8fe",
+      "fetched_at": "2026-12-17T01:01:40Z",
+      "fetch_status": "ok",
+      "domain": "docs.milliseconds.ai",
+      "path": "raw/confidence-routing-milliseconds-ai-documentation.md",
+      "created_at": "2026-12-17T01:17:14Z"
+    },
+    {
+      "id": "notes-on-confidence-routing-milliseconds-ai-documentation",
+      "type": "SourceNote",
+      "label": "Notes on: Confidence routing | milliseconds.ai documentation",
+      "title": "Notes on: Confidence routing | milliseconds.ai documentation",
+      "raw": "confidence-routing-milliseconds-ai-documentation",
+      "url": "https://docs.milliseconds.ai/patterns/confidence-routing",
+      "created_at": "2026-12-17T01:01:55Z",
+      "updated_at": "2026-12-17T01:01:55Z",
+      "path": "source-notes/notes-on-confidence-routing-milliseconds-ai-documentation.md"
+    },
+    {
+      "id": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+      "type": "EvergreenNote",
+      "label": "Escalation bands re-derive from stored decisions and the escalate share",
+      "title": "Escalation bands re-derive from stored decisions and the escalate share",
+      "slug": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+      "inputs": [
+        "notes-on-confidence-routing-milliseconds-ai-documentation",
+        "escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps"
+      ],
+      "provenance_urls": [
+        "https://docs.milliseconds.ai/patterns/confidence-routing",
+        "https://aifounders.cz/ai-router-vam-srazil-ucet-na-polovinu-ted-ale-bloudi-naslepo/",
+        "https://openrouter.ai/blog/insights/confidence-thresholds-for-model-escalation-routing/",
+        "https://trueiq.si/guides/llm-judge-model",
+        "https://eugeneyan.com/writing/evals/",
+        "https://galileo.ai/blog/llm-evaluation-step-by-step-guide",
+        "https://hamel.dev/blog/posts/evals/",
+        "https://arxiv.org/abs/2407.01502"
+      ],
+      "created_at": "2026-12-17T01:13:55Z",
+      "updated_at": "2026-12-17T01:13:55Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share.md"
     }
   ],
   "edges": [
@@ -49753,6 +49804,27 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
+      "target": "continuous-evaluation",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "target": "routing",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "target": "total-cost",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -50411,6 +50483,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-confidence-intervals-for-llm-eval-release-gates",
       "target": "raw-confidence-intervals-for-llm-eval-release-gates"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-confidence-routing-milliseconds-ai-documentation",
+      "target": "raw-confidence-routing-milliseconds-ai-documentation"
     },
     {
       "type": "SUMMARIZES",
@@ -55442,6 +55519,16 @@
     {
       "type": "SYNTHESIZES",
       "source": "escalation-bands-must-report-risk-coverage-segment-by-consequence-and-re-derive-on-change",
+      "target": "escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+      "target": "notes-on-confidence-routing-milliseconds-ai-documentation"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
       "target": "escalation-on-a-confidence-threshold-survives-traffic-shift-and-model-swaps"
     },
     {
@@ -60542,22 +60629,15 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
-      "target": "continuous-evaluation",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
+      "source": "notes-on-confidence-routing-milliseconds-ai-documentation",
       "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "registry-staleness-detection-triggers-re-evaluation-and-demotion-not-a-calendar",
-      "target": "total-cost",
+      "source": "escalation-bands-re-derive-from-stored-decisions-and-the-escalate-share",
+      "target": "routing",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }
