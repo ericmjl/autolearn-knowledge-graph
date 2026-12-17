@@ -2855,6 +2855,13 @@
   "publication": "Athanor",
   "date": "2026-10-18"
  },
+ "registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration": {
+  "title": "Registry-Governed Agent Lifecycle: Completing EDDOps with Evaluation-Driven Registration, Promotion, and Retirement on AWS AgentCore",
+  "url": "https://arxiv.org/html/2607.00345",
+  "authors": "Dr Richard Kang Affiliation DoiT International richard com Vincent Wang",
+  "publication": "arXiv",
+  "date": "2026-05-08"
+ },
  "reliability-without-validity-a-systematic-large-scale-evaluation-of-llm-as-a-judge-models": {
   "title": "Reliability without Validity: A Systematic, Large-Scale Evaluation of LLM-as-a-Judge Models Across Agreement, Consistency, and Bias",
   "url": "https://arxiv.org/html/2606.19544v1",
