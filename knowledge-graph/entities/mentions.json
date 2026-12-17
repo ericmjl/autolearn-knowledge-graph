@@ -18537,7 +18537,7 @@
   "type": "Method",
   "quote": "Failure-injection replay, not health checks, proves an MCP gateway survives faults",
   "id": "failure-injection-replay",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18564,7 +18564,7 @@
   "type": "Tool",
   "quote": "Python SDK 2.2.0 stayed closed after an interrupted HTTP response",
   "id": "python-sdk-2.2.0",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18573,7 +18573,7 @@
   "type": "Tool",
   "quote": "Java 2.0.1 accepted jsonrpc: \"1.0\" over both transports",
   "id": "java-2.0.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18582,7 +18582,7 @@
   "type": "Tool",
   "quote": "Ruby 1.6.1 accepted a missing jsonrpc over stdio and HTTP in all three repeats",
   "id": "ruby-1.6.1",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18591,7 +18591,7 @@
   "type": "Tool",
   "quote": "Rust 3.4.0 accepted the both-result-and-error shape over stdio and HTTP",
   "id": "rust-3.4.0",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18600,7 +18600,7 @@
   "type": "Tool",
   "quote": "only TypeScript surfaced the duplicate through its error callback",
   "id": "typescript",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18609,7 +18609,7 @@
   "type": "Concept",
   "quote": "oversized_response takes a sizeBytes from 0 through 262,144",
   "id": "oversized_response",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18618,7 +18618,7 @@
   "type": "Concept",
   "quote": "Java 2.0.1 accepted jsonrpc: \"1.0\" over both transports",
   "id": "jsonrpc",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18627,7 +18627,7 @@
   "type": "Concept",
   "quote": "only TypeScript surfaced the duplicate through its error callback",
   "id": "error-callback",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "failure-injection-replay-not-health-checks-proves-an-mcp-gateway-survives-faults",
@@ -18636,7 +18636,7 @@
   "type": "Concept",
   "quote": "oversized_response takes a sizeBytes from 0 through 262,144",
   "id": "sizebytes",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "faithfulness-judges-inflate-familiar-outputs-regardless-of-which-model-wrote-them",
@@ -27106,6 +27106,114 @@
   "quote": "traffic from 81.7 to 8.1 KiB/action",
   "id": "traffic",
   "how": "alias"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "Lint",
+  "type": "Method",
+  "quote": "Lint keeps an agent-kept wiki honest by separating defects from judgment calls",
+  "id": "lint",
+  "how": "alias"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "compiled wiki",
+  "type": "Concept",
+  "quote": "A lint pass turns a compiled wiki from a one-time artifact into a checked one",
+  "id": "compiled-wiki",
+  "how": "alias"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "defects",
+  "type": "Concept",
+  "quote": "broken links and secret-shaped strings are defects (exit 1)",
+  "id": "defects",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "judgment calls",
+  "type": "Concept",
+  "quote": "separating defects from judgment calls",
+  "id": "judgment-calls",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "broken links",
+  "type": "Concept",
+  "quote": "broken links and secret-shaped strings are defects (exit 1)",
+  "id": "broken-links",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "secret-shaped strings",
+  "type": "Concept",
+  "quote": "broken links and secret-shaped strings are defects (exit 1)",
+  "id": "secret-shaped-strings",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "stale pages",
+  "type": "Concept",
+  "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision",
+  "id": "stale-pages",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "orphans",
+  "type": "Concept",
+  "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision",
+  "id": "orphans",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "long pages",
+  "type": "Concept",
+  "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision",
+  "id": "long-pages",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "pre-commit hook",
+  "type": "Tool",
+  "quote": "the mechanical gate in a pre-commit hook or CI step",
+  "id": "pre-commit-hook",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "CI step",
+  "type": "Tool",
+  "quote": "the mechanical gate in a pre-commit hook or CI step",
+  "id": "ci-step",
+  "how": "new"
+ },
+ {
+  "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+  "kind": "evergreen",
+  "surface": "weekly scheduled agent run",
+  "type": "Method",
+  "quote": "with a weekly scheduled agent run for the judgment calls",
+  "id": "weekly-scheduled-agent-run",
+  "how": "new"
  },
  {
   "note": "live-control-settings-quantify-the-undetected-sabotage-gap-of-trusted-monitors",
@@ -52413,7 +52521,7 @@
   "type": "Tool",
   "quote": "GitHub - anilloutombam/mcp-failure-lab: Test how MCP clients handle failures and recover.",
   "id": "mcp-failure-lab",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52422,7 +52530,7 @@
   "type": "Concept",
   "quote": "Test how MCP clients handle failures and recover.",
   "id": "mcp-clients",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52431,7 +52539,7 @@
   "type": "Concept",
   "quote": "Run repeatable scenarios against built-in faults or external MCP servers.",
   "id": "built-in-faults",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52440,7 +52548,7 @@
   "type": "Tool",
   "quote": "Run repeatable scenarios against built-in faults or external MCP servers.",
   "id": "external-mcp-servers",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52458,7 +52566,7 @@
   "type": "Tool",
   "quote": "over stdio and local Streamable HTTP",
   "id": "stdio",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52467,7 +52575,7 @@
   "type": "Tool",
   "quote": "over stdio and local Streamable HTTP",
   "id": "streamable-http",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52476,7 +52584,7 @@
   "type": "Tool",
   "quote": "Python 2.2.0 left a connection closed after an interrupted HTTP response",
   "id": "python-2.2.0",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52512,7 +52620,7 @@
   "type": "Concept",
   "quote": "the HTTP listener and other requests remain available.",
   "id": "http",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52530,7 +52638,7 @@
   "type": "Concept",
   "quote": "truncated_response cuts the response at the named after-result-key point",
   "id": "truncated_response",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52539,7 +52647,7 @@
   "type": "Concept",
   "quote": "All five tested SDKs completed the next ping after a duplicate-response scenario",
   "id": "duplicate-response",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52557,7 +52665,7 @@
   "type": "Concept",
   "quote": "raised an ExceptionGroup (#3522)",
   "id": "exceptiongroup",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52566,7 +52674,7 @@
   "type": "Tool",
   "quote": "pin the Failure Lab package version so upgrades do not change the test environment",
   "id": "failure-lab",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52575,7 +52683,7 @@
   "type": "Tool",
   "quote": "produce a JUnit report (exit 0 passed, 1 load/execute failure, 2 assertion failure)",
   "id": "junit-report",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
@@ -52584,7 +52692,7 @@
   "type": "Concept",
   "quote": "Failures are CI-repeatable but not universal.",
   "id": "ci-repeatable",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-github-aton-of-data-retrieval-eval-every-re-chunk-quietly-invalidates-part-of-your-rag",
@@ -90439,6 +90547,114 @@
   "quote": "On Code Contest with GPT-4o, all AB-MCTS variants exceed repeated sampling and standard MCTS across most budgets",
   "id": "code-contest",
   "how": "alias"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "Wiki Lint",
+  "type": "Tool",
+  "quote": "Dexio's Wiki Lint skill lints an agent-kept wiki mechanically so fixes can be deliberate.",
+  "id": "wiki-lint",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "Dexio",
+  "type": "Organization",
+  "quote": "Dexio's Wiki Lint skill lints an agent-kept wiki mechanically so fixes can be deliberate.",
+  "id": "dexio",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "Markdown-folder checks",
+  "type": "Method",
+  "quote": "Markdown-folder checks flag broken links, credential-shaped strings, frontmatter gaps, orphaned and unreferenced pages, stale pages, long pages, and duplicate titles",
+  "id": "markdown-folder-checks",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "pre-commit hook",
+  "type": "Method",
+  "quote": "A pre-commit hook or CI step automates the mechanical parts, but a scheduled agent run is better for the judgment calls",
+  "id": "pre-commit-hook",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "scheduled agent run",
+  "type": "Method",
+  "quote": "A pre-commit hook or CI step automates the mechanical parts, but a scheduled agent run is better for the judgment calls",
+  "id": "scheduled-agent-run",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "broken links",
+  "type": "Concept",
+  "quote": "Only broken links and credential-shaped strings are defects.",
+  "id": "broken-links",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "credential-shaped strings",
+  "type": "Concept",
+  "quote": "Only broken links and credential-shaped strings are defects.",
+  "id": "credential-shaped-strings",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "stale pages",
+  "type": "Concept",
+  "quote": "Stale pages need a human recheck, not a banner.",
+  "id": "stale-pages",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "long pages",
+  "type": "Concept",
+  "quote": "Long pages hide contradictions.",
+  "id": "long-pages",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "frontmatter",
+  "type": "Concept",
+  "quote": "run the check weekly, fix broken links and frontmatter",
+  "id": "frontmatter",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "duplicate titles",
+  "type": "Concept",
+  "quote": "frontmatter problems and duplicate titles",
+  "id": "duplicate-titles",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-wiki-lint-dexio-clawhub",
+  "kind": "source-note",
+  "surface": "orphaned pages",
+  "type": "Concept",
+  "quote": "orphaned and unreferenced pages",
+  "id": "orphaned-pages",
+  "how": "new"
  },
  {
   "note": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",

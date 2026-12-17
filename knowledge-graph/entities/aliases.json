@@ -46961,6 +46961,114 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "defects": {
+   "name": "defects",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "judgment-calls": {
+   "name": "judgment calls",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "broken-links": {
+   "name": "broken links",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "secret-shaped-strings": {
+   "name": "secret-shaped strings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "stale-pages": {
+   "name": "stale pages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orphans": {
+   "name": "orphans",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "long-pages": {
+   "name": "long pages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "pre-commit-hook": {
+   "name": "pre-commit hook",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "ci-step": {
+   "name": "CI step",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "weekly-scheduled-agent-run": {
+   "name": "weekly scheduled agent run",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "wiki-lint": {
+   "name": "Wiki Lint",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dexio": {
+   "name": "Dexio",
+   "type": "Organization",
+   "aliases": [],
+   "status": "auto"
+  },
+  "markdown-folder-checks": {
+   "name": "Markdown-folder checks",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "scheduled-agent-run": {
+   "name": "scheduled agent run",
+   "type": "Method",
+   "aliases": [],
+   "status": "auto"
+  },
+  "credential-shaped-strings": {
+   "name": "credential-shaped strings",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "frontmatter": {
+   "name": "frontmatter",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "duplicate-titles": {
+   "name": "duplicate titles",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "orphaned-pages": {
+   "name": "orphaned pages",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -70016,6 +70124,46 @@
    "string": 0.846,
    "cosine": 0.813,
    "note": "notes-on-github-anilloutombam-mcp-failure-lab-test-how-mcp-clients-handle-failures-and-recover-run",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "judgment calls",
+   "b": "judge call",
+   "b_id": "judge-call",
+   "string": 0.87,
+   "cosine": 0.901,
+   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "stale pages",
+   "b": "stale gate",
+   "b_id": "stale-gate",
+   "string": 0.8,
+   "cosine": 0.742,
+   "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "scheduled agent run",
+   "b": "weekly scheduled agent run",
+   "b_id": "weekly-scheduled-agent-run",
+   "string": 0.844,
+   "cosine": 0.944,
+   "note": "notes-on-wiki-lint-dexio-clawhub",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "credential-shaped strings",
+   "b": "secret-shaped strings",
+   "b_id": "secret-shaped-strings",
+   "string": 0.818,
+   "cosine": 0.784,
+   "note": "notes-on-wiki-lint-dexio-clawhub",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }

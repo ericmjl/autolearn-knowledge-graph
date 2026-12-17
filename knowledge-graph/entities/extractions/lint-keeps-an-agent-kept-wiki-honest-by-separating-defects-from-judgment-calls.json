@@ -1,0 +1,183 @@
+{
+ "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "8df6319ecd9bf5a0",
+ "extracted_at": "2026-12-17T09:17:55-05:00",
+ "prompt_tokens": 1412,
+ "completion_tokens": 5094,
+ "reasoning_tokens": 3893,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 201.0,
+ "completion_tokens_all": 5094,
+ "entities": [
+  {
+   "name": "Lint",
+   "type": "Method",
+   "quote": "Lint keeps an agent-kept wiki honest by separating defects from judgment calls"
+  },
+  {
+   "name": "compiled wiki",
+   "type": "Concept",
+   "quote": "A lint pass turns a compiled wiki from a one-time artifact into a checked one"
+  },
+  {
+   "name": "defects",
+   "type": "Concept",
+   "quote": "broken links and secret-shaped strings are defects (exit 1)"
+  },
+  {
+   "name": "judgment calls",
+   "type": "Concept",
+   "quote": "separating defects from judgment calls"
+  },
+  {
+   "name": "broken links",
+   "type": "Concept",
+   "quote": "broken links and secret-shaped strings are defects (exit 1)"
+  },
+  {
+   "name": "secret-shaped strings",
+   "type": "Concept",
+   "quote": "broken links and secret-shaped strings are defects (exit 1)"
+  },
+  {
+   "name": "stale pages",
+   "type": "Concept",
+   "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision"
+  },
+  {
+   "name": "orphans",
+   "type": "Concept",
+   "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision"
+  },
+  {
+   "name": "long pages",
+   "type": "Concept",
+   "quote": "stale pages, orphans, long pages and duplicate titles are hints that need a decision"
+  },
+  {
+   "name": "pre-commit hook",
+   "type": "Tool",
+   "quote": "the mechanical gate in a pre-commit hook or CI step"
+  },
+  {
+   "name": "CI step",
+   "type": "Tool",
+   "quote": "the mechanical gate in a pre-commit hook or CI step"
+  },
+  {
+   "name": "weekly scheduled agent run",
+   "type": "Method",
+   "quote": "with a weekly scheduled agent run for the judgment calls"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Lint",
+   "relation": "improves_on",
+   "target": "compiled wiki",
+   "quote": "A lint pass turns a compiled wiki from a one-time artifact into a checked one",
+   "verifier": "supported",
+   "verifier_reason": "Lint pass turns compiled wiki into a checked one, improving it."
+  },
+  {
+   "source": "defects",
+   "relation": "contrasts_with",
+   "target": "judgment calls",
+   "quote": "separating defects from judgment calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote explicitly separates defects from judgment calls."
+  },
+  {
+   "source": "stale pages",
+   "relation": "contrasts_with",
+   "target": "defects",
+   "quote": "broken links and secret-shaped strings are defects (exit 1), while stale pages, orphans, long pages and duplicate titles are hints that need a decision",
+   "verifier": "supported",
+   "verifier_reason": "Stale pages are contrasted with defects via while/hints."
+  },
+  {
+   "source": "orphans",
+   "relation": "contrasts_with",
+   "target": "defects",
+   "quote": "broken links and secret-shaped strings are defects (exit 1), while stale pages, orphans, long pages and duplicate titles are hints that need a decision",
+   "verifier": "supported",
+   "verifier_reason": "Orphans are contrasted with defects via while/hints."
+  },
+  {
+   "source": "long pages",
+   "relation": "contrasts_with",
+   "target": "defects",
+   "quote": "broken links and secret-shaped strings are defects (exit 1), while stale pages, orphans, long pages and duplicate titles are hints that need a decision",
+   "verifier": "supported",
+   "verifier_reason": "Long pages are contrasted with defects via while/hints."
+  },
+  {
+   "source": "Lint",
+   "relation": "uses",
+   "target": "pre-commit hook",
+   "quote": "the lint source turns that periodic flag into the mechanical gate in a pre-commit hook or CI step",
+   "verifier": "supported",
+   "verifier_reason": "Lint source is the mechanical gate in a pre-commit hook.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Lint",
+   "relation": "uses",
+   "target": "CI step",
+   "quote": "the lint source turns that periodic flag into the mechanical gate in a pre-commit hook or CI step",
+   "verifier": "supported",
+   "verifier_reason": "Lint source is the mechanical gate in a CI step.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "Lint",
+   "relation": "uses",
+   "target": "weekly scheduled agent run",
+   "quote": "the lint source turns that periodic flag into the mechanical gate in a pre-commit hook or CI step, with a weekly scheduled agent run for the judgment calls",
+   "verifier": "supported",
+   "verifier_reason": "Lint source includes a weekly scheduled agent run.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 11
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "broken links",
+   "relation": "part_of",
+   "target": "defects",
+   "quote": "broken links and secret-shaped strings are defects (exit 1)",
+   "verifier": "co_mention",
+   "verifier_reason": "Broken links are stated as defects, not as a component of defects."
+  },
+  {
+   "source": "secret-shaped strings",
+   "relation": "part_of",
+   "target": "defects",
+   "quote": "broken links and secret-shaped strings are defects (exit 1)",
+   "verifier": "co_mention",
+   "verifier_reason": "Secret-shaped strings are stated as defects, not as a component of defects."
+  },
+  {
+   "source": "Lint",
+   "relation": "uses",
+   "target": "defects",
+   "quote": "The lint check fixes two defects mechanically",
+   "verifier": "co_mention",
+   "verifier_reason": "Lint check fixes defects; it does not use defects."
+  }
+ ]
+}

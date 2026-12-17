@@ -1,0 +1,113 @@
+{
+ "note": "notes-on-wiki-lint-dexio-clawhub",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "81398fd951436079",
+ "extracted_at": "2026-12-17T09:17:06-05:00",
+ "prompt_tokens": 1499,
+ "completion_tokens": 3349,
+ "reasoning_tokens": 2576,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 152.3,
+ "completion_tokens_all": 3349,
+ "entities": [
+  {
+   "name": "Wiki Lint",
+   "type": "Tool",
+   "quote": "Dexio's Wiki Lint skill lints an agent-kept wiki mechanically so fixes can be deliberate."
+  },
+  {
+   "name": "Dexio",
+   "type": "Organization",
+   "quote": "Dexio's Wiki Lint skill lints an agent-kept wiki mechanically so fixes can be deliberate."
+  },
+  {
+   "name": "Markdown-folder checks",
+   "type": "Method",
+   "quote": "Markdown-folder checks flag broken links, credential-shaped strings, frontmatter gaps, orphaned and unreferenced pages, stale pages, long pages, and duplicate titles"
+  },
+  {
+   "name": "pre-commit hook",
+   "type": "Method",
+   "quote": "A pre-commit hook or CI step automates the mechanical parts, but a scheduled agent run is better for the judgment calls"
+  },
+  {
+   "name": "scheduled agent run",
+   "type": "Method",
+   "quote": "A pre-commit hook or CI step automates the mechanical parts, but a scheduled agent run is better for the judgment calls"
+  },
+  {
+   "name": "broken links",
+   "type": "Concept",
+   "quote": "Only broken links and credential-shaped strings are defects."
+  },
+  {
+   "name": "credential-shaped strings",
+   "type": "Concept",
+   "quote": "Only broken links and credential-shaped strings are defects."
+  },
+  {
+   "name": "stale pages",
+   "type": "Concept",
+   "quote": "Stale pages need a human recheck, not a banner."
+  },
+  {
+   "name": "long pages",
+   "type": "Concept",
+   "quote": "Long pages hide contradictions."
+  },
+  {
+   "name": "frontmatter",
+   "type": "Concept",
+   "quote": "run the check weekly, fix broken links and frontmatter"
+  },
+  {
+   "name": "duplicate titles",
+   "type": "Concept",
+   "quote": "frontmatter problems and duplicate titles"
+  },
+  {
+   "name": "orphaned pages",
+   "type": "Concept",
+   "quote": "orphaned and unreferenced pages"
+  }
+ ],
+ "relations": [
+  {
+   "source": "Wiki Lint",
+   "relation": "proposed_by",
+   "target": "Dexio",
+   "quote": "Dexio's Wiki Lint skill lints an agent-kept wiki mechanically so fixes can be deliberate.",
+   "verifier": "supported",
+   "verifier_reason": "Quote attributes Wiki Lint to Dexio (\"Dexio's Wiki Lint skill\")."
+  },
+  {
+   "source": "scheduled agent run",
+   "relation": "improves_on",
+   "target": "pre-commit hook",
+   "quote": "A pre-commit hook or CI step automates the mechanical parts, but a scheduled agent run is better for the judgment calls",
+   "verifier": "supported",
+   "verifier_reason": "Quote says scheduled agent run is better than pre-commit hook for judgment calls."
+  }
+ ],
+ "dropped": [],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 3
+ },
+ "rejected_by_verifier": [
+  {
+   "source": "Wiki Lint",
+   "relation": "uses",
+   "target": "Markdown-folder checks",
+   "quote": "Dexio's Wiki Lint skill lints an agent-kept wiki mechanically so fixes can be deliberate. Markdown-folder checks flag broken links",
+   "verifier": "co_mention",
+   "verifier_reason": "Both are mentioned, but quote does not say Wiki Lint uses Markdown-folder checks."
+  }
+ ]
+}

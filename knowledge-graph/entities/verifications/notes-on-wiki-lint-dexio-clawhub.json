@@ -1,0 +1,38 @@
+{
+ "note": "notes-on-wiki-lint-dexio-clawhub",
+ "verifier_version": "v2",
+ "candidates": 3,
+ "prompt_tokens": 954,
+ "completion_tokens": 509,
+ "reasoning_tokens": 364,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 22.9,
+ "completion_tokens_all": 509,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Wiki Lint",
+   "relation": "proposed_by",
+   "target": "Dexio",
+   "verdict": "supported",
+   "reason": "Quote attributes Wiki Lint to Dexio (\"Dexio's Wiki Lint skill\")."
+  },
+  {
+   "id": 1,
+   "source": "Wiki Lint",
+   "relation": "uses",
+   "target": "Markdown-folder checks",
+   "verdict": "co_mention",
+   "reason": "Both are mentioned, but quote does not say Wiki Lint uses Markdown-folder checks."
+  },
+  {
+   "id": 2,
+   "source": "scheduled agent run",
+   "relation": "improves_on",
+   "target": "pre-commit hook",
+   "verdict": "supported",
+   "reason": "Quote says scheduled agent run is better than pre-commit hook for judgment calls."
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "note": "lint-keeps-an-agent-kept-wiki-honest-by-separating-defects-from-judgment-calls",
+ "verifier_version": "v2",
+ "candidates": 11,
+ "prompt_tokens": 1235,
+ "completion_tokens": 1855,
+ "reasoning_tokens": 1436,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 36.4,
+ "completion_tokens_all": 1855,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "Lint",
+   "relation": "improves_on",
+   "target": "compiled wiki",
+   "verdict": "supported",
+   "reason": "Lint pass turns compiled wiki into a checked one, improving it."
+  },
+  {
+   "id": 1,
+   "source": "defects",
+   "relation": "contrasts_with",
+   "target": "judgment calls",
+   "verdict": "supported",
+   "reason": "Quote explicitly separates defects from judgment calls."
+  },
+  {
+   "id": 2,
+   "source": "broken links",
+   "relation": "part_of",
+   "target": "defects",
+   "verdict": "co_mention",
+   "reason": "Broken links are stated as defects, not as a component of defects."
+  },
+  {
+   "id": 3,
+   "source": "secret-shaped strings",
+   "relation": "part_of",
+   "target": "defects",
+   "verdict": "co_mention",
+   "reason": "Secret-shaped strings are stated as defects, not as a component of defects."
+  },
+  {
+   "id": 4,
+   "source": "stale pages",
+   "relation": "contrasts_with",
+   "target": "defects",
+   "verdict": "supported",
+   "reason": "Stale pages are contrasted with defects via while/hints."
+  },
+  {
+   "id": 5,
+   "source": "orphans",
+   "relation": "contrasts_with",
+   "target": "defects",
+   "verdict": "supported",
+   "reason": "Orphans are contrasted with defects via while/hints."
+  },
+  {
+   "id": 6,
+   "source": "long pages",
+   "relation": "contrasts_with",
+   "target": "defects",
+   "verdict": "supported",
+   "reason": "Long pages are contrasted with defects via while/hints."
+  },
+  {
+   "id": 7,
+   "source": "Lint",
+   "relation": "uses",
+   "target": "pre-commit hook",
+   "verdict": "supported",
+   "reason": "Lint source is the mechanical gate in a pre-commit hook."
+  },
+  {
+   "id": 8,
+   "source": "Lint",
+   "relation": "uses",
+   "target": "CI step",
+   "verdict": "supported",
+   "reason": "Lint source is the mechanical gate in a CI step."
+  },
+  {
+   "id": 9,
+   "source": "Lint",
+   "relation": "uses",
+   "target": "weekly scheduled agent run",
+   "verdict": "supported",
+   "reason": "Lint source includes a weekly scheduled agent run."
+  },
+  {
+   "id": 10,
+   "source": "Lint",
+   "relation": "uses",
+   "target": "defects",
+   "verdict": "co_mention",
+   "reason": "Lint check fixes defects; it does not use defects."
+  }
+ ]
+}
