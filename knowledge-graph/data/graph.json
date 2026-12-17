@@ -33683,6 +33683,57 @@
       "llm_verified": false,
       "merged_from": [],
       "path": "evergreen/kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding.md"
+    },
+    {
+      "id": "raw-regression-testing-non-deterministic-ai-agents-in-ci",
+      "type": "RawArticle",
+      "label": "Regression testing non-deterministic AI agents in CI",
+      "title": "Regression testing non-deterministic AI agents in CI",
+      "url": "https://www.dailyferment.com/regression-testing-non-deterministic-ai-agents-ci-retries/",
+      "hash_sha256": "4e17fa87c1061cf6",
+      "fetched_at": "2026-12-17T20:02:16Z",
+      "fetch_status": "ok",
+      "domain": "www.dailyferment.com",
+      "path": "raw/regression-testing-non-deterministic-ai-agents-in-ci.md",
+      "created_at": "2026-12-17T20:14:59Z"
+    },
+    {
+      "id": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+      "type": "SourceNote",
+      "label": "Notes on: Regression testing non-deterministic AI agents in CI",
+      "title": "Notes on: Regression testing non-deterministic AI agents in CI",
+      "raw": "regression-testing-non-deterministic-ai-agents-in-ci",
+      "url": "https://www.dailyferment.com/regression-testing-non-deterministic-ai-agents-ci-retries/",
+      "created_at": "2026-12-17T20:02:51Z",
+      "updated_at": "2026-12-17T20:02:51Z",
+      "path": "source-notes/notes-on-regression-testing-non-deterministic-ai-agents-in-ci.md"
+    },
+    {
+      "id": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+      "type": "EvergreenNote",
+      "label": "CI retry settings gate on pass@k, not on reliability",
+      "title": "CI retry settings gate on pass@k, not on reliability",
+      "slug": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+      "inputs": [
+        "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+        "repeated-scenario-passes-graduate-into-tiered-regression-gates"
+      ],
+      "provenance_urls": [
+        "https://www.dailyferment.com/regression-testing-non-deterministic-ai-agents-ci-retries/",
+        "https://it-blue.com/blog/agent-evals-in-ci",
+        "https://latitude.so/blog/evaluating-multi-turn-agent-conversations",
+        "https://www.langchain.com/articles/llm-evaluation-framework",
+        "https://strandsagents.com/docs/user-guide/evals-sdk/evaluators/faithfulness_evaluator/",
+        "https://langfuse.com/resources/engineering/rag-faithfulness-evaluation",
+        "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "https://en.wikipedia.org/wiki/Large_language_model"
+      ],
+      "created_at": "2026-12-17T20:11:24Z",
+      "updated_at": "2026-12-17T20:11:24Z",
+      "refutation_status": "untested",
+      "llm_verified": false,
+      "merged_from": [],
+      "path": "evergreen/ci-retry-settings-gate-on-pass-k-not-on-reliability.md"
     }
   ],
   "edges": [
@@ -51126,6 +51177,83 @@
       "auto": true
     },
     {
+      "type": "SUPPORTS",
+      "source": "notes-on-harness-affects-cost-more-than-correctness",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-lessons-from-building-claude-code",
+      "target": "tool-definitions",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-lessons-from-building-claude-code",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-lessons-from-building-claude-code",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-managing-data-quality-for-llm-evals",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
+      "target": "claude-code",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
+      "type": "SUPPORTS",
+      "source": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
+      "target": "tool-schemas",
+      "reasoning": "auto-linked: concept mentioned in note text",
+      "auto": true
+    },
+    {
       "type": "SUMMARIZES",
       "source": "notes-on-1-introduction-d39377",
       "target": "raw-1-introduction-d39377"
@@ -53229,6 +53357,11 @@
       "type": "SUMMARIZES",
       "source": "notes-on-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration",
       "target": "raw-registry-governed-agent-lifecycle-completing-eddops-with-evaluation-driven-registration"
+    },
+    {
+      "type": "SUMMARIZES",
+      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+      "target": "raw-regression-testing-non-deterministic-ai-agents-in-ci"
     },
     {
       "type": "SUMMARIZES",
@@ -55851,6 +55984,16 @@
       "target": "per-question-verification-lift-is-brittle-even-when-aggregate-recall-looks-solved",
       "why": "A builds on B\u2019s per-question brittleness finding and adds the Verification Trap mechanism, premise-blindness, and a decoupled-evidence selection rule.",
       "relation": "extends"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+      "target": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci"
+    },
+    {
+      "type": "SYNTHESIZES",
+      "source": "ci-retry-settings-gate-on-pass-k-not-on-reliability",
+      "target": "repeated-scenario-passes-graduate-into-tiered-regression-gates"
     },
     {
       "type": "SYNTHESIZES",
@@ -62210,78 +62353,22 @@
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-harness-affects-cost-more-than-correctness",
-      "target": "tool-schemas",
+      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+      "target": "agents-need",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-lessons-from-building-claude-code",
-      "target": "tool-definitions",
+      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+      "target": "tool-calls",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     },
     {
       "type": "SUPPORTS",
-      "source": "notes-on-lessons-from-building-claude-code",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-lessons-from-building-claude-code",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-managing-data-quality-for-llm-evals",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-prompt-caching-how-viktor-runs-threads-80-cheaper",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-safe-multi-agent-behavior-must-be-maintained-not-merely-asserted-constraint-drift-in-llm",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "notes-on-wildclawbench-a-benchmark-for-real-world-long-horizon-agent-evaluation",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "compact-when-the-cache-is-about-to-die-never-while-it-is-hot",
-      "target": "tool-schemas",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "kv-cache-hit-rate-is-the-alertable-signal-that-prefix-discipline-is-holding",
-      "target": "claude-code",
-      "reasoning": "auto-linked: concept mentioned in note text",
-      "auto": true
-    },
-    {
-      "type": "SUPPORTS",
-      "source": "refresh-eval-sets-on-the-traffic-cadence-and-retire-the-stale-slices",
-      "target": "tool-schemas",
+      "source": "notes-on-regression-testing-non-deterministic-ai-agents-in-ci",
+      "target": "agent-behavior",
       "reasoning": "auto-linked: concept mentioned in note text",
       "auto": true
     }

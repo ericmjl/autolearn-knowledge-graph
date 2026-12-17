@@ -270,6 +270,7 @@
 - [[notes-on-the-map-of-misbelief-tracing-intrinsic-and-extrinsic-hallucinations-through-attention|The Map of Misbelief: Tracing Intrinsic and Extrinsic Hallucinations Through Attention Patterns]]
 - [[notes-on-online-platt-scaling-with-calibeating|Online Platt Scaling with Calibeating]]
 - [[notes-on-backdoor-awareness-and-misaligned-personas-in-reasoning-models|Backdoor awareness and misaligned personas in reasoning models]]
+- [[notes-on-regression-testing-non-deterministic-ai-agents-in-ci|Regression testing non-deterministic AI agents in CI]]
 
 ## Notes
 
@@ -562,6 +563,7 @@
 - [[attention-aggregation-detects-intrinsic-hallucinations-that-sampling-based-methods-miss|Attention aggregation detects intrinsic hallucinations that sampling-based methods miss]]
 - [[online-platt-scaling-tracks-the-calibration-map-as-drift-moves|Online Platt scaling tracks the calibration map as drift moves]]
 - [[backdoor-awareness-surfaces-in-reasoning-traces-but-the-trigger-story-is-fuzzy|Backdoor awareness surfaces in reasoning traces, but the trigger story is fuzzy]]
+- [[ci-retry-settings-gate-on-pass-k-not-on-reliability|CI retry settings gate on pass@k, not on reliability]]
 
 ## Open questions
 

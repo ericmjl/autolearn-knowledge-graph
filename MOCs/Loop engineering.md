@@ -160,6 +160,7 @@
 - [[notes-on-langgraph-after-the-crash-checkpoints-pending-writes-and-recovery|LangGraph After the Crash: Checkpoints, Pending Writes and Recovery]]
 - [[notes-on-multi-task-self-evolving-harnesses-with-the-agent-as-its-own-optimizer|Multi-Task Self-Evolving Harnesses with the Agent as Its Own Optimizer]]
 - [[notes-on-lessons-from-building-claude-code|Lessons from Building Claude Code]]
+- [[notes-on-regression-testing-non-deterministic-ai-agents-in-ci|Regression testing non-deterministic AI agents in CI]]
 
 ## Notes
 
