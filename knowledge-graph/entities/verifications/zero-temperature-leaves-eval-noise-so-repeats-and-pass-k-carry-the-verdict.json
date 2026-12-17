@@ -1,0 +1,30 @@
+{
+ "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+ "verifier_version": "v2",
+ "candidates": 2,
+ "prompt_tokens": 909,
+ "completion_tokens": 589,
+ "reasoning_tokens": 494,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 11.7,
+ "completion_tokens_all": 589,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "tau-retail",
+   "verdict": "supported",
+   "reason": "Quote states GPT-4o agent averaged under 50% on tau-retail."
+  },
+  {
+   "id": 1,
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "pass^8",
+   "verdict": "supported",
+   "reason": "Quote states GPT-4o agent reached about 25% on pass^8."
+  }
+ ]
+}

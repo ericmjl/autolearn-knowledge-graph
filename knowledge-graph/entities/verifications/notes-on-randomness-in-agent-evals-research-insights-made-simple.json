@@ -1,0 +1,46 @@
+{
+ "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+ "verifier_version": "v2",
+ "candidates": 4,
+ "prompt_tokens": 1004,
+ "completion_tokens": 550,
+ "reasoning_tokens": 386,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 14.4,
+ "completion_tokens_all": 550,
+ "judgments": [
+  {
+   "id": 0,
+   "source": "DeepSWE-preview",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "verdict": "supported",
+   "reason": "Quote reports DeepSWE-preview scores across SWE-bench Verified."
+  },
+  {
+   "id": 1,
+   "source": "DeepSWE-preview",
+   "relation": "uses",
+   "target": "R2E-Gym",
+   "verdict": "supported",
+   "reason": "Quote says DeepSWE-preview was run with R2E-Gym."
+  },
+  {
+   "id": 2,
+   "source": "dependable execution",
+   "relation": "depends_on",
+   "target": "pass@k",
+   "verdict": "supported",
+   "reason": "Quote says dependable execution calls for pass^k perspective."
+  },
+  {
+   "id": 3,
+   "source": "Qwen3-32B",
+   "relation": "uses",
+   "target": "zero temperature",
+   "verdict": "supported",
+   "reason": "Quote places Qwen3-32B at zero temperature."
+  }
+ ]
+}

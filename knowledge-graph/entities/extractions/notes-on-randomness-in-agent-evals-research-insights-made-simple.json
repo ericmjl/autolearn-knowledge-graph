@@ -1,0 +1,138 @@
+{
+ "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+ "kind": "source-note",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "4c0863f1bc5cc784",
+ "extracted_at": "2026-12-16T22:15:42-05:00",
+ "prompt_tokens": 1694,
+ "completion_tokens": 2669,
+ "reasoning_tokens": 1766,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 53.8,
+ "completion_tokens_all": 2669,
+ "entities": [
+  {
+   "name": "DeepSWE-preview",
+   "type": "Tool",
+   "quote": "On DeepSWE-preview with R2E-Gym, scores ranged between 31.6% and 37.0% across ten runs"
+  },
+  {
+   "name": "R2E-Gym",
+   "type": "Tool",
+   "quote": "On DeepSWE-preview with R2E-Gym, scores ranged between 31.6% and 37.0% across ten runs"
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "across SWE-bench Verified with three models, two harnesses, and two temperatures"
+  },
+  {
+   "name": "Qwen3-32B",
+   "type": "Tool",
+   "quote": "Qwen3-32B at zero temperature diverged at token 94"
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "pass@k measures at least one success across attempts"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "report average pass@1, standard deviation"
+  },
+  {
+   "name": "standard deviation",
+   "type": "Metric",
+   "quote": "report average pass@1, standard deviation"
+  },
+  {
+   "name": "zero temperature",
+   "type": "Concept",
+   "quote": "Zero temperature does not guarantee determinism"
+  },
+  {
+   "name": "dependable execution",
+   "type": "Concept",
+   "quote": "dependable execution calls for the pass^k perspective"
+  }
+ ],
+ "relations": [
+  {
+   "source": "DeepSWE-preview",
+   "relation": "evaluated_on",
+   "target": "SWE-bench Verified",
+   "quote": "On DeepSWE-preview with R2E-Gym, scores ranged between 31.6% and 37.0% across ten runs, a 5.4 percentage point range, across SWE-bench Verified",
+   "verifier": "supported",
+   "verifier_reason": "Quote reports DeepSWE-preview scores across SWE-bench Verified."
+  },
+  {
+   "source": "DeepSWE-preview",
+   "relation": "uses",
+   "target": "R2E-Gym",
+   "quote": "On DeepSWE-preview with R2E-Gym, scores ranged between 31.6% and 37.0% across ten runs",
+   "verifier": "supported",
+   "verifier_reason": "Quote says DeepSWE-preview was run with R2E-Gym.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  },
+  {
+   "source": "dependable execution",
+   "relation": "depends_on",
+   "target": "pass@k",
+   "quote": "dependable execution calls for the pass^k perspective",
+   "verifier": "supported",
+   "verifier_reason": "Quote says dependable execution calls for pass^k perspective."
+  },
+  {
+   "source": "Qwen3-32B",
+   "relation": "uses",
+   "target": "zero temperature",
+   "quote": "Qwen3-32B at zero temperature diverged at token 94",
+   "verifier": "supported",
+   "verifier_reason": "Quote places Qwen3-32B at zero temperature.",
+   "quarantined": true,
+   "quarantine_reason": "phase 2b decision: 'uses' held out of the entity graph and site until re-verified"
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "entity",
+   "item": {
+    "name": "task-run matrix",
+    "type": "Concept",
+    "quote": "A matrix of tasks and runs separates average run performance from consistency on an individual task."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "entity",
+   "item": {
+    "name": "isolated score movement",
+    "type": "Concept",
+    "quote": "A hypothetical increase from 31% to 33% after an instruction change does not yet establish improvement."
+   },
+   "reason": "quote does not name the entity"
+  },
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass@k",
+    "relation": "contrasts_with",
+    "target": "pass^k",
+    "quote": "pass@k measures at least one success across attempts; pass^k requires success in every attempt."
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 12,
+  "relations": 5
+ },
+ "rejected_by_verifier": []
+}

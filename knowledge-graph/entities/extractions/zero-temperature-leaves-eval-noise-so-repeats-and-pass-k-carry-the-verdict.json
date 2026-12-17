@@ -1,0 +1,100 @@
+{
+ "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+ "kind": "evergreen",
+ "prompt_version": "e3",
+ "model": "inkling-2-mini",
+ "mode": "whole",
+ "note_sha": "059f3d54b4ca8572",
+ "extracted_at": "2026-12-16T22:16:10-05:00",
+ "prompt_tokens": 1451,
+ "completion_tokens": 3897,
+ "reasoning_tokens": 3155,
+ "finish_reason": "stop",
+ "attempts": 1,
+ "seconds": 81.4,
+ "completion_tokens_all": 3897,
+ "entities": [
+  {
+   "name": "eval noise",
+   "type": "Concept",
+   "quote": "Zero temperature does not remove eval noise for agents."
+  },
+  {
+   "name": "SWE-bench Verified",
+   "type": "Dataset",
+   "quote": "the same task on SWE-bench Verified with three models, two harnesses, and two temperatures scored 31.6% to 37.0% across ten runs"
+  },
+  {
+   "name": "Qwen3-32B",
+   "type": "Tool",
+   "quote": "In the Django task, Qwen3-32B at zero temperature diverged at token 94"
+  },
+  {
+   "name": "GPT-4o",
+   "type": "Tool",
+   "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8"
+  },
+  {
+   "name": "tau-retail",
+   "type": "Dataset",
+   "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8"
+  },
+  {
+   "name": "pass@1",
+   "type": "Metric",
+   "quote": "The fix is to report average pass@1, standard deviation, and the scenario-appropriate pass@k and pass^k"
+  },
+  {
+   "name": "pass@k",
+   "type": "Metric",
+   "quote": "pass@k counts at least one success across attempts"
+  },
+  {
+   "name": "standard deviation",
+   "type": "Metric",
+   "quote": "report average pass@1, standard deviation, and the scenario-appropriate pass@k and pass^k"
+  },
+  {
+   "name": "pass^8",
+   "type": "Metric",
+   "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8"
+  }
+ ],
+ "relations": [
+  {
+   "source": "GPT-4o",
+   "relation": "evaluated_on",
+   "target": "tau-retail",
+   "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-4o agent averaged under 50% on tau-retail."
+  },
+  {
+   "source": "GPT-4o",
+   "relation": "measured_by",
+   "target": "pass^8",
+   "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8",
+   "verifier": "supported",
+   "verifier_reason": "Quote states GPT-4o agent reached about 25% on pass^8."
+  }
+ ],
+ "dropped": [
+  {
+   "kind": "relation",
+   "item": {
+    "source": "pass@k",
+    "relation": "contrasts_with",
+    "target": "pass^k",
+    "quote": "pass@k and pass^k split the same agent into two different claims: pass@k counts at least one success across attempts, while pass^k requires success every time"
+   },
+   "reason": "self relation"
+  }
+ ],
+ "direction_flipped": [],
+ "retyped": [],
+ "raw_counts": {
+  "entities": 10,
+  "relations": 3
+ },
+ "rejected_by_verifier": []
+}

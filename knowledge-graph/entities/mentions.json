@@ -73467,6 +73467,87 @@
   "how": "alias"
  },
  {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "DeepSWE-preview",
+  "type": "Tool",
+  "quote": "On DeepSWE-preview with R2E-Gym, scores ranged between 31.6% and 37.0% across ten runs",
+  "id": "deepswe-preview",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "R2E-Gym",
+  "type": "Tool",
+  "quote": "On DeepSWE-preview with R2E-Gym, scores ranged between 31.6% and 37.0% across ten runs",
+  "id": "r2e-gym",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "across SWE-bench Verified with three models, two harnesses, and two temperatures",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "Qwen3-32B",
+  "type": "Tool",
+  "quote": "Qwen3-32B at zero temperature diverged at token 94",
+  "id": "qwen3-32b",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "pass@k measures at least one success across attempts",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "report average pass@1, standard deviation",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "standard deviation",
+  "type": "Metric",
+  "quote": "report average pass@1, standard deviation",
+  "id": "standard-deviation",
+  "how": "alias"
+ },
+ {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "zero temperature",
+  "type": "Concept",
+  "quote": "Zero temperature does not guarantee determinism",
+  "id": "zero-temperature",
+  "how": "new"
+ },
+ {
+  "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+  "kind": "source-note",
+  "surface": "dependable execution",
+  "type": "Concept",
+  "quote": "dependable execution calls for the pass^k perspective",
+  "id": "dependable-execution",
+  "how": "new"
+ },
+ {
   "note": "notes-on-react-synergizing-reasoning-and-acting-in-language-models-yao-et-al-iclr-2023",
   "kind": "source-note",
   "surface": "ReAct",
@@ -90456,7 +90537,7 @@
   "type": "Paper",
   "quote": "Notes on: Your LLM Is Lying to You Silently: 4 Statistical Signals That Catch Drift Before Users Do",
   "id": "your-llm-is-lying-to-you-silently",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -90465,7 +90546,7 @@
   "type": "Person",
   "quote": "Mohit Verma argues that LLM behavioral drift is semantic and invisible to infrastructure metrics",
   "id": "mohit-verma",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -90474,7 +90555,7 @@
   "type": "Concept",
   "quote": "LLM behavioral drift is semantic and invisible to infrastructure metrics",
   "id": "llm-behavioral-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -90483,7 +90564,7 @@
   "type": "Concept",
   "quote": "LLM behavioral drift is semantic and invisible to infrastructure metrics",
   "id": "infrastructure-metrics",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -90492,7 +90573,7 @@
   "type": "Method",
   "quote": "proposes a 4-signal detection framework: KL divergence on output token-length distributions",
   "id": "4-signal-detection-framework",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -90510,7 +90591,7 @@
   "type": "Method",
   "quote": "embedding cosine drift against rolling baselines",
   "id": "embedding-cosine-drift",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -90519,7 +90600,7 @@
   "type": "Method",
   "quote": "LLM-as-judge scoring",
   "id": "llm-as-judge-scoring",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -90537,7 +90618,7 @@
   "type": "Tool",
   "quote": "Each model endpoint publishes completion events to a Kafka topic",
   "id": "kafka",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -90546,7 +90627,7 @@
   "type": "Tool",
   "quote": "a Flink job computes all four signals in parallel",
   "id": "flink",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "notes-on-your-llm-is-lying-to-you-silently-4-statistical-signals-that-catch-drift-before-users-do",
@@ -107637,7 +107718,7 @@
   "type": "Concept",
   "quote": "Token signals can stay green while output quality silently erodes",
   "id": "token-signals",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
@@ -107691,7 +107772,7 @@
   "type": "Method",
   "quote": "Weighted voting across the four signals yields ~AUC 0.93",
   "id": "weighted-voting",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
@@ -107718,7 +107799,7 @@
   "type": "Tool",
   "quote": "after wiring the signals into a Kafka-to-Flink-to-PagerDuty pipeline",
   "id": "kafka-to-flink-to-pagerduty-pipeline",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
@@ -107727,7 +107808,7 @@
   "type": "Concept",
   "quote": "silent model swaps hide from infrastructure metrics",
   "id": "silent-model-swaps",
-  "how": "new"
+  "how": "alias"
  },
  {
   "note": "tool-definitions-are-a-three-layer-problem-discovery-execution-and-invocation",
@@ -111111,6 +111192,87 @@
   "type": "Concept",
   "quote": "The blind-spot patterns and the token-count tripwire close it from the output side: log routing decisions, check bytes after media operations, treat zero tokens or zero bytes as a warn, test the multi-user path, and require the agent to say what it can describe about what it processed, not merely that it processed something.",
   "id": "blind-spot-patterns",
+  "how": "alias"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "eval noise",
+  "type": "Concept",
+  "quote": "Zero temperature does not remove eval noise for agents.",
+  "id": "eval-noise",
+  "how": "new"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "SWE-bench Verified",
+  "type": "Dataset",
+  "quote": "the same task on SWE-bench Verified with three models, two harnesses, and two temperatures scored 31.6% to 37.0% across ten runs",
+  "id": "swe-bench-verified",
+  "how": "alias"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "Qwen3-32B",
+  "type": "Tool",
+  "quote": "In the Django task, Qwen3-32B at zero temperature diverged at token 94",
+  "id": "qwen3-32b",
+  "how": "alias"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "GPT-4o",
+  "type": "Tool",
+  "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8",
+  "id": "gpt-4o",
+  "how": "alias"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "tau-retail",
+  "type": "Dataset",
+  "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8",
+  "id": "tau-retail",
+  "how": "new"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "pass@1",
+  "type": "Metric",
+  "quote": "The fix is to report average pass@1, standard deviation, and the scenario-appropriate pass@k and pass^k",
+  "id": "pass-1",
+  "how": "alias"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "pass@k",
+  "type": "Metric",
+  "quote": "pass@k counts at least one success across attempts",
+  "id": "pass-k",
+  "how": "alias"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "standard deviation",
+  "type": "Metric",
+  "quote": "report average pass@1, standard deviation, and the scenario-appropriate pass@k and pass^k",
+  "id": "standard-deviation",
+  "how": "alias"
+ },
+ {
+  "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+  "kind": "evergreen",
+  "surface": "pass^8",
+  "type": "Metric",
+  "quote": "the GPT-4o agent fell from under 50% average on tau-retail to about 25% on pass^8",
+  "id": "pass-8",
   "how": "alias"
  },
  {

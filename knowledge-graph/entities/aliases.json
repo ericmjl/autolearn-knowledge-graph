@@ -46092,6 +46092,48 @@
    "type": "Concept",
    "aliases": [],
    "status": "auto"
+  },
+  "deepswe-preview": {
+   "name": "DeepSWE-preview",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "r2e-gym": {
+   "name": "R2E-Gym",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "qwen3-32b": {
+   "name": "Qwen3-32B",
+   "type": "Tool",
+   "aliases": [],
+   "status": "auto"
+  },
+  "zero-temperature": {
+   "name": "zero temperature",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "dependable-execution": {
+   "name": "dependable execution",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "eval-noise": {
+   "name": "eval noise",
+   "type": "Concept",
+   "aliases": [],
+   "status": "auto"
+  },
+  "tau-retail": {
+   "name": "tau-retail",
+   "type": "Dataset",
+   "aliases": [],
+   "status": "auto"
   }
  },
  "merge_candidates": [
@@ -68697,6 +68739,56 @@
    "string": 0.882,
    "cosine": 0.798,
    "note": "token-signals-stay-green-through-drift-weighted-fingerprints-catch-it",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "R2E-Gym",
+   "b": "RL gyms",
+   "b_id": "rl-gyms",
+   "string": 0.769,
+   "cosine": 0.772,
+   "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "Qwen3-32B",
+   "b": "Qwen3 30B",
+   "b_id": "qwen3-30b",
+   "string": 0.889,
+   "cosine": 0.892,
+   "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "zero temperature",
+   "b": "temperature 0",
+   "b_id": "temperature-0",
+   "string": 0.759,
+   "cosine": 0.898,
+   "note": "notes-on-randomness-in-agent-evals-research-insights-made-simple",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "eval noise",
+   "b": "eval set",
+   "b_id": "eval-set",
+   "string": 0.778,
+   "cosine": 0.786,
+   "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
+   "status": "pending",
+   "review": "Eric to decide: merge / keep separate"
+  },
+  {
+   "a": "tau-retail",
+   "b": "tau^2-Retail",
+   "b_id": "tau-2-retail",
+   "string": 0.909,
+   "cosine": 0.908,
+   "note": "zero-temperature-leaves-eval-noise-so-repeats-and-pass-k-carry-the-verdict",
    "status": "pending",
    "review": "Eric to decide: merge / keep separate"
   }
